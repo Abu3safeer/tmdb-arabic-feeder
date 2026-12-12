@@ -35144,6 +35144,137 @@
       "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/39659/season/1/episode/1/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/39659-tiger-bunny?language=ar-SA title='ترجمة مسلسل تلفزيوني - TIGER & BUNNY — The Movie Database (TMDB)' h2='TIGER & BUNNY' forms=['search_form']\")",
       "updated_at": "2026-12-12T21:42:35+00:00",
       "permanent": true
+    },
+    "39659:1:2:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/39659/season/1/episode/2/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/39659-tiger-bunny?language=ar-SA title='ترجمة مسلسل تلفزيوني - TIGER & BUNNY — The Movie Database (TMDB)' h2='TIGER & BUNNY' forms=['search_form']\")",
+      "updated_at": "2026-12-12T21:43:39+00:00",
+      "permanent": true
+    },
+    "39659:1:3:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/39659/season/1/episode/3/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/39659-tiger-bunny?language=ar-SA title='ترجمة مسلسل تلفزيوني - TIGER & BUNNY — The Movie Database (TMDB)' h2='TIGER & BUNNY' forms=['search_form']\")",
+      "updated_at": "2026-12-12T21:44:39+00:00",
+      "permanent": true
+    },
+    "890:1:1:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-12T21:44:44+00:00"
+    },
+    "890:1:2:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-12T21:44:52+00:00"
+    },
+    "890:1:10:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-12T21:45:01+00:00"
+    },
+    "196944:1:13:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-12T21:45:09+00:00"
+    },
+    "196944:1:14:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-12T21:45:18+00:00"
+    },
+    "196944:1:16:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-12T21:45:26+00:00"
+    },
+    "196944:1:17:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-12T21:45:34+00:00"
+    },
+    "196944:1:18:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-12T21:45:43+00:00"
+    },
+    "196944:1:19:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-12T21:45:51+00:00"
+    },
+    "196944:1:20:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-12T21:46:00+00:00"
+    },
+    "196944:1:21:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-12T21:46:08+00:00"
+    },
+    "196944:1:22:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-12T21:46:16+00:00"
+    },
+    "196944:1:23:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-12T21:46:25+00:00"
     }
   }
 }

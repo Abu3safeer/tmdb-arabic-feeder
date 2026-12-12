@@ -4,20 +4,20 @@
   "state": "running",
   "shows_pending": 1876,
   "episodes_pending_at_start": 26880,
-  "filled": 11,
-  "failed": 34,
-  "remaining": 26835,
+  "filled": 24,
+  "failed": 36,
+  "remaining": 26820,
   "current_show": {
-    "title": "TIGER & BUNNY",
-    "tmdb_tv": 39659,
-    "plan": "plans/netflix/tiger-and-bunny-80039972.json",
+    "title": "My Happy Marriage",
+    "tmdb_tv": 196944,
+    "plan": "plans/netflix/my-happy-marriage-81564905.json",
     "title_ar": ""
   },
-  "attempted": 45,
+  "attempted": 60,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "39659 S1E1",
-    "result": "failed",
-    "at": "2026-12-12T21:42:35+00:00"
+    "episode": "196944 S1E23",
+    "result": "filled",
+    "at": "2026-12-12T21:46:25+00:00"
   }
 }
