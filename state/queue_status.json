@@ -1,22 +1,24 @@
 {
   "started_at": "2026-12-12T12:01:25+00:00",
   "run_id": "48971702383",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 1001,
   "episodes_pending_at_start": 16809,
-  "filled": 357,
-  "failed": 3,
-  "remaining": 16449,
+  "filled": 368,
+  "failed": 6,
+  "remaining": 16435,
   "current_show": {
-    "title": "A Certain Magical Index",
-    "tmdb_tv": 30980,
-    "plan": "plans/crunchyroll/a-certain-magical-index.json"
+    "title": "Rurouni Kenshin (2023)",
+    "tmdb_tv": 210879,
+    "plan": "plans/crunchyroll/rurouni-kenshin-2023.json"
   },
-  "attempted": 360,
+  "attempted": 374,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "30980 S3E10",
+    "episode": "210879 S1E7",
     "result": "filled",
-    "at": "2026-12-12T12:56:46+00:00"
-  }
+    "at": "2026-12-12T13:01:27+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-12T13:01:31+00:00"
 }
