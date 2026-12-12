@@ -1,24 +1,22 @@
 {
-  "started_at": "2026-12-12T18:05:55+00:00",
-  "run_id": "49007752256",
-  "state": "stopped_deadline",
-  "shows_pending": 953,
-  "episodes_pending_at_start": 14731,
-  "filled": 204,
-  "failed": 31,
-  "remaining": 14496,
+  "started_at": "2026-12-12T19:07:14+00:00",
+  "run_id": "49014021198",
+  "state": "running",
+  "shows_pending": 947,
+  "episodes_pending_at_start": 14496,
+  "filled": 0,
+  "failed": 15,
+  "remaining": 14481,
   "current_show": {
-    "title": "Yes! Precure",
-    "tmdb_tv": 34075,
-    "plan": "plans/crunchyroll/yes-precure.json"
+    "title": "Utawarerumono",
+    "tmdb_tv": 46412,
+    "plan": "plans/crunchyroll/utawarerumono.json"
   },
-  "attempted": 235,
+  "attempted": 15,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "34075 S1E6",
+    "episode": "46412 S3E10",
     "result": "failed",
-    "at": "2026-12-12T19:05:56+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-12T19:05:59+00:00"
+    "at": "2026-12-12T19:22:00+00:00"
+  }
 }
