@@ -4,19 +4,19 @@
   "state": "running",
   "shows_pending": 933,
   "episodes_pending_at_start": 14033,
-  "filled": 0,
-  "failed": 30,
-  "remaining": 14003,
+  "filled": 3,
+  "failed": 42,
+  "remaining": 13988,
   "current_show": {
-    "title": "PreCure Max Heart",
-    "tmdb_tv": 37508,
-    "plan": "plans/crunchyroll/precure-max-heart.json"
+    "title": "TONIKAWA: Over The Moon For You",
+    "tmdb_tv": 100049,
+    "plan": "plans/crunchyroll/tonikawa-over-the-moon-for-you.json"
   },
-  "attempted": 30,
+  "attempted": 45,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "37508 S2E10",
-    "result": "failed",
-    "at": "2026-12-12T22:39:11+00:00"
+    "episode": "100049 S2E9",
+    "result": "filled",
+    "at": "2026-12-12T22:51:15+00:00"
   }
 }
