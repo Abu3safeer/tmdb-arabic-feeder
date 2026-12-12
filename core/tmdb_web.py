@@ -38,7 +38,50 @@ class NotLoggedIn(Exception):
 
 
 class FieldsNotFound(Exception):
+    """The edit page loaded but has no translation inputs for this episode (permanent for the episode)."""
     pass
+
+
+class RateLimited(Exception):
+    """TMDB answered 429 or showed a Cloudflare / bot challenge page."""
+    pass
+
+
+CHALLENGE_TITLES = ("just a moment", "attention required", "too many requests", "access denied")
+
+
+def page_diag(page):
+    """Short description of what the page really shows (for FieldsNotFound / debugging)."""
+    bits = []
+    try:
+        bits.append("url=%s" % page.url)
+        bits.append("title=%r" % (page.title() or "")[:80])
+        for sel in ("h1", "h2", ".alert, .error, .flash, .notice, .callout"):
+            loc = page.locator(sel)
+            if loc.count():
+                t = re.sub(r"\s+", " ", loc.first.inner_text(timeout=2000) or "").strip()
+                if t:
+                    bits.append("%s=%r" % (sel.split(",")[0], t[:120]))
+        bits.append("forms=%s" % page.evaluate("() => Array.from(document.forms).map(f => f.id || f.action).slice(0,4)"))
+    except Exception as e:  # noqa: BLE001
+        bits.append("diag_error=%s" % repr(e)[:80])
+    return " ".join(bits)
+
+
+def _check_response(page, resp):
+    """Raise RateLimited / FieldsNotFound for HTTP answers that are not an edit form."""
+    status = resp.status if resp is not None else 0
+    title = ""
+    try:
+        title = (page.title() or "").lower()
+    except Exception:  # noqa: BLE001
+        pass
+    if status == 429 or any(t in title for t in CHALLENGE_TITLES):
+        raise RateLimited("HTTP %s %r" % (status, title[:60]))
+    if status == 404:
+        raise FieldsNotFound("HTTP 404 (episode edit page does not exist) %s" % page.url)
+    if status >= 500:
+        raise RuntimeError("TMDB HTTP %s on %s" % (status, page.url))
 
 
 def edit_url(tv, s, e, lang="ar-SA"):
@@ -121,16 +164,18 @@ def apply_edit(context, tv, s, e, fields, lang="ar-SA", force=False, canon=None)
     sels = field_selectors(lang)
     page = context.new_page()
     try:
-        page.goto(url, wait_until="domcontentloaded", timeout=60000)
+        resp = page.goto(url, wait_until="domcontentloaded", timeout=60000)
         if _on_login_page(page):
             raise NotLoggedIn()
+        _check_response(page, resp)
         dismiss_cookies(page)
         try:
             page.wait_for_selector(sels["name"], state="attached", timeout=25000)
         except Exception:  # noqa: BLE001
             if _on_login_page(page):
                 raise NotLoggedIn()
-            raise FieldsNotFound(url)
+            _check_response(page, None)
+            raise FieldsNotFound("%s :: %s" % (url, page_diag(page)))
 
         to_fill, locked = {}, []
         for k, value in fields.items():
@@ -170,7 +215,10 @@ def apply_edit(context, tv, s, e, fields, lang="ar-SA", force=False, canon=None)
         page.wait_for_timeout(2500)
 
         # verify: reload the edit page and read the fields back
-        page.goto(url, wait_until="domcontentloaded", timeout=60000)
+        resp = page.goto(url, wait_until="domcontentloaded", timeout=60000)
+        if _on_login_page(page):
+            raise NotLoggedIn()
+        _check_response(page, resp)
         page.wait_for_selector(sels["name"], state="attached", timeout=25000)
         after = _read_fields(page, sels)
         bad = [k for k, v in to_fill.items() if _norm(after.get(k)) != _norm(v)]
@@ -181,7 +229,14 @@ def apply_edit(context, tv, s, e, fields, lang="ar-SA", force=False, canon=None)
             res["canon_status"] = canon_set
         return res
     finally:
+        _safe_close(page)
+
+
+def _safe_close(page):
+    try:
         page.close()
+    except Exception:  # noqa: BLE001
+        pass
 
 
 _OMIT_JS = """(keep) => {

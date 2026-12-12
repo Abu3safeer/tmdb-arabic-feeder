@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Fill every verified Netflix plan listed in plans/netflix_index.json (most popular first).
 
-  python run_netflix_queue.py [--min-delay 3 --max-delay 3] [--max-minutes 300] [--max-episodes 0] [--commit-every 50] [--dry-run]
+  python run_netflix_queue.py [--min-delay 3 --max-delay 3] [--max-minutes 60] [--max-episodes 0] [--commit-every 15] [--dry-run]
 
 Runs fully separate from the Crunchyroll queue so both can run at the same time:
   * reads plans/netflix/*.json, writes ONLY state/netflix_synced.json + state/netflix_queue_status.json
@@ -15,18 +15,17 @@ Runs fully separate from the Crunchyroll queue so both can run at the same time:
 import argparse
 import logging
 import os
-import time
 
 from _common import ROOT, setup_logging
 from core import gitsync
-from core.engine import FINAL, Editor, Stop, login_from_env, now, open_browser
+from core.engine import FINAL, now
+from core.queue_runner import HARD_STOPS, run_batches, write_outputs
 from core.state import load_json, save_json
 
 log = logging.getLogger("sync")
 INDEX = os.path.join(ROOT, "plans", "netflix_index.json")
 SYNCED = os.path.join(ROOT, "state", "netflix_synced.json")
 STATUS = os.path.join(ROOT, "state", "netflix_queue_status.json")
-HARD_STOPS = ("login_failed", "login_lost", "rate_limited", "too_many_errors")
 LANG = "ar-SA"
 
 
@@ -77,21 +76,13 @@ def commit(msg):
     gitsync.commit_state(msg, paths=gitsync.NETFLIX_PATHS)
 
 
-def write_outputs(**kv):
-    path = os.environ.get("GITHUB_OUTPUT")
-    if path:
-        with open(path, "a", encoding="utf-8") as f:
-            for k, v in kv.items():
-                f.write("%s=%s\n" % (k, v))
-
-
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--min-delay", type=float, default=3)
     ap.add_argument("--max-delay", type=float, default=3)
-    ap.add_argument("--max-minutes", type=float, default=300)
+    ap.add_argument("--max-minutes", type=float, default=60)
     ap.add_argument("--max-episodes", type=int, default=0, help="stop after this many attempts (0 = no limit)")
-    ap.add_argument("--commit-every", type=int, default=50)
+    ap.add_argument("--commit-every", type=int, default=15)
     ap.add_argument("--dry-run", action="store_true")
     a = ap.parse_args()
     setup_logging()
@@ -114,49 +105,26 @@ def main():
         save_json(STATUS, status)
         write_outputs(remaining=total, stop=status["state"], filled=0)
         return
-    from playwright.sync_api import sync_playwright
-    deadline = time.time() + a.max_minutes * 60
+
+    def checkpoint(msg):
+        refresh_dashboard()
+        commit(msg)
+
     stop, ed = None, None
-
-    def on_save(p, rec):
-        status.update(state="running", filled=ed.filled, failed=ed.failed, remaining=max(total - ed.attempted, 0),
-                      last={"episode": "%s S%sE%s" % (p["tv"], p["s"], p["n"]), "result": rec.get("status"), "at": now()})
+    try:
+        stop, ed = run_batches(work, synced, total, status, STATUS, checkpoint, a, "netflix: queue",
+                               synced_path=SYNCED, max_episodes=a.max_episodes,
+                               show_extra=lambda row: {"title_ar": row.get("title_ar")})
+    finally:  # ALWAYS: final status + dashboard + commit/push, even on crash / cancel
+        remaining = sum(len(i) for _, i in pending(index, synced, cr_tvs, cr_keys))
+        status.update(state="stopped_" + stop if stop else "finished", stop_reason=stop or "",
+                      filled=ed.filled if ed else 0, failed=ed.failed if ed else 0,
+                      remaining=remaining, finished_at=now())
         save_json(STATUS, status)
-        if ed.attempted % a.commit_every == 0:
-            refresh_dashboard()
-            commit("netflix: queue %d saved, %d remaining" % (ed.filled, status["remaining"]))
-
-    with sync_playwright() as pw:
-        browser, ctx = open_browser(pw)
-        try:
-            login_from_env(ctx)
-        except Exception as e:  # noqa: BLE001
-            log.error("TMDB login failed: %s", e)
-            stop = "login_failed"
-        if not stop:
-            log.info("TMDB login OK")
-            status["state"] = "logged_in"
-            save_json(STATUS, status)
-            ed = Editor(ctx, synced, min_delay=a.min_delay, max_delay=a.max_delay, deadline=deadline,
-                        max_episodes=a.max_episodes,
-                        on_save=on_save, synced_path=SYNCED)
-            try:
-                for row, items in work:
-                    status["current_show"] = {"title": row["title"], "title_ar": row.get("title_ar"),
-                                              "tmdb_tv": row["tmdb_tv"], "plan": row["plan"]}
-                    log.info("== %s (tv %s): %d episodes", row["title"], row["tmdb_tv"], len(items))
-                    ed.run(row["tmdb_tv"], items)
-            except Stop as s:
-                stop = s.reason
-        browser.close()
-    remaining = sum(len(i) for _, i in pending(index, synced, cr_tvs, cr_keys))
-    status.update(state="stopped_" + stop if stop else "finished", stop_reason=stop or "",
-                  filled=ed.filled if ed else 0, failed=ed.failed if ed else 0, remaining=remaining, finished_at=now())
-    save_json(STATUS, status)
-    refresh_dashboard()
-    commit("netflix: queue run end (%s), %d remaining" % (status["state"], remaining))
-    write_outputs(remaining=remaining, stop=stop or "finished", filled=status["filled"])
-    log.info("END %s filled=%d failed=%d remaining=%d", status["state"], status["filled"], status["failed"], remaining)
+        checkpoint("netflix: queue batch end (%s), %d remaining" % (status["state"], remaining))
+        write_outputs(remaining=remaining, stop=stop or "finished", filled=status["filled"],
+                      progress=ed.attempted if ed else 0)
+        log.info("END %s filled=%d failed=%d remaining=%d", status["state"], status["filled"], status["failed"], remaining)
     if stop in HARD_STOPS:
         raise SystemExit(3)
 

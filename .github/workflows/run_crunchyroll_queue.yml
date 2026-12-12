@@ -8,14 +8,14 @@ concurrency:
 on:
   workflow_dispatch:
     inputs:
-      max_minutes: { description: "Minutes of editing per run (GitHub job limit is 6 h)", default: "300" }
+      max_minutes: { description: "Minutes of editing per run (small batches; the next batch is chained automatically)", default: "60" }
       min_delay: { description: "Seconds to wait after each finished save (min)", default: "3" }
       max_delay: { description: "Seconds to wait after each finished save (max)", default: "3" }
       auto_chain: { description: "Start the next run automatically while episodes remain", type: boolean, default: true }
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 340
+    timeout-minutes: 90
     env:
       TMDB_USERNAME: ${{ secrets.TMDB_USERNAME }}
       TMDB_PASSWORD: ${{ secrets.TMDB_PASSWORD }}
@@ -34,27 +34,33 @@ jobs:
         run: |
           pip install -r requirements.txt
           python -m playwright install --with-deps chromium
-      - name: Fill the queue strictly from the verified plans
-        id: queue
-        run: python run_queue.py --min-delay "${{ inputs.min_delay }}" --max-delay "${{ inputs.max_delay }}" --max-minutes "${{ inputs.max_minutes }}" --commit-every 50
-      - name: Commit state back to main (also on partial runs)
-        if: always()
+      - name: Git identity (needed by every in-run checkpoint commit / rebase)
         run: |
           git config user.name "tmdb-arabic-feeder[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config pull.rebase true
+      - name: Fill the queue strictly from the verified plans
+        id: queue
+        run: python run_queue.py --min-delay "${{ inputs.min_delay }}" --max-delay "${{ inputs.max_delay }}" --max-minutes "${{ inputs.max_minutes }}" --commit-every 15
+      - name: Commit state back to main (also on partial runs)
+        if: always()
+        run: |
+          if [ -d .git/rebase-merge ] || [ -d .git/rebase-apply ]; then   # never lose state/ to a stale rebase
+            cp -r state /tmp/state_keep; git rebase --abort || true; cp -r /tmp/state_keep/. state/; fi
           python3 build_dashboard_data.py || echo "dashboard refresh failed (ignored)"
           git add state docs/data.json 2>/dev/null || true
           git reset -q -- 'state/netflix_*' docs/netflix_data.json 2>/dev/null || true   # Netflix files belong to the Netflix runner
-          if git diff --cached --quiet; then echo "no state changes"; exit 0; fi
-          git commit -q -m "state: ${{ github.workflow }} run ${{ github.run_id }} [skip ci]"
+          if ! git diff --cached --quiet; then git commit -q -m "state: ${{ github.workflow }} run ${{ github.run_id }} [skip ci]"; fi
+          git fetch -q origin main || true
+          if [ "$(git rev-list --count origin/main..HEAD)" = "0" ]; then echo "nothing to push (the runner already pushed every checkpoint)"; exit 0; fi
           for i in 1 2 3 4 5; do
             git push -q origin HEAD:main && exit 0
-            sleep $((i * 2))
+            sleep $((i + RANDOM % 4))
             git pull -q --rebase --autostash -X theirs origin main || git rebase --abort
           done
           exit 1
       - name: Start the next run (self-chaining)
-        if: always() && inputs.auto_chain && steps.queue.outputs.remaining != '' && steps.queue.outputs.remaining != '0' && steps.queue.outputs.filled != '0' && !contains(fromJSON('["login_failed","login_lost","rate_limited","too_many_errors"]'), steps.queue.outputs.stop)
+        if: always() && inputs.auto_chain && steps.queue.outputs.remaining != '' && steps.queue.outputs.remaining != '0' && steps.queue.outputs.progress != '0' && !contains(fromJSON('["login_failed","login_lost","rate_limited","too_many_errors"]'), steps.queue.outputs.stop)
         env:
           GH_TOKEN: ${{ github.token }}
         run: |

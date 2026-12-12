@@ -128,71 +128,257 @@ class Stop(Exception):
         self.reason = reason
 
 
+BROWSER_DEAD = ("target closed", "has been closed", "browser closed", "connection closed", "crashed",
+                "target page, context or browser")
+RATE_BACKOFF = (30, 60, 120)
+
+
+class BrowserSession:
+    """Owns the Playwright browser + logged-in context and can re-login / recycle it."""
+
+    def __init__(self, pw, headless=True):
+        self.pw, self.headless = pw, headless
+        self.browser = self.ctx = None
+        self.generation = 0
+
+    def start(self):
+        self.browser, self.ctx = open_browser(self.pw, self.headless)
+        self.ctx.set_default_timeout(45000)
+        self.ctx.set_default_navigation_timeout(60000)
+        login_from_env(self.ctx)
+        self.generation += 1
+        return self
+
+    def close(self):
+        for obj in (self.ctx, self.browser):
+            try:
+                if obj is not None:
+                    obj.close()
+            except Exception:  # noqa: BLE001
+                pass
+        self.browser = self.ctx = None
+
+    def relogin(self):
+        log.warning("TMDB session lost -> logging in again")
+        try:
+            login_from_env(self.ctx)
+            return
+        except Exception as e:  # noqa: BLE001
+            log.warning("re-login in the same context failed (%s) -> new browser", repr(e)[:150])
+        self.recycle("re-login")
+
+    def recycle(self, reason):
+        log.info("recycling browser context (%s)", reason)
+        self.close()
+        last = None
+        for wait in (0, 30, 90):
+            time.sleep(wait)
+            try:
+                return self.start()
+            except Exception as e:  # noqa: BLE001
+                last = e
+                log.warning("browser restart / login failed: %s", repr(e)[:200])
+                self.close()
+        raise Stop("login_lost") from last
+
+
 class Editor:
-    """Wraps a logged-in Playwright context; pacing = fixed pause AFTER each finished save."""
+    """Writes the planned episodes, one at a time, with self-healing:
+
+    * state is written to disk (atomic) after EVERY episode;
+    * an episode whose Arabic title+overview are already on TMDB (API check) is marked complete without
+      opening the browser (fast resume after a lost checkpoint);
+    * NotLoggedIn -> re-login (no abort); browser crash / 3 consecutive errors -> new browser context;
+      periodic context recycle every recycle_every episodes;
+    * 429 / Cloudflare challenge -> polite backoff 30 s, 60 s, 120 s (stop only if it persists);
+    * FieldsNotFound (edit page has no translation inputs) is permanent for that episode -> marked
+      failed x3 and skipped forever; 3 failures in a row inside one show -> rest of that show skipped,
+      the queue goes on (one broken show can no longer stop the whole run).
+    """
 
     def __init__(self, ctx, synced, lang="ar-SA", min_delay=3.0, max_delay=3.0, deadline=None,
-                 on_save=None, max_episodes=0, synced_path=None):
-        self.ctx, self.synced, self.lang = ctx, synced, lang
+                 on_save=None, max_episodes=0, synced_path=None, session=None, api=None,
+                 recycle_every=60, max_consecutive=6):
+        self._ctx, self.session, self.api = ctx, session, api
+        self.synced, self.lang = synced, lang
         self.synced_path = synced_path  # None -> state/synced.json (Crunchyroll); Netflix uses its own file
         self.min_delay, self.max_delay = min_delay, max(max_delay, min_delay)
         self.deadline, self.on_save, self.max_episodes = deadline, on_save, max_episodes
+        self.recycle_every, self.max_consecutive = recycle_every, max_consecutive
         self.rate_limited = False
-        self.filled = self.failed = self.consecutive = self.attempted = 0
-        ctx.on("response", self._on_resp)
+        self.rate_strikes = 0
+        self.filled = self.failed = self.consecutive = self.attempted = self.skipped_api = 0
+        self.since_recycle = 0
+        self.last_progress = time.time()
+        self._hooked = None
+        self._hook()
+
+    @property
+    def ctx(self):
+        return self.session.ctx if self.session else self._ctx
+
+    def _hook(self):
+        c = self.ctx
+        if c is not None and c is not self._hooked:
+            c.on("response", self._on_resp)
+            self._hooked = c
 
     def _on_resp(self, r):
         if r.status == 429 and "themoviedb.org" in r.url:
             self.rate_limited = True
 
+    def _sleep(self, secs):
+        time.sleep(secs)
+
+    def _recycle(self, reason):
+        if self.session:
+            self.session.recycle(reason)
+            self._hook()
+        self.since_recycle = 0
+
+    def _relogin(self):
+        if not self.session:
+            raise Stop("login_lost")
+        self.session.relogin()
+        self._hook()
+
+    def _rate_backoff(self):
+        self.rate_limited = False
+        if self.rate_strikes >= len(RATE_BACKOFF):
+            raise Stop("rate_limited")
+        wait = RATE_BACKOFF[self.rate_strikes]
+        self.rate_strikes += 1
+        log.warning("TMDB rate limit / challenge -> pausing %ds (strike %d/%d)", wait, self.rate_strikes, len(RATE_BACKOFF))
+        self._sleep(wait)
+
+    def _already_on_tmdb(self, tv_id, p):
+        if not self.api:
+            return False
+        try:
+            existing = existing_translation(self.api.episode_translations(tv_id, p["s"], p["n"]), self.lang)
+        except Exception as e:  # noqa: BLE001
+            log.debug("API pre-check failed (ignored): %s", e)
+            return False
+        return not fields_to_fill(existing, p["fields"].get("name", ""), p["fields"].get("overview", ""))
+
+    def _edit(self, tv_id, p):
+        """Returns (result_dict | None, error, permanent)."""
+        err, relogins, attempt = None, 0, 0
+        while attempt < 3:
+            if self.rate_limited:
+                self._rate_backoff()
+            try:
+                res = tmdb_web.apply_edit(self.ctx, tv_id, p["s"], p["n"], p["fields"], self.lang, canon=p.get("canon"))
+                if self.rate_limited:  # saved, but TMDB started answering 429 -> slow down before the next one
+                    self._rate_backoff()
+                else:
+                    self.rate_strikes = 0
+                return res, None, False
+            except tmdb_web.NotLoggedIn:
+                relogins += 1
+                if relogins > 2:
+                    raise Stop("login_lost")
+                self._relogin()
+                continue  # a re-login does not use up an attempt
+            except tmdb_web.RateLimited as e:
+                self.rate_limited = True
+                err = e
+                continue  # backoff happens at the top of the loop; Stop after 3 strikes
+            except tmdb_web.FieldsNotFound as e:
+                err = e
+                attempt += 1
+                log.warning("S%sE%s attempt %d: edit form not found: %s", p["s"], p["n"], attempt, repr(e)[:400])
+                if attempt >= 2:
+                    return None, err, True
+                self._sleep(5)
+            except Stop:
+                raise
+            except Exception as e:  # noqa: BLE001  (Playwright timeout, save not confirmed, ...)
+                err = e
+                attempt += 1
+                msg = repr(e).lower()
+                log.warning("S%sE%s attempt %d failed: %s", p["s"], p["n"], attempt, repr(e)[:300])
+                if any(k in msg for k in BROWSER_DEAD):
+                    self._recycle("browser died")
+                if attempt < 3:
+                    self._sleep(10 * attempt)
+        return None, err, False
+
     def run(self, tv_id, plans):
+        show_fails = 0
         for p in plans:
             if self.deadline and time.time() > self.deadline:
                 raise Stop("deadline")
             if self.max_episodes and self.attempted >= self.max_episodes:
                 raise Stop("max_episodes")
+            if self.session and self.recycle_every and self.since_recycle >= self.recycle_every:
+                self._recycle("periodic, every %d episodes" % self.recycle_every)
             self.attempted += 1
-            res = None
-            for attempt in range(3):
-                try:
-                    res = tmdb_web.apply_edit(self.ctx, tv_id, p["s"], p["n"], p["fields"], self.lang, canon=p["canon"])
-                    break
-                except tmdb_web.NotLoggedIn:
-                    raise Stop("login_lost")
-                except Exception as e:  # noqa: BLE001
-                    if self.rate_limited:
-                        break
-                    res = {"status": "failed", "error": repr(e)[:300]}
-                    back = 20 * (2 ** attempt)
-                    log.warning("S%sE%s attempt %d failed: %s -> retry in %ds", p["s"], p["n"], attempt + 1, repr(e)[:200], back)
-                    if attempt < 2:
-                        time.sleep(back)
-            if self.rate_limited:
-                raise Stop("rate_limited")
             rec = self.synced["episodes"].get(p["key"], {})
+            pause = True
+            if self._already_on_tmdb(tv_id, p):
+                res, err, permanent, pause = {"status": "complete", "filled": [], "via": "api"}, None, False, False
+                self.skipped_api += 1
+            else:
+                self.since_recycle += 1
+                res, err, permanent = self._edit(tv_id, p)
             if res and res.get("status") in FINAL:
                 rec.update(res)
                 rec.pop("error", None)
                 rec["updated_at"] = now()
                 self.filled += res["status"] == "filled"
-                self.consecutive = 0
-                log.info("SAVED S%sE%s (src %s) %s", p["s"], p["n"], p["src"], res)
+                self.consecutive = show_fails = 0
+                log.info("%s S%sE%s (src %s) %s", "SAVED" if res["status"] == "filled" else "SKIP",
+                         p["s"], p["n"], p.get("src"), res)
             else:
-                rec["failures"] = rec.get("failures", 0) + 1
-                rec.update(status="failed", error=(res or {}).get("error"), updated_at=now())
+                rec["failures"] = 3 if permanent else rec.get("failures", 0) + 1
+                rec.update(status="failed", error=repr(err)[:500] if err else None, updated_at=now())
+                if permanent:
+                    rec["permanent"] = True
                 self.failed += 1
-                self.consecutive += 1
-                log.error("FAILED S%sE%s: %s", p["s"], p["n"], (res or {}).get("error"))
+                show_fails += 1
+                if not permanent:
+                    self.consecutive += 1
+                log.error("FAILED S%sE%s%s: %s", p["s"], p["n"], " (permanent, skipped from now on)" if permanent else "",
+                          repr(err)[:300])
             self.synced["episodes"][p["key"]] = rec
             if self.synced_path:
                 save_json(self.synced_path, self.synced)
             else:
                 save_synced(self.synced)
+            self.last_progress = time.time()
             if self.on_save:
                 self.on_save(p, rec)
-            if self.consecutive >= 3:
+            if self.consecutive >= self.max_consecutive:
                 raise Stop("too_many_errors")
-            time.sleep(random.uniform(self.min_delay, self.max_delay))  # pause after the finished save
+            if self.consecutive and self.consecutive % 3 == 0:
+                self._recycle("%d errors in a row" % self.consecutive)
+            if show_fails >= 3:
+                log.error("3 failures in a row in tv %s -> skipping the rest of this show for this run", tv_id)
+                return
+            if pause:
+                time.sleep(random.uniform(self.min_delay, self.max_delay))  # pause after the finished save
+
+
+def start_watchdog(editor_ref, on_hang, limit_s=900):
+    """Daemon thread: if no episode finished for limit_s seconds (hung Playwright call), call on_hang()
+    (which commits state and exits the process) so a hang can never eat a whole run."""
+    import threading
+
+    def loop():
+        while True:
+            time.sleep(30)
+            ed = editor_ref()
+            if ed is not None and time.time() - ed.last_progress > limit_s:
+                log.error("WATCHDOG: no progress for %ds -> saving state and exiting", limit_s)
+                try:
+                    on_hang()
+                finally:
+                    os._exit(4)
+
+    t = threading.Thread(target=loop, daemon=True, name="hang-watchdog")
+    t.start()
+    return t
 
 
 def open_browser(pw, headless=True):
