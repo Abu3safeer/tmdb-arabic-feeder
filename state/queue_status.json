@@ -1,11 +1,20 @@
 {
-  "started_at": "2026-12-12T06:43:04+00:00",
-  "run_id": "local",
-  "state": "dry_run",
+  "started_at": "2026-12-12T06:45:28+00:00",
+  "run_id": "48943172814",
+  "state": "running",
   "shows_pending": 957,
   "episodes_pending_at_start": 17441,
-  "filled": 0,
+  "filled": 50,
   "failed": 0,
-  "remaining": 17441,
-  "finished_at": "2026-12-12T06:43:04+00:00"
+  "remaining": 17391,
+  "current_show": {
+    "title": "Naruto Shippuden",
+    "tmdb_tv": 31910,
+    "plan": "plans/crunchyroll/naruto-shippuden.json"
+  },
+  "last": {
+    "episode": "31910 S1E7",
+    "result": "filled",
+    "at": "2026-12-12T06:52:24+00:00"
+  }
 }
