@@ -1,24 +1,22 @@
 {
-  "started_at": "2026-12-12T22:09:52+00:00",
-  "run_id": "49032571955",
-  "state": "stopped_deadline",
-  "shows_pending": 933,
-  "episodes_pending_at_start": 14033,
-  "filled": 70,
-  "failed": 46,
-  "remaining": 13901,
+  "started_at": "2026-12-12T23:10:41+00:00",
+  "run_id": "49038537145",
+  "state": "running",
+  "shows_pending": 928,
+  "episodes_pending_at_start": 13901,
+  "filled": 0,
+  "failed": 15,
+  "remaining": 13886,
   "current_show": {
-    "title": "Digimon Ghost Game",
-    "tmdb_tv": 134843,
-    "plan": "plans/crunchyroll/digimon-ghost-game.json"
+    "title": "WIND BREAKER",
+    "tmdb_tv": 223500,
+    "plan": "plans/crunchyroll/wind-breaker.json"
   },
-  "attempted": 132,
+  "attempted": 15,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "134843 S1E1",
+    "episode": "223500 S1E18",
     "result": "failed",
-    "at": "2026-12-12T23:09:58+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-12T23:10:01+00:00"
+    "at": "2026-12-12T23:25:25+00:00"
+  }
 }
