@@ -4,20 +4,20 @@
   "state": "running",
   "shows_pending": 1887,
   "episodes_pending_at_start": 27381,
-  "filled": 12,
+  "filled": 27,
   "failed": 18,
-  "remaining": 27351,
+  "remaining": 27336,
   "current_show": {
-    "title": "New Amsterdam",
-    "tmdb_tv": 80350,
-    "plan": "plans/netflix/new-amsterdam-80241181.json",
+    "title": "Scooby-Doo!: Mystery Incorporated",
+    "tmdb_tv": 18123,
+    "plan": "plans/netflix/scooby-doo-mystery-incorporated-70171947.json",
     "title_ar": ""
   },
-  "attempted": 30,
+  "attempted": 45,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "80350 S4E8",
+    "episode": "18123 S1E1",
     "result": "filled",
-    "at": "2026-12-12T19:25:30+00:00"
+    "at": "2026-12-12T19:27:32+00:00"
   }
 }
