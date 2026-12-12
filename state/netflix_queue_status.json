@@ -4,20 +4,20 @@
   "state": "running",
   "shows_pending": 1922,
   "episodes_pending_at_start": 30287,
-  "filled": 9,
+  "filled": 24,
   "failed": 6,
-  "remaining": 30272,
+  "remaining": 30257,
   "current_show": {
     "title": "Friends",
     "tmdb_tv": 1668,
     "plan": "plans/netflix/friends-70153404.json",
     "title_ar": ""
   },
-  "attempted": 15,
+  "attempted": 30,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "1668 S9E12",
+    "episode": "1668 S10E4",
     "result": "filled",
-    "at": "2026-12-12T11:06:14+00:00"
+    "at": "2026-12-12T11:08:24+00:00"
   }
 }
