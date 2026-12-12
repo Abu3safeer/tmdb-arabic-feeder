@@ -1,22 +1,24 @@
 {
   "started_at": "2026-12-12T20:08:19+00:00",
   "run_id": "49020290428",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 943,
   "episodes_pending_at_start": 14324,
-  "filled": 104,
+  "filled": 110,
   "failed": 46,
-  "remaining": 14174,
+  "remaining": 14168,
   "current_show": {
     "title": "My Hero Academia",
     "tmdb_tv": 65930,
     "plan": "plans/crunchyroll/my-hero-academia.json"
   },
-  "attempted": 150,
+  "attempted": 156,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "65930 S2E20",
+    "episode": "65930 S6E1",
     "result": "filled",
-    "at": "2026-12-12T21:07:31+00:00"
-  }
+    "at": "2026-12-12T21:08:24+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-12T21:08:27+00:00"
 }
