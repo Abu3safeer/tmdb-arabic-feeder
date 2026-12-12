@@ -1,25 +1,23 @@
 {
-  "started_at": "2026-12-12T22:08:21+00:00",
-  "run_id": "49032426868",
-  "state": "stopped_deadline",
-  "shows_pending": 1869,
-  "episodes_pending_at_start": 26709,
-  "filled": 101,
-  "failed": 47,
-  "remaining": 26561,
+  "started_at": "2026-12-12T23:09:13+00:00",
+  "run_id": "49038383998",
+  "state": "running",
+  "shows_pending": 1865,
+  "episodes_pending_at_start": 26561,
+  "filled": 0,
+  "failed": 15,
+  "remaining": 26546,
   "current_show": {
-    "title": "Dawn of the Croods",
-    "tmdb_tv": 64783,
-    "plan": "plans/netflix/dawn-of-the-croods-80049870.json",
+    "title": "Heartland",
+    "tmdb_tv": 14929,
+    "plan": "plans/netflix/heartland-70171946.json",
     "title_ar": ""
   },
-  "attempted": 148,
+  "attempted": 15,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "64783 S1E6",
-    "result": "filled",
-    "at": "2026-12-12T23:08:24+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-12T23:08:28+00:00"
+    "episode": "14929 S8E3",
+    "result": "failed",
+    "at": "2026-12-12T23:24:01+00:00"
+  }
 }
