@@ -1,25 +1,23 @@
 {
-  "started_at": "2026-12-12T09:58:13+00:00",
-  "run_id": "48960513395",
-  "state": "stopped_deadline",
-  "shows_pending": 1929,
-  "episodes_pending_at_start": 30683,
-  "filled": 389,
+  "started_at": "2026-12-12T10:59:00+00:00",
+  "run_id": "48965993224",
+  "state": "running",
+  "shows_pending": 1922,
+  "episodes_pending_at_start": 30287,
+  "filled": 9,
   "failed": 6,
-  "remaining": 30287,
+  "remaining": 30272,
   "current_show": {
     "title": "Friends",
     "tmdb_tv": 1668,
     "plan": "plans/netflix/friends-70153404.json",
     "title_ar": ""
   },
-  "attempted": 396,
-  "skipped_already_on_tmdb": 1,
+  "attempted": 15,
+  "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "1668 S9E3",
+    "episode": "1668 S9E12",
     "result": "filled",
-    "at": "2026-12-12T10:58:11+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-12T10:58:14+00:00"
+    "at": "2026-12-12T11:06:14+00:00"
+  }
 }
