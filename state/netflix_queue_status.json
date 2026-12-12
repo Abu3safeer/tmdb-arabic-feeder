@@ -1,23 +1,25 @@
 {
   "started_at": "2026-12-12T16:03:52+00:00",
   "run_id": "48995141289",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 1901,
   "episodes_pending_at_start": 28361,
-  "filled": 353,
+  "filled": 357,
   "failed": 6,
-  "remaining": 28001,
+  "remaining": 27997,
   "current_show": {
     "title": "Archer",
     "tmdb_tv": 10283,
     "plan": "plans/netflix/archer-70171942.json",
     "title_ar": ""
   },
-  "attempted": 360,
+  "attempted": 364,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "10283 S5E13",
+    "episode": "10283 S6E4",
     "result": "filled",
-    "at": "2026-12-12T17:03:06+00:00"
-  }
+    "at": "2026-12-12T17:03:55+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-12T17:03:58+00:00"
 }
