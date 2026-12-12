@@ -1,22 +1,24 @@
 {
   "started_at": "2026-12-12T10:00:04+00:00",
   "run_id": "48960653686",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 1007,
   "episodes_pending_at_start": 18498,
   "filled": 126,
   "failed": 0,
-  "remaining": 17469,
+  "remaining": 17464,
   "current_show": {
     "title": "One Piece",
     "tmdb_tv": 37854,
     "plan": "plans/crunchyroll/one-piece.json"
   },
-  "attempted": 1029,
-  "skipped_already_on_tmdb": 346,
+  "attempted": 1034,
+  "skipped_already_on_tmdb": 347,
   "last": {
-    "episode": "37854 S9E312",
+    "episode": "37854 S9E317",
     "result": "complete",
-    "at": "2026-12-12T10:59:51+00:00"
-  }
+    "at": "2026-12-12T11:00:05+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-12T11:00:08+00:00"
 }
