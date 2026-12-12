@@ -4,19 +4,19 @@
   "state": "running",
   "shows_pending": 1001,
   "episodes_pending_at_start": 16809,
-  "filled": 15,
+  "filled": 30,
   "failed": 0,
-  "remaining": 16794,
+  "remaining": 16779,
   "current_show": {
     "title": "One Piece",
     "tmdb_tv": 37854,
     "plan": "plans/crunchyroll/one-piece.json"
   },
-  "attempted": 15,
+  "attempted": 30,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "37854 S21E1007",
+    "episode": "37854 S21E1022",
     "result": "filled",
-    "at": "2026-12-12T12:03:38+00:00"
+    "at": "2026-12-12T12:05:45+00:00"
   }
 }
