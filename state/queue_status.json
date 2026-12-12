@@ -4,19 +4,19 @@
   "state": "running",
   "shows_pending": 986,
   "episodes_pending_at_start": 16056,
-  "filled": 186,
-  "failed": 9,
-  "remaining": 15861,
+  "filled": 198,
+  "failed": 12,
+  "remaining": 15846,
   "current_show": {
-    "title": "Fist of the North Star",
-    "tmdb_tv": 56387,
-    "plan": "plans/crunchyroll/fist-of-the-north-star.json"
+    "title": "Code Geass",
+    "tmdb_tv": 31724,
+    "plan": "plans/crunchyroll/code-geass.json"
   },
-  "attempted": 195,
+  "attempted": 210,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "56387 S6E22",
+    "episode": "31724 S1E4",
     "result": "filled",
-    "at": "2026-12-12T14:39:07+00:00"
+    "at": "2026-12-12T14:43:44+00:00"
   }
 }
