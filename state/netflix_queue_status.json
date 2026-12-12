@@ -1,25 +1,23 @@
 {
-  "started_at": "2026-12-12T14:02:06+00:00",
-  "run_id": "48982939841",
-  "state": "stopped_deadline",
-  "shows_pending": 1909,
-  "episodes_pending_at_start": 29140,
-  "filled": 412,
+  "started_at": "2026-12-12T15:03:11+00:00",
+  "run_id": "48988952295",
+  "state": "running",
+  "shows_pending": 1905,
+  "episodes_pending_at_start": 28728,
+  "filled": 15,
   "failed": 0,
-  "remaining": 28728,
+  "remaining": 28713,
   "current_show": {
     "title": "The Middle",
     "tmdb_tv": 1422,
     "plan": "plans/netflix/the-middle-70143859.json",
     "title_ar": ""
   },
-  "attempted": 412,
+  "attempted": 15,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "1422 S7E7",
+    "episode": "1422 S7E22",
     "result": "filled",
-    "at": "2026-12-12T15:02:11+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-12T15:02:14+00:00"
+    "at": "2026-12-12T15:05:24+00:00"
+  }
 }
