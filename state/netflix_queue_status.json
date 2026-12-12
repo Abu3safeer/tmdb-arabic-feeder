@@ -4,20 +4,20 @@
   "state": "running",
   "shows_pending": 1929,
   "episodes_pending_at_start": 30683,
-  "filled": 12,
+  "filled": 26,
   "failed": 3,
-  "remaining": 30668,
+  "remaining": 30653,
   "current_show": {
-    "title": "C.I.D",
-    "tmdb_tv": 15226,
-    "plan": "plans/netflix/c-i-d-80059132.json",
+    "title": "Sesame Street",
+    "tmdb_tv": 502,
+    "plan": "plans/netflix/sesame-street-83075543.json",
     "title_ar": ""
   },
-  "attempted": 15,
-  "skipped_already_on_tmdb": 0,
+  "attempted": 30,
+  "skipped_already_on_tmdb": 1,
   "last": {
-    "episode": "15226 S2E16",
+    "episode": "502 S56E11",
     "result": "filled",
-    "at": "2026-12-12T10:02:45+00:00"
+    "at": "2026-12-12T10:04:37+00:00"
   }
 }
