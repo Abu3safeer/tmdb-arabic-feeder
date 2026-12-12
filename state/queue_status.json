@@ -4,19 +4,19 @@
   "state": "running",
   "shows_pending": 1001,
   "episodes_pending_at_start": 17464,
-  "filled": 0,
+  "filled": 3,
   "failed": 0,
-  "remaining": 17119,
+  "remaining": 17104,
   "current_show": {
     "title": "One Piece",
     "tmdb_tv": 37854,
     "plan": "plans/crunchyroll/one-piece.json"
   },
-  "attempted": 345,
-  "skipped_already_on_tmdb": 74,
+  "attempted": 360,
+  "skipped_already_on_tmdb": 77,
   "last": {
-    "episode": "37854 S16E666",
-    "result": "complete",
-    "at": "2026-12-12T11:18:37+00:00"
+    "episode": "37854 S16E683",
+    "result": "filled",
+    "at": "2026-12-12T11:19:32+00:00"
   }
 }
