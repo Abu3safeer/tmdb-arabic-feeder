@@ -4,20 +4,20 @@
   "state": "running",
   "shows_pending": 1887,
   "episodes_pending_at_start": 27381,
-  "filled": 0,
-  "failed": 15,
-  "remaining": 27366,
+  "filled": 12,
+  "failed": 18,
+  "remaining": 27351,
   "current_show": {
-    "title": "Heartland",
-    "tmdb_tv": 14929,
-    "plan": "plans/netflix/heartland-70171946.json",
+    "title": "New Amsterdam",
+    "tmdb_tv": 80350,
+    "plan": "plans/netflix/new-amsterdam-80241181.json",
     "title_ar": ""
   },
-  "attempted": 15,
+  "attempted": 30,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "14929 S7E9",
-    "result": "failed",
-    "at": "2026-12-12T19:20:58+00:00"
+    "episode": "80350 S4E8",
+    "result": "filled",
+    "at": "2026-12-12T19:25:30+00:00"
   }
 }

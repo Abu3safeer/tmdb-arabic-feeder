@@ -30632,6 +30632,135 @@
       "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/14929/season/7/episode/9/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/14929-heartland?language=ar-SA title='ترجمة مسلسل تلفزيوني - Heartland — The Movie Database (TMDB)' h2='Heartland' forms=['search_form']\")",
       "updated_at": "2026-12-12T19:20:58+00:00",
       "permanent": true
+    },
+    "39276:1:5:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/39276/season/1/episode/5/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/39276-unforgettable?language=ar-SA title='ترجمة مسلسل تلفزيوني - Unforgettable — The Movie Database (TMDB)' h2='Unforgettable' forms=['search_form']\")",
+      "updated_at": "2026-12-12T19:22:00+00:00",
+      "permanent": true
+    },
+    "39276:1:6:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/39276/season/1/episode/6/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/39276-unforgettable?language=ar-SA title='ترجمة مسلسل تلفزيوني - Unforgettable — The Movie Database (TMDB)' h2='Unforgettable' forms=['search_form']\")",
+      "updated_at": "2026-12-12T19:22:59+00:00",
+      "permanent": true
+    },
+    "39276:1:7:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/39276/season/1/episode/7/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/39276-unforgettable?language=ar-SA title='ترجمة مسلسل تلفزيوني - Unforgettable — The Movie Database (TMDB)' h2='Unforgettable' forms=['search_form']\")",
+      "updated_at": "2026-12-12T19:23:58+00:00",
+      "permanent": true
+    },
+    "80350:3:11:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-12T19:24:04+00:00"
+    },
+    "80350:3:12:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-12T19:24:12+00:00"
+    },
+    "80350:3:13:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-12T19:24:20+00:00"
+    },
+    "80350:3:14:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-12T19:24:28+00:00"
+    },
+    "80350:4:1:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-12T19:24:35+00:00"
+    },
+    "80350:4:2:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-12T19:24:43+00:00"
+    },
+    "80350:4:3:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-12T19:24:51+00:00"
+    },
+    "80350:4:4:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-12T19:24:59+00:00"
+    },
+    "80350:4:5:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-12T19:25:07+00:00"
+    },
+    "80350:4:6:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-12T19:25:14+00:00"
+    },
+    "80350:4:7:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-12T19:25:22+00:00"
+    },
+    "80350:4:8:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-12T19:25:30+00:00"
     }
   }
 }
