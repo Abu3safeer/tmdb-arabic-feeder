@@ -4,20 +4,20 @@
   "state": "running",
   "shows_pending": 1876,
   "episodes_pending_at_start": 26880,
-  "filled": 54,
-  "failed": 36,
-  "remaining": 26790,
+  "filled": 68,
+  "failed": 37,
+  "remaining": 26775,
   "current_show": {
-    "title": "Elite",
-    "tmdb_tv": 76669,
-    "plan": "plans/netflix/elite-80200942.json",
+    "title": "Dynasty",
+    "tmdb_tv": 72002,
+    "plan": "plans/netflix/dynasty-80179394.json",
     "title_ar": ""
   },
-  "attempted": 90,
+  "attempted": 105,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "76669 S7E2",
-    "result": "filled",
-    "at": "2026-12-12T21:50:50+00:00"
+    "episode": "72002 S1E1",
+    "result": "failed",
+    "at": "2026-12-12T21:53:51+00:00"
   }
 }
