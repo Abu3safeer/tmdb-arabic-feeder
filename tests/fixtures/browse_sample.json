@@ -1,0 +1,7627 @@
+{
+ "total": 50,
+ "data": [
+  {
+   "id": "GE00384158THTH",
+   "external_id": "EPI.GE00384158THTH",
+   "channel_id": "crunchyroll",
+   "linked_resource_key": "cms:/episodes/GE00384158THTH",
+   "new": false,
+   "title": "سأحرّرك",
+   "description": "تفشل خطة ساتوكو وشينبي بعد خروج نيتوبي عن السيطرة، وتكتشف ساتوكو المزيد عن قاتلنا المأجور",
+   "promo_title": "سأحرّرك",
+   "promo_description": "تفشل خطة ساتوكو وشينبي بعد خروج نيتوبي عن السيطرة، وتكتشف ساتوكو المزيد عن قاتلنا المأجور",
+   "type": "episode",
+   "slug": "",
+   "slug_title": "ill-set-you-free",
+   "episode_metadata": {
+    "series_id": "GT00383999",
+    "series_title": "Firefly Wedding",
+    "series_slug_title": "firefly-wedding",
+    "season_id": "GS00384024THTH",
+    "season_title": "Season 1",
+    "season_slug_title": "season-1",
+    "season_number": 1,
+    "episode_number": 4,
+    "episode": "4",
+    "sequence_number": 4,
+    "season_display_number": "",
+    "season_sequence_number": 1,
+    "duration_ms": 1374915,
+    "episode_air_date": "2026-10-30T00:00:00.000Z",
+    "upload_date": "2026-10-30T00:00:00.000Z",
+    "availability_starts": "9998-11-30T17:45:00.000Z",
+    "availability_ends": "9998-11-30T17:45:00.000Z",
+    "eligible_region": "SA",
+    "is_premium_only": true,
+    "extended_maturity_rating": {
+     "system": "cr-tv",
+     "rating": "16",
+     "level": "M2",
+     "advisories": []
+    },
+    "maturity_ratings": [
+     "TV-14"
+    ],
+    "content_descriptors": [
+     "العنف الجنسي",
+     "العنف",
+     "الفجور",
+     "التدخين"
+    ],
+    "content_descriptors_with_symbol": [
+     {
+      "label": "العنف الجنسي"
+     },
+     {
+      "label": "العنف"
+     },
+     {
+      "label": "الفجور"
+     },
+     {
+      "label": "التدخين"
+     }
+    ],
+    "is_mature": false,
+    "mature_blocked": false,
+    "available_date": null,
+    "free_available_date": "9998-11-30T17:45:00.000Z",
+    "premium_date": null,
+    "premium_available_date": "2026-12-11T17:00:00.000Z",
+    "is_subbed": true,
+    "is_dubbed": true,
+    "is_clip": false,
+    "available_offline": true,
+    "linked_guid": "",
+    "tenant_categories": [
+     "Romance",
+     "Drama"
+    ],
+    "subtitle_locales": [
+     "ar-SA",
+     "de-DE",
+     "en-US",
+     "es-419",
+     "es-ES",
+     "fr-FR",
+     "id-ID",
+     "it-IT",
+     "ms-MY",
+     "pl-PL",
+     "pt-BR",
+     "ru-RU",
+     "th-TH",
+     "vi-VN",
+     "zh-CN",
+     "zh-HK"
+    ],
+    "availability_notes": "",
+    "audio_locale": "th-TH",
+    "versions": [
+     {
+      "audio_locale": "ja-JP",
+      "guid": "GE00384158JAJP",
+      "original": true,
+      "variant": "",
+      "season_guid": "GS00384024JAJP",
+      "media_guid": "GE00384158JAJPV",
+      "is_premium_only": true,
+      "roles": [
+       "main"
+      ]
+     },
+     {
+      "audio_locale": "en-US",
+      "guid": "GE00384158ENUS",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024ENUS",
+      "media_guid": "GE00384158ENUSV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "ar-SA",
+      "guid": "GE00384158ARSA",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024ARSA",
+      "media_guid": "GE00384158ARSAV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "it-IT",
+      "guid": "GE00384158ITIT",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024ITIT",
+      "media_guid": "GE00384158ITITV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "pl-PL",
+      "guid": "GE00384158PLPL",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024PLPL",
+      "media_guid": "GE00384158PLPLV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "es-ES",
+      "guid": "GE00384158ESES",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024ESES",
+      "media_guid": "GE00384158ESESV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "de-DE",
+      "guid": "GE00384158DEDE",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024DEDE",
+      "media_guid": "GE00384158DEDEV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "pt-BR",
+      "guid": "GE00384158PTBR",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024PTBR",
+      "media_guid": "GE00384158PTBRV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "fr-FR",
+      "guid": "GE00384158FRFR",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024FRFR",
+      "media_guid": "GE00384158FRFRV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "es-419",
+      "guid": "GE00384158ES419",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024ES419",
+      "media_guid": "GE00384158ES419V",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "hi-IN",
+      "guid": "GE00384158HIIN",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024HIIN",
+      "media_guid": "GE00384158HIINV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "ta-IN",
+      "guid": "GE00384158TAIN",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024TAIN",
+      "media_guid": "GE00384158TAINV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "te-IN",
+      "guid": "GE00384158TEIN",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024TEIN",
+      "media_guid": "GE00384158TEINV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "th-TH",
+      "guid": "GE00384158THTH",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024THTH",
+      "media_guid": "GE00384158THTHV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     }
+    ],
+    "closed_captions_available": false,
+    "identifier": "GT00383999|S00384024|E4",
+    "availability_status": "premium_only",
+    "roles": [
+     "dub"
+    ],
+    "language_presentation": {
+     "audio_notation": "العربية",
+     "text_notation": "العربية",
+     "is_original_audio": false,
+     "audio_locale": "ar-SA",
+     "text_locale": "ar-SA",
+     "audio_notation_reason": "default",
+     "text_notation_reason": "default"
+    }
+   },
+   "language_presentation": {
+    "audio_notation": "العربية",
+    "text_notation": "العربية",
+    "is_original_audio": false,
+    "audio_locale": "ar-SA",
+    "text_locale": "ar-SA",
+    "audio_notation_reason": "default",
+    "text_notation_reason": "default"
+   }
+  },
+  {
+   "id": "GE00384157IDID",
+   "external_id": "EPI.GE00384157IDID",
+   "channel_id": "crunchyroll",
+   "linked_resource_key": "cms:/episodes/GE00384157IDID",
+   "new": false,
+   "title": "الحلقة 3",
+   "description": "يبدأ شينبي وساتوكو في تنفيذ خطتهما لمغادرة الجزيرة وحان وقت لقاء أول زبون",
+   "promo_title": "الحلقة 3",
+   "promo_description": "يبدأ شينبي وساتوكو في تنفيذ خطتهما لمغادرة الجزيرة وحان وقت لقاء أول زبون",
+   "type": "episode",
+   "slug": "",
+   "slug_title": "a-watchful-rat",
+   "episode_metadata": {
+    "series_id": "GT00383999",
+    "series_title": "Firefly Wedding",
+    "series_slug_title": "firefly-wedding",
+    "season_id": "GS00384024IDID",
+    "season_title": "Season 1",
+    "season_slug_title": "season-1",
+    "season_number": 1,
+    "episode_number": 3,
+    "episode": "3",
+    "sequence_number": 3,
+    "season_display_number": "",
+    "season_sequence_number": 1,
+    "duration_ms": 1375040,
+    "episode_air_date": "2026-10-23T00:00:00.000Z",
+    "upload_date": "2026-10-23T00:00:00.000Z",
+    "availability_starts": "9998-11-30T17:45:00.000Z",
+    "availability_ends": "9998-11-30T17:45:00.000Z",
+    "eligible_region": "SA",
+    "is_premium_only": true,
+    "extended_maturity_rating": {
+     "system": "cr-tv",
+     "rating": "16",
+     "level": "M2",
+     "advisories": []
+    },
+    "maturity_ratings": [
+     "TV-14"
+    ],
+    "content_descriptors": [
+     "العنف الجنسي",
+     "العنف",
+     "الفجور",
+     "التدخين"
+    ],
+    "content_descriptors_with_symbol": [
+     {
+      "label": "العنف الجنسي"
+     },
+     {
+      "label": "العنف"
+     },
+     {
+      "label": "الفجور"
+     },
+     {
+      "label": "التدخين"
+     }
+    ],
+    "is_mature": false,
+    "mature_blocked": false,
+    "available_date": null,
+    "free_available_date": "9998-11-30T17:45:00.000Z",
+    "premium_date": null,
+    "premium_available_date": "2026-12-11T17:00:00.000Z",
+    "is_subbed": true,
+    "is_dubbed": true,
+    "is_clip": false,
+    "available_offline": true,
+    "linked_guid": "",
+    "tenant_categories": [
+     "Romance",
+     "Drama"
+    ],
+    "subtitle_locales": [
+     "ar-SA",
+     "de-DE",
+     "en-US",
+     "es-419",
+     "es-ES",
+     "fr-FR",
+     "id-ID",
+     "it-IT",
+     "ms-MY",
+     "pl-PL",
+     "pt-BR",
+     "ru-RU",
+     "th-TH",
+     "vi-VN",
+     "zh-CN",
+     "zh-HK"
+    ],
+    "availability_notes": "",
+    "audio_locale": "id-ID",
+    "versions": [
+     {
+      "audio_locale": "ja-JP",
+      "guid": "GE00384157JAJP",
+      "original": true,
+      "variant": "",
+      "season_guid": "GS00384024JAJP",
+      "media_guid": "GE00384157JAJPV",
+      "is_premium_only": true,
+      "roles": [
+       "main"
+      ]
+     },
+     {
+      "audio_locale": "en-US",
+      "guid": "GE00384157ENUS",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024ENUS",
+      "media_guid": "GE00384157ENUSV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "ar-SA",
+      "guid": "GE00384157ARSA",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024ARSA",
+      "media_guid": "GE00384157ARSAV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "pl-PL",
+      "guid": "GE00384157PLPL",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024PLPL",
+      "media_guid": "GE00384157PLPLV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "es-ES",
+      "guid": "GE00384157ESES",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024ESES",
+      "media_guid": "GE00384157ESESV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "it-IT",
+      "guid": "GE00384157ITIT",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024ITIT",
+      "media_guid": "GE00384157ITITV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "es-419",
+      "guid": "GE00384157ES419",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024ES419",
+      "media_guid": "GE00384157ES419V",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "de-DE",
+      "guid": "GE00384157DEDE",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024DEDE",
+      "media_guid": "GE00384157DEDEV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "pt-BR",
+      "guid": "GE00384157PTBR",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024PTBR",
+      "media_guid": "GE00384157PTBRV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "fr-FR",
+      "guid": "GE00384157FRFR",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024FRFR",
+      "media_guid": "GE00384157FRFRV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "ta-IN",
+      "guid": "GE00384157TAIN",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024TAIN",
+      "media_guid": "GE00384157TAINV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "te-IN",
+      "guid": "GE00384157TEIN",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024TEIN",
+      "media_guid": "GE00384157TEINV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "hi-IN",
+      "guid": "GE00384157HIIN",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024HIIN",
+      "media_guid": "GE00384157HIINV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "th-TH",
+      "guid": "GE00384157THTH",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024THTH",
+      "media_guid": "GE00384157THTHV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "id-ID",
+      "guid": "GE00384157IDID",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024IDID",
+      "media_guid": "GE00384157IDIDV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     }
+    ],
+    "closed_captions_available": false,
+    "identifier": "GT00383999|S00384024|E3",
+    "availability_status": "premium_only",
+    "roles": [
+     "dub"
+    ],
+    "language_presentation": {
+     "audio_notation": "العربية",
+     "text_notation": "العربية",
+     "is_original_audio": false,
+     "audio_locale": "ar-SA",
+     "text_locale": "ar-SA",
+     "audio_notation_reason": "default",
+     "text_notation_reason": "default"
+    }
+   },
+   "language_presentation": {
+    "audio_notation": "العربية",
+    "text_notation": "العربية",
+    "is_original_audio": false,
+    "audio_locale": "ar-SA",
+    "text_locale": "ar-SA",
+    "audio_notation_reason": "default",
+    "text_notation_reason": "default"
+   }
+  },
+  {
+   "id": "GE00379532JAJP",
+   "external_id": "EPI.GE00379532JAJP",
+   "channel_id": "crunchyroll",
+   "linked_resource_key": "cms:/episodes/GE00379532JAJP",
+   "new": false,
+   "title": "Episode 23",
+   "description": "Only-child Ito’s life changes overnight when her mom remarries—and she gains four new stepbrothers!",
+   "promo_title": "Episode 23",
+   "promo_description": "Only-child Ito’s life changes overnight when her mom remarries—and she gains four new stepbrothers!",
+   "type": "episode",
+   "slug": "",
+   "slug_title": "episode-23",
+   "episode_metadata": {
+    "series_id": "GT00371926",
+    "series_title": "Please Excuse My Younger Brothers",
+    "series_slug_title": "please-excuse-my-younger-brothers",
+    "season_id": "GS00371927JAJP",
+    "season_title": "Season 1",
+    "season_slug_title": "season-1",
+    "season_number": 1,
+    "episode_number": 23,
+    "episode": "23",
+    "sequence_number": 23,
+    "season_display_number": "",
+    "season_sequence_number": 1,
+    "duration_ms": 1429928,
+    "episode_air_date": "2026-12-11T00:00:00.000Z",
+    "upload_date": "2026-12-11T00:00:00.000Z",
+    "availability_starts": "9998-11-30T17:45:00.000Z",
+    "availability_ends": "9998-11-30T17:45:00.000Z",
+    "eligible_region": "SA",
+    "is_premium_only": true,
+    "extended_maturity_rating": {
+     "system": "cr-tv",
+     "rating": "14",
+     "level": "M2",
+     "advisories": []
+    },
+    "maturity_ratings": [
+     "TV-14"
+    ],
+    "content_descriptors": [
+     "الفجور",
+     "حوار ملمح"
+    ],
+    "content_descriptors_with_symbol": [
+     {
+      "label": "الفجور"
+     },
+     {
+      "label": "حوار ملمح"
+     }
+    ],
+    "is_mature": false,
+    "mature_blocked": false,
+    "available_date": null,
+    "free_available_date": "9998-11-30T17:45:00.000Z",
+    "premium_date": null,
+    "premium_available_date": "2026-12-11T16:30:00.000Z",
+    "is_subbed": true,
+    "is_dubbed": false,
+    "is_clip": false,
+    "available_offline": true,
+    "linked_guid": "",
+    "tenant_categories": [
+     "Romance",
+     "Comedy",
+     "Slice of Life"
+    ],
+    "subtitle_locales": [
+     "ar-SA",
+     "de-DE",
+     "en-US",
+     "es-419",
+     "es-ES",
+     "fr-FR",
+     "id-ID",
+     "it-IT",
+     "ms-MY",
+     "pt-BR",
+     "ru-RU",
+     "th-TH",
+     "vi-VN",
+     "zh-CN",
+     "zh-HK"
+    ],
+    "availability_notes": "",
+    "audio_locale": "ja-JP",
+    "versions": [
+     {
+      "audio_locale": "ja-JP",
+      "guid": "GE00379532JAJP",
+      "original": true,
+      "variant": "",
+      "season_guid": "GS00371927JAJP",
+      "media_guid": "GE00379532JAJPV",
+      "is_premium_only": true,
+      "roles": [
+       "main"
+      ]
+     }
+    ],
+    "closed_captions_available": false,
+    "identifier": "GT00371926|S00371927|E23",
+    "availability_status": "premium_only",
+    "roles": [
+     "main"
+    ],
+    "language_presentation": {
+     "audio_notation": "",
+     "text_notation": "العربية",
+     "text_locale": "ar-SA",
+     "text_notation_reason": "default"
+    }
+   },
+   "language_presentation": {
+    "audio_notation": "",
+    "text_notation": "العربية",
+    "text_locale": "ar-SA",
+    "text_notation_reason": "default"
+   }
+  },
+  {
+   "id": "GE00390553PTBR",
+   "external_id": "EPI.GE00390553PTBR",
+   "channel_id": "crunchyroll",
+   "linked_resource_key": "cms:/episodes/GE00390553PTBR",
+   "new": false,
+   "title": "طريق المرء",
+   "description": "بحلول وصول شيكي والآخرين إلى شلالات كيغون، كانت كتيبة الأوني قد بدأت هجومها بالفعل. ومن دون رفاهية انتظار الدعم، يقتحمون المختبر مع إينوموتو. في هذه الأثناء، يرصد كوسابي من خلال طائرته المسيّرة مودانو وشيكي، ويبتهج لأن عيّنات مثالية مثلهما قد أتت إليه.",
+   "promo_title": "طريق المرء",
+   "promo_description": "بحلول وصول شيكي والآخرين إلى شلالات كيغون، كانت كتيبة الأوني قد بدأت هجومها بالفعل. ومن دون رفاهية انتظار الدعم، يقتحمون المختبر مع إينوموتو. في هذه الأثناء، يرصد كوسابي من خلال طائرته المسيّرة مودانو وشيكي، ويبتهج لأن عيّنات مثالية مثلهما قد أتت إليه.",
+   "type": "episode",
+   "slug": "",
+   "slug_title": "ones-own-way",
+   "episode_metadata": {
+    "series_id": "GP5HJ84D2",
+    "series_title": "TOUGEN ANKI",
+    "series_slug_title": "tougen-anki",
+    "season_id": "GS00390545PTBR",
+    "season_title": "Nikko Kegon Falls Arc",
+    "season_slug_title": "tougen-anki--nikko-kegon-falls-arc",
+    "season_number": 2,
+    "episode_number": 8,
+    "episode": "8",
+    "sequence_number": 8,
+    "season_display_number": "",
+    "season_sequence_number": 2,
+    "duration_ms": 1392057,
+    "episode_air_date": "2026-11-20T00:00:00.000Z",
+    "upload_date": "2026-11-20T00:00:00.000Z",
+    "availability_starts": "9998-11-30T17:45:00.000Z",
+    "availability_ends": "9998-11-30T17:45:00.000Z",
+    "eligible_region": "SA",
+    "is_premium_only": true,
+    "extended_maturity_rating": {
+     "system": "cr-tv",
+     "rating": "16",
+     "level": "M2",
+     "advisories": []
+    },
+    "maturity_ratings": [
+     "TV-14"
+    ],
+    "content_descriptors": [
+     "الدم/القتل",
+     "العنف",
+     "التدخين",
+     "الفجور"
+    ],
+    "content_descriptors_with_symbol": [
+     {
+      "label": "الدم/القتل"
+     },
+     {
+      "label": "العنف"
+     },
+     {
+      "label": "التدخين"
+     },
+     {
+      "label": "الفجور"
+     }
+    ],
+    "is_mature": false,
+    "mature_blocked": false,
+    "available_date": null,
+    "free_available_date": "9998-11-30T17:45:00.000Z",
+    "premium_date": null,
+    "premium_available_date": "2026-12-11T16:00:00.000Z",
+    "is_subbed": true,
+    "is_dubbed": true,
+    "is_clip": false,
+    "available_offline": true,
+    "linked_guid": "",
+    "tenant_categories": [
+     "Supernatural",
+     "Action"
+    ],
+    "subtitle_locales": [
+     "ar-SA",
+     "de-DE",
+     "en-US",
+     "es-419",
+     "es-ES",
+     "fr-FR",
+     "id-ID",
+     "it-IT",
+     "ko-KR",
+     "ms-MY",
+     "pt-BR",
+     "ru-RU",
+     "th-TH",
+     "vi-VN"
+    ],
+    "availability_notes": "",
+    "audio_locale": "pt-BR",
+    "versions": [
+     {
+      "audio_locale": "ja-JP",
+      "guid": "GE00390553JAJP",
+      "original": true,
+      "variant": "",
+      "season_guid": "GS00390545JAJP",
+      "media_guid": "GE00390553JAJPV",
+      "is_premium_only": true,
+      "roles": [
+       "main"
+      ]
+     },
+     {
+      "audio_locale": "es-419",
+      "guid": "GE00390553ES419",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00390545ES419",
+      "media_guid": "GE00390553ES419V",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "pt-BR",
+      "guid": "GE00390553PTBR",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00390545PTBR",
+      "media_guid": "GE00390553PTBRV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     }
+    ],
+    "closed_captions_available": false,
+    "identifier": "GP5HJ84D2|S00390545|E8",
+    "availability_status": "premium_only",
+    "roles": [
+     "description",
+     "dub"
+    ],
+    "language_presentation": {
+     "audio_notation": "",
+     "text_notation": "العربية",
+     "text_locale": "ar-SA",
+     "text_notation_reason": "default"
+    }
+   },
+   "language_presentation": {
+    "audio_notation": "",
+    "text_notation": "العربية",
+    "text_locale": "ar-SA",
+    "text_notation_reason": "default"
+   }
+  },
+  {
+   "id": "GE00390556JAJP",
+   "external_id": "EPI.GE00390556JAJP",
+   "channel_id": "crunchyroll",
+   "linked_resource_key": "cms:/episodes/GE00390556JAJP",
+   "new": false,
+   "title": "مُنزعج",
+   "description": "حين تصادف كوينا قتالًا بين يويتشي وفوا، لا يهمها سوى العثور على روكورو. تتجاهل عرض فوا أن يتعاونا، وتلكم يويتشي حين يعترض طريقها. ومع ذلك، يقاتل فوا لحمايتها، غير مدركٍ أن روكورو يراقب من مخبئه في السقف…",
+   "promo_title": "مُنزعج",
+   "promo_description": "حين تصادف كوينا قتالًا بين يويتشي وفوا، لا يهمها سوى العثور على روكورو. تتجاهل عرض فوا أن يتعاونا، وتلكم يويتشي حين يعترض طريقها. ومع ذلك، يقاتل فوا لحمايتها، غير مدركٍ أن روكورو يراقب من مخبئه في السقف…",
+   "type": "episode",
+   "slug": "",
+   "slug_title": "annoyed",
+   "episode_metadata": {
+    "series_id": "GP5HJ84D2",
+    "series_title": "TOUGEN ANKI",
+    "series_slug_title": "tougen-anki",
+    "season_id": "GS00390545JAJP",
+    "season_title": "Nikko Kegon Falls Arc",
+    "season_slug_title": "tougen-anki--nikko-kegon-falls-arc",
+    "season_number": 2,
+    "episode_number": 11,
+    "episode": "11",
+    "sequence_number": 11,
+    "season_display_number": "",
+    "season_sequence_number": 2,
+    "duration_ms": 1392057,
+    "episode_air_date": "2026-12-11T00:00:00.000Z",
+    "upload_date": "2026-12-11T00:00:00.000Z",
+    "availability_starts": "9998-11-30T17:45:00.000Z",
+    "availability_ends": "9998-11-30T17:45:00.000Z",
+    "eligible_region": "SA",
+    "is_premium_only": true,
+    "extended_maturity_rating": {
+     "system": "cr-tv",
+     "rating": "16",
+     "level": "M2",
+     "advisories": []
+    },
+    "maturity_ratings": [
+     "TV-14"
+    ],
+    "content_descriptors": [
+     "الدم/القتل",
+     "العنف",
+     "التدخين",
+     "الفجور"
+    ],
+    "content_descriptors_with_symbol": [
+     {
+      "label": "الدم/القتل"
+     },
+     {
+      "label": "العنف"
+     },
+     {
+      "label": "التدخين"
+     },
+     {
+      "label": "الفجور"
+     }
+    ],
+    "is_mature": false,
+    "mature_blocked": false,
+    "available_date": null,
+    "free_available_date": "9998-11-30T17:45:00.000Z",
+    "premium_date": null,
+    "premium_available_date": "2026-12-11T16:00:00.000Z",
+    "is_subbed": true,
+    "is_dubbed": false,
+    "is_clip": false,
+    "available_offline": true,
+    "linked_guid": "",
+    "tenant_categories": [
+     "Supernatural",
+     "Action"
+    ],
+    "subtitle_locales": [
+     "ar-SA",
+     "de-DE",
+     "en-US",
+     "es-419",
+     "es-ES",
+     "fr-FR",
+     "id-ID",
+     "it-IT",
+     "ko-KR",
+     "ms-MY",
+     "pt-BR",
+     "ru-RU",
+     "th-TH",
+     "vi-VN"
+    ],
+    "availability_notes": "",
+    "audio_locale": "ja-JP",
+    "versions": [
+     {
+      "audio_locale": "ja-JP",
+      "guid": "GE00390556JAJP",
+      "original": true,
+      "variant": "",
+      "season_guid": "GS00390545JAJP",
+      "media_guid": "GE00390556JAJPV",
+      "is_premium_only": true,
+      "roles": [
+       "main"
+      ]
+     }
+    ],
+    "closed_captions_available": false,
+    "identifier": "GP5HJ84D2|S00390545|E11",
+    "availability_status": "premium_only",
+    "roles": [
+     "main"
+    ],
+    "language_presentation": {
+     "audio_notation": "",
+     "text_notation": "العربية",
+     "text_locale": "ar-SA",
+     "text_notation_reason": "default"
+    }
+   },
+   "language_presentation": {
+    "audio_notation": "",
+    "text_notation": "العربية",
+    "text_locale": "ar-SA",
+    "text_notation_reason": "default"
+   }
+  },
+  {
+   "id": "GE00384161HIIN",
+   "external_id": "EPI.GE00384161HIIN",
+   "channel_id": "crunchyroll",
+   "linked_resource_key": "cms:/episodes/GE00384161HIIN",
+   "new": false,
+   "title": "شيطان وقلبه",
+   "description": "يقرر شينبي وساتوكو الفرار من الجزيرة على متن إحدى السفن، لكن الأمر لن يكون سهلًا كما هو متوقع.",
+   "promo_title": "شيطان وقلبه",
+   "promo_description": "يقرر شينبي وساتوكو الفرار من الجزيرة على متن إحدى السفن، لكن الأمر لن يكون سهلًا كما هو متوقع.",
+   "type": "episode",
+   "slug": "",
+   "slug_title": "a-devil-and-his-heart",
+   "episode_metadata": {
+    "series_id": "GT00383999",
+    "series_title": "Firefly Wedding",
+    "series_slug_title": "firefly-wedding",
+    "season_id": "GS00384024HIIN",
+    "season_title": "Season 1",
+    "season_slug_title": "season-1",
+    "season_number": 1,
+    "episode_number": 7,
+    "episode": "7",
+    "sequence_number": 7,
+    "season_display_number": "",
+    "season_sequence_number": 1,
+    "duration_ms": 1375082,
+    "episode_air_date": "2026-11-20T00:00:00.000Z",
+    "upload_date": "2026-11-20T00:00:00.000Z",
+    "availability_starts": "9998-11-30T17:45:00.000Z",
+    "availability_ends": "9998-11-30T17:45:00.000Z",
+    "eligible_region": "SA",
+    "is_premium_only": true,
+    "extended_maturity_rating": {
+     "system": "cr-tv",
+     "rating": "16",
+     "level": "M2",
+     "advisories": []
+    },
+    "maturity_ratings": [
+     "TV-14"
+    ],
+    "content_descriptors": [
+     "العنف الجنسي",
+     "العنف",
+     "الفجور",
+     "التدخين"
+    ],
+    "content_descriptors_with_symbol": [
+     {
+      "label": "العنف الجنسي"
+     },
+     {
+      "label": "العنف"
+     },
+     {
+      "label": "الفجور"
+     },
+     {
+      "label": "التدخين"
+     }
+    ],
+    "is_mature": false,
+    "mature_blocked": false,
+    "available_date": null,
+    "free_available_date": "9998-11-30T17:45:00.000Z",
+    "premium_date": null,
+    "premium_available_date": "2026-12-11T16:00:00.000Z",
+    "is_subbed": true,
+    "is_dubbed": true,
+    "is_clip": false,
+    "available_offline": true,
+    "linked_guid": "",
+    "tenant_categories": [
+     "Romance",
+     "Drama"
+    ],
+    "subtitle_locales": [
+     "ar-SA",
+     "de-DE",
+     "en-US",
+     "es-419",
+     "es-ES",
+     "fr-FR",
+     "id-ID",
+     "it-IT",
+     "ms-MY",
+     "pl-PL",
+     "pt-BR",
+     "ru-RU",
+     "th-TH",
+     "vi-VN",
+     "zh-CN",
+     "zh-HK",
+     "hi-IN"
+    ],
+    "availability_notes": "",
+    "audio_locale": "hi-IN",
+    "versions": [
+     {
+      "audio_locale": "ja-JP",
+      "guid": "GE00384161JAJP",
+      "original": true,
+      "variant": "",
+      "season_guid": "GS00384024JAJP",
+      "media_guid": "GE00384161JAJPV",
+      "is_premium_only": true,
+      "roles": [
+       "main"
+      ]
+     },
+     {
+      "audio_locale": "ar-SA",
+      "guid": "GE00384161ARSA",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024ARSA",
+      "media_guid": "GE00384161ARSAV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "it-IT",
+      "guid": "GE00384161ITIT",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024ITIT",
+      "media_guid": "GE00384161ITITV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "pl-PL",
+      "guid": "GE00384161PLPL",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024PLPL",
+      "media_guid": "GE00384161PLPLV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "ta-IN",
+      "guid": "GE00384161TAIN",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024TAIN",
+      "media_guid": "GE00384161TAINV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "hi-IN",
+      "guid": "GE00384161HIIN",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024HIIN",
+      "media_guid": "GE00384161HIINV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "te-IN",
+      "guid": "GE00384161TEIN",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024TEIN",
+      "media_guid": "GE00384161TEINV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "de-DE",
+      "guid": "GE00384161DEDE",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024DEDE",
+      "media_guid": "GE00384161DEDEV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "es-419",
+      "guid": "GE00384161ES419",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024ES419",
+      "media_guid": "GE00384161ES419V",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "es-ES",
+      "guid": "GE00384161ESES",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024ESES",
+      "media_guid": "GE00384161ESESV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "fr-FR",
+      "guid": "GE00384161FRFR",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024FRFR",
+      "media_guid": "GE00384161FRFRV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "pt-BR",
+      "guid": "GE00384161PTBR",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024PTBR",
+      "media_guid": "GE00384161PTBRV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "en-US",
+      "guid": "GE00384161ENUS",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024ENUS",
+      "media_guid": "GE00384161ENUSV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     }
+    ],
+    "closed_captions_available": false,
+    "identifier": "GT00383999|S00384024|E7",
+    "availability_status": "premium_only",
+    "roles": [
+     "dub"
+    ],
+    "language_presentation": {
+     "audio_notation": "العربية",
+     "text_notation": "العربية",
+     "is_original_audio": false,
+     "audio_locale": "ar-SA",
+     "text_locale": "ar-SA",
+     "audio_notation_reason": "default",
+     "text_notation_reason": "default"
+    }
+   },
+   "language_presentation": {
+    "audio_notation": "العربية",
+    "text_notation": "العربية",
+    "is_original_audio": false,
+    "audio_locale": "ar-SA",
+    "text_locale": "ar-SA",
+    "audio_notation_reason": "default",
+    "text_notation_reason": "default"
+   }
+  },
+  {
+   "id": "GE00384161ARSA",
+   "external_id": "EPI.GE00384161ARSA",
+   "channel_id": "crunchyroll",
+   "linked_resource_key": "cms:/episodes/GE00384161ARSA",
+   "new": false,
+   "title": "شيطان وقلبه",
+   "description": "يقرر شينبي وساتوكو الفرار من الجزيرة على متن إحدى السفن، لكن الأمر لن يكون سهلًا كما هو متوقع.",
+   "promo_title": "شيطان وقلبه",
+   "promo_description": "يقرر شينبي وساتوكو الفرار من الجزيرة على متن إحدى السفن، لكن الأمر لن يكون سهلًا كما هو متوقع.",
+   "type": "episode",
+   "slug": "",
+   "slug_title": "a-devil-and-his-heart",
+   "episode_metadata": {
+    "series_id": "GT00383999",
+    "series_title": "Firefly Wedding",
+    "series_slug_title": "firefly-wedding",
+    "season_id": "GS00384024ARSA",
+    "season_title": "Season 1",
+    "season_slug_title": "season-1",
+    "season_number": 1,
+    "episode_number": 7,
+    "episode": "7",
+    "sequence_number": 7,
+    "season_display_number": "",
+    "season_sequence_number": 1,
+    "duration_ms": 1375082,
+    "episode_air_date": "2026-11-20T00:00:00.000Z",
+    "upload_date": "2026-11-20T00:00:00.000Z",
+    "availability_starts": "9998-11-30T17:45:00.000Z",
+    "availability_ends": "9998-11-30T17:45:00.000Z",
+    "eligible_region": "SA",
+    "is_premium_only": true,
+    "extended_maturity_rating": {
+     "system": "cr-tv",
+     "rating": "16",
+     "level": "M2",
+     "advisories": []
+    },
+    "maturity_ratings": [
+     "TV-14"
+    ],
+    "content_descriptors": [
+     "العنف الجنسي",
+     "العنف",
+     "الفجور",
+     "التدخين"
+    ],
+    "content_descriptors_with_symbol": [
+     {
+      "label": "العنف الجنسي"
+     },
+     {
+      "label": "العنف"
+     },
+     {
+      "label": "الفجور"
+     },
+     {
+      "label": "التدخين"
+     }
+    ],
+    "is_mature": false,
+    "mature_blocked": false,
+    "available_date": null,
+    "free_available_date": "9998-11-30T17:45:00.000Z",
+    "premium_date": null,
+    "premium_available_date": "2026-12-11T16:00:00.000Z",
+    "is_subbed": true,
+    "is_dubbed": true,
+    "is_clip": false,
+    "available_offline": true,
+    "linked_guid": "",
+    "tenant_categories": [
+     "Romance",
+     "Drama"
+    ],
+    "subtitle_locales": [
+     "ar-SA",
+     "de-DE",
+     "en-US",
+     "es-419",
+     "es-ES",
+     "fr-FR",
+     "id-ID",
+     "it-IT",
+     "ms-MY",
+     "pl-PL",
+     "pt-BR",
+     "ru-RU",
+     "th-TH",
+     "vi-VN",
+     "zh-CN",
+     "zh-HK"
+    ],
+    "availability_notes": "",
+    "audio_locale": "ar-SA",
+    "versions": [
+     {
+      "audio_locale": "ja-JP",
+      "guid": "GE00384161JAJP",
+      "original": true,
+      "variant": "",
+      "season_guid": "GS00384024JAJP",
+      "media_guid": "GE00384161JAJPV",
+      "is_premium_only": true,
+      "roles": [
+       "main"
+      ]
+     },
+     {
+      "audio_locale": "ar-SA",
+      "guid": "GE00384161ARSA",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024ARSA",
+      "media_guid": "GE00384161ARSAV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "it-IT",
+      "guid": "GE00384161ITIT",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024ITIT",
+      "media_guid": "GE00384161ITITV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "pl-PL",
+      "guid": "GE00384161PLPL",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024PLPL",
+      "media_guid": "GE00384161PLPLV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "ta-IN",
+      "guid": "GE00384161TAIN",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024TAIN",
+      "media_guid": "GE00384161TAINV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "hi-IN",
+      "guid": "GE00384161HIIN",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024HIIN",
+      "media_guid": "GE00384161HIINV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "te-IN",
+      "guid": "GE00384161TEIN",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024TEIN",
+      "media_guid": "GE00384161TEINV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "de-DE",
+      "guid": "GE00384161DEDE",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024DEDE",
+      "media_guid": "GE00384161DEDEV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "es-419",
+      "guid": "GE00384161ES419",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024ES419",
+      "media_guid": "GE00384161ES419V",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "es-ES",
+      "guid": "GE00384161ESES",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024ESES",
+      "media_guid": "GE00384161ESESV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "fr-FR",
+      "guid": "GE00384161FRFR",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024FRFR",
+      "media_guid": "GE00384161FRFRV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "pt-BR",
+      "guid": "GE00384161PTBR",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024PTBR",
+      "media_guid": "GE00384161PTBRV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "en-US",
+      "guid": "GE00384161ENUS",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024ENUS",
+      "media_guid": "GE00384161ENUSV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     }
+    ],
+    "closed_captions_available": false,
+    "identifier": "GT00383999|S00384024|E7",
+    "availability_status": "premium_only",
+    "roles": [
+     "dub"
+    ],
+    "language_presentation": {
+     "audio_notation": "العربية",
+     "text_notation": "العربية",
+     "is_original_audio": false,
+     "audio_locale": "ar-SA",
+     "text_locale": "ar-SA",
+     "audio_notation_reason": "default",
+     "text_notation_reason": "default"
+    }
+   },
+   "language_presentation": {
+    "audio_notation": "العربية",
+    "text_notation": "العربية",
+    "is_original_audio": false,
+    "audio_locale": "ar-SA",
+    "text_locale": "ar-SA",
+    "audio_notation_reason": "default",
+    "text_notation_reason": "default"
+   }
+  },
+  {
+   "id": "GE00384161ITIT",
+   "external_id": "EPI.GE00384161ITIT",
+   "channel_id": "crunchyroll",
+   "linked_resource_key": "cms:/episodes/GE00384161ITIT",
+   "new": false,
+   "title": "شيطان وقلبه",
+   "description": "يقرر شينبي وساتوكو الفرار من الجزيرة على متن إحدى السفن، لكن الأمر لن يكون سهلًا كما هو متوقع.",
+   "promo_title": "شيطان وقلبه",
+   "promo_description": "يقرر شينبي وساتوكو الفرار من الجزيرة على متن إحدى السفن، لكن الأمر لن يكون سهلًا كما هو متوقع.",
+   "type": "episode",
+   "slug": "",
+   "slug_title": "a-devil-and-his-heart",
+   "episode_metadata": {
+    "series_id": "GT00383999",
+    "series_title": "Firefly Wedding",
+    "series_slug_title": "firefly-wedding",
+    "season_id": "GS00384024ITIT",
+    "season_title": "Season 1",
+    "season_slug_title": "season-1",
+    "season_number": 1,
+    "episode_number": 7,
+    "episode": "7",
+    "sequence_number": 7,
+    "season_display_number": "",
+    "season_sequence_number": 1,
+    "duration_ms": 1375082,
+    "episode_air_date": "2026-11-20T00:00:00.000Z",
+    "upload_date": "2026-11-20T00:00:00.000Z",
+    "availability_starts": "9998-11-30T17:45:00.000Z",
+    "availability_ends": "9998-11-30T17:45:00.000Z",
+    "eligible_region": "SA",
+    "is_premium_only": true,
+    "extended_maturity_rating": {
+     "system": "cr-tv",
+     "rating": "16",
+     "level": "M2",
+     "advisories": []
+    },
+    "maturity_ratings": [
+     "TV-14"
+    ],
+    "content_descriptors": [
+     "العنف الجنسي",
+     "العنف",
+     "الفجور",
+     "التدخين"
+    ],
+    "content_descriptors_with_symbol": [
+     {
+      "label": "العنف الجنسي"
+     },
+     {
+      "label": "العنف"
+     },
+     {
+      "label": "الفجور"
+     },
+     {
+      "label": "التدخين"
+     }
+    ],
+    "is_mature": false,
+    "mature_blocked": false,
+    "available_date": null,
+    "free_available_date": "9998-11-30T17:45:00.000Z",
+    "premium_date": null,
+    "premium_available_date": "2026-12-11T16:00:00.000Z",
+    "is_subbed": true,
+    "is_dubbed": true,
+    "is_clip": false,
+    "available_offline": true,
+    "linked_guid": "",
+    "tenant_categories": [
+     "Romance",
+     "Drama"
+    ],
+    "subtitle_locales": [
+     "ar-SA",
+     "de-DE",
+     "en-US",
+     "es-419",
+     "es-ES",
+     "fr-FR",
+     "id-ID",
+     "it-IT",
+     "ms-MY",
+     "pl-PL",
+     "pt-BR",
+     "ru-RU",
+     "th-TH",
+     "vi-VN",
+     "zh-CN",
+     "zh-HK"
+    ],
+    "availability_notes": "",
+    "audio_locale": "it-IT",
+    "versions": [
+     {
+      "audio_locale": "ja-JP",
+      "guid": "GE00384161JAJP",
+      "original": true,
+      "variant": "",
+      "season_guid": "GS00384024JAJP",
+      "media_guid": "GE00384161JAJPV",
+      "is_premium_only": true,
+      "roles": [
+       "main"
+      ]
+     },
+     {
+      "audio_locale": "ar-SA",
+      "guid": "GE00384161ARSA",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024ARSA",
+      "media_guid": "GE00384161ARSAV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "it-IT",
+      "guid": "GE00384161ITIT",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024ITIT",
+      "media_guid": "GE00384161ITITV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "pl-PL",
+      "guid": "GE00384161PLPL",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024PLPL",
+      "media_guid": "GE00384161PLPLV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "ta-IN",
+      "guid": "GE00384161TAIN",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024TAIN",
+      "media_guid": "GE00384161TAINV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "hi-IN",
+      "guid": "GE00384161HIIN",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024HIIN",
+      "media_guid": "GE00384161HIINV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "te-IN",
+      "guid": "GE00384161TEIN",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024TEIN",
+      "media_guid": "GE00384161TEINV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "de-DE",
+      "guid": "GE00384161DEDE",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024DEDE",
+      "media_guid": "GE00384161DEDEV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "es-419",
+      "guid": "GE00384161ES419",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024ES419",
+      "media_guid": "GE00384161ES419V",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "es-ES",
+      "guid": "GE00384161ESES",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024ESES",
+      "media_guid": "GE00384161ESESV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "fr-FR",
+      "guid": "GE00384161FRFR",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024FRFR",
+      "media_guid": "GE00384161FRFRV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "pt-BR",
+      "guid": "GE00384161PTBR",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024PTBR",
+      "media_guid": "GE00384161PTBRV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "en-US",
+      "guid": "GE00384161ENUS",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024ENUS",
+      "media_guid": "GE00384161ENUSV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     }
+    ],
+    "closed_captions_available": false,
+    "identifier": "GT00383999|S00384024|E7",
+    "availability_status": "premium_only",
+    "roles": [
+     "description",
+     "dub"
+    ],
+    "language_presentation": {
+     "audio_notation": "العربية",
+     "text_notation": "العربية",
+     "is_original_audio": false,
+     "audio_locale": "ar-SA",
+     "text_locale": "ar-SA",
+     "audio_notation_reason": "default",
+     "text_notation_reason": "default"
+    }
+   },
+   "language_presentation": {
+    "audio_notation": "العربية",
+    "text_notation": "العربية",
+    "is_original_audio": false,
+    "audio_locale": "ar-SA",
+    "text_locale": "ar-SA",
+    "audio_notation_reason": "default",
+    "text_notation_reason": "default"
+   }
+  },
+  {
+   "id": "GE00384161FRFR",
+   "external_id": "EPI.GE00384161FRFR",
+   "channel_id": "crunchyroll",
+   "linked_resource_key": "cms:/episodes/GE00384161FRFR",
+   "new": false,
+   "title": "شيطان وقلبه",
+   "description": "يقرر شينبي وساتوكو الفرار من الجزيرة على متن إحدى السفن، لكن الأمر لن يكون سهلًا كما هو متوقع.",
+   "promo_title": "شيطان وقلبه",
+   "promo_description": "يقرر شينبي وساتوكو الفرار من الجزيرة على متن إحدى السفن، لكن الأمر لن يكون سهلًا كما هو متوقع.",
+   "type": "episode",
+   "slug": "",
+   "slug_title": "a-devil-and-his-heart",
+   "episode_metadata": {
+    "series_id": "GT00383999",
+    "series_title": "Firefly Wedding",
+    "series_slug_title": "firefly-wedding",
+    "season_id": "GS00384024FRFR",
+    "season_title": "Season 1",
+    "season_slug_title": "season-1",
+    "season_number": 1,
+    "episode_number": 7,
+    "episode": "7",
+    "sequence_number": 7,
+    "season_display_number": "",
+    "season_sequence_number": 1,
+    "duration_ms": 1375082,
+    "episode_air_date": "2026-11-20T00:00:00.000Z",
+    "upload_date": "2026-11-20T00:00:00.000Z",
+    "availability_starts": "9998-11-30T17:45:00.000Z",
+    "availability_ends": "9998-11-30T17:45:00.000Z",
+    "eligible_region": "SA",
+    "is_premium_only": true,
+    "extended_maturity_rating": {
+     "system": "cr-tv",
+     "rating": "16",
+     "level": "M2",
+     "advisories": []
+    },
+    "maturity_ratings": [
+     "TV-14"
+    ],
+    "content_descriptors": [
+     "العنف الجنسي",
+     "العنف",
+     "الفجور",
+     "التدخين"
+    ],
+    "content_descriptors_with_symbol": [
+     {
+      "label": "العنف الجنسي"
+     },
+     {
+      "label": "العنف"
+     },
+     {
+      "label": "الفجور"
+     },
+     {
+      "label": "التدخين"
+     }
+    ],
+    "is_mature": false,
+    "mature_blocked": false,
+    "available_date": null,
+    "free_available_date": "9998-11-30T17:45:00.000Z",
+    "premium_date": null,
+    "premium_available_date": "2026-12-11T16:00:00.000Z",
+    "is_subbed": true,
+    "is_dubbed": true,
+    "is_clip": false,
+    "available_offline": true,
+    "linked_guid": "",
+    "tenant_categories": [
+     "Romance",
+     "Drama"
+    ],
+    "subtitle_locales": [
+     "ar-SA",
+     "de-DE",
+     "en-US",
+     "es-419",
+     "es-ES",
+     "fr-FR",
+     "id-ID",
+     "it-IT",
+     "ms-MY",
+     "pl-PL",
+     "pt-BR",
+     "ru-RU",
+     "th-TH",
+     "vi-VN",
+     "zh-CN",
+     "zh-HK"
+    ],
+    "availability_notes": "",
+    "audio_locale": "fr-FR",
+    "versions": [
+     {
+      "audio_locale": "ja-JP",
+      "guid": "GE00384161JAJP",
+      "original": true,
+      "variant": "",
+      "season_guid": "GS00384024JAJP",
+      "media_guid": "GE00384161JAJPV",
+      "is_premium_only": true,
+      "roles": [
+       "main"
+      ]
+     },
+     {
+      "audio_locale": "ar-SA",
+      "guid": "GE00384161ARSA",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024ARSA",
+      "media_guid": "GE00384161ARSAV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "it-IT",
+      "guid": "GE00384161ITIT",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024ITIT",
+      "media_guid": "GE00384161ITITV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "pl-PL",
+      "guid": "GE00384161PLPL",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024PLPL",
+      "media_guid": "GE00384161PLPLV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "ta-IN",
+      "guid": "GE00384161TAIN",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024TAIN",
+      "media_guid": "GE00384161TAINV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "hi-IN",
+      "guid": "GE00384161HIIN",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024HIIN",
+      "media_guid": "GE00384161HIINV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "te-IN",
+      "guid": "GE00384161TEIN",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024TEIN",
+      "media_guid": "GE00384161TEINV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "de-DE",
+      "guid": "GE00384161DEDE",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024DEDE",
+      "media_guid": "GE00384161DEDEV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "es-419",
+      "guid": "GE00384161ES419",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024ES419",
+      "media_guid": "GE00384161ES419V",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "es-ES",
+      "guid": "GE00384161ESES",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024ESES",
+      "media_guid": "GE00384161ESESV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "fr-FR",
+      "guid": "GE00384161FRFR",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024FRFR",
+      "media_guid": "GE00384161FRFRV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "pt-BR",
+      "guid": "GE00384161PTBR",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024PTBR",
+      "media_guid": "GE00384161PTBRV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "en-US",
+      "guid": "GE00384161ENUS",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024ENUS",
+      "media_guid": "GE00384161ENUSV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     }
+    ],
+    "closed_captions_available": false,
+    "identifier": "GT00383999|S00384024|E7",
+    "availability_status": "premium_only",
+    "roles": [
+     "description",
+     "dub"
+    ],
+    "language_presentation": {
+     "audio_notation": "العربية",
+     "text_notation": "العربية",
+     "is_original_audio": false,
+     "audio_locale": "ar-SA",
+     "text_locale": "ar-SA",
+     "audio_notation_reason": "default",
+     "text_notation_reason": "default"
+    }
+   },
+   "language_presentation": {
+    "audio_notation": "العربية",
+    "text_notation": "العربية",
+    "is_original_audio": false,
+    "audio_locale": "ar-SA",
+    "text_locale": "ar-SA",
+    "audio_notation_reason": "default",
+    "text_notation_reason": "default"
+   }
+  },
+  {
+   "id": "GE00384164JAJP",
+   "external_id": "EPI.GE00384164JAJP",
+   "channel_id": "crunchyroll",
+   "linked_resource_key": "cms:/episodes/GE00384164JAJP",
+   "new": false,
+   "title": "يقين",
+   "description": "يهدأ الثنائيّ كوتارو وشينبي أخيرًا بينما يأتي زائر غير متوقع ليكشف لساتوكو حقيقة اختطافها",
+   "promo_title": "يقين",
+   "promo_description": "يهدأ الثنائيّ كوتارو وشينبي أخيرًا بينما يأتي زائر غير متوقع ليكشف لساتوكو حقيقة اختطافها",
+   "type": "episode",
+   "slug": "",
+   "slug_title": "certainty",
+   "episode_metadata": {
+    "series_id": "GT00383999",
+    "series_title": "Firefly Wedding",
+    "series_slug_title": "firefly-wedding",
+    "season_id": "GS00384024JAJP",
+    "season_title": "Season 1",
+    "season_slug_title": "season-1",
+    "season_number": 1,
+    "episode_number": 10,
+    "episode": "10",
+    "sequence_number": 10,
+    "season_display_number": "",
+    "season_sequence_number": 1,
+    "duration_ms": 1374956,
+    "episode_air_date": "2026-12-11T00:00:00.000Z",
+    "upload_date": "2026-12-11T00:00:00.000Z",
+    "availability_starts": "9998-11-30T17:45:00.000Z",
+    "availability_ends": "9998-11-30T17:45:00.000Z",
+    "eligible_region": "SA",
+    "is_premium_only": true,
+    "extended_maturity_rating": {
+     "system": "cr-tv",
+     "rating": "16",
+     "level": "M2",
+     "advisories": []
+    },
+    "maturity_ratings": [
+     "TV-14"
+    ],
+    "content_descriptors": [
+     "العنف الجنسي",
+     "العنف",
+     "الفجور",
+     "التدخين"
+    ],
+    "content_descriptors_with_symbol": [
+     {
+      "label": "العنف الجنسي"
+     },
+     {
+      "label": "العنف"
+     },
+     {
+      "label": "الفجور"
+     },
+     {
+      "label": "التدخين"
+     }
+    ],
+    "is_mature": false,
+    "mature_blocked": false,
+    "available_date": null,
+    "free_available_date": "9998-11-30T17:45:00.000Z",
+    "premium_date": null,
+    "premium_available_date": "2026-12-11T16:00:00.000Z",
+    "is_subbed": true,
+    "is_dubbed": false,
+    "is_clip": false,
+    "available_offline": true,
+    "linked_guid": "",
+    "tenant_categories": [
+     "Romance",
+     "Drama"
+    ],
+    "subtitle_locales": [
+     "ar-SA",
+     "de-DE",
+     "en-US",
+     "es-419",
+     "es-ES",
+     "fr-FR",
+     "id-ID",
+     "it-IT",
+     "ms-MY",
+     "pl-PL",
+     "pt-BR",
+     "ru-RU",
+     "th-TH",
+     "vi-VN",
+     "zh-CN",
+     "zh-HK"
+    ],
+    "availability_notes": "",
+    "audio_locale": "ja-JP",
+    "versions": [
+     {
+      "audio_locale": "ja-JP",
+      "guid": "GE00384164JAJP",
+      "original": true,
+      "variant": "",
+      "season_guid": "GS00384024JAJP",
+      "media_guid": "GE00384164JAJPV",
+      "is_premium_only": true,
+      "roles": [
+       "main"
+      ]
+     }
+    ],
+    "closed_captions_available": false,
+    "identifier": "GT00383999|S00384024|E10",
+    "availability_status": "premium_only",
+    "roles": [
+     "main"
+    ],
+    "language_presentation": {
+     "audio_notation": "",
+     "text_notation": "العربية",
+     "text_locale": "ar-SA",
+     "text_notation_reason": "default"
+    }
+   },
+   "language_presentation": {
+    "audio_notation": "",
+    "text_notation": "العربية",
+    "text_locale": "ar-SA",
+    "text_notation_reason": "default"
+   }
+  },
+  {
+   "id": "GE00384161DEDE",
+   "external_id": "EPI.GE00384161DEDE",
+   "channel_id": "crunchyroll",
+   "linked_resource_key": "cms:/episodes/GE00384161DEDE",
+   "new": false,
+   "title": "شيطان وقلبه",
+   "description": "يقرر شينبي وساتوكو الفرار من الجزيرة على متن إحدى السفن، لكن الأمر لن يكون سهلًا كما هو متوقع.",
+   "promo_title": "شيطان وقلبه",
+   "promo_description": "يقرر شينبي وساتوكو الفرار من الجزيرة على متن إحدى السفن، لكن الأمر لن يكون سهلًا كما هو متوقع.",
+   "type": "episode",
+   "slug": "",
+   "slug_title": "a-devil-and-his-heart",
+   "episode_metadata": {
+    "series_id": "GT00383999",
+    "series_title": "Firefly Wedding",
+    "series_slug_title": "firefly-wedding",
+    "season_id": "GS00384024DEDE",
+    "season_title": "Season 1",
+    "season_slug_title": "season-1",
+    "season_number": 1,
+    "episode_number": 7,
+    "episode": "7",
+    "sequence_number": 7,
+    "season_display_number": "",
+    "season_sequence_number": 1,
+    "duration_ms": 1375082,
+    "episode_air_date": "2026-11-20T00:00:00.000Z",
+    "upload_date": "2026-11-20T00:00:00.000Z",
+    "availability_starts": "9998-11-30T17:45:00.000Z",
+    "availability_ends": "9998-11-30T17:45:00.000Z",
+    "eligible_region": "SA",
+    "is_premium_only": true,
+    "extended_maturity_rating": {
+     "system": "cr-tv",
+     "rating": "16",
+     "level": "M2",
+     "advisories": []
+    },
+    "maturity_ratings": [
+     "TV-14"
+    ],
+    "content_descriptors": [
+     "العنف الجنسي",
+     "العنف",
+     "الفجور",
+     "التدخين"
+    ],
+    "content_descriptors_with_symbol": [
+     {
+      "label": "العنف الجنسي"
+     },
+     {
+      "label": "العنف"
+     },
+     {
+      "label": "الفجور"
+     },
+     {
+      "label": "التدخين"
+     }
+    ],
+    "is_mature": false,
+    "mature_blocked": false,
+    "available_date": null,
+    "free_available_date": "9998-11-30T17:45:00.000Z",
+    "premium_date": null,
+    "premium_available_date": "2026-12-11T16:00:00.000Z",
+    "is_subbed": true,
+    "is_dubbed": true,
+    "is_clip": false,
+    "available_offline": true,
+    "linked_guid": "",
+    "tenant_categories": [
+     "Romance",
+     "Drama"
+    ],
+    "subtitle_locales": [
+     "ar-SA",
+     "de-DE",
+     "en-US",
+     "es-419",
+     "es-ES",
+     "fr-FR",
+     "id-ID",
+     "it-IT",
+     "ms-MY",
+     "pl-PL",
+     "pt-BR",
+     "ru-RU",
+     "th-TH",
+     "vi-VN",
+     "zh-CN",
+     "zh-HK"
+    ],
+    "availability_notes": "",
+    "audio_locale": "de-DE",
+    "versions": [
+     {
+      "audio_locale": "ja-JP",
+      "guid": "GE00384161JAJP",
+      "original": true,
+      "variant": "",
+      "season_guid": "GS00384024JAJP",
+      "media_guid": "GE00384161JAJPV",
+      "is_premium_only": true,
+      "roles": [
+       "main"
+      ]
+     },
+     {
+      "audio_locale": "ar-SA",
+      "guid": "GE00384161ARSA",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024ARSA",
+      "media_guid": "GE00384161ARSAV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "it-IT",
+      "guid": "GE00384161ITIT",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024ITIT",
+      "media_guid": "GE00384161ITITV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "pl-PL",
+      "guid": "GE00384161PLPL",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024PLPL",
+      "media_guid": "GE00384161PLPLV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "ta-IN",
+      "guid": "GE00384161TAIN",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024TAIN",
+      "media_guid": "GE00384161TAINV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "hi-IN",
+      "guid": "GE00384161HIIN",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024HIIN",
+      "media_guid": "GE00384161HIINV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "te-IN",
+      "guid": "GE00384161TEIN",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024TEIN",
+      "media_guid": "GE00384161TEINV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "de-DE",
+      "guid": "GE00384161DEDE",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024DEDE",
+      "media_guid": "GE00384161DEDEV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "es-419",
+      "guid": "GE00384161ES419",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024ES419",
+      "media_guid": "GE00384161ES419V",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "es-ES",
+      "guid": "GE00384161ESES",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024ESES",
+      "media_guid": "GE00384161ESESV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "fr-FR",
+      "guid": "GE00384161FRFR",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024FRFR",
+      "media_guid": "GE00384161FRFRV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "pt-BR",
+      "guid": "GE00384161PTBR",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024PTBR",
+      "media_guid": "GE00384161PTBRV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "en-US",
+      "guid": "GE00384161ENUS",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024ENUS",
+      "media_guid": "GE00384161ENUSV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     }
+    ],
+    "closed_captions_available": false,
+    "identifier": "GT00383999|S00384024|E7",
+    "availability_status": "premium_only",
+    "roles": [
+     "description",
+     "dub"
+    ],
+    "language_presentation": {
+     "audio_notation": "العربية",
+     "text_notation": "العربية",
+     "is_original_audio": false,
+     "audio_locale": "ar-SA",
+     "text_locale": "ar-SA",
+     "audio_notation_reason": "default",
+     "text_notation_reason": "default"
+    }
+   },
+   "language_presentation": {
+    "audio_notation": "العربية",
+    "text_notation": "العربية",
+    "is_original_audio": false,
+    "audio_locale": "ar-SA",
+    "text_locale": "ar-SA",
+    "audio_notation_reason": "default",
+    "text_notation_reason": "default"
+   }
+  },
+  {
+   "id": "GE00384161PTBR",
+   "external_id": "EPI.GE00384161PTBR",
+   "channel_id": "crunchyroll",
+   "linked_resource_key": "cms:/episodes/GE00384161PTBR",
+   "new": false,
+   "title": "شيطان وقلبه",
+   "description": "يقرر شينبي وساتوكو الفرار من الجزيرة على متن إحدى السفن، لكن الأمر لن يكون سهلًا كما هو متوقع.",
+   "promo_title": "شيطان وقلبه",
+   "promo_description": "يقرر شينبي وساتوكو الفرار من الجزيرة على متن إحدى السفن، لكن الأمر لن يكون سهلًا كما هو متوقع.",
+   "type": "episode",
+   "slug": "",
+   "slug_title": "a-devil-and-his-heart",
+   "episode_metadata": {
+    "series_id": "GT00383999",
+    "series_title": "Firefly Wedding",
+    "series_slug_title": "firefly-wedding",
+    "season_id": "GS00384024PTBR",
+    "season_title": "Season 1",
+    "season_slug_title": "season-1",
+    "season_number": 1,
+    "episode_number": 7,
+    "episode": "7",
+    "sequence_number": 7,
+    "season_display_number": "",
+    "season_sequence_number": 1,
+    "duration_ms": 1375082,
+    "episode_air_date": "2026-11-20T00:00:00.000Z",
+    "upload_date": "2026-11-20T00:00:00.000Z",
+    "availability_starts": "9998-11-30T17:45:00.000Z",
+    "availability_ends": "9998-11-30T17:45:00.000Z",
+    "eligible_region": "SA",
+    "is_premium_only": true,
+    "extended_maturity_rating": {
+     "system": "cr-tv",
+     "rating": "16",
+     "level": "M2",
+     "advisories": []
+    },
+    "maturity_ratings": [
+     "TV-14"
+    ],
+    "content_descriptors": [
+     "العنف الجنسي",
+     "العنف",
+     "الفجور",
+     "التدخين"
+    ],
+    "content_descriptors_with_symbol": [
+     {
+      "label": "العنف الجنسي"
+     },
+     {
+      "label": "العنف"
+     },
+     {
+      "label": "الفجور"
+     },
+     {
+      "label": "التدخين"
+     }
+    ],
+    "is_mature": false,
+    "mature_blocked": false,
+    "available_date": null,
+    "free_available_date": "9998-11-30T17:45:00.000Z",
+    "premium_date": null,
+    "premium_available_date": "2026-12-11T16:00:00.000Z",
+    "is_subbed": true,
+    "is_dubbed": true,
+    "is_clip": false,
+    "available_offline": true,
+    "linked_guid": "",
+    "tenant_categories": [
+     "Romance",
+     "Drama"
+    ],
+    "subtitle_locales": [
+     "ar-SA",
+     "de-DE",
+     "en-US",
+     "es-419",
+     "es-ES",
+     "fr-FR",
+     "id-ID",
+     "it-IT",
+     "ms-MY",
+     "pl-PL",
+     "pt-BR",
+     "ru-RU",
+     "th-TH",
+     "vi-VN",
+     "zh-CN",
+     "zh-HK"
+    ],
+    "availability_notes": "",
+    "audio_locale": "pt-BR",
+    "versions": [
+     {
+      "audio_locale": "ja-JP",
+      "guid": "GE00384161JAJP",
+      "original": true,
+      "variant": "",
+      "season_guid": "GS00384024JAJP",
+      "media_guid": "GE00384161JAJPV",
+      "is_premium_only": true,
+      "roles": [
+       "main"
+      ]
+     },
+     {
+      "audio_locale": "ar-SA",
+      "guid": "GE00384161ARSA",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024ARSA",
+      "media_guid": "GE00384161ARSAV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "it-IT",
+      "guid": "GE00384161ITIT",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024ITIT",
+      "media_guid": "GE00384161ITITV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "pl-PL",
+      "guid": "GE00384161PLPL",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024PLPL",
+      "media_guid": "GE00384161PLPLV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "ta-IN",
+      "guid": "GE00384161TAIN",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024TAIN",
+      "media_guid": "GE00384161TAINV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "hi-IN",
+      "guid": "GE00384161HIIN",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024HIIN",
+      "media_guid": "GE00384161HIINV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "te-IN",
+      "guid": "GE00384161TEIN",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024TEIN",
+      "media_guid": "GE00384161TEINV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "de-DE",
+      "guid": "GE00384161DEDE",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024DEDE",
+      "media_guid": "GE00384161DEDEV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "es-419",
+      "guid": "GE00384161ES419",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024ES419",
+      "media_guid": "GE00384161ES419V",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "es-ES",
+      "guid": "GE00384161ESES",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024ESES",
+      "media_guid": "GE00384161ESESV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "fr-FR",
+      "guid": "GE00384161FRFR",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024FRFR",
+      "media_guid": "GE00384161FRFRV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "pt-BR",
+      "guid": "GE00384161PTBR",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024PTBR",
+      "media_guid": "GE00384161PTBRV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "en-US",
+      "guid": "GE00384161ENUS",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024ENUS",
+      "media_guid": "GE00384161ENUSV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     }
+    ],
+    "closed_captions_available": false,
+    "identifier": "GT00383999|S00384024|E7",
+    "availability_status": "premium_only",
+    "roles": [
+     "description",
+     "dub"
+    ],
+    "language_presentation": {
+     "audio_notation": "العربية",
+     "text_notation": "العربية",
+     "is_original_audio": false,
+     "audio_locale": "ar-SA",
+     "text_locale": "ar-SA",
+     "audio_notation_reason": "default",
+     "text_notation_reason": "default"
+    }
+   },
+   "language_presentation": {
+    "audio_notation": "العربية",
+    "text_notation": "العربية",
+    "is_original_audio": false,
+    "audio_locale": "ar-SA",
+    "text_locale": "ar-SA",
+    "audio_notation_reason": "default",
+    "text_notation_reason": "default"
+   }
+  },
+  {
+   "id": "GE00384161TAIN",
+   "external_id": "EPI.GE00384161TAIN",
+   "channel_id": "crunchyroll",
+   "linked_resource_key": "cms:/episodes/GE00384161TAIN",
+   "new": false,
+   "title": "شيطان وقلبه",
+   "description": "يقرر شينبي وساتوكو الفرار من الجزيرة على متن إحدى السفن، لكن الأمر لن يكون سهلًا كما هو متوقع.",
+   "promo_title": "شيطان وقلبه",
+   "promo_description": "يقرر شينبي وساتوكو الفرار من الجزيرة على متن إحدى السفن، لكن الأمر لن يكون سهلًا كما هو متوقع.",
+   "type": "episode",
+   "slug": "",
+   "slug_title": "a-devil-and-his-heart",
+   "episode_metadata": {
+    "series_id": "GT00383999",
+    "series_title": "Firefly Wedding",
+    "series_slug_title": "firefly-wedding",
+    "season_id": "GS00384024TAIN",
+    "season_title": "Season 1",
+    "season_slug_title": "season-1",
+    "season_number": 1,
+    "episode_number": 7,
+    "episode": "7",
+    "sequence_number": 7,
+    "season_display_number": "",
+    "season_sequence_number": 1,
+    "duration_ms": 1375082,
+    "episode_air_date": "2026-11-20T00:00:00.000Z",
+    "upload_date": "2026-11-20T00:00:00.000Z",
+    "availability_starts": "9998-11-30T17:45:00.000Z",
+    "availability_ends": "9998-11-30T17:45:00.000Z",
+    "eligible_region": "SA",
+    "is_premium_only": true,
+    "extended_maturity_rating": {
+     "system": "cr-tv",
+     "rating": "16",
+     "level": "M2",
+     "advisories": []
+    },
+    "maturity_ratings": [
+     "TV-14"
+    ],
+    "content_descriptors": [
+     "العنف الجنسي",
+     "العنف",
+     "الفجور",
+     "التدخين"
+    ],
+    "content_descriptors_with_symbol": [
+     {
+      "label": "العنف الجنسي"
+     },
+     {
+      "label": "العنف"
+     },
+     {
+      "label": "الفجور"
+     },
+     {
+      "label": "التدخين"
+     }
+    ],
+    "is_mature": false,
+    "mature_blocked": false,
+    "available_date": null,
+    "free_available_date": "9998-11-30T17:45:00.000Z",
+    "premium_date": null,
+    "premium_available_date": "2026-12-11T16:00:00.000Z",
+    "is_subbed": true,
+    "is_dubbed": true,
+    "is_clip": false,
+    "available_offline": true,
+    "linked_guid": "",
+    "tenant_categories": [
+     "Romance",
+     "Drama"
+    ],
+    "subtitle_locales": [
+     "ar-SA",
+     "de-DE",
+     "en-US",
+     "es-419",
+     "es-ES",
+     "fr-FR",
+     "id-ID",
+     "it-IT",
+     "ms-MY",
+     "pl-PL",
+     "pt-BR",
+     "ru-RU",
+     "th-TH",
+     "vi-VN",
+     "zh-CN",
+     "zh-HK",
+     "ta-IN"
+    ],
+    "availability_notes": "",
+    "audio_locale": "ta-IN",
+    "versions": [
+     {
+      "audio_locale": "ja-JP",
+      "guid": "GE00384161JAJP",
+      "original": true,
+      "variant": "",
+      "season_guid": "GS00384024JAJP",
+      "media_guid": "GE00384161JAJPV",
+      "is_premium_only": true,
+      "roles": [
+       "main"
+      ]
+     },
+     {
+      "audio_locale": "ar-SA",
+      "guid": "GE00384161ARSA",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024ARSA",
+      "media_guid": "GE00384161ARSAV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "it-IT",
+      "guid": "GE00384161ITIT",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024ITIT",
+      "media_guid": "GE00384161ITITV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "pl-PL",
+      "guid": "GE00384161PLPL",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024PLPL",
+      "media_guid": "GE00384161PLPLV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "ta-IN",
+      "guid": "GE00384161TAIN",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024TAIN",
+      "media_guid": "GE00384161TAINV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "hi-IN",
+      "guid": "GE00384161HIIN",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024HIIN",
+      "media_guid": "GE00384161HIINV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "te-IN",
+      "guid": "GE00384161TEIN",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024TEIN",
+      "media_guid": "GE00384161TEINV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "de-DE",
+      "guid": "GE00384161DEDE",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024DEDE",
+      "media_guid": "GE00384161DEDEV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "es-419",
+      "guid": "GE00384161ES419",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024ES419",
+      "media_guid": "GE00384161ES419V",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "es-ES",
+      "guid": "GE00384161ESES",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024ESES",
+      "media_guid": "GE00384161ESESV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "fr-FR",
+      "guid": "GE00384161FRFR",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024FRFR",
+      "media_guid": "GE00384161FRFRV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "pt-BR",
+      "guid": "GE00384161PTBR",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024PTBR",
+      "media_guid": "GE00384161PTBRV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "en-US",
+      "guid": "GE00384161ENUS",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024ENUS",
+      "media_guid": "GE00384161ENUSV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     }
+    ],
+    "closed_captions_available": false,
+    "identifier": "GT00383999|S00384024|E7",
+    "availability_status": "premium_only",
+    "roles": [
+     "dub"
+    ],
+    "language_presentation": {
+     "audio_notation": "العربية",
+     "text_notation": "العربية",
+     "is_original_audio": false,
+     "audio_locale": "ar-SA",
+     "text_locale": "ar-SA",
+     "audio_notation_reason": "default",
+     "text_notation_reason": "default"
+    }
+   },
+   "language_presentation": {
+    "audio_notation": "العربية",
+    "text_notation": "العربية",
+    "is_original_audio": false,
+    "audio_locale": "ar-SA",
+    "text_locale": "ar-SA",
+    "audio_notation_reason": "default",
+    "text_notation_reason": "default"
+   }
+  },
+  {
+   "id": "GE00384161ENUS",
+   "external_id": "EPI.GE00384161ENUS",
+   "channel_id": "crunchyroll",
+   "linked_resource_key": "cms:/episodes/GE00384161ENUS",
+   "new": false,
+   "title": "شيطان وقلبه",
+   "description": "يقرر شينبي وساتوكو الفرار من الجزيرة على متن إحدى السفن، لكن الأمر لن يكون سهلًا كما هو متوقع.",
+   "promo_title": "شيطان وقلبه",
+   "promo_description": "يقرر شينبي وساتوكو الفرار من الجزيرة على متن إحدى السفن، لكن الأمر لن يكون سهلًا كما هو متوقع.",
+   "type": "episode",
+   "slug": "",
+   "slug_title": "a-devil-and-his-heart",
+   "episode_metadata": {
+    "series_id": "GT00383999",
+    "series_title": "Firefly Wedding",
+    "series_slug_title": "firefly-wedding",
+    "season_id": "GS00384024ENUS",
+    "season_title": "Season 1",
+    "season_slug_title": "season-1",
+    "season_number": 1,
+    "episode_number": 7,
+    "episode": "7",
+    "sequence_number": 7,
+    "season_display_number": "",
+    "season_sequence_number": 1,
+    "duration_ms": 1375082,
+    "episode_air_date": "2026-11-20T00:00:00.000Z",
+    "upload_date": "2026-11-20T00:00:00.000Z",
+    "availability_starts": "9998-11-30T17:45:00.000Z",
+    "availability_ends": "9998-11-30T17:45:00.000Z",
+    "eligible_region": "SA",
+    "is_premium_only": true,
+    "extended_maturity_rating": {
+     "system": "cr-tv",
+     "rating": "16",
+     "level": "M2",
+     "advisories": []
+    },
+    "maturity_ratings": [
+     "TV-14"
+    ],
+    "content_descriptors": [
+     "العنف الجنسي",
+     "العنف",
+     "الفجور",
+     "التدخين"
+    ],
+    "content_descriptors_with_symbol": [
+     {
+      "label": "العنف الجنسي"
+     },
+     {
+      "label": "العنف"
+     },
+     {
+      "label": "الفجور"
+     },
+     {
+      "label": "التدخين"
+     }
+    ],
+    "is_mature": false,
+    "mature_blocked": false,
+    "available_date": null,
+    "free_available_date": "9998-11-30T17:45:00.000Z",
+    "premium_date": null,
+    "premium_available_date": "2026-12-11T16:00:00.000Z",
+    "is_subbed": true,
+    "is_dubbed": true,
+    "is_clip": false,
+    "available_offline": true,
+    "linked_guid": "",
+    "tenant_categories": [
+     "Romance",
+     "Drama"
+    ],
+    "subtitle_locales": [
+     "ar-SA",
+     "de-DE",
+     "en-US",
+     "es-419",
+     "es-ES",
+     "fr-FR",
+     "id-ID",
+     "it-IT",
+     "ms-MY",
+     "pl-PL",
+     "pt-BR",
+     "ru-RU",
+     "th-TH",
+     "vi-VN",
+     "zh-CN",
+     "zh-HK"
+    ],
+    "availability_notes": "",
+    "audio_locale": "en-US",
+    "versions": [
+     {
+      "audio_locale": "ja-JP",
+      "guid": "GE00384161JAJP",
+      "original": true,
+      "variant": "",
+      "season_guid": "GS00384024JAJP",
+      "media_guid": "GE00384161JAJPV",
+      "is_premium_only": true,
+      "roles": [
+       "main"
+      ]
+     },
+     {
+      "audio_locale": "ar-SA",
+      "guid": "GE00384161ARSA",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024ARSA",
+      "media_guid": "GE00384161ARSAV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "it-IT",
+      "guid": "GE00384161ITIT",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024ITIT",
+      "media_guid": "GE00384161ITITV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "pl-PL",
+      "guid": "GE00384161PLPL",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024PLPL",
+      "media_guid": "GE00384161PLPLV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "ta-IN",
+      "guid": "GE00384161TAIN",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024TAIN",
+      "media_guid": "GE00384161TAINV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "hi-IN",
+      "guid": "GE00384161HIIN",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024HIIN",
+      "media_guid": "GE00384161HIINV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "te-IN",
+      "guid": "GE00384161TEIN",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024TEIN",
+      "media_guid": "GE00384161TEINV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "de-DE",
+      "guid": "GE00384161DEDE",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024DEDE",
+      "media_guid": "GE00384161DEDEV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "es-419",
+      "guid": "GE00384161ES419",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024ES419",
+      "media_guid": "GE00384161ES419V",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "es-ES",
+      "guid": "GE00384161ESES",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024ESES",
+      "media_guid": "GE00384161ESESV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "fr-FR",
+      "guid": "GE00384161FRFR",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024FRFR",
+      "media_guid": "GE00384161FRFRV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "pt-BR",
+      "guid": "GE00384161PTBR",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024PTBR",
+      "media_guid": "GE00384161PTBRV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "en-US",
+      "guid": "GE00384161ENUS",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024ENUS",
+      "media_guid": "GE00384161ENUSV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     }
+    ],
+    "closed_captions_available": false,
+    "identifier": "GT00383999|S00384024|E7",
+    "availability_status": "premium_only",
+    "roles": [
+     "description",
+     "dub"
+    ],
+    "language_presentation": {
+     "audio_notation": "العربية",
+     "text_notation": "العربية",
+     "is_original_audio": false,
+     "audio_locale": "ar-SA",
+     "text_locale": "ar-SA",
+     "audio_notation_reason": "default",
+     "text_notation_reason": "default"
+    }
+   },
+   "language_presentation": {
+    "audio_notation": "العربية",
+    "text_notation": "العربية",
+    "is_original_audio": false,
+    "audio_locale": "ar-SA",
+    "text_locale": "ar-SA",
+    "audio_notation_reason": "default",
+    "text_notation_reason": "default"
+   }
+  },
+  {
+   "id": "GE00384161PLPL",
+   "external_id": "EPI.GE00384161PLPL",
+   "channel_id": "crunchyroll",
+   "linked_resource_key": "cms:/episodes/GE00384161PLPL",
+   "new": false,
+   "title": "شيطان وقلبه",
+   "description": "يقرر شينبي وساتوكو الفرار من الجزيرة على متن إحدى السفن، لكن الأمر لن يكون سهلًا كما هو متوقع.",
+   "promo_title": "شيطان وقلبه",
+   "promo_description": "يقرر شينبي وساتوكو الفرار من الجزيرة على متن إحدى السفن، لكن الأمر لن يكون سهلًا كما هو متوقع.",
+   "type": "episode",
+   "slug": "",
+   "slug_title": "a-devil-and-his-heart",
+   "episode_metadata": {
+    "series_id": "GT00383999",
+    "series_title": "Firefly Wedding",
+    "series_slug_title": "firefly-wedding",
+    "season_id": "GS00384024PLPL",
+    "season_title": "Season 1",
+    "season_slug_title": "season-1",
+    "season_number": 1,
+    "episode_number": 7,
+    "episode": "7",
+    "sequence_number": 7,
+    "season_display_number": "",
+    "season_sequence_number": 1,
+    "duration_ms": 1375082,
+    "episode_air_date": "2026-11-20T00:00:00.000Z",
+    "upload_date": "2026-11-20T00:00:00.000Z",
+    "availability_starts": "9998-11-30T17:45:00.000Z",
+    "availability_ends": "9998-11-30T17:45:00.000Z",
+    "eligible_region": "SA",
+    "is_premium_only": true,
+    "extended_maturity_rating": {
+     "system": "cr-tv",
+     "rating": "16",
+     "level": "M2",
+     "advisories": []
+    },
+    "maturity_ratings": [
+     "TV-14"
+    ],
+    "content_descriptors": [
+     "العنف الجنسي",
+     "العنف",
+     "الفجور",
+     "التدخين"
+    ],
+    "content_descriptors_with_symbol": [
+     {
+      "label": "العنف الجنسي"
+     },
+     {
+      "label": "العنف"
+     },
+     {
+      "label": "الفجور"
+     },
+     {
+      "label": "التدخين"
+     }
+    ],
+    "is_mature": false,
+    "mature_blocked": false,
+    "available_date": null,
+    "free_available_date": "9998-11-30T17:45:00.000Z",
+    "premium_date": null,
+    "premium_available_date": "2026-12-11T16:00:00.000Z",
+    "is_subbed": true,
+    "is_dubbed": true,
+    "is_clip": false,
+    "available_offline": true,
+    "linked_guid": "",
+    "tenant_categories": [
+     "Romance",
+     "Drama"
+    ],
+    "subtitle_locales": [
+     "ar-SA",
+     "de-DE",
+     "en-US",
+     "es-419",
+     "es-ES",
+     "fr-FR",
+     "id-ID",
+     "it-IT",
+     "ms-MY",
+     "pl-PL",
+     "pt-BR",
+     "ru-RU",
+     "th-TH",
+     "vi-VN",
+     "zh-CN",
+     "zh-HK"
+    ],
+    "availability_notes": "",
+    "audio_locale": "pl-PL",
+    "versions": [
+     {
+      "audio_locale": "ja-JP",
+      "guid": "GE00384161JAJP",
+      "original": true,
+      "variant": "",
+      "season_guid": "GS00384024JAJP",
+      "media_guid": "GE00384161JAJPV",
+      "is_premium_only": true,
+      "roles": [
+       "main"
+      ]
+     },
+     {
+      "audio_locale": "ar-SA",
+      "guid": "GE00384161ARSA",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024ARSA",
+      "media_guid": "GE00384161ARSAV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "it-IT",
+      "guid": "GE00384161ITIT",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024ITIT",
+      "media_guid": "GE00384161ITITV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "pl-PL",
+      "guid": "GE00384161PLPL",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024PLPL",
+      "media_guid": "GE00384161PLPLV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "ta-IN",
+      "guid": "GE00384161TAIN",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024TAIN",
+      "media_guid": "GE00384161TAINV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "hi-IN",
+      "guid": "GE00384161HIIN",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024HIIN",
+      "media_guid": "GE00384161HIINV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "te-IN",
+      "guid": "GE00384161TEIN",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024TEIN",
+      "media_guid": "GE00384161TEINV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "de-DE",
+      "guid": "GE00384161DEDE",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024DEDE",
+      "media_guid": "GE00384161DEDEV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "es-419",
+      "guid": "GE00384161ES419",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024ES419",
+      "media_guid": "GE00384161ES419V",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "es-ES",
+      "guid": "GE00384161ESES",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024ESES",
+      "media_guid": "GE00384161ESESV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "fr-FR",
+      "guid": "GE00384161FRFR",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024FRFR",
+      "media_guid": "GE00384161FRFRV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "pt-BR",
+      "guid": "GE00384161PTBR",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024PTBR",
+      "media_guid": "GE00384161PTBRV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "en-US",
+      "guid": "GE00384161ENUS",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024ENUS",
+      "media_guid": "GE00384161ENUSV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     }
+    ],
+    "closed_captions_available": false,
+    "identifier": "GT00383999|S00384024|E7",
+    "availability_status": "premium_only",
+    "roles": [
+     "description",
+     "dub"
+    ],
+    "language_presentation": {
+     "audio_notation": "العربية",
+     "text_notation": "العربية",
+     "is_original_audio": false,
+     "audio_locale": "ar-SA",
+     "text_locale": "ar-SA",
+     "audio_notation_reason": "default",
+     "text_notation_reason": "default"
+    }
+   },
+   "language_presentation": {
+    "audio_notation": "العربية",
+    "text_notation": "العربية",
+    "is_original_audio": false,
+    "audio_locale": "ar-SA",
+    "text_locale": "ar-SA",
+    "audio_notation_reason": "default",
+    "text_notation_reason": "default"
+   }
+  },
+  {
+   "id": "GE00384162ENUS",
+   "external_id": "EPI.GE00384162ENUS",
+   "channel_id": "crunchyroll",
+   "linked_resource_key": "cms:/episodes/GE00384162ENUS",
+   "new": false,
+   "title": "الحارس الشخصيّ",
+   "description": "تتحسّن حالة شينبي تدريجيًا ويكتشف ما فعلته ساتوكو من أجله قبل أن يأتيهم زائر غير متوقع",
+   "promo_title": "الحارس الشخصيّ",
+   "promo_description": "تتحسّن حالة شينبي تدريجيًا ويكتشف ما فعلته ساتوكو من أجله قبل أن يأتيهم زائر غير متوقع",
+   "type": "episode",
+   "slug": "",
+   "slug_title": "the-bodyguard",
+   "episode_metadata": {
+    "series_id": "GT00383999",
+    "series_title": "Firefly Wedding",
+    "series_slug_title": "firefly-wedding",
+    "season_id": "GS00384024ENUS",
+    "season_title": "Season 1",
+    "season_slug_title": "season-1",
+    "season_number": 1,
+    "episode_number": 8,
+    "episode": "8",
+    "sequence_number": 8,
+    "season_display_number": "",
+    "season_sequence_number": 1,
+    "duration_ms": 1374998,
+    "episode_air_date": "2026-11-27T00:00:00.000Z",
+    "upload_date": "2026-11-27T00:00:00.000Z",
+    "availability_starts": "9998-11-30T17:45:00.000Z",
+    "availability_ends": "9998-11-30T17:45:00.000Z",
+    "eligible_region": "SA",
+    "is_premium_only": true,
+    "extended_maturity_rating": {
+     "system": "cr-tv",
+     "rating": "16",
+     "level": "M2",
+     "advisories": []
+    },
+    "maturity_ratings": [
+     "TV-14"
+    ],
+    "content_descriptors": [
+     "العنف الجنسي",
+     "العنف",
+     "الفجور",
+     "التدخين"
+    ],
+    "content_descriptors_with_symbol": [
+     {
+      "label": "العنف الجنسي"
+     },
+     {
+      "label": "العنف"
+     },
+     {
+      "label": "الفجور"
+     },
+     {
+      "label": "التدخين"
+     }
+    ],
+    "is_mature": false,
+    "mature_blocked": false,
+    "available_date": null,
+    "free_available_date": "9998-11-30T17:45:00.000Z",
+    "premium_date": null,
+    "premium_available_date": "2026-12-11T16:00:00.000Z",
+    "is_subbed": true,
+    "is_dubbed": true,
+    "is_clip": false,
+    "available_offline": true,
+    "linked_guid": "",
+    "tenant_categories": [
+     "Romance",
+     "Drama"
+    ],
+    "subtitle_locales": [
+     "ar-SA",
+     "de-DE",
+     "en-US",
+     "es-419",
+     "es-ES",
+     "fr-FR",
+     "id-ID",
+     "it-IT",
+     "ms-MY",
+     "pl-PL",
+     "pt-BR",
+     "ru-RU",
+     "th-TH",
+     "vi-VN",
+     "zh-CN",
+     "zh-HK"
+    ],
+    "availability_notes": "",
+    "audio_locale": "en-US",
+    "versions": [
+     {
+      "audio_locale": "ja-JP",
+      "guid": "GE00384162JAJP",
+      "original": true,
+      "variant": "",
+      "season_guid": "GS00384024JAJP",
+      "media_guid": "GE00384162JAJPV",
+      "is_premium_only": true,
+      "roles": [
+       "main"
+      ]
+     },
+     {
+      "audio_locale": "en-US",
+      "guid": "GE00384162ENUS",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024ENUS",
+      "media_guid": "GE00384162ENUSV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     }
+    ],
+    "closed_captions_available": false,
+    "identifier": "GT00383999|S00384024|E8",
+    "availability_status": "premium_only",
+    "roles": [
+     "description",
+     "dub"
+    ],
+    "language_presentation": {
+     "audio_notation": "",
+     "text_notation": "العربية",
+     "text_locale": "ar-SA",
+     "text_notation_reason": "default"
+    }
+   },
+   "language_presentation": {
+    "audio_notation": "",
+    "text_notation": "العربية",
+    "text_locale": "ar-SA",
+    "text_notation_reason": "default"
+   }
+  },
+  {
+   "id": "GE00384161ES419",
+   "external_id": "EPI.GE00384161ES419",
+   "channel_id": "crunchyroll",
+   "linked_resource_key": "cms:/episodes/GE00384161ES419",
+   "new": false,
+   "title": "شيطان وقلبه",
+   "description": "يقرر شينبي وساتوكو الفرار من الجزيرة على متن إحدى السفن، لكن الأمر لن يكون سهلًا كما هو متوقع.",
+   "promo_title": "شيطان وقلبه",
+   "promo_description": "يقرر شينبي وساتوكو الفرار من الجزيرة على متن إحدى السفن، لكن الأمر لن يكون سهلًا كما هو متوقع.",
+   "type": "episode",
+   "slug": "",
+   "slug_title": "a-devil-and-his-heart",
+   "episode_metadata": {
+    "series_id": "GT00383999",
+    "series_title": "Firefly Wedding",
+    "series_slug_title": "firefly-wedding",
+    "season_id": "GS00384024ES419",
+    "season_title": "Season 1",
+    "season_slug_title": "season-1",
+    "season_number": 1,
+    "episode_number": 7,
+    "episode": "7",
+    "sequence_number": 7,
+    "season_display_number": "",
+    "season_sequence_number": 1,
+    "duration_ms": 1375082,
+    "episode_air_date": "2026-11-20T00:00:00.000Z",
+    "upload_date": "2026-11-20T00:00:00.000Z",
+    "availability_starts": "9998-11-30T17:45:00.000Z",
+    "availability_ends": "9998-11-30T17:45:00.000Z",
+    "eligible_region": "SA",
+    "is_premium_only": true,
+    "extended_maturity_rating": {
+     "system": "cr-tv",
+     "rating": "16",
+     "level": "M2",
+     "advisories": []
+    },
+    "maturity_ratings": [
+     "TV-14"
+    ],
+    "content_descriptors": [
+     "العنف الجنسي",
+     "العنف",
+     "الفجور",
+     "التدخين"
+    ],
+    "content_descriptors_with_symbol": [
+     {
+      "label": "العنف الجنسي"
+     },
+     {
+      "label": "العنف"
+     },
+     {
+      "label": "الفجور"
+     },
+     {
+      "label": "التدخين"
+     }
+    ],
+    "is_mature": false,
+    "mature_blocked": false,
+    "available_date": null,
+    "free_available_date": "9998-11-30T17:45:00.000Z",
+    "premium_date": null,
+    "premium_available_date": "2026-12-11T16:00:00.000Z",
+    "is_subbed": true,
+    "is_dubbed": true,
+    "is_clip": false,
+    "available_offline": true,
+    "linked_guid": "",
+    "tenant_categories": [
+     "Romance",
+     "Drama"
+    ],
+    "subtitle_locales": [
+     "ar-SA",
+     "de-DE",
+     "en-US",
+     "es-419",
+     "es-ES",
+     "fr-FR",
+     "id-ID",
+     "it-IT",
+     "ms-MY",
+     "pl-PL",
+     "pt-BR",
+     "ru-RU",
+     "th-TH",
+     "vi-VN",
+     "zh-CN",
+     "zh-HK",
+     "es-419"
+    ],
+    "availability_notes": "",
+    "audio_locale": "es-419",
+    "versions": [
+     {
+      "audio_locale": "ja-JP",
+      "guid": "GE00384161JAJP",
+      "original": true,
+      "variant": "",
+      "season_guid": "GS00384024JAJP",
+      "media_guid": "GE00384161JAJPV",
+      "is_premium_only": true,
+      "roles": [
+       "main"
+      ]
+     },
+     {
+      "audio_locale": "ar-SA",
+      "guid": "GE00384161ARSA",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024ARSA",
+      "media_guid": "GE00384161ARSAV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "it-IT",
+      "guid": "GE00384161ITIT",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024ITIT",
+      "media_guid": "GE00384161ITITV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "pl-PL",
+      "guid": "GE00384161PLPL",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024PLPL",
+      "media_guid": "GE00384161PLPLV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "ta-IN",
+      "guid": "GE00384161TAIN",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024TAIN",
+      "media_guid": "GE00384161TAINV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "hi-IN",
+      "guid": "GE00384161HIIN",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024HIIN",
+      "media_guid": "GE00384161HIINV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "te-IN",
+      "guid": "GE00384161TEIN",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024TEIN",
+      "media_guid": "GE00384161TEINV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "de-DE",
+      "guid": "GE00384161DEDE",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024DEDE",
+      "media_guid": "GE00384161DEDEV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "es-419",
+      "guid": "GE00384161ES419",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024ES419",
+      "media_guid": "GE00384161ES419V",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "es-ES",
+      "guid": "GE00384161ESES",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024ESES",
+      "media_guid": "GE00384161ESESV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "fr-FR",
+      "guid": "GE00384161FRFR",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024FRFR",
+      "media_guid": "GE00384161FRFRV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "pt-BR",
+      "guid": "GE00384161PTBR",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024PTBR",
+      "media_guid": "GE00384161PTBRV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "en-US",
+      "guid": "GE00384161ENUS",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024ENUS",
+      "media_guid": "GE00384161ENUSV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     }
+    ],
+    "closed_captions_available": false,
+    "identifier": "GT00383999|S00384024|E7",
+    "availability_status": "premium_only",
+    "roles": [
+     "description",
+     "dub"
+    ],
+    "language_presentation": {
+     "audio_notation": "العربية",
+     "text_notation": "العربية",
+     "is_original_audio": false,
+     "audio_locale": "ar-SA",
+     "text_locale": "ar-SA",
+     "audio_notation_reason": "default",
+     "text_notation_reason": "default"
+    }
+   },
+   "language_presentation": {
+    "audio_notation": "العربية",
+    "text_notation": "العربية",
+    "is_original_audio": false,
+    "audio_locale": "ar-SA",
+    "text_locale": "ar-SA",
+    "audio_notation_reason": "default",
+    "text_notation_reason": "default"
+   }
+  },
+  {
+   "id": "GE00384161TEIN",
+   "external_id": "EPI.GE00384161TEIN",
+   "channel_id": "crunchyroll",
+   "linked_resource_key": "cms:/episodes/GE00384161TEIN",
+   "new": false,
+   "title": "شيطان وقلبه",
+   "description": "يقرر شينبي وساتوكو الفرار من الجزيرة على متن إحدى السفن، لكن الأمر لن يكون سهلًا كما هو متوقع.",
+   "promo_title": "شيطان وقلبه",
+   "promo_description": "يقرر شينبي وساتوكو الفرار من الجزيرة على متن إحدى السفن، لكن الأمر لن يكون سهلًا كما هو متوقع.",
+   "type": "episode",
+   "slug": "",
+   "slug_title": "a-devil-and-his-heart",
+   "episode_metadata": {
+    "series_id": "GT00383999",
+    "series_title": "Firefly Wedding",
+    "series_slug_title": "firefly-wedding",
+    "season_id": "GS00384024TEIN",
+    "season_title": "Season 1",
+    "season_slug_title": "season-1",
+    "season_number": 1,
+    "episode_number": 7,
+    "episode": "7",
+    "sequence_number": 7,
+    "season_display_number": "",
+    "season_sequence_number": 1,
+    "duration_ms": 1375082,
+    "episode_air_date": "2026-11-20T00:00:00.000Z",
+    "upload_date": "2026-11-20T00:00:00.000Z",
+    "availability_starts": "9998-11-30T17:45:00.000Z",
+    "availability_ends": "9998-11-30T17:45:00.000Z",
+    "eligible_region": "SA",
+    "is_premium_only": true,
+    "extended_maturity_rating": {
+     "system": "cr-tv",
+     "rating": "16",
+     "level": "M2",
+     "advisories": []
+    },
+    "maturity_ratings": [
+     "TV-14"
+    ],
+    "content_descriptors": [
+     "العنف الجنسي",
+     "العنف",
+     "الفجور",
+     "التدخين"
+    ],
+    "content_descriptors_with_symbol": [
+     {
+      "label": "العنف الجنسي"
+     },
+     {
+      "label": "العنف"
+     },
+     {
+      "label": "الفجور"
+     },
+     {
+      "label": "التدخين"
+     }
+    ],
+    "is_mature": false,
+    "mature_blocked": false,
+    "available_date": null,
+    "free_available_date": "9998-11-30T17:45:00.000Z",
+    "premium_date": null,
+    "premium_available_date": "2026-12-11T16:00:00.000Z",
+    "is_subbed": true,
+    "is_dubbed": true,
+    "is_clip": false,
+    "available_offline": true,
+    "linked_guid": "",
+    "tenant_categories": [
+     "Romance",
+     "Drama"
+    ],
+    "subtitle_locales": [
+     "ar-SA",
+     "de-DE",
+     "en-US",
+     "es-419",
+     "es-ES",
+     "fr-FR",
+     "id-ID",
+     "it-IT",
+     "ms-MY",
+     "pl-PL",
+     "pt-BR",
+     "ru-RU",
+     "th-TH",
+     "vi-VN",
+     "zh-CN",
+     "zh-HK",
+     "te-IN"
+    ],
+    "availability_notes": "",
+    "audio_locale": "te-IN",
+    "versions": [
+     {
+      "audio_locale": "ja-JP",
+      "guid": "GE00384161JAJP",
+      "original": true,
+      "variant": "",
+      "season_guid": "GS00384024JAJP",
+      "media_guid": "GE00384161JAJPV",
+      "is_premium_only": true,
+      "roles": [
+       "main"
+      ]
+     },
+     {
+      "audio_locale": "ar-SA",
+      "guid": "GE00384161ARSA",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024ARSA",
+      "media_guid": "GE00384161ARSAV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "it-IT",
+      "guid": "GE00384161ITIT",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024ITIT",
+      "media_guid": "GE00384161ITITV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "pl-PL",
+      "guid": "GE00384161PLPL",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024PLPL",
+      "media_guid": "GE00384161PLPLV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "ta-IN",
+      "guid": "GE00384161TAIN",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024TAIN",
+      "media_guid": "GE00384161TAINV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "hi-IN",
+      "guid": "GE00384161HIIN",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024HIIN",
+      "media_guid": "GE00384161HIINV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "te-IN",
+      "guid": "GE00384161TEIN",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024TEIN",
+      "media_guid": "GE00384161TEINV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "de-DE",
+      "guid": "GE00384161DEDE",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024DEDE",
+      "media_guid": "GE00384161DEDEV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "es-419",
+      "guid": "GE00384161ES419",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024ES419",
+      "media_guid": "GE00384161ES419V",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "es-ES",
+      "guid": "GE00384161ESES",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024ESES",
+      "media_guid": "GE00384161ESESV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "fr-FR",
+      "guid": "GE00384161FRFR",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024FRFR",
+      "media_guid": "GE00384161FRFRV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "pt-BR",
+      "guid": "GE00384161PTBR",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024PTBR",
+      "media_guid": "GE00384161PTBRV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "en-US",
+      "guid": "GE00384161ENUS",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024ENUS",
+      "media_guid": "GE00384161ENUSV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     }
+    ],
+    "closed_captions_available": false,
+    "identifier": "GT00383999|S00384024|E7",
+    "availability_status": "premium_only",
+    "roles": [
+     "dub"
+    ],
+    "language_presentation": {
+     "audio_notation": "العربية",
+     "text_notation": "العربية",
+     "is_original_audio": false,
+     "audio_locale": "ar-SA",
+     "text_locale": "ar-SA",
+     "audio_notation_reason": "default",
+     "text_notation_reason": "default"
+    }
+   },
+   "language_presentation": {
+    "audio_notation": "العربية",
+    "text_notation": "العربية",
+    "is_original_audio": false,
+    "audio_locale": "ar-SA",
+    "text_locale": "ar-SA",
+    "audio_notation_reason": "default",
+    "text_notation_reason": "default"
+   }
+  },
+  {
+   "id": "GE00384161ESES",
+   "external_id": "EPI.GE00384161ESES",
+   "channel_id": "crunchyroll",
+   "linked_resource_key": "cms:/episodes/GE00384161ESES",
+   "new": false,
+   "title": "شيطان وقلبه",
+   "description": "يقرر شينبي وساتوكو الفرار من الجزيرة على متن إحدى السفن، لكن الأمر لن يكون سهلًا كما هو متوقع.",
+   "promo_title": "شيطان وقلبه",
+   "promo_description": "يقرر شينبي وساتوكو الفرار من الجزيرة على متن إحدى السفن، لكن الأمر لن يكون سهلًا كما هو متوقع.",
+   "type": "episode",
+   "slug": "",
+   "slug_title": "a-devil-and-his-heart",
+   "episode_metadata": {
+    "series_id": "GT00383999",
+    "series_title": "Firefly Wedding",
+    "series_slug_title": "firefly-wedding",
+    "season_id": "GS00384024ESES",
+    "season_title": "Season 1",
+    "season_slug_title": "season-1",
+    "season_number": 1,
+    "episode_number": 7,
+    "episode": "7",
+    "sequence_number": 7,
+    "season_display_number": "",
+    "season_sequence_number": 1,
+    "duration_ms": 1375082,
+    "episode_air_date": "2026-11-20T00:00:00.000Z",
+    "upload_date": "2026-11-20T00:00:00.000Z",
+    "availability_starts": "9998-11-30T17:45:00.000Z",
+    "availability_ends": "9998-11-30T17:45:00.000Z",
+    "eligible_region": "SA",
+    "is_premium_only": true,
+    "extended_maturity_rating": {
+     "system": "cr-tv",
+     "rating": "16",
+     "level": "M2",
+     "advisories": []
+    },
+    "maturity_ratings": [
+     "TV-14"
+    ],
+    "content_descriptors": [
+     "العنف الجنسي",
+     "العنف",
+     "الفجور",
+     "التدخين"
+    ],
+    "content_descriptors_with_symbol": [
+     {
+      "label": "العنف الجنسي"
+     },
+     {
+      "label": "العنف"
+     },
+     {
+      "label": "الفجور"
+     },
+     {
+      "label": "التدخين"
+     }
+    ],
+    "is_mature": false,
+    "mature_blocked": false,
+    "available_date": null,
+    "free_available_date": "9998-11-30T17:45:00.000Z",
+    "premium_date": null,
+    "premium_available_date": "2026-12-11T16:00:00.000Z",
+    "is_subbed": true,
+    "is_dubbed": true,
+    "is_clip": false,
+    "available_offline": true,
+    "linked_guid": "",
+    "tenant_categories": [
+     "Romance",
+     "Drama"
+    ],
+    "subtitle_locales": [
+     "ar-SA",
+     "de-DE",
+     "en-US",
+     "es-419",
+     "es-ES",
+     "fr-FR",
+     "id-ID",
+     "it-IT",
+     "ms-MY",
+     "pl-PL",
+     "pt-BR",
+     "ru-RU",
+     "th-TH",
+     "vi-VN",
+     "zh-CN",
+     "zh-HK"
+    ],
+    "availability_notes": "",
+    "audio_locale": "es-ES",
+    "versions": [
+     {
+      "audio_locale": "ja-JP",
+      "guid": "GE00384161JAJP",
+      "original": true,
+      "variant": "",
+      "season_guid": "GS00384024JAJP",
+      "media_guid": "GE00384161JAJPV",
+      "is_premium_only": true,
+      "roles": [
+       "main"
+      ]
+     },
+     {
+      "audio_locale": "ar-SA",
+      "guid": "GE00384161ARSA",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024ARSA",
+      "media_guid": "GE00384161ARSAV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "it-IT",
+      "guid": "GE00384161ITIT",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024ITIT",
+      "media_guid": "GE00384161ITITV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "pl-PL",
+      "guid": "GE00384161PLPL",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024PLPL",
+      "media_guid": "GE00384161PLPLV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "ta-IN",
+      "guid": "GE00384161TAIN",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024TAIN",
+      "media_guid": "GE00384161TAINV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "hi-IN",
+      "guid": "GE00384161HIIN",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024HIIN",
+      "media_guid": "GE00384161HIINV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "te-IN",
+      "guid": "GE00384161TEIN",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024TEIN",
+      "media_guid": "GE00384161TEINV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "de-DE",
+      "guid": "GE00384161DEDE",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024DEDE",
+      "media_guid": "GE00384161DEDEV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "es-419",
+      "guid": "GE00384161ES419",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024ES419",
+      "media_guid": "GE00384161ES419V",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "es-ES",
+      "guid": "GE00384161ESES",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024ESES",
+      "media_guid": "GE00384161ESESV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "fr-FR",
+      "guid": "GE00384161FRFR",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024FRFR",
+      "media_guid": "GE00384161FRFRV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "pt-BR",
+      "guid": "GE00384161PTBR",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024PTBR",
+      "media_guid": "GE00384161PTBRV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "en-US",
+      "guid": "GE00384161ENUS",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384024ENUS",
+      "media_guid": "GE00384161ENUSV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     }
+    ],
+    "closed_captions_available": false,
+    "identifier": "GT00383999|S00384024|E7",
+    "availability_status": "premium_only",
+    "roles": [
+     "description",
+     "dub"
+    ],
+    "language_presentation": {
+     "audio_notation": "العربية",
+     "text_notation": "العربية",
+     "is_original_audio": false,
+     "audio_locale": "ar-SA",
+     "text_locale": "ar-SA",
+     "audio_notation_reason": "default",
+     "text_notation_reason": "default"
+    }
+   },
+   "language_presentation": {
+    "audio_notation": "العربية",
+    "text_notation": "العربية",
+    "is_original_audio": false,
+    "audio_locale": "ar-SA",
+    "text_locale": "ar-SA",
+    "audio_notation_reason": "default",
+    "text_notation_reason": "default"
+   }
+  },
+  {
+   "id": "GE00384335ENUS",
+   "external_id": "EPI.GE00384335ENUS",
+   "channel_id": "crunchyroll",
+   "linked_resource_key": "cms:/episodes/GE00384335ENUS",
+   "new": false,
+   "title": "تراكُم المشاكل",
+   "description": "تجلس ماوماو مع ريشو وتفصح لها ريشو عن بعض المعلومات الخطيرة ضمن العائلة الإمبراطوريّة.",
+   "promo_title": "تراكُم المشاكل",
+   "promo_description": "تجلس ماوماو مع ريشو وتفصح لها ريشو عن بعض المعلومات الخطيرة ضمن العائلة الإمبراطوريّة.",
+   "type": "episode",
+   "slug": "",
+   "slug_title": "problems-accumulate",
+   "episode_metadata": {
+    "series_id": "G3KHEVDJ7",
+    "series_title": "The Apothecary Diaries",
+    "series_slug_title": "the-apothecary-diaries",
+    "season_id": "GS00384044ENUS",
+    "season_title": "Season 3",
+    "season_slug_title": "season-3",
+    "season_number": 3,
+    "episode_number": 57,
+    "episode": "57",
+    "sequence_number": 9,
+    "season_display_number": "",
+    "season_sequence_number": 3,
+    "duration_ms": 1440021,
+    "episode_air_date": "2026-11-27T00:00:00.000Z",
+    "upload_date": "2026-11-27T00:00:00.000Z",
+    "availability_starts": "9998-11-30T17:45:00.000Z",
+    "availability_ends": "9998-11-30T17:45:00.000Z",
+    "eligible_region": "SA",
+    "is_premium_only": true,
+    "extended_maturity_rating": {
+     "system": "cr-tv",
+     "rating": "14",
+     "level": "M2",
+     "advisories": []
+    },
+    "maturity_ratings": [
+     "TV-14"
+    ],
+    "content_descriptors": [
+     "الصور الجنسية",
+     "تعاطي المخدرات/الكحول",
+     "التدخين",
+     "حوار ملمح",
+     "العنف"
+    ],
+    "content_descriptors_with_symbol": [
+     {
+      "label": "الصور الجنسية"
+     },
+     {
+      "label": "تعاطي المخدرات/الكحول"
+     },
+     {
+      "label": "التدخين"
+     },
+     {
+      "label": "حوار ملمح"
+     },
+     {
+      "label": "العنف"
+     }
+    ],
+    "is_mature": false,
+    "mature_blocked": false,
+    "available_date": null,
+    "free_available_date": "9998-11-30T17:45:00.000Z",
+    "premium_date": null,
+    "premium_available_date": "2026-12-11T15:15:00.000Z",
+    "is_subbed": true,
+    "is_dubbed": true,
+    "is_clip": false,
+    "available_offline": true,
+    "linked_guid": "",
+    "tenant_categories": [
+     "Drama",
+     "Romance"
+    ],
+    "subtitle_locales": [
+     "ar-SA",
+     "de-DE",
+     "en-US",
+     "es-419",
+     "es-ES",
+     "fr-FR",
+     "it-IT",
+     "pl-PL",
+     "pt-BR",
+     "ru-RU"
+    ],
+    "availability_notes": "",
+    "audio_locale": "en-US",
+    "versions": [
+     {
+      "audio_locale": "ja-JP",
+      "guid": "GE00384335JAJP",
+      "original": true,
+      "variant": "",
+      "season_guid": "GS00384044JAJP",
+      "media_guid": "GE00384335JAJPV",
+      "is_premium_only": true,
+      "roles": [
+       "main"
+      ]
+     },
+     {
+      "audio_locale": "en-US",
+      "guid": "GE00384335ENUS",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384044ENUS",
+      "media_guid": "GE00384335ENUSV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     }
+    ],
+    "closed_captions_available": false,
+    "identifier": "G3KHEVDJ7|S00384044|E9",
+    "availability_status": "premium_only",
+    "roles": [
+     "description",
+     "dub"
+    ],
+    "language_presentation": {
+     "audio_notation": "",
+     "text_notation": "العربية",
+     "text_locale": "ar-SA",
+     "text_notation_reason": "default"
+    }
+   },
+   "language_presentation": {
+    "audio_notation": "",
+    "text_notation": "العربية",
+    "text_locale": "ar-SA",
+    "text_notation_reason": "default"
+   }
+  },
+  {
+   "id": "GE00384334DEDE",
+   "external_id": "EPI.GE00384334DEDE",
+   "channel_id": "crunchyroll",
+   "linked_resource_key": "cms:/episodes/GE00384334DEDE",
+   "new": false,
+   "title": "القِنَّب والدّين الشّعبيّ",
+   "description": "تتوجه ماوماو وجيشي وباسين نحو العاصمة الغربية لحضور اجتماع مع شخصيات بارزة. لكن الطريق وعبر ومليء بقطاع الطرق.",
+   "promo_title": "القِنَّب والدّين الشّعبيّ",
+   "promo_description": "تتوجه ماوماو وجيشي وباسين نحو العاصمة الغربية لحضور اجتماع مع شخصيات بارزة. لكن الطريق وعبر ومليء بقطاع الطرق.",
+   "type": "episode",
+   "slug": "",
+   "slug_title": "hemp-and-folk-religion",
+   "episode_metadata": {
+    "series_id": "G3KHEVDJ7",
+    "series_title": "The Apothecary Diaries",
+    "series_slug_title": "the-apothecary-diaries",
+    "season_id": "GS00384044DEDE",
+    "season_title": "Season 3",
+    "season_slug_title": "season-3",
+    "season_number": 3,
+    "episode_number": 56,
+    "episode": "56",
+    "sequence_number": 8,
+    "season_display_number": "",
+    "season_sequence_number": 3,
+    "duration_ms": 1440021,
+    "episode_air_date": "2026-11-20T00:00:00.000Z",
+    "upload_date": "2026-11-20T00:00:00.000Z",
+    "availability_starts": "9998-11-30T17:45:00.000Z",
+    "availability_ends": "9998-11-30T17:45:00.000Z",
+    "eligible_region": "SA",
+    "is_premium_only": true,
+    "extended_maturity_rating": {
+     "system": "cr-tv",
+     "rating": "14",
+     "level": "M2",
+     "advisories": []
+    },
+    "maturity_ratings": [
+     "TV-14"
+    ],
+    "content_descriptors": [
+     "الصور الجنسية",
+     "تعاطي المخدرات/الكحول",
+     "التدخين",
+     "حوار ملمح",
+     "العنف"
+    ],
+    "content_descriptors_with_symbol": [
+     {
+      "label": "الصور الجنسية"
+     },
+     {
+      "label": "تعاطي المخدرات/الكحول"
+     },
+     {
+      "label": "التدخين"
+     },
+     {
+      "label": "حوار ملمح"
+     },
+     {
+      "label": "العنف"
+     }
+    ],
+    "is_mature": false,
+    "mature_blocked": false,
+    "available_date": null,
+    "free_available_date": "9998-11-30T17:45:00.000Z",
+    "premium_date": null,
+    "premium_available_date": "2026-12-11T15:10:00.000Z",
+    "is_subbed": true,
+    "is_dubbed": true,
+    "is_clip": false,
+    "available_offline": true,
+    "linked_guid": "",
+    "tenant_categories": [
+     "Drama",
+     "Romance"
+    ],
+    "subtitle_locales": [
+     "ar-SA",
+     "de-DE",
+     "en-US",
+     "es-419",
+     "es-ES",
+     "fr-FR",
+     "it-IT",
+     "pl-PL",
+     "pt-BR",
+     "ru-RU"
+    ],
+    "availability_notes": "",
+    "audio_locale": "de-DE",
+    "versions": [
+     {
+      "audio_locale": "ja-JP",
+      "guid": "GE00384334JAJP",
+      "original": true,
+      "variant": "",
+      "season_guid": "GS00384044JAJP",
+      "media_guid": "GE00384334JAJPV",
+      "is_premium_only": true,
+      "roles": [
+       "main"
+      ]
+     },
+     {
+      "audio_locale": "ta-IN",
+      "guid": "GE00384334TAIN",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384044TAIN",
+      "media_guid": "GE00384334TAINV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "hi-IN",
+      "guid": "GE00384334HIIN",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384044HIIN",
+      "media_guid": "GE00384334HIINV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "te-IN",
+      "guid": "GE00384334TEIN",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384044TEIN",
+      "media_guid": "GE00384334TEINV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "pl-PL",
+      "guid": "GE00384334PLPL",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384044PLPL",
+      "media_guid": "GE00384334PLPLV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "it-IT",
+      "guid": "GE00384334ITIT",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384044ITIT",
+      "media_guid": "GE00384334ITITV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "es-ES",
+      "guid": "GE00384334ESES",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384044ESES",
+      "media_guid": "GE00384334ESESV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "fr-FR",
+      "guid": "GE00384334FRFR",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384044FRFR",
+      "media_guid": "GE00384334FRFRV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "de-DE",
+      "guid": "GE00384334DEDE",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384044DEDE",
+      "media_guid": "GE00384334DEDEV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "es-419",
+      "guid": "GE00384334ES419",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384044ES419",
+      "media_guid": "GE00384334ES419V",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "pt-BR",
+      "guid": "GE00384334PTBR",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384044PTBR",
+      "media_guid": "GE00384334PTBRV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "en-US",
+      "guid": "GE00384334ENUS",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384044ENUS",
+      "media_guid": "GE00384334ENUSV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     }
+    ],
+    "closed_captions_available": false,
+    "identifier": "G3KHEVDJ7|S00384044|E8",
+    "availability_status": "premium_only",
+    "roles": [
+     "description",
+     "dub"
+    ],
+    "language_presentation": {
+     "audio_notation": "",
+     "text_notation": "العربية",
+     "text_locale": "ar-SA",
+     "text_notation_reason": "default"
+    }
+   },
+   "language_presentation": {
+    "audio_notation": "",
+    "text_notation": "العربية",
+    "text_locale": "ar-SA",
+    "text_notation_reason": "default"
+   }
+  },
+  {
+   "id": "GE00384334ENUS",
+   "external_id": "EPI.GE00384334ENUS",
+   "channel_id": "crunchyroll",
+   "linked_resource_key": "cms:/episodes/GE00384334ENUS",
+   "new": false,
+   "title": "القِنَّب والدّين الشّعبيّ",
+   "description": "تتوجه ماوماو وجيشي وباسين نحو العاصمة الغربية لحضور اجتماع مع شخصيات بارزة. لكن الطريق وعبر ومليء بقطاع الطرق.",
+   "promo_title": "القِنَّب والدّين الشّعبيّ",
+   "promo_description": "تتوجه ماوماو وجيشي وباسين نحو العاصمة الغربية لحضور اجتماع مع شخصيات بارزة. لكن الطريق وعبر ومليء بقطاع الطرق.",
+   "type": "episode",
+   "slug": "",
+   "slug_title": "hemp-and-folk-religion",
+   "episode_metadata": {
+    "series_id": "G3KHEVDJ7",
+    "series_title": "The Apothecary Diaries",
+    "series_slug_title": "the-apothecary-diaries",
+    "season_id": "GS00384044ENUS",
+    "season_title": "Season 3",
+    "season_slug_title": "season-3",
+    "season_number": 3,
+    "episode_number": 56,
+    "episode": "56",
+    "sequence_number": 8,
+    "season_display_number": "",
+    "season_sequence_number": 3,
+    "duration_ms": 1440021,
+    "episode_air_date": "2026-11-20T00:00:00.000Z",
+    "upload_date": "2026-11-20T00:00:00.000Z",
+    "availability_starts": "9998-11-30T17:45:00.000Z",
+    "availability_ends": "9998-11-30T17:45:00.000Z",
+    "eligible_region": "SA",
+    "is_premium_only": true,
+    "extended_maturity_rating": {
+     "system": "cr-tv",
+     "rating": "14",
+     "level": "M2",
+     "advisories": []
+    },
+    "maturity_ratings": [
+     "TV-14"
+    ],
+    "content_descriptors": [
+     "الصور الجنسية",
+     "تعاطي المخدرات/الكحول",
+     "التدخين",
+     "حوار ملمح",
+     "العنف"
+    ],
+    "content_descriptors_with_symbol": [
+     {
+      "label": "الصور الجنسية"
+     },
+     {
+      "label": "تعاطي المخدرات/الكحول"
+     },
+     {
+      "label": "التدخين"
+     },
+     {
+      "label": "حوار ملمح"
+     },
+     {
+      "label": "العنف"
+     }
+    ],
+    "is_mature": false,
+    "mature_blocked": false,
+    "available_date": null,
+    "free_available_date": "9998-11-30T17:45:00.000Z",
+    "premium_date": null,
+    "premium_available_date": "2026-12-11T15:10:00.000Z",
+    "is_subbed": true,
+    "is_dubbed": true,
+    "is_clip": false,
+    "available_offline": true,
+    "linked_guid": "",
+    "tenant_categories": [
+     "Drama",
+     "Romance"
+    ],
+    "subtitle_locales": [
+     "ar-SA",
+     "de-DE",
+     "en-US",
+     "es-419",
+     "es-ES",
+     "fr-FR",
+     "it-IT",
+     "pl-PL",
+     "pt-BR",
+     "ru-RU"
+    ],
+    "availability_notes": "",
+    "audio_locale": "en-US",
+    "versions": [
+     {
+      "audio_locale": "ja-JP",
+      "guid": "GE00384334JAJP",
+      "original": true,
+      "variant": "",
+      "season_guid": "GS00384044JAJP",
+      "media_guid": "GE00384334JAJPV",
+      "is_premium_only": true,
+      "roles": [
+       "main"
+      ]
+     },
+     {
+      "audio_locale": "ta-IN",
+      "guid": "GE00384334TAIN",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384044TAIN",
+      "media_guid": "GE00384334TAINV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "hi-IN",
+      "guid": "GE00384334HIIN",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384044HIIN",
+      "media_guid": "GE00384334HIINV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "te-IN",
+      "guid": "GE00384334TEIN",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384044TEIN",
+      "media_guid": "GE00384334TEINV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "pl-PL",
+      "guid": "GE00384334PLPL",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384044PLPL",
+      "media_guid": "GE00384334PLPLV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "it-IT",
+      "guid": "GE00384334ITIT",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384044ITIT",
+      "media_guid": "GE00384334ITITV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "es-ES",
+      "guid": "GE00384334ESES",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384044ESES",
+      "media_guid": "GE00384334ESESV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "fr-FR",
+      "guid": "GE00384334FRFR",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384044FRFR",
+      "media_guid": "GE00384334FRFRV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "de-DE",
+      "guid": "GE00384334DEDE",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384044DEDE",
+      "media_guid": "GE00384334DEDEV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "es-419",
+      "guid": "GE00384334ES419",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384044ES419",
+      "media_guid": "GE00384334ES419V",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "pt-BR",
+      "guid": "GE00384334PTBR",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384044PTBR",
+      "media_guid": "GE00384334PTBRV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "en-US",
+      "guid": "GE00384334ENUS",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384044ENUS",
+      "media_guid": "GE00384334ENUSV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     }
+    ],
+    "closed_captions_available": false,
+    "identifier": "G3KHEVDJ7|S00384044|E8",
+    "availability_status": "premium_only",
+    "roles": [
+     "description",
+     "dub"
+    ],
+    "language_presentation": {
+     "audio_notation": "",
+     "text_notation": "العربية",
+     "text_locale": "ar-SA",
+     "text_notation_reason": "default"
+    }
+   },
+   "language_presentation": {
+    "audio_notation": "",
+    "text_notation": "العربية",
+    "text_locale": "ar-SA",
+    "text_notation_reason": "default"
+   }
+  },
+  {
+   "id": "GE00384334FRFR",
+   "external_id": "EPI.GE00384334FRFR",
+   "channel_id": "crunchyroll",
+   "linked_resource_key": "cms:/episodes/GE00384334FRFR",
+   "new": false,
+   "title": "القِنَّب والدّين الشّعبيّ",
+   "description": "تتوجه ماوماو وجيشي وباسين نحو العاصمة الغربية لحضور اجتماع مع شخصيات بارزة. لكن الطريق وعبر ومليء بقطاع الطرق.",
+   "promo_title": "القِنَّب والدّين الشّعبيّ",
+   "promo_description": "تتوجه ماوماو وجيشي وباسين نحو العاصمة الغربية لحضور اجتماع مع شخصيات بارزة. لكن الطريق وعبر ومليء بقطاع الطرق.",
+   "type": "episode",
+   "slug": "",
+   "slug_title": "hemp-and-folk-religion",
+   "episode_metadata": {
+    "series_id": "G3KHEVDJ7",
+    "series_title": "The Apothecary Diaries",
+    "series_slug_title": "the-apothecary-diaries",
+    "season_id": "GS00384044FRFR",
+    "season_title": "Season 3",
+    "season_slug_title": "season-3",
+    "season_number": 3,
+    "episode_number": 56,
+    "episode": "56",
+    "sequence_number": 8,
+    "season_display_number": "",
+    "season_sequence_number": 3,
+    "duration_ms": 1440021,
+    "episode_air_date": "2026-11-20T00:00:00.000Z",
+    "upload_date": "2026-11-20T00:00:00.000Z",
+    "availability_starts": "9998-11-30T17:45:00.000Z",
+    "availability_ends": "9998-11-30T17:45:00.000Z",
+    "eligible_region": "SA",
+    "is_premium_only": true,
+    "extended_maturity_rating": {
+     "system": "cr-tv",
+     "rating": "14",
+     "level": "M2",
+     "advisories": []
+    },
+    "maturity_ratings": [
+     "TV-14"
+    ],
+    "content_descriptors": [
+     "الصور الجنسية",
+     "تعاطي المخدرات/الكحول",
+     "التدخين",
+     "حوار ملمح",
+     "العنف"
+    ],
+    "content_descriptors_with_symbol": [
+     {
+      "label": "الصور الجنسية"
+     },
+     {
+      "label": "تعاطي المخدرات/الكحول"
+     },
+     {
+      "label": "التدخين"
+     },
+     {
+      "label": "حوار ملمح"
+     },
+     {
+      "label": "العنف"
+     }
+    ],
+    "is_mature": false,
+    "mature_blocked": false,
+    "available_date": null,
+    "free_available_date": "9998-11-30T17:45:00.000Z",
+    "premium_date": null,
+    "premium_available_date": "2026-12-11T15:10:00.000Z",
+    "is_subbed": true,
+    "is_dubbed": true,
+    "is_clip": false,
+    "available_offline": true,
+    "linked_guid": "",
+    "tenant_categories": [
+     "Drama",
+     "Romance"
+    ],
+    "subtitle_locales": [
+     "ar-SA",
+     "de-DE",
+     "en-US",
+     "es-419",
+     "es-ES",
+     "fr-FR",
+     "it-IT",
+     "pl-PL",
+     "pt-BR",
+     "ru-RU"
+    ],
+    "availability_notes": "",
+    "audio_locale": "fr-FR",
+    "versions": [
+     {
+      "audio_locale": "ja-JP",
+      "guid": "GE00384334JAJP",
+      "original": true,
+      "variant": "",
+      "season_guid": "GS00384044JAJP",
+      "media_guid": "GE00384334JAJPV",
+      "is_premium_only": true,
+      "roles": [
+       "main"
+      ]
+     },
+     {
+      "audio_locale": "ta-IN",
+      "guid": "GE00384334TAIN",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384044TAIN",
+      "media_guid": "GE00384334TAINV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "hi-IN",
+      "guid": "GE00384334HIIN",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384044HIIN",
+      "media_guid": "GE00384334HIINV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "te-IN",
+      "guid": "GE00384334TEIN",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384044TEIN",
+      "media_guid": "GE00384334TEINV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "pl-PL",
+      "guid": "GE00384334PLPL",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384044PLPL",
+      "media_guid": "GE00384334PLPLV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "it-IT",
+      "guid": "GE00384334ITIT",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384044ITIT",
+      "media_guid": "GE00384334ITITV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "es-ES",
+      "guid": "GE00384334ESES",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384044ESES",
+      "media_guid": "GE00384334ESESV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "fr-FR",
+      "guid": "GE00384334FRFR",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384044FRFR",
+      "media_guid": "GE00384334FRFRV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "de-DE",
+      "guid": "GE00384334DEDE",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384044DEDE",
+      "media_guid": "GE00384334DEDEV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "es-419",
+      "guid": "GE00384334ES419",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384044ES419",
+      "media_guid": "GE00384334ES419V",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "pt-BR",
+      "guid": "GE00384334PTBR",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384044PTBR",
+      "media_guid": "GE00384334PTBRV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "en-US",
+      "guid": "GE00384334ENUS",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384044ENUS",
+      "media_guid": "GE00384334ENUSV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     }
+    ],
+    "closed_captions_available": false,
+    "identifier": "G3KHEVDJ7|S00384044|E8",
+    "availability_status": "premium_only",
+    "roles": [
+     "description",
+     "dub"
+    ],
+    "language_presentation": {
+     "audio_notation": "",
+     "text_notation": "العربية",
+     "text_locale": "ar-SA",
+     "text_notation_reason": "default"
+    }
+   },
+   "language_presentation": {
+    "audio_notation": "",
+    "text_notation": "العربية",
+    "text_locale": "ar-SA",
+    "text_notation_reason": "default"
+   }
+  },
+  {
+   "id": "GE00384334HIIN",
+   "external_id": "EPI.GE00384334HIIN",
+   "channel_id": "crunchyroll",
+   "linked_resource_key": "cms:/episodes/GE00384334HIIN",
+   "new": false,
+   "title": "القِنَّب والدّين الشّعبيّ",
+   "description": "تتوجه ماوماو وجيشي وباسين نحو العاصمة الغربية لحضور اجتماع مع شخصيات بارزة. لكن الطريق وعبر ومليء بقطاع الطرق.",
+   "promo_title": "القِنَّب والدّين الشّعبيّ",
+   "promo_description": "تتوجه ماوماو وجيشي وباسين نحو العاصمة الغربية لحضور اجتماع مع شخصيات بارزة. لكن الطريق وعبر ومليء بقطاع الطرق.",
+   "type": "episode",
+   "slug": "",
+   "slug_title": "hemp-and-folk-religion",
+   "episode_metadata": {
+    "series_id": "G3KHEVDJ7",
+    "series_title": "The Apothecary Diaries",
+    "series_slug_title": "the-apothecary-diaries",
+    "season_id": "GS00384044HIIN",
+    "season_title": "Season 3",
+    "season_slug_title": "season-3",
+    "season_number": 3,
+    "episode_number": 56,
+    "episode": "56",
+    "sequence_number": 8,
+    "season_display_number": "",
+    "season_sequence_number": 3,
+    "duration_ms": 1440021,
+    "episode_air_date": "2026-11-20T00:00:00.000Z",
+    "upload_date": "2026-11-20T00:00:00.000Z",
+    "availability_starts": "9998-11-30T17:45:00.000Z",
+    "availability_ends": "9998-11-30T17:45:00.000Z",
+    "eligible_region": "SA",
+    "is_premium_only": true,
+    "extended_maturity_rating": {
+     "system": "cr-tv",
+     "rating": "14",
+     "level": "M2",
+     "advisories": []
+    },
+    "maturity_ratings": [
+     "TV-14"
+    ],
+    "content_descriptors": [
+     "الصور الجنسية",
+     "تعاطي المخدرات/الكحول",
+     "التدخين",
+     "حوار ملمح",
+     "العنف"
+    ],
+    "content_descriptors_with_symbol": [
+     {
+      "label": "الصور الجنسية"
+     },
+     {
+      "label": "تعاطي المخدرات/الكحول"
+     },
+     {
+      "label": "التدخين"
+     },
+     {
+      "label": "حوار ملمح"
+     },
+     {
+      "label": "العنف"
+     }
+    ],
+    "is_mature": false,
+    "mature_blocked": false,
+    "available_date": null,
+    "free_available_date": "9998-11-30T17:45:00.000Z",
+    "premium_date": null,
+    "premium_available_date": "2026-12-11T15:10:00.000Z",
+    "is_subbed": true,
+    "is_dubbed": true,
+    "is_clip": false,
+    "available_offline": true,
+    "linked_guid": "",
+    "tenant_categories": [
+     "Drama",
+     "Romance"
+    ],
+    "subtitle_locales": [
+     "ar-SA",
+     "de-DE",
+     "en-US",
+     "es-419",
+     "es-ES",
+     "fr-FR",
+     "it-IT",
+     "pl-PL",
+     "pt-BR",
+     "ru-RU",
+     "hi-IN"
+    ],
+    "availability_notes": "",
+    "audio_locale": "hi-IN",
+    "versions": [
+     {
+      "audio_locale": "ja-JP",
+      "guid": "GE00384334JAJP",
+      "original": true,
+      "variant": "",
+      "season_guid": "GS00384044JAJP",
+      "media_guid": "GE00384334JAJPV",
+      "is_premium_only": true,
+      "roles": [
+       "main"
+      ]
+     },
+     {
+      "audio_locale": "ta-IN",
+      "guid": "GE00384334TAIN",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384044TAIN",
+      "media_guid": "GE00384334TAINV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "hi-IN",
+      "guid": "GE00384334HIIN",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384044HIIN",
+      "media_guid": "GE00384334HIINV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "te-IN",
+      "guid": "GE00384334TEIN",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384044TEIN",
+      "media_guid": "GE00384334TEINV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "pl-PL",
+      "guid": "GE00384334PLPL",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384044PLPL",
+      "media_guid": "GE00384334PLPLV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "it-IT",
+      "guid": "GE00384334ITIT",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384044ITIT",
+      "media_guid": "GE00384334ITITV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "es-ES",
+      "guid": "GE00384334ESES",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384044ESES",
+      "media_guid": "GE00384334ESESV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "fr-FR",
+      "guid": "GE00384334FRFR",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384044FRFR",
+      "media_guid": "GE00384334FRFRV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "de-DE",
+      "guid": "GE00384334DEDE",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384044DEDE",
+      "media_guid": "GE00384334DEDEV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "es-419",
+      "guid": "GE00384334ES419",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384044ES419",
+      "media_guid": "GE00384334ES419V",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "pt-BR",
+      "guid": "GE00384334PTBR",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384044PTBR",
+      "media_guid": "GE00384334PTBRV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "en-US",
+      "guid": "GE00384334ENUS",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384044ENUS",
+      "media_guid": "GE00384334ENUSV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     }
+    ],
+    "closed_captions_available": false,
+    "identifier": "G3KHEVDJ7|S00384044|E8",
+    "availability_status": "premium_only",
+    "roles": [
+     "dub"
+    ],
+    "language_presentation": {
+     "audio_notation": "",
+     "text_notation": "العربية",
+     "text_locale": "ar-SA",
+     "text_notation_reason": "default"
+    }
+   },
+   "language_presentation": {
+    "audio_notation": "",
+    "text_notation": "العربية",
+    "text_locale": "ar-SA",
+    "text_notation_reason": "default"
+   }
+  },
+  {
+   "id": "GE00384334PLPL",
+   "external_id": "EPI.GE00384334PLPL",
+   "channel_id": "crunchyroll",
+   "linked_resource_key": "cms:/episodes/GE00384334PLPL",
+   "new": false,
+   "title": "القِنَّب والدّين الشّعبيّ",
+   "description": "تتوجه ماوماو وجيشي وباسين نحو العاصمة الغربية لحضور اجتماع مع شخصيات بارزة. لكن الطريق وعبر ومليء بقطاع الطرق.",
+   "promo_title": "القِنَّب والدّين الشّعبيّ",
+   "promo_description": "تتوجه ماوماو وجيشي وباسين نحو العاصمة الغربية لحضور اجتماع مع شخصيات بارزة. لكن الطريق وعبر ومليء بقطاع الطرق.",
+   "type": "episode",
+   "slug": "",
+   "slug_title": "hemp-and-folk-religion",
+   "episode_metadata": {
+    "series_id": "G3KHEVDJ7",
+    "series_title": "The Apothecary Diaries",
+    "series_slug_title": "the-apothecary-diaries",
+    "season_id": "GS00384044PLPL",
+    "season_title": "Season 3",
+    "season_slug_title": "season-3",
+    "season_number": 3,
+    "episode_number": 56,
+    "episode": "56",
+    "sequence_number": 8,
+    "season_display_number": "",
+    "season_sequence_number": 3,
+    "duration_ms": 1440021,
+    "episode_air_date": "2026-11-20T00:00:00.000Z",
+    "upload_date": "2026-11-20T00:00:00.000Z",
+    "availability_starts": "9998-11-30T17:45:00.000Z",
+    "availability_ends": "9998-11-30T17:45:00.000Z",
+    "eligible_region": "SA",
+    "is_premium_only": true,
+    "extended_maturity_rating": {
+     "system": "cr-tv",
+     "rating": "14",
+     "level": "M2",
+     "advisories": []
+    },
+    "maturity_ratings": [
+     "TV-14"
+    ],
+    "content_descriptors": [
+     "الصور الجنسية",
+     "تعاطي المخدرات/الكحول",
+     "التدخين",
+     "حوار ملمح",
+     "العنف"
+    ],
+    "content_descriptors_with_symbol": [
+     {
+      "label": "الصور الجنسية"
+     },
+     {
+      "label": "تعاطي المخدرات/الكحول"
+     },
+     {
+      "label": "التدخين"
+     },
+     {
+      "label": "حوار ملمح"
+     },
+     {
+      "label": "العنف"
+     }
+    ],
+    "is_mature": false,
+    "mature_blocked": false,
+    "available_date": null,
+    "free_available_date": "9998-11-30T17:45:00.000Z",
+    "premium_date": null,
+    "premium_available_date": "2026-12-11T15:10:00.000Z",
+    "is_subbed": true,
+    "is_dubbed": true,
+    "is_clip": false,
+    "available_offline": true,
+    "linked_guid": "",
+    "tenant_categories": [
+     "Drama",
+     "Romance"
+    ],
+    "subtitle_locales": [
+     "ar-SA",
+     "de-DE",
+     "en-US",
+     "es-419",
+     "es-ES",
+     "fr-FR",
+     "it-IT",
+     "pl-PL",
+     "pt-BR",
+     "ru-RU"
+    ],
+    "availability_notes": "",
+    "audio_locale": "pl-PL",
+    "versions": [
+     {
+      "audio_locale": "ja-JP",
+      "guid": "GE00384334JAJP",
+      "original": true,
+      "variant": "",
+      "season_guid": "GS00384044JAJP",
+      "media_guid": "GE00384334JAJPV",
+      "is_premium_only": true,
+      "roles": [
+       "main"
+      ]
+     },
+     {
+      "audio_locale": "ta-IN",
+      "guid": "GE00384334TAIN",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384044TAIN",
+      "media_guid": "GE00384334TAINV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "hi-IN",
+      "guid": "GE00384334HIIN",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384044HIIN",
+      "media_guid": "GE00384334HIINV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "te-IN",
+      "guid": "GE00384334TEIN",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384044TEIN",
+      "media_guid": "GE00384334TEINV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "pl-PL",
+      "guid": "GE00384334PLPL",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384044PLPL",
+      "media_guid": "GE00384334PLPLV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "it-IT",
+      "guid": "GE00384334ITIT",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384044ITIT",
+      "media_guid": "GE00384334ITITV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "es-ES",
+      "guid": "GE00384334ESES",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384044ESES",
+      "media_guid": "GE00384334ESESV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "fr-FR",
+      "guid": "GE00384334FRFR",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384044FRFR",
+      "media_guid": "GE00384334FRFRV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "de-DE",
+      "guid": "GE00384334DEDE",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384044DEDE",
+      "media_guid": "GE00384334DEDEV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "es-419",
+      "guid": "GE00384334ES419",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384044ES419",
+      "media_guid": "GE00384334ES419V",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "pt-BR",
+      "guid": "GE00384334PTBR",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384044PTBR",
+      "media_guid": "GE00384334PTBRV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "en-US",
+      "guid": "GE00384334ENUS",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384044ENUS",
+      "media_guid": "GE00384334ENUSV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     }
+    ],
+    "closed_captions_available": false,
+    "identifier": "G3KHEVDJ7|S00384044|E8",
+    "availability_status": "premium_only",
+    "roles": [
+     "description",
+     "dub"
+    ],
+    "language_presentation": {
+     "audio_notation": "",
+     "text_notation": "العربية",
+     "text_locale": "ar-SA",
+     "text_notation_reason": "default"
+    }
+   },
+   "language_presentation": {
+    "audio_notation": "",
+    "text_notation": "العربية",
+    "text_locale": "ar-SA",
+    "text_notation_reason": "default"
+   }
+  },
+  {
+   "id": "GE00384334TAIN",
+   "external_id": "EPI.GE00384334TAIN",
+   "channel_id": "crunchyroll",
+   "linked_resource_key": "cms:/episodes/GE00384334TAIN",
+   "new": false,
+   "title": "القِنَّب والدّين الشّعبيّ",
+   "description": "تتوجه ماوماو وجيشي وباسين نحو العاصمة الغربية لحضور اجتماع مع شخصيات بارزة. لكن الطريق وعبر ومليء بقطاع الطرق.",
+   "promo_title": "القِنَّب والدّين الشّعبيّ",
+   "promo_description": "تتوجه ماوماو وجيشي وباسين نحو العاصمة الغربية لحضور اجتماع مع شخصيات بارزة. لكن الطريق وعبر ومليء بقطاع الطرق.",
+   "type": "episode",
+   "slug": "",
+   "slug_title": "hemp-and-folk-religion",
+   "episode_metadata": {
+    "series_id": "G3KHEVDJ7",
+    "series_title": "The Apothecary Diaries",
+    "series_slug_title": "the-apothecary-diaries",
+    "season_id": "GS00384044TAIN",
+    "season_title": "Season 3",
+    "season_slug_title": "season-3",
+    "season_number": 3,
+    "episode_number": 56,
+    "episode": "56",
+    "sequence_number": 8,
+    "season_display_number": "",
+    "season_sequence_number": 3,
+    "duration_ms": 1440021,
+    "episode_air_date": "2026-11-20T00:00:00.000Z",
+    "upload_date": "2026-11-20T00:00:00.000Z",
+    "availability_starts": "9998-11-30T17:45:00.000Z",
+    "availability_ends": "9998-11-30T17:45:00.000Z",
+    "eligible_region": "SA",
+    "is_premium_only": true,
+    "extended_maturity_rating": {
+     "system": "cr-tv",
+     "rating": "14",
+     "level": "M2",
+     "advisories": []
+    },
+    "maturity_ratings": [
+     "TV-14"
+    ],
+    "content_descriptors": [
+     "الصور الجنسية",
+     "تعاطي المخدرات/الكحول",
+     "التدخين",
+     "حوار ملمح",
+     "العنف"
+    ],
+    "content_descriptors_with_symbol": [
+     {
+      "label": "الصور الجنسية"
+     },
+     {
+      "label": "تعاطي المخدرات/الكحول"
+     },
+     {
+      "label": "التدخين"
+     },
+     {
+      "label": "حوار ملمح"
+     },
+     {
+      "label": "العنف"
+     }
+    ],
+    "is_mature": false,
+    "mature_blocked": false,
+    "available_date": null,
+    "free_available_date": "9998-11-30T17:45:00.000Z",
+    "premium_date": null,
+    "premium_available_date": "2026-12-11T15:10:00.000Z",
+    "is_subbed": true,
+    "is_dubbed": true,
+    "is_clip": false,
+    "available_offline": true,
+    "linked_guid": "",
+    "tenant_categories": [
+     "Drama",
+     "Romance"
+    ],
+    "subtitle_locales": [
+     "ar-SA",
+     "de-DE",
+     "en-US",
+     "es-419",
+     "es-ES",
+     "fr-FR",
+     "it-IT",
+     "pl-PL",
+     "pt-BR",
+     "ru-RU",
+     "ta-IN"
+    ],
+    "availability_notes": "",
+    "audio_locale": "ta-IN",
+    "versions": [
+     {
+      "audio_locale": "ja-JP",
+      "guid": "GE00384334JAJP",
+      "original": true,
+      "variant": "",
+      "season_guid": "GS00384044JAJP",
+      "media_guid": "GE00384334JAJPV",
+      "is_premium_only": true,
+      "roles": [
+       "main"
+      ]
+     },
+     {
+      "audio_locale": "ta-IN",
+      "guid": "GE00384334TAIN",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384044TAIN",
+      "media_guid": "GE00384334TAINV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "hi-IN",
+      "guid": "GE00384334HIIN",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384044HIIN",
+      "media_guid": "GE00384334HIINV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "te-IN",
+      "guid": "GE00384334TEIN",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384044TEIN",
+      "media_guid": "GE00384334TEINV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "pl-PL",
+      "guid": "GE00384334PLPL",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384044PLPL",
+      "media_guid": "GE00384334PLPLV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "it-IT",
+      "guid": "GE00384334ITIT",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384044ITIT",
+      "media_guid": "GE00384334ITITV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "es-ES",
+      "guid": "GE00384334ESES",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384044ESES",
+      "media_guid": "GE00384334ESESV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "fr-FR",
+      "guid": "GE00384334FRFR",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384044FRFR",
+      "media_guid": "GE00384334FRFRV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "de-DE",
+      "guid": "GE00384334DEDE",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384044DEDE",
+      "media_guid": "GE00384334DEDEV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "es-419",
+      "guid": "GE00384334ES419",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384044ES419",
+      "media_guid": "GE00384334ES419V",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "pt-BR",
+      "guid": "GE00384334PTBR",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384044PTBR",
+      "media_guid": "GE00384334PTBRV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "en-US",
+      "guid": "GE00384334ENUS",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384044ENUS",
+      "media_guid": "GE00384334ENUSV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     }
+    ],
+    "closed_captions_available": false,
+    "identifier": "G3KHEVDJ7|S00384044|E8",
+    "availability_status": "premium_only",
+    "roles": [
+     "dub"
+    ],
+    "language_presentation": {
+     "audio_notation": "",
+     "text_notation": "العربية",
+     "text_locale": "ar-SA",
+     "text_notation_reason": "default"
+    }
+   },
+   "language_presentation": {
+    "audio_notation": "",
+    "text_notation": "العربية",
+    "text_locale": "ar-SA",
+    "text_notation_reason": "default"
+   }
+  },
+  {
+   "id": "GE00384334ES419",
+   "external_id": "EPI.GE00384334ES419",
+   "channel_id": "crunchyroll",
+   "linked_resource_key": "cms:/episodes/GE00384334ES419",
+   "new": false,
+   "title": "القِنَّب والدّين الشّعبيّ",
+   "description": "تتوجه ماوماو وجيشي وباسين نحو العاصمة الغربية لحضور اجتماع مع شخصيات بارزة. لكن الطريق وعبر ومليء بقطاع الطرق.",
+   "promo_title": "القِنَّب والدّين الشّعبيّ",
+   "promo_description": "تتوجه ماوماو وجيشي وباسين نحو العاصمة الغربية لحضور اجتماع مع شخصيات بارزة. لكن الطريق وعبر ومليء بقطاع الطرق.",
+   "type": "episode",
+   "slug": "",
+   "slug_title": "hemp-and-folk-religion",
+   "episode_metadata": {
+    "series_id": "G3KHEVDJ7",
+    "series_title": "The Apothecary Diaries",
+    "series_slug_title": "the-apothecary-diaries",
+    "season_id": "GS00384044ES419",
+    "season_title": "Season 3",
+    "season_slug_title": "season-3",
+    "season_number": 3,
+    "episode_number": 56,
+    "episode": "56",
+    "sequence_number": 8,
+    "season_display_number": "",
+    "season_sequence_number": 3,
+    "duration_ms": 1440021,
+    "episode_air_date": "2026-11-20T00:00:00.000Z",
+    "upload_date": "2026-11-20T00:00:00.000Z",
+    "availability_starts": "9998-11-30T17:45:00.000Z",
+    "availability_ends": "9998-11-30T17:45:00.000Z",
+    "eligible_region": "SA",
+    "is_premium_only": true,
+    "extended_maturity_rating": {
+     "system": "cr-tv",
+     "rating": "14",
+     "level": "M2",
+     "advisories": []
+    },
+    "maturity_ratings": [
+     "TV-14"
+    ],
+    "content_descriptors": [
+     "الصور الجنسية",
+     "تعاطي المخدرات/الكحول",
+     "التدخين",
+     "حوار ملمح",
+     "العنف"
+    ],
+    "content_descriptors_with_symbol": [
+     {
+      "label": "الصور الجنسية"
+     },
+     {
+      "label": "تعاطي المخدرات/الكحول"
+     },
+     {
+      "label": "التدخين"
+     },
+     {
+      "label": "حوار ملمح"
+     },
+     {
+      "label": "العنف"
+     }
+    ],
+    "is_mature": false,
+    "mature_blocked": false,
+    "available_date": null,
+    "free_available_date": "9998-11-30T17:45:00.000Z",
+    "premium_date": null,
+    "premium_available_date": "2026-12-11T15:10:00.000Z",
+    "is_subbed": true,
+    "is_dubbed": true,
+    "is_clip": false,
+    "available_offline": true,
+    "linked_guid": "",
+    "tenant_categories": [
+     "Drama",
+     "Romance"
+    ],
+    "subtitle_locales": [
+     "ar-SA",
+     "de-DE",
+     "en-US",
+     "es-419",
+     "es-ES",
+     "fr-FR",
+     "it-IT",
+     "pl-PL",
+     "pt-BR",
+     "ru-RU",
+     "es-419"
+    ],
+    "availability_notes": "",
+    "audio_locale": "es-419",
+    "versions": [
+     {
+      "audio_locale": "ja-JP",
+      "guid": "GE00384334JAJP",
+      "original": true,
+      "variant": "",
+      "season_guid": "GS00384044JAJP",
+      "media_guid": "GE00384334JAJPV",
+      "is_premium_only": true,
+      "roles": [
+       "main"
+      ]
+     },
+     {
+      "audio_locale": "ta-IN",
+      "guid": "GE00384334TAIN",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384044TAIN",
+      "media_guid": "GE00384334TAINV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "hi-IN",
+      "guid": "GE00384334HIIN",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384044HIIN",
+      "media_guid": "GE00384334HIINV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "te-IN",
+      "guid": "GE00384334TEIN",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384044TEIN",
+      "media_guid": "GE00384334TEINV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "pl-PL",
+      "guid": "GE00384334PLPL",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384044PLPL",
+      "media_guid": "GE00384334PLPLV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "it-IT",
+      "guid": "GE00384334ITIT",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384044ITIT",
+      "media_guid": "GE00384334ITITV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "es-ES",
+      "guid": "GE00384334ESES",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384044ESES",
+      "media_guid": "GE00384334ESESV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "fr-FR",
+      "guid": "GE00384334FRFR",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384044FRFR",
+      "media_guid": "GE00384334FRFRV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "de-DE",
+      "guid": "GE00384334DEDE",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384044DEDE",
+      "media_guid": "GE00384334DEDEV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "es-419",
+      "guid": "GE00384334ES419",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384044ES419",
+      "media_guid": "GE00384334ES419V",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "pt-BR",
+      "guid": "GE00384334PTBR",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384044PTBR",
+      "media_guid": "GE00384334PTBRV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "en-US",
+      "guid": "GE00384334ENUS",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384044ENUS",
+      "media_guid": "GE00384334ENUSV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     }
+    ],
+    "closed_captions_available": false,
+    "identifier": "G3KHEVDJ7|S00384044|E8",
+    "availability_status": "premium_only",
+    "roles": [
+     "description",
+     "dub"
+    ],
+    "language_presentation": {
+     "audio_notation": "",
+     "text_notation": "العربية",
+     "text_locale": "ar-SA",
+     "text_notation_reason": "default"
+    }
+   },
+   "language_presentation": {
+    "audio_notation": "",
+    "text_notation": "العربية",
+    "text_locale": "ar-SA",
+    "text_notation_reason": "default"
+   }
+  },
+  {
+   "id": "GE00384334ITIT",
+   "external_id": "EPI.GE00384334ITIT",
+   "channel_id": "crunchyroll",
+   "linked_resource_key": "cms:/episodes/GE00384334ITIT",
+   "new": false,
+   "title": "القِنَّب والدّين الشّعبيّ",
+   "description": "تتوجه ماوماو وجيشي وباسين نحو العاصمة الغربية لحضور اجتماع مع شخصيات بارزة. لكن الطريق وعبر ومليء بقطاع الطرق.",
+   "promo_title": "القِنَّب والدّين الشّعبيّ",
+   "promo_description": "تتوجه ماوماو وجيشي وباسين نحو العاصمة الغربية لحضور اجتماع مع شخصيات بارزة. لكن الطريق وعبر ومليء بقطاع الطرق.",
+   "type": "episode",
+   "slug": "",
+   "slug_title": "hemp-and-folk-religion",
+   "episode_metadata": {
+    "series_id": "G3KHEVDJ7",
+    "series_title": "The Apothecary Diaries",
+    "series_slug_title": "the-apothecary-diaries",
+    "season_id": "GS00384044ITIT",
+    "season_title": "Season 3",
+    "season_slug_title": "season-3",
+    "season_number": 3,
+    "episode_number": 56,
+    "episode": "56",
+    "sequence_number": 8,
+    "season_display_number": "",
+    "season_sequence_number": 3,
+    "duration_ms": 1440021,
+    "episode_air_date": "2026-11-20T00:00:00.000Z",
+    "upload_date": "2026-11-20T00:00:00.000Z",
+    "availability_starts": "9998-11-30T17:45:00.000Z",
+    "availability_ends": "9998-11-30T17:45:00.000Z",
+    "eligible_region": "SA",
+    "is_premium_only": true,
+    "extended_maturity_rating": {
+     "system": "cr-tv",
+     "rating": "14",
+     "level": "M2",
+     "advisories": []
+    },
+    "maturity_ratings": [
+     "TV-14"
+    ],
+    "content_descriptors": [
+     "الصور الجنسية",
+     "تعاطي المخدرات/الكحول",
+     "التدخين",
+     "حوار ملمح",
+     "العنف"
+    ],
+    "content_descriptors_with_symbol": [
+     {
+      "label": "الصور الجنسية"
+     },
+     {
+      "label": "تعاطي المخدرات/الكحول"
+     },
+     {
+      "label": "التدخين"
+     },
+     {
+      "label": "حوار ملمح"
+     },
+     {
+      "label": "العنف"
+     }
+    ],
+    "is_mature": false,
+    "mature_blocked": false,
+    "available_date": null,
+    "free_available_date": "9998-11-30T17:45:00.000Z",
+    "premium_date": null,
+    "premium_available_date": "2026-12-11T15:10:00.000Z",
+    "is_subbed": true,
+    "is_dubbed": true,
+    "is_clip": false,
+    "available_offline": true,
+    "linked_guid": "",
+    "tenant_categories": [
+     "Drama",
+     "Romance"
+    ],
+    "subtitle_locales": [
+     "ar-SA",
+     "de-DE",
+     "en-US",
+     "es-419",
+     "es-ES",
+     "fr-FR",
+     "it-IT",
+     "pl-PL",
+     "pt-BR",
+     "ru-RU"
+    ],
+    "availability_notes": "",
+    "audio_locale": "it-IT",
+    "versions": [
+     {
+      "audio_locale": "ja-JP",
+      "guid": "GE00384334JAJP",
+      "original": true,
+      "variant": "",
+      "season_guid": "GS00384044JAJP",
+      "media_guid": "GE00384334JAJPV",
+      "is_premium_only": true,
+      "roles": [
+       "main"
+      ]
+     },
+     {
+      "audio_locale": "ta-IN",
+      "guid": "GE00384334TAIN",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384044TAIN",
+      "media_guid": "GE00384334TAINV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "hi-IN",
+      "guid": "GE00384334HIIN",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384044HIIN",
+      "media_guid": "GE00384334HIINV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "te-IN",
+      "guid": "GE00384334TEIN",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384044TEIN",
+      "media_guid": "GE00384334TEINV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "pl-PL",
+      "guid": "GE00384334PLPL",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384044PLPL",
+      "media_guid": "GE00384334PLPLV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "it-IT",
+      "guid": "GE00384334ITIT",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384044ITIT",
+      "media_guid": "GE00384334ITITV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "es-ES",
+      "guid": "GE00384334ESES",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384044ESES",
+      "media_guid": "GE00384334ESESV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "fr-FR",
+      "guid": "GE00384334FRFR",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384044FRFR",
+      "media_guid": "GE00384334FRFRV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "de-DE",
+      "guid": "GE00384334DEDE",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384044DEDE",
+      "media_guid": "GE00384334DEDEV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "es-419",
+      "guid": "GE00384334ES419",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384044ES419",
+      "media_guid": "GE00384334ES419V",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "pt-BR",
+      "guid": "GE00384334PTBR",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384044PTBR",
+      "media_guid": "GE00384334PTBRV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "en-US",
+      "guid": "GE00384334ENUS",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384044ENUS",
+      "media_guid": "GE00384334ENUSV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     }
+    ],
+    "closed_captions_available": false,
+    "identifier": "G3KHEVDJ7|S00384044|E8",
+    "availability_status": "premium_only",
+    "roles": [
+     "description",
+     "dub"
+    ],
+    "language_presentation": {
+     "audio_notation": "",
+     "text_notation": "العربية",
+     "text_locale": "ar-SA",
+     "text_notation_reason": "default"
+    }
+   },
+   "language_presentation": {
+    "audio_notation": "",
+    "text_notation": "العربية",
+    "text_locale": "ar-SA",
+    "text_notation_reason": "default"
+   }
+  },
+  {
+   "id": "GE00384334PTBR",
+   "external_id": "EPI.GE00384334PTBR",
+   "channel_id": "crunchyroll",
+   "linked_resource_key": "cms:/episodes/GE00384334PTBR",
+   "new": false,
+   "title": "القِنَّب والدّين الشّعبيّ",
+   "description": "تتوجه ماوماو وجيشي وباسين نحو العاصمة الغربية لحضور اجتماع مع شخصيات بارزة. لكن الطريق وعبر ومليء بقطاع الطرق.",
+   "promo_title": "القِنَّب والدّين الشّعبيّ",
+   "promo_description": "تتوجه ماوماو وجيشي وباسين نحو العاصمة الغربية لحضور اجتماع مع شخصيات بارزة. لكن الطريق وعبر ومليء بقطاع الطرق.",
+   "type": "episode",
+   "slug": "",
+   "slug_title": "hemp-and-folk-religion",
+   "episode_metadata": {
+    "series_id": "G3KHEVDJ7",
+    "series_title": "The Apothecary Diaries",
+    "series_slug_title": "the-apothecary-diaries",
+    "season_id": "GS00384044PTBR",
+    "season_title": "Season 3",
+    "season_slug_title": "season-3",
+    "season_number": 3,
+    "episode_number": 56,
+    "episode": "56",
+    "sequence_number": 8,
+    "season_display_number": "",
+    "season_sequence_number": 3,
+    "duration_ms": 1440021,
+    "episode_air_date": "2026-11-20T00:00:00.000Z",
+    "upload_date": "2026-11-20T00:00:00.000Z",
+    "availability_starts": "9998-11-30T17:45:00.000Z",
+    "availability_ends": "9998-11-30T17:45:00.000Z",
+    "eligible_region": "SA",
+    "is_premium_only": true,
+    "extended_maturity_rating": {
+     "system": "cr-tv",
+     "rating": "14",
+     "level": "M2",
+     "advisories": []
+    },
+    "maturity_ratings": [
+     "TV-14"
+    ],
+    "content_descriptors": [
+     "الصور الجنسية",
+     "تعاطي المخدرات/الكحول",
+     "التدخين",
+     "حوار ملمح",
+     "العنف"
+    ],
+    "content_descriptors_with_symbol": [
+     {
+      "label": "الصور الجنسية"
+     },
+     {
+      "label": "تعاطي المخدرات/الكحول"
+     },
+     {
+      "label": "التدخين"
+     },
+     {
+      "label": "حوار ملمح"
+     },
+     {
+      "label": "العنف"
+     }
+    ],
+    "is_mature": false,
+    "mature_blocked": false,
+    "available_date": null,
+    "free_available_date": "9998-11-30T17:45:00.000Z",
+    "premium_date": null,
+    "premium_available_date": "2026-12-11T15:10:00.000Z",
+    "is_subbed": true,
+    "is_dubbed": true,
+    "is_clip": false,
+    "available_offline": true,
+    "linked_guid": "",
+    "tenant_categories": [
+     "Drama",
+     "Romance"
+    ],
+    "subtitle_locales": [
+     "ar-SA",
+     "de-DE",
+     "en-US",
+     "es-419",
+     "es-ES",
+     "fr-FR",
+     "it-IT",
+     "pl-PL",
+     "pt-BR",
+     "ru-RU"
+    ],
+    "availability_notes": "",
+    "audio_locale": "pt-BR",
+    "versions": [
+     {
+      "audio_locale": "ja-JP",
+      "guid": "GE00384334JAJP",
+      "original": true,
+      "variant": "",
+      "season_guid": "GS00384044JAJP",
+      "media_guid": "GE00384334JAJPV",
+      "is_premium_only": true,
+      "roles": [
+       "main"
+      ]
+     },
+     {
+      "audio_locale": "ta-IN",
+      "guid": "GE00384334TAIN",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384044TAIN",
+      "media_guid": "GE00384334TAINV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "hi-IN",
+      "guid": "GE00384334HIIN",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384044HIIN",
+      "media_guid": "GE00384334HIINV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "te-IN",
+      "guid": "GE00384334TEIN",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384044TEIN",
+      "media_guid": "GE00384334TEINV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "pl-PL",
+      "guid": "GE00384334PLPL",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384044PLPL",
+      "media_guid": "GE00384334PLPLV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "it-IT",
+      "guid": "GE00384334ITIT",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384044ITIT",
+      "media_guid": "GE00384334ITITV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "es-ES",
+      "guid": "GE00384334ESES",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384044ESES",
+      "media_guid": "GE00384334ESESV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "fr-FR",
+      "guid": "GE00384334FRFR",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384044FRFR",
+      "media_guid": "GE00384334FRFRV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "de-DE",
+      "guid": "GE00384334DEDE",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384044DEDE",
+      "media_guid": "GE00384334DEDEV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "es-419",
+      "guid": "GE00384334ES419",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384044ES419",
+      "media_guid": "GE00384334ES419V",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "pt-BR",
+      "guid": "GE00384334PTBR",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384044PTBR",
+      "media_guid": "GE00384334PTBRV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "en-US",
+      "guid": "GE00384334ENUS",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384044ENUS",
+      "media_guid": "GE00384334ENUSV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     }
+    ],
+    "closed_captions_available": false,
+    "identifier": "G3KHEVDJ7|S00384044|E8",
+    "availability_status": "premium_only",
+    "roles": [
+     "description",
+     "dub"
+    ],
+    "language_presentation": {
+     "audio_notation": "",
+     "text_notation": "العربية",
+     "text_locale": "ar-SA",
+     "text_notation_reason": "default"
+    }
+   },
+   "language_presentation": {
+    "audio_notation": "",
+    "text_notation": "العربية",
+    "text_locale": "ar-SA",
+    "text_notation_reason": "default"
+   }
+  },
+  {
+   "id": "GE00384334ESES",
+   "external_id": "EPI.GE00384334ESES",
+   "channel_id": "crunchyroll",
+   "linked_resource_key": "cms:/episodes/GE00384334ESES",
+   "new": false,
+   "title": "القِنَّب والدّين الشّعبيّ",
+   "description": "تتوجه ماوماو وجيشي وباسين نحو العاصمة الغربية لحضور اجتماع مع شخصيات بارزة. لكن الطريق وعبر ومليء بقطاع الطرق.",
+   "promo_title": "القِنَّب والدّين الشّعبيّ",
+   "promo_description": "تتوجه ماوماو وجيشي وباسين نحو العاصمة الغربية لحضور اجتماع مع شخصيات بارزة. لكن الطريق وعبر ومليء بقطاع الطرق.",
+   "type": "episode",
+   "slug": "",
+   "slug_title": "hemp-and-folk-religion",
+   "episode_metadata": {
+    "series_id": "G3KHEVDJ7",
+    "series_title": "The Apothecary Diaries",
+    "series_slug_title": "the-apothecary-diaries",
+    "season_id": "GS00384044ESES",
+    "season_title": "Season 3",
+    "season_slug_title": "season-3",
+    "season_number": 3,
+    "episode_number": 56,
+    "episode": "56",
+    "sequence_number": 8,
+    "season_display_number": "",
+    "season_sequence_number": 3,
+    "duration_ms": 1440021,
+    "episode_air_date": "2026-11-20T00:00:00.000Z",
+    "upload_date": "2026-11-20T00:00:00.000Z",
+    "availability_starts": "9998-11-30T17:45:00.000Z",
+    "availability_ends": "9998-11-30T17:45:00.000Z",
+    "eligible_region": "SA",
+    "is_premium_only": true,
+    "extended_maturity_rating": {
+     "system": "cr-tv",
+     "rating": "14",
+     "level": "M2",
+     "advisories": []
+    },
+    "maturity_ratings": [
+     "TV-14"
+    ],
+    "content_descriptors": [
+     "الصور الجنسية",
+     "تعاطي المخدرات/الكحول",
+     "التدخين",
+     "حوار ملمح",
+     "العنف"
+    ],
+    "content_descriptors_with_symbol": [
+     {
+      "label": "الصور الجنسية"
+     },
+     {
+      "label": "تعاطي المخدرات/الكحول"
+     },
+     {
+      "label": "التدخين"
+     },
+     {
+      "label": "حوار ملمح"
+     },
+     {
+      "label": "العنف"
+     }
+    ],
+    "is_mature": false,
+    "mature_blocked": false,
+    "available_date": null,
+    "free_available_date": "9998-11-30T17:45:00.000Z",
+    "premium_date": null,
+    "premium_available_date": "2026-12-11T15:10:00.000Z",
+    "is_subbed": true,
+    "is_dubbed": true,
+    "is_clip": false,
+    "available_offline": true,
+    "linked_guid": "",
+    "tenant_categories": [
+     "Drama",
+     "Romance"
+    ],
+    "subtitle_locales": [
+     "ar-SA",
+     "de-DE",
+     "en-US",
+     "es-419",
+     "es-ES",
+     "fr-FR",
+     "it-IT",
+     "pl-PL",
+     "pt-BR",
+     "ru-RU"
+    ],
+    "availability_notes": "",
+    "audio_locale": "es-ES",
+    "versions": [
+     {
+      "audio_locale": "ja-JP",
+      "guid": "GE00384334JAJP",
+      "original": true,
+      "variant": "",
+      "season_guid": "GS00384044JAJP",
+      "media_guid": "GE00384334JAJPV",
+      "is_premium_only": true,
+      "roles": [
+       "main"
+      ]
+     },
+     {
+      "audio_locale": "ta-IN",
+      "guid": "GE00384334TAIN",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384044TAIN",
+      "media_guid": "GE00384334TAINV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "hi-IN",
+      "guid": "GE00384334HIIN",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384044HIIN",
+      "media_guid": "GE00384334HIINV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "te-IN",
+      "guid": "GE00384334TEIN",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384044TEIN",
+      "media_guid": "GE00384334TEINV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "pl-PL",
+      "guid": "GE00384334PLPL",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384044PLPL",
+      "media_guid": "GE00384334PLPLV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "it-IT",
+      "guid": "GE00384334ITIT",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384044ITIT",
+      "media_guid": "GE00384334ITITV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "es-ES",
+      "guid": "GE00384334ESES",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384044ESES",
+      "media_guid": "GE00384334ESESV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "fr-FR",
+      "guid": "GE00384334FRFR",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384044FRFR",
+      "media_guid": "GE00384334FRFRV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "de-DE",
+      "guid": "GE00384334DEDE",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384044DEDE",
+      "media_guid": "GE00384334DEDEV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "es-419",
+      "guid": "GE00384334ES419",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384044ES419",
+      "media_guid": "GE00384334ES419V",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "pt-BR",
+      "guid": "GE00384334PTBR",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384044PTBR",
+      "media_guid": "GE00384334PTBRV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "en-US",
+      "guid": "GE00384334ENUS",
+      "original": false,
+      "variant": "",
+      "season_guid": "GS00384044ENUS",
+      "media_guid": "GE00384334ENUSV",
+      "is_premium_only": true,
+      "roles": [
+       "description",
+       "dub"
+      ]
+     }
+    ],
+    "closed_captions_available": false,
+    "identifier": "G3KHEVDJ7|S00384044|E8",
+    "availability_status": "premium_only",
+    "roles": [
+     "description",
+     "dub"
+    ],
+    "language_presentation": {
+     "audio_notation": "",
+     "text_notation": "العربية",
+     "text_locale": "ar-SA",
+     "text_notation_reason": "default"
+    }
+   },
+   "language_presentation": {
+    "audio_notation": "",
+    "text_notation": "العربية",
+    "text_locale": "ar-SA",
+    "text_notation_reason": "default"
+   }
+  }
+ ]
+}

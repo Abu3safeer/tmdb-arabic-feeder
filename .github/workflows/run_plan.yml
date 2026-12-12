@@ -1,0 +1,50 @@
+name: Run verified plan
+permissions:
+  contents: write
+concurrency:
+  group: tmdb-writer        # one TMDB-editing job at a time (also keeps state/ commits linear)
+  cancel-in-progress: false
+on:
+  workflow_dispatch:
+    inputs:
+      plans:
+        description: "Plan file(s), space separated (e.g. plans/black_clover.json)"
+        required: true
+        default: plans/black_clover.json
+      min_delay: { description: "Seconds to wait after each save (min)", default: "3" }
+      max_delay: { description: "Seconds to wait after each save (max)", default: "3" }
+      max_episodes: { description: "0 = no limit", default: "0" }
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    env:
+      TMDB_USERNAME: ${{ secrets.TMDB_USERNAME }}
+      TMDB_PASSWORD: ${{ secrets.TMDB_PASSWORD }}
+      TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
+      COMMIT_STATE: "1"
+      PYTHONUNBUFFERED: "1"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Install Python deps + Playwright Chromium
+        run: |
+          pip install -r requirements.txt
+          python -m playwright install --with-deps chromium
+      - name: Execute plan strictly
+        run: python run_plan.py ${{ inputs.plans }} --min-delay "${{ inputs.min_delay }}" --max-delay "${{ inputs.max_delay }}" --max-episodes "${{ inputs.max_episodes }}" --max-minutes 330
+      - name: Commit state back to main (also on partial runs)
+        if: always()
+        run: |
+          git config user.name "tmdb-arabic-feeder[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add state plans data/cr_cache data/cr_cache_en 2>/dev/null || true
+          if git diff --cached --quiet; then echo "no state changes"; exit 0; fi
+          git commit -q -m "state: ${{ github.workflow }} run ${{ github.run_id }} [skip ci]"
+          for i in 1 2 3; do git push -q origin HEAD:main && exit 0; git pull -q --rebase -X theirs origin main; done
+          exit 1

@@ -1,0 +1,57 @@
+name: Catalog backfill (Crunchyroll batch)
+permissions:
+  contents: write
+concurrency:
+  group: tmdb-writer        # one TMDB-editing job at a time (also keeps state/ commits linear)
+  cancel-in-progress: false
+on:
+  workflow_dispatch:
+    inputs:
+      max_shows: { description: "Shows to plan in this run", default: "20" }
+      max_episodes: { description: "0 = no limit", default: "0" }
+      min_delay: { default: "3" }
+      max_delay: { default: "3" }
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    env:
+      TMDB_USERNAME: ${{ secrets.TMDB_USERNAME }}
+      TMDB_PASSWORD: ${{ secrets.TMDB_PASSWORD }}
+      TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
+      COMMIT_STATE: "1"
+      PYTHONUNBUFFERED: "1"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Install Python deps + Playwright Chromium
+        run: |
+          pip install -r requirements.txt
+          python -m playwright install --with-deps chromium
+      - name: Build verified plans for the next catalog shows
+        run: python build_plan.py --catalog --max-shows "${{ inputs.max_shows }}"
+      - name: Execute the new plans strictly
+        run: |
+          PLANS=$(python - <<'PY'
+          import json
+          p = json.load(open("state/catalog_progress.json"))["planned"]
+          print(" ".join(v["plan"] for v in p.values() if v.get("status") == "planned" and v.get("to_fill") and not v.get("executed")))
+          PY
+          )
+          if [ -z "$PLANS" ]; then echo "nothing to fill"; exit 0; fi
+          python run_plan.py $PLANS --min-delay "${{ inputs.min_delay }}" --max-delay "${{ inputs.max_delay }}" --max-episodes "${{ inputs.max_episodes }}" --max-minutes 300
+      - name: Commit state back to main (also on partial runs)
+        if: always()
+        run: |
+          git config user.name "tmdb-arabic-feeder[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add state plans data/cr_cache data/cr_cache_en 2>/dev/null || true
+          if git diff --cached --quiet; then echo "no state changes"; exit 0; fi
+          git commit -q -m "state: ${{ github.workflow }} run ${{ github.run_id }} [skip ci]"
+          for i in 1 2 3; do git push -q origin HEAD:main && exit 0; git pull -q --rebase -X theirs origin main; done
+          exit 1

@@ -1,0 +1,298 @@
+"""Fill TMDB episode translations through the logged-in persistent browser.
+
+TMDB edit page for an episode (primary facts tab):
+  https://www.themoviedb.org/tv/{tv}/season/{s}/episode/{e}/edit?active_nav_item=primary_facts
+Translated fields carry the TMDB language code with '_' instead of '-':
+  ar-SA -> <input id="ar_SA_name">  and  <textarea id="ar_SA_overview">,  save button id="submit".
+Verified live (Dec 2026): an untranslated episode shows a generic "الحلقة N" in ar_SA_name
+(not a real translation -> treated as empty), and a lock icon <span id="ar_SA_name_status"
+class="glyphicons locked|unlocked locked_status"> marks locked fields.
+
+Episodes have no separate "translations" tab: active_nav_item=translations renders the same
+primary_facts_form (original_name, ar_SA_name, ar_SA_overview, air_date, episode_number_form,
+screened, episode_type, canon_status, runtime, production_code).
+Verified live on Black Clover (Dec 2026, episode change logs):
+  * an EMPTY non-translation field that is posted turns NULL into "" (production_code - "")
+    -> apply_edit omits (disables) empty non-translation inputs; that leaves them untouched.
+  * a NON-EMPTY field that is omitted is DELETED by TMDB (runtime/name/overview vanished)
+    -> non-empty fields are always re-posted with their current value (logged as no change).
+  * canon_status: TMDB stores "canon" on ANY save of an episode whose canon_status is NULL,
+    whether the field is posted, omitted or posted empty. This cannot be avoided through the
+    web form (manual edits do the same). apply_edit therefore accepts an optional canon
+    value (canon|mixed|filler|recap, e.g. from animefillerlist) and sets it when the page shows
+    the default "canon"; a real non-canon value already on TMDB is never changed.
+"""
+import logging
+import re
+import unicodedata
+
+log = logging.getLogger("sync")
+
+SITE = "https://www.themoviedb.org"
+EDIT_URL = SITE + "/tv/{tv}/season/{s}/episode/{e}/edit?active_nav_item=primary_facts&language={lang}"
+LOGIN_URL = SITE + "/login"
+
+
+class NotLoggedIn(Exception):
+    pass
+
+
+class FieldsNotFound(Exception):
+    pass
+
+
+def edit_url(tv, s, e, lang="ar-SA"):
+    return EDIT_URL.format(tv=tv, s=s, e=e, lang=lang)
+
+
+def field_selectors(lang="ar-SA"):
+    base = lang.replace("-", "_")
+    return {"name": "#%s_name" % base, "overview": "#%s_overview" % base}
+
+
+# TMDB pre-fills an untranslated episode name with a generic "Episode N" in the
+# page language (e.g. "الحلقة 149") although the API translation is empty.
+PLACEHOLDER_RE = re.compile(r"^\s*(?:الحلقة|حلقة|episode|ep\.?)\s*[0-9\u0660-\u0669]+\s*$", re.I)
+
+
+def is_placeholder(text):
+    return bool(PLACEHOLDER_RE.match(text or ""))
+
+
+def _field_locked(page, sel):
+    """TMDB shows a lock icon (#<field>_status.locked) on fields an editor locked."""
+    try:
+        st = page.locator(sel + "_status")
+        if st.count():
+            cls = (st.first.get_attribute("class") or "").split()
+            return "locked" in cls and "unlocked" not in cls
+    except Exception:  # noqa: BLE001
+        pass
+    return False
+
+
+def _norm(t):
+    return re.sub(r"\s+", " ", unicodedata.normalize("NFC", t or "")).strip()
+
+
+def _on_login_page(page):
+    if "/login" in page.url:
+        return True
+    try:
+        return page.locator("#auth_username").count() > 0
+    except Exception:  # noqa: BLE001
+        return False
+
+
+def dismiss_cookies(page):
+    for sel in ("#onetrust-accept-btn-handler", ".onetrust-close-btn-handler"):
+        try:
+            loc = page.locator(sel)
+            if loc.count() and loc.first.is_visible():
+                loc.first.click(timeout=2000)
+                page.wait_for_timeout(500)
+                return
+        except Exception:  # noqa: BLE001
+            pass
+
+
+def check_logged_in(context):
+    page = context.new_page()
+    try:
+        page.goto(SITE + "/settings/account", wait_until="domcontentloaded", timeout=60000)
+        page.wait_for_timeout(1500)
+        return not _on_login_page(page)
+    finally:
+        page.close()
+
+
+def _read_fields(page, sels):
+    vals = {}
+    for k, sel in sels.items():
+        loc = page.locator(sel)
+        vals[k] = loc.first.input_value() if loc.count() else None
+    return vals
+
+
+def apply_edit(context, tv, s, e, fields, lang="ar-SA", force=False, canon=None):
+    """Fill only the requested empty fields. Returns dict(status=filled|complete|locked, filled=[...]).
+    canon: optional canon_status to store when TMDB has none (see module doc)."""
+    url = edit_url(tv, s, e, lang)
+    sels = field_selectors(lang)
+    page = context.new_page()
+    try:
+        page.goto(url, wait_until="domcontentloaded", timeout=60000)
+        if _on_login_page(page):
+            raise NotLoggedIn()
+        dismiss_cookies(page)
+        try:
+            page.wait_for_selector(sels["name"], state="attached", timeout=25000)
+        except Exception:  # noqa: BLE001
+            if _on_login_page(page):
+                raise NotLoggedIn()
+            raise FieldsNotFound(url)
+
+        to_fill, locked = {}, []
+        for k, value in fields.items():
+            loc = page.locator(sels[k]).first
+            if loc.is_disabled() or loc.get_attribute("readonly") is not None or _field_locked(page, sels[k]):
+                locked.append(k)
+                continue
+            current = (loc.input_value() or "").strip()
+            if is_placeholder(current):
+                current = ""  # generic "الحلقة N" filler, not a real translation
+            if current and not force:
+                log.info("   TMDB page already has Arabic %s -> not touched", k)
+                continue
+            to_fill[k] = value
+        if not to_fill:
+            return {"status": "locked" if locked else "complete", "filled": [], "locked": locked}
+
+        for k, value in to_fill.items():
+            loc = page.locator(sels[k]).first
+            loc.scroll_into_view_if_needed()
+            loc.click()
+            loc.fill("")
+            loc.fill(value)
+            page.wait_for_timeout(400)
+
+        omitted = _omit_empty_fields(page, lang)
+        log.debug("   omitted from POST: %s", omitted)
+        canon_set = _apply_canon(page, canon)
+        submit = page.locator("#submit")
+        if not submit.count():
+            submit = page.locator("button[type=submit], input[type=submit]")
+        submit.first.click()
+        try:
+            page.wait_for_load_state("networkidle", timeout=30000)
+        except Exception:  # noqa: BLE001
+            pass
+        page.wait_for_timeout(2500)
+
+        # verify: reload the edit page and read the fields back
+        page.goto(url, wait_until="domcontentloaded", timeout=60000)
+        page.wait_for_selector(sels["name"], state="attached", timeout=25000)
+        after = _read_fields(page, sels)
+        bad = [k for k, v in to_fill.items() if _norm(after.get(k)) != _norm(v)]
+        if bad:
+            raise RuntimeError("save not confirmed for: %s" % ",".join(bad))
+        res = {"status": "filled", "filled": list(to_fill), "locked": locked}
+        if canon_set:
+            res["canon_status"] = canon_set
+        return res
+    finally:
+        page.close()
+
+
+_OMIT_JS = """(keep) => {
+  const f = document.querySelector('#primary_facts_form');
+  if (!f) return null;
+  const omitted = [];
+  for (const el of f.elements) {
+    if (!el.name || el.disabled || keep.includes(el.name)) continue;
+    if (el.type === 'submit' || el.type === 'button' || el.tagName === 'SELECT') continue;
+    if (String(el.value || '').trim() === '') { el.disabled = true; omitted.push(el.name); }
+  }
+  return omitted;
+}"""
+
+
+def _omit_empty_fields(page, lang="ar-SA"):
+    """Do not POST empty non-translation inputs (posting "" would replace NULL with "")."""
+    base = lang.replace("-", "_")
+    keep = ["authenticity_token", "utf8", "_method", base + "_name", base + "_overview"]
+    omitted = page.evaluate(_OMIT_JS, keep)
+    if omitted is None:
+        raise FieldsNotFound("primary_facts_form")
+    return omitted
+
+
+CANON_VALUES = ("canon", "mixed", "filler", "recap")
+
+
+def _apply_canon(page, canon):
+    """Set canon_status only when TMDB shows the default 'canon' and we know better."""
+    if not canon or canon not in CANON_VALUES:
+        return None
+    cur = page.evaluate("() => { const s = document.querySelector('#canon_status'); return s ? s.value : null; }")
+    if cur is None or cur != "canon" or canon == "canon":
+        return None
+    page.evaluate("""(v) => { const s = document.querySelector('#canon_status'); s.value = v;
+      try { $('#canon_status').data('kendoDropDownList').value(v); } catch (err) {} }""", canon)
+    return canon
+
+
+def set_canon_status(context, tv, s, e, value):
+    """Change only canon_status; non-empty fields are re-posted unchanged (omitting them deletes them)."""
+    url = SITE + "/tv/%s/season/%s/episode/%s/edit?active_nav_item=primary_facts" % (tv, s, e)
+    page = context.new_page()
+    try:
+        page.goto(url, wait_until="domcontentloaded", timeout=60000)
+        if _on_login_page(page):
+            raise NotLoggedIn()
+        dismiss_cookies(page)
+        page.wait_for_selector("#canon_status", state="attached", timeout=25000)
+        page.wait_for_timeout(1500)
+        page.evaluate("""(v) => {
+          const f = document.querySelector('#primary_facts_form');
+          for (const el of f.elements) {
+            if (!el.name || el.tagName === 'SELECT' || el.type === 'submit') continue;
+            if (String(el.value || '').trim() === '') el.disabled = true;  // omit empty only
+          }
+          const sel = document.querySelector('#canon_status');
+          sel.value = v;
+          try { $('#canon_status').data('kendoDropDownList').value(v); } catch (err) {}
+        }""", value)
+        page.locator("#submit").first.click()
+        try:
+            page.wait_for_load_state("networkidle", timeout=30000)
+        except Exception:  # noqa: BLE001
+            pass
+        page.wait_for_timeout(2500)
+        page.goto(url, wait_until="domcontentloaded", timeout=60000)
+        page.wait_for_selector("#canon_status", state="attached", timeout=25000)
+        got = page.evaluate("() => document.querySelector('#canon_status').value")
+        return got
+    finally:
+        page.close()
+
+
+class LoginFailed(Exception):
+    pass
+
+
+def login(context, username, password, timeout_ms=60000):
+    """Log into TMDB with the account form (works headless). Raises LoginFailed.
+    The password is only typed into the form; it is never logged."""
+    if not username or not password:
+        raise LoginFailed("TMDB_USERNAME / TMDB_PASSWORD not set")
+    page = context.new_page()
+    try:
+        page.goto(LOGIN_URL, wait_until="domcontentloaded", timeout=timeout_ms)
+        page.wait_for_timeout(2500)
+        dismiss_cookies(page)
+        if not _on_login_page(page):
+            return True  # already logged in
+        if page.locator("iframe[src*='challenges.cloudflare'], iframe[src*='captcha'], #challenge-form").count():
+            raise LoginFailed("captcha / bot challenge on the TMDB login page")
+        page.locator("#auth_username:visible").first.fill(username)
+        pw = page.locator("#auth_password:visible").first
+        pw.fill(password)
+        pw.press("Enter")
+        try:
+            page.wait_for_load_state("domcontentloaded", timeout=timeout_ms)
+        except Exception:  # noqa: BLE001
+            pass
+        page.wait_for_timeout(5000)
+        if _on_login_page(page):
+            errs = []
+            try:
+                errs = [t.strip() for t in page.locator(".error, .alert, [class*=error]").all_inner_texts() if t.strip()][:3]
+            except Exception:  # noqa: BLE001
+                pass
+            raise LoginFailed("still on login page after submit %s" % (errs or ""))
+    finally:
+        page.close()
+    if not check_logged_in(context):
+        raise LoginFailed("account page redirected to login after submit")
+    return True
