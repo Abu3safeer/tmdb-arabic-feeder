@@ -4,19 +4,19 @@
   "state": "running",
   "shows_pending": 928,
   "episodes_pending_at_start": 13901,
-  "filled": 0,
+  "filled": 15,
   "failed": 45,
-  "remaining": 13856,
+  "remaining": 13841,
   "current_show": {
-    "title": "Digimon Ghost Game",
-    "tmdb_tv": 134843,
-    "plan": "plans/crunchyroll/digimon-ghost-game.json"
+    "title": "Mobile Suit Gundam Wing اجنحة الكاندام",
+    "tmdb_tv": 21730,
+    "plan": "plans/crunchyroll/mobile-suit-gundam-wing.json"
   },
-  "attempted": 45,
+  "attempted": 60,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "134843 S1E4",
-    "result": "failed",
-    "at": "2026-12-12T23:54:38+00:00"
+    "episode": "21730 S1E15",
+    "result": "filled",
+    "at": "2026-12-12T23:56:43+00:00"
   }
 }
