@@ -4,19 +4,19 @@
   "state": "running",
   "shows_pending": 969,
   "episodes_pending_at_start": 15396,
-  "filled": 198,
+  "filled": 213,
   "failed": 12,
-  "remaining": 15186,
+  "remaining": 15171,
   "current_show": {
-    "title": "Sound! Euphonium",
-    "tmdb_tv": 62564,
-    "plan": "plans/crunchyroll/sound-euphonium.json"
+    "title": "My Dress-Up Darling",
+    "tmdb_tv": 123249,
+    "plan": "plans/crunchyroll/my-dress-up-darling.json"
   },
-  "attempted": 210,
+  "attempted": 225,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "62564 S1E3",
-    "result": "failed",
-    "at": "2026-12-12T16:44:37+00:00"
+    "episode": "123249 S1E15",
+    "result": "filled",
+    "at": "2026-12-12T16:46:43+00:00"
   }
 }
