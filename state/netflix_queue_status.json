@@ -1,23 +1,25 @@
 {
   "started_at": "2026-12-12T10:59:00+00:00",
   "run_id": "48965993224",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 1922,
   "episodes_pending_at_start": 30287,
-  "filled": 354,
+  "filled": 358,
   "failed": 6,
-  "remaining": 29927,
+  "remaining": 29923,
   "current_show": {
     "title": "S.W.A.T.",
     "tmdb_tv": 71790,
     "plan": "plans/netflix/s-w-a-t-80179292.json",
     "title_ar": ""
   },
-  "attempted": 360,
+  "attempted": 364,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "71790 S2E2",
+    "episode": "71790 S2E6",
     "result": "filled",
-    "at": "2026-12-12T11:58:14+00:00"
-  }
+    "at": "2026-12-12T11:59:03+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-12T11:59:06+00:00"
 }
