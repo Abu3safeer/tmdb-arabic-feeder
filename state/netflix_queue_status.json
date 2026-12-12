@@ -4,20 +4,20 @@
   "state": "running",
   "shows_pending": 1897,
   "episodes_pending_at_start": 27997,
-  "filled": 174,
-  "failed": 6,
-  "remaining": 27817,
+  "filled": 180,
+  "failed": 15,
+  "remaining": 27802,
   "current_show": {
-    "title": "Seal Team",
-    "tmdb_tv": 71789,
-    "plan": "plans/netflix/seal-team-82716763.json",
+    "title": "Heartland",
+    "tmdb_tv": 14929,
+    "plan": "plans/netflix/heartland-70171946.json",
     "title_ar": ""
   },
-  "attempted": 180,
+  "attempted": 195,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "71789 S7E4",
-    "result": "filled",
-    "at": "2026-12-12T17:37:19+00:00"
+    "episode": "14929 S7E3",
+    "result": "failed",
+    "at": "2026-12-12T17:47:17+00:00"
   }
 }
