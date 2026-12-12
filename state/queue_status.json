@@ -1,7 +1,7 @@
 {
   "started_at": "2026-12-12T21:09:13+00:00",
   "run_id": "49026495837",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 938,
   "episodes_pending_at_start": 14168,
   "filled": 86,
@@ -18,5 +18,7 @@
     "episode": "100049 S2E6",
     "result": "filled",
     "at": "2026-12-12T22:09:08+00:00"
-  }
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-12T22:09:16+00:00"
 }
