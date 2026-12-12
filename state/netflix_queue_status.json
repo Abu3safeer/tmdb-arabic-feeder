@@ -1,25 +1,23 @@
 {
-  "started_at": "2026-12-12T13:01:00+00:00",
-  "run_id": "48977187182",
-  "state": "stopped_deadline",
-  "shows_pending": 1915,
-  "episodes_pending_at_start": 29532,
-  "filled": 384,
-  "failed": 5,
-  "remaining": 29140,
+  "started_at": "2026-12-12T14:02:06+00:00",
+  "run_id": "48982939841",
+  "state": "running",
+  "shows_pending": 1909,
+  "episodes_pending_at_start": 29140,
+  "filled": 15,
+  "failed": 0,
+  "remaining": 29125,
   "current_show": {
     "title": "Brooklyn Nine-Nine",
     "tmdb_tv": 48891,
     "plan": "plans/netflix/brooklyn-nine-nine-70281562.json",
     "title_ar": ""
   },
-  "attempted": 392,
-  "skipped_already_on_tmdb": 3,
+  "attempted": 15,
+  "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "48891 S5E3",
+    "episode": "48891 S5E18",
     "result": "filled",
-    "at": "2026-12-12T14:01:03+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-12T14:01:06+00:00"
+    "at": "2026-12-12T14:04:18+00:00"
+  }
 }
