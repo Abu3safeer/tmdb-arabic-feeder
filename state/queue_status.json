@@ -1,22 +1,24 @@
 {
   "started_at": "2026-12-12T11:00:40+00:00",
   "run_id": "48966162693",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 1001,
   "episodes_pending_at_start": 17464,
-  "filled": 288,
+  "filled": 298,
   "failed": 0,
-  "remaining": 16819,
+  "remaining": 16809,
   "current_show": {
     "title": "One Piece",
     "tmdb_tv": 37854,
     "plan": "plans/crunchyroll/one-piece.json"
   },
-  "attempted": 645,
+  "attempted": 655,
   "skipped_already_on_tmdb": 77,
   "last": {
-    "episode": "37854 S21E982",
+    "episode": "37854 S21E992",
     "result": "filled",
-    "at": "2026-12-12T11:59:21+00:00"
-  }
+    "at": "2026-12-12T12:00:44+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-12T12:00:48+00:00"
 }
