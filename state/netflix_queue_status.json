@@ -1,23 +1,25 @@
 {
   "started_at": "2026-12-12T12:00:03+00:00",
   "run_id": "48971536114",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 1918,
   "episodes_pending_at_start": 29923,
-  "filled": 384,
+  "filled": 385,
   "failed": 6,
-  "remaining": 29533,
+  "remaining": 29532,
   "current_show": {
     "title": "One Tree Hill",
     "tmdb_tv": 269,
     "plan": "plans/netflix/one-tree-hill-70155592.json",
     "title_ar": ""
   },
-  "attempted": 390,
+  "attempted": 391,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "269 S3E13",
+    "episode": "269 S3E14",
     "result": "filled",
-    "at": "2026-12-12T12:59:53+00:00"
-  }
+    "at": "2026-12-12T13:00:03+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-12T13:00:06+00:00"
 }
