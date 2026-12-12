@@ -1,23 +1,25 @@
 {
   "started_at": "2026-12-12T17:04:44+00:00",
   "run_id": "49001407542",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 1897,
   "episodes_pending_at_start": 27997,
-  "filled": 285,
+  "filled": 295,
   "failed": 15,
-  "remaining": 27697,
+  "remaining": 27687,
   "current_show": {
     "title": "Yu Yu Hakusho: Ghost Files",
     "tmdb_tv": 30669,
     "plan": "plans/netflix/yu-yu-hakusho-ghost-files-81005375.json",
     "title_ar": ""
   },
-  "attempted": 300,
+  "attempted": 310,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "30669 S2E7",
+    "episode": "30669 S2E17",
     "result": "filled",
-    "at": "2026-12-12T18:03:00+00:00"
-  }
+    "at": "2026-12-12T18:04:43+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-12T18:04:47+00:00"
 }
