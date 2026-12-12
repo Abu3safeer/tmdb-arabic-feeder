@@ -4,20 +4,20 @@
   "state": "running",
   "shows_pending": 1880,
   "episodes_pending_at_start": 27104,
-  "filled": 0,
-  "failed": 15,
-  "remaining": 27089,
+  "filled": 3,
+  "failed": 27,
+  "remaining": 27074,
   "current_show": {
-    "title": "Heartland",
-    "tmdb_tv": 14929,
-    "plan": "plans/netflix/heartland-70171946.json",
+    "title": "Power Rangers",
+    "tmdb_tv": 2328,
+    "plan": "plans/netflix/power-rangers-70184128.json",
     "title_ar": ""
   },
-  "attempted": 15,
+  "attempted": 30,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "14929 S7E12",
-    "result": "failed",
-    "at": "2026-12-12T20:21:45+00:00"
+    "episode": "2328 S1E48",
+    "result": "filled",
+    "at": "2026-12-12T20:33:53+00:00"
   }
 }
