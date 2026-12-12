@@ -4,19 +4,19 @@
   "state": "running",
   "shows_pending": 953,
   "episodes_pending_at_start": 14731,
-  "filled": 42,
-  "failed": 18,
-  "remaining": 14671,
+  "filled": 52,
+  "failed": 23,
+  "remaining": 14656,
   "current_show": {
-    "title": "ياميشيباي: قصص الأشباح اليابانية",
-    "tmdb_tv": 56559,
-    "plan": "plans/crunchyroll/theatre-of-darkness-yamishibai.json"
+    "title": "Firefly Wedding",
+    "tmdb_tv": 320909,
+    "plan": "plans/crunchyroll/firefly-wedding.json"
   },
-  "attempted": 60,
+  "attempted": 75,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "56559 S16E3",
-    "result": "filled",
-    "at": "2026-12-12T18:29:32+00:00"
+    "episode": "320909 S1E2",
+    "result": "failed",
+    "at": "2026-12-12T18:36:03+00:00"
   }
 }
