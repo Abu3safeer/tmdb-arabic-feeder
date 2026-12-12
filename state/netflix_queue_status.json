@@ -1,25 +1,23 @@
 {
-  "started_at": "2026-12-12T21:07:39+00:00",
-  "run_id": "49026352447",
-  "state": "stopped_deadline",
-  "shows_pending": 1876,
-  "episodes_pending_at_start": 26880,
-  "filled": 129,
-  "failed": 42,
-  "remaining": 26709,
+  "started_at": "2026-12-12T22:08:21+00:00",
+  "run_id": "49032426868",
+  "state": "running",
+  "shows_pending": 1869,
+  "episodes_pending_at_start": 26709,
+  "filled": 0,
+  "failed": 15,
+  "remaining": 26694,
   "current_show": {
-    "title": "Manifest",
-    "tmdb_tv": 79696,
-    "plan": "plans/netflix/manifest-80241318.json",
+    "title": "Heartland",
+    "tmdb_tv": 14929,
+    "plan": "plans/netflix/heartland-70171946.json",
     "title_ar": ""
   },
-  "attempted": 171,
+  "attempted": 15,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "79696 S1E14",
-    "result": "filled",
-    "at": "2026-12-12T22:07:44+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-12T22:07:47+00:00"
+    "episode": "14929 S7E18",
+    "result": "failed",
+    "at": "2026-12-12T22:23:01+00:00"
+  }
 }
