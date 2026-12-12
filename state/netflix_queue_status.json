@@ -4,20 +4,20 @@
   "state": "running",
   "shows_pending": 1929,
   "episodes_pending_at_start": 30683,
-  "filled": 370,
-  "failed": 4,
-  "remaining": 30308,
+  "filled": 383,
+  "failed": 6,
+  "remaining": 30293,
   "current_show": {
-    "title": "WWE NXT",
-    "tmdb_tv": 31991,
-    "plan": "plans/netflix/wwe-nxt-81788953.json",
+    "title": "Teen Titans Go!",
+    "tmdb_tv": 45140,
+    "plan": "plans/netflix/teen-titans-go-80103408.json",
     "title_ar": ""
   },
-  "attempted": 375,
+  "attempted": 390,
   "skipped_already_on_tmdb": 1,
   "last": {
-    "episode": "31991 S9E4",
-    "result": "failed",
-    "at": "2026-12-12T10:53:38+00:00"
+    "episode": "45140 S3E53",
+    "result": "filled",
+    "at": "2026-12-12T10:57:18+00:00"
   }
 }
