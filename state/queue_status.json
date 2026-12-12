@@ -1,22 +1,24 @@
 {
   "started_at": "2026-12-12T18:05:55+00:00",
   "run_id": "49007752256",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 953,
   "episodes_pending_at_start": 14731,
-  "filled": 198,
-  "failed": 27,
-  "remaining": 14506,
+  "filled": 204,
+  "failed": 31,
+  "remaining": 14496,
   "current_show": {
-    "title": "86 EIGHTY-SIX",
-    "tmdb_tv": 100565,
-    "plan": "plans/crunchyroll/86-eighty-six.json"
+    "title": "Yes! Precure",
+    "tmdb_tv": 34075,
+    "plan": "plans/crunchyroll/yes-precure.json"
   },
-  "attempted": 225,
+  "attempted": 235,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "100565 S1E18",
-    "result": "filled",
-    "at": "2026-12-12T19:01:05+00:00"
-  }
+    "episode": "34075 S1E6",
+    "result": "failed",
+    "at": "2026-12-12T19:05:56+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-12T19:05:59+00:00"
 }
