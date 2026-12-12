@@ -1,21 +1,23 @@
 {
   "started_at": "2026-12-12T09:19:54+00:00",
   "run_id": "48957000715",
-  "state": "running",
+  "state": "stopped_too_many_errors",
   "shows_pending": 1931,
   "episodes_pending_at_start": 30798,
-  "filled": 99,
-  "failed": 0,
-  "remaining": 30698,
+  "filled": 114,
+  "failed": 3,
+  "remaining": 30683,
   "current_show": {
-    "title": "The Walking Dead",
+    "title": "Raw",
     "title_ar": "",
-    "tmdb_tv": 1402,
-    "plan": "plans/netflix/the-walking-dead-70177057.json"
+    "tmdb_tv": 4656,
+    "plan": "plans/netflix/raw-81788927.json"
   },
   "last": {
-    "episode": "1402 S8E5",
-    "result": "filled",
-    "at": "2026-12-12T09:33:05+00:00"
-  }
+    "episode": "4656 S33E12",
+    "result": "failed",
+    "at": "2026-12-12T09:42:03+00:00"
+  },
+  "stop_reason": "too_many_errors",
+  "finished_at": "2026-12-12T09:42:03+00:00"
 }
