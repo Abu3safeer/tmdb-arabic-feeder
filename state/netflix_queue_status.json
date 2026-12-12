@@ -4,20 +4,20 @@
   "state": "running",
   "shows_pending": 1869,
   "episodes_pending_at_start": 26709,
-  "filled": 48,
-  "failed": 42,
-  "remaining": 26619,
+  "filled": 61,
+  "failed": 44,
+  "remaining": 26604,
   "current_show": {
-    "title": "Falling Skies",
-    "tmdb_tv": 34967,
-    "plan": "plans/netflix/falling-skies-70181814.json",
+    "title": "Blue Box",
+    "tmdb_tv": 207347,
+    "plan": "plans/netflix/blue-box-81663323.json",
     "title_ar": ""
   },
-  "attempted": 90,
+  "attempted": 105,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "34967 S1E1",
-    "result": "failed",
-    "at": "2026-12-12T22:56:06+00:00"
+    "episode": "207347 S1E21",
+    "result": "filled",
+    "at": "2026-12-12T22:59:50+00:00"
   }
 }
