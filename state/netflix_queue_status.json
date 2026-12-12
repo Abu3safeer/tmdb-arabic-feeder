@@ -4,20 +4,20 @@
   "state": "running",
   "shows_pending": 1869,
   "episodes_pending_at_start": 26709,
-  "filled": 74,
-  "failed": 46,
-  "remaining": 26589,
+  "filled": 88,
+  "failed": 47,
+  "remaining": 26574,
   "current_show": {
-    "title": "Grifters",
-    "tmdb_tv": 336108,
-    "plan": "plans/netflix/grifters-81942854.json",
+    "title": "Resident Alien",
+    "tmdb_tv": 96580,
+    "plan": "plans/netflix/resident-alien-81405070.json",
     "title_ar": ""
   },
-  "attempted": 120,
+  "attempted": 135,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "336108 S1E2",
-    "result": "failed",
-    "at": "2026-12-12T23:03:37+00:00"
+    "episode": "96580 S4E1",
+    "result": "filled",
+    "at": "2026-12-12T23:06:41+00:00"
   }
 }
