@@ -1,22 +1,24 @@
 {
   "started_at": "2026-12-12T22:09:52+00:00",
   "run_id": "49032571955",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 933,
   "episodes_pending_at_start": 14033,
-  "filled": 59,
-  "failed": 45,
-  "remaining": 13913,
+  "filled": 70,
+  "failed": 46,
+  "remaining": 13901,
   "current_show": {
-    "title": "In/Spectre",
-    "tmdb_tv": 93653,
-    "plan": "plans/crunchyroll/inspectre.json"
+    "title": "Digimon Ghost Game",
+    "tmdb_tv": 134843,
+    "plan": "plans/crunchyroll/digimon-ghost-game.json"
   },
-  "attempted": 120,
+  "attempted": 132,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "93653 S1E13",
-    "result": "filled",
-    "at": "2026-12-12T23:07:13+00:00"
-  }
+    "episode": "134843 S1E1",
+    "result": "failed",
+    "at": "2026-12-12T23:09:58+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-12T23:10:01+00:00"
 }
