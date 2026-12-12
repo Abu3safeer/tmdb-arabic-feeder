@@ -4,19 +4,19 @@
   "state": "running",
   "shows_pending": 1007,
   "episodes_pending_at_start": 18498,
-  "filled": 120,
+  "filled": 126,
   "failed": 0,
-  "remaining": 18378,
+  "remaining": 18363,
   "current_show": {
-    "title": "Re:ZERO -Starting Life in Another World-",
-    "tmdb_tv": 65942,
-    "plan": "plans/crunchyroll/rezero--starting-life-in-another-world-.json"
+    "title": "Naruto Shippuden",
+    "tmdb_tv": 31910,
+    "plan": "plans/crunchyroll/naruto-shippuden.json"
   },
-  "attempted": 120,
-  "skipped_already_on_tmdb": 0,
+  "attempted": 135,
+  "skipped_already_on_tmdb": 5,
   "last": {
-    "episode": "65942 S1E78",
-    "result": "filled",
-    "at": "2026-12-12T10:17:55+00:00"
+    "episode": "31910 S6E120",
+    "result": "complete",
+    "at": "2026-12-12T10:19:17+00:00"
   }
 }
