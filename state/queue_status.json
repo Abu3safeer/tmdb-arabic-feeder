@@ -1,24 +1,22 @@
 {
-  "started_at": "2026-12-12T20:08:19+00:00",
-  "run_id": "49020290428",
-  "state": "stopped_deadline",
-  "shows_pending": 943,
-  "episodes_pending_at_start": 14324,
-  "filled": 110,
-  "failed": 46,
-  "remaining": 14168,
+  "started_at": "2026-12-12T21:09:13+00:00",
+  "run_id": "49026495837",
+  "state": "running",
+  "shows_pending": 938,
+  "episodes_pending_at_start": 14168,
+  "filled": 0,
+  "failed": 15,
+  "remaining": 14153,
   "current_show": {
-    "title": "My Hero Academia",
-    "tmdb_tv": 65930,
-    "plan": "plans/crunchyroll/my-hero-academia.json"
+    "title": "My Hero Academia: Vigilantes",
+    "tmdb_tv": 280110,
+    "plan": "plans/crunchyroll/my-hero-academia-vigilantes.json"
   },
-  "attempted": 156,
+  "attempted": 15,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "65930 S6E1",
-    "result": "filled",
-    "at": "2026-12-12T21:08:24+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-12T21:08:27+00:00"
+    "episode": "280110 S1E15",
+    "result": "failed",
+    "at": "2026-12-12T21:23:57+00:00"
+  }
 }
