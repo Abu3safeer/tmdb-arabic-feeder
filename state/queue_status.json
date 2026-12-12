@@ -4,19 +4,19 @@
   "state": "running",
   "shows_pending": 953,
   "episodes_pending_at_start": 14731,
-  "filled": 0,
-  "failed": 15,
-  "remaining": 14716,
+  "filled": 12,
+  "failed": 18,
+  "remaining": 14701,
   "current_show": {
-    "title": "Utawarerumono",
-    "tmdb_tv": 46412,
-    "plan": "plans/crunchyroll/utawarerumono.json"
+    "title": "ياميشيباي: قصص الأشباح اليابانية",
+    "tmdb_tv": 56559,
+    "plan": "plans/crunchyroll/theatre-of-darkness-yamishibai.json"
   },
-  "attempted": 15,
+  "attempted": 30,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "46412 S3E7",
-    "result": "failed",
-    "at": "2026-12-12T18:20:41+00:00"
+    "episode": "56559 S13E11",
+    "result": "filled",
+    "at": "2026-12-12T18:25:15+00:00"
   }
 }
