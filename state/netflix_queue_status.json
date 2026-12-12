@@ -4,20 +4,20 @@
   "state": "running",
   "shows_pending": 1876,
   "episodes_pending_at_start": 26880,
-  "filled": 68,
-  "failed": 37,
-  "remaining": 26775,
+  "filled": 81,
+  "failed": 39,
+  "remaining": 26760,
   "current_show": {
-    "title": "Dynasty",
-    "tmdb_tv": 72002,
-    "plan": "plans/netflix/dynasty-80179394.json",
+    "title": "Snowpiercer",
+    "tmdb_tv": 79680,
+    "plan": "plans/netflix/snowpiercer-80177458.json",
     "title_ar": ""
   },
-  "attempted": 105,
+  "attempted": 120,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "72002 S1E1",
-    "result": "failed",
-    "at": "2026-12-12T21:53:51+00:00"
+    "episode": "79680 S2E3",
+    "result": "filled",
+    "at": "2026-12-12T21:57:40+00:00"
   }
 }

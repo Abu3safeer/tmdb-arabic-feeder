@@ -35678,6 +35678,137 @@
       "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/72002/season/1/episode/1/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/72002-dynasty?language=ar-SA title='ترجمة مسلسل تلفزيوني - Dynasty — The Movie Database (TMDB)' h2='Dynasty' forms=['search_form']\")",
       "updated_at": "2026-12-12T21:53:51+00:00",
       "permanent": true
+    },
+    "72002:1:2:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/72002/season/1/episode/2/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/72002-dynasty?language=ar-SA title='ترجمة مسلسل تلفزيوني - Dynasty — The Movie Database (TMDB)' h2='Dynasty' forms=['search_form']\")",
+      "updated_at": "2026-12-12T21:54:55+00:00",
+      "permanent": true
+    },
+    "72002:1:3:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/72002/season/1/episode/3/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/72002-dynasty?language=ar-SA title='ترجمة مسلسل تلفزيوني - Dynasty — The Movie Database (TMDB)' h2='Dynasty' forms=['search_form']\")",
+      "updated_at": "2026-12-12T21:55:55+00:00",
+      "permanent": true
+    },
+    "79680:1:1:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-12T21:56:00+00:00"
+    },
+    "79680:1:2:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-12T21:56:09+00:00"
+    },
+    "79680:1:3:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-12T21:56:16+00:00"
+    },
+    "79680:1:4:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-12T21:56:25+00:00"
+    },
+    "79680:1:5:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-12T21:56:32+00:00"
+    },
+    "79680:1:6:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-12T21:56:41+00:00"
+    },
+    "79680:1:7:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-12T21:56:49+00:00"
+    },
+    "79680:1:8:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-12T21:56:58+00:00"
+    },
+    "79680:1:9:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-12T21:57:06+00:00"
+    },
+    "79680:1:10:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-12T21:57:14+00:00"
+    },
+    "79680:2:1:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-12T21:57:23+00:00"
+    },
+    "79680:2:2:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-12T21:57:31+00:00"
+    },
+    "79680:2:3:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-12T21:57:40+00:00"
     }
   }
 }
