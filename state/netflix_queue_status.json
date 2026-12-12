@@ -4,20 +4,20 @@
   "state": "running",
   "shows_pending": 1892,
   "episodes_pending_at_start": 27687,
-  "filled": 0,
+  "filled": 15,
   "failed": 15,
-  "remaining": 27672,
+  "remaining": 27657,
   "current_show": {
-    "title": "Heartland",
-    "tmdb_tv": 14929,
-    "plan": "plans/netflix/heartland-70171946.json",
+    "title": "Yu Yu Hakusho: Ghost Files",
+    "tmdb_tv": 30669,
+    "plan": "plans/netflix/yu-yu-hakusho-ghost-files-81005375.json",
     "title_ar": ""
   },
-  "attempted": 15,
+  "attempted": 30,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "14929 S7E6",
-    "result": "failed",
-    "at": "2026-12-12T18:20:11+00:00"
+    "episode": "30669 S2E32",
+    "result": "filled",
+    "at": "2026-12-12T18:22:18+00:00"
   }
 }
