@@ -4,20 +4,20 @@
   "state": "running",
   "shows_pending": 1915,
   "episodes_pending_at_start": 29532,
-  "filled": 130,
+  "filled": 142,
   "failed": 5,
-  "remaining": 29397,
+  "remaining": 29382,
   "current_show": {
-    "title": "The Good Doctor",
-    "tmdb_tv": 71712,
-    "plan": "plans/netflix/the-good-doctor-80176893.json",
+    "title": "Gilmore Girls",
+    "tmdb_tv": 4586,
+    "plan": "plans/netflix/gilmore-girls-70155618.json",
     "title_ar": ""
   },
-  "attempted": 135,
-  "skipped_already_on_tmdb": 0,
+  "attempted": 150,
+  "skipped_already_on_tmdb": 3,
   "last": {
-    "episode": "71712 S7E2",
+    "episode": "4586 S1E4",
     "result": "filled",
-    "at": "2026-12-12T13:24:33+00:00"
+    "at": "2026-12-12T13:26:09+00:00"
   }
 }
