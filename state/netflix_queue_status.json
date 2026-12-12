@@ -1,23 +1,25 @@
 {
   "started_at": "2026-12-12T20:06:57+00:00",
   "run_id": "49020188274",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 1880,
   "episodes_pending_at_start": 27104,
-  "filled": 177,
+  "filled": 191,
   "failed": 33,
-  "remaining": 26894,
+  "remaining": 26880,
   "current_show": {
     "title": "Titans",
     "tmdb_tv": 75450,
     "plan": "plans/netflix/titans-80218200.json",
     "title_ar": ""
   },
-  "attempted": 210,
+  "attempted": 224,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "75450 S2E13",
+    "episode": "75450 S4E1",
     "result": "filled",
-    "at": "2026-12-12T21:04:53+00:00"
-  }
+    "at": "2026-12-12T21:06:57+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-12T21:07:00+00:00"
 }
