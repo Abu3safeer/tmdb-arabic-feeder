@@ -2,9 +2,19 @@
   "generated_at": "2026-12-12T06:42:05+00:00",
   "lang": "ar-SA",
   "order": "TMDB popularity (most popular first)",
-  "plans": 957,
-  "episodes_to_fill": 17441,
+  "plans": 1009,
+  "episodes_to_fill": 18648,
   "shows": [
+    {
+      "plan": "plans/crunchyroll/hunter-x-hunter-2011.json",
+      "cr_series_id": "GY3VKX1MR",
+      "title": "Hunter x Hunter 2011",
+      "tmdb_tv": 46298,
+      "tmdb_name": "Hunter x Hunter",
+      "tmdb_popularity": 190.2114,
+      "to_fill": 81,
+      "needs_review": 1
+    },
     {
       "plan": "plans/crunchyroll/frieren-beyond-journeys-end.json",
       "cr_series_id": "GG5H5XQX4",
@@ -24,6 +34,16 @@
       "tmdb_popularity": 119.7089,
       "to_fill": 5,
       "needs_review": 0
+    },
+    {
+      "plan": "plans/crunchyroll/rezero--starting-life-in-another-world-.json",
+      "cr_series_id": "GRGG9798R",
+      "title": "Re:ZERO -Starting Life in Another World-",
+      "tmdb_tv": 65942,
+      "tmdb_name": "Re:ZERO -Starting Life in Another World-",
+      "tmdb_popularity": 117.7423,
+      "to_fill": 45,
+      "needs_review": 1
     },
     {
       "plan": "plans/crunchyroll/naruto-shippuden.json",
@@ -76,6 +96,16 @@
       "needs_review": 3
     },
     {
+      "plan": "plans/crunchyroll/monogatari-series.json",
+      "cr_series_id": "G69PXP1EY",
+      "title": "MONOGATARI Series",
+      "tmdb_tv": 46195,
+      "tmdb_name": "Monogatari",
+      "tmdb_popularity": 87.2545,
+      "to_fill": 11,
+      "needs_review": 3
+    },
+    {
       "plan": "plans/crunchyroll/ace-of-the-diamond.json",
       "cr_series_id": "GYX0MZ58R",
       "title": "Ace of the Diamond",
@@ -124,6 +154,16 @@
       "tmdb_popularity": 64.5849,
       "to_fill": 14,
       "needs_review": 11
+    },
+    {
+      "plan": "plans/crunchyroll/saiyuki-reload.json",
+      "cr_series_id": "G6ZXZXZ4R",
+      "title": "Saiyuki Reload",
+      "tmdb_tv": 34660,
+      "tmdb_name": "Saiyuki",
+      "tmdb_popularity": 64.3664,
+      "to_fill": 12,
+      "needs_review": 0
     },
     {
       "plan": "plans/crunchyroll/rurouni-kenshin-2023.json",
@@ -266,6 +306,16 @@
       "needs_review": 0
     },
     {
+      "plan": "plans/crunchyroll/code-geass.json",
+      "cr_series_id": "GY2P9ED0Y",
+      "title": "Code Geass",
+      "tmdb_tv": 31724,
+      "tmdb_name": "Code Geass: Lelouch of the Rebellion",
+      "tmdb_popularity": 52.7642,
+      "to_fill": 49,
+      "needs_review": 1
+    },
+    {
       "plan": "plans/crunchyroll/tower-of-god.json",
       "cr_series_id": "G6J0G49DR",
       "title": "Tower of God",
@@ -284,6 +334,16 @@
       "tmdb_popularity": 50.9727,
       "to_fill": 25,
       "needs_review": 0
+    },
+    {
+      "plan": "plans/crunchyroll/fairy-tail.json",
+      "cr_series_id": "G6DQDD3WR",
+      "title": "Fairy Tail",
+      "tmdb_tv": 46261,
+      "tmdb_name": "Fairy Tail",
+      "tmdb_popularity": 50.9061,
+      "to_fill": 54,
+      "needs_review": 47
     },
     {
       "plan": "plans/crunchyroll/laid-back-camp.json",
@@ -346,6 +406,16 @@
       "needs_review": 0
     },
     {
+      "plan": "plans/crunchyroll/shadowverse-flame.json",
+      "cr_series_id": "GYEX244X6",
+      "title": "Shadowverse Flame",
+      "tmdb_tv": 98823,
+      "tmdb_name": "Shadowverse",
+      "tmdb_popularity": 46.2479,
+      "to_fill": 48,
+      "needs_review": 1
+    },
+    {
       "plan": "plans/crunchyroll/dan-da-dan.json",
       "cr_series_id": "GG5H5XQ0D",
       "title": "DAN DA DAN",
@@ -353,6 +423,16 @@
       "tmdb_name": "Dan Da Dan",
       "tmdb_popularity": 44.9335,
       "to_fill": 16,
+      "needs_review": 0
+    },
+    {
+      "plan": "plans/crunchyroll/gto---the-animation.json",
+      "cr_series_id": "GRQ4QG4GY",
+      "title": "GTO - The Animation",
+      "tmdb_tv": 43017,
+      "tmdb_name": "Great Teacher Onizuka",
+      "tmdb_popularity": 44.8427,
+      "to_fill": 43,
       "needs_review": 0
     },
     {
@@ -446,6 +526,26 @@
       "needs_review": 0
     },
     {
+      "plan": "plans/crunchyroll/digimon-adventure.json",
+      "cr_series_id": "GVDHX83V7",
+      "title": "Digimon Adventure",
+      "tmdb_tv": 31654,
+      "tmdb_name": "Digimon: Digital Monsters",
+      "tmdb_popularity": 40.4867,
+      "to_fill": 40,
+      "needs_review": 63
+    },
+    {
+      "plan": "plans/crunchyroll/utawarerumono.json",
+      "cr_series_id": "GMEHMEW4M",
+      "title": "Utawarerumono",
+      "tmdb_tv": 46412,
+      "tmdb_name": "Utawarerumono",
+      "tmdb_popularity": 39.5081,
+      "to_fill": 27,
+      "needs_review": 1
+    },
+    {
       "plan": "plans/crunchyroll/my-hero-academia-vigilantes.json",
       "cr_series_id": "G79H23ZQ3",
       "title": "My Hero Academia: Vigilantes",
@@ -464,6 +564,16 @@
       "tmdb_popularity": 39.1742,
       "to_fill": 23,
       "needs_review": 1
+    },
+    {
+      "plan": "plans/crunchyroll/rascal-does-not-dream-series.json",
+      "cr_series_id": "GYW4MG9G6",
+      "title": "Rascal Does Not Dream Series",
+      "tmdb_tv": 82739,
+      "tmdb_name": "Rascal Does Not Dream of Bunny Girl Senpai",
+      "tmdb_popularity": 38.9442,
+      "to_fill": 13,
+      "needs_review": 0
     },
     {
       "plan": "plans/crunchyroll/dragon-ball-daima.json",
@@ -503,6 +613,16 @@
       "tmdb_name": "One-Punch Man",
       "tmdb_popularity": 36.7317,
       "to_fill": 5,
+      "needs_review": 0
+    },
+    {
+      "plan": "plans/crunchyroll/karakai-jozu-no-takagi-san.json",
+      "cr_series_id": "G6X0P133Y",
+      "title": "KARAKAI JOZU NO TAKAGI-SAN",
+      "tmdb_tv": 75865,
+      "tmdb_name": "Teasing Master Takagi-san",
+      "tmdb_popularity": 36.275,
+      "to_fill": 12,
       "needs_review": 0
     },
     {
@@ -616,6 +736,16 @@
       "needs_review": 0
     },
     {
+      "plan": "plans/crunchyroll/symphogear.json",
+      "cr_series_id": "GYMGP8K4Y",
+      "title": "Symphogear",
+      "tmdb_tv": 63322,
+      "tmdb_name": "Superb Song of the Valkyries: Symphogear",
+      "tmdb_popularity": 32.5175,
+      "to_fill": 39,
+      "needs_review": 0
+    },
+    {
       "plan": "plans/crunchyroll/tearmoon-empire.json",
       "cr_series_id": "G9VHN9QVN",
       "title": "Tearmoon Empire",
@@ -704,6 +834,16 @@
       "tmdb_popularity": 30.2299,
       "to_fill": 24,
       "needs_review": 0
+    },
+    {
+      "plan": "plans/crunchyroll/precure-max-heart.json",
+      "cr_series_id": "G3KHEVDQE",
+      "title": "PreCure Max Heart",
+      "tmdb_tv": 37508,
+      "tmdb_name": "Pretty Cure",
+      "tmdb_popularity": 29.8931,
+      "to_fill": 46,
+      "needs_review": 1
     },
     {
       "plan": "plans/crunchyroll/sacrificial-princess-and-the-king-of-beasts.json",
@@ -863,6 +1003,16 @@
       "tmdb_name": "Aharen-san wa Hakarenai",
       "tmdb_popularity": 27.4543,
       "to_fill": 24,
+      "needs_review": 0
+    },
+    {
+      "plan": "plans/crunchyroll/the-outcast.json",
+      "cr_series_id": "G63VMXEQY",
+      "title": "The Outcast",
+      "tmdb_tv": 67063,
+      "tmdb_name": "Hitori No Shita - The Outcast",
+      "tmdb_popularity": 27.4099,
+      "to_fill": 12,
       "needs_review": 0
     },
     {
@@ -1036,6 +1186,16 @@
       "needs_review": 0
     },
     {
+      "plan": "plans/crunchyroll/cardfight-vanguard-overdress.json",
+      "cr_series_id": "GXJHM3NJ5",
+      "title": "Cardfight!! Vanguard overDress",
+      "tmdb_tv": 106301,
+      "tmdb_name": "CARDFIGHT!! VANGUARD",
+      "tmdb_popularity": 25.456,
+      "to_fill": 88,
+      "needs_review": 0
+    },
+    {
       "plan": "plans/crunchyroll/seirei-gensouki-spirit-chronicles.json",
       "cr_series_id": "G0XHWM380",
       "title": "Seirei Gensouki: Spirit Chronicles",
@@ -1196,6 +1356,26 @@
       "needs_review": 0
     },
     {
+      "plan": "plans/crunchyroll/higurashi-when-they-cry.json",
+      "cr_series_id": "G4PH0WXEM",
+      "title": "Higurashi: When They Cry",
+      "tmdb_tv": 100988,
+      "tmdb_name": "Higurashi: When They Cry - NEW",
+      "tmdb_popularity": 24.2735,
+      "to_fill": 38,
+      "needs_review": 0
+    },
+    {
+      "plan": "plans/crunchyroll/food-wars.json",
+      "cr_series_id": "G6GG91P26",
+      "title": "Food Wars!",
+      "tmdb_tv": 62273,
+      "tmdb_name": "Food Wars! Shokugeki no Soma",
+      "tmdb_popularity": 24.2647,
+      "to_fill": 11,
+      "needs_review": 2
+    },
+    {
       "plan": "plans/crunchyroll/tougen-anki.json",
       "cr_series_id": "GP5HJ84D2",
       "title": "TOUGEN ANKI",
@@ -1274,6 +1454,16 @@
       "tmdb_popularity": 23.6388,
       "to_fill": 37,
       "needs_review": 12
+    },
+    {
+      "plan": "plans/crunchyroll/tenchi-muyo-ryo-ohki.json",
+      "cr_series_id": "G60XPMX7R",
+      "title": "Tenchi Muyo! Ryo-Ohki",
+      "tmdb_tv": 43004,
+      "tmdb_name": "Tenchi Muyo!",
+      "tmdb_popularity": 23.6308,
+      "to_fill": 10,
+      "needs_review": 0
     },
     {
       "plan": "plans/crunchyroll/go-princess-precure.json",
@@ -1453,6 +1643,26 @@
       "tmdb_name": "My Home Hero",
       "tmdb_popularity": 22.3276,
       "to_fill": 12,
+      "needs_review": 0
+    },
+    {
+      "plan": "plans/crunchyroll/fastest-finger-first.json",
+      "cr_series_id": "GRQ4Z4XQY",
+      "title": "Fastest Finger First",
+      "tmdb_tv": 72511,
+      "tmdb_name": "7O3X Fastest Finger First",
+      "tmdb_popularity": 22.1615,
+      "to_fill": 9,
+      "needs_review": 3
+    },
+    {
+      "plan": "plans/crunchyroll/flcl.json",
+      "cr_series_id": "GRDK3DD4Y",
+      "title": "FLCL",
+      "tmdb_tv": 5895,
+      "tmdb_name": "FLCL",
+      "tmdb_popularity": 22.1002,
+      "to_fill": 6,
       "needs_review": 0
     },
     {
@@ -1786,6 +1996,26 @@
       "needs_review": 0
     },
     {
+      "plan": "plans/crunchyroll/fairy-princess-minky-momo.json",
+      "cr_series_id": "GMEHME7NJ",
+      "title": "Fairy Princess Minky Momo",
+      "tmdb_tv": 35871,
+      "tmdb_name": "Magical Princess Minky Momo",
+      "tmdb_popularity": 19.5855,
+      "to_fill": 105,
+      "needs_review": 20
+    },
+    {
+      "plan": "plans/crunchyroll/the-idolmster-cinderella-girls-theater.json",
+      "cr_series_id": "GRMGQJ0ZR",
+      "title": "THE iDOLM@STER CINDERELLA GIRLS Theater",
+      "tmdb_tv": 71012,
+      "tmdb_name": "Cinderella Girls Theatre",
+      "tmdb_popularity": 19.5505,
+      "to_fill": 34,
+      "needs_review": 56
+    },
+    {
       "plan": "plans/crunchyroll/dropkick-on-my-devil.json",
       "cr_series_id": "G62487M9Y",
       "title": "Dropkick on My Devil!",
@@ -1812,6 +2042,16 @@
       "tmdb_tv": 258579,
       "tmdb_name": "Let This Grieving Soul Retire",
       "tmdb_popularity": 19.347,
+      "to_fill": 24,
+      "needs_review": 0
+    },
+    {
+      "plan": "plans/crunchyroll/saint-seiya-knights-of-the-zodiac---battle-for-sanctuary.json",
+      "cr_series_id": "GVDHX8JKG",
+      "title": "Saint Seiya: Knights of the Zodiac - Battle for Sanctuary",
+      "tmdb_tv": 90855,
+      "tmdb_name": "SAINT SEIYA: Knights of the Zodiac",
+      "tmdb_popularity": 19.3099,
       "to_fill": 24,
       "needs_review": 0
     },
@@ -2216,6 +2456,16 @@
       "needs_review": 0
     },
     {
+      "plan": "plans/crunchyroll/the-count-of-monte-cristo---gankutsuou.json",
+      "cr_series_id": "G6MG10376",
+      "title": "The Count of Monte Cristo - Gankutsuou",
+      "tmdb_tv": 9543,
+      "tmdb_name": "Gankutsuou",
+      "tmdb_popularity": 17.1103,
+      "to_fill": 24,
+      "needs_review": 0
+    },
+    {
       "plan": "plans/crunchyroll/chrono-crusade.json",
       "cr_series_id": "GYGGXP7EY",
       "title": "Chrono Crusade",
@@ -2284,6 +2534,16 @@
       "tmdb_popularity": 16.6935,
       "to_fill": 24,
       "needs_review": 0
+    },
+    {
+      "plan": "plans/crunchyroll/digimon-data-squad.json",
+      "cr_series_id": "GNVHKN972",
+      "title": "Digimon Data Squad",
+      "tmdb_tv": 39980,
+      "tmdb_name": "Digimon Data Squad",
+      "tmdb_popularity": 16.6293,
+      "to_fill": 25,
+      "needs_review": 23
     },
     {
       "plan": "plans/crunchyroll/the-slime-diaries.json",
@@ -2786,6 +3046,16 @@
       "needs_review": 0
     },
     {
+      "plan": "plans/crunchyroll/to-be-heroine.json",
+      "cr_series_id": "G63KVV3E6",
+      "title": "To Be Heroine",
+      "tmdb_tv": 68135,
+      "tmdb_name": "To Be Hero",
+      "tmdb_popularity": 15.0973,
+      "to_fill": 1,
+      "needs_review": 0
+    },
+    {
       "plan": "plans/crunchyroll/alma-chan-wants-to-be-a-family.json",
       "cr_series_id": "GXJHM3GZJ",
       "title": "Alma-chan Wants to Be a Family!",
@@ -2802,6 +3072,16 @@
       "tmdb_tv": 194718,
       "tmdb_name": "Reborn to Master the Blade: From Hero-King to Extraordinary Squire ♀",
       "tmdb_popularity": 14.9532,
+      "to_fill": 12,
+      "needs_review": 0
+    },
+    {
+      "plan": "plans/crunchyroll/okitsura---okinawa-de-suki-ni-nattako-ga-hougen-sugite-tsura-sugiru.json",
+      "cr_series_id": "G79H23ZZ3",
+      "title": "OKITSURA - Okinawa de Suki ni Nattako ga Hougen Sugite Tsura Sugiru",
+      "tmdb_tv": 245561,
+      "tmdb_name": "OKITSURA: Fell in Love with an Okinawan Girl, but I Just Wish I Know What She's Saying",
+      "tmdb_popularity": 14.8951,
       "to_fill": 12,
       "needs_review": 0
     },
@@ -2942,6 +3222,16 @@
       "tmdb_tv": 155942,
       "tmdb_name": "Handyman Saitou in Another World",
       "tmdb_popularity": 14.3757,
+      "to_fill": 12,
+      "needs_review": 0
+    },
+    {
+      "plan": "plans/crunchyroll/the-idolmster.json",
+      "cr_series_id": "GZJH3D0EP",
+      "title": "THE IDOLM@STER",
+      "tmdb_tv": 216391,
+      "tmdb_name": "THE IDOLM@STER CINDERELLA GIRLS U149",
+      "tmdb_popularity": 14.3578,
       "to_fill": 12,
       "needs_review": 0
     },
@@ -3336,6 +3626,16 @@
       "needs_review": 1
     },
     {
+      "plan": "plans/crunchyroll/precure-splash-star.json",
+      "cr_series_id": "GVDHX85JN",
+      "title": "PreCure Splash Star",
+      "tmdb_tv": 36324,
+      "tmdb_name": "PreCure Splash Star",
+      "tmdb_popularity": 13.6579,
+      "to_fill": 46,
+      "needs_review": 3
+    },
+    {
       "plan": "plans/crunchyroll/farewell-my-dear-cramer.json",
       "cr_series_id": "GDKHZE431",
       "title": "Farewell, My Dear Cramer",
@@ -3654,6 +3954,26 @@
       "tmdb_popularity": 12.6799,
       "to_fill": 12,
       "needs_review": 1
+    },
+    {
+      "plan": "plans/crunchyroll/the-tower-of-druaga.json",
+      "cr_series_id": "G9VHN917V",
+      "title": "The Tower of DRUAGA",
+      "tmdb_tv": 37517,
+      "tmdb_name": "The Tower of Druaga: The Aegis of Uruk",
+      "tmdb_popularity": 12.6651,
+      "to_fill": 20,
+      "needs_review": 0
+    },
+    {
+      "plan": "plans/crunchyroll/the-idolmster-gkeh2g0zk.json",
+      "cr_series_id": "GKEH2G0ZK",
+      "title": "THE IDOLM@STER",
+      "tmdb_tv": 248086,
+      "tmdb_name": "THE iDOLM@STER SHINY COLORS",
+      "tmdb_popularity": 12.6636,
+      "to_fill": 24,
+      "needs_review": 0
     },
     {
       "plan": "plans/crunchyroll/welcome-to-the-outcasts-restaurant.json",
@@ -4626,6 +4946,16 @@
       "needs_review": 0
     },
     {
+      "plan": "plans/crunchyroll/hakuoki-demon-of-the-fleeting-blossom.json",
+      "cr_series_id": "GDKHZE2Q7",
+      "title": "Hakuoki ~Demon of the Fleeting Blossom~",
+      "tmdb_tv": 44318,
+      "tmdb_name": "Hakuoki",
+      "tmdb_popularity": 10.697,
+      "to_fill": 25,
+      "needs_review": 9
+    },
+    {
       "plan": "plans/crunchyroll/deep-insanity-the-lost-child.json",
       "cr_series_id": "G9VHN91K2",
       "title": "Deep Insanity THE LOST CHILD",
@@ -4983,6 +5313,16 @@
       "tmdb_name": "Blue Reflection Ray",
       "tmdb_popularity": 10.1803,
       "to_fill": 24,
+      "needs_review": 0
+    },
+    {
+      "plan": "plans/crunchyroll/magatsu-wahrheit.json",
+      "cr_series_id": "GG5H5X0Q2",
+      "title": "MAGATSU WAHRHEIT",
+      "tmdb_tv": 102432,
+      "tmdb_name": "Magatsu Wahrheit: Zuerst",
+      "tmdb_popularity": 10.1554,
+      "to_fill": 12,
       "needs_review": 0
     },
     {
@@ -5846,6 +6186,16 @@
       "needs_review": 0
     },
     {
+      "plan": "plans/crunchyroll/kancolle.json",
+      "cr_series_id": "GYJQVX726",
+      "title": "KanColle",
+      "tmdb_tv": 65711,
+      "tmdb_name": "KanColle: Kantai Collection",
+      "tmdb_popularity": 8.7978,
+      "to_fill": 12,
+      "needs_review": 0
+    },
+    {
       "plan": "plans/crunchyroll/the-kingdoms-of-ruin.json",
       "cr_series_id": "GG5H5XQ14",
       "title": "The Kingdoms of Ruin",
@@ -5906,6 +6256,16 @@
       "needs_review": 0
     },
     {
+      "plan": "plans/crunchyroll/root---route-of-oddtaxi--.json",
+      "cr_series_id": "GKEH2G07K",
+      "title": "RoOT - Route of OddTaxi -",
+      "tmdb_tv": 242378,
+      "tmdb_name": "RoOT - Route of OddTaxi -",
+      "tmdb_popularity": 8.6921,
+      "to_fill": 2,
+      "needs_review": 0
+    },
+    {
       "plan": "plans/crunchyroll/dcide-traumerei-the-animation.json",
       "cr_series_id": "GXJHM3DZX",
       "title": "D_CIDE TRAUMEREI THE ANIMATION",
@@ -5916,6 +6276,26 @@
       "needs_review": 0
     },
     {
+      "plan": "plans/crunchyroll/tenpuru-no-one-can-live-on-loneliness.json",
+      "cr_series_id": "G4PH0WJWQ",
+      "title": "TenPuru: No One Can Live on Loneliness",
+      "tmdb_tv": 218613,
+      "tmdb_name": "TenPuru",
+      "tmdb_popularity": 8.6368,
+      "to_fill": 12,
+      "needs_review": 0
+    },
+    {
+      "plan": "plans/crunchyroll/kancolle-kancolle-see-you-again-on-another-quiet-blue-sea.json",
+      "cr_series_id": "GYJQVX726",
+      "title": "KanColle",
+      "tmdb_tv": 203192,
+      "tmdb_name": "KanColle: See You Again on Another Quiet Blue Sea",
+      "tmdb_popularity": 8.6248,
+      "to_fill": 5,
+      "needs_review": 0
+    },
+    {
       "plan": "plans/crunchyroll/seven-knights-revolution-hero-successor.json",
       "cr_series_id": "GZJH3DNE5",
       "title": "SEVEN KNIGHTS REVOLUTION: Hero Successor",
@@ -5923,6 +6303,16 @@
       "tmdb_name": "Seven Knights Revolution: Hero Successor",
       "tmdb_popularity": 8.6212,
       "to_fill": 12,
+      "needs_review": 0
+    },
+    {
+      "plan": "plans/crunchyroll/orenchi-no-furo-jijo.json",
+      "cr_series_id": "GRMGDX75R",
+      "title": "Orenchi no Furo Jijo",
+      "tmdb_tv": 61435,
+      "tmdb_name": "Merman in My Tub",
+      "tmdb_popularity": 8.6164,
+      "to_fill": 13,
       "needs_review": 0
     },
     {
@@ -6166,6 +6556,16 @@
       "needs_review": 0
     },
     {
+      "plan": "plans/crunchyroll/mobile-suit-gundam-g60x0kvgr.json",
+      "cr_series_id": "G60X0KVGR",
+      "title": "Mobile Suit Gundam",
+      "tmdb_tv": 88865,
+      "tmdb_name": "Mobile Suit Gundam: The Origin - Advent of the Red Comet",
+      "tmdb_popularity": 8.3654,
+      "to_fill": 13,
+      "needs_review": 0
+    },
+    {
       "plan": "plans/crunchyroll/salarymans-club.json",
       "cr_series_id": "G9VHN9P99",
       "title": "Salaryman's Club",
@@ -6393,6 +6793,16 @@
       "tmdb_name": "NEEDY GIRL OVERDOSE",
       "tmdb_popularity": 8.0796,
       "to_fill": 13,
+      "needs_review": 0
+    },
+    {
+      "plan": "plans/crunchyroll/ichu.json",
+      "cr_series_id": "G8DHV7KWX",
+      "title": "I★CHU",
+      "tmdb_tv": 112667,
+      "tmdb_name": "I★Chu: Halfway Through the Idol",
+      "tmdb_popularity": 8.0695,
+      "to_fill": 12,
       "needs_review": 0
     },
     {
@@ -6754,6 +7164,16 @@
       "tmdb_popularity": 7.7002,
       "to_fill": 12,
       "needs_review": 0
+    },
+    {
+      "plan": "plans/crunchyroll/the-strongest-tanks-labyrinth-raids.json",
+      "cr_series_id": "G9VHN9QKN",
+      "title": "The Strongest Tank's Labyrinth Raids",
+      "tmdb_tv": 236532,
+      "tmdb_name": "The Strongest Tank's Labyrinth Raids -A Tank with a Rare 9999 Resistance Skill Got Kicked from the Hero's Party-",
+      "tmdb_popularity": 7.683,
+      "to_fill": 11,
+      "needs_review": 1
     },
     {
       "plan": "plans/crunchyroll/the-worlds-strongest-witch.json",
@@ -7726,6 +8146,16 @@
       "needs_review": 0
     },
     {
+      "plan": "plans/crunchyroll/sabagebu---survival-game-club-.json",
+      "cr_series_id": "GRE51ZK86",
+      "title": "Sabagebu! - Survival Game Club! –",
+      "tmdb_tv": 61424,
+      "tmdb_name": "Survival Game Club",
+      "tmdb_popularity": 6.7943,
+      "to_fill": 1,
+      "needs_review": 0
+    },
+    {
       "plan": "plans/crunchyroll/sekko-boys.json",
       "cr_series_id": "GYNQX1DWY",
       "title": "Sekko Boys",
@@ -7763,6 +8193,16 @@
       "tmdb_name": "The Insipid Prince's Furtive Grab for the Throne",
       "tmdb_popularity": 6.7538,
       "to_fill": 12,
+      "needs_review": 0
+    },
+    {
+      "plan": "plans/crunchyroll/a-girl-and-her-guard-dog.json",
+      "cr_series_id": "GW4HM7W7Q",
+      "title": "A Girl and Her Guard Dog",
+      "tmdb_tv": 212053,
+      "tmdb_name": "A Girl & Her Guard Dog",
+      "tmdb_popularity": 6.742,
+      "to_fill": 13,
       "needs_review": 0
     },
     {
@@ -8153,6 +8593,16 @@
       "tmdb_name": "My Awkward Senpai",
       "tmdb_popularity": 6.2424,
       "to_fill": 12,
+      "needs_review": 0
+    },
+    {
+      "plan": "plans/crunchyroll/guilty-gear.json",
+      "cr_series_id": "GEXH3W2MZ",
+      "title": "GUILTY GEAR",
+      "tmdb_tv": 282666,
+      "tmdb_name": "GUILTY GEAR STRIVE: DUAL RULERS",
+      "tmdb_popularity": 6.2381,
+      "to_fill": 8,
       "needs_review": 0
     },
     {
@@ -8583,6 +9033,16 @@
       "tmdb_name": "VERTEX FORCE",
       "tmdb_popularity": 5.561,
       "to_fill": 10,
+      "needs_review": 0
+    },
+    {
+      "plan": "plans/crunchyroll/the-silver-guardian.json",
+      "cr_series_id": "G6NQ5NJ36",
+      "title": "The Silver Guardian",
+      "tmdb_tv": 71005,
+      "tmdb_name": "The Silver Guardian",
+      "tmdb_popularity": 5.5387,
+      "to_fill": 6,
       "needs_review": 0
     },
     {
@@ -9166,6 +9626,16 @@
       "needs_review": 0
     },
     {
+      "plan": "plans/crunchyroll/nyanpire---the-vampire-cat.json",
+      "cr_series_id": "GR5PH0059",
+      "title": "Nyanpire - The Vampire Cat",
+      "tmdb_tv": 87364,
+      "tmdb_name": "Nyanpire The Animation",
+      "tmdb_popularity": 4.179,
+      "to_fill": 12,
+      "needs_review": 0
+    },
+    {
       "plan": "plans/crunchyroll/scorching-ping-pong-girls.json",
       "cr_series_id": "GR2PW5G7R",
       "title": "Scorching Ping Pong Girls",
@@ -9184,6 +9654,16 @@
       "tmdb_popularity": 4.1118,
       "to_fill": 1,
       "needs_review": 25
+    },
+    {
+      "plan": "plans/crunchyroll/kawagoe-boys-sing.json",
+      "cr_series_id": "GMEHME7DJ",
+      "title": "Kawagoe Boys Sing",
+      "tmdb_tv": 221418,
+      "tmdb_name": "KAWAGOE BOYS SING -Now or Never-",
+      "tmdb_popularity": 4.0818,
+      "to_fill": 3,
+      "needs_review": 0
     },
     {
       "plan": "plans/crunchyroll/captivated-by-you.json",
@@ -9294,6 +9774,26 @@
       "tmdb_popularity": 3.816,
       "to_fill": 24,
       "needs_review": 12
+    },
+    {
+      "plan": "plans/crunchyroll/the-crunchyroll-anime-awards.json",
+      "cr_series_id": "GR3K50PZR",
+      "title": "جوائز كرانشي رول للأنمي 2021",
+      "tmdb_tv": 128427,
+      "tmdb_name": "The Crunchyroll Anime Awards",
+      "tmdb_popularity": 3.7946,
+      "to_fill": 1,
+      "needs_review": 0
+    },
+    {
+      "plan": "plans/crunchyroll/piacevole.json",
+      "cr_series_id": "G6P83KZM6",
+      "title": "Piacevole",
+      "tmdb_tv": 69300,
+      "tmdb_name": "Piacevole! My Italian Cooking",
+      "tmdb_popularity": 3.6971,
+      "to_fill": 12,
+      "needs_review": 0
     },
     {
       "plan": "plans/crunchyroll/you-dont-know-gunma-yet.json",
@@ -9503,6 +10003,26 @@
       "tmdb_name": "Isekai Cheat Magician",
       "tmdb_popularity": 1.7292,
       "to_fill": 12,
+      "needs_review": 0
+    },
+    {
+      "plan": "plans/crunchyroll/pikotaros-lullaby-la-la-by.json",
+      "cr_series_id": "GRNQZ5XWR",
+      "title": "Pikotaro's LULLABY LA LA BY",
+      "tmdb_tv": 73217,
+      "tmdb_name": "Pikotaro's Lullaby La La By",
+      "tmdb_popularity": 1.666,
+      "to_fill": 9,
+      "needs_review": 0
+    },
+    {
+      "plan": "plans/crunchyroll/bones-25-dreaming-forward.json",
+      "cr_series_id": "GXJHM3GN4",
+      "title": "BONES 25: DREAMING FORWARD",
+      "tmdb_tv": 246233,
+      "tmdb_name": "BONES 25: DREAMING FORWARD",
+      "tmdb_popularity": 1.6578,
+      "to_fill": 4,
       "needs_review": 0
     },
     {

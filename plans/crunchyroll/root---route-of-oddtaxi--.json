@@ -1,0 +1,80 @@
+{
+  "version": 1,
+  "name": "root---route-of-oddtaxi--",
+  "source": "crunchyroll",
+  "series_id": "GKEH2G07K",
+  "series_slug": "root---route-of-oddtaxi--",
+  "series_title": "RoOT - Route of OddTaxi -",
+  "tmdb_tv": 242378,
+  "tmdb_name": "RoOT - Route of OddTaxi -",
+  "tmdb_popularity": 8.6921,
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T08:07:59+00:00",
+  "stats": {
+    "to_fill": 2,
+    "needs_review": 0,
+    "unmatched": 0,
+    "already_done": 8,
+    "no_arabic_text": 0,
+    "specials_skipped": 0
+  },
+  "entries": [
+    {
+      "cr_episode_id": "GWDU8J27K",
+      "cr_season": 1,
+      "cr_episode": 9,
+      "cr_label": "9",
+      "cr_air_date": "2024-05-28",
+      "cr_title_en": "I Am a Cat",
+      "tmdb_tv": 242378,
+      "season": 1,
+      "episode": 9,
+      "tmdb_air_date": "2024-05-29",
+      "tmdb_name_en": "I Am a Cat",
+      "ar_name": "أنا قطّة",
+      "ar_overview": "الفتاة الّتي كانت تحمل اسم ميتسويا يوكي في الفرقة تدعى واداغاكي ساكورا. عندما التقت ميتسويا في تجربة الأداء، علمتا بظروف كلّ منهما وتعاطفتا مع بعضهما. ومع ذلك، تسبّبت حادثة معيّنة في خروج القدر عن مساره.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GG1U2NJX0",
+      "cr_season": 1,
+      "cr_episode": 10,
+      "cr_label": "10",
+      "cr_air_date": "2024-06-04",
+      "cr_title_en": "Children Are the Clamp",
+      "tmdb_tv": 242378,
+      "season": 1,
+      "episode": 10,
+      "tmdb_air_date": "2024-06-05",
+      "tmdb_name_en": "Children Are the Clamp",
+      "ar_name": "الأطفال ملزمة",
+      "ar_overview": "يتأكّد كلّ من رينا وساتو من شكوكهما حول دوافع قاتل يوكي الحقيقيّ، ويسارعان لمواجهة المشتبه به حتّى يتمكّنوا من إغلاق القضية.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ],
+  "needs_review": [],
+  "unmatched": [],
+  "already_done": 8,
+  "specials_skipped": [],
+  "canon_map": ""
+}

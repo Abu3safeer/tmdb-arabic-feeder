@@ -1,0 +1,84 @@
+{
+  "version": 1,
+  "name": "the-crunchyroll-anime-awards",
+  "source": "crunchyroll",
+  "series_id": "GR3K50PZR",
+  "series_slug": "the-crunchyroll-anime-awards",
+  "series_title": "جوائز كرانشي رول للأنمي 2021",
+  "tmdb_tv": 128427,
+  "tmdb_name": "The Crunchyroll Anime Awards",
+  "tmdb_popularity": 3.7946,
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T08:08:14+00:00",
+  "stats": {
+    "to_fill": 1,
+    "needs_review": 0,
+    "unmatched": 3,
+    "already_done": 0,
+    "no_arabic_text": 2,
+    "specials_skipped": 0
+  },
+  "entries": [
+    {
+      "cr_episode_id": "GN7UDZ28N",
+      "cr_season": 2,
+      "cr_episode": 1,
+      "cr_label": "1",
+      "cr_air_date": "2021-02-19",
+      "cr_title_en": "The 2021 Crunchyroll Anime Awards",
+      "tmdb_tv": 128427,
+      "season": 4,
+      "episode": 1,
+      "tmdb_air_date": "2021-02-19",
+      "tmdb_name_en": "The 2021 Crunchyroll Anime Awards",
+      "ar_name": "",
+      "ar_overview": "مرحبًا بكم في جوائز كرانشيرول للأنمي! كلّ سنة، نتعرّف على أفضل الأنميات رفقة ملايين المعجبين من حول العالم. بناءً على تصويت الجمهور ولجنة التّحكيم، نعلن عن النّتائج عبر الفئات من أجل الاحتفال بالسّلسلات والشّخصيّات والموسيقى والمواهب والإنتاج والمزيد. ابقوا على اطّلاع مع جوائز الأنمي على",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "overview"
+      ]
+    }
+  ],
+  "needs_review": [],
+  "unmatched": [
+    {
+      "cr_episode_id": "GE00333981JAJP",
+      "cr_season": 4,
+      "cr_episode": 1,
+      "cr_label": "1",
+      "cr_air_date": "2024-05-02",
+      "cr_title_en": "The 2024 Crunchyroll Anime Awards",
+      "reason": "no TMDB episode with matching air date/number",
+      "ar_name": "جوائز الأنمي لكرانشي رول لسنة 2024"
+    },
+    {
+      "cr_episode_id": "G0DUMX9QZ",
+      "cr_season": 5,
+      "cr_episode": 1,
+      "cr_label": "1",
+      "cr_air_date": "2025-06-27",
+      "cr_title_en": "The 2025 Crunchyroll Anime Awards",
+      "reason": "no TMDB episode with matching air date/number",
+      "ar_name": "\"جوائز الأنمي لكرانشي رول لسنة 2025 \""
+    },
+    {
+      "cr_episode_id": "GE00378958JAJP",
+      "cr_season": 6,
+      "cr_episode": 1,
+      "cr_label": "1",
+      "cr_air_date": "2026-05-29",
+      "cr_title_en": "The 2026 Crunchyroll Anime Awards",
+      "reason": "no TMDB episode with matching air date/number",
+      "ar_name": "جوائز \"كرانشي رول\" للأنمي عام 2026"
+    }
+  ],
+  "already_done": 0,
+  "specials_skipped": [],
+  "canon_map": ""
+}

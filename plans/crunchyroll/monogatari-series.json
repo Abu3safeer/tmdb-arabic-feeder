@@ -1,0 +1,408 @@
+{
+  "version": 1,
+  "name": "monogatari-series",
+  "source": "crunchyroll",
+  "series_id": "G69PXP1EY",
+  "series_slug": "monogatari-series",
+  "series_title": "MONOGATARI Series",
+  "tmdb_tv": 46195,
+  "tmdb_name": "Monogatari",
+  "tmdb_popularity": 87.2545,
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T08:07:28+00:00",
+  "stats": {
+    "to_fill": 11,
+    "needs_review": 3,
+    "unmatched": 2,
+    "already_done": 0,
+    "no_arabic_text": 0,
+    "specials_skipped": 0
+  },
+  "entries": [
+    {
+      "cr_episode_id": "G31UXNDZ7",
+      "cr_season": 15,
+      "cr_episode": 1,
+      "cr_label": "1",
+      "cr_air_date": "2024-07-06",
+      "cr_title_en": "OROKAMONOGATARI Tsukihi Undo",
+      "tmdb_tv": 46195,
+      "season": 5,
+      "episode": 1,
+      "tmdb_air_date": "2024-07-06",
+      "tmdb_name_en": "OROKAMONOGATARI Tsukihi Undo",
+      "ar_name": "أوروكامونوغاتاري تسوكيهي أوندو",
+      "ar_overview": "تتسلل يوتسوغي أونونوكي إلى مسكن أراراغي لمراقبة تسوكيهي أراراغي. تقضي يوتسوغي وقتها كما تشاء أثناء تواجد تسوكيهي بالمدرسة، لكنها تكتشف أمرها ذات يوم بعد عودتها من المدرسة فجأة.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GPWUK94D5",
+      "cr_season": 16,
+      "cr_episode": 1,
+      "cr_label": "1",
+      "cr_air_date": "2024-07-13",
+      "cr_title_en": "NADEMONOGATARI Nadeko Draw Part One",
+      "tmdb_tv": 46195,
+      "season": 5,
+      "episode": 2,
+      "tmdb_air_date": "2024-07-13",
+      "tmdb_name_en": "NADEMONOGATARI Nadeko Draw (1)",
+      "ar_name": "ناديمونوغاتاري: رسم ناديكو - الجزء الأول",
+      "ar_overview": "لتحقيق حلمها أن تصبح رسّامة مانغا، تمتنع ناديكو عن الذهاب للمدرسة وتقضي وقتها في الرسم، لكن يطلب منها أبويها أخيرًا أن تعمل بعد تخرجها. بما أن موعد تخرجها يقترب، تقترح عليها يوتسُغي طرقًا لتحقيق حلمها.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_diff",
+        "title_sim=0.86"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G2XU07WDJ",
+      "cr_season": 16,
+      "cr_episode": 2,
+      "cr_label": "2",
+      "cr_air_date": "2024-07-20",
+      "cr_title_en": "NADEMONOGATARI Nadeko Draw Part Two",
+      "tmdb_tv": 46195,
+      "season": 5,
+      "episode": 3,
+      "tmdb_air_date": "2024-07-20",
+      "tmdb_name_en": "NADEMONOGATARI Nadeko Draw (2)",
+      "ar_name": "ناديمونوغاتاري: رسم ناديكو - الجزء الثاني",
+      "ar_overview": "تصل سينغوكو ناديكو إلى مدرسة 701 برفقة أوشينو أوغي الذي أخبرها أنه رأى \"سينغوكو ترتدي زيًا مدرسيًا\"، تدخل ناديكو إلى المدرسة رغم قلقها فتجد أمامها مشهدًا غير متوقع.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_diff",
+        "title_sim=0.86"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G50UZ0915",
+      "cr_season": 17,
+      "cr_episode": 2,
+      "cr_label": "2",
+      "cr_air_date": "2024-08-24",
+      "cr_title_en": "WAZAMONOGATARI Acerola Bon Appétit Part One",
+      "tmdb_tv": 46195,
+      "season": 5,
+      "episode": 7,
+      "tmdb_air_date": "2024-08-24",
+      "tmdb_name_en": "WAZAMONOGATARI Acerola Bon Appétit (1)",
+      "ar_name": "شهية طيبة يا أسيرولا، الجزء الأول",
+      "ar_overview": "تستيقظ سويسايد ماستر من سباتها جرّاء الجوع فيُخبرها تروبيكاليسك أن سبب موتها هو \"الأميرة الجميلة\". بعد أن أُعجبت بقصتها، تنطلق سويسايد ماستر للبحث عن الأميرة لجعلها وجبتها الأولى بعد استيقاظها رغم تحذيرات تروبيكاليسك.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_diff",
+        "title_sim=0.89"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GWDU82WQQ",
+      "cr_season": 17,
+      "cr_episode": 3,
+      "cr_label": "3",
+      "cr_air_date": "2024-08-31",
+      "cr_title_en": "WAZAMONOGATARI Acerola Bon Appétit Part Two",
+      "tmdb_tv": 46195,
+      "season": 5,
+      "episode": 8,
+      "tmdb_air_date": "2024-08-31",
+      "tmdb_name_en": "WAZAMONOGATARI Acerola Bon Appétit (2)",
+      "ar_name": "شهية طيبة يا أسيرولا، الجزء الثاني",
+      "ar_overview": "تُدرك سويسايد ماستر، التي ما زالت تتعرض للموت، أن لا بدّ من تغيير طريقة تفكيرها هي والأميرة. تراقب الأميرة وهي تبذل جهدها لتتغيّر بينما يلفتُ تربوبيكاليسك انتباهها لأمر ما.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_diff",
+        "title_sim=0.89"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GG1U2JQZ4",
+      "cr_season": 18,
+      "cr_episode": 1,
+      "cr_label": "1",
+      "cr_air_date": "2024-09-14",
+      "cr_title_en": "SHINOBUMONOGATARI Shinobu Mustard Part One",
+      "tmdb_tv": 46195,
+      "season": 5,
+      "episode": 9,
+      "tmdb_air_date": "2024-09-14",
+      "tmdb_name_en": "SHINOBUMONOGATARI Shinobu Mustard (1)",
+      "ar_name": "خردل شينوبو، الجزء الأول",
+      "ar_overview": "يزور أراراغي كيومي المستشفى الذي تُديره إزوكو غاين ويرى هناك مومياوتين كلتاهما على قيد الحياة. تطلب غاين من أراراغي مساعدتها على حلّ هذه القضية فيتوصلان بتقرير عن وجود مومياء ثالثة.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_diff",
+        "title_sim=0.88"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G0DUN21JK",
+      "cr_season": 18,
+      "cr_episode": 2,
+      "cr_label": "2",
+      "cr_air_date": "2024-09-21",
+      "cr_title_en": "SHINOBUMONOGATARI Shinobu Mustard Part Two",
+      "tmdb_tv": 46195,
+      "season": 5,
+      "episode": 10,
+      "tmdb_air_date": "2024-09-21",
+      "tmdb_name_en": "SHINOBUMONOGATARI Shinobu Mustard (2)",
+      "ar_name": "خردل شينوبو، الجزء الثاني",
+      "ar_overview": "تختفي خمس لاعبات بفريق كرة السلة لثانوية ناويتسو لكن حسب كانبارو وهيساغا فهذه ليست المشكلة الوحيدة بالفريق. يتولى كيومي القضية ويبحث عن الفتيات المفقودات مع إزوكو.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_diff",
+        "title_sim=0.88"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GEVUZ72N7",
+      "cr_season": 18,
+      "cr_episode": 3,
+      "cr_label": "3",
+      "cr_air_date": "2024-09-28",
+      "cr_title_en": "SHINOBUMONOGATARI Shinobu Mustard Part Three",
+      "tmdb_tv": 46195,
+      "season": 5,
+      "episode": 11,
+      "tmdb_air_date": "2024-09-28",
+      "tmdb_name_en": "SHINOBUMONOGATARI Shinobu Mustard (3)",
+      "ar_name": "خردل شينوبو، الجزء الثالث",
+      "ar_overview": "يجد كيومي نفسه في الجنة بدل الجحيم بحثًا عن علاج يعيد سويسايد-ماستر إلى طبيعتها فيتفاجأ بلقاء الأميرة الجميلة هناك. تستمر التحقيقات في قضية تحويل طالبات الثانوية إلى مومياوات.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_diff",
+        "title_sim=0.86"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G7PU47ZMP",
+      "cr_season": 18,
+      "cr_episode": 4,
+      "cr_label": "4",
+      "cr_air_date": "2024-10-05",
+      "cr_title_en": "SHINOBUMONOGATARI Shinobu Mustard Part Four",
+      "tmdb_tv": 46195,
+      "season": 5,
+      "episode": 12,
+      "tmdb_air_date": "2024-10-05",
+      "tmdb_name_en": "SHINOBUMONOGATARI Shinobu Mustard (4)",
+      "ar_name": "خردل شينوبو، الجزء الرابع",
+      "ar_overview": "يعود كويومي إلى المستشفى حاملًا حلّ الشفرة التي تُركت على الهاتف الذكيّ للمومياء الرابعة. بلّغ إيزوكو بالنتيجة لكن يبدو أن معنوياتها منخفضة عن آخر مرة...",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_diff",
+        "title_sim=0.87"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G4VUWKEQM",
+      "cr_season": 18,
+      "cr_episode": 5,
+      "cr_label": "5",
+      "cr_air_date": "2024-10-12",
+      "cr_title_en": "SHINOBUMONOGATARI Shinobu Mustard Part Five",
+      "tmdb_tv": 46195,
+      "season": 5,
+      "episode": 13,
+      "tmdb_air_date": "2024-10-12",
+      "tmdb_name_en": "SHINOBUMONOGATARI Shinobu Mustard (5)",
+      "ar_name": "خردل شينوبو، الجزء الخامس",
+      "ar_overview": "يجتمع شمل سويسايد-ماستر بشينوبو أخيرًا بعد فراق دام 600 عام بينما يتلقّى كويومي أنباءً سيئة من إيزوكو تخصّ تحقيقهما بحوادث فتيات الثانوية المتسلسلة.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_diff",
+        "title_sim=0.87"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G14UVQW4E",
+      "cr_season": 18,
+      "cr_episode": 6,
+      "cr_label": "6",
+      "cr_air_date": "2024-10-19",
+      "cr_title_en": "SHINOBUMONOGATARI Shinobu Mustard Part Six",
+      "tmdb_tv": 46195,
+      "season": 5,
+      "episode": 14,
+      "tmdb_air_date": "2024-10-19",
+      "tmdb_name_en": "SHINOBUMONOGATARI Shinobu Mustard (6)",
+      "ar_name": "خردل شينوبو، الجزء السادس",
+      "ar_overview": "ينضم كويومي إلى اجتماع لاعبات فريق كرة السلة السابقات ليسألهن عن الأمور المشتركة بين الضحايا، لكنه يُدرك شيئًا بعد سماعهن فيُغادر مسرعًا.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_diff",
+        "title_sim=0.88"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ],
+  "needs_review": [
+    {
+      "cr_episode_id": "G8WUNJ804",
+      "cr_season": 16,
+      "cr_episode": 3,
+      "cr_label": "3",
+      "cr_air_date": "2024-07-27",
+      "cr_title_en": "NADEMONOGATARI Nadeko Draw Part Three",
+      "tmdb_tv": 46195,
+      "season": 5,
+      "episode": 4,
+      "tmdb_air_date": "2024-07-27",
+      "tmdb_name_en": "NADEMONOGATARI Nadeko Draw (3)",
+      "ar_name": "ناديمونوغاتاري: رسم ناديكو - الجزء الثالث",
+      "ar_overview": "بعد أن ألهمتها محادثتها مع سوداتشي أويكورا، قررت ناديكو الذهاب إلى منزل أراراغي للقبض على ناديكو الوديعة لكنها تتفاجأ بثقب كبير بالباب الأمامي بينما تتجه يوتسوغي إلى معبد شيراهيبي الشمالي بحثًا عن ناديكو الإلهة.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_diff",
+        "title_sim=0.83",
+        "number_diff_and_title_not_strong"
+      ],
+      "canon": null,
+      "reason": "match not confirmed by air date + title/number"
+    },
+    {
+      "cr_episode_id": "GZ7UVG818",
+      "cr_season": 16,
+      "cr_episode": 4,
+      "cr_label": "4",
+      "cr_air_date": "2024-08-03",
+      "cr_title_en": "NADEMONOGATARI Nadeko Draw Part Four",
+      "tmdb_tv": 46195,
+      "season": 5,
+      "episode": 5,
+      "tmdb_air_date": "2024-08-03",
+      "tmdb_name_en": "NADEMONOGATARI Nadeko Draw (4)",
+      "ar_name": "ناديمونوغاتاري: رسم ناديكو - الجزء الرابع",
+      "ar_overview": "تعود ناديكو ويوتسوغي إلى مسكن عائلة سينغوكو للتفكير في خطة مستقبلية بينما تذكّر يوتسغي ناديكو بهدفها الأصلي، فتُقرّران التوجه إلى موقع المعركة الأخيرة لحسم الأمور.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_diff",
+        "title_sim=0.84",
+        "number_diff_and_title_not_strong"
+      ],
+      "canon": null,
+      "reason": "match not confirmed by air date + title/number"
+    },
+    {
+      "cr_episode_id": "GD9UVMJ8K",
+      "cr_season": 16,
+      "cr_episode": 5,
+      "cr_label": "5",
+      "cr_air_date": "2024-08-10",
+      "cr_title_en": "NADEMONOGATARI Nadeko Draw Part Five",
+      "tmdb_tv": 46195,
+      "season": 5,
+      "episode": 6,
+      "tmdb_air_date": "2024-08-10",
+      "tmdb_name_en": "NADEMONOGATARI Nadeko Draw (5)",
+      "ar_name": "ناديمونوغاتاري: رسم ناديكو - الجزء الخامس",
+      "ar_overview": "تتمكن ناديكو سينغوكو من العثور على ناديكو الإلهة أخيرًا بمساعدة أونونوكي فتستعد لخوض المواجهة الأخيرة لكن الأمر لا ينتهي هناك فتتجه ناديكو إلى مكان مألوف لحسم الأمور.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_diff",
+        "title_sim=0.84",
+        "number_diff_and_title_not_strong"
+      ],
+      "canon": null,
+      "reason": "match not confirmed by air date + title/number"
+    }
+  ],
+  "unmatched": [
+    {
+      "cr_episode_id": "GEVUW339P",
+      "cr_season": 2,
+      "cr_episode": 1,
+      "cr_label": "1",
+      "cr_air_date": "2024-01-12",
+      "cr_title_en": "KIZUMONOGATARI -Koyomi Vamp-",
+      "reason": "no TMDB episode with matching air date/number",
+      "ar_name": "مصّاص الدّماء كويومي"
+    },
+    {
+      "cr_episode_id": "GQJUG51QK",
+      "cr_season": 17,
+      "cr_episode": 1,
+      "cr_label": "1",
+      "cr_air_date": "2024-08-17",
+      "cr_title_en": "A Cruel Fairy Tale: The Beautiful Princess",
+      "reason": "no TMDB episode with matching air date/number",
+      "ar_name": "حكاية خرافية شنيعة - الأميرة الجميلة"
+    }
+  ],
+  "already_done": 0,
+  "specials_skipped": [],
+  "canon_map": ""
+}

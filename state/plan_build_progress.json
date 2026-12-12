@@ -565,12 +565,23 @@
       "slug": "a-girl-and-her-guard-dog",
       "cr_episodes": 13,
       "cr_arabic_episodes": 13,
-      "at": "2026-12-12T06:39:12+00:00",
-      "status": "unmatched",
+      "at": "2026-12-12T08:06:53+00:00",
+      "tmdb_tv": 212053,
+      "tmdb_name": "A Girl & Her Guard Dog",
       "match": {
-        "candidates": [],
-        "reason": "no Animation TMDB show with name similarity >= 0.90 (+ year check)"
-      }
+        "method": "override"
+      },
+      "status": "planned",
+      "stats": {
+        "to_fill": 13,
+        "needs_review": 0,
+        "unmatched": 0,
+        "already_done": 0,
+        "no_arabic_text": 0,
+        "specials_skipped": 0
+      },
+      "to_fill": 13,
+      "plan": "plans/crunchyroll/a-girl-and-her-guard-dog.json"
     },
     "GRVNZK5PY": {
       "title": "A Certain Magical Index",
@@ -2180,12 +2191,14 @@
       "slug": "anime-crimes-division",
       "cr_episodes": 0,
       "cr_arabic_episodes": 0,
-      "at": "2026-12-12T06:39:13+00:00",
-      "status": "unmatched",
+      "at": "2026-12-12T08:06:53+00:00",
+      "tmdb_tv": 75753,
+      "tmdb_name": "Anime Crimes Division",
       "match": {
-        "candidates": [],
-        "reason": "no Animation TMDB show with name similarity >= 0.90 (+ year check)"
-      }
+        "method": "override"
+      },
+      "status": "no_arabic_episodes",
+      "to_fill": 0
     },
     "G6VN8D53R": {
       "title": "Angel's 3Piece!",
@@ -2307,7 +2320,7 @@
       "status": "unmatched",
       "match": {
         "candidates": [],
-        "reason": "no Animation TMDB show with name similarity >= 0.90 (+ year check)"
+        "reason": "Not on TMDB: AnimeJapan awards broadcast, no TV series entry"
       }
     },
     "GQWH0MXPQ": {
@@ -2787,19 +2800,14 @@
       "slug": "asateer--futures-folktales",
       "cr_episodes": 13,
       "cr_arabic_episodes": 0,
-      "at": "2026-12-12T06:39:14+00:00",
-      "status": "unmatched",
+      "at": "2026-12-12T08:06:54+00:00",
+      "tmdb_tv": 98665,
+      "tmdb_name": "Future Folktales",
       "match": {
-        "candidates": [
-          {
-            "id": 98665,
-            "name": "Future Folktales",
-            "first_air_date": "2020-01-23",
-            "sim": 0.78
-          }
-        ],
-        "reason": "no Animation TMDB show with name similarity >= 0.90 (+ year check)"
-      }
+        "method": "override"
+      },
+      "status": "no_arabic_episodes",
+      "to_fill": 0
     },
     "GRJ0K0ZDY": {
       "title": "As Miss Beelzebub Likes it.",
@@ -3158,7 +3166,7 @@
       "status": "unmatched",
       "match": {
         "candidates": [],
-        "reason": "no Animation TMDB show with name similarity >= 0.90 (+ year check)"
+        "reason": "TMDB 128386 (Aware! Meisaku-kun) only covers the 2016 season; none of the 2021-22 Crunchyroll episodes line up by date or number"
       }
     },
     "G0XHWM11X": {
@@ -4319,12 +4327,23 @@
       "slug": "bones-25-dreaming-forward",
       "cr_episodes": 4,
       "cr_arabic_episodes": 4,
-      "at": "2026-12-12T06:39:15+00:00",
-      "status": "unmatched",
+      "at": "2026-12-12T08:06:54+00:00",
+      "tmdb_tv": 246233,
+      "tmdb_name": "BONES 25: DREAMING FORWARD",
       "match": {
-        "candidates": [],
-        "reason": "no Animation TMDB show with name similarity >= 0.90 (+ year check)"
-      }
+        "method": "override"
+      },
+      "status": "planned",
+      "stats": {
+        "to_fill": 4,
+        "needs_review": 0,
+        "unmatched": 0,
+        "already_done": 0,
+        "no_arabic_text": 0,
+        "specials_skipped": 0
+      },
+      "to_fill": 4,
+      "plan": "plans/crunchyroll/bones-25-dreaming-forward.json"
     },
     "GZJH3D801": {
       "title": "Bogus Skill <<Fruitmaster>> ~About that time I became able to eat unlimited numbers of Skill Fruits (that kill you)~",
@@ -5167,19 +5186,23 @@
       "slug": "cardfight-vanguard-overdress",
       "cr_episodes": 89,
       "cr_arabic_episodes": 89,
-      "at": "2026-12-12T06:39:15+00:00",
-      "status": "unmatched",
+      "at": "2026-12-12T08:06:54+00:00",
+      "tmdb_tv": 106301,
+      "tmdb_name": "CARDFIGHT!! VANGUARD",
       "match": {
-        "candidates": [
-          {
-            "id": 106301,
-            "name": "CARDFIGHT!! VANGUARD",
-            "first_air_date": "2021-04-03",
-            "sim": 0.783
-          }
-        ],
-        "reason": "no Animation TMDB show with name similarity >= 0.90 (+ year check)"
-      }
+        "method": "override"
+      },
+      "status": "planned",
+      "stats": {
+        "to_fill": 88,
+        "needs_review": 0,
+        "unmatched": 1,
+        "already_done": 0,
+        "no_arabic_text": 0,
+        "specials_skipped": 0
+      },
+      "to_fill": 88,
+      "plan": "plans/crunchyroll/cardfight-vanguard-overdress.json"
     },
     "GT00365553": {
       "title": "Champignon Witch",
@@ -5743,31 +5766,23 @@
       "slug": "code-geass",
       "cr_episodes": 50,
       "cr_arabic_episodes": 50,
-      "at": "2026-12-12T06:39:16+00:00",
-      "status": "unmatched",
+      "at": "2026-12-12T08:06:57+00:00",
+      "tmdb_tv": 31724,
+      "tmdb_name": "Code Geass: Lelouch of the Rebellion",
       "match": {
-        "candidates": [
-          {
-            "id": 313304,
-            "name": "Code Geass: Akito the Exiled",
-            "first_air_date": "2012-07-16",
-            "sim": 0.541
-          },
-          {
-            "id": 255107,
-            "name": "Code Geass: Rozé of the Recapture",
-            "first_air_date": "2024-06-21",
-            "sim": 0.476
-          },
-          {
-            "id": 307705,
-            "name": "Code Geass: Aspar the Star Chaser",
-            "first_air_date": "",
-            "sim": 0.476
-          }
-        ],
-        "reason": "no Animation TMDB show with name similarity >= 0.90 (+ year check)"
-      }
+        "method": "override"
+      },
+      "status": "planned",
+      "stats": {
+        "to_fill": 49,
+        "needs_review": 1,
+        "unmatched": 0,
+        "already_done": 0,
+        "no_arabic_text": 0,
+        "specials_skipped": 0
+      },
+      "to_fill": 49,
+      "plan": "plans/crunchyroll/code-geass.json"
     },
     "GQWH0M98E": {
       "title": "Combatants Will Be Dispatched!",
@@ -6005,12 +6020,14 @@
       "slug": "crunchyroll-presents-the-anime-effect",
       "cr_episodes": 140,
       "cr_arabic_episodes": 0,
-      "at": "2026-12-12T06:39:17+00:00",
-      "status": "unmatched",
+      "at": "2026-12-12T08:06:57+00:00",
+      "tmdb_tv": 342655,
+      "tmdb_name": "Crunchyroll Presents: The Anime Effect",
       "match": {
-        "candidates": [],
-        "reason": "no Animation TMDB show with name similarity >= 0.90 (+ year check)"
-      }
+        "method": "override"
+      },
+      "status": "no_arabic_episodes",
+      "to_fill": 0
     },
     "G8DHV7W3N": {
       "title": "CUE!",
@@ -7150,7 +7167,7 @@
       "status": "unmatched",
       "match": {
         "candidates": [],
-        "reason": "no Animation TMDB show with name similarity >= 0.90 (+ year check)"
+        "reason": "TMDB lists Digimon Adventure tri. only as movies (Parts 1-6) and a 1-episode placeholder TV entry (331129); episodes cannot be mapped"
       }
     },
     "GVDHX83V7": {
@@ -7158,31 +7175,23 @@
       "slug": "digimon-adventure",
       "cr_episodes": 104,
       "cr_arabic_episodes": 104,
-      "at": "2026-12-12T06:39:19+00:00",
-      "status": "unmatched",
+      "at": "2026-12-12T08:06:58+00:00",
+      "tmdb_tv": 31654,
+      "tmdb_name": "Digimon: Digital Monsters",
       "match": {
-        "candidates": [
-          {
-            "id": 98034,
-            "name": "Digimon Adventure:",
-            "first_air_date": "2020-04-05",
-            "sim": 1.0
-          },
-          {
-            "id": 99042,
-            "name": "Digimon Adventure 20th Memorial Story",
-            "first_air_date": "2019-11-22",
-            "sim": 0.63
-          },
-          {
-            "id": 31654,
-            "name": "Digimon: Digital Monsters",
-            "first_air_date": "1999-03-07",
-            "sim": 0.537
-          }
-        ],
-        "reason": "name matches but launch year differs (1999 vs 2020-04-05)"
-      }
+        "method": "override"
+      },
+      "status": "planned",
+      "stats": {
+        "to_fill": 40,
+        "needs_review": 63,
+        "unmatched": 1,
+        "already_done": 0,
+        "no_arabic_text": 0,
+        "specials_skipped": 0
+      },
+      "to_fill": 40,
+      "plan": "plans/crunchyroll/digimon-adventure.json"
     },
     "GRE50WD16": {
       "title": "Dies irae",
@@ -7222,19 +7231,23 @@
       "slug": "digimon-data-squad",
       "cr_episodes": 48,
       "cr_arabic_episodes": 48,
-      "at": "2026-12-12T06:39:19+00:00",
-      "status": "unmatched",
+      "at": "2026-12-12T08:06:58+00:00",
+      "tmdb_tv": 39980,
+      "tmdb_name": "Digimon Data Squad",
       "match": {
-        "candidates": [
-          {
-            "id": 39980,
-            "name": "Digimon Data Squad",
-            "first_air_date": "2006-04-02",
-            "sim": 1.0
-          }
-        ],
-        "reason": "name matches but launch year differs (2024 vs 2006-04-02)"
-      }
+        "method": "override"
+      },
+      "status": "planned",
+      "stats": {
+        "to_fill": 25,
+        "needs_review": 23,
+        "unmatched": 0,
+        "already_done": 0,
+        "no_arabic_text": 0,
+        "specials_skipped": 0
+      },
+      "to_fill": 25,
+      "plan": "plans/crunchyroll/digimon-data-squad.json"
     },
     "GT00364378": {
       "title": "Digimon Beatbreak",
@@ -8729,19 +8742,23 @@
       "slug": "fairy-princess-minky-momo",
       "cr_episodes": 128,
       "cr_arabic_episodes": 128,
-      "at": "2026-12-12T06:39:23+00:00",
-      "status": "unmatched",
+      "at": "2026-12-12T08:06:59+00:00",
+      "tmdb_tv": 35871,
+      "tmdb_name": "Magical Princess Minky Momo",
       "match": {
-        "candidates": [
-          {
-            "id": 35871,
-            "name": "Magical Princess Minky Momo",
-            "first_air_date": "1982-03-18",
-            "sim": 0.846
-          }
-        ],
-        "reason": "no Animation TMDB show with name similarity >= 0.90 (+ year check)"
-      }
+        "method": "override"
+      },
+      "status": "planned",
+      "stats": {
+        "to_fill": 105,
+        "needs_review": 20,
+        "unmatched": 3,
+        "already_done": 0,
+        "no_arabic_text": 0,
+        "specials_skipped": 0
+      },
+      "to_fill": 105,
+      "plan": "plans/crunchyroll/fairy-princess-minky-momo.json"
     },
     "GMEHME4QD": {
       "title": "Fanfare of Adolescence",
@@ -8847,44 +8864,46 @@
       "slug": "fairy-tail",
       "cr_episodes": 102,
       "cr_arabic_episodes": 101,
-      "at": "2026-12-12T06:39:23+00:00",
-      "status": "unmatched",
+      "at": "2026-12-12T08:07:00+00:00",
+      "tmdb_tv": 46261,
+      "tmdb_name": "Fairy Tail",
       "match": {
-        "candidates": [
-          {
-            "id": 46261,
-            "name": "Fairy Tail",
-            "first_air_date": "2009-10-12",
-            "sim": 1.0
-          },
-          {
-            "id": 248947,
-            "name": "FAIRY TAIL 100 YEARS QUEST",
-            "first_air_date": "2024-07-07",
-            "sim": 0.69
-          }
-        ],
-        "reason": "name matches but launch year differs (2024 vs 2009-10-12)"
-      }
+        "method": "override"
+      },
+      "status": "planned",
+      "stats": {
+        "to_fill": 54,
+        "needs_review": 47,
+        "unmatched": 0,
+        "already_done": 0,
+        "no_arabic_text": 0,
+        "specials_skipped": 1
+      },
+      "to_fill": 54,
+      "plan": "plans/crunchyroll/fairy-tail.json"
     },
     "GRQ4Z4XQY": {
       "title": "Fastest Finger First",
       "slug": "fastest-finger-first",
       "cr_episodes": 12,
       "cr_arabic_episodes": 12,
-      "at": "2026-12-12T06:39:24+00:00",
-      "status": "unmatched",
+      "at": "2026-12-12T08:07:03+00:00",
+      "tmdb_tv": 72511,
+      "tmdb_name": "7O3X Fastest Finger First",
       "match": {
-        "candidates": [
-          {
-            "id": 72511,
-            "name": "7O3X Fastest Finger First",
-            "first_air_date": "2017-07-05",
-            "sim": 0.889
-          }
-        ],
-        "reason": "no Animation TMDB show with name similarity >= 0.90 (+ year check)"
-      }
+        "method": "override"
+      },
+      "status": "planned",
+      "stats": {
+        "to_fill": 9,
+        "needs_review": 3,
+        "unmatched": 0,
+        "already_done": 0,
+        "no_arabic_text": 0,
+        "specials_skipped": 0
+      },
+      "to_fill": 9,
+      "plan": "plans/crunchyroll/fastest-finger-first.json"
     },
     "GDKHZE431": {
       "title": "Farewell, My Dear Cramer",
@@ -9101,19 +9120,23 @@
       "slug": "flcl",
       "cr_episodes": 12,
       "cr_arabic_episodes": 6,
-      "at": "2026-12-12T06:39:24+00:00",
-      "status": "unmatched",
+      "at": "2026-12-12T08:07:03+00:00",
+      "tmdb_tv": 5895,
+      "tmdb_name": "FLCL",
       "match": {
-        "candidates": [
-          {
-            "id": 5895,
-            "name": "FLCL",
-            "first_air_date": "2000-04-26",
-            "sim": 1.0
-          }
-        ],
-        "reason": "name matches but launch year differs (2019 vs 2000-04-26)"
-      }
+        "method": "override"
+      },
+      "status": "planned",
+      "stats": {
+        "to_fill": 6,
+        "needs_review": 0,
+        "unmatched": 0,
+        "already_done": 0,
+        "no_arabic_text": 6,
+        "specials_skipped": 0
+      },
+      "to_fill": 6,
+      "plan": "plans/crunchyroll/flcl.json"
     },
     "GT00383999": {
       "title": "Firefly Wedding",
@@ -9317,19 +9340,23 @@
       "slug": "food-wars",
       "cr_episodes": 31,
       "cr_arabic_episodes": 26,
-      "at": "2026-12-12T06:39:24+00:00",
-      "status": "unmatched",
+      "at": "2026-12-12T08:07:03+00:00",
+      "tmdb_tv": 62273,
+      "tmdb_name": "Food Wars! Shokugeki no Soma",
       "match": {
-        "candidates": [
-          {
-            "id": 62273,
-            "name": "Food Wars! Shokugeki no Soma",
-            "first_air_date": "2015-04-04",
-            "sim": 0.5
-          }
-        ],
-        "reason": "no Animation TMDB show with name similarity >= 0.90 (+ year check)"
-      }
+        "method": "override"
+      },
+      "status": "planned",
+      "stats": {
+        "to_fill": 11,
+        "needs_review": 2,
+        "unmatched": 0,
+        "already_done": 13,
+        "no_arabic_text": 0,
+        "specials_skipped": 5
+      },
+      "to_fill": 11,
+      "plan": "plans/crunchyroll/food-wars.json"
     },
     "GT00384000": {
       "title": "From Far Away",
@@ -10746,19 +10773,23 @@
       "slug": "guilty-gear",
       "cr_episodes": 8,
       "cr_arabic_episodes": 8,
-      "at": "2026-12-12T06:39:29+00:00",
-      "status": "unmatched",
+      "at": "2026-12-12T08:07:05+00:00",
+      "tmdb_tv": 282666,
+      "tmdb_name": "GUILTY GEAR STRIVE: DUAL RULERS",
       "match": {
-        "candidates": [
-          {
-            "id": 282666,
-            "name": "GUILTY GEAR STRIVE: DUAL RULERS",
-            "first_air_date": "2025-04-05",
-            "sim": 0.537
-          }
-        ],
-        "reason": "no Animation TMDB show with name similarity >= 0.90 (+ year check)"
-      }
+        "method": "override"
+      },
+      "status": "planned",
+      "stats": {
+        "to_fill": 8,
+        "needs_review": 0,
+        "unmatched": 0,
+        "already_done": 0,
+        "no_arabic_text": 0,
+        "specials_skipped": 0
+      },
+      "to_fill": 8,
+      "plan": "plans/crunchyroll/guilty-gear.json"
     },
     "GT00378063": {
       "title": "Grow Up Show",
@@ -10798,12 +10829,23 @@
       "slug": "gto---the-animation",
       "cr_episodes": 43,
       "cr_arabic_episodes": 43,
-      "at": "2026-12-12T06:39:29+00:00",
-      "status": "unmatched",
+      "at": "2026-12-12T08:07:05+00:00",
+      "tmdb_tv": 43017,
+      "tmdb_name": "Great Teacher Onizuka",
       "match": {
-        "candidates": [],
-        "reason": "no Animation TMDB show with name similarity >= 0.90 (+ year check)"
-      }
+        "method": "override"
+      },
+      "status": "planned",
+      "stats": {
+        "to_fill": 43,
+        "needs_review": 0,
+        "unmatched": 0,
+        "already_done": 0,
+        "no_arabic_text": 0,
+        "specials_skipped": 0
+      },
+      "to_fill": 43,
+      "plan": "plans/crunchyroll/gto---the-animation.json"
     },
     "GY8DWQN5Y": {
       "title": "Golden Kamuy",
@@ -10992,7 +11034,7 @@
             "sim": 0.318
           }
         ],
-        "reason": "no Animation TMDB show with name similarity >= 0.90 (+ year check)"
+        "reason": "Hakuoki OVA (2021): no Arabic episode text on Crunchyroll and no matching TMDB TV entry"
       }
     },
     "GR9P7JMV6": {
@@ -11083,7 +11125,7 @@
             "sim": 0.28
           }
         ],
-        "reason": "no Animation TMDB show with name similarity >= 0.90 (+ year check)"
+        "reason": "Hakuoki live-action drama: possible TMDB 154842 (2022, 10 eps) but Crunchyroll dates (2012) and titles ('Episode N') cannot verify it; no episode verified"
       }
     },
     "GDKHZE2Q7": {
@@ -11091,19 +11133,23 @@
       "slug": "hakuoki-demon-of-the-fleeting-blossom",
       "cr_episodes": 34,
       "cr_arabic_episodes": 34,
-      "at": "2026-12-12T06:39:31+00:00",
-      "status": "unmatched",
+      "at": "2026-12-12T08:07:06+00:00",
+      "tmdb_tv": 44318,
+      "tmdb_name": "Hakuoki",
       "match": {
-        "candidates": [
-          {
-            "id": 44318,
-            "name": "Hakuoki",
-            "first_air_date": "2010-04-03",
-            "sim": 0.318
-          }
-        ],
-        "reason": "no Animation TMDB show with name similarity >= 0.90 (+ year check)"
-      }
+        "method": "override"
+      },
+      "status": "planned",
+      "stats": {
+        "to_fill": 25,
+        "needs_review": 9,
+        "unmatched": 0,
+        "already_done": 0,
+        "no_arabic_text": 0,
+        "specials_skipped": 0
+      },
+      "to_fill": 25,
+      "plan": "plans/crunchyroll/hakuoki-demon-of-the-fleeting-blossom.json"
     },
     "G8DHV7EEG": {
       "title": "Hanabichan ~The girl who popped out of the game world~",
@@ -11750,31 +11796,23 @@
       "slug": "higurashi-when-they-cry",
       "cr_episodes": 39,
       "cr_arabic_episodes": 39,
-      "at": "2026-12-12T06:39:32+00:00",
-      "status": "unmatched",
+      "at": "2026-12-12T08:07:07+00:00",
+      "tmdb_tv": 100988,
+      "tmdb_name": "Higurashi: When They Cry - NEW",
       "match": {
-        "candidates": [
-          {
-            "id": 25760,
-            "name": "Higurashi: When They Cry",
-            "first_air_date": "2006-04-05",
-            "sim": 1.0
-          },
-          {
-            "id": 100988,
-            "name": "Higurashi: When They Cry - NEW",
-            "first_air_date": "2020-10-01",
-            "sim": 0.92
-          },
-          {
-            "id": 52889,
-            "name": "Wooser's Hand-to-Mouth Life",
-            "first_air_date": "2012-10-03",
-            "sim": 0.28
-          }
-        ],
-        "reason": "name matches but launch year differs (2020 vs 2006-04-05)"
-      }
+        "method": "override"
+      },
+      "status": "planned",
+      "stats": {
+        "to_fill": 38,
+        "needs_review": 0,
+        "unmatched": 1,
+        "already_done": 0,
+        "no_arabic_text": 0,
+        "specials_skipped": 0
+      },
+      "to_fill": 38,
+      "plan": "plans/crunchyroll/higurashi-when-they-cry.json"
     },
     "GJ0H7Q5ZJ": {
       "title": "Hell's Paradise",
@@ -12209,19 +12247,23 @@
       "slug": "hunter-x-hunter-2011",
       "cr_episodes": 148,
       "cr_arabic_episodes": 148,
-      "at": "2026-12-12T06:39:32+00:00",
-      "status": "unmatched",
+      "at": "2026-12-12T08:07:08+00:00",
+      "tmdb_tv": 46298,
+      "tmdb_name": "Hunter x Hunter",
       "match": {
-        "candidates": [
-          {
-            "id": 46298,
-            "name": "Hunter x Hunter",
-            "first_air_date": "2011-10-02",
-            "sim": 0.857
-          }
-        ],
-        "reason": "no Animation TMDB show with name similarity >= 0.90 (+ year check)"
-      }
+        "method": "override"
+      },
+      "status": "planned",
+      "stats": {
+        "to_fill": 81,
+        "needs_review": 1,
+        "unmatched": 1,
+        "already_done": 65,
+        "no_arabic_text": 0,
+        "specials_skipped": 0
+      },
+      "to_fill": 81,
+      "plan": "plans/crunchyroll/hunter-x-hunter-2011.json"
     },
     "G9VHN9P43": {
       "title": "Horimiya",
@@ -12882,7 +12924,7 @@
       "status": "unmatched",
       "match": {
         "candidates": [],
-        "reason": "no Animation TMDB show with name similarity >= 0.90 (+ year check)"
+        "reason": "TMDB movie, not TV series (IDOLiSH7 Movie: LIVE 4bit BEYOND THE PERiOD, movie 1108298)"
       }
     },
     "G6Q9GGE26": {
@@ -13424,19 +13466,23 @@
       "slug": "ichu",
       "cr_episodes": 12,
       "cr_arabic_episodes": 12,
-      "at": "2026-12-12T06:39:33+00:00",
-      "status": "unmatched",
+      "at": "2026-12-12T08:07:20+00:00",
+      "tmdb_tv": 112667,
+      "tmdb_name": "I★Chu: Halfway Through the Idol",
       "match": {
-        "candidates": [
-          {
-            "id": 112667,
-            "name": "I★Chu: Halfway Through the Idol",
-            "first_air_date": "2021-01-06",
-            "sim": 0.286
-          }
-        ],
-        "reason": "no Animation TMDB show with name similarity >= 0.90 (+ year check)"
-      }
+        "method": "override"
+      },
+      "status": "planned",
+      "stats": {
+        "to_fill": 12,
+        "needs_review": 0,
+        "unmatched": 0,
+        "already_done": 0,
+        "no_arabic_text": 0,
+        "specials_skipped": 0
+      },
+      "to_fill": 12,
+      "plan": "plans/crunchyroll/ichu.json"
     },
     "GYW4E1GE6": {
       "title": "ISLAND",
@@ -14030,25 +14076,22 @@
       "slug": "jojos-bizarre-adventure",
       "cr_episodes": 158,
       "cr_arabic_episodes": 152,
-      "at": "2026-12-12T06:39:34+00:00",
-      "status": "unmatched",
+      "at": "2026-12-12T08:07:21+00:00",
+      "tmdb_tv": 45790,
+      "tmdb_name": "JoJo's Bizarre Adventure",
       "match": {
-        "candidates": [
-          {
-            "id": 45790,
-            "name": "JoJo's Bizarre Adventure",
-            "first_air_date": "2012-10-06",
-            "sim": 1.0
-          },
-          {
-            "id": 60862,
-            "name": "JoJo's Bizarre Adventure",
-            "first_air_date": "1993-11-19",
-            "sim": 1.0
-          }
-        ],
-        "reason": "name matches but launch year differs (2007 vs 2012-10-06)"
-      }
+        "method": "override"
+      },
+      "status": "planned",
+      "stats": {
+        "to_fill": 0,
+        "needs_review": 59,
+        "unmatched": 3,
+        "already_done": 90,
+        "no_arabic_text": 3,
+        "specials_skipped": 3
+      },
+      "to_fill": 0
     },
     "GRMGP3V7R": {
       "title": "KAGEWANI",
@@ -14358,19 +14401,23 @@
       "slug": "karakai-jozu-no-takagi-san",
       "cr_episodes": 12,
       "cr_arabic_episodes": 12,
-      "at": "2026-12-12T06:39:34+00:00",
-      "status": "unmatched",
+      "at": "2026-12-12T08:07:24+00:00",
+      "tmdb_tv": 75865,
+      "tmdb_name": "Teasing Master Takagi-san",
       "match": {
-        "candidates": [
-          {
-            "id": 75865,
-            "name": "Teasing Master Takagi-san",
-            "first_air_date": "2018-01-08",
-            "sim": 0.51
-          }
-        ],
-        "reason": "no Animation TMDB show with name similarity >= 0.90 (+ year check)"
-      }
+        "method": "override"
+      },
+      "status": "planned",
+      "stats": {
+        "to_fill": 12,
+        "needs_review": 0,
+        "unmatched": 0,
+        "already_done": 0,
+        "no_arabic_text": 0,
+        "specials_skipped": 0
+      },
+      "to_fill": 12,
+      "plan": "plans/crunchyroll/karakai-jozu-no-takagi-san.json"
     },
     "G3KHEVDGD": {
       "title": "KAMITSUBAKI CITY UNDER CONSTRUCTION",
@@ -14410,25 +14457,30 @@
       "slug": "kancolle",
       "cr_episodes": 20,
       "cr_arabic_episodes": 20,
-      "at": "2026-12-12T06:39:34+00:00",
-      "status": "unmatched",
+      "at": "2026-12-12T08:07:25+00:00",
+      "tmdb_tv": 65711,
+      "tmdb_name": "KanColle: Kantai Collection",
       "match": {
-        "candidates": [
-          {
-            "id": 65711,
-            "name": "KanColle: Kantai Collection",
-            "first_air_date": "2015-01-08",
-            "sim": 0.471
-          },
-          {
-            "id": 203192,
-            "name": "KanColle: See You Again on Another Quiet Blue Sea",
-            "first_air_date": "2022-11-04",
-            "sim": 0.286
-          }
-        ],
-        "reason": "no Animation TMDB show with name similarity >= 0.90 (+ year check)"
-      }
+        "method": "override"
+      },
+      "status": "planned",
+      "stats": {
+        "to_fill": 12,
+        "needs_review": 0,
+        "unmatched": 8,
+        "already_done": 0,
+        "no_arabic_text": 0,
+        "specials_skipped": 0
+      },
+      "to_fill": 12,
+      "plan": "plans/crunchyroll/kancolle.json",
+      "extra_plans": [
+        {
+          "tmdb_tv": 203192,
+          "plan": "plans/crunchyroll/kancolle-kancolle-see-you-again-on-another-quiet-blue-sea.json",
+          "to_fill": 5
+        }
+      ]
     },
     "GRJ0J828Y": {
       "title": "Kaguya-sama: Love is War",
@@ -14480,19 +14532,23 @@
       "slug": "kawagoe-boys-sing",
       "cr_episodes": 12,
       "cr_arabic_episodes": 11,
-      "at": "2026-12-12T06:39:34+00:00",
-      "status": "unmatched",
+      "at": "2026-12-12T08:07:25+00:00",
+      "tmdb_tv": 221418,
+      "tmdb_name": "KAWAGOE BOYS SING -Now or Never-",
       "match": {
-        "candidates": [
-          {
-            "id": 221418,
-            "name": "KAWAGOE BOYS SING -Now or Never-",
-            "first_air_date": "2023-10-09",
-            "sim": 0.723
-          }
-        ],
-        "reason": "no Animation TMDB show with name similarity >= 0.90 (+ year check)"
-      }
+        "method": "override"
+      },
+      "status": "planned",
+      "stats": {
+        "to_fill": 3,
+        "needs_review": 0,
+        "unmatched": 0,
+        "already_done": 8,
+        "no_arabic_text": 1,
+        "specials_skipped": 0
+      },
+      "to_fill": 3,
+      "plan": "plans/crunchyroll/kawagoe-boys-sing.json"
     },
     "GY0X54Q96": {
       "title": "Keep Your Hands Off Eizouken!",
@@ -16789,19 +16845,23 @@
       "slug": "magatsu-wahrheit",
       "cr_episodes": 12,
       "cr_arabic_episodes": 12,
-      "at": "2026-12-12T06:39:36+00:00",
-      "status": "unmatched",
+      "at": "2026-12-12T08:07:25+00:00",
+      "tmdb_tv": 102432,
+      "tmdb_name": "Magatsu Wahrheit: Zuerst",
       "match": {
-        "candidates": [
-          {
-            "id": 102432,
-            "name": "Magatsu Wahrheit: Zuerst",
-            "first_air_date": "2020-10-13",
-            "sim": 0.821
-          }
-        ],
-        "reason": "no Animation TMDB show with name similarity >= 0.90 (+ year check)"
-      }
+        "method": "override"
+      },
+      "status": "planned",
+      "stats": {
+        "to_fill": 12,
+        "needs_review": 0,
+        "unmatched": 0,
+        "already_done": 0,
+        "no_arabic_text": 0,
+        "specials_skipped": 0
+      },
+      "to_fill": 12,
+      "plan": "plans/crunchyroll/magatsu-wahrheit.json"
     },
     "GW4HM7W1V": {
       "title": "Maebashi Witches",
@@ -18215,31 +18275,23 @@
       "slug": "mobile-suit-gundam",
       "cr_episodes": 15,
       "cr_arabic_episodes": 13,
-      "at": "2026-12-12T06:39:36+00:00",
-      "status": "unmatched",
+      "at": "2026-12-12T08:07:26+00:00",
+      "tmdb_tv": 88865,
+      "tmdb_name": "Mobile Suit Gundam: The Origin - Advent of the Red Comet",
       "match": {
-        "candidates": [
-          {
-            "id": 21731,
-            "name": "Mobile Suit Gundam",
-            "first_air_date": "1979-04-07",
-            "sim": 1.0
-          },
-          {
-            "id": 5660,
-            "name": "Mobile Suit Gundam ZZ",
-            "first_air_date": "1986-03-01",
-            "sim": 0.923
-          },
-          {
-            "id": 21732,
-            "name": "Mobile Suit Gundam 00",
-            "first_air_date": "2007-10-06",
-            "sim": 0.923
-          }
-        ],
-        "reason": "name matches but launch year differs (2019 vs 1979-04-07)"
-      }
+        "method": "override"
+      },
+      "status": "planned",
+      "stats": {
+        "to_fill": 13,
+        "needs_review": 0,
+        "unmatched": 0,
+        "already_done": 0,
+        "no_arabic_text": 2,
+        "specials_skipped": 0
+      },
+      "to_fill": 13,
+      "plan": "plans/crunchyroll/mobile-suit-gundam-g60x0kvgr.json"
     },
     "G6497Z43Y": {
       "title": "Miss Kobayashi's Dragon Maid",
@@ -18296,7 +18348,7 @@
             "sim": 0.73
           }
         ],
-        "reason": "name matches but launch year differs (2012 vs 2002-10-05)"
+        "reason": "Matches TMDB 20111 (Mobile Suit Gundam SEED) but the HD-remaster air dates (2012) differ from TMDB (2002) and TMDB's numbering has an extra episode after ep 13, so no episode can be verified safely"
       }
     },
     "G63VZZDEY": {
@@ -18304,19 +18356,14 @@
       "slug": "mobile-suit-gundam-seed-destiny",
       "cr_episodes": 50,
       "cr_arabic_episodes": 0,
-      "at": "2026-12-12T06:39:36+00:00",
-      "status": "unmatched",
+      "at": "2026-12-12T08:07:27+00:00",
+      "tmdb_tv": 20111,
+      "tmdb_name": "Mobile Suit Gundam SEED",
       "match": {
-        "candidates": [
-          {
-            "id": 20111,
-            "name": "Mobile Suit Gundam SEED",
-            "first_air_date": "2002-10-05",
-            "sim": 0.852
-          }
-        ],
-        "reason": "no Animation TMDB show with name similarity >= 0.90 (+ year check)"
-      }
+        "method": "override"
+      },
+      "status": "no_arabic_episodes",
+      "to_fill": 0
     },
     "GKEH2G9XV": {
       "title": "Mobile Suit Gundam",
@@ -18646,31 +18693,23 @@
       "slug": "monogatari-series",
       "cr_episodes": 16,
       "cr_arabic_episodes": 16,
-      "at": "2026-12-12T06:39:37+00:00",
-      "status": "unmatched",
+      "at": "2026-12-12T08:07:27+00:00",
+      "tmdb_tv": 46195,
+      "tmdb_name": "Monogatari",
       "match": {
-        "candidates": [
-          {
-            "id": 46195,
-            "name": "Monogatari",
-            "first_air_date": "2009-07-03",
-            "sim": 0.741
-          },
-          {
-            "id": 322162,
-            "name": "Monogatari Series: Off & Monster Season",
-            "first_air_date": "2024-07-06",
-            "sim": 0.642
-          },
-          {
-            "id": 241319,
-            "name": "Mashin Hero Wataru: A Story At An Endless Time",
-            "first_air_date": "1993-10-01",
-            "sim": 0.355
-          }
-        ],
-        "reason": "no Animation TMDB show with name similarity >= 0.90 (+ year check)"
-      }
+        "method": "override"
+      },
+      "status": "planned",
+      "stats": {
+        "to_fill": 11,
+        "needs_review": 3,
+        "unmatched": 2,
+        "already_done": 0,
+        "no_arabic_text": 0,
+        "specials_skipped": 0
+      },
+      "to_fill": 11,
+      "plan": "plans/crunchyroll/monogatari-series.json"
     },
     "GJ0H7Q5N3": {
       "title": "More than a Married Couple, but Not Lovers.",
@@ -18881,19 +18920,14 @@
       "slug": "mushi-shi-the-next-passage",
       "cr_episodes": 1,
       "cr_arabic_episodes": 0,
-      "at": "2026-12-12T06:39:37+00:00",
-      "status": "unmatched",
+      "at": "2026-12-12T08:07:28+00:00",
+      "tmdb_tv": 26867,
+      "tmdb_name": "Mushi-Shi",
       "match": {
-        "candidates": [
-          {
-            "id": 26867,
-            "name": "Mushi-Shi",
-            "first_air_date": "2005-10-23",
-            "sim": 0.514
-          }
-        ],
-        "reason": "no Animation TMDB show with name similarity >= 0.90 (+ year check)"
-      }
+        "method": "override"
+      },
+      "status": "no_arabic_episodes",
+      "to_fill": 0
     },
     "GKEH2GQ4V": {
       "title": "Musasi-no!",
@@ -18911,7 +18945,7 @@
             "sim": 0.429
           }
         ],
-        "reason": "no Animation TMDB show with name similarity >= 0.90 (+ year check)"
+        "reason": "Not on TMDB: no TV series entry for Musasi-no! (closest result, Urawa no Usagi-chan, is a different show)"
       }
     },
     "GYW4E1WN6": {
@@ -20490,7 +20524,7 @@
             "sim": 0.815
           }
         ],
-        "reason": "no Animation TMDB show with name similarity >= 0.90 (+ year check)"
+        "reason": "Likely TMDB 87476 (Mr. Nobunaga's Young Bride) but Crunchyroll English titles are 'Untitled' and dates are 3 days off; no episode could be verified"
       }
     },
     "G64G2VDPR": {
@@ -20630,12 +20664,23 @@
       "slug": "nyanpire---the-vampire-cat",
       "cr_episodes": 12,
       "cr_arabic_episodes": 12,
-      "at": "2026-12-12T06:39:40+00:00",
-      "status": "unmatched",
+      "at": "2026-12-12T08:07:29+00:00",
+      "tmdb_tv": 87364,
+      "tmdb_name": "Nyanpire The Animation",
       "match": {
-        "candidates": [],
-        "reason": "no Animation TMDB show with name similarity >= 0.90 (+ year check)"
-      }
+        "method": "override"
+      },
+      "status": "planned",
+      "stats": {
+        "to_fill": 12,
+        "needs_review": 0,
+        "unmatched": 0,
+        "already_done": 0,
+        "no_arabic_text": 0,
+        "specials_skipped": 0
+      },
+      "to_fill": 12,
+      "plan": "plans/crunchyroll/nyanpire---the-vampire-cat.json"
     },
     "G6P83KDJ6": {
       "title": "Nyanko Days",
@@ -20873,12 +20918,23 @@
       "slug": "okitsura---okinawa-de-suki-ni-nattako-ga-hougen-sugite-tsura-sugiru",
       "cr_episodes": 12,
       "cr_arabic_episodes": 12,
-      "at": "2026-12-12T06:39:40+00:00",
-      "status": "unmatched",
+      "at": "2026-12-12T08:07:29+00:00",
+      "tmdb_tv": 245561,
+      "tmdb_name": "OKITSURA: Fell in Love with an Okinawan Girl, but I Just Wish I Know What She's Saying",
       "match": {
-        "candidates": [],
-        "reason": "no Animation TMDB show with name similarity >= 0.90 (+ year check)"
-      }
+        "method": "override"
+      },
+      "status": "planned",
+      "stats": {
+        "to_fill": 12,
+        "needs_review": 0,
+        "unmatched": 0,
+        "already_done": 0,
+        "no_arabic_text": 0,
+        "specials_skipped": 0
+      },
+      "to_fill": 12,
+      "plan": "plans/crunchyroll/okitsura---okinawa-de-suki-ni-nattako-ga-hougen-sugite-tsura-sugiru.json"
     },
     "GR2PEVP2R": {
       "title": "Ojisan and Marshmallow",
@@ -21172,7 +21228,7 @@
             "sim": 0.279
           }
         ],
-        "reason": "no Animation TMDB show with name similarity >= 0.90 (+ year check)"
+        "reason": "Likely TMDB 68055 (Landlord Is in Puberty!) but its air date (2016-08-28) does not match Crunchyroll (2016-01-10); no episode could be verified"
       }
     },
     "GRMGDX75R": {
@@ -21180,19 +21236,23 @@
       "slug": "orenchi-no-furo-jijo",
       "cr_episodes": 13,
       "cr_arabic_episodes": 13,
-      "at": "2026-12-12T06:39:41+00:00",
-      "status": "unmatched",
+      "at": "2026-12-12T08:07:29+00:00",
+      "tmdb_tv": 61435,
+      "tmdb_name": "Merman in My Tub",
       "match": {
-        "candidates": [
-          {
-            "id": 61435,
-            "name": "Merman in My Tub",
-            "first_air_date": "2014-10-06",
-            "sim": 0.333
-          }
-        ],
-        "reason": "no Animation TMDB show with name similarity >= 0.90 (+ year check)"
-      }
+        "method": "override"
+      },
+      "status": "planned",
+      "stats": {
+        "to_fill": 13,
+        "needs_review": 0,
+        "unmatched": 0,
+        "already_done": 0,
+        "no_arabic_text": 0,
+        "specials_skipped": 0
+      },
+      "to_fill": 13,
+      "plan": "plans/crunchyroll/orenchi-no-furo-jijo.json"
     },
     "G24H1N21Q": {
       "title": "Osamake: Romcom Where The Childhood Friend Won't Lose",
@@ -21765,31 +21825,46 @@
       "slug": "piacevole",
       "cr_episodes": 12,
       "cr_arabic_episodes": 12,
-      "at": "2026-12-12T06:39:43+00:00",
-      "status": "unmatched",
+      "at": "2026-12-12T08:07:29+00:00",
+      "tmdb_tv": 69300,
+      "tmdb_name": "Piacevole! My Italian Cooking",
       "match": {
-        "candidates": [
-          {
-            "id": 69300,
-            "name": "Piacevole! My Italian Cooking",
-            "first_air_date": "2017-01-11",
-            "sim": 0.486
-          }
-        ],
-        "reason": "no Animation TMDB show with name similarity >= 0.90 (+ year check)"
-      }
+        "method": "override"
+      },
+      "status": "planned",
+      "stats": {
+        "to_fill": 12,
+        "needs_review": 0,
+        "unmatched": 0,
+        "already_done": 0,
+        "no_arabic_text": 0,
+        "specials_skipped": 0
+      },
+      "to_fill": 12,
+      "plan": "plans/crunchyroll/piacevole.json"
     },
     "GRNQZ5XWR": {
       "title": "Pikotaro's LULLABY LA LA BY",
       "slug": "pikotaros-lullaby-la-la-by",
       "cr_episodes": 12,
       "cr_arabic_episodes": 9,
-      "at": "2026-12-12T06:39:43+00:00",
-      "status": "unmatched",
+      "at": "2026-12-12T08:07:30+00:00",
+      "tmdb_tv": 73217,
+      "tmdb_name": "Pikotaro's Lullaby La La By",
       "match": {
-        "candidates": [],
-        "reason": "no Animation TMDB show with name similarity >= 0.90 (+ year check)"
-      }
+        "method": "override"
+      },
+      "status": "planned",
+      "stats": {
+        "to_fill": 9,
+        "needs_review": 0,
+        "unmatched": 0,
+        "already_done": 0,
+        "no_arabic_text": 0,
+        "specials_skipped": 3
+      },
+      "to_fill": 9,
+      "plan": "plans/crunchyroll/pikotaros-lullaby-la-la-by.json"
     },
     "GRJQV0N3Y": {
       "title": "Ping Pong the Animation",
@@ -22093,19 +22168,23 @@
       "slug": "precure-max-heart",
       "cr_episodes": 47,
       "cr_arabic_episodes": 47,
-      "at": "2026-12-12T06:39:44+00:00",
-      "status": "unmatched",
+      "at": "2026-12-12T08:07:31+00:00",
+      "tmdb_tv": 37508,
+      "tmdb_name": "Pretty Cure",
       "match": {
-        "candidates": [
-          {
-            "id": 37508,
-            "name": "Pretty Cure",
-            "first_air_date": "2004-02-01",
-            "sim": 0.5
-          }
-        ],
-        "reason": "no Animation TMDB show with name similarity >= 0.90 (+ year check)"
-      }
+        "method": "override"
+      },
+      "status": "planned",
+      "stats": {
+        "to_fill": 46,
+        "needs_review": 1,
+        "unmatched": 0,
+        "already_done": 0,
+        "no_arabic_text": 0,
+        "specials_skipped": 0
+      },
+      "to_fill": 46,
+      "plan": "plans/crunchyroll/precure-max-heart.json"
     },
     "GXJHM3G84": {
       "title": "Power of Hope ~Precure Full Bloom~",
@@ -22178,19 +22257,23 @@
       "slug": "precure-splash-star",
       "cr_episodes": 49,
       "cr_arabic_episodes": 49,
-      "at": "2026-12-12T06:39:44+00:00",
-      "status": "unmatched",
+      "at": "2026-12-12T08:07:31+00:00",
+      "tmdb_tv": 36324,
+      "tmdb_name": "PreCure Splash Star",
       "match": {
-        "candidates": [
-          {
-            "id": 36324,
-            "name": "PreCure Splash Star",
-            "first_air_date": "2006-02-05",
-            "sim": 1.0
-          }
-        ],
-        "reason": "name matches but launch year differs (2024 vs 2006-02-05)"
-      }
+        "method": "override"
+      },
+      "status": "planned",
+      "stats": {
+        "to_fill": 46,
+        "needs_review": 3,
+        "unmatched": 0,
+        "already_done": 0,
+        "no_arabic_text": 0,
+        "specials_skipped": 0
+      },
+      "to_fill": 46,
+      "plan": "plans/crunchyroll/precure-splash-star.json"
     },
     "GRWE8VK0R": {
       "title": "Pretear",
@@ -22722,12 +22805,23 @@
       "slug": "rascal-does-not-dream-series",
       "cr_episodes": 15,
       "cr_arabic_episodes": 13,
-      "at": "2026-12-12T06:39:47+00:00",
-      "status": "unmatched",
+      "at": "2026-12-12T08:07:32+00:00",
+      "tmdb_tv": 82739,
+      "tmdb_name": "Rascal Does Not Dream of Bunny Girl Senpai",
       "match": {
-        "candidates": [],
-        "reason": "no Animation TMDB show with name similarity >= 0.90 (+ year check)"
-      }
+        "method": "override"
+      },
+      "status": "planned",
+      "stats": {
+        "to_fill": 13,
+        "needs_review": 0,
+        "unmatched": 0,
+        "already_done": 0,
+        "no_arabic_text": 2,
+        "specials_skipped": 0
+      },
+      "to_fill": 13,
+      "plan": "plans/crunchyroll/rascal-does-not-dream-series.json"
     },
     "GP5HJ8E99": {
       "title": "Raven of the Inner Palace",
@@ -23234,31 +23328,23 @@
       "slug": "rezero--starting-life-in-another-world-",
       "cr_episodes": 75,
       "cr_arabic_episodes": 73,
-      "at": "2026-12-12T06:39:48+00:00",
-      "status": "unmatched",
+      "at": "2026-12-12T08:07:32+00:00",
+      "tmdb_tv": 65942,
+      "tmdb_name": "Re:ZERO -Starting Life in Another World-",
       "match": {
-        "candidates": [
-          {
-            "id": 65942,
-            "name": "Re:ZERO -Starting Life in Another World-",
-            "first_air_date": "2016-04-04",
-            "sim": 1.0
-          },
-          {
-            "id": 88809,
-            "name": "Re:Stage! Dream Days♪",
-            "first_air_date": "2019-07-07",
-            "sim": 0.393
-          },
-          {
-            "id": 95736,
-            "name": "Re: Cutie Honey",
-            "first_air_date": "2004-07-24",
-            "sim": 0.353
-          }
-        ],
-        "reason": "name matches but launch year differs (2020 vs 2016-04-04)"
-      }
+        "method": "override"
+      },
+      "status": "planned",
+      "stats": {
+        "to_fill": 45,
+        "needs_review": 1,
+        "unmatched": 13,
+        "already_done": 14,
+        "no_arabic_text": 0,
+        "specials_skipped": 2
+      },
+      "to_fill": 45,
+      "plan": "plans/crunchyroll/rezero--starting-life-in-another-world-.json"
     },
     "GVDHX8504": {
       "title": "Reborn as a Vending Machine, I Now Wander the Dungeon",
@@ -23709,12 +23795,23 @@
       "slug": "root---route-of-oddtaxi--",
       "cr_episodes": 10,
       "cr_arabic_episodes": 10,
-      "at": "2026-12-12T06:39:50+00:00",
-      "status": "unmatched",
+      "at": "2026-12-12T08:07:59+00:00",
+      "tmdb_tv": 242378,
+      "tmdb_name": "RoOT - Route of OddTaxi -",
       "match": {
-        "candidates": [],
-        "reason": "no Animation TMDB show with name similarity >= 0.90 (+ year check)"
-      }
+        "method": "override"
+      },
+      "status": "planned",
+      "stats": {
+        "to_fill": 2,
+        "needs_review": 0,
+        "unmatched": 0,
+        "already_done": 8,
+        "no_arabic_text": 0,
+        "specials_skipped": 0
+      },
+      "to_fill": 2,
+      "plan": "plans/crunchyroll/root---route-of-oddtaxi--.json"
     },
     "GMEHME4PQ": {
       "title": "RPG Real Estate",
@@ -23853,19 +23950,23 @@
       "slug": "sabagebu---survival-game-club-",
       "cr_episodes": 12,
       "cr_arabic_episodes": 12,
-      "at": "2026-12-12T06:39:51+00:00",
-      "status": "unmatched",
+      "at": "2026-12-12T08:07:59+00:00",
+      "tmdb_tv": 61424,
+      "tmdb_name": "Survival Game Club",
       "match": {
-        "candidates": [
-          {
-            "id": 61424,
-            "name": "Survival Game Club",
-            "first_air_date": "2014-07-06",
-            "sim": 0.8
-          }
-        ],
-        "reason": "no Animation TMDB show with name similarity >= 0.90 (+ year check)"
-      }
+        "method": "override"
+      },
+      "status": "planned",
+      "stats": {
+        "to_fill": 1,
+        "needs_review": 0,
+        "unmatched": 11,
+        "already_done": 0,
+        "no_arabic_text": 0,
+        "specials_skipped": 0
+      },
+      "to_fill": 1,
+      "plan": "plans/crunchyroll/sabagebu---survival-game-club-.json"
     },
     "GG5H5XE5W": {
       "title": "Rusted Armors",
@@ -24192,56 +24293,46 @@
       "slug": "saiyuki-reload",
       "cr_episodes": 12,
       "cr_arabic_episodes": 12,
-      "at": "2026-12-12T06:39:52+00:00",
-      "status": "unmatched",
+      "at": "2026-12-12T08:08:00+00:00",
+      "tmdb_tv": 34660,
+      "tmdb_name": "Saiyuki",
       "match": {
-        "candidates": [
-          {
-            "id": 67009,
-            "name": "Saiyuki Reload: Burial",
-            "first_air_date": "2007-04-27",
-            "sim": 0.8
-          },
-          {
-            "id": 34660,
-            "name": "Saiyuki",
-            "first_air_date": "2000-04-04",
-            "sim": 0.667
-          }
-        ],
-        "reason": "no Animation TMDB show with name similarity >= 0.90 (+ year check)"
-      }
+        "method": "override"
+      },
+      "status": "planned",
+      "stats": {
+        "to_fill": 12,
+        "needs_review": 0,
+        "unmatched": 0,
+        "already_done": 0,
+        "no_arabic_text": 0,
+        "specials_skipped": 0
+      },
+      "to_fill": 12,
+      "plan": "plans/crunchyroll/saiyuki-reload.json"
     },
     "GVDHX8JKG": {
       "title": "Saint Seiya: Knights of the Zodiac - Battle for Sanctuary",
       "slug": "saint-seiya-knights-of-the-zodiac---battle-for-sanctuary",
       "cr_episodes": 24,
       "cr_arabic_episodes": 24,
-      "at": "2026-12-12T06:39:52+00:00",
-      "status": "unmatched",
+      "at": "2026-12-12T08:08:00+00:00",
+      "tmdb_tv": 90855,
+      "tmdb_name": "SAINT SEIYA: Knights of the Zodiac",
       "match": {
-        "candidates": [
-          {
-            "id": 90855,
-            "name": "SAINT SEIYA: Knights of the Zodiac",
-            "first_air_date": "2019-07-19",
-            "sim": 0.759
-          },
-          {
-            "id": 216878,
-            "name": "Os Cavaleiros do Zodíaco - Saga do Santuário",
-            "first_air_date": "1994-09-01",
-            "sim": 0.542
-          },
-          {
-            "id": 61389,
-            "name": "Saint Seiya: The Lost Canvas",
-            "first_air_date": "2009-06-24",
-            "sim": 0.519
-          }
-        ],
-        "reason": "no Animation TMDB show with name similarity >= 0.90 (+ year check)"
-      }
+        "method": "override"
+      },
+      "status": "planned",
+      "stats": {
+        "to_fill": 24,
+        "needs_review": 0,
+        "unmatched": 0,
+        "already_done": 0,
+        "no_arabic_text": 0,
+        "specials_skipped": 0
+      },
+      "to_fill": 24,
+      "plan": "plans/crunchyroll/saint-seiya-knights-of-the-zodiac---battle-for-sanctuary.json"
     },
     "GY5VJ243Y": {
       "title": "Saki Side A",
@@ -25249,19 +25340,23 @@
       "slug": "shadowverse-flame",
       "cr_episodes": 54,
       "cr_arabic_episodes": 50,
-      "at": "2026-12-12T06:39:56+00:00",
-      "status": "unmatched",
+      "at": "2026-12-12T08:08:02+00:00",
+      "tmdb_tv": 98823,
+      "tmdb_name": "Shadowverse",
       "match": {
-        "candidates": [
-          {
-            "id": 98823,
-            "name": "Shadowverse",
-            "first_air_date": "2020-04-07",
-            "sim": 0.786
-          }
-        ],
-        "reason": "no Animation TMDB show with name similarity >= 0.90 (+ year check)"
-      }
+        "method": "override"
+      },
+      "status": "planned",
+      "stats": {
+        "to_fill": 48,
+        "needs_review": 1,
+        "unmatched": 1,
+        "already_done": 0,
+        "no_arabic_text": 4,
+        "specials_skipped": 0
+      },
+      "to_fill": 48,
+      "plan": "plans/crunchyroll/shadowverse-flame.json"
     },
     "GG5H5X070": {
       "title": "She Professed Herself Pupil of the Wise Man",
@@ -25588,7 +25683,7 @@
             "sim": 0.8
           }
         ],
-        "reason": "name matches but launch year differs (2022 vs 2015-04-05)"
+        "reason": "Crunchyroll bundles Mashumairesh!! and Stars!! (TMDB 95766 / 110651) under one series; no Arabic episode text yet, so left unmapped"
       }
     },
     "GVDHX8JZ2": {
@@ -27212,19 +27307,23 @@
       "slug": "symphogear",
       "cr_episodes": 39,
       "cr_arabic_episodes": 39,
-      "at": "2026-12-12T06:40:03+00:00",
-      "status": "unmatched",
+      "at": "2026-12-12T08:08:03+00:00",
+      "tmdb_tv": 63322,
+      "tmdb_name": "Superb Song of the Valkyries: Symphogear",
       "match": {
-        "candidates": [
-          {
-            "id": 63322,
-            "name": "Superb Song of the Valkyries: Symphogear",
-            "first_air_date": "2012-01-06",
-            "sim": 0.408
-          }
-        ],
-        "reason": "no Animation TMDB show with name similarity >= 0.90 (+ year check)"
-      }
+        "method": "override"
+      },
+      "status": "planned",
+      "stats": {
+        "to_fill": 39,
+        "needs_review": 0,
+        "unmatched": 0,
+        "already_done": 0,
+        "no_arabic_text": 0,
+        "specials_skipped": 0
+      },
+      "to_fill": 39,
+      "plan": "plans/crunchyroll/symphogear.json"
     },
     "GY79P41KR": {
       "title": "Sword Art Online Alternative: Gun Gale Online",
@@ -27334,7 +27433,7 @@
       "status": "unmatched",
       "match": {
         "candidates": [],
-        "reason": "no Animation TMDB show with name similarity >= 0.90 (+ year check)"
+        "reason": "Likely TMDB 34758 (Tama and Friends, 1994 season) but TMDB episodes have no titles and ambiguous dates; only 1 of 26 episodes could be matched, so left unmapped"
       }
     },
     "GR49G9VP6": {
@@ -27715,44 +27814,46 @@
       "slug": "tenchi-muyo-ryo-ohki",
       "cr_episodes": 10,
       "cr_arabic_episodes": 10,
-      "at": "2026-12-12T06:40:04+00:00",
-      "status": "unmatched",
+      "at": "2026-12-12T08:08:04+00:00",
+      "tmdb_tv": 43004,
+      "tmdb_name": "Tenchi Muyo!",
       "match": {
-        "candidates": [
-          {
-            "id": 43004,
-            "name": "Tenchi Muyo!",
-            "first_air_date": "1992-09-25",
-            "sim": 0.71
-          }
-        ],
-        "reason": "no Animation TMDB show with name similarity >= 0.90 (+ year check)"
-      }
+        "method": "override"
+      },
+      "status": "planned",
+      "stats": {
+        "to_fill": 10,
+        "needs_review": 0,
+        "unmatched": 0,
+        "already_done": 0,
+        "no_arabic_text": 0,
+        "specials_skipped": 0
+      },
+      "to_fill": 10,
+      "plan": "plans/crunchyroll/tenchi-muyo-ryo-ohki.json"
     },
     "G4PH0WJWQ": {
       "title": "TenPuru: No One Can Live on Loneliness",
       "slug": "tenpuru-no-one-can-live-on-loneliness",
       "cr_episodes": 13,
       "cr_arabic_episodes": 12,
-      "at": "2026-12-12T06:40:04+00:00",
-      "status": "unmatched",
+      "at": "2026-12-12T08:08:05+00:00",
+      "tmdb_tv": 218613,
+      "tmdb_name": "TenPuru",
       "match": {
-        "candidates": [
-          {
-            "id": 218613,
-            "name": "TenPuru",
-            "first_air_date": "2023-07-09",
-            "sim": 0.318
-          },
-          {
-            "id": 44254,
-            "name": "Temple the Balloonist",
-            "first_air_date": "1977-10-01",
-            "sim": 0.31
-          }
-        ],
-        "reason": "no Animation TMDB show with name similarity >= 0.90 (+ year check)"
-      }
+        "method": "override"
+      },
+      "status": "planned",
+      "stats": {
+        "to_fill": 12,
+        "needs_review": 0,
+        "unmatched": 0,
+        "already_done": 0,
+        "no_arabic_text": 1,
+        "specials_skipped": 0
+      },
+      "to_fill": 12,
+      "plan": "plans/crunchyroll/tenpuru-no-one-can-live-on-loneliness.json"
     },
     "GXJHM3GX8": {
       "title": "Teogonia",
@@ -28506,19 +28607,23 @@
       "slug": "the-count-of-monte-cristo---gankutsuou",
       "cr_episodes": 24,
       "cr_arabic_episodes": 24,
-      "at": "2026-12-12T06:40:06+00:00",
-      "status": "unmatched",
+      "at": "2026-12-12T08:08:06+00:00",
+      "tmdb_tv": 9543,
+      "tmdb_name": "Gankutsuou",
       "match": {
-        "candidates": [
-          {
-            "id": 9543,
-            "name": "Gankutsuou",
-            "first_air_date": "2004-10-06",
-            "sim": 0.435
-          }
-        ],
-        "reason": "no Animation TMDB show with name similarity >= 0.90 (+ year check)"
-      }
+        "method": "override"
+      },
+      "status": "planned",
+      "stats": {
+        "to_fill": 24,
+        "needs_review": 0,
+        "unmatched": 0,
+        "already_done": 0,
+        "no_arabic_text": 0,
+        "specials_skipped": 0
+      },
+      "to_fill": 24,
+      "plan": "plans/crunchyroll/the-count-of-monte-cristo---gankutsuou.json"
     },
     "GT00374357": {
       "title": "The Classroom of a Black Cat and a Witch",
@@ -29351,7 +29456,7 @@
       "status": "unmatched",
       "match": {
         "candidates": [],
-        "reason": "no Animation TMDB show with name similarity >= 0.90 (+ year check)"
+        "reason": "TMDB movie, not TV series (The Girl from the Other Side, movie 802699)"
       }
     },
     "G9VHN9Q9N": {
@@ -29892,62 +29997,46 @@
       "slug": "the-idolmster",
       "cr_episodes": 12,
       "cr_arabic_episodes": 12,
-      "at": "2026-12-12T06:40:09+00:00",
-      "status": "unmatched",
+      "at": "2026-12-12T08:08:06+00:00",
+      "tmdb_tv": 216391,
+      "tmdb_name": "THE IDOLM@STER CINDERELLA GIRLS U149",
       "match": {
-        "candidates": [
-          {
-            "id": 63463,
-            "name": "THE iDOLM@STER",
-            "first_air_date": "2011-07-08",
-            "sim": 1.0
-          },
-          {
-            "id": 74186,
-            "name": "THE iDOLM@STER Side M",
-            "first_air_date": "2017-10-07",
-            "sim": 0.8
-          },
-          {
-            "id": 248086,
-            "name": "THE iDOLM@STER SHINY COLORS",
-            "first_air_date": "2024-04-06",
-            "sim": 0.683
-          }
-        ],
-        "reason": "name matches but launch year differs (2023 vs 2011-07-08)"
-      }
+        "method": "override"
+      },
+      "status": "planned",
+      "stats": {
+        "to_fill": 12,
+        "needs_review": 0,
+        "unmatched": 0,
+        "already_done": 0,
+        "no_arabic_text": 0,
+        "specials_skipped": 0
+      },
+      "to_fill": 12,
+      "plan": "plans/crunchyroll/the-idolmster.json"
     },
     "GKEH2G0ZK": {
       "title": "THE IDOLM@STER",
       "slug": "the-idolmster",
       "cr_episodes": 24,
       "cr_arabic_episodes": 24,
-      "at": "2026-12-12T06:40:09+00:00",
-      "status": "unmatched",
+      "at": "2026-12-12T08:08:06+00:00",
+      "tmdb_tv": 248086,
+      "tmdb_name": "THE iDOLM@STER SHINY COLORS",
       "match": {
-        "candidates": [
-          {
-            "id": 63463,
-            "name": "THE iDOLM@STER",
-            "first_air_date": "2011-07-08",
-            "sim": 1.0
-          },
-          {
-            "id": 74186,
-            "name": "THE iDOLM@STER Side M",
-            "first_air_date": "2017-10-07",
-            "sim": 0.8
-          },
-          {
-            "id": 248086,
-            "name": "THE iDOLM@STER SHINY COLORS",
-            "first_air_date": "2024-04-06",
-            "sim": 0.683
-          }
-        ],
-        "reason": "name matches but launch year differs (2024 vs 2011-07-08)"
-      }
+        "method": "override"
+      },
+      "status": "planned",
+      "stats": {
+        "to_fill": 24,
+        "needs_review": 0,
+        "unmatched": 0,
+        "already_done": 0,
+        "no_arabic_text": 0,
+        "specials_skipped": 0
+      },
+      "to_fill": 24,
+      "plan": "plans/crunchyroll/the-idolmster-gkeh2g0zk.json"
     },
     "G8DHV7DJ7": {
       "title": "The Idaten Deities Know Only Peace",
@@ -30137,19 +30226,23 @@
       "slug": "the-idolmster-cinderella-girls-theater",
       "cr_episodes": 92,
       "cr_arabic_episodes": 92,
-      "at": "2026-12-12T06:40:09+00:00",
-      "status": "unmatched",
+      "at": "2026-12-12T08:08:07+00:00",
+      "tmdb_tv": 71012,
+      "tmdb_name": "Cinderella Girls Theatre",
       "match": {
-        "candidates": [
-          {
-            "id": 71012,
-            "name": "Cinderella Girls Theatre",
-            "first_air_date": "2017-04-04",
-            "sim": 0.742
-          }
-        ],
-        "reason": "no Animation TMDB show with name similarity >= 0.90 (+ year check)"
-      }
+        "method": "override"
+      },
+      "status": "planned",
+      "stats": {
+        "to_fill": 34,
+        "needs_review": 56,
+        "unmatched": 2,
+        "already_done": 0,
+        "no_arabic_text": 0,
+        "specials_skipped": 0
+      },
+      "to_fill": 34,
+      "plan": "plans/crunchyroll/the-idolmster-cinderella-girls-theater.json"
     },
     "GT00378119": {
       "title": "The Insipid Prince's Furtive Grab for the Throne",
@@ -30354,12 +30447,14 @@
       "slug": "the-leveling-of-solo-leveling",
       "cr_episodes": 0,
       "cr_arabic_episodes": 0,
-      "at": "2026-12-12T06:40:10+00:00",
-      "status": "unmatched",
+      "at": "2026-12-12T08:08:08+00:00",
+      "tmdb_tv": 247376,
+      "tmdb_name": "THE LEVELING OF SOLO LEVELING",
       "match": {
-        "candidates": [],
-        "reason": "no Animation TMDB show with name similarity >= 0.90 (+ year check)"
-      }
+        "method": "override"
+      },
+      "status": "no_arabic_episodes",
+      "to_fill": 0
     },
     "GG5H5X05J": {
       "title": "The Last Summoner",
@@ -31070,31 +31165,23 @@
       "slug": "the-outcast",
       "cr_episodes": 37,
       "cr_arabic_episodes": 36,
-      "at": "2026-12-12T06:40:11+00:00",
-      "status": "unmatched",
+      "at": "2026-12-12T08:08:08+00:00",
+      "tmdb_tv": 67063,
+      "tmdb_name": "Hitori No Shita - The Outcast",
       "match": {
-        "candidates": [
-          {
-            "id": 205111,
-            "name": "The Tale of Outcasts",
-            "first_air_date": "2023-01-08",
-            "sim": 0.71
-          },
-          {
-            "id": 67063,
-            "name": "Hitori No Shita - The Outcast",
-            "first_air_date": "2016-07-09",
-            "sim": 0.579
-          },
-          {
-            "id": 286723,
-            "name": "Welcome to the Outcast's Restaurant!",
-            "first_air_date": "2025-07-03",
-            "sim": 0.478
-          }
-        ],
-        "reason": "no Animation TMDB show with name similarity >= 0.90 (+ year check)"
-      }
+        "method": "override"
+      },
+      "status": "planned",
+      "stats": {
+        "to_fill": 12,
+        "needs_review": 0,
+        "unmatched": 24,
+        "already_done": 0,
+        "no_arabic_text": 0,
+        "specials_skipped": 1
+      },
+      "to_fill": 12,
+      "plan": "plans/crunchyroll/the-outcast.json"
     },
     "GY9P2JV8R": {
       "title": "The Reflection",
@@ -31277,25 +31364,23 @@
       "slug": "the-silver-guardian",
       "cr_episodes": 6,
       "cr_arabic_episodes": 6,
-      "at": "2026-12-12T06:40:12+00:00",
-      "status": "unmatched",
+      "at": "2026-12-12T08:08:09+00:00",
+      "tmdb_tv": 71005,
+      "tmdb_name": "The Silver Guardian",
       "match": {
-        "candidates": [
-          {
-            "id": 71005,
-            "name": "The Silver Guardian",
-            "first_air_date": "2017-04-01",
-            "sim": 1.0
-          },
-          {
-            "id": 309782,
-            "name": "The Silver Guardian",
-            "first_air_date": "2017-03-31",
-            "sim": 1.0
-          }
-        ],
-        "reason": "several TMDB shows tie: [71005, 309782]"
-      }
+        "method": "override"
+      },
+      "status": "planned",
+      "stats": {
+        "to_fill": 6,
+        "needs_review": 0,
+        "unmatched": 0,
+        "already_done": 0,
+        "no_arabic_text": 0,
+        "specials_skipped": 0
+      },
+      "to_fill": 6,
+      "plan": "plans/crunchyroll/the-silver-guardian.json"
     },
     "G9VHN9Q84": {
       "title": "The Shiunji Family Children",
@@ -31529,19 +31614,23 @@
       "slug": "the-strongest-tanks-labyrinth-raids",
       "cr_episodes": 12,
       "cr_arabic_episodes": 12,
-      "at": "2026-12-12T06:40:12+00:00",
-      "status": "unmatched",
+      "at": "2026-12-12T08:08:09+00:00",
+      "tmdb_tv": 236532,
+      "tmdb_name": "The Strongest Tank's Labyrinth Raids -A Tank with a Rare 9999 Resistance Skill Got Kicked from the Hero's Party-",
       "match": {
-        "candidates": [
-          {
-            "id": 236532,
-            "name": "The Strongest Tank's Labyrinth Raids -A Tank with a Rare 9999 Resistance Skill Got Kicked from the Hero's Party-",
-            "first_air_date": "2024-01-07",
-            "sim": 0.493
-          }
-        ],
-        "reason": "no Animation TMDB show with name similarity >= 0.90 (+ year check)"
-      }
+        "method": "override"
+      },
+      "status": "planned",
+      "stats": {
+        "to_fill": 11,
+        "needs_review": 1,
+        "unmatched": 0,
+        "already_done": 0,
+        "no_arabic_text": 0,
+        "specials_skipped": 0
+      },
+      "to_fill": 11,
+      "plan": "plans/crunchyroll/the-strongest-tanks-labyrinth-raids.json"
     },
     "G65VP3106": {
       "title": "The Prince of Tennis II",
@@ -31659,19 +31748,23 @@
       "slug": "the-tower-of-druaga",
       "cr_episodes": 24,
       "cr_arabic_episodes": 24,
-      "at": "2026-12-12T06:40:12+00:00",
-      "status": "unmatched",
+      "at": "2026-12-12T08:08:10+00:00",
+      "tmdb_tv": 37517,
+      "tmdb_name": "The Tower of Druaga: The Aegis of Uruk",
       "match": {
-        "candidates": [
-          {
-            "id": 37517,
-            "name": "The Tower of Druaga: The Aegis of Uruk",
-            "first_air_date": "2008-04-04",
-            "sim": 0.679
-          }
-        ],
-        "reason": "no Animation TMDB show with name similarity >= 0.90 (+ year check)"
-      }
+        "method": "override"
+      },
+      "status": "planned",
+      "stats": {
+        "to_fill": 20,
+        "needs_review": 0,
+        "unmatched": 4,
+        "already_done": 0,
+        "no_arabic_text": 0,
+        "specials_skipped": 0
+      },
+      "to_fill": 20,
+      "plan": "plans/crunchyroll/the-tower-of-druaga.json"
     },
     "GP5HJ8477": {
       "title": "The Too-Perfect Saint: Tossed Aside by My Fiancé and Sold to Another Kingdom",
@@ -32368,25 +32461,23 @@
       "slug": "to-be-heroine",
       "cr_episodes": 8,
       "cr_arabic_episodes": 1,
-      "at": "2026-12-12T06:40:13+00:00",
-      "status": "unmatched",
+      "at": "2026-12-12T08:08:10+00:00",
+      "tmdb_tv": 68135,
+      "tmdb_name": "To Be Hero",
       "match": {
-        "candidates": [
-          {
-            "id": 68135,
-            "name": "To Be Hero",
-            "first_air_date": "2016-10-05",
-            "sim": 0.87
-          },
-          {
-            "id": 69367,
-            "name": "Saekano: How to Raise a Boring Girlfriend",
-            "first_air_date": "2015-01-16",
-            "sim": 0.34
-          }
-        ],
-        "reason": "no Animation TMDB show with name similarity >= 0.90 (+ year check)"
-      }
+        "method": "override"
+      },
+      "status": "planned",
+      "stats": {
+        "to_fill": 1,
+        "needs_review": 0,
+        "unmatched": 0,
+        "already_done": 0,
+        "no_arabic_text": 6,
+        "specials_skipped": 1
+      },
+      "to_fill": 1,
+      "plan": "plans/crunchyroll/to-be-heroine.json"
     },
     "G6Q4MKK3R": {
       "title": "To Be Hero",
@@ -32954,7 +33045,7 @@
       "status": "unmatched",
       "match": {
         "candidates": [],
-        "reason": "no Animation TMDB show with name similarity >= 0.90 (+ year check)"
+        "reason": "TMDB movie, not TV series (Trapezium, movie 1216623)"
       }
     },
     "GT00364667": {
@@ -34064,19 +34155,23 @@
       "slug": "utawarerumono",
       "cr_episodes": 28,
       "cr_arabic_episodes": 28,
-      "at": "2026-12-12T06:40:17+00:00",
-      "status": "unmatched",
+      "at": "2026-12-12T08:08:10+00:00",
+      "tmdb_tv": 46412,
+      "tmdb_name": "Utawarerumono",
       "match": {
-        "candidates": [
-          {
-            "id": 46412,
-            "name": "Utawarerumono",
-            "first_air_date": "2006-04-03",
-            "sim": 1.0
-          }
-        ],
-        "reason": "name matches but launch year differs (2022 vs 2006-04-03)"
-      }
+        "method": "override"
+      },
+      "status": "planned",
+      "stats": {
+        "to_fill": 27,
+        "needs_review": 1,
+        "unmatched": 0,
+        "already_done": 0,
+        "no_arabic_text": 0,
+        "specials_skipped": 0
+      },
+      "to_fill": 27,
+      "plan": "plans/crunchyroll/utawarerumono.json"
     },
     "GT00376441": {
       "title": "Versatile Mage",
@@ -34094,7 +34189,7 @@
             "sim": 0.5
           }
         ],
-        "reason": "no Animation TMDB show with name similarity >= 0.90 (+ year check)"
+        "reason": "Same show as TMDB 70311 (Full-Time Magister, season 7) but its TMDB episodes are placeholders sharing dates/titles; no episode could be verified"
       }
     },
     "GJ0H7Q5J9": {
@@ -36560,31 +36655,37 @@
       "slug": "yuruyuri",
       "cr_episodes": 37,
       "cr_arabic_episodes": 0,
-      "at": "2026-12-12T06:40:23+00:00",
-      "status": "unmatched",
+      "at": "2026-12-12T08:08:11+00:00",
+      "tmdb_tv": 52891,
+      "tmdb_name": "YuruYuri: Happy Go Lily",
       "match": {
-        "candidates": [
-          {
-            "id": 52891,
-            "name": "YuruYuri: Happy Go Lily",
-            "first_air_date": "2011-07-05",
-            "sim": 0.533
-          }
-        ],
-        "reason": "no Animation TMDB show with name similarity >= 0.90 (+ year check)"
-      }
+        "method": "override"
+      },
+      "status": "no_arabic_episodes",
+      "to_fill": 0
     },
     "GR3K50PZR": {
       "title": "جوائز كرانشي رول للأنمي 2021",
       "slug": "the-crunchyroll-anime-awards",
       "cr_episodes": 6,
       "cr_arabic_episodes": 4,
-      "at": "2026-12-12T06:40:22+00:00",
-      "status": "unmatched",
+      "at": "2026-12-12T08:08:12+00:00",
+      "tmdb_tv": 128427,
+      "tmdb_name": "The Crunchyroll Anime Awards",
       "match": {
-        "candidates": [],
-        "reason": "no Animation TMDB show with name similarity >= 0.90 (+ year check)"
-      }
+        "method": "override"
+      },
+      "status": "planned",
+      "stats": {
+        "to_fill": 1,
+        "needs_review": 0,
+        "unmatched": 3,
+        "already_done": 0,
+        "no_arabic_text": 2,
+        "specials_skipped": 0
+      },
+      "to_fill": 1,
+      "plan": "plans/crunchyroll/the-crunchyroll-anime-awards.json"
     },
     "GR09Q10GR": {
       "title": "شينوبي نوبوناغا",

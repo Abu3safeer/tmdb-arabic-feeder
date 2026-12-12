@@ -1,0 +1,754 @@
+{
+  "version": 1,
+  "name": "utawarerumono",
+  "source": "crunchyroll",
+  "series_id": "GMEHMEW4M",
+  "series_slug": "utawarerumono",
+  "series_title": "Utawarerumono",
+  "tmdb_tv": 46412,
+  "tmdb_name": "Utawarerumono",
+  "tmdb_popularity": 39.5081,
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T08:08:11+00:00",
+  "stats": {
+    "to_fill": 27,
+    "needs_review": 1,
+    "unmatched": 0,
+    "already_done": 0,
+    "no_arabic_text": 0,
+    "specials_skipped": 0
+  },
+  "entries": [
+    {
+      "cr_episode_id": "GPWUK4N7M",
+      "cr_season": 1,
+      "cr_episode": 1,
+      "cr_label": "1",
+      "cr_air_date": "2022-07-02",
+      "cr_title_en": "Beside the Iron Fan",
+      "tmdb_tv": 46412,
+      "season": 3,
+      "episode": 1,
+      "tmdb_air_date": "2022-07-03",
+      "tmdb_name_en": "Beside the Iron Fan",
+      "ar_name": "بجانب المروحة الحديديّة",
+      "ar_overview": "ثمّة جيش قريب خلف الجنود الّذين يأخذهم كيورو إلى إينّاكاموي ومعهم مجموعة من النساء والأطفال. يتعرّض الجيش لهجوم بواسطة قوّات قوامها 2000 جنديّاً. يقرّر أوشتور أن يأخذ 500 جنديّاً كتعزيزات فيطلب منه أصدقاؤه أن يأخذهم معه أيضاً.",
+      "match_method": "air_date+number",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G2XU0WXKP",
+      "cr_season": 1,
+      "cr_episode": 2,
+      "cr_label": "2",
+      "cr_air_date": "2022-07-02",
+      "cr_title_en": "Whereabouts of Resolve",
+      "tmdb_tv": 46412,
+      "season": 3,
+      "episode": 2,
+      "tmdb_air_date": "2022-07-03",
+      "tmdb_name_en": "Whereabouts of Resolve",
+      "ar_name": "مكان العزيمة",
+      "ar_overview": "يتمكّن أوشتور ورفاقه والجنود من التصدّي للعدوّ بشنّ هجوم كمّاشة. في وقت لاحق، يقود أحد قادة الأعمدة الثّمانية ديكوبومبو جيشاً لمهاجمة إينّاكاموي بأعداد هائلة تفوق جيش أوشتور بكثير. يبدأ أوشتور بالتخطيط للتصدّي لهذا الجيش وحماية إينّاكاموي والأميرة، لكن كلّ الخوف من التكتيكيّ الخاص بديكوبومبو، مارورو.",
+      "match_method": "air_date+number",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G31UXD225",
+      "cr_season": 1,
+      "cr_episode": 3,
+      "cr_label": "3",
+      "cr_air_date": "2022-07-09",
+      "cr_title_en": "Stain the Road Crimson",
+      "tmdb_tv": 46412,
+      "season": 3,
+      "episode": 3,
+      "tmdb_air_date": "2022-07-10",
+      "tmdb_name_en": "Stain the Road Crimson",
+      "ar_name": "اصبغ الطريق باللّون القرمزيّ",
+      "ar_overview": "تستفزّ قوّات أوشتور القائدَ ديكوبومبو وذلك لحثّه على الهجوم. يتمكّن ديكوبومبو من تدمير البوّابة، لكن تكتيك وقدرات أوشتور وجيشه أعلى بكثير ممّا توقّع ديكوبومبو المُستهتر الطائش. عندما يلوذ ديكوبومبو بالفرار، يلاحقه أوشتور والآخرون فإذا به يطلق عليهم عنان وحش مرعب.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G2XU0WVV2",
+      "cr_season": 1,
+      "cr_episode": 5,
+      "cr_label": "5",
+      "cr_air_date": "2022-07-23",
+      "cr_title_en": "Opposing Pair",
+      "tmdb_tv": 46412,
+      "season": 3,
+      "episode": 5,
+      "tmdb_air_date": "2022-07-24",
+      "tmdb_name_en": "Opposing Pair",
+      "ar_name": "ثنائي مُتعارض",
+      "ar_overview": "يأتي تاجر غامض لزيارة هاكو ويدّعي بأنّه مُرسَل بواسطة كون. وميكازوتشي، حارس اليسار الإمبراطوريّ، يزور إينّاكاموي كذلك.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G8WUN8PP2",
+      "cr_season": 1,
+      "cr_episode": 6,
+      "cr_label": "6",
+      "cr_air_date": "2022-07-30",
+      "cr_title_en": "Conquering Princess",
+      "tmdb_tv": 46412,
+      "season": 3,
+      "episode": 6,
+      "tmdb_air_date": "2022-07-31",
+      "tmdb_name_en": "Dominant Princess",
+      "ar_name": "الأميرة الغازية",
+      "ar_overview": "كون تتحدّى آنجو، والتي تعتقد بأنّها طفلة مُدلّلة إلى درجة الفساد. ممّا يجعلها باعتقادها بأنّها غير ملائمة لحكم ياماتو.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=0.67"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GZ7UV8MMX",
+      "cr_season": 1,
+      "cr_episode": 7,
+      "cr_label": "7",
+      "cr_air_date": "2022-08-06",
+      "cr_title_en": "Speaking to a Princess",
+      "tmdb_tv": 46412,
+      "season": 3,
+      "episode": 7,
+      "tmdb_air_date": "2022-08-07",
+      "tmdb_name_en": "Speaking to a Princess",
+      "ar_name": "التكلّم مع أميرة",
+      "ar_overview": "تبذل كون قصارى جهدها لإخضاع آنجو وذلك كي تبقى في إينّاكاموي بدلاً من محاولة استعادة ياماتو.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GD9UVJGGD",
+      "cr_season": 1,
+      "cr_episode": 8,
+      "cr_label": "8",
+      "cr_air_date": "2022-08-14",
+      "cr_title_en": "Return",
+      "tmdb_tv": 46412,
+      "season": 3,
+      "episode": 8,
+      "tmdb_air_date": "2022-08-14",
+      "tmdb_name_en": "Return",
+      "ar_name": "عودة",
+      "ar_overview": "كون تعود إلى إينّاكاموي، هذه المرّة كصديقة كما يعرفونها ويحبّونها جميعاً.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GQJUG1ZZP",
+      "cr_season": 1,
+      "cr_episode": 9,
+      "cr_label": "9",
+      "cr_air_date": "2022-08-20",
+      "cr_title_en": "The One Who Bears the Flute",
+      "tmdb_tv": 46412,
+      "season": 3,
+      "episode": 9,
+      "tmdb_air_date": "2022-08-21",
+      "tmdb_name_en": "The One Who Bears the Flute",
+      "ar_name": "الشخص الّذي يحمل المزمار",
+      "ar_overview": "يسافر الفريق إلى موطن رولوتيه حيث هناك فرد من أفراد عائلتها لا يريدها أن تغادر.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G50UZ9DD9",
+      "cr_season": 1,
+      "cr_episode": 10,
+      "cr_label": "10",
+      "cr_air_date": "2022-08-27",
+      "cr_title_en": "Forest of Schemes",
+      "tmdb_tv": 46412,
+      "season": 3,
+      "episode": 10,
+      "tmdb_air_date": "2022-08-28",
+      "tmdb_name_en": "Forest of Schemes",
+      "ar_name": "غابة المكائد",
+      "ar_overview": "يذهب الفريق لزيارة منزل نوسوري إلى حيث يريد أحد قادة الأعمدة الثّمانية أن يتحالف معهم.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GWDU8W33X",
+      "cr_season": 1,
+      "cr_episode": 11,
+      "cr_label": "11",
+      "cr_air_date": "2022-09-03",
+      "cr_title_en": "Proof of a Ruler",
+      "tmdb_tv": 46412,
+      "season": 3,
+      "episode": 11,
+      "tmdb_air_date": "2022-09-04",
+      "tmdb_name_en": "Proof of a Ruler",
+      "ar_name": "دليل حاكم",
+      "ar_overview": "توكيفوسا يحاصر الفريق في الوادي العظيم بالقرب من إينّاكاموي ويحاول قتلهم لاستعادة الختم الذهبيّ.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GG1U2QVV8",
+      "cr_season": 1,
+      "cr_episode": 12,
+      "cr_label": "12",
+      "cr_air_date": "2022-09-10",
+      "cr_title_en": "Flames of Dark Obsession",
+      "tmdb_tv": 46412,
+      "season": 3,
+      "episode": 12,
+      "tmdb_air_date": "2022-09-11",
+      "tmdb_name_en": "Flames of Dark Obsession",
+      "ar_name": "هوَس نيران الظّلام",
+      "ar_overview": "في معركته لتحرير ناكوكو، يجد الفريق نفسه أمام خصم لم يتوقّع مواجهته أبداً.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G0DUN1XX8",
+      "cr_season": 1,
+      "cr_episode": 13,
+      "cr_label": "13",
+      "cr_air_date": "2022-09-17",
+      "cr_title_en": "A Vow to Rebuild",
+      "tmdb_tv": 46412,
+      "season": 3,
+      "episode": 13,
+      "tmdb_air_date": "2022-09-18",
+      "tmdb_name_en": "A Vow to Rebuild",
+      "ar_name": "عهد إعادة الإعمار",
+      "ar_overview": "بعد أن صارت ناكوكو في أمان، يعود الفريق إلى إينّاكاموي من أجل المرحلة المقبلة من الحرب.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GEVUZM8VD",
+      "cr_season": 1,
+      "cr_episode": 14,
+      "cr_label": "14",
+      "cr_air_date": "2022-09-24",
+      "cr_title_en": "The Night Before the Final Battle",
+      "tmdb_tv": 46412,
+      "season": 3,
+      "episode": 14,
+      "tmdb_air_date": "2022-09-25",
+      "tmdb_name_en": "The Night Before the Final Battle",
+      "ar_name": "ليلة ما قبل المعركة النّهائيّة",
+      "ar_overview": "يتنفّس الفريق الصُّعداء قبل بدء المعركة الأخيرة للسيطرة على ياماتو.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G7PU4EWN7",
+      "cr_season": 1,
+      "cr_episode": 15,
+      "cr_label": "15",
+      "cr_air_date": "2022-10-01",
+      "cr_title_en": "Slim Chance of Survival",
+      "tmdb_tv": 46412,
+      "season": 3,
+      "episode": 15,
+      "tmdb_air_date": "2022-10-02",
+      "tmdb_name_en": "Slim Chance of Survival",
+      "ar_name": "فُرصة نجاة ضئيلة",
+      "ar_overview": "مع بدء معركة رايكو وجيوش البلاد، يتوجّب على هاكو فعل ما يلزم للنجاة من مذبحتهم.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G9DUEJDKZ",
+      "cr_season": 1,
+      "cr_episode": 16,
+      "cr_label": "16",
+      "cr_air_date": "2022-10-08",
+      "cr_title_en": "Legends Clash",
+      "tmdb_tv": 46412,
+      "season": 3,
+      "episode": 16,
+      "tmdb_air_date": "2022-10-09",
+      "tmdb_name_en": "Legends Clash",
+      "ar_name": "صِدام الأساطير",
+      "ar_overview": "هاكو يقاتل ميكازوتشي بينما يشتبك جيشاهما في السّهول أمام المدينة العاصمة.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GX9UQXKVM",
+      "cr_season": 1,
+      "cr_episode": 17,
+      "cr_label": "17",
+      "cr_air_date": "2022-10-16",
+      "cr_title_en": "The Price of Resolve",
+      "tmdb_tv": 46412,
+      "season": 3,
+      "episode": 17,
+      "tmdb_air_date": "2022-10-16",
+      "tmdb_name_en": "The Price of Resolve",
+      "ar_name": "ثمن العزيمة",
+      "ar_overview": "المعركة بين هاكو وجيش البلاط تصل إلى نتيجة صادمة.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G4VUQ9MG7",
+      "cr_season": 1,
+      "cr_episode": 18,
+      "cr_label": "18",
+      "cr_air_date": "2022-10-22",
+      "cr_title_en": "With a Great Wish in One's Heart",
+      "tmdb_tv": 46412,
+      "season": 3,
+      "episode": 18,
+      "tmdb_air_date": "2022-10-23",
+      "tmdb_name_en": "With a Great Wish in One's Heart",
+      "ar_name": "بأمنية عظيمة في قلب المرء",
+      "ar_overview": "حرب ياماتو الأهليّة تنتهي بينما يقف رايكو الوقفة الأخيرة.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G14U4DXK4",
+      "cr_season": 1,
+      "cr_episode": 19,
+      "cr_label": "19",
+      "cr_air_date": "2022-10-29",
+      "cr_title_en": "The Role Left to Me",
+      "tmdb_tv": 46412,
+      "season": 3,
+      "episode": 19,
+      "tmdb_air_date": "2022-10-30",
+      "tmdb_name_en": "The Role Left to Me",
+      "ar_name": "الدّور المتبقّي لي",
+      "ar_overview": "مع انتهاء الحرب الأهليّة، يُكلَّف هاكو بالانطلاق في رحلة جديدة.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GJWU23JPQ",
+      "cr_season": 1,
+      "cr_episode": 20,
+      "cr_label": "20",
+      "cr_air_date": "2022-11-05",
+      "cr_title_en": "To Tuskur",
+      "tmdb_tv": 46412,
+      "season": 3,
+      "episode": 20,
+      "tmdb_air_date": "2022-11-06",
+      "tmdb_name_en": "To Tuskur",
+      "ar_name": "إلى توسكور",
+      "ar_overview": "يتوجّه هاكو إلى توسكور حيث يلتقي هنااك بأميرة المملكة.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GN7UDEW80",
+      "cr_season": 1,
+      "cr_episode": 21,
+      "cr_label": "21",
+      "cr_air_date": "2022-11-12",
+      "cr_title_en": "Humanity's Heir",
+      "tmdb_tv": 46412,
+      "season": 3,
+      "episode": 21,
+      "tmdb_air_date": "2022-11-13",
+      "tmdb_name_en": "Humanity's Heir",
+      "ar_name": "وريث البشريّة",
+      "ar_overview": "تنكشف الحقيقة وراء المفتاح الرئيسي والّذي يستطيع تفعيل كلّ شيء.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GK9U3J89P",
+      "cr_season": 1,
+      "cr_episode": 22,
+      "cr_label": "22",
+      "cr_air_date": "2022-11-19",
+      "cr_title_en": "The Door to Wisdom",
+      "tmdb_tv": 46412,
+      "season": 3,
+      "episode": 22,
+      "tmdb_air_date": "2022-11-20",
+      "tmdb_name_en": "The Door to Wisdom",
+      "ar_name": "المدخل إلى الحكمة",
+      "ar_overview": "يسرق ووشيس المفتاح الرئيسي ويستخدمه لتحقيق مآربه الشخصيّة.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G50UZPE88",
+      "cr_season": 1,
+      "cr_episode": 23,
+      "cr_label": "23",
+      "cr_air_date": "2022-11-26",
+      "cr_title_en": "In the Land of Awakenings",
+      "tmdb_tv": 46412,
+      "season": 3,
+      "episode": 23,
+      "tmdb_air_date": "2022-11-27",
+      "tmdb_name_en": "In the Land of Awakenings",
+      "ar_name": "في أرض الصّحوات",
+      "ar_overview": "دافع وشيس للحصول على الحكمة المُطلَقة والعُظمى يُرافقه ثمن باهظ يدفعه العالم بأسره.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GWDU8XP4N",
+      "cr_season": 1,
+      "cr_episode": 24,
+      "cr_label": "24",
+      "cr_air_date": "2022-12-03",
+      "cr_title_en": "A Voice from the Abyss",
+      "tmdb_tv": 46412,
+      "season": 3,
+      "episode": 24,
+      "tmdb_air_date": "2022-12-04",
+      "tmdb_name_en": "A Voice from the Abyss",
+      "ar_name": "صوت من الهاوية",
+      "ar_overview": "هاكو يسارع لإيقاف الشّتاء الأبديّ من الحلول على العالم مع ارتفاع مستوى خطر جديد.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GG1U29DKM",
+      "cr_season": 1,
+      "cr_episode": 25,
+      "cr_label": "25",
+      "cr_air_date": "2022-12-10",
+      "cr_title_en": "Twisted Onkami",
+      "tmdb_tv": 46412,
+      "season": 3,
+      "episode": 25,
+      "tmdb_air_date": "2022-12-11",
+      "tmdb_name_en": "Twisted Onkami",
+      "ar_name": "أونكامي مُلتوٍ",
+      "ar_overview": "يستخدم أوشتور الأكوروكا وذلك بعد أن شعر بأنّ شعبه وأمّته في خطر. يحاول الآخرون منعه لمعرفتهم بعواقب وخطورة الأمر على أوشتور نفسه. تأتي تعزيزات من أطراف غير متوقّعة وتشكيل تحالفات.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G0DUNP9V9",
+      "cr_season": 1,
+      "cr_episode": 26,
+      "cr_label": "26",
+      "cr_air_date": "2022-12-17",
+      "cr_title_en": "The End of a Wish",
+      "tmdb_tv": 46412,
+      "season": 3,
+      "episode": 26,
+      "tmdb_air_date": "2022-12-18",
+      "tmdb_name_en": "The End of a Wish",
+      "ar_name": "نهاية أمنية",
+      "ar_overview": "منعاً لاستخدام أوشتور قوّته الّتي تشكّل خطراً عليه، تنفّذ كاموناغي الجنازير طقوس الصّلاة لللأرواح وذلك للختم على ووشيس الذي يحاول محاولة أخيرة الاستحواذ على القوّة وإنهاء العالم.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GEVUZM81G",
+      "cr_season": 1,
+      "cr_episode": 27,
+      "cr_label": "27",
+      "cr_air_date": "2022-12-24",
+      "cr_title_en": "Start of a Myth",
+      "tmdb_tv": 46412,
+      "season": 3,
+      "episode": 27,
+      "tmdb_air_date": "2022-12-25",
+      "tmdb_name_en": "Start of a Myth",
+      "ar_name": "بداية أسطورة",
+      "ar_overview": "لم تستطع كون تحضير نفسها للتحكّم بعواطفها حتّى تخرج عن السّيطرة. هل تعود إلى نفسها المعتادة ثانية؟",
+      "match_method": "air_date+number",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G7PU4EWG0",
+      "cr_season": 1,
+      "cr_episode": 28,
+      "cr_label": "28",
+      "cr_air_date": "2022-12-24",
+      "cr_title_en": "Mask of Truth",
+      "tmdb_tv": 46412,
+      "season": 3,
+      "episode": 28,
+      "tmdb_air_date": "2022-12-25",
+      "tmdb_name_en": "Mask of Truth",
+      "ar_name": "قِناع الحقيقة",
+      "ar_overview": "انتهت الحرب وعمّ السّلام من جديد. وهاكو لا هو حيّ ولا هو ميّت، بل أصبح كائناً سامياً يراقب ويرعى كلّ شيء في الخفاء.",
+      "match_method": "air_date+number",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ],
+  "needs_review": [
+    {
+      "cr_episode_id": "GPWUK4XXW",
+      "cr_season": 1,
+      "cr_episode": 4,
+      "cr_label": "4",
+      "cr_air_date": "2022-07-16",
+      "cr_title_en": "Feelings That Won't Return",
+      "tmdb_tv": 46412,
+      "season": 3,
+      "episode": 4,
+      "tmdb_air_date": "2022-07-17",
+      "tmdb_name_en": "Unrequited Love",
+      "ar_name": "مشاعر لن تعود",
+      "ar_overview": "تستيقظ كون لتجد نفسها في الدّيار في توسكور دون أن تتذكّر كيف وصلت إلى هناك. رغم أنّ التذكّر لن ينفعها في إنقاذ هاكو.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=0.20"
+      ],
+      "canon": null,
+      "reason": "match not confirmed by air date + title/number"
+    }
+  ],
+  "unmatched": [],
+  "already_done": 0,
+  "specials_skipped": [],
+  "canon_map": ""
+}
