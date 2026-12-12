@@ -4,19 +4,19 @@
   "state": "running",
   "shows_pending": 943,
   "episodes_pending_at_start": 14324,
-  "filled": 5,
+  "filled": 20,
   "failed": 40,
-  "remaining": 14279,
+  "remaining": 14264,
   "current_show": {
-    "title": "MF GHOST",
-    "tmdb_tv": 154526,
-    "plan": "plans/crunchyroll/mf-ghost.json"
+    "title": "A Couple of Cuckoos",
+    "tmdb_tv": 122587,
+    "plan": "plans/crunchyroll/a-couple-of-cuckoos.json"
   },
-  "attempted": 45,
+  "attempted": 60,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "154526 S1E16",
+    "episode": "122587 S1E7",
     "result": "filled",
-    "at": "2026-12-12T20:47:55+00:00"
+    "at": "2026-12-12T20:49:57+00:00"
   }
 }
