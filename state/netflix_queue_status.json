@@ -4,20 +4,20 @@
   "state": "running",
   "shows_pending": 1869,
   "episodes_pending_at_start": 26709,
-  "filled": 34,
-  "failed": 41,
-  "remaining": 26634,
+  "filled": 48,
+  "failed": 42,
+  "remaining": 26619,
   "current_show": {
-    "title": "Manifest",
-    "tmdb_tv": 79696,
-    "plan": "plans/netflix/manifest-80241318.json",
+    "title": "Falling Skies",
+    "tmdb_tv": 34967,
+    "plan": "plans/netflix/falling-skies-70181814.json",
     "title_ar": ""
   },
-  "attempted": 75,
+  "attempted": 90,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "79696 S4E6",
-    "result": "filled",
-    "at": "2026-12-12T22:53:08+00:00"
+    "episode": "34967 S1E1",
+    "result": "failed",
+    "at": "2026-12-12T22:56:06+00:00"
   }
 }
