@@ -1,24 +1,22 @@
 {
-  "started_at": "2026-12-12T21:09:13+00:00",
-  "run_id": "49026495837",
-  "state": "stopped_deadline",
-  "shows_pending": 938,
-  "episodes_pending_at_start": 14168,
-  "filled": 86,
-  "failed": 49,
-  "remaining": 14033,
+  "started_at": "2026-12-12T22:09:52+00:00",
+  "run_id": "49032571955",
+  "state": "running",
+  "shows_pending": 933,
+  "episodes_pending_at_start": 14033,
+  "filled": 0,
+  "failed": 15,
+  "remaining": 14018,
   "current_show": {
-    "title": "TONIKAWA: Over The Moon For You",
-    "tmdb_tv": 100049,
-    "plan": "plans/crunchyroll/tonikawa-over-the-moon-for-you.json"
+    "title": "WIND BREAKER",
+    "tmdb_tv": 223500,
+    "plan": "plans/crunchyroll/wind-breaker.json"
   },
-  "attempted": 135,
+  "attempted": 15,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "100049 S2E6",
-    "result": "filled",
-    "at": "2026-12-12T22:09:08+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-12T22:09:16+00:00"
+    "episode": "223500 S1E15",
+    "result": "failed",
+    "at": "2026-12-12T22:24:35+00:00"
+  }
 }
