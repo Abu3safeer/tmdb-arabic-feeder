@@ -1,23 +1,25 @@
 {
   "started_at": "2026-12-12T22:08:21+00:00",
   "run_id": "49032426868",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 1869,
   "episodes_pending_at_start": 26709,
-  "filled": 88,
+  "filled": 101,
   "failed": 47,
-  "remaining": 26574,
+  "remaining": 26561,
   "current_show": {
-    "title": "Resident Alien",
-    "tmdb_tv": 96580,
-    "plan": "plans/netflix/resident-alien-81405070.json",
+    "title": "Dawn of the Croods",
+    "tmdb_tv": 64783,
+    "plan": "plans/netflix/dawn-of-the-croods-80049870.json",
     "title_ar": ""
   },
-  "attempted": 135,
+  "attempted": 148,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "96580 S4E1",
+    "episode": "64783 S1E6",
     "result": "filled",
-    "at": "2026-12-12T23:06:41+00:00"
-  }
+    "at": "2026-12-12T23:08:24+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-12T23:08:28+00:00"
 }
