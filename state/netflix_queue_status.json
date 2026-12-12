@@ -4,20 +4,20 @@
   "state": "running",
   "shows_pending": 1869,
   "episodes_pending_at_start": 26709,
-  "filled": 19,
+  "filled": 34,
   "failed": 41,
-  "remaining": 26649,
+  "remaining": 26634,
   "current_show": {
     "title": "Manifest",
     "tmdb_tv": 79696,
     "plan": "plans/netflix/manifest-80241318.json",
     "title_ar": ""
   },
-  "attempted": 60,
+  "attempted": 75,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "79696 S3E4",
+    "episode": "79696 S4E6",
     "result": "filled",
-    "at": "2026-12-12T22:50:57+00:00"
+    "at": "2026-12-12T22:53:08+00:00"
   }
 }
