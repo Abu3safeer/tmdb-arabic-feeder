@@ -1,22 +1,24 @@
 {
   "started_at": "2026-12-12T19:07:14+00:00",
   "run_id": "49014021198",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 947,
   "episodes_pending_at_start": 14496,
-  "filled": 123,
+  "filled": 130,
   "failed": 42,
-  "remaining": 14331,
+  "remaining": 14324,
   "current_show": {
     "title": "MF GHOST",
     "tmdb_tv": 154526,
     "plan": "plans/crunchyroll/mf-ghost.json"
   },
-  "attempted": 165,
+  "attempted": 172,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "154526 S1E4",
+    "episode": "154526 S1E11",
     "result": "filled",
-    "at": "2026-12-12T20:06:11+00:00"
-  }
+    "at": "2026-12-12T20:07:13+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-12T20:07:16+00:00"
 }
