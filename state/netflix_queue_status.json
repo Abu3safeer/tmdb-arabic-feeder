@@ -1,23 +1,25 @@
 {
   "started_at": "2026-12-12T09:58:13+00:00",
   "run_id": "48960513395",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 1929,
   "episodes_pending_at_start": 30683,
-  "filled": 383,
+  "filled": 389,
   "failed": 6,
-  "remaining": 30293,
+  "remaining": 30287,
   "current_show": {
-    "title": "Teen Titans Go!",
-    "tmdb_tv": 45140,
-    "plan": "plans/netflix/teen-titans-go-80103408.json",
+    "title": "Friends",
+    "tmdb_tv": 1668,
+    "plan": "plans/netflix/friends-70153404.json",
     "title_ar": ""
   },
-  "attempted": 390,
+  "attempted": 396,
   "skipped_already_on_tmdb": 1,
   "last": {
-    "episode": "45140 S3E53",
+    "episode": "1668 S9E3",
     "result": "filled",
-    "at": "2026-12-12T10:57:18+00:00"
-  }
+    "at": "2026-12-12T10:58:11+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-12T10:58:14+00:00"
 }
