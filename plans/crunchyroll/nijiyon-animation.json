@@ -1,0 +1,721 @@
+{
+  "version": 1,
+  "name": "nijiyon-animation",
+  "source": "crunchyroll",
+  "series_id": "GW4HM75PP",
+  "series_slug": "nijiyon-animation",
+  "series_title": "NIJIYON ANIMATION",
+  "tmdb_tv": 210511,
+  "tmdb_name": "Nijiyon Animation",
+  "tmdb_popularity": 9.8092,
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T06:39:39+00:00",
+  "stats": {
+    "to_fill": 21,
+    "needs_review": 6,
+    "unmatched": 1,
+    "already_done": 0,
+    "no_arabic_text": 2,
+    "specials_skipped": 0
+  },
+  "entries": [
+    {
+      "cr_episode_id": "GK9U3XWXQ",
+      "cr_season": 1,
+      "cr_episode": 1,
+      "cr_label": "1",
+      "cr_air_date": "2023-01-06",
+      "cr_title_en": "The Nijigasaki High School Idol Club",
+      "tmdb_tv": 210511,
+      "season": 1,
+      "episode": 1,
+      "tmdb_air_date": "2023-01-06",
+      "tmdb_name_en": "Nijigasaki High School Idol Club",
+      "ar_name": "نادي نجمات ثانوية نيجيساكي",
+      "ar_overview": "تريد يو أن تلقي نظرة داخلية على نادي نجمات ثانوية نيجيساكي، لذا تسجل مقطع فيديو",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=0.94"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GMKUXV0V8",
+      "cr_season": 1,
+      "cr_episode": 2,
+      "cr_label": "2",
+      "cr_air_date": "2023-01-13",
+      "cr_title_en": "Lanzhu, Ai, and Cuteness",
+      "tmdb_tv": 210511,
+      "season": 1,
+      "episode": 2,
+      "tmdb_air_date": "2023-01-13",
+      "tmdb_name_en": "Lanzhu, Ai, and Cuteness",
+      "ar_name": "لانجو، آي، وظرافة",
+      "ar_overview": ".لانجو وآي يخُضن مسابقة ظرافة",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GVWU09195",
+      "cr_season": 1,
+      "cr_episode": 3,
+      "cr_label": "3",
+      "cr_air_date": "2023-01-20",
+      "cr_title_en": "Mia, Ayumu, and Horror",
+      "tmdb_tv": 210511,
+      "season": 1,
+      "episode": 3,
+      "tmdb_air_date": "2023-01-20",
+      "tmdb_name_en": "Mia, Ayumu, and Horror",
+      "ar_name": "ميا، أيومو، ورعب",
+      "ar_overview": "...قررت فتيات فرقة \"أزونا\" مشاهدة فلم رعب ودعوة بقية الفتيات لمشاهدته معهن. تحاول ميا التظاهر بالقوة ولكن",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G31UX9891",
+      "cr_season": 1,
+      "cr_episode": 4,
+      "cr_label": "4",
+      "cr_air_date": "2023-01-27",
+      "cr_title_en": "Let's Enjoy Fashion",
+      "tmdb_tv": 210511,
+      "season": 1,
+      "episode": 4,
+      "tmdb_air_date": "2023-01-27",
+      "tmdb_name_en": "Let's Enjoy Fashion",
+      "ar_name": "لنستمتع بالموضة",
+      "ar_overview": "تتعمق صداقة إيما وميا بسبب حبّهما للأغاني",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GPWUKGMGP",
+      "cr_season": 1,
+      "cr_episode": 5,
+      "cr_label": "5",
+      "cr_air_date": "2023-02-03",
+      "cr_title_en": "Emma, Mia, and Songs",
+      "tmdb_tv": 210511,
+      "season": 1,
+      "episode": 5,
+      "tmdb_air_date": "2023-02-03",
+      "tmdb_name_en": "Emma, Mia, and Songs",
+      "ar_name": "إيما، ميا، وأغاني",
+      "ar_overview": "تتعمق علاقة إيما وميا بحديثهما عن حبّهما للأغاني",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G2XU0Q9QQ",
+      "cr_season": 1,
+      "cr_episode": 6,
+      "cr_label": "6",
+      "cr_air_date": "2023-02-10",
+      "cr_title_en": "Rina-chan RunRuns",
+      "tmdb_tv": 210511,
+      "season": 1,
+      "episode": 6,
+      "tmdb_air_date": "2023-02-10",
+      "tmdb_name_en": "Rina-chan RunRuns",
+      "ar_name": "لعبة رينا-تشان رانرانز",
+      "ar_overview": "تصمم رينا لعبة هاتف محمول وتطلب من الفتيات تجربتها",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G8WUNM5M0",
+      "cr_season": 1,
+      "cr_episode": 7,
+      "cr_label": "7",
+      "cr_air_date": "2023-02-17",
+      "cr_title_en": "Lanzhu and the Joker",
+      "tmdb_tv": 210511,
+      "season": 1,
+      "episode": 7,
+      "tmdb_air_date": "2023-02-17",
+      "tmdb_name_en": "Lanzhu and the Joker",
+      "ar_name": "لانجو والجوكر",
+      "ar_overview": "تدرك لانجو أنّها والجوكر يملكان قاسمًا مشتركًا",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GZ7UV4942",
+      "cr_season": 1,
+      "cr_episode": 8,
+      "cr_label": "8",
+      "cr_air_date": "2023-02-24",
+      "cr_title_en": "Kanata, Shizuku, and Little Sisters",
+      "tmdb_tv": 210511,
+      "season": 1,
+      "episode": 8,
+      "tmdb_air_date": "2023-02-24",
+      "tmdb_name_en": "Kanata, Shizuku, and Little Sisters",
+      "ar_name": "كاناتا، شيزوكو، وأختان صغيرتان",
+      "ar_overview": "تخرج شيزوكو في نزهة مع أوفيليا عندها تصادف كاناتا وهاروكا",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GD9UVX7X3",
+      "cr_season": 1,
+      "cr_episode": 9,
+      "cr_label": "9",
+      "cr_air_date": "2023-03-03",
+      "cr_title_en": "Bestest Little Sister Tournament",
+      "tmdb_tv": 210511,
+      "season": 1,
+      "episode": 9,
+      "tmdb_air_date": "2023-03-03",
+      "tmdb_name_en": "Bestest Little Sister Tournament",
+      "ar_name": "بطولة أفضل أخت صغيرة",
+      "ar_overview": "تريد كاسومي إقامة مسابقة لتحديد من هي أفضل أخت صغيرة من بين الفتيات",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GQJUG2W25",
+      "cr_season": 1,
+      "cr_episode": 10,
+      "cr_label": "10",
+      "cr_air_date": "2023-03-10",
+      "cr_title_en": "Kasumi, Setsuna, and Surprises",
+      "tmdb_tv": 210511,
+      "season": 1,
+      "episode": 10,
+      "tmdb_air_date": "2023-03-10",
+      "tmdb_name_en": "Kasumi, Setsuna, and Surprises",
+      "ar_name": "كاسومي، سيتسونا، ومفاجآة",
+      "ar_overview": "تحاول كاسومي وضع خطة لمحاولة مفاجأة سيتسونا في أحد عروضها",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G50UZ5G1K",
+      "cr_season": 1,
+      "cr_episode": 11,
+      "cr_label": "11",
+      "cr_air_date": "2023-03-17",
+      "cr_title_en": "Yu and Childhood Friends",
+      "tmdb_tv": 210511,
+      "season": 1,
+      "episode": 11,
+      "tmdb_air_date": "2023-03-17",
+      "tmdb_name_en": "Yu and Childhood Friends",
+      "ar_name": "يو وصديقات طفولة",
+      "ar_overview": "تفكر يو بصديقة طفولتها أيومو",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GWDU8D0QM",
+      "cr_season": 1,
+      "cr_episode": 12,
+      "cr_label": "12",
+      "cr_air_date": "2023-03-24",
+      "cr_title_en": "The Piano and School Idols",
+      "tmdb_tv": 210511,
+      "season": 1,
+      "episode": 12,
+      "tmdb_air_date": "2023-03-24",
+      "tmdb_name_en": "The Piano and School Idols",
+      "ar_name": "البيانو ونجمات المدرسة",
+      "ar_overview": "يو تشكر سيتسونا لأنّها من عرّفتها على نجمات المدرسة وحلمها",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G14U417WJ",
+      "cr_season": 2,
+      "cr_episode": 4,
+      "cr_label": "4",
+      "cr_air_date": "2024-04-26",
+      "cr_title_en": "Shioriko, Ai, and After School",
+      "tmdb_tv": 210511,
+      "season": 2,
+      "episode": 4,
+      "tmdb_air_date": "2024-04-26",
+      "tmdb_name_en": "Episode 4",
+      "ar_name": "شيوريكو وآي وما بعد المدرسة",
+      "ar_overview": "تحاول آي أن تجعل شيوريكو تترك واجباتها في مجلس التلاميذ حتى تذهب للعب معها",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GJWU20W51",
+      "cr_season": 2,
+      "cr_episode": 5,
+      "cr_label": "5",
+      "cr_air_date": "2024-05-03",
+      "cr_title_en": "Kasumi, Karin, and Plans",
+      "tmdb_tv": 210511,
+      "season": 2,
+      "episode": 5,
+      "tmdb_air_date": "2024-05-03",
+      "tmdb_name_en": "Episode 5",
+      "ar_name": "كاسومي، كارين، ومخططات",
+      "ar_overview": "كارين تساعد كاسومي في وضع خطط مختلفة تجعلها أكثر ظرافة",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GN7UD1MPD",
+      "cr_season": 2,
+      "cr_episode": 6,
+      "cr_label": "6",
+      "cr_air_date": "2024-05-10",
+      "cr_title_en": "The School Idol Club and Victory Road Part 2",
+      "tmdb_tv": 210511,
+      "season": 2,
+      "episode": 6,
+      "tmdb_air_date": "2024-05-10",
+      "tmdb_name_en": "Episode 6",
+      "ar_name": "نادي نجمات المدرسة وطريق النصر الجزء 2",
+      "ar_overview": "تحاول أعضاء نادي نجمات المدرسة إنهاء معركتهن مع سيّدة الشياطين أيومو",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GK9U3KE5G",
+      "cr_season": 2,
+      "cr_episode": 7,
+      "cr_label": "7",
+      "cr_air_date": "2024-05-17",
+      "cr_title_en": "Shizuku, Lanzhu, and Crepes",
+      "tmdb_tv": 210511,
+      "season": 2,
+      "episode": 7,
+      "tmdb_air_date": "2024-05-17",
+      "tmdb_name_en": "Episode 7",
+      "ar_name": "شيزوكو، لانجو، وكريب",
+      "ar_overview": "تبدو شيزوكو حزينة لسبب لذا تقرر لانجو اصطحابها لتناول بعض الكريب",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GMKUXP180",
+      "cr_season": 2,
+      "cr_episode": 8,
+      "cr_label": "8",
+      "cr_air_date": "2024-05-24",
+      "cr_title_en": "Kanata and Part-Time Jobs",
+      "tmdb_tv": 210511,
+      "season": 2,
+      "episode": 8,
+      "tmdb_air_date": "2024-05-24",
+      "tmdb_name_en": "Episode 8",
+      "ar_name": "الحلقة 8: كاناتا والوظائف ذات الدوام الجزئي",
+      "ar_overview": "في أودايبا غيمرز، تم اختيار كاناتا، يو، وسيتسونا ليكن مديرات ليوم واحد.بينما كانت كاناتا تُعلّم يو كيفية استخدام آلة تسجيل المدفوعات النقدية، سمعن صوت سيتسونا قادمًا من الخارج...",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GVWU07MQG",
+      "cr_season": 2,
+      "cr_episode": 9,
+      "cr_label": "9",
+      "cr_air_date": "2024-05-31",
+      "cr_title_en": "Rina, Emma, and Communication",
+      "tmdb_tv": 210511,
+      "season": 2,
+      "episode": 9,
+      "tmdb_air_date": "2024-05-31",
+      "tmdb_name_en": "Episode 9",
+      "ar_name": "رينا، إيما، وتواصل",
+      "ar_overview": "تستكشف رينا، إيما، وهانبين طرق التواصل المختلفة مع بعضهن البعض",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G31UX4N05",
+      "cr_season": 2,
+      "cr_episode": 10,
+      "cr_label": "10",
+      "cr_air_date": "2024-06-07",
+      "cr_title_en": "Mia, Yu, and the School Concert",
+      "tmdb_tv": 210511,
+      "season": 2,
+      "episode": 10,
+      "tmdb_air_date": "2024-06-07",
+      "tmdb_name_en": "Episode 10",
+      "ar_name": "ميا، يو، حفلة مدرسية",
+      "ar_overview": "تتكلم ميا مع يو بحماسة قبل الحفل المدرسي لتساعدها على تجاوز توترها",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GPWUKV91W",
+      "cr_season": 2,
+      "cr_episode": 11,
+      "cr_label": "11",
+      "cr_air_date": "2024-06-14",
+      "cr_title_en": "The School Idol Club and Victory Road Part 3",
+      "tmdb_tv": 210511,
+      "season": 2,
+      "episode": 11,
+      "tmdb_air_date": "2024-06-14",
+      "tmdb_name_en": "Episode 11",
+      "ar_name": "نادي نجمات المدرسة وطريق النصر الجزء 3",
+      "ar_overview": "تحاول سيّدة الشياطين الحقيقية، شيزوكو، إنهاء العالم",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G2XU0G782",
+      "cr_season": 2,
+      "cr_episode": 12,
+      "cr_label": "12",
+      "cr_air_date": "2024-06-21",
+      "cr_title_en": "Friends and Rivals",
+      "tmdb_tv": 210511,
+      "season": 2,
+      "episode": 12,
+      "tmdb_air_date": "2024-06-21",
+      "tmdb_name_en": "Episode 12",
+      "ar_name": "صديقات ومتنافسات",
+      "ar_overview": "مستلهمة من العمل الجاد التي تبذله جميع أعضاء نادي نجمات المدرسة، تلتزم يو بملاحقة حلمها بنفس الحماس",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ],
+  "needs_review": [
+    {
+      "cr_episode_id": "GPWUK9QN9",
+      "cr_season": 1,
+      "cr_episode": 1,
+      "cr_label": "1",
+      "cr_air_date": "2024-04-05",
+      "cr_title_en": "The School Idol Club and Victory Road",
+      "tmdb_tv": 210511,
+      "season": 2,
+      "episode": 1,
+      "tmdb_air_date": "2024-04-05",
+      "tmdb_name_en": "Episode 1",
+      "ar_name": "نادي نجمات المدرسة وطريق النصر",
+      "ar_overview": "صارت شيزوكو مجنونة قليلًا فجأة! بل يبدو أنّ جميع أعضاء النادي تتصرفن بشكل مختلف",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same"
+      ],
+      "canon": null,
+      "reason": "two Crunchyroll episodes map to the same TMDB episode (G9DUEM07M)"
+    },
+    {
+      "cr_episode_id": "G2XU0721X",
+      "cr_season": 1,
+      "cr_episode": 2,
+      "cr_label": "2",
+      "cr_air_date": "2024-04-12",
+      "cr_title_en": "Ayumu, Nana, and Beginnings",
+      "tmdb_tv": 210511,
+      "season": 2,
+      "episode": 2,
+      "tmdb_air_date": "2024-04-12",
+      "tmdb_name_en": "Episode 2",
+      "ar_name": "أيومو، نانا، وبدايات",
+      "ar_overview": "تتأمل أيومو ونانا في أول لقاء لهما مع بعض وكيف كان شعورهما عندما بدأتا رحلة نجومية المدرسة",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same"
+      ],
+      "canon": null,
+      "reason": "two Crunchyroll episodes map to the same TMDB episode (GX9UQWE9E)"
+    },
+    {
+      "cr_episode_id": "G8WUNJDVV",
+      "cr_season": 1,
+      "cr_episode": 3,
+      "cr_label": "3",
+      "cr_air_date": "2024-04-19",
+      "cr_title_en": "The School Idol Club and Hanpen",
+      "tmdb_tv": 210511,
+      "season": 2,
+      "episode": 3,
+      "tmdb_air_date": "2024-04-19",
+      "tmdb_name_en": "Episode 3",
+      "ar_name": "نادي نجمات المدرسة وهانبين",
+      "ar_overview": "...اقترب هانبين من شيوريكو وميا لتلعبا معه. بعدها تأتي لانجو طالبة الانضمام إليهم ولكن",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same"
+      ],
+      "canon": null,
+      "reason": "two Crunchyroll episodes map to the same TMDB episode (G4VUQV5EK)"
+    },
+    {
+      "cr_episode_id": "G9DUEM07M",
+      "cr_season": 1,
+      "cr_episode": 1,
+      "cr_label": "1",
+      "cr_air_date": "2024-04-05",
+      "cr_title_en": "The School Idol Club and Victory Road",
+      "tmdb_tv": 210511,
+      "season": 2,
+      "episode": 1,
+      "tmdb_air_date": "2024-04-05",
+      "tmdb_name_en": "Episode 1",
+      "ar_name": "نادي نجمات المدرسة وطريق النصر",
+      "ar_overview": "صارت شيزوكو مجنونة قليلًا فجأة! بل يبدو أنّ جميع أعضاء النادي تتصرفن بشكل مختلف",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ],
+      "reason": "TMDB episode claimed by two Crunchyroll episodes"
+    },
+    {
+      "cr_episode_id": "GX9UQWE9E",
+      "cr_season": 1,
+      "cr_episode": 2,
+      "cr_label": "2",
+      "cr_air_date": "2024-04-12",
+      "cr_title_en": "Ayumu, Nana, and Beginnings",
+      "tmdb_tv": 210511,
+      "season": 2,
+      "episode": 2,
+      "tmdb_air_date": "2024-04-12",
+      "tmdb_name_en": "Episode 2",
+      "ar_name": "أيومو، نانا، وبدايات",
+      "ar_overview": "تتأمل أيومو ونانا في أول لقاء لهما مع بعض وكيف كان شعورهما عندما بدأتا رحلة نجومية المدرسة",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ],
+      "reason": "TMDB episode claimed by two Crunchyroll episodes"
+    },
+    {
+      "cr_episode_id": "G4VUQV5EK",
+      "cr_season": 1,
+      "cr_episode": 3,
+      "cr_label": "3",
+      "cr_air_date": "2024-04-19",
+      "cr_title_en": "The School Idol Club and Hanpen",
+      "tmdb_tv": 210511,
+      "season": 2,
+      "episode": 3,
+      "tmdb_air_date": "2024-04-19",
+      "tmdb_name_en": "Episode 3",
+      "ar_name": "نادي نجمات المدرسة وهانبين",
+      "ar_overview": "...اقترب هانبين من شيوريكو وميا لتلعبا معه. بعدها تأتي لانجو طالبة الانضمام إليهم ولكن",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ],
+      "reason": "TMDB episode claimed by two Crunchyroll episodes"
+    }
+  ],
+  "unmatched": [
+    {
+      "cr_episode_id": "G0DUMNWKW",
+      "cr_season": 2,
+      "cr_episode": 15,
+      "cr_label": "15",
+      "cr_air_date": "2024-06-26",
+      "cr_title_en": "The School Idol Club and the Game Center",
+      "reason": "no TMDB episode with matching air date/number",
+      "ar_name": "نادي نجمات المدرسة ومركز الألعاب"
+    }
+  ],
+  "already_done": 0,
+  "specials_skipped": [],
+  "canon_map": ""
+}

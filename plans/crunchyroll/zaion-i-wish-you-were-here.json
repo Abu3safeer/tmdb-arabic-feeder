@@ -1,0 +1,132 @@
+{
+  "version": 1,
+  "name": "zaion-i-wish-you-were-here",
+  "source": "crunchyroll",
+  "series_id": "GREXH8DQ2",
+  "series_slug": "zaion-i-wish-you-were-here",
+  "series_title": "Zaion: I Wish You Were Here",
+  "tmdb_tv": 37561,
+  "tmdb_name": "Zaion: I Wish You Were Here",
+  "tmdb_popularity": 4.2679,
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T06:40:22+00:00",
+  "stats": {
+    "to_fill": 4,
+    "needs_review": 0,
+    "unmatched": 0,
+    "already_done": 0,
+    "no_arabic_text": 0,
+    "specials_skipped": 0
+  },
+  "entries": [
+    {
+      "cr_episode_id": "GZ7UV402W",
+      "cr_season": 1,
+      "cr_episode": 1,
+      "cr_label": "1",
+      "cr_air_date": "2001-10-04",
+      "cr_title_en": "encounter",
+      "tmdb_tv": 37561,
+      "season": 1,
+      "episode": 1,
+      "tmdb_air_date": "2001-10-04",
+      "tmdb_name_en": "Encounter",
+      "ar_name": "اشتباك",
+      "ar_overview": "في عالم يتعرض لهجوم فيروس إم 34 المتفشي، يقف جنود النوا كأفضل خط دفاع ضد السلالات الجديدة التي تستمر في الظهور.",
+      "match_method": "air_date+number",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GD9UVXPQ4",
+      "cr_season": 1,
+      "cr_episode": 2,
+      "cr_label": "2",
+      "cr_air_date": "2001-10-04",
+      "cr_title_en": "farewell",
+      "tmdb_tv": 37561,
+      "season": 1,
+      "episode": 2,
+      "tmdb_air_date": "2001-10-04",
+      "tmdb_name_en": "Farewell",
+      "ar_name": "وداع",
+      "ar_overview": "تم إدخال يوجي إلى المستشفى بسبب إصابات من المعركة الأخيرة بينما يتجه بقية فريق النوا إلى المعركة. في خضم المعركة، تكتشف آي رعب فيروس إم 34 بينما يواجه يوجي مخاوفها ومخاوفه.",
+      "match_method": "air_date+number",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GQJUG2PVD",
+      "cr_season": 1,
+      "cr_episode": 3,
+      "cr_label": "3",
+      "cr_air_date": "2001-11-03",
+      "cr_title_en": "notice",
+      "tmdb_tv": 37561,
+      "season": 1,
+      "episode": 3,
+      "tmdb_air_date": "2001-11-03",
+      "tmdb_name_en": "Notice",
+      "ar_name": "ملاحظة",
+      "ar_overview": "يعود جنود النوا إلى القاعدة الرئيسية ليبدأوا ما يعتقدون أنه استراحة من العمل. بدأوا في إظهار أعراض الإصابة واحدًا تلو الآخر باستثناء يوجي.",
+      "match_method": "air_date+number",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G50UZ57XE",
+      "cr_season": 1,
+      "cr_episode": 4,
+      "cr_label": "4",
+      "cr_air_date": "2001-11-03",
+      "cr_title_en": "presence",
+      "tmdb_tv": 37561,
+      "season": 1,
+      "episode": 4,
+      "tmdb_air_date": "2001-11-03",
+      "tmdb_name_en": "Presence",
+      "ar_name": "حضور",
+      "ar_overview": "يتعافى يوجي ببطء من إصاباته السابقة، مع خروج تفشي الفيروس عن نطاق السيطرة، فيبدأ في إدراك مدى أهمية آي بالنسبة له.",
+      "match_method": "air_date+number",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ],
+  "needs_review": [],
+  "unmatched": [],
+  "already_done": 0,
+  "specials_skipped": [],
+  "canon_map": ""
+}

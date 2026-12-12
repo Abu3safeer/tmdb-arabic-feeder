@@ -1,0 +1,111 @@
+{
+  "version": 1,
+  "name": "captivated-by-you",
+  "source": "crunchyroll",
+  "series_id": "G1XHJV0M8",
+  "series_slug": "captivated-by-you",
+  "series_title": "Captivated, By You",
+  "tmdb_tv": 274548,
+  "tmdb_name": "Captivated, by You",
+  "tmdb_popularity": 4.0725,
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T06:39:16+00:00",
+  "stats": {
+    "to_fill": 2,
+    "needs_review": 0,
+    "unmatched": 3,
+    "already_done": 0,
+    "no_arabic_text": 0,
+    "specials_skipped": 0
+  },
+  "entries": [
+    {
+      "cr_episode_id": "GPWU8KNJV",
+      "cr_season": 1,
+      "cr_episode": 4,
+      "cr_label": "4",
+      "cr_air_date": "2025-09-11",
+      "cr_title_en": "Nikaidou Behind Me",
+      "tmdb_tv": 274548,
+      "season": 1,
+      "episode": 4,
+      "tmdb_air_date": "2025-09-11",
+      "tmdb_name_en": "Nikaidou Behind Me",
+      "ar_name": "نيكايدو خلفي",
+      "ar_overview": "على الرغم من الشائعات المخيفة المحيطة بزميله نيكايدو، يقرر ميداكا الاقتراب منه وكشف حقيقته.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G2XUN0X17",
+      "cr_season": 1,
+      "cr_episode": 5,
+      "cr_label": "5",
+      "cr_air_date": "2025-09-18",
+      "cr_title_en": "Nikaidou Behind Me: Terrifying School Trip Ver.",
+      "tmdb_tv": 274548,
+      "season": 1,
+      "episode": 5,
+      "tmdb_air_date": "2025-09-18",
+      "tmdb_name_en": "Nikaidou Behind Me: Terrifying School Trip Ver.",
+      "ar_name": "نيكايدو خلفي: نسخة الرحلة المدرسية المرعبة",
+      "ar_overview": "في رحلة مدرسية إلى أوكيناوا، تتحول سمعة نيكايدو المخيفة إلى مصدر لمواقف كوميدية خارقة للطبيعة.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ],
+  "needs_review": [],
+  "unmatched": [
+    {
+      "cr_episode_id": "GMKUEX9MV",
+      "cr_season": 1,
+      "cr_episode": 1,
+      "cr_label": "1",
+      "cr_air_date": "2025-07-24",
+      "cr_title_en": "Someone Cute",
+      "reason": "no TMDB episode with matching air date/number",
+      "ar_name": "شخصٌ ظريف"
+    },
+    {
+      "cr_episode_id": "GVWU80NX4",
+      "cr_season": 1,
+      "cr_episode": 2,
+      "cr_label": "2",
+      "cr_air_date": "2025-07-31",
+      "cr_title_en": "Would You Be My Friend? | The Artist",
+      "reason": "no TMDB episode with matching air date/number",
+      "ar_name": "هلّا تكون صديقي؟"
+    },
+    {
+      "cr_episode_id": "G31UVXKEW",
+      "cr_season": 1,
+      "cr_episode": 3,
+      "cr_label": "3",
+      "cr_air_date": "2025-08-07",
+      "cr_title_en": "Run, Yamada!",
+      "reason": "no TMDB episode with matching air date/number",
+      "ar_name": "أنا وسينباي"
+    }
+  ],
+  "already_done": 0,
+  "specials_skipped": [],
+  "canon_map": ""
+}

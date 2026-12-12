@@ -1,0 +1,87 @@
+{
+  "version": 1,
+  "name": "bucchigiri",
+  "source": "crunchyroll",
+  "series_id": "G5PHNM985",
+  "series_slug": "bucchigiri",
+  "series_title": "BUCCHIGIRI?!",
+  "tmdb_tv": 226905,
+  "tmdb_name": "BUCCHIGIRI?!",
+  "tmdb_popularity": 11.0511,
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T06:39:15+00:00",
+  "stats": {
+    "to_fill": 2,
+    "needs_review": 0,
+    "unmatched": 0,
+    "already_done": 10,
+    "no_arabic_text": 0,
+    "specials_skipped": 1
+  },
+  "entries": [
+    {
+      "cr_episode_id": "GQJUG3XXQ",
+      "cr_season": 1,
+      "cr_episode": 11,
+      "cr_label": "11",
+      "cr_air_date": "2024-03-30",
+      "cr_title_en": "Unanswered Wishes! Sudden Crab Fried Rice",
+      "tmdb_tv": 226905,
+      "season": 1,
+      "episode": 11,
+      "tmdb_air_date": "2024-03-30",
+      "tmdb_name_en": "Unanswered Wishes! Sudden Crab Fried Rice",
+      "ar_name": "أمنيات غير مجابة! رز مقلي بالسلطعون مفاجئ",
+      "ar_overview": "يذهب أراجين لإخبار ماتاكارا عن حقيقة الجني إيتشيا الذي يمسه، ولكن ذلك لا يغير شيئًا حيث يريد ماتاكارا أن يصبح أقوى فحسب، ويذهب لمواجهة دومان.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G50UZV88X",
+      "cr_season": 1,
+      "cr_episode": 12,
+      "cr_label": "12",
+      "cr_air_date": "2024-04-06",
+      "cr_title_en": "Fateful Duel! Beyond the Gyoza Dumplings",
+      "tmdb_tv": 226905,
+      "season": 1,
+      "episode": 12,
+      "tmdb_air_date": "2024-04-06",
+      "tmdb_name_en": "Fateful Duel! Beyond the Gyoza Dumplings",
+      "ar_name": "نزال مصيري! ما بعد زلابية الغيوزا",
+      "ar_overview": "مصير صداقتين يتوقف على مواجهة أخيرة قاسية. هل سيتمكن سينيا وإيشيا من التصالح مع ماضيهما؟ والأهم، هل سينجو ماتاكارا وأراجين؟",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ],
+  "needs_review": [],
+  "unmatched": [],
+  "already_done": 10,
+  "specials_skipped": [
+    {
+      "cr_episode_id": "GPWUKV331",
+      "cr_label": "6.5",
+      "season_title": "BUCCHIGIRI?!",
+      "air_date": "2024-02-24"
+    }
+  ],
+  "canon_map": ""
+}

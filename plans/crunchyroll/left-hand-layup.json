@@ -1,0 +1,386 @@
+{
+  "version": 1,
+  "name": "left-hand-layup",
+  "source": "crunchyroll",
+  "series_id": "GKEH2G014",
+  "series_slug": "left-hand-layup",
+  "series_title": "Left-hand Layup!",
+  "tmdb_tv": 219648,
+  "tmdb_name": "Left-Hand Layup!",
+  "tmdb_popularity": 4.3501,
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T06:39:35+00:00",
+  "stats": {
+    "to_fill": 1,
+    "needs_review": 15,
+    "unmatched": 0,
+    "already_done": 0,
+    "no_arabic_text": 0,
+    "specials_skipped": 0
+  },
+  "entries": [
+    {
+      "cr_episode_id": "G31UV2K8Z",
+      "cr_season": 1,
+      "cr_episode": 1,
+      "cr_label": "1",
+      "cr_air_date": "2023-02-02",
+      "cr_title_en": "Episode 1",
+      "tmdb_tv": 219648,
+      "season": 1,
+      "episode": 1,
+      "tmdb_air_date": "2023-02-01",
+      "tmdb_name_en": "Letting Go",
+      "ar_name": "",
+      "ar_overview": "شابٌّ ينتقل إلى بكين بحثًا عن لاعب كرة سلّة يُعجب به، لكنّه يُواجه سلسلة من المفاجآت والمفارقات الكوميدية.",
+      "match_method": "air_date+number",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same"
+      ],
+      "canon": null,
+      "fill": [
+        "overview"
+      ]
+    }
+  ],
+  "needs_review": [
+    {
+      "cr_episode_id": "G2XUNVX9G",
+      "cr_season": 1,
+      "cr_episode": 3,
+      "cr_label": "3",
+      "cr_air_date": "2023-02-02",
+      "cr_title_en": "Episode 3",
+      "tmdb_tv": 219648,
+      "season": 1,
+      "episode": 2,
+      "tmdb_air_date": "2023-02-02",
+      "tmdb_name_en": "Episode 2",
+      "ar_name": "",
+      "ar_overview": "شو شينغزي يبحث عن تشنغ فنغ في جينغشي ويتحدى دينغ شوهو، ليبدأ بعدها رحلة إعادة تشكيل فريق جينغباي.",
+      "match_method": "air_date(closest)",
+      "verification": [
+        "air_date_diff=0d",
+        "number_diff"
+      ],
+      "canon": null,
+      "reason": "two Crunchyroll episodes map to the same TMDB episode (GPWU8XNMZ)"
+    },
+    {
+      "cr_episode_id": "G8WU7P35J",
+      "cr_season": 1,
+      "cr_episode": 4,
+      "cr_label": "4",
+      "cr_air_date": "2023-02-02",
+      "cr_title_en": "Episode 4",
+      "tmdb_tv": 219648,
+      "season": 1,
+      "episode": 2,
+      "tmdb_air_date": "2023-02-02",
+      "tmdb_name_en": "Episode 2",
+      "ar_name": "",
+      "ar_overview": "جينغباي تتفوق في الشوط الأول على احتياطيي جينغشي، لكن دخول دينغ شوهو يشعل المنافسة ويغير مجرى المباراة.",
+      "match_method": "air_date(closest)",
+      "verification": [
+        "air_date_diff=0d",
+        "number_diff"
+      ],
+      "canon": null,
+      "reason": "two Crunchyroll episodes map to the same TMDB episode (GPWU8XNMZ)"
+    },
+    {
+      "cr_episode_id": "GZ7UDMQ5Q",
+      "cr_season": 1,
+      "cr_episode": 5,
+      "cr_label": "5",
+      "cr_air_date": "2023-02-02",
+      "cr_title_en": "Episode 5",
+      "tmdb_tv": 219648,
+      "season": 1,
+      "episode": 2,
+      "tmdb_air_date": "2023-02-02",
+      "tmdb_name_en": "Episode 2",
+      "ar_name": "",
+      "ar_overview": "يلتقي شو شينغزه ببي شيو، شقيق يون مو، ويُحاول إقناع يون مو بالانضمام إلى فريق كرة السلة.",
+      "match_method": "air_date(closest)",
+      "verification": [
+        "air_date_diff=0d",
+        "number_diff"
+      ],
+      "canon": null,
+      "reason": "two Crunchyroll episodes map to the same TMDB episode (GPWU8XNMZ)"
+    },
+    {
+      "cr_episode_id": "G50UMDK3Z",
+      "cr_season": 1,
+      "cr_episode": 6,
+      "cr_label": "6",
+      "cr_air_date": "2023-02-02",
+      "cr_title_en": "Episode 6",
+      "tmdb_tv": 219648,
+      "season": 1,
+      "episode": 2,
+      "tmdb_air_date": "2023-02-02",
+      "tmdb_name_en": "Episode 2",
+      "ar_name": "",
+      "ar_overview": "معلم رياضيات يفاجئ الجميع بتوليه تدريب فريق كرة السلة المدرسي، فهل سينجح في مهمته؟",
+      "match_method": "air_date(closest)",
+      "verification": [
+        "air_date_diff=0d",
+        "number_diff"
+      ],
+      "canon": null,
+      "reason": "two Crunchyroll episodes map to the same TMDB episode (GPWU8XNMZ)"
+    },
+    {
+      "cr_episode_id": "GG1UXVWP1",
+      "cr_season": 1,
+      "cr_episode": 7,
+      "cr_label": "7",
+      "cr_air_date": "2023-02-02",
+      "cr_title_en": "Episode 7",
+      "tmdb_tv": 219648,
+      "season": 1,
+      "episode": 2,
+      "tmdb_air_date": "2023-02-02",
+      "tmdb_name_en": "Episode 2",
+      "ar_name": "",
+      "ar_overview": "جينغباي تواجه لينغكوان في مباراةٍ حماسيةٍ بدوري المدارس الثانوية.",
+      "match_method": "air_date(closest)",
+      "verification": [
+        "air_date_diff=0d",
+        "number_diff"
+      ],
+      "canon": null,
+      "reason": "two Crunchyroll episodes map to the same TMDB episode (GPWU8XNMZ)"
+    },
+    {
+      "cr_episode_id": "G7PU3DPNK",
+      "cr_season": 2,
+      "cr_episode": 8,
+      "cr_label": "8",
+      "cr_air_date": "2023-02-02",
+      "cr_title_en": "Episode 8",
+      "tmdb_tv": 219648,
+      "season": 1,
+      "episode": 2,
+      "tmdb_air_date": "2023-02-02",
+      "tmdb_name_en": "Episode 2",
+      "ar_name": "",
+      "ar_overview": "جينغباي تواجه لينغتشوان بقيادة هي شوان، فهل تتغلب عليها رغم إصابة دوان؟",
+      "match_method": "air_date(closest)",
+      "verification": [
+        "air_date_diff=0d",
+        "number_diff"
+      ],
+      "canon": null,
+      "reason": "two Crunchyroll episodes map to the same TMDB episode (GPWU8XNMZ)"
+    },
+    {
+      "cr_episode_id": "GX9U3418K",
+      "cr_season": 2,
+      "cr_episode": 9,
+      "cr_label": "9",
+      "cr_air_date": "2023-02-02",
+      "cr_title_en": "Episode 9",
+      "tmdb_tv": 219648,
+      "season": 1,
+      "episode": 2,
+      "tmdb_air_date": "2023-02-02",
+      "tmdb_name_en": "Episode 2",
+      "ar_name": "",
+      "ar_overview": "بعد مباراة حماسية، ينضم يون مو لفريق جينغباي، بينما يكشف هي شوان عن ماضيه المؤلم وحبه لكرة السلة.",
+      "match_method": "air_date(closest)",
+      "verification": [
+        "air_date_diff=0d",
+        "number_diff"
+      ],
+      "canon": null,
+      "reason": "two Crunchyroll episodes map to the same TMDB episode (GPWU8XNMZ)"
+    },
+    {
+      "cr_episode_id": "G4VUW7K4X",
+      "cr_season": 2,
+      "cr_episode": 10,
+      "cr_label": "10",
+      "cr_air_date": "2023-02-02",
+      "cr_title_en": "Episode 10",
+      "tmdb_tv": 219648,
+      "season": 1,
+      "episode": 2,
+      "tmdb_air_date": "2023-02-02",
+      "tmdb_name_en": "Episode 2",
+      "ar_name": "",
+      "ar_overview": "شينغزي يُحاول الحصول على تذاكر كرنفال كرة سلَة، ويُواجه مُنافسةً غير مُتوقَعة، ويلتقي ببطله في اللعبة.",
+      "match_method": "air_date(closest)",
+      "verification": [
+        "air_date_diff=0d",
+        "number_diff"
+      ],
+      "canon": null,
+      "reason": "two Crunchyroll episodes map to the same TMDB episode (GPWU8XNMZ)"
+    },
+    {
+      "cr_episode_id": "GJWUQ1ND5",
+      "cr_season": 2,
+      "cr_episode": 11,
+      "cr_label": "11",
+      "cr_air_date": "2023-02-02",
+      "cr_title_en": "Episode 11",
+      "tmdb_tv": 219648,
+      "season": 1,
+      "episode": 2,
+      "tmdb_air_date": "2023-02-02",
+      "tmdb_name_en": "Episode 2",
+      "ar_name": "",
+      "ar_overview": "مباراة حماسية لكرة السلة بين فريقي جينغبي وييهي، تكشف عن مهارات مفاجئة ومنافسة شرسة.",
+      "match_method": "air_date(closest)",
+      "verification": [
+        "air_date_diff=0d",
+        "number_diff"
+      ],
+      "canon": null,
+      "reason": "two Crunchyroll episodes map to the same TMDB episode (GPWU8XNMZ)"
+    },
+    {
+      "cr_episode_id": "GN7UNJX39",
+      "cr_season": 2,
+      "cr_episode": 12,
+      "cr_label": "12",
+      "cr_air_date": "2023-02-02",
+      "cr_title_en": "Episode 12",
+      "tmdb_tv": 219648,
+      "season": 1,
+      "episode": 2,
+      "tmdb_air_date": "2023-02-02",
+      "tmdb_name_en": "Episode 2",
+      "ar_name": "",
+      "ar_overview": "يُواجه فريق كرة السلة تحديًا غير متوقعٍ خلال مباراةٍ حاسمة، في ظلِّ توترٍ بين اللاعبين وغيابٍ مُفاجئ.",
+      "match_method": "air_date(closest)",
+      "verification": [
+        "air_date_diff=0d",
+        "number_diff"
+      ],
+      "canon": null,
+      "reason": "two Crunchyroll episodes map to the same TMDB episode (GPWU8XNMZ)"
+    },
+    {
+      "cr_episode_id": "GMKUE39DK",
+      "cr_season": 2,
+      "cr_episode": 13,
+      "cr_label": "13",
+      "cr_air_date": "2023-02-02",
+      "cr_title_en": "Episode 13",
+      "tmdb_tv": 219648,
+      "season": 1,
+      "episode": 2,
+      "tmdb_air_date": "2023-02-02",
+      "tmdb_name_en": "Episode 2",
+      "ar_name": "",
+      "ar_overview": "يُفاجئ شيونغ كون، ابن لاعب كرة السلة الشهير شيونغ تو، الجميع بمهاراته غير المُتوقعة في مباراةٍ حاسمة.",
+      "match_method": "air_date(closest)",
+      "verification": [
+        "air_date_diff=0d",
+        "number_diff"
+      ],
+      "canon": null,
+      "reason": "two Crunchyroll episodes map to the same TMDB episode (GPWU8XNMZ)"
+    },
+    {
+      "cr_episode_id": "G31UV2KJZ",
+      "cr_season": 2,
+      "cr_episode": 14,
+      "cr_label": "14",
+      "cr_air_date": "2023-02-02",
+      "cr_title_en": "Episode 14",
+      "tmdb_tv": 219648,
+      "season": 1,
+      "episode": 2,
+      "tmdb_air_date": "2023-02-02",
+      "tmdb_name_en": "Episode 2",
+      "ar_name": "",
+      "ar_overview": "فريق ييهي يُناضل للفوز بينما يتصارع شو شينغزي مع ماضي يون مو.",
+      "match_method": "air_date(closest)",
+      "verification": [
+        "air_date_diff=0d",
+        "number_diff"
+      ],
+      "canon": null,
+      "reason": "two Crunchyroll episodes map to the same TMDB episode (GPWU8XNMZ)"
+    },
+    {
+      "cr_episode_id": "G2XUNVXPG",
+      "cr_season": 2,
+      "cr_episode": 15,
+      "cr_label": "15",
+      "cr_air_date": "2023-02-02",
+      "cr_title_en": "Episode 15",
+      "tmdb_tv": 219648,
+      "season": 1,
+      "episode": 2,
+      "tmdb_air_date": "2023-02-02",
+      "tmdb_name_en": "Episode 2",
+      "ar_name": "",
+      "ar_overview": "يكتشف شينغزي حقيقةً مُؤلمةً عن تشنغ فنغ وتُثير تساؤلاتٍ حول مُستقبله مع الفريق.",
+      "match_method": "air_date(closest)",
+      "verification": [
+        "air_date_diff=0d",
+        "number_diff"
+      ],
+      "canon": null,
+      "reason": "two Crunchyroll episodes map to the same TMDB episode (GPWU8XNMZ)"
+    },
+    {
+      "cr_episode_id": "GZ7UDMQWQ",
+      "cr_season": 2,
+      "cr_episode": 16,
+      "cr_label": "16",
+      "cr_air_date": "2023-02-02",
+      "cr_title_en": "Episode 16",
+      "tmdb_tv": 219648,
+      "season": 1,
+      "episode": 2,
+      "tmdb_air_date": "2023-02-02",
+      "tmdb_name_en": "Episode 2",
+      "ar_name": "",
+      "ar_overview": "شيونغ زي يحاول إقناع يون مو بالعودة لكرة السلة، بينما يواجهان أسئلة حول معنى اللعبة وأهمية الفريق.",
+      "match_method": "air_date(closest)",
+      "verification": [
+        "air_date_diff=0d",
+        "number_diff"
+      ],
+      "canon": null,
+      "reason": "two Crunchyroll episodes map to the same TMDB episode (GPWU8XNMZ)"
+    },
+    {
+      "cr_episode_id": "GPWU8XNMZ",
+      "cr_season": 1,
+      "cr_episode": 2,
+      "cr_label": "2",
+      "cr_air_date": "2023-02-02",
+      "cr_title_en": "Episode 2",
+      "tmdb_tv": 219648,
+      "season": 1,
+      "episode": 2,
+      "tmdb_air_date": "2023-02-02",
+      "tmdb_name_en": "Episode 2",
+      "ar_name": "",
+      "ar_overview": "فريق جينغباي لكرة السلة يستعد لمواجهة جينغشي، بينما يظهر طالب جديد موهوب يُثير تساؤلات حول انضمامه للفريق.",
+      "match_method": "air_date+number",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same"
+      ],
+      "canon": null,
+      "fill": [
+        "overview"
+      ],
+      "reason": "TMDB episode claimed by two Crunchyroll episodes"
+    }
+  ],
+  "unmatched": [],
+  "already_done": 0,
+  "specials_skipped": [],
+  "canon_map": ""
+}

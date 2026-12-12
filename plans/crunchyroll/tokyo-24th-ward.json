@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "name": "tokyo-24th-ward",
+  "source": "crunchyroll",
+  "series_id": "GJ0H7QJWV",
+  "series_slug": "tokyo-24th-ward",
+  "series_title": "Tokyo 24th Ward",
+  "tmdb_tv": 137045,
+  "tmdb_name": "Tokyo 24th Ward",
+  "tmdb_popularity": 11.3115,
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T06:40:14+00:00",
+  "stats": {
+    "to_fill": 1,
+    "needs_review": 0,
+    "unmatched": 0,
+    "already_done": 11,
+    "no_arabic_text": 0,
+    "specials_skipped": 0
+  },
+  "entries": [
+    {
+      "cr_episode_id": "GK9U3QE2P",
+      "cr_season": 1,
+      "cr_episode": 10,
+      "cr_label": "10",
+      "cr_air_date": "2022-03-24",
+      "cr_title_en": "Confession From a Mask",
+      "tmdb_tv": 137045,
+      "season": 1,
+      "episode": 10,
+      "tmdb_air_date": "2022-03-24",
+      "tmdb_name_en": "Confession From a Mask",
+      "ar_name": "اعتراف من قناع",
+      "ar_overview": "تسوزوراغاوا في غيبوبة في المشفى بعد إنقاذها بواسطة شوتا. مع تصاعد التوتّرات بين دوريد والقوّات الإداريّة الخاصّة، يجري ران تحرّيات حول تسوزورا.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ],
+  "needs_review": [],
+  "unmatched": [],
+  "already_done": 11,
+  "specials_skipped": [],
+  "canon_map": ""
+}

@@ -1,0 +1,340 @@
+{
+  "version": 1,
+  "name": "listeners",
+  "source": "crunchyroll",
+  "series_id": "G8DHV7E4G",
+  "series_slug": "listeners",
+  "series_title": "Listeners",
+  "tmdb_tv": 98748,
+  "tmdb_name": "Listeners",
+  "tmdb_popularity": 14.3066,
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T06:39:35+00:00",
+  "stats": {
+    "to_fill": 12,
+    "needs_review": 0,
+    "unmatched": 0,
+    "already_done": 0,
+    "no_arabic_text": 0,
+    "specials_skipped": 0
+  },
+  "entries": [
+    {
+      "cr_episode_id": "G31UXDV88",
+      "cr_season": 1,
+      "cr_episode": 1,
+      "cr_label": "1",
+      "cr_air_date": "2020-04-03",
+      "cr_title_en": "Live Forever / Live Forever",
+      "tmdb_tv": 98748,
+      "season": 1,
+      "episode": 1,
+      "tmdb_air_date": "2020-04-04",
+      "tmdb_name_en": "Live Forever",
+      "ar_name": "عش للأبد",
+      "ar_overview": "في يوم آخر من العمل في مكب النفايات، يعثر إيكو على فتاة غريبة المظهر وفاقدة للذاكرة ملقاة وسط القمامة فيكتشف أنها عازفة. يأتي لاحقا عمدة المدينة إلى الحانة التي يسكن فيها إيكو، فيجد العازفة ويقوم بطردها من البلدة.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=0.61"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GPWUK48M2",
+      "cr_season": 1,
+      "cr_episode": 2,
+      "cr_label": "2",
+      "cr_air_date": "2020-04-10",
+      "cr_title_en": "Half Man / Halber Mensch",
+      "tmdb_tv": 98748,
+      "season": 1,
+      "episode": 2,
+      "tmdb_air_date": "2020-04-11",
+      "tmdb_name_en": "Half Man",
+      "ar_name": "أنصاف بشر",
+      "ar_overview": "بعد أن هاجمت عديمات الآذان البلدة، يهرب إيكو وميو ويبدآ رحلتهما لاكتشاف هوية ميو. خلال رحلتهما، تسوء لأمور وتهاجمهما عديمات الآذان ثم يجدان نفسيهما في غابة ميرل المرعبة، وهناك تظهر الأخوات الثلاث اللواتي يعتزمن الحصول على قلادة ميو.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=0.50"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G2XU0WN9M",
+      "cr_season": 1,
+      "cr_episode": 3,
+      "cr_label": "3",
+      "cr_air_date": "2020-04-17",
+      "cr_title_en": "You Made Me Realise / You Made Me Realise",
+      "tmdb_tv": 98748,
+      "season": 1,
+      "episode": 3,
+      "tmdb_air_date": "2020-04-18",
+      "tmdb_name_en": "You Made Me Realise",
+      "ar_name": "جعلتني أدرك",
+      "ar_overview": "بعد المعركة التي خاضتها ميو ضد الشقيقات الثلاث اللواتي كن يحاولن \"إيقاظها\". تأتي بيلين فالنتاين على متن سفينة جوية وتنقذهما، إلا أنهما يكتشفان لاحقا بأن تلك لم تكن عملية إنقاذ بل أسر.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=0.63"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GZ7UV8D97",
+      "cr_season": 1,
+      "cr_episode": 4,
+      "cr_label": "4",
+      "cr_air_date": "2020-04-24",
+      "cr_title_en": "Teen Spirit / Teen Spirit",
+      "tmdb_tv": 98748,
+      "season": 1,
+      "episode": 4,
+      "tmdb_air_date": "2020-04-25",
+      "tmdb_name_en": "Teen Spirit",
+      "ar_name": "تين سبيريت",
+      "ar_overview": "خلال رحلتهما، يصل إيكو وميو إلى أكاديمية فريك سين، حيث تعرض عليهما مديرة الأكاديمية بأن تعطيهما ملفا يحتوي على معلومات حول جيمي ستونفري مقابل تحقيقهما في مسألة استخدام رذاذ تين سبيريت المسبب للإدمان في الأكاديمية.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=0.61"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GD9UVJE72",
+      "cr_season": 1,
+      "cr_episode": 5,
+      "cr_label": "5",
+      "cr_air_date": "2020-05-01",
+      "cr_title_en": "In the Embrace of the Beat / When Doves Cry",
+      "tmdb_tv": 98748,
+      "season": 1,
+      "episode": 5,
+      "tmdb_air_date": "2020-05-02",
+      "tmdb_name_en": "In the Embrace of the Beat: When Doves Cry",
+      "ar_name": "في حضن الإيقاع",
+      "ar_overview": "تصل ميو وإيكو إلى منتزه بيزلي بحثا عن دينكا الذي قضى وقتا طويلا مع جيمي ستنوفري قبل عشر سنوات، والذي يعرف معلومات عنه. وهناك يضطر إيكو وميو للحصول على وظيفة بدوام جزئي لدفع تكاليف الإقامة والطعام.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=0.98"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G50UZ9MGW",
+      "cr_season": 1,
+      "cr_episode": 6,
+      "cr_label": "6",
+      "cr_air_date": "2020-05-08",
+      "cr_title_en": "Goodbye Blue Sky / Goodbye Blue Sky",
+      "tmdb_tv": 98748,
+      "season": 1,
+      "episode": 6,
+      "tmdb_air_date": "2020-05-09",
+      "tmdb_name_en": "Goodbye Blue Sky",
+      "ar_name": "وداعا أيتها السماء الزرقاء",
+      "ar_overview": "يتبع إيكو وميو الخريطة التي أعطاهما إياها دينكا، ولكن بعد تعب شديد ينهار إيكو. يصلان بعدها إلى جزيرة مخفية وهناك تلتقي ميو بـروز التي تعرض عليها المساعدة، إلا أن مقابل هذه المساعدة لم يكن على الإطلاق ما توقعته ميو.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=0.63"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GG1U2QX1Q",
+      "cr_season": 1,
+      "cr_episode": 7,
+      "cr_label": "7",
+      "cr_air_date": "2020-05-15",
+      "cr_title_en": "Day of Rage / problems",
+      "tmdb_tv": 98748,
+      "season": 1,
+      "episode": 7,
+      "tmdb_air_date": "2020-05-16",
+      "tmdb_name_en": "Day of Rage: Problems",
+      "ar_name": "يوم الغضب",
+      "ar_overview": "يلتقي لايد وريتشي بنير ويطلبان منها قيادة جهاز وجداه معطلا وقاما بإصلاحه. في وقت لاحق يقومان بقيادته بنفسيهما من أجل الانتقام من أولئك الذين يسيطرون على المدينة من أعلى البرج.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=0.95"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GEVUZ2W09",
+      "cr_season": 1,
+      "cr_episode": 8,
+      "cr_label": "8",
+      "cr_air_date": "2020-05-22",
+      "cr_title_en": "Real Me / The Real Me",
+      "tmdb_tv": 98748,
+      "season": 1,
+      "episode": 8,
+      "tmdb_air_date": "2020-05-23",
+      "tmdb_name_en": "Real Me",
+      "ar_name": "حقيقتي",
+      "ar_overview": "في طريقهما لمغادرة الجزيرة، يهبط تومي ووكر من مروحية ويركع أمام ميو ثم يناديها بـ\"الأميرة\". وبعد وصولهم إلى لوندينيوم يوضح تومي بأن ميو هي أخت جيمي ستونفري وأن ذلك هو سبب مناداته لها بالأميرة. ولاحقا يعرض عليها لعب دور جيمي في مسرحية في ليلة عيد الميلاد.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=0.50"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G9DUEQ94G",
+      "cr_season": 1,
+      "cr_episode": 9,
+      "cr_label": "9",
+      "cr_air_date": "2020-05-29",
+      "cr_title_en": "Freedom / Freedom",
+      "tmdb_tv": 98748,
+      "season": 1,
+      "episode": 9,
+      "tmdb_air_date": "2020-05-30",
+      "tmdb_name_en": "Freedom",
+      "ar_name": "الحرية",
+      "ar_overview": "يحاول إيكو المضي قدما في حياته بعد أن \"سطع نجم\" ميو في المسرحية. يصادف نير التي تكشف له عن نيتها في قتل ميو، فيصمم منعها، وخلال شجارهما يكتشفان أن الأمور أسوأ مما كانا يعتقدان، وأن ميو عديمة أذنين، مثل أخيها جيمي.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=0.58"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G4VUQJWDV",
+      "cr_season": 1,
+      "cr_episode": 10,
+      "cr_label": "10",
+      "cr_air_date": "2020-06-05",
+      "cr_title_en": "Cross Road Blues / Cross Road Blues",
+      "tmdb_tv": 98748,
+      "season": 1,
+      "episode": 10,
+      "tmdb_air_date": "2020-06-06",
+      "tmdb_name_en": "Cross Road Blues",
+      "ar_name": "بلوز ملتقى الطرق",
+      "ar_overview": "يجد إيكو نفسه في حظيرة أبقار فتخبره جانيس أنها وجدته فاقدا للوعي في كومة قمامة وتدعوه للمكوث في مزرعتها لبعض الأيام. في إحدى الليالي تأخذه جانيس إلى متلقى الطرق، حيث \"يتقاطع كل شيء في العالم\"، وتخبره عن \"الأصل\" الذي يعتبر مصدر جميع الأجهزة والعازفين.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=0.63"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GN7UD9N3K",
+      "cr_season": 1,
+      "cr_episode": 11,
+      "cr_label": "11",
+      "cr_air_date": "2020-06-12",
+      "cr_title_en": "I AM THE RESURRECTION / I AM THE RESURRECTION",
+      "tmdb_tv": 98748,
+      "season": 1,
+      "episode": 11,
+      "tmdb_air_date": "2020-06-13",
+      "tmdb_name_en": "I Am the Resurrection",
+      "ar_name": "أنا البعث",
+      "ar_overview": "تصبح عديمات الآذان أكثر تدميرا، فيحاول كل من روز ودينكا وكيفن وبيلين مواجهتها. ورغم أن قواهم غير كافية لهزم ميو يقترح كيفن توحيد جميع الأجهزة من أجل تكثيف قوتها.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=0.64"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GMKUX7EDX",
+      "cr_season": 1,
+      "cr_episode": 12,
+      "cr_label": "12",
+      "cr_air_date": "2020-06-19",
+      "cr_title_en": "Hello, Goodbye / Hello, Goodbye",
+      "tmdb_tv": 98748,
+      "season": 1,
+      "episode": 12,
+      "tmdb_air_date": "2020-06-20",
+      "tmdb_name_en": "Hello, Goodbye",
+      "ar_name": "مرحبا، وداعا",
+      "ar_overview": "في معركة حاسمة ضد عديمات الآذان التي صممت على تدمير العالم، يقف إيكو على جهازه الآي سي 30 بعد أن اكتسب قدرة جديدة تمكنه من أن يكون عازفا ويقرر إيقاف عديمات الآذان بنفسه.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=0.62"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ],
+  "needs_review": [],
+  "unmatched": [],
+  "already_done": 0,
+  "specials_skipped": [],
+  "canon_map": ""
+}

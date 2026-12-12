@@ -1,0 +1,626 @@
+{
+  "version": 1,
+  "name": "hotel-inhumans",
+  "source": "crunchyroll",
+  "series_id": "GXJHM3G08",
+  "series_slug": "hotel-inhumans",
+  "series_title": "HOTEL INHUMANS",
+  "tmdb_tv": 276288,
+  "tmdb_name": "Hotel Inhumans",
+  "tmdb_popularity": 10.0174,
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T06:39:33+00:00",
+  "stats": {
+    "to_fill": 23,
+    "needs_review": 0,
+    "unmatched": 0,
+    "already_done": 0,
+    "no_arabic_text": 0,
+    "specials_skipped": 0
+  },
+  "entries": [
+    {
+      "cr_episode_id": "GEVUWQ41K",
+      "cr_season": 1,
+      "cr_episode": 1,
+      "cr_label": "1",
+      "cr_air_date": "2025-07-06",
+      "cr_title_en": "Sister Sister",
+      "tmdb_tv": 276288,
+      "season": 1,
+      "episode": 1,
+      "tmdb_air_date": "2025-07-06",
+      "tmdb_name_en": "Sister Sister",
+      "ar_name": "أخت أخت",
+      "ar_overview": "بعد أن يتعرّض للخيانة، يلجأ قاتلٌ مأجور إلى فندقٍ غامض للبحث عن أخته التي انفصل عنها في الماضي.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G7PU3DXGX",
+      "cr_season": 1,
+      "cr_episode": 2,
+      "cr_label": "2",
+      "cr_air_date": "2025-07-13",
+      "cr_title_en": "Dying Service 1",
+      "tmdb_tv": 276288,
+      "season": 1,
+      "episode": 2,
+      "tmdb_air_date": "2025-07-13",
+      "tmdb_name_en": "Dying Service 1",
+      "ar_name": "خدمة الموت 1",
+      "ar_overview": "قاتلٌ مأجورٌ يسعى للقتلِ المثالي، لكنّ خللًا واحدًا يهدّد بتدمير عالمه المُتقَن.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G9DU921KQ",
+      "cr_season": 1,
+      "cr_episode": 3,
+      "cr_label": "3",
+      "cr_air_date": "2025-07-20",
+      "cr_title_en": "Dying Service 2",
+      "tmdb_tv": 276288,
+      "season": 1,
+      "episode": 3,
+      "tmdb_air_date": "2025-07-20",
+      "tmdb_name_en": "Dying Service 2",
+      "ar_name": "خدمة الموت 2",
+      "ar_overview": "أُصيب كاسي، يتذكّر أسامي، ويطلب حمايتها ومحو دليل كونه قاتلًا، بينما تحميها سارا، ويقدّم إيكورو ظرفًا.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GX9U34PVX",
+      "cr_season": 1,
+      "cr_episode": 4,
+      "cr_label": "4",
+      "cr_air_date": "2025-07-27",
+      "cr_title_en": "Corpse Reviver",
+      "tmdb_tv": 276288,
+      "season": 1,
+      "episode": 4,
+      "tmdb_air_date": "2025-07-27",
+      "tmdb_name_en": "Corpse Reviver",
+      "ar_name": "مُحيي الموتى",
+      "ar_overview": "تُواجه قاتلة مأجورة مهمّة مستحيلة حين تكتشف أنّ هدفها التالي هي الفنانة المفضّلة لديها.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G4VUW7EGN",
+      "cr_season": 1,
+      "cr_episode": 5,
+      "cr_label": "5",
+      "cr_air_date": "2025-08-03",
+      "cr_title_en": "Remember Me",
+      "tmdb_tv": 276288,
+      "season": 1,
+      "episode": 5,
+      "tmdb_air_date": "2025-08-03",
+      "tmdb_name_en": "Remember Me",
+      "ar_name": "تذكّرني",
+      "ar_overview": "يستقبل فندق إينهيومانس ضيفًا فاقدًا للذاكرة، فيُقدّم له الكونسيرج خدمة فريدة من نوعها لاستعادة ماضيه المجهول.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G14UVPWKM",
+      "cr_season": 1,
+      "cr_episode": 6,
+      "cr_label": "6",
+      "cr_air_date": "2025-08-10",
+      "cr_title_en": "A Last Supper 1",
+      "tmdb_tv": 276288,
+      "season": 1,
+      "episode": 6,
+      "tmdb_air_date": "2025-08-10",
+      "tmdb_name_en": "A Last Supper 1",
+      "ar_name": "عشاء أخير 1",
+      "ar_overview": "تَطلب قاتلة محترفة تحقيق أمنيتها الأخيرة، وهي تذوق حساء ميسو من ذكرياتها، مع وجود تلميح غامض واحد فقط لإعداده.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GJWUQ15PE",
+      "cr_season": 1,
+      "cr_episode": 7,
+      "cr_label": "7",
+      "cr_air_date": "2025-08-17",
+      "cr_title_en": "A Last Supper 2",
+      "tmdb_tv": 276288,
+      "season": 1,
+      "episode": 7,
+      "tmdb_air_date": "2025-08-17",
+      "tmdb_name_en": "A Last Supper 2",
+      "ar_name": "عشاءٌ أخير 2",
+      "ar_overview": "يسعى إيكورو وسارا لحماية رينغو المحتضرة وكشف سر وصفتها الأخيرة.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GN7UNJP82",
+      "cr_season": 1,
+      "cr_episode": 8,
+      "cr_label": "8",
+      "cr_air_date": "2025-08-24",
+      "cr_title_en": "Spider",
+      "tmdb_tv": 276288,
+      "season": 1,
+      "episode": 8,
+      "tmdb_air_date": "2025-08-24",
+      "tmdb_name_en": "Spider",
+      "ar_name": "عنكبوت",
+      "ar_overview": "يقود طمع مصوّر فضائح إلى فندق سرِّيّ للقتلة، حيث يوضع أمام اختيار سيحدّد مصيره.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GK9UGN59K",
+      "cr_season": 1,
+      "cr_episode": 9,
+      "cr_label": "9",
+      "cr_air_date": "2025-08-31",
+      "cr_title_en": "Risk Management",
+      "tmdb_tv": 276288,
+      "season": 1,
+      "episode": 9,
+      "tmdb_air_date": "2025-08-31",
+      "tmdb_name_en": "Risk Management",
+      "ar_name": "إدارة المخاطر",
+      "ar_overview": "قاتل مأجور سابق مصاب بالخرف يضع الفندق في مأزق بين التعامل مع ماضيه وحماية أسرار الفندق.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GMKUE38N1",
+      "cr_season": 1,
+      "cr_episode": 10,
+      "cr_label": "10",
+      "cr_air_date": "2025-09-07",
+      "cr_title_en": "Another Sky 1",
+      "tmdb_tv": 276288,
+      "season": 1,
+      "episode": 10,
+      "tmdb_air_date": "2025-09-07",
+      "tmdb_name_en": "Another Sky 1",
+      "ar_name": "سماءٌ أخرى 1",
+      "ar_overview": "بين مهمة جديدة وأسطورة قديمة، يُكشَف الماضي الدامي الذي يجمع قنّاصة وشريكتها.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GVWU82QDN",
+      "cr_season": 1,
+      "cr_episode": 11,
+      "cr_label": "11",
+      "cr_air_date": "2025-09-14",
+      "cr_title_en": "Another Sky 2",
+      "tmdb_tv": 276288,
+      "season": 1,
+      "episode": 11,
+      "tmdb_air_date": "2025-09-14",
+      "tmdb_name_en": "Another Sky 2",
+      "ar_name": "سماءٌ أخرى 2",
+      "ar_overview": "يُجبِر أسرُ تشيتانا شريكتَها دانيكا على قبول مهمةٍ مميتة لإنقاذها.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G31UV20ME",
+      "cr_season": 1,
+      "cr_episode": 12,
+      "cr_label": "12",
+      "cr_air_date": "2025-09-21",
+      "cr_title_en": "Another Sky 3",
+      "tmdb_tv": 276288,
+      "season": 1,
+      "episode": 12,
+      "tmdb_air_date": "2025-09-21",
+      "tmdb_name_en": "Another Sky 3",
+      "ar_name": "سماءٌ أخرى 3",
+      "ar_overview": "تتحدىدانيكا وتشيتانا الأوامر لحماية الفتى بالان من مصيره كدمية، فتشعلان بذلك فتيل ثورة ضد الظلم.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GPWU8X1WX",
+      "cr_season": 1,
+      "cr_episode": 13,
+      "cr_label": "13",
+      "cr_air_date": "2025-09-28",
+      "cr_title_en": "Another Sky 4",
+      "tmdb_tv": 276288,
+      "season": 1,
+      "episode": 13,
+      "tmdb_air_date": "2025-09-28",
+      "tmdb_name_en": "Another Sky 4",
+      "ar_name": "سماءٌ أخرى 4",
+      "ar_overview": "في أعقابِ مهمةٍ عاصفة، يواجه أفراد فندق إينهيومانس أسئلة حول الإنسانية والواجب تحت سماءٍ ممطرة.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GE00384215JAJP",
+      "cr_season": 2,
+      "cr_episode": 1,
+      "cr_label": "1",
+      "cr_air_date": "2026-10-04",
+      "cr_title_en": "Piano Lesson 1",
+      "tmdb_tv": 276288,
+      "season": 2,
+      "episode": 1,
+      "tmdb_air_date": "2026-10-04",
+      "tmdb_name_en": "Piano Lesson 1",
+      "ar_name": "درس البيانو 1",
+      "ar_overview": "يتسلّل القاتل سوبارو لمصادقة العبقري كانافومي عبر البيانو، ومهمّة اغتيالٍ مظلمة تتربّص بهما!",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GE00384216JAJP",
+      "cr_season": 2,
+      "cr_episode": 2,
+      "cr_label": "2",
+      "cr_air_date": "2026-10-11",
+      "cr_title_en": "Piano Lesson 2",
+      "tmdb_tv": 276288,
+      "season": 2,
+      "episode": 2,
+      "tmdb_air_date": "2026-10-11",
+      "tmdb_name_en": "Piano Lesson 2",
+      "ar_name": "درس البيانو 2",
+      "ar_overview": "يتسلل القاتل سوبارو لحياة عازف البيانو كانافومي، فهل تمنعه الصداقة من سحب زناد بندقيته؟",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GE00384217JAJP",
+      "cr_season": 2,
+      "cr_episode": 3,
+      "cr_label": "3",
+      "cr_air_date": "2026-10-18",
+      "cr_title_en": "A Sweet Job 1",
+      "tmdb_tv": 276288,
+      "season": 2,
+      "episode": 3,
+      "tmdb_air_date": "2026-10-18",
+      "tmdb_name_en": "A Sweet Job 1",
+      "ar_name": "عملٌ يتّسم باللّين 1",
+      "ar_overview": "يخوض إيكورو وكوشيبا سباقًا محمومًا لإنقاذ كلب القاتلة هيوز المفقود قبل بدء مهمتها المميتة!",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GE00384218JAJP",
+      "cr_season": 2,
+      "cr_episode": 4,
+      "cr_label": "4",
+      "cr_air_date": "2026-10-25",
+      "cr_title_en": "A Sweet Job 2, First Guest",
+      "tmdb_tv": 276288,
+      "season": 2,
+      "episode": 4,
+      "tmdb_air_date": "2026-10-25",
+      "tmdb_name_en": "A Sweet Job 2, First Guest",
+      "ar_name": "عملٌ يتّسم باللّين 2",
+      "ar_overview": "يسابق كوشيبا وإيكورو الزمن لإنقاذ إيديل، بينما يواجه القاتل كيشي مصيرًا غامضًا بفندق إينهيومانس!",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GE00384219JAJP",
+      "cr_season": 2,
+      "cr_episode": 5,
+      "cr_label": "5",
+      "cr_air_date": "2026-11-01",
+      "cr_title_en": "Follow-up",
+      "tmdb_tv": 276288,
+      "season": 2,
+      "episode": 5,
+      "tmdb_air_date": "2026-11-01",
+      "tmdb_name_en": "Follow-up",
+      "ar_name": "متابعة",
+      "ar_overview": "خطرٌ يتربص بالطفلة إيريكو، لكن لقاءها الغامض مع سيكيا سيمنحها شجاعة غير متوقعة!",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GE00384220JAJP",
+      "cr_season": 2,
+      "cr_episode": 6,
+      "cr_label": "6",
+      "cr_air_date": "2026-11-08",
+      "cr_title_en": "Don't Cry, Baby",
+      "tmdb_tv": 276288,
+      "season": 2,
+      "episode": 6,
+      "tmdb_air_date": "2026-11-08",
+      "tmdb_name_en": "Don't Cry, Baby",
+      "ar_name": "لا تبكِ يا صغيري",
+      "ar_overview": "وسط وابل الرصاص، تخاطر سارا بحياتها لحماية أسامي ورضيعه تشيساتو من قتلة لا يرحمون!",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GE00384221JAJP",
+      "cr_season": 2,
+      "cr_episode": 7,
+      "cr_label": "7",
+      "cr_air_date": "2026-11-15",
+      "cr_title_en": "Motorcycle Diaries 1",
+      "tmdb_tv": 276288,
+      "season": 2,
+      "episode": 7,
+      "tmdb_air_date": "2026-11-15",
+      "tmdb_name_en": "Motorcycle Diaries 1",
+      "ar_name": "يوميات دراجة نارية 1",
+      "ar_overview": "رحلةٌ ليليةٌ غامضةٌ تجمعُ كوشيبا بهِيكارو نحو البحر، فما السرُّ الدفينُ وراءَ دفترِ الذكريات؟",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GE00384222JAJP",
+      "cr_season": 2,
+      "cr_episode": 8,
+      "cr_label": "8",
+      "cr_air_date": "2026-11-22",
+      "cr_title_en": "Motorcycle Diaries 2",
+      "tmdb_tv": 276288,
+      "season": 2,
+      "episode": 8,
+      "tmdb_air_date": "2026-11-22",
+      "tmdb_name_en": "Motorcycles Diaries 2",
+      "ar_name": "يوميات دراجة نارية 2",
+      "ar_overview": "تقود كوشيبا هِيكارو في رحلةٍ ليليّة عاصفة، لكشف سرّ أمنيةٍ أخيرة تُعيد إحياء الماضي!",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=0.98"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GE00384223JAJP",
+      "cr_season": 2,
+      "cr_episode": 9,
+      "cr_label": "9",
+      "cr_air_date": "2026-11-29",
+      "cr_title_en": "Wandering Bird",
+      "tmdb_tv": 276288,
+      "season": 2,
+      "episode": 9,
+      "tmdb_air_date": "2026-11-29",
+      "tmdb_name_en": "Wandering Bird",
+      "ar_name": "طائرٌ هائم",
+      "ar_overview": "بين دفء مطعم تومي وحكمة سارا، يواجه القاتل ماردوخ مفاجأةً تزلزل قناعاته وتختبر إنسانيّته!",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GE00384224JAJP",
+      "cr_season": 2,
+      "cr_episode": 10,
+      "cr_label": "10",
+      "cr_air_date": "2026-12-06",
+      "cr_title_en": "Birthday Song 1",
+      "tmdb_tv": 276288,
+      "season": 2,
+      "episode": 10,
+      "tmdb_air_date": "2026-12-06",
+      "tmdb_name_en": "Birthday Song 1",
+      "ar_name": "أغنية عيد الميلاد 1",
+      "ar_overview": "تخوض سارا وكوشيبا وإيكورو مهمّةً استثنائيّة، بينما توقظ مصادفةٌ عابرة حنين الماضي مع ميكا!",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ],
+  "needs_review": [],
+  "unmatched": [],
+  "already_done": 0,
+  "specials_skipped": [],
+  "canon_map": ""
+}

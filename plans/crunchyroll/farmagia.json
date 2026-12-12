@@ -1,0 +1,335 @@
+{
+  "version": 1,
+  "name": "farmagia",
+  "source": "crunchyroll",
+  "series_id": "GP5HJ8447",
+  "series_slug": "farmagia",
+  "series_title": "Farmagia",
+  "tmdb_tv": 257609,
+  "tmdb_name": "Farmagia",
+  "tmdb_popularity": 9.7939,
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T06:39:24+00:00",
+  "stats": {
+    "to_fill": 10,
+    "needs_review": 2,
+    "unmatched": 0,
+    "already_done": 0,
+    "no_arabic_text": 0,
+    "specials_skipped": 0
+  },
+  "entries": [
+    {
+      "cr_episode_id": "GPWU8J2W9",
+      "cr_season": 1,
+      "cr_episode": 1,
+      "cr_label": "1",
+      "cr_air_date": "2025-01-10",
+      "cr_title_en": "The Seeds of War",
+      "tmdb_tv": 257609,
+      "season": 1,
+      "episode": 1,
+      "tmdb_air_date": "2025-01-10",
+      "tmdb_name_en": "The Beginning of Chaos",
+      "ar_name": "بذور الحرب",
+      "ar_overview": "في عالم فيليسيداد السُفلي، يُحاول تين، برفقة جنيهِ لوكي-لو، أن يُصبح فارماغيا قويًا وينضمَّ إلى أوراسيون سيس، لكنَّ أحداثًا مُفاجئة تُهدّدُ مُستقبل الجميع.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=0.53"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G8WU7VQDV",
+      "cr_season": 1,
+      "cr_episode": 3,
+      "cr_label": "3",
+      "cr_air_date": "2025-01-24",
+      "cr_title_en": "Reunion in Enemy Territory",
+      "tmdb_tv": 257609,
+      "season": 1,
+      "episode": 3,
+      "tmdb_air_date": "2025-01-24",
+      "tmdb_name_en": "Reunion in Enemy Territory",
+      "ar_name": "لمّ شمل في منطقة العدوّ",
+      "ar_overview": "يُواجه إميرو صديقه تين في برفيكتوس مُجبرًا على قتاله في سبيل تحقيق مُثُل ماناس، بينما يبحثُ تين عن طريقةٍ لإعادةِ إميرو إلى دار الأيتام.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GZ7UD357M",
+      "cr_season": 1,
+      "cr_episode": 4,
+      "cr_label": "4",
+      "cr_air_date": "2025-01-31",
+      "cr_title_en": "The Ties That Bind",
+      "tmdb_tv": 257609,
+      "season": 1,
+      "episode": 4,
+      "tmdb_air_date": "2025-01-31",
+      "tmdb_name_en": "Uniting Bonds",
+      "ar_name": "الروابط التي تجمعنا",
+      "ar_overview": "يُواجه تين وأصدقاؤه إميرو الذي انضمّ إلى ماناس في تجاربه المُظلمة، ويكتشفون سرّ \"التغذية\" وتحوّل ماناس إلى نصف وحش مُرعب.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=0.39"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GD9UEZ0NV",
+      "cr_season": 1,
+      "cr_episode": 5,
+      "cr_label": "5",
+      "cr_air_date": "2025-02-07",
+      "cr_title_en": "To the City of Muscle",
+      "tmdb_tv": 257609,
+      "season": 1,
+      "episode": 5,
+      "tmdb_air_date": "2025-02-07",
+      "tmdb_name_en": "To the City of Muscles",
+      "ar_name": "مدينة العضلات",
+      "ar_overview": "تين ولي وتشيكا يتوجّهون إلى راهاتلوك في مهمّةٍ سرّيّة، لكنّ انشغالهم بالبحث عن إميرو يُؤدّي إلى مُواجهاتٍ غير مُتوقّعة.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=0.98"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G50UMN32G",
+      "cr_season": 1,
+      "cr_episode": 7,
+      "cr_label": "7",
+      "cr_air_date": "2025-02-21",
+      "cr_title_en": "The Price of Truth",
+      "tmdb_tv": 257609,
+      "season": 1,
+      "episode": 7,
+      "tmdb_air_date": "2025-02-21",
+      "tmdb_name_en": "In return for the Truth",
+      "ar_name": "ثمنُ الحقيقة",
+      "ar_overview": "تُواجه تنانين سينتفلت تحدّيًا جديدًا مع اكتشاف لعنة آرشي وظهور أحد أفراد أوراسيون سيس، ليسان، في غابات أفريون.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=0.44"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GWDU7MZ9Z",
+      "cr_season": 1,
+      "cr_episode": 8,
+      "cr_label": "8",
+      "cr_air_date": "2025-02-28",
+      "cr_title_en": "The Chosen One",
+      "tmdb_tv": 257609,
+      "season": 1,
+      "episode": 8,
+      "tmdb_air_date": "2025-02-28",
+      "tmdb_name_en": "The Chosen Ones",
+      "ar_name": "المُختار",
+      "ar_overview": "مواجهةٌ في سونريسا تكشفُ خيانةً وتُمهّدُ لمحادثاتِ سلام.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=0.97"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GG1UX5PMK",
+      "cr_season": 1,
+      "cr_episode": 9,
+      "cr_label": "9",
+      "cr_air_date": "2025-03-07",
+      "cr_title_en": "The Three Angels",
+      "tmdb_tv": 257609,
+      "season": 1,
+      "episode": 9,
+      "tmdb_air_date": "2025-03-07",
+      "tmdb_name_en": "The Three Angels",
+      "ar_name": "الملائكة الثلاثة",
+      "ar_overview": "مؤامرة مدبّرة تهدّد فيليسيداد، وحقائق صادمة تكشف عن ماضي دنترو وأصول تين وأصدقائه.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G0DUMWE3Q",
+      "cr_season": 1,
+      "cr_episode": 10,
+      "cr_label": "10",
+      "cr_air_date": "2025-03-14",
+      "cr_title_en": "Through the Darkness",
+      "tmdb_tv": 257609,
+      "season": 1,
+      "episode": 10,
+      "tmdb_air_date": "2025-03-14",
+      "tmdb_name_en": "Through the Darkness",
+      "ar_name": "من جوف الظُّلمة",
+      "ar_overview": "مواجهة مثيرة بين تين وأصدقائه ولوريل حاصدة الأرواح، مع اقتراب مهرجان الحصاد العظيم.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GEVUW3VPP",
+      "cr_season": 1,
+      "cr_episode": 11,
+      "cr_label": "11",
+      "cr_air_date": "2025-03-21",
+      "cr_title_en": "A Brother's Path",
+      "tmdb_tv": 257609,
+      "season": 1,
+      "episode": 11,
+      "tmdb_air_date": "2025-03-21",
+      "tmdb_name_en": "The Path of the Brother",
+      "ar_name": "دربُ أخٍ",
+      "ar_overview": "يتحوّل أنزار إلى عدوّ، فيُضطرّ تين وأصدقاؤه لمواجهة محنة جديدة.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=0.46"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G7PU32N5W",
+      "cr_season": 1,
+      "cr_episode": 12,
+      "cr_label": "12",
+      "cr_air_date": "2025-03-28",
+      "cr_title_en": "The Dragons of Centvelt",
+      "tmdb_tv": 257609,
+      "season": 1,
+      "episode": 12,
+      "tmdb_air_date": "2025-03-28",
+      "tmdb_name_en": "Dragons of Centvelt",
+      "ar_name": "تنانين سينتفلت",
+      "ar_overview": "يواجه تين وأصدقاؤه ديلوكولوم في معركة مصيرية لإنقاذ فيليسيداد، ويكتشفون أسرارًا مذهلة تغير مجريات الأحداث.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=0.91"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ],
+  "needs_review": [
+    {
+      "cr_episode_id": "G2XUN1P2X",
+      "cr_season": 1,
+      "cr_episode": 2,
+      "cr_label": "2",
+      "cr_air_date": "2025-01-17",
+      "cr_title_en": "Avrion in Revolt",
+      "tmdb_tv": 257609,
+      "season": 1,
+      "episode": 2,
+      "tmdb_air_date": "2025-01-17",
+      "tmdb_name_en": "Rebellion of Avrion",
+      "ar_name": "أفريون في ثورة",
+      "ar_overview": "معركةٌ في فيليسيداد! تين ولي يُواجهان زاناس، وناريس تُعلنُ ثورةً، ومهمةٌ خطيرةٌ بانتظارِ فريقٍ صغير.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=0.34"
+      ],
+      "canon": null,
+      "reason": "match not confirmed by air date + title/number"
+    },
+    {
+      "cr_episode_id": "GQJUM08DM",
+      "cr_season": 1,
+      "cr_episode": 6,
+      "cr_label": "6",
+      "cr_air_date": "2025-02-14",
+      "cr_title_en": "Over My Dead Body",
+      "tmdb_tv": 257609,
+      "season": 1,
+      "episode": 6,
+      "tmdb_air_date": "2025-02-14",
+      "tmdb_name_en": "Beyond the Corpses",
+      "ar_name": "ما دام فيّ عرق ينبض",
+      "ar_overview": "يواجه فارماغيا أفريون تحدّيًا كبيرًا في راهاتلوك، ويكتشفون خطّةً مفاجئة من كوربوس قد تغيّر مستقبل القارّة.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=0.23"
+      ],
+      "canon": null,
+      "reason": "match not confirmed by air date + title/number"
+    }
+  ],
+  "unmatched": [],
+  "already_done": 0,
+  "specials_skipped": [],
+  "canon_map": ""
+}

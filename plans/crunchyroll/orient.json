@@ -1,0 +1,644 @@
+{
+  "version": 1,
+  "name": "orient",
+  "source": "crunchyroll",
+  "series_id": "GVDHX8PMM",
+  "series_slug": "orient",
+  "series_title": "ORIENT",
+  "tmdb_tv": 115911,
+  "tmdb_name": "Orient",
+  "tmdb_popularity": 11.8158,
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T06:39:41+00:00",
+  "stats": {
+    "to_fill": 21,
+    "needs_review": 3,
+    "unmatched": 0,
+    "already_done": 0,
+    "no_arabic_text": 0,
+    "specials_skipped": 0
+  },
+  "entries": [
+    {
+      "cr_episode_id": "GJWU2XP5Z",
+      "cr_season": 1,
+      "cr_episode": 1,
+      "cr_label": "1",
+      "cr_air_date": "2022-01-06",
+      "cr_title_en": "Musashi & Kojiro",
+      "tmdb_tv": 115911,
+      "season": 1,
+      "episode": 1,
+      "tmdb_air_date": "2022-01-06",
+      "tmdb_name_en": "Musashi & Kojiro",
+      "ar_name": "موساشي وكوجيرو",
+      "ar_overview": "يحين حفل الدخول لمدرسة تدريب عمال المناجم ويستعد موساشي لتحقيق حلمه بدعوة صديق طفولته كوجيرو لتشكيل فرقة بوشي وترك البلدة للقضاء على زعماء الأوني",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GN7UD78P4",
+      "cr_season": 1,
+      "cr_episode": 2,
+      "cr_label": "2",
+      "cr_air_date": "2022-01-13",
+      "cr_title_en": "Bushi's Pride",
+      "tmdb_tv": 115911,
+      "season": 1,
+      "episode": 2,
+      "tmdb_air_date": "2022-01-13",
+      "tmdb_name_en": "Bushi's Pride",
+      "ar_name": "فخر البوشي",
+      "ar_overview": "ينطلق كوجيرو وموساشي في أول مهمة لهما لقتل الأوني لكنّ فرقة بوشي تاكيدا تتدخل وتسلبهم تلك الفرصة",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GK9U3495D",
+      "cr_season": 1,
+      "cr_episode": 3,
+      "cr_label": "3",
+      "cr_air_date": "2022-01-20",
+      "cr_title_en": "The Outside World",
+      "tmdb_tv": 115911,
+      "season": 1,
+      "episode": 3,
+      "tmdb_air_date": "2022-01-20",
+      "tmdb_name_en": "The Outside World",
+      "ar_name": "العالم الخارجيّ",
+      "ar_overview": "ينتزع تاكيدا جائزة قتل الكيشين من موساشي ويخبره أنه غير مستعد للقتال بعد مما يثير غضبه",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GMKUX4N8Q",
+      "cr_season": 1,
+      "cr_episode": 4,
+      "cr_label": "4",
+      "cr_air_date": "2022-01-27",
+      "cr_title_en": "The Kosameda Band",
+      "tmdb_tv": 115911,
+      "season": 1,
+      "episode": 4,
+      "tmdb_air_date": "2022-01-27",
+      "tmdb_name_en": "The Kosameda Band",
+      "ar_name": "فرقة كوساميدا",
+      "ar_overview": "تقوم فتاة غريبة بسرقة دراجة كوجيرو فيقوم بملاحقتها رفقة موساشي ليكتشفا أنها عضوة في فرقة كوساميدا المريبة",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GVWU0Z3Q7",
+      "cr_season": 1,
+      "cr_episode": 5,
+      "cr_label": "5",
+      "cr_air_date": "2022-02-03",
+      "cr_title_en": "Choosing Tomorrow",
+      "tmdb_tv": 115911,
+      "season": 1,
+      "episode": 5,
+      "tmdb_air_date": "2022-02-03",
+      "tmdb_name_en": "Choosing Tomorrow",
+      "ar_name": "اختيار الغد",
+      "ar_overview": "يقترب سرب الأوني وتقرر تسوغومي عصيان أوامر والدها ومساعدة السكان على الهرب",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G31UX350N",
+      "cr_season": 1,
+      "cr_episode": 6,
+      "cr_label": "6",
+      "cr_air_date": "2022-02-10",
+      "cr_title_en": "Getting Stronger",
+      "tmdb_tv": 115911,
+      "season": 1,
+      "episode": 6,
+      "tmdb_air_date": "2022-02-10",
+      "tmdb_name_en": "Getting Stronger",
+      "ar_name": "أن تصبح أقوى",
+      "ar_overview": "تنضم تسوغومي لكوجيرو ومويساشي في رحلتهم للبحث عن الأوني ويتعرفون على سيوف كيتيتسو التي سيحتاجونها لقتل الكيشين",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GPWUK534N",
+      "cr_season": 1,
+      "cr_episode": 7,
+      "cr_label": "7",
+      "cr_air_date": "2022-02-17",
+      "cr_title_en": "You Can't Survive Underwater",
+      "tmdb_tv": 115911,
+      "season": 1,
+      "episode": 7,
+      "tmdb_air_date": "2022-02-17",
+      "tmdb_name_en": "You Can't Survive Underwater",
+      "ar_name": "لا يمكنك العيش تحت الماء",
+      "ar_overview": "يذهب موساشي وكوجيرو إلى مزاد سيوف كيتيتسو ويخوضان اختبار السيف ليصبحا بوشي",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G2XU03MW1",
+      "cr_season": 1,
+      "cr_episode": 8,
+      "cr_label": "8",
+      "cr_air_date": "2022-02-24",
+      "cr_title_en": "The Obsidian Goddess",
+      "tmdb_tv": 115911,
+      "season": 1,
+      "episode": 8,
+      "tmdb_air_date": "2022-02-24",
+      "tmdb_name_en": "The Obsidian Goddess",
+      "ar_name": "إلاهة السبج",
+      "ar_overview": "يلتقي موساشي مجددا بالشخص الذي يملك حجارة سوداء بداخله مثله ويجبره على اتخاذ قرار فظيع",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G8WUNWK8P",
+      "cr_season": 1,
+      "cr_episode": 9,
+      "cr_label": "9",
+      "cr_air_date": "2022-03-03",
+      "cr_title_en": "A Bushi's Way of Life",
+      "tmdb_tv": 115911,
+      "season": 1,
+      "episode": 9,
+      "tmdb_air_date": "2022-03-03",
+      "tmdb_name_en": "A Bushi's Way of Life",
+      "ar_name": "نهج حياة البوشي",
+      "ar_overview": "يخرج موساشي من الهوة بعدما تسحبه ناناو فيتجه مباشرة لمساعدة كوجيرو وتسوغومي اللذان هوجما من قبل صائد السيوف",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GZ7UVXW8V",
+      "cr_season": 1,
+      "cr_episode": 10,
+      "cr_label": "10",
+      "cr_air_date": "2022-03-10",
+      "cr_title_en": "The Goddess's Power",
+      "tmdb_tv": 115911,
+      "season": 1,
+      "episode": 10,
+      "tmdb_air_date": "2022-03-10",
+      "tmdb_name_en": "The Goddess's Power",
+      "ar_name": "قوّة الإلاهة",
+      "ar_overview": "تظهر إلاهة السبج أمام الجميع بعدما يتعرض موساشي لخطر الموت وتريه طريقة استخدام قوتها",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G4VUQJ73E",
+      "cr_season": 1,
+      "cr_episode": 13,
+      "cr_label": "13",
+      "cr_air_date": "2022-07-12",
+      "cr_title_en": "The Uesugi Band",
+      "tmdb_tv": 115911,
+      "season": 1,
+      "episode": 13,
+      "tmdb_air_date": "2022-07-12",
+      "tmdb_name_en": "The Uesugi Band",
+      "ar_name": "فرقة أويسوغي",
+      "ar_overview": "يصل ماساشي ورفقاؤه إلى حيث تتواجد فرقة أويسوغي ليكتشفوا أنّ من المستحيل لقاء زعيمهم من أجل سؤاله عن والد كوجيرو",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G14U40P30",
+      "cr_season": 1,
+      "cr_episode": 14,
+      "cr_label": "14",
+      "cr_air_date": "2022-07-19",
+      "cr_title_en": "Shipboard Disgrace",
+      "tmdb_tv": 115911,
+      "season": 1,
+      "episode": 14,
+      "tmdb_air_date": "2022-07-19",
+      "tmdb_name_en": "Humiliation On-board",
+      "ar_name": "عار على متن السفينة",
+      "ar_overview": "ينطلق موساشي في أول بعثة لقتل الأوني الصغرى ويتفاجأ بالقوة الحقيقية للبوشي وقادتهم",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=0.37"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GJWU2G1M3",
+      "cr_season": 1,
+      "cr_episode": 15,
+      "cr_label": "15",
+      "cr_air_date": "2022-07-26",
+      "cr_title_en": "Equals",
+      "tmdb_tv": 115911,
+      "season": 1,
+      "episode": 15,
+      "tmdb_air_date": "2022-07-26",
+      "tmdb_name_en": "Equals",
+      "ar_name": "متساوون",
+      "ar_overview": "بينما يتدرب موساشي على استدعاء طاقة الصيف، يتصل مع ميتشيرو وتظهر على حقيقتها فيلقى عليهما القبض بتهمة التجسّس",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GN7UD9JZQ",
+      "cr_season": 1,
+      "cr_episode": 16,
+      "cr_label": "16",
+      "cr_air_date": "2022-08-02",
+      "cr_title_en": "The War God's Mantle",
+      "tmdb_tv": 115911,
+      "season": 1,
+      "episode": 16,
+      "tmdb_air_date": "2022-08-02",
+      "tmdb_name_en": "The War God's Mantle",
+      "ar_name": "عباءة إله الحرب",
+      "ar_overview": "تقوم الأوني بشنّ هجوم على الجزيرة بعد تحديد موقع إلاهة السبج لكن بوشي أويسوغي يتدخلون لمواجهتهم",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GK9U30NZX",
+      "cr_season": 1,
+      "cr_episode": 17,
+      "cr_label": "17",
+      "cr_air_date": "2022-08-09",
+      "cr_title_en": "Memories of Stone",
+      "tmdb_tv": 115911,
+      "season": 1,
+      "episode": 17,
+      "tmdb_air_date": "2022-08-09",
+      "tmdb_name_en": "Memories of Stone",
+      "ar_name": "ذكريات الحجر",
+      "ar_overview": "يظهر شيرو مجددا أمام موساشي في هجوم مباغت على قصر اويسوغي ثم يرسله لقلب جزيرة أواجي لمواجهة والد ميتشيرو",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GMKUX73ZG",
+      "cr_season": 1,
+      "cr_episode": 18,
+      "cr_label": "18",
+      "cr_air_date": "2022-08-16",
+      "cr_title_en": "Tactician Battle",
+      "tmdb_tv": 115911,
+      "season": 1,
+      "episode": 18,
+      "tmdb_air_date": "2022-08-16",
+      "tmdb_name_en": "Tactician Battle",
+      "ar_name": "معركة المخططة الحربية",
+      "ar_overview": "تدور حرب تخطيطية ما بين المخططين الحربيّين لكلا الجهتين، الأويسوغي والكلاب السوداء. فمن سينتصر بذكائه يا ترى؟",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GVWU052VW",
+      "cr_season": 1,
+      "cr_episode": 19,
+      "cr_label": "19",
+      "cr_air_date": "2022-08-23",
+      "cr_title_en": "A Matter of Trust",
+      "tmdb_tv": 115911,
+      "season": 1,
+      "episode": 19,
+      "tmdb_air_date": "2022-08-23",
+      "tmdb_name_en": "A Matter of Trust",
+      "ar_name": "مسألة ثقة",
+      "ar_overview": "يتواجه كانيتاتسو مجددا ضدّ سيروكو ويعزم على الانتقام لما فعله له بينما يتواجه ناوتورا ضدّ شيرو ويكتشف سرّ لون سيفه",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G31UXD2P4",
+      "cr_season": 1,
+      "cr_episode": 20,
+      "cr_label": "20",
+      "cr_air_date": "2022-08-30",
+      "cr_title_en": "Leaving Your Mark",
+      "tmdb_tv": 115911,
+      "season": 1,
+      "episode": 20,
+      "tmdb_air_date": "2022-08-30",
+      "tmdb_name_en": "Leaving Your Mark",
+      "ar_name": "ترك بصمتك",
+      "ar_overview": "يتواجه ناوتورا ضدّ شيرو بينما تذهب فرقة موساشي للبحث عن والد ميتشيرو",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GPWUK4XQ9",
+      "cr_season": 1,
+      "cr_episode": 21,
+      "cr_label": "21",
+      "cr_air_date": "2022-09-06",
+      "cr_title_en": "Clash of the Shimazu",
+      "tmdb_tv": 115911,
+      "season": 1,
+      "episode": 21,
+      "tmdb_air_date": "2022-09-06",
+      "tmdb_name_en": "Clash of the Shimazu",
+      "ar_name": "خلاف الشيمازو",
+      "ar_overview": "يقع خلاف بين أفراد الشيمازو بعد معركتهم ضدّ الأوني الجديد ويرفضون اتباع أوامر أكيهيرو",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G2XU0WV5X",
+      "cr_season": 1,
+      "cr_episode": 22,
+      "cr_label": "22",
+      "cr_air_date": "2022-09-13",
+      "cr_title_en": "Older and Younger Brothers",
+      "tmdb_tv": 115911,
+      "season": 1,
+      "episode": 22,
+      "tmdb_air_date": "2022-09-13",
+      "tmdb_name_en": "Older and Younger Brothers",
+      "ar_name": "الأخ الأكبر والأصغر",
+      "ar_overview": "يحاول موساشي مساعدة الإخوة على استعادة رابطهم بعد سوء التفاهم والسعي للقضاء على ياماتا نو أوروتشي مع بعض",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G8WUN8P2V",
+      "cr_season": 1,
+      "cr_episode": 23,
+      "cr_label": "23",
+      "cr_air_date": "2022-09-20",
+      "cr_title_en": "Greatsword of the Black Goddess",
+      "tmdb_tv": 115911,
+      "season": 1,
+      "episode": 23,
+      "tmdb_air_date": "2022-09-20",
+      "tmdb_name_en": "Greatsword of the Black Goddess",
+      "ar_name": "سيف الإلاهة السوداء العظيم",
+      "ar_overview": "يتضح أنّ والد ميتشيرو لا يزال على قيد الحياة وقد حول ابنته إلى سيف يمتص طاقة السيوف فيحاول الجميع مواجهته",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ],
+  "needs_review": [
+    {
+      "cr_episode_id": "GVWU0J7K8",
+      "cr_season": 1,
+      "cr_episode": 11,
+      "cr_label": "11",
+      "cr_air_date": "2022-03-24",
+      "cr_title_en": "What's in a Katana",
+      "tmdb_tv": 115911,
+      "season": 1,
+      "episode": 12,
+      "tmdb_air_date": "2022-03-24",
+      "tmdb_name_en": "Where This Road Leads",
+      "ar_name": "ما يحتويه كاتانا",
+      "ar_overview": "تختفي إلاهة السبج بداخل موساشي لتغوص في سبات عميق بينما يحاول اختبار السيف مجددا ليعثر على لونه الخاص",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_diff",
+        "title_sim=0.36"
+      ],
+      "canon": null,
+      "reason": "match not confirmed by air date + title/number"
+    },
+    {
+      "cr_episode_id": "G31UXQ4G8",
+      "cr_season": 1,
+      "cr_episode": 12,
+      "cr_label": "12",
+      "cr_air_date": "2022-03-24",
+      "cr_title_en": "Where This Road Leads",
+      "tmdb_tv": 115911,
+      "season": 1,
+      "episode": 12,
+      "tmdb_air_date": "2022-03-24",
+      "tmdb_name_en": "Where This Road Leads",
+      "ar_name": "إلى حيث يؤدي هذا الطريق",
+      "ar_overview": "يتجه موساشي مع فرقته شرقا ليكتشفا فرقة بوشي في مهمة كبيرة تقتضي هزيمة أكبر بوشي على وجه الأرض",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "reason": "two Crunchyroll episodes map to the same TMDB episode (GVWU0J7K8)"
+    },
+    {
+      "cr_episode_id": "GZ7UV8MPM",
+      "cr_season": 1,
+      "cr_episode": 24,
+      "cr_label": "24",
+      "cr_air_date": "2022-09-27",
+      "cr_title_en": "A Vow",
+      "tmdb_tv": 115911,
+      "season": 1,
+      "episode": 24,
+      "tmdb_air_date": "2022-09-27",
+      "tmdb_name_en": "Oath",
+      "ar_name": "نذر",
+      "ar_overview": "تنتهي آخر معركة ضدّ الكيشين ويقام حفل تكريم للبوشي لكنّ أعضاء السبج الثمانية يستعدون لشن هجوم آخر عما قريب",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=0.22"
+      ],
+      "canon": null,
+      "reason": "match not confirmed by air date + title/number"
+    }
+  ],
+  "unmatched": [],
+  "already_done": 0,
+  "specials_skipped": [],
+  "canon_map": ""
+}

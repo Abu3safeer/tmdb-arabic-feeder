@@ -1,0 +1,730 @@
+{
+  "version": 1,
+  "name": "air-master",
+  "source": "crunchyroll",
+  "series_id": "G6X0427EY",
+  "series_slug": "air-master",
+  "series_title": "Air Master",
+  "tmdb_tv": 34698,
+  "tmdb_name": "Air Master",
+  "tmdb_popularity": 12.1885,
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T06:39:13+00:00",
+  "stats": {
+    "to_fill": 27,
+    "needs_review": 0,
+    "unmatched": 0,
+    "already_done": 0,
+    "no_arabic_text": 0,
+    "specials_skipped": 0
+  },
+  "entries": [
+    {
+      "cr_episode_id": "GY4PZMP06",
+      "cr_season": 1,
+      "cr_episode": 1,
+      "cr_label": "1",
+      "cr_air_date": "2003-04-02",
+      "cr_title_en": "Fly! Air Master",
+      "tmdb_tv": 34698,
+      "season": 1,
+      "episode": 1,
+      "tmdb_air_date": "2003-04-01",
+      "tmdb_name_en": "Fly! Air Master",
+      "ar_name": "حلِّقي! يا سيّدة الهواء",
+      "ar_overview": "ماكي أيكاوا هي شخصية طويلة ذات قوام يصلح لأن تكون عارضة أزياء لكنها أيضاً هادئة وتبدو كفتاة مدرسة ثانوية عادية. غير أن نمط حياتها يتضمن قتال شوارع في أزقّة وشوارع طوكيو الخلفيّة. لم تنهزم في معركة قطّ، لكنها اعتزلت القتال وأخذت تبحث عن حياة طبيعية مع مجموعة من طالبات ثانوية توماتو بعد أن ضربت شخصاً حاول الاعتداء على الفتيات. تقع معركة قوية لاحقاً بين ماكي وشخص يدعى لوتشا ماستر.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GR4PZM2QY",
+      "cr_season": 1,
+      "cr_episode": 2,
+      "cr_label": "2",
+      "cr_air_date": "2003-04-09",
+      "cr_title_en": "Howl! Kaori Sakiyama",
+      "tmdb_tv": 34698,
+      "season": 1,
+      "episode": 2,
+      "tmdb_air_date": "2003-04-08",
+      "tmdb_name_en": "Get Over! Sakiyama Kaori",
+      "ar_name": "اصرخي! يا ساكياما كاوري",
+      "ar_overview": "توافق كافّة الفتيات وبالإجماع على ضمّ ماكي لشلّتهم. تتضمن المجموعة يو وميتشيرو ومينا ورينغي. لُقّبت ماكي بماكي-تشان. تخطّط الفتيات للذهاب إلى مسبح حيث يتمكنّ من التباهي ببعض ملابس السباحة الجديدة. تأتيهن فتاة تدعى كاوري ساكياما وتشعر بالغيرة فتتحدّاهن في سباق سباحة.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=0.52"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GRJ0517XY",
+      "cr_season": 1,
+      "cr_episode": 3,
+      "cr_label": "3",
+      "cr_air_date": "2003-04-16",
+      "cr_title_en": "Challenge! Shinnosuke Tokita",
+      "tmdb_tv": 34698,
+      "season": 1,
+      "episode": 3,
+      "tmdb_air_date": "2003-04-15",
+      "tmdb_name_en": "Challenge! Tokita Shinnokse",
+      "ar_name": "تحدٍّ! توكيتا شينّوسكي",
+      "ar_overview": "يو وميتشيرو ومينا ورينغي وماكي يذهبن إلى شيبويا. أثناء تواجدهن في الشارع، شاب يدعى شينّوسكي توكيتا هدفه كان هزيمة سيّدة الهواء يطلب التحدّي. هذا الرجل الذي تحدّى ماكي يحمل سلاحاً يدعى سانسيتسكون، سلاح مميت تدرّب به منذ كان في سنّ الخامسة. قبل أن تبدأ المعركة مع شينّوسكي، تظهر كاوري ساكياما بشكل غير متوقّع لتتحدّى ماكي في أول معركة بينهما.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=0.68"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GY5P5X25Y",
+      "cr_season": 1,
+      "cr_episode": 4,
+      "cr_label": "4",
+      "cr_air_date": "2003-04-23",
+      "cr_title_en": "Stand out! Tsukio and Reiichi",
+      "tmdb_tv": 34698,
+      "season": 1,
+      "episode": 4,
+      "tmdb_air_date": "2003-04-22",
+      "tmdb_name_en": "Stand Out! Tsukio and Reiichi",
+      "ar_name": "البارِزان! تسكيو وريتشي",
+      "ar_overview": "بعد القتال معاً، شعر شينّوسكي بالدهشة من قدرات ماكي فقرّر أنه هو يريد أيضاً أن يصبح مقاتل شوارع. تحسّ مينا بمشاعر شينّوسكي تجاه ماكي فتشعر بالغيرة. الأحداث الأخيرة أثارت بعض الضجيج لدى مقاتلي الشوارع ممّا دفع بشخص يُدعى ريتشي بالظهور فجأة ليقدّم نفسه كمُتحدٍّ. يجيد ريتشي ركوب الدرّاجة الهوائيّة ويقاتل بها ببراعة. في وقت لاحق، أعزّ صديق لريتشي، تسكيو، يقدّم نفسه كمُتحدٍّ لسيّدة الهواء أيضاً.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GRG53911R",
+      "cr_season": 1,
+      "cr_episode": 5,
+      "cr_label": "5",
+      "cr_air_date": "2003-04-30",
+      "cr_title_en": "Sing! Julietta Sakamoto",
+      "tmdb_tv": 34698,
+      "season": 1,
+      "episode": 5,
+      "tmdb_air_date": "2003-04-29",
+      "tmdb_name_en": "Cry! Sakamoto Juliet",
+      "ar_name": "غنِّي! جولييتا ساكاموتو",
+      "ar_overview": "تُجابَه ماكي بواسطة رجل يُدعى جولييتا ساكاموتو والذي يعرفه تسكيو ويعتبره رجلاً قوياً. لكن يبدو أن جولييتا هذا مولع بماكي ويحبّها حبّاً شديداً ممّا يثير غيرة مينا كالعادة.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=0.44"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GREXNKVXY",
+      "cr_season": 1,
+      "cr_episode": 6,
+      "cr_label": "6",
+      "cr_air_date": "2003-05-07",
+      "cr_title_en": "Ride it! Maki",
+      "tmdb_tv": 34698,
+      "season": 1,
+      "episode": 6,
+      "tmdb_air_date": "2003-05-06",
+      "tmdb_name_en": "Ride it Maki!",
+      "ar_name": "اندفعي! يا ماكي",
+      "ar_overview": "تحاول ماكي أن تحسم مشاعرها تجاه خصمها المنجذب إليها جولييت هائمةً مذهولةً بينما تحاول صديقاتها الاتّصال بها.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G69V4MD3Y",
+      "cr_season": 1,
+      "cr_episode": 7,
+      "cr_label": "7",
+      "cr_air_date": "2003-05-14",
+      "cr_title_en": "I Won't Let Me Say That Again!!",
+      "tmdb_tv": 34698,
+      "season": 1,
+      "episode": 7,
+      "tmdb_air_date": "2003-05-13",
+      "tmdb_name_en": "Don't Make Me Say It Twice!",
+      "ar_name": "لا تدعني أكرّر كلامي!",
+      "ar_overview": "تسهب ماكي في النوم في يوم معركتها ضدّ جولييتا فيحلّ مكانها شيرو، بينما تواجه ماكي متحدّياً آخر لتسارع إلى موقع المعركة.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=0.62"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G64PZMV0R",
+      "cr_season": 1,
+      "cr_episode": 8,
+      "cr_label": "8",
+      "cr_air_date": "2003-05-21",
+      "cr_title_en": "Resound! Mina Nakanotani",
+      "tmdb_tv": 34698,
+      "season": 1,
+      "episode": 8,
+      "tmdb_air_date": "2003-05-20",
+      "tmdb_name_en": "Roar! Nakanotani Mina",
+      "ar_name": "جلجِلي! يا ناكانوتاني مينا",
+      "ar_overview": "تخرج الفتيات معاً للتنزّه في الشاطئ حيث تُشرِك رينغي صديقتها الخجولة مينا في مسابقة ملكة الشاطئ وتشارك ماكي في بطولة مصارعة حرّة.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=0.65"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G6J051W3R",
+      "cr_season": 1,
+      "cr_episode": 9,
+      "cr_label": "9",
+      "cr_air_date": "2003-05-28",
+      "cr_title_en": "Go! Black Alliance of Justice and Sincerity",
+      "tmdb_tv": 34698,
+      "season": 1,
+      "episode": 9,
+      "tmdb_air_date": "2003-05-27",
+      "tmdb_name_en": "Go! Black Alliance Of Justice And Sincerity",
+      "ar_name": "حلف الصّدق والعدالة الأسود",
+      "ar_overview": "تصل عصابة تدعى حلف العدالة والصدق الأسود إلى طوكيو لخوض معارك مع مقاتلين محلّين. تتملّق المجموعة لمينا، لكن يحدث بعد ذلك أمر غير متوقّع.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G6KEGX986",
+      "cr_season": 1,
+      "cr_episode": 10,
+      "cr_label": "10",
+      "cr_air_date": "2003-06-04",
+      "cr_title_en": "Blaze! Kinjiro Kitaeda",
+      "tmdb_tv": 34698,
+      "season": 1,
+      "episode": 10,
+      "tmdb_air_date": "2003-06-03",
+      "tmdb_name_en": "Blaze! Kitaeda Kinjiro",
+      "ar_name": "اشتعِل! يا كيتايدا كينجيرو",
+      "ar_overview": "تُنفّذ مهمّة إنقاذ وذلك لاستعادة مينا من قبضةِ الحلف الأسود. لكن ليس كلّ شيء يسير على ما يُرام. حيث تتعرّض المهمّة لمطبّات وعوائق.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=0.62"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GRVD0EWPR",
+      "cr_season": 1,
+      "cr_episode": 11,
+      "cr_label": "11",
+      "cr_air_date": "2003-06-11",
+      "cr_title_en": "Beat it in! Maki Vs. Kinjiro",
+      "tmdb_tv": 34698,
+      "season": 1,
+      "episode": 11,
+      "tmdb_air_date": "2003-06-10",
+      "tmdb_name_en": "A Fight To Remember! Maki Vs. Kinjirou",
+      "ar_name": "اِسحَق! ماكي ضدّ كينجيرو",
+      "ar_overview": "ماكي تواجه الحلف الأسود وذلك ثأراً وردّاً للاعتبار على قيامهم باختطاف مينا. هل تتمكّن ماكي من تحقيق ثأرها يا ترى؟",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=0.58"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G6P5KXWQ6",
+      "cr_season": 1,
+      "cr_episode": 12,
+      "cr_label": "12",
+      "cr_air_date": "2003-06-18",
+      "cr_title_en": "Make Yourself Known! Fami-Wrestlers",
+      "tmdb_tv": 34698,
+      "season": 1,
+      "episode": 12,
+      "tmdb_air_date": "2003-06-17",
+      "tmdb_name_en": "Reveal Yourselves! Famiwrestlers",
+      "ar_name": "عرِّف عن نفسك! يا فامي-ريسلرز",
+      "ar_overview": "مُصارِعة حُرّة محترِفة تضمّ ساكياما وماكي إلى الفريق الثنائي وذلك تحت مُسمّى مُصارعي فامي. هل تتمكّن سيّدة الهواء من تغيير أسلوبها بما يتناسب مع أسلوب المصارعة الحرّة؟ أم أنّها ستحافظ على أسلوبها القتالي الخاص؟",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=0.71"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GY8D9XW0Y",
+      "cr_season": 1,
+      "cr_episode": 13,
+      "cr_label": "13",
+      "cr_air_date": "2003-06-25",
+      "cr_title_en": "Sparkle! Sky Star",
+      "tmdb_tv": 34698,
+      "season": 1,
+      "episode": 13,
+      "tmdb_air_date": "2003-06-24",
+      "tmdb_name_en": "Shine! Sky Star",
+      "ar_name": "تألّقي! يا نجمة السّماء",
+      "ar_overview": "الفريق الثنائي مُصارعو فامي يندفع نحو حلبة المصارعة الاحترافيّة لتحدّي الثنائي القوي جداً هاياسي ميو وكاي سانباغيتا.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=0.73"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GRDK1N9WY",
+      "cr_season": 1,
+      "cr_episode": 14,
+      "cr_label": "14",
+      "cr_air_date": "2003-07-02",
+      "cr_title_en": "Fly Through! Kai and Maki!",
+      "tmdb_tv": 34698,
+      "season": 1,
+      "episode": 14,
+      "tmdb_air_date": "2003-07-01",
+      "tmdb_name_en": "Pierce Through!! Kai and Maki",
+      "ar_name": "اخترقي! كاي وماكي",
+      "ar_overview": "تعاني ماكي عندما تتواجه هي وكاي ضدّ نجمة السماء. معركة الهواء قد بدأت أخيراً! لكن كاي أفضل بكثير من ماكي عندما يتعلّق الأمر بالحلبات، فهل تتمكّن ماكي من تعويض هذه الأفضلية؟",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=0.82"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G65P5X056",
+      "cr_season": 1,
+      "cr_episode": 15,
+      "cr_label": "15",
+      "cr_air_date": "2003-07-09",
+      "cr_title_en": "Conquer! Empress Cockroach",
+      "tmdb_tv": 34698,
+      "season": 1,
+      "episode": 15,
+      "tmdb_air_date": "2003-07-08",
+      "tmdb_name_en": "Conquest! Roach Queen!",
+      "ar_name": "اغزي! أيّتها الصّرصور الإمبراطورة",
+      "ar_overview": "بعد حدث المصارعة الاحترافية، يبدأ الجميع تدريجياً بالتغير. فشينّوسكي يعقد العزم ويغادر في رحلة انعزالية لصقل وتطوير مهاراته. بينما ماكي من الناحية الأخرى تبدو حمقاء تماماً عقب المباراة.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=0.53"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GYG539G1Y",
+      "cr_season": 1,
+      "cr_episode": 16,
+      "cr_label": "16",
+      "cr_air_date": "2003-07-16",
+      "cr_title_en": "Fight! Fukamichi Ranking",
+      "tmdb_tv": 34698,
+      "season": 1,
+      "episode": 16,
+      "tmdb_air_date": "2003-07-15",
+      "tmdb_name_en": "Fight! Fukamichi Ranking",
+      "ar_name": "قاتل! تصنيف فوكاميتشي",
+      "ar_overview": "يظهر رجل غامض فجأة يطلق على نفسه فوكاميتشي وذلك أمام تسكيو وريتشي ليطلب منهما الانضمام لتصنيف فوكاميتشي لكن تسكيو يدعو لوتشا ماستر ليحلّ مكانه.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GYEXNK5X6",
+      "cr_season": 1,
+      "cr_episode": 17,
+      "cr_label": "17",
+      "cr_air_date": "2003-07-23",
+      "cr_title_en": "Gather Round! Street Fighters",
+      "tmdb_tv": 34698,
+      "season": 1,
+      "episode": 17,
+      "tmdb_air_date": "2003-07-22",
+      "tmdb_name_en": "Gather! Street Fighters",
+      "ar_name": "تجمَّعوا! يا مُقاتلي الشَّوارع",
+      "ar_overview": "تُختبر قوّة ماكي بشكل كامل بواسطة تصنيف فوكاميتشي. ماكي تهزم المُصنّف 17 بسهولة لكن من ينتظر جانباً كان محارباً يبدو خطيراً. وهناك رجل آخر يأتي إلى طوكيو أيضاً بعد أن سمع عن معارك ماكي المذهلة.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=0.88"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GR9V4MP36",
+      "cr_season": 1,
+      "cr_episode": 18,
+      "cr_label": "18",
+      "cr_air_date": "2003-07-30",
+      "cr_title_en": "Cosplay! Shigeo Komata",
+      "tmdb_tv": 34698,
+      "season": 1,
+      "episode": 18,
+      "tmdb_air_date": "2003-07-29",
+      "tmdb_name_en": "Costume Play! Komada Shigeo",
+      "ar_name": "كوسبلاي! شيغيو كومادا",
+      "ar_overview": "رجل يقتبس لباسه وشكله من شخصية قتاليّة في لعبة فيديو، بل ويقتبس أسلوبه القتالي أيضاً وهو المصنّف سادساً في تصنيف فوكاميتشي وسيكون خصم ماكي. وفي نفس الوقت، كيتايدا كينجيرو يقاتل المصنّف عاشراً.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=0.60"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GR4PZM90Y",
+      "cr_season": 1,
+      "cr_episode": 19,
+      "cr_label": "19",
+      "cr_air_date": "2003-08-06",
+      "cr_title_en": "Lurk in the Shadows! Koji Ogata",
+      "tmdb_tv": 34698,
+      "season": 1,
+      "episode": 19,
+      "tmdb_air_date": "2003-08-05",
+      "tmdb_name_en": "Endure! Ogata Kouji",
+      "ar_name": "اِقبع في الظّلال! أوغاتا كوجي",
+      "ar_overview": "ماكي وكاي ستخوضان معارك تصنيف فوكاميتشي حقيقية حيث يعطيهما فوكاميتشي جهاز تحديد موقع الخصم وذلك لإيجاد خصمهما التالي. تواجه ماكي خصماً قوياً يدعى أوغاتا كوجي حيث يتّبع أسلوب النينجا.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=0.38"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GRJ051Q3Y",
+      "cr_season": 1,
+      "cr_episode": 20,
+      "cr_label": "20",
+      "cr_air_date": "2003-08-13",
+      "cr_title_en": "Strike! Kai vs. Kinjiro",
+      "tmdb_tv": 34698,
+      "season": 1,
+      "episode": 20,
+      "tmdb_air_date": "2003-08-12",
+      "tmdb_name_en": "Collide! Kai and Kinjirou",
+      "ar_name": "هجوم! كاي ضدّ كينجيرو",
+      "ar_overview": "كاي تسلك طريقاً عريضاً متّبعة محدّد موقع الخصم الذي أعطاها إيّاه فوكاميتشي لتقترب من خصمها أخيراً. يتبيّن أن خصمها هو كيتايدا كينجيرو أو المسمّى كين-تشان لتبدأ بينهما معركة حامية الوطيس.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=0.67"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GRKEGX58R",
+      "cr_season": 1,
+      "cr_episode": 21,
+      "cr_label": "21",
+      "cr_air_date": "2003-08-20",
+      "cr_title_en": "Make Him Talk! Fukamichi (Little Brother)",
+      "tmdb_tv": 34698,
+      "season": 1,
+      "episode": 21,
+      "tmdb_air_date": "2003-08-19",
+      "tmdb_name_en": "Make talk! It is deep the road",
+      "ar_name": "دعه يتكلّم! الأخ الأصغر لفوكاميتشي",
+      "ar_overview": "الرجل الذي ظهر أمام جولييتا كان الأخ الأصغر لمنظّم تصنيف فوكاميتشي. نوبوهيكو يتحدّى جولييتا في معركة. لكن انتهت المعركة بينهما بلمح البصر. بينما في هذه الأثناء، يدخل كينجيرو الذي حُطّمت ذراعه اليسرى إلى عيادة حيث تتبنّاه فتاة ممرّضة تدعى شيزونا بعد أن قالت له أنها تستطيع أن تعالج له ذراعه بطريقة ملتوية.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=0.54"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GRP5KX8QR",
+      "cr_season": 1,
+      "cr_episode": 22,
+      "cr_label": "22",
+      "cr_air_date": "2003-08-27",
+      "cr_title_en": "Launch it! The Flame Fighter",
+      "tmdb_tv": 34698,
+      "season": 1,
+      "episode": 22,
+      "tmdb_air_date": "2003-08-26",
+      "tmdb_name_en": "Shoot it up! The Flame Ranker",
+      "ar_name": "أطلِق! مُقاتِل اللَّهب",
+      "ar_overview": "يقرّر كينجيرو قبول دعوة شيزونا التي قالت أنها تستطيع معالجة ذراعه، يتبعها كينجيرو إلى سرداب غامض ويغمى عن الوعي. بعد أن يستيقظ، يتفاجأ بأن شيزونا حوّلته إلى شيزونا-مان! في مكان آخر، الأخ الأصغر لفوكاميتشي يعود من جديد لكن هذه المرّة يتحدّى ماكي مستخدماً ألعابه النارية.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=0.62"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G68D9XV06",
+      "cr_season": 1,
+      "cr_episode": 23,
+      "cr_label": "23",
+      "cr_air_date": "2003-09-03",
+      "cr_title_en": "Slash Through! Yuki Minaguchi",
+      "tmdb_tv": 34698,
+      "season": 1,
+      "episode": 23,
+      "tmdb_air_date": "2003-09-02",
+      "tmdb_name_en": "Rip it up! Minaguchi Yuki",
+      "ar_name": "مزِّقي! يا ميناغوتشي يوكي",
+      "ar_overview": "يخسر كين-تشان أمام ميناغوتشي يوكي رغم أنّ شيزونا قد عملت على استعادة ذراعه اليمنى. بعد ذلك، تأتي سيّدة الهواء لتواجه يوكي. هل تتمكّن ماكي من هزيمة أقوى فتاة في البلاد؟",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=0.50"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GYDK1NQW6",
+      "cr_season": 1,
+      "cr_episode": 24,
+      "cr_label": "24",
+      "cr_air_date": "2003-09-10",
+      "cr_title_en": "Grill it! Meat",
+      "tmdb_tv": 34698,
+      "season": 1,
+      "episode": 24,
+      "tmdb_air_date": "2003-09-09",
+      "tmdb_name_en": "Burn! Meat",
+      "ar_name": "شَيِّ! لحمة",
+      "ar_overview": "مضى عشرة أيام منذ المواجهة بين ماكي وميناغوتشي يوكي. كانت ماكي غائبة عن الوعي. في نادي شيرو سايكي، والد ماكي، يأتي رجل يدعو نفسه كونيشي ويتحدّى سايكي. الحقيقة هي أن كونيشي هو معلّم جودو يلقّب نفسه بصيّاد الإخضاع. يدعو سايكي لاحقاً إلى مطعم مشويّات كورية.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=0.55"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GR5P5XV5R",
+      "cr_season": 1,
+      "cr_episode": 25,
+      "cr_label": "25",
+      "cr_air_date": "2003-09-17",
+      "cr_title_en": "Break! Konishi vs. Julietta",
+      "tmdb_tv": 34698,
+      "season": 1,
+      "episode": 25,
+      "tmdb_air_date": "2003-09-16",
+      "tmdb_name_en": "Break! Konishi Vs. Julietta",
+      "ar_name": "حطّم! كونيشي ضدّ جولييتا",
+      "ar_overview": "\"سوف أهزمك. سوف أصبح نجماً متألّقاً في سماء الليل اليوم!\" يعلنها كونيشي صراحة أثناء الوقوف في وجه جولييتا المرعب. معركة السرعة والحواس تبدأ بين كونيشي وجولييتا الذي عجز عن مواجهته أعتى المقاتلين بمن فيهم ماكي.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G6G539516",
+      "cr_season": 1,
+      "cr_episode": 26,
+      "cr_label": "26",
+      "cr_air_date": "2003-09-24",
+      "cr_title_en": "Feel it! The Wind of the Fight",
+      "tmdb_tv": 34698,
+      "season": 1,
+      "episode": 26,
+      "tmdb_air_date": "2003-09-23",
+      "tmdb_name_en": "Feel it! The Struggling Wind",
+      "ar_name": "اشعري بها! رياح القِتال",
+      "ar_overview": "بعد أيّام قليلة من تلقّيه هزيمة نكراء بواسطة ميناغوتشي يوكي، يرتدي كيتايدا كينجيرو زيّ شيزونا-مان جديداً تحت مسمّى الإصدار 2. لكن حالما يراه ناغاتو بهذا الدرع، تتغيّر الأجواء فجأة. رغم أن كين-تشان أصبح أقوى، لكنه يشعر بقلق وغير مرتاح. مواجهة ساخنة بينه وبين لوتشا ماستر.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=0.57"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G6EXNKXXR",
+      "cr_season": 1,
+      "cr_episode": 27,
+      "cr_label": "27",
+      "cr_air_date": "2003-10-01",
+      "cr_title_en": "Final Episode Fly! Maki Aikawa",
+      "tmdb_tv": 34698,
+      "season": 1,
+      "episode": 27,
+      "tmdb_air_date": "2003-09-30",
+      "tmdb_name_en": "Fly! Aikawa Maki",
+      "ar_name": "حلِّقي! يا أيكاوا ماكي",
+      "ar_overview": "تبدأ ماكي باسترجاع الذكريات عندما توفّيت أمّها حيث تتأمّل وتبحث عن جوهر القتال الحقيقي. تغوص في رحلة التغيير وكيف أنّ كلّ من قابلته وقاتلته تغيّر إلى حدٍّ ما، ومن بين أولئك الأشخاص ساكياما كاوري. في خضمّ هذا التبحّر النفسيّ، معركة شرسة تندلع بين ماكي ويوكي من جهة، والشخص المصنّف بالرقم 1 وفق تصنيف فوكاميتشي والملقّب بالخالد. فمن هو هذا الشخص؟ وما هو هدف فوكاميتشي الحقيقي؟",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=0.46"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ],
+  "needs_review": [],
+  "unmatched": [],
+  "already_done": 0,
+  "specials_skipped": [],
+  "canon_map": ""
+}

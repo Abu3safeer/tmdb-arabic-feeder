@@ -1,0 +1,340 @@
+{
+  "version": 1,
+  "name": "urahara",
+  "source": "crunchyroll",
+  "series_id": "G6JQ4148R",
+  "series_slug": "urahara",
+  "series_title": "URAHARA",
+  "tmdb_tv": 74190,
+  "tmdb_name": "URAHARA",
+  "tmdb_popularity": 4.8769,
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T06:40:17+00:00",
+  "stats": {
+    "to_fill": 12,
+    "needs_review": 0,
+    "unmatched": 0,
+    "already_done": 0,
+    "no_arabic_text": 0,
+    "specials_skipped": 0
+  },
+  "entries": [
+    {
+      "cr_episode_id": "G6K51X1WY",
+      "cr_season": 1,
+      "cr_episode": 1,
+      "cr_label": "1",
+      "cr_air_date": "2017-10-04",
+      "cr_title_en": "Donut Crisis",
+      "tmdb_tv": 74190,
+      "season": 1,
+      "episode": 1,
+      "tmdb_air_date": "2017-10-05",
+      "tmdb_name_en": "Donut Crisis",
+      "ar_name": "أزمة الدونات",
+      "ar_overview": "هاراجوكو، مكان تجتمعُ فيه الثقافة والأزياء والظرافة. فتيات في الثانويّة تُدعين ريتو وماري وكوتوكو يدِرن متجراً يُدعى \"بارك\" في الحيّ. ذات يوم تأتي مخلوقات فضائيّة للأرض وتبدأ بسرقةِ ثقافة البشريّة. ثمّ تظهر فتاةٌ غامضة تُطلِق على نفسها ميسا. للدفاعِ عن محبوبتهن هاراجوكو، تبدأ الفتيات الثّلاث بالتحرُّك.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GR75DW34Y",
+      "cr_season": 1,
+      "cr_episode": 2,
+      "cr_label": "2",
+      "cr_air_date": "2017-10-11",
+      "cr_title_en": "Popcorn Panic",
+      "tmdb_tv": 74190,
+      "season": 1,
+      "episode": 2,
+      "tmdb_air_date": "2017-10-12",
+      "tmdb_name_en": "Popcorn Panic",
+      "ar_name": "هلع الفشار",
+      "ar_overview": "باستخدام أماتسومارا، الأداة التي تلقّينها من ميسا والتي تحوّل أي شيء تتخيّله إلى أشياء ملموسة، تدحر الفتياتُ المخلوقات الفضائيّة المعروفة باسم الجارِفين. بتطويقِ كامل حيّ هاراجوكو بفُقاعة، ريتو وماري وكوتوكو يستطعن حماية المدينة. تقدّم ميسا وحيوانها مساعدتهما. في وقتٍ لاحق، يعود الجارِفون من جديد...",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GRWE91GQR",
+      "cr_season": 1,
+      "cr_episode": 3,
+      "cr_label": "3",
+      "cr_air_date": "2017-10-18",
+      "cr_title_en": "Crêpe Craving",
+      "tmdb_tv": 74190,
+      "season": 1,
+      "episode": 3,
+      "tmdb_air_date": "2017-10-19",
+      "tmdb_name_en": "Crepe Craving",
+      "ar_name": "اشتهاء الكريب",
+      "ar_overview": "تدرك ريتو وصديقتاها أن هناك ناجين آخرين داخل الفقاعة غيرهن. إحدى الناجيات، سايومي، تقوم بتوزيع الكريب لسكّان هاراجوكو كي ترسم البسمة على وجوههم. ألهِمَت الفتيات الثلاث بواسطة سايومي وبدأن بالتحضير لإعادة افتتاح بارك. لكن عندما تجد ريتو نفسها عاجزة عن الرسم، تذهب لتأمّل رسمة رسمتها سابقاً على جدار مدينة...",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=0.92"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GRP8Q0GKR",
+      "cr_season": 1,
+      "cr_episode": 4,
+      "cr_label": "4",
+      "cr_air_date": "2017-10-25",
+      "cr_title_en": "Ice Cream Fever",
+      "tmdb_tv": 74190,
+      "season": 1,
+      "episode": 4,
+      "tmdb_air_date": "2017-10-26",
+      "tmdb_name_en": "Ice Cream Fever",
+      "ar_name": "حمّى الآيس كريم",
+      "ar_overview": "تبدأ كوتوكو بالتصرف بشكل غريب فجأة فتارة تنتزع شعرة من ماري وكوتوكو وتلعب دور الممرضة الزومبي لتأخذ دماً منهما تارة أخرى. هذا الأمر يقلقهما كثيراً لكن يبدو أن هناك معنى عميق وراء قيام كوتوكو بذلك فما هو هدفها يا ترى؟ وما هو الشيء الوحلي الذي يظهر فجأة في المدينة؟",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G6WE97E26",
+      "cr_season": 1,
+      "cr_episode": 5,
+      "cr_label": "5",
+      "cr_air_date": "2017-11-01",
+      "cr_title_en": "Gummy Gummy Dummy",
+      "tmdb_tv": 74190,
+      "season": 1,
+      "episode": 5,
+      "tmdb_air_date": "2017-11-02",
+      "tmdb_name_en": "Gummy Gummy Dummy",
+      "ar_name": "مصّاصة دبقة دبقة",
+      "ar_overview": "تحوّلت هاراجوكو إلى منتزه صيد؟! جارفون بهيئة زرافة وتمساح وحمار وحش بدأوا بالتجوّل في أرجاء البلدة. عندما يأتي طائر مُحلّقاً إلى الحديقة، تحاول ميسا مطاردته وطرده، لكن يُسرَق لون من أمام ناظريها من بعض الخرز. تسارع ريتو والباقي في مطاردة الطائر، لكن يُسرَق اللون من كافّة أنحاء البلدة.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G6VN1NZPR",
+      "cr_season": 1,
+      "cr_episode": 6,
+      "cr_label": "6",
+      "cr_air_date": "2017-11-08",
+      "cr_title_en": "Cotton Heart",
+      "tmdb_tv": 74190,
+      "season": 1,
+      "episode": 6,
+      "tmdb_air_date": "2017-11-09",
+      "tmdb_name_en": "Cotton Heart",
+      "ar_name": "قلب غزل البنات",
+      "ar_overview": "هناك رسمتان على الجدار. الرسمة الجديدا بجانب الفتاة هي للمنزل الذي عاشت فيه ريتو مع والديها في السابق. ريتو مبتهجة جداً عندما يخبرها الجميع أن الرسمة أعجبتهم. لكن تؤخذ رسمة الفتاة بواسطة جارف قوي. ماذا تقترح ميسا؟",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GRDQXG1WY",
+      "cr_season": 1,
+      "cr_episode": 7,
+      "cr_label": "7",
+      "cr_air_date": "2017-11-15",
+      "cr_title_en": "Sakuramochi Blues",
+      "tmdb_tv": 74190,
+      "season": 1,
+      "episode": 7,
+      "tmdb_air_date": "2017-11-16",
+      "tmdb_name_en": "Sakuramochi Blues",
+      "ar_name": "ساكوراموتشي بلوز",
+      "ar_overview": "تخرج قواهن عن السيطرة وتبدأ أشكال جديدة بالظهور في أجسادهن. عندما يُقال للفتيات أنّهن لم يعدن بشراً، يعجزن عن تقبّل الحقيقة وتتشاجر ريتو وماري وكوتوكو بعنف. ريتو مصدومة وسايومي تشجّعها وترفع من معنوياتها.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GRZXMNW3Y",
+      "cr_season": 1,
+      "cr_episode": 8,
+      "cr_label": "8",
+      "cr_air_date": "2017-11-22",
+      "cr_title_en": "Fabulous Crêpe",
+      "tmdb_tv": 74190,
+      "season": 1,
+      "episode": 8,
+      "tmdb_air_date": "2017-11-23",
+      "tmdb_name_en": "Fabulous Crêpe",
+      "ar_name": "كريب مذهل",
+      "ar_overview": "ريتو مصدومة عندما تجد ماري وكوتوكو تحشوان فاههما بالحلويّات. صديقتهن وحليفتهن سايومي تظهر ومعها كريب جديد تريد من ثلاثتهن تجربته. تدّعي أنه يستطيع تحقيق أي أمنية وتحثّهن على أكله.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G6MGX4P76",
+      "cr_season": 1,
+      "cr_episode": 9,
+      "cr_label": "9",
+      "cr_air_date": "2017-11-29",
+      "cr_title_en": "Bitter Candy",
+      "tmdb_tv": 74190,
+      "season": 1,
+      "episode": 9,
+      "tmdb_air_date": "2017-11-30",
+      "tmdb_name_en": "Bitter Candy",
+      "ar_name": "سكّرة مرّة",
+      "ar_overview": "يتحوّل جسد ريتو بسرعة إلى جارف. ماري وريتو مسرورتان برؤيتها تأكل السكاكر بإفراط، لكنها تتألّم فجأة. تبدأ ريتو بالخروج عن السيطرة بعدها. في محاولة يائسة لإيقافها، تشهر ماري وكوتوكو أسلحتهما عليها. بعد رؤيتهما الدموع في عينيها، تتذكّران الأيّام الخوالي التي عشنَها والتي أدّت لافتتاح الحديقة.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GRDQ34KDY",
+      "cr_season": 1,
+      "cr_episode": 10,
+      "cr_label": "10",
+      "cr_air_date": "2017-12-06",
+      "cr_title_en": "Swallowing Queen",
+      "tmdb_tv": 74190,
+      "season": 1,
+      "episode": 10,
+      "tmdb_air_date": "2017-12-07",
+      "tmdb_name_en": "Swallowing Queen",
+      "ar_name": "ملكة الابتلاع",
+      "ar_overview": "تقرّر كل من ريتو وماري وكوتوكو تدمير الأماتسومارا. يحاول الإيبيفوريا المستشيط غضباً القبض على الفتيات بنفسه. لكن تعترض ميسا طريقه في محاولة منها لإيقافه. عندما تصف ميسا إعجابها ومشاعرها تجاه الإبداع، تتأثّر الفتيات ويشعرن بشغف. ثمّ تكشف بعد ذلك عن حقيقة صادمة.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G6NQGQEJ6",
+      "cr_season": 1,
+      "cr_episode": 11,
+      "cr_label": "11",
+      "cr_air_date": "2017-12-13",
+      "cr_title_en": "Fried Shrimp Runaway",
+      "tmdb_tv": 74190,
+      "season": 1,
+      "episode": 11,
+      "tmdb_air_date": "2017-12-14",
+      "tmdb_name_en": "Fried Shrimp Runaway",
+      "ar_name": "هارب القريدس المقلي",
+      "ar_overview": "كانت هاراجوكو هذه خيالاً. تنصدم ريتو وصديقاتها بشدّة لدى سماعهن الحقيقة. الناس الذين أطروا على رسم ريتو وزبائنهن وحتى سايومي؟ ميسا محتارة، إن لم يكن العالم الحقيقي، فما الفائدة إذاً؟ لكن تدرك الأربعة أنّه كانت هناك أشياء حقيقية فعلاً حتّى داخل العالم المزيّف. في هذه الأثناء، يصبح إيبيفوريا الغاضب أكثر عدائية.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G6P8EZ8K6",
+      "cr_season": 1,
+      "cr_episode": 12,
+      "cr_label": "12",
+      "cr_air_date": "2017-12-20",
+      "cr_title_en": "Goodbye Parfait",
+      "tmdb_tv": 74190,
+      "season": 1,
+      "episode": 12,
+      "tmdb_air_date": "2017-12-21",
+      "tmdb_name_en": "Goodbye Parfait",
+      "ar_name": "بارفية الوداع",
+      "ar_overview": "يستجيب الأماتسومارا لعزيمة وإبداع ميسا الشديد ليشكّل خرزاً ملوّنة تسقط من السماء كالمطر. تنضم ريتو وماري وكوتوكو لميسا في مواجهتها الأخيرة ضد إيبيفوريا ويستخدمن إبداعهن لإيجاد طريقة للمقاومة والرد.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ],
+  "needs_review": [],
+  "unmatched": [],
+  "already_done": 0,
+  "specials_skipped": [],
+  "canon_map": ""
+}

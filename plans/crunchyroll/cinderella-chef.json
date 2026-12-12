@@ -1,0 +1,933 @@
+{
+  "version": 1,
+  "name": "cinderella-chef",
+  "source": "crunchyroll",
+  "series_id": "G0XHWM45M",
+  "series_slug": "cinderella-chef",
+  "series_title": "Cinderella Chef",
+  "tmdb_tv": 87978,
+  "tmdb_name": "Cinderella Chef",
+  "tmdb_popularity": 3.816,
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T06:39:16+00:00",
+  "stats": {
+    "to_fill": 24,
+    "needs_review": 12,
+    "unmatched": 0,
+    "already_done": 0,
+    "no_arabic_text": 0,
+    "specials_skipped": 0
+  },
+  "entries": [
+    {
+      "cr_episode_id": "GG1UX58ND",
+      "cr_season": 2,
+      "cr_episode": 1,
+      "cr_label": "1",
+      "cr_air_date": "2021-10-09",
+      "cr_title_en": "A New Sprout",
+      "tmdb_tv": 87978,
+      "season": 2,
+      "episode": 1,
+      "tmdb_air_date": "2021-10-09",
+      "tmdb_name_en": "A New Sprout",
+      "ar_name": "برعم جديد",
+      "ar_overview": "\"تكتشف يي جياياو افتتاح مطعم جديد يُدعى \"المقام الحكيم\" بالقرب من مطعمها \"البيت السماوي",
+      "match_method": "air_date+number",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GEVUW39DK",
+      "cr_season": 2,
+      "cr_episode": 2,
+      "cr_label": "2",
+      "cr_air_date": "2021-10-09",
+      "cr_title_en": "A Showdown with Lu Xiaotian",
+      "tmdb_tv": 87978,
+      "season": 2,
+      "episode": 2,
+      "tmdb_air_date": "2021-10-09",
+      "tmdb_name_en": "A Showdown With Lu Xiaotian",
+      "ar_name": "\"مواجهة مع لو شياوتيان\"",
+      "ar_overview": ".تواجه يي جياياو مالك مطعم \" المقام الحكيم\" لو شياوتيان في مسابقة للطبخ. فمن سيفوز يا ترى",
+      "match_method": "air_date+number",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G9DU9N8MQ",
+      "cr_season": 2,
+      "cr_episode": 3,
+      "cr_label": "3",
+      "cr_air_date": "2021-10-16",
+      "cr_title_en": "Faraway Sky Lanterns",
+      "tmdb_tv": 87978,
+      "season": 2,
+      "episode": 3,
+      "tmdb_air_date": "2021-10-16",
+      "tmdb_name_en": "Faraway Sky Lanterns",
+      "ar_name": "فوانيس السماء البعيدة",
+      "ar_overview": "تستيقظ ياو لتجد نفسها أصبحت المالكة للبيت السماوي، فتقدم فكرة صنع فوانيس السماء من ورق الأرز كطبق قابل للأكل وديكور. استعدادا للمشاركة في مهرجان الفوانيس",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G4VUW0NVN",
+      "cr_season": 2,
+      "cr_episode": 4,
+      "cr_label": "4",
+      "cr_air_date": "2021-10-23",
+      "cr_title_en": "Hold on! Could he be...?",
+      "tmdb_tv": 87978,
+      "season": 2,
+      "episode": 4,
+      "tmdb_air_date": "2021-10-23",
+      "tmdb_name_en": "Hold On! Could He Be...?",
+      "ar_name": "مهلاً! هل يمكن أن يكون...؟",
+      "ar_overview": ".يصل زائر أجنبي إلى \"البيت السماوي\" باحثًا عن نكهات تعيد له ذكريات وطنه. يُبدع ياو في تحضير أطباق خاصة باستخدام مكونات مميزة ليمنحه تجربة لا تُنسى",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GJWUQ7Z0E",
+      "cr_season": 2,
+      "cr_episode": 5,
+      "cr_label": "5",
+      "cr_air_date": "2021-10-30",
+      "cr_title_en": "No Mere Donkey",
+      "tmdb_tv": 87978,
+      "season": 2,
+      "episode": 5,
+      "tmdb_air_date": "2021-10-30",
+      "tmdb_name_en": "No Mere Donkey",
+      "ar_name": "ليس مجرد حمار",
+      "ar_overview": ".يعمل فريق \"البيت السماوي\" على إعداد وليمة عيد ميلاد مميزة لكبير عائلة هيليان، حيث تتنوع الأطباق وتظهر فيها مهارات الطهاة في تقديم تجربة فريدة.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GK9UG21KK",
+      "cr_season": 2,
+      "cr_episode": 6,
+      "cr_label": "6",
+      "cr_air_date": "2021-11-06",
+      "cr_title_en": "Adorable Heart",
+      "tmdb_tv": 87978,
+      "season": 2,
+      "episode": 6,
+      "tmdb_air_date": "2021-11-06",
+      "tmdb_name_en": "Adorable Heart",
+      "ar_name": "القلب اللطيف",
+      "ar_overview": "تلتقي الأميرة \"ليولي\" بـ\"تشونفينغ\" الذي يبدو أنه لا يتذكرها، مما يثير مشاعر الحزن والارتباك لديها. تقوم \"ياو\" بابتكار حلوى خاصة تعبر عن مزيج من الحب والمرارة لمساعدة أصدقائها على التعبير عن مشاعرهم.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G31UVEGNE",
+      "cr_season": 2,
+      "cr_episode": 7,
+      "cr_label": "7",
+      "cr_air_date": "2021-11-13",
+      "cr_title_en": "A Surprise Birthday Banquet",
+      "tmdb_tv": 87978,
+      "season": 2,
+      "episode": 7,
+      "tmdb_air_date": "2021-11-13",
+      "tmdb_name_en": "A Surprise Birthday Banquet",
+      "ar_name": ".الحلقة 07: مفاجأة مأدبة",
+      "ar_overview": ".يستعرض \"لي ياو\" مهاراته الإبداعية في إعداد الأطباق خلال مأدبة عيد الميلاد لعائلة هيليان،",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GPWU8JP9X",
+      "cr_season": 2,
+      "cr_episode": 8,
+      "cr_label": "8",
+      "cr_air_date": "2021-11-20",
+      "cr_title_en": "Undisclosed Big Sis",
+      "tmdb_tv": 87978,
+      "season": 2,
+      "episode": 8,
+      "tmdb_air_date": "2021-11-20",
+      "tmdb_name_en": "Undisclosed Big Sis",
+      "ar_name": "الأخت الكبرى الغامضة",
+      "ar_overview": "يزداد التوتر بعد إصدار مرسوم زواج الأميرة ليولي ولي ياو، بينما تحاول ليولي تفسير مشاعرها وشرح سوء الفهم لعمها الإمبراطور. في الوقت ذاته، يكشف ماضي ليولي عن تأثير الأخت الكبرى على حياتها وعلاقتها بالطعام كوسيلة للتغلب على الوحدة.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G8WU7VZJ7",
+      "cr_season": 2,
+      "cr_episode": 9,
+      "cr_label": "9",
+      "cr_air_date": "2021-11-27",
+      "cr_title_en": "Jing's Resolve",
+      "tmdb_tv": 87978,
+      "season": 2,
+      "episode": 9,
+      "tmdb_air_date": "2021-11-27",
+      "tmdb_name_en": "Jing's Resolve",
+      "ar_name": "عزيمة جينغ",
+      "ar_overview": "يشعر جينغ بالإحباط والحزن الشّديدين بسبب ياو ويمتنع عن الطّعام. لكن جدّته كبيرة العائلة تقرّر للرّفع من معنويّاته وحثّه على الأكل بإخباره بالحقيقة. لكن تبقى مشكلة إلغاء مرسوم الإمبراطور وهو زواج لي ياو من ليولي دون إعدامها.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G50UMNQ0J",
+      "cr_season": 2,
+      "cr_episode": 10,
+      "cr_label": "10",
+      "cr_air_date": "2021-12-04",
+      "cr_title_en": "There's a Girl",
+      "tmdb_tv": 87978,
+      "season": 2,
+      "episode": 10,
+      "tmdb_air_date": "2021-12-04",
+      "tmdb_name_en": "There's a Girl",
+      "ar_name": "ثمّة فتاة",
+      "ar_overview": "حان الوقت لإخبار الإمبراطور بالحقيقة، لكن الأمر ليس بتلك السّهولة. تخطّط لي ياو بإعداد طعام مُفضّل للإمبراطور وفق المُواصفات الّتي أخبرتها عنها ليولي وذلك لرفع مستوى السّعادة لديه وانتهاز هذه الفُرصة لإخباره بحقيقة لي ياو وهي أنّها فتاة وليست فتى. عندما يتناول الإمبراطور المعكرونة، فإنّه يتذكّر ماضيه مع أخيه شيسان عندما كانا يخوضان حرباً.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GWDU7M129",
+      "cr_season": 2,
+      "cr_episode": 11,
+      "cr_label": "11",
+      "cr_air_date": "2021-12-11",
+      "cr_title_en": "The Culmination of Everyday Life",
+      "tmdb_tv": 87978,
+      "season": 2,
+      "episode": 11,
+      "tmdb_air_date": "2021-12-11",
+      "tmdb_name_en": "The Culmination of Everyday Life",
+      "ar_name": "ذروة الحياة اليومية",
+      "ar_overview": "يتحدى الإمبراطور يي جينشوان بإعداد طبق غير مسبوق يعبر عن \"طعم الوطن\" خلال ثلاثة أيام. باستخدام مكونات ملكية مميزة،",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GG1UX58JD",
+      "cr_season": 2,
+      "cr_episode": 12,
+      "cr_label": "12",
+      "cr_air_date": "2021-12-18",
+      "cr_title_en": "Colored Glass Under the Moonlight",
+      "tmdb_tv": 87978,
+      "season": 2,
+      "episode": 12,
+      "tmdb_air_date": "2021-12-18",
+      "tmdb_name_en": "Colored Glass Under the Moonlight",
+      "ar_name": "الزجاج الملوّن تحت ضوء القمر",
+      "ar_overview": ".تتلقى \"يي جياياو\" مفاجأة كبيرة عقد ملكية \"البيت السماوي\" كجزء من مهرها، بينما يستعد \"شونيو\" لإعلان خطبتهما وسط أجواء من الفرح والمفاجآت",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GK9U30381",
+      "cr_season": 3,
+      "cr_episode": 1,
+      "cr_label": "1",
+      "cr_air_date": "2022-07-05",
+      "cr_title_en": "An Unexpected Turn of Events",
+      "tmdb_tv": 87978,
+      "season": 3,
+      "episode": 1,
+      "tmdb_air_date": "2022-07-05",
+      "tmdb_name_en": "An Unexpected Turn of Events",
+      "ar_name": "في كلّ يوم مفاجآت جديدة",
+      "ar_overview": "اقترب عيد ميلاد الأميرة ليولي ليصدر الإمبراطور أمراً بتحضير مأدبة طعام لها. يُطلَب من يـي جياياو إعداد الطبق المُفضّل للأميرة والّذي تطلبه في كلّ عام، وهو سلطعان مُحضّر بطريقة معيّنة.",
+      "match_method": "air_date+number",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GMKUX7X5V",
+      "cr_season": 3,
+      "cr_episode": 2,
+      "cr_label": "2",
+      "cr_air_date": "2022-07-05",
+      "cr_title_en": "His heart!",
+      "tmdb_tv": 87978,
+      "season": 3,
+      "episode": 2,
+      "tmdb_air_date": "2022-07-05",
+      "tmdb_name_en": "His heart!",
+      "ar_name": "مشاعر الحمار الغبيّ",
+      "ar_overview": "تُثير ياوياو إعجاب الإمبراطور بطبخها في مأدبة عيد ميلاد الأميرة ليولي. يرسل الإمبراطور تشانيو إلى مملكة نانيوي.",
+      "match_method": "air_date+number",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GVWU050P4",
+      "cr_season": 3,
+      "cr_episode": 3,
+      "cr_label": "3",
+      "cr_air_date": "2022-07-12",
+      "cr_title_en": "Soul-Searching Journey~!",
+      "tmdb_tv": 87978,
+      "season": 3,
+      "episode": 3,
+      "tmdb_air_date": "2022-07-12",
+      "tmdb_name_en": "Soul-Searching Journey!",
+      "ar_name": "رحلة تطهير الرّوح",
+      "ar_overview": "تشدّ ياوياو الرّحال إلى نانيوي للالتقاء مع تشانيو. في الطريق، تلتقي مع جينغ.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=0.98"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GJWU2GDV1",
+      "cr_season": 3,
+      "cr_episode": 4,
+      "cr_label": "4",
+      "cr_air_date": "2022-07-19",
+      "cr_title_en": "Fated Person",
+      "tmdb_tv": 87978,
+      "season": 3,
+      "episode": 4,
+      "tmdb_air_date": "2022-07-19",
+      "tmdb_name_en": "Fated Person",
+      "ar_name": "شخص مُقدّر",
+      "ar_overview": "تلتقي ياوياو بفتاة من مملكة نانيوي. يخبرها أحدهم عن شخص مُقدّر سوف تلتقي به وبأنّه ينتظرها تحدٍّ، فما هو هذا التحدّي؟",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GN7UD934D",
+      "cr_season": 3,
+      "cr_episode": 5,
+      "cr_label": "5",
+      "cr_air_date": "2022-07-26",
+      "cr_title_en": "Don't Worry! There's Food!",
+      "tmdb_tv": 87978,
+      "season": 3,
+      "episode": 5,
+      "tmdb_air_date": "2022-07-26",
+      "tmdb_name_en": "Don't Worry! There's Food!",
+      "ar_name": "لا تقلقوا! هناك طعام!",
+      "ar_overview": "بوجود آيوان كدليل لهم، ياوياو وتشانيو وجينغ يشدّون الرّحال إلى مملكة نانيوي.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GJWU2G4QK",
+      "cr_season": 3,
+      "cr_episode": 6,
+      "cr_label": "6",
+      "cr_air_date": "2022-08-02",
+      "cr_title_en": "The Trio Who Survive Countless Perils",
+      "tmdb_tv": 87978,
+      "season": 3,
+      "episode": 6,
+      "tmdb_air_date": "2022-08-02",
+      "tmdb_name_en": "The Trio Who Survive Countless Perils",
+      "ar_name": "الثّلاثي الّذي ينجو من مخاطر كثيرة",
+      "ar_overview": "يستمرّ ياوياو وجينغ وآيوان في شقّ طريقهم إلى مملكة نانيوي.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GN7UD95N3",
+      "cr_season": 3,
+      "cr_episode": 7,
+      "cr_label": "7",
+      "cr_air_date": "2022-08-09",
+      "cr_title_en": "Ruan's Home",
+      "tmdb_tv": 87978,
+      "season": 3,
+      "episode": 7,
+      "tmdb_air_date": "2022-08-09",
+      "tmdb_name_en": "Ruan's Home",
+      "ar_name": "آيوان في الدّيار",
+      "ar_overview": "تُثير ياوياو إعجاب ملك مملكة نانيوي بمهارات طبخها.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GK9U307G9",
+      "cr_season": 3,
+      "cr_episode": 8,
+      "cr_label": "8",
+      "cr_air_date": "2022-08-16",
+      "cr_title_en": "Wonderful Date",
+      "tmdb_tv": 87978,
+      "season": 3,
+      "episode": 8,
+      "tmdb_air_date": "2022-08-16",
+      "tmdb_name_en": "Wonderful Date",
+      "ar_name": "موعد غرامي رائع",
+      "ar_overview": "يبدأ كل من ياوياو وجينغ وآيوان في رحلة العودة إلى جينلينغ.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GMKUX7JEJ",
+      "cr_season": 3,
+      "cr_episode": 9,
+      "cr_label": "9",
+      "cr_air_date": "2022-08-23",
+      "cr_title_en": "The Happy Emperor",
+      "tmdb_tv": 87978,
+      "season": 3,
+      "episode": 9,
+      "tmdb_air_date": "2022-08-23",
+      "tmdb_name_en": "The Happy Emperor",
+      "ar_name": "الإمبراطور السّعيد",
+      "ar_overview": "تُثير ياوياو إعجاب الإمبراطور بطبخها الّذي استلهمته من الرّحلة إلى نانيوي تحضيراً لمأدبة الدُّول.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GVWU05D8V",
+      "cr_season": 3,
+      "cr_episode": 10,
+      "cr_label": "10",
+      "cr_air_date": "2022-08-30",
+      "cr_title_en": "Me-Meeting the Parents!",
+      "tmdb_tv": 87978,
+      "season": 3,
+      "episode": 10,
+      "tmdb_air_date": "2022-08-30",
+      "tmdb_name_en": "Me-Meeting the Parents!",
+      "ar_name": "أنا... ألتقي بالوالدين!",
+      "ar_overview": "ياوياو تزور بيت تشانيو بعد أن اكتشفت بأنّ أمّه مريضة.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G31UXDMV7",
+      "cr_season": 3,
+      "cr_episode": 11,
+      "cr_label": "11",
+      "cr_air_date": "2022-09-06",
+      "cr_title_en": "World Banquet!",
+      "tmdb_tv": 87978,
+      "season": 3,
+      "episode": 11,
+      "tmdb_air_date": "2022-09-06",
+      "tmdb_name_en": "World Banquet!",
+      "ar_name": "مأدبة العالم!",
+      "ar_overview": "تسهر ياوياو اللّيل كلّه تحضيراً لمأدبة الدُّول لتحرص على نجاحه.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GPWUK4W85",
+      "cr_season": 3,
+      "cr_episode": 12,
+      "cr_label": "12",
+      "cr_air_date": "2022-09-13",
+      "cr_title_en": "Cinderella Chef",
+      "tmdb_tv": 87978,
+      "season": 3,
+      "episode": 12,
+      "tmdb_air_date": "2022-09-13",
+      "tmdb_name_en": "Cinderella Chef",
+      "ar_name": "سندريلّا الطبّاخة",
+      "ar_overview": "أخيراً، حان يوم الزفاف ومأدبة الدّول! هل تنجح ياياو في رسم البسمة في وجه الجميع بعد كلّ هذا التحضير والتّدريب؟",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ],
+  "needs_review": [
+    {
+      "cr_episode_id": "GPWU8JPZ5",
+      "cr_season": 1,
+      "cr_episode": 2,
+      "cr_label": "2",
+      "cr_air_date": "2018-12-29",
+      "cr_title_en": "Finding Home in a Foreign Land",
+      "tmdb_tv": 87978,
+      "season": 1,
+      "episode": 1,
+      "tmdb_air_date": "2018-12-29",
+      "tmdb_name_en": "Enter! Jia Yao from the South",
+      "ar_name": "إيجاد منزل في مكان قصيّ",
+      "ar_overview": "يتمّ اختطاف جياوياو من الهودَج وهي عروس في الطّريق بواسطة قُطّاع طُرُق ولتصبح خطيبة زعيم قُطّاع الطُرُق. تستعرض مهاراتها في الطّبخ وتُدهش الجميع.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_diff",
+        "title_sim=0.21"
+      ],
+      "canon": null,
+      "reason": "two Crunchyroll episodes map to the same TMDB episode (G31UVEGW7)"
+    },
+    {
+      "cr_episode_id": "G2XUN1E4J",
+      "cr_season": 1,
+      "cr_episode": 3,
+      "cr_label": "3",
+      "cr_air_date": "2019-01-05",
+      "cr_title_en": "Crisis Bonding Before Real Bonding",
+      "tmdb_tv": 87978,
+      "season": 1,
+      "episode": 2,
+      "tmdb_air_date": "2019-01-05",
+      "tmdb_name_en": "Finding Home Away from Home",
+      "ar_name": "المعرفة رغم عدم فهم الخطر",
+      "ar_overview": "ينقذ السيّدُ الثّالث جياوياو من لسعة أفعى، لكنّه يتلقّى اللّسعة عنها لتعتني به لاحقاً وهو على الفراش.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_diff",
+        "title_sim=0.39"
+      ],
+      "canon": null,
+      "reason": "match not confirmed by air date + title/number"
+    },
+    {
+      "cr_episode_id": "GZ7UD3Z28",
+      "cr_season": 1,
+      "cr_episode": 4,
+      "cr_label": "4",
+      "cr_air_date": "2019-01-12",
+      "cr_title_en": "Precursor to a Storm",
+      "tmdb_tv": 87978,
+      "season": 1,
+      "episode": 3,
+      "tmdb_air_date": "2019-01-12",
+      "tmdb_name_en": "Knowing, Though Not Truly Understanding",
+      "ar_name": "بعد أن يهطل المطر على الجبال، تأتي الرياح",
+      "ar_overview": "تتحدى \"يي جياياو\" معايير الطهي التقليدية باستخدام مكونات غريبة، مما يثير الشكوك حول قدراتها. بينما تتطور الأحداث، تكتشف خيانة داخل محيطها وتجد نفسها عالقة بين التحضير للمعركة ومؤامرات الأعداء",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_diff",
+        "title_sim=0.21"
+      ],
+      "canon": null,
+      "reason": "match not confirmed by air date + title/number"
+    },
+    {
+      "cr_episode_id": "GQJUM0KVK",
+      "cr_season": 1,
+      "cr_episode": 5,
+      "cr_label": "5",
+      "cr_air_date": "2019-01-19",
+      "cr_title_en": "The Stove Cools, the Dust Settles",
+      "tmdb_tv": 87978,
+      "season": 1,
+      "episode": 4,
+      "tmdb_air_date": "2019-01-19",
+      "tmdb_name_en": "After the Rain of the Mountain a Wind Will",
+      "ar_name": "يكتشف حقيقة مفاجئة",
+      "ar_overview": ".تتصاعد التوترات عندما يُكتشف أن \"السيد الثالث\" قد يكون متورطًا في مؤامرة خيانة. بينما يستعد الجميع لمعركة حاسمة ضد حصن الرياح السوداء",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_diff",
+        "title_sim=0.27"
+      ],
+      "canon": null,
+      "reason": "match not confirmed by air date + title/number"
+    },
+    {
+      "cr_episode_id": "GG1UX5844",
+      "cr_season": 1,
+      "cr_episode": 6,
+      "cr_label": "6",
+      "cr_air_date": "2019-01-26",
+      "cr_title_en": "Exploration to the Home of Lotus Seeds on a Boat",
+      "tmdb_tv": 87978,
+      "season": 1,
+      "episode": 5,
+      "tmdb_air_date": "2019-01-26",
+      "tmdb_name_en": "Stone Fire, Dust and Smoke",
+      "ar_name": "مغامرة للبحث عن اللوتس",
+      "ar_overview": ".تنطلق \"لي ياو\" في رحلة إلى جزيرة اللوتس مع \"هيليان جينغ\"، حيث يكتشفان أسرارًا جديدة عن بذور اللوتس واستخداماتها في الطب والطعام",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_diff",
+        "title_sim=0.33"
+      ],
+      "canon": null,
+      "reason": "match not confirmed by air date + title/number"
+    },
+    {
+      "cr_episode_id": "G0DUMW7DK",
+      "cr_season": 1,
+      "cr_episode": 7,
+      "cr_label": "7",
+      "cr_air_date": "2019-02-02",
+      "cr_title_en": "A Tale of Two Landscapes",
+      "tmdb_tv": 87978,
+      "season": 1,
+      "episode": 6,
+      "tmdb_air_date": "2019-02-02",
+      "tmdb_name_en": "Yang Zhou Found the Lotus Seed",
+      "ar_name": "البحث عن الطريق الخاص",
+      "ar_overview": ". يتورط \"لي ياو\" و\"جيينغ جي\" في مغامرة طريفة بحثًا عن الطعام بينما يواجهان تحديات غير متوقعة",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_diff",
+        "title_sim=0.30"
+      ],
+      "canon": null,
+      "reason": "match not confirmed by air date + title/number"
+    },
+    {
+      "cr_episode_id": "G9DU9N8MN",
+      "cr_season": 1,
+      "cr_episode": 8,
+      "cr_label": "8",
+      "cr_air_date": "2019-02-09",
+      "cr_title_en": "Meeting an Old Acquaintance Amid Travels",
+      "tmdb_tv": 87978,
+      "season": 1,
+      "episode": 7,
+      "tmdb_air_date": "2019-02-09",
+      "tmdb_name_en": "One Two Different Mountains and Waters",
+      "ar_name": "لقاء مع شخص مألوف أثناء السفر",
+      "ar_overview": "يجد \"لي جينغ\" والطاهي \"ياو\" أنفسهم في مأزق بعد طلب المساعدة لتحضير وليمة زفاف طارئة في بلدة غريبة. بينما يُظهر \"جينغ\" موهبته في الطهي، تنكشف عقبات غير متوقعة مثل المكونات الفاسدة والمشاكل التي يسببها أحد الطهاة.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_diff",
+        "title_sim=0.36"
+      ],
+      "canon": null,
+      "reason": "match not confirmed by air date + title/number"
+    },
+    {
+      "cr_episode_id": "GX9U3M5W4",
+      "cr_season": 1,
+      "cr_episode": 9,
+      "cr_label": "9",
+      "cr_air_date": "2019-02-16",
+      "cr_title_en": "Talents in Jinling",
+      "tmdb_tv": 87978,
+      "season": 1,
+      "episode": 8,
+      "tmdb_air_date": "2019-02-16",
+      "tmdb_name_en": "Words, Shancheng Shuiyi Meets Old Friends",
+      "ar_name": "\"المواهب في جينلينغ\"",
+      "ar_overview": ".يتنافس الطهاة في \"البيت السماوي\" لإثبات مهاراتهم في إعداد أطباق مميزة",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_diff",
+        "title_sim=0.28"
+      ],
+      "canon": null,
+      "reason": "match not confirmed by air date + title/number"
+    },
+    {
+      "cr_episode_id": "GN7UNKQ13",
+      "cr_season": 1,
+      "cr_episode": 10,
+      "cr_label": "10",
+      "cr_air_date": "2019-02-23",
+      "cr_title_en": "Unexpected Meeting",
+      "tmdb_tv": 87978,
+      "season": 1,
+      "episode": 9,
+      "tmdb_air_date": "2019-02-23",
+      "tmdb_name_en": "Dragon and Tiger in Jinling County",
+      "ar_name": "لقاء غير مُتوقَّع",
+      "ar_overview": "يعلن المالك عن اسم الرّابح في منافسة طبّاخ البيت السّماويّ وهو لي ياو المُتنكّر والّذي هو في حقيقة الأمر جياوياو.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_diff",
+        "title_sim=0.27"
+      ],
+      "canon": null,
+      "reason": "match not confirmed by air date + title/number"
+    },
+    {
+      "cr_episode_id": "GK9UG21K9",
+      "cr_season": 1,
+      "cr_episode": 11,
+      "cr_label": "11",
+      "cr_air_date": "2019-03-02",
+      "cr_title_en": "Drunk at the Bridge",
+      "tmdb_tv": 87978,
+      "season": 1,
+      "episode": 10,
+      "tmdb_air_date": "2019-03-02",
+      "tmdb_name_en": "Seeking Voice and Asking Where to Feast",
+      "ar_name": "ثمل على الجسر",
+      "ar_overview": "يستمرّ السيّد الثّالث في البحث عن جياوياو إلى أن يتمكّن من إيجادها أخيراً. لكن تحاول جياوياو الابتعاد عنه قائلة بأنّها سمعته يقول بأنّ علاقتهما تمثيل.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_diff",
+        "title_sim=0.21"
+      ],
+      "canon": null,
+      "reason": "match not confirmed by air date + title/number"
+    },
+    {
+      "cr_episode_id": "G50UMNQVJ",
+      "cr_season": 1,
+      "cr_episode": 12,
+      "cr_label": "12",
+      "cr_air_date": "2019-03-09",
+      "cr_title_en": "Are we cool? Yes!",
+      "tmdb_tv": 87978,
+      "season": 1,
+      "episode": 11,
+      "tmdb_air_date": "2019-03-09",
+      "tmdb_name_en": "Magpie Bridge Yingying Spring Wave Green",
+      "ar_name": "هل نحن متصالحان؟ أجل",
+      "ar_overview": "يحين الوقت لترشيح رئيس جديد بدلاً من رئيس الطبّاخين الّذي غادر. فمن يكون يا ترى؟ وهل يتصالح السيّد الثّالث وجياوياو؟",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_diff",
+        "title_sim=0.14"
+      ],
+      "canon": null,
+      "reason": "match not confirmed by air date + title/number"
+    },
+    {
+      "cr_episode_id": "G31UVEGW7",
+      "cr_season": 1,
+      "cr_episode": 1,
+      "cr_label": "1",
+      "cr_air_date": "2018-12-29",
+      "cr_title_en": "Arrival of Jiayao from the South",
+      "tmdb_tv": 87978,
+      "season": 1,
+      "episode": 1,
+      "tmdb_air_date": "2018-12-29",
+      "tmdb_name_en": "Enter! Jia Yao from the South",
+      "ar_name": "ادخلي! جياياو من الجنوب",
+      "ar_overview": "تشتهر جياوياو في الطّبخ الصّيني وتستطيع هزيمة كافّة مُنافسيها. لكن تتعرّض فجأة لتسمُّم من أكلة سمك ويُعاد تجسيدها في عالم آخر.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=0.77"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ],
+      "reason": "TMDB episode claimed by two Crunchyroll episodes"
+    }
+  ],
+  "unmatched": [],
+  "already_done": 0,
+  "specials_skipped": [],
+  "canon_map": ""
+}

@@ -1,0 +1,340 @@
+{
+  "version": 1,
+  "name": "new-saga",
+  "source": "crunchyroll",
+  "series_id": "GVDHX859Q",
+  "series_slug": "new-saga",
+  "series_title": "New Saga",
+  "tmdb_tv": 212766,
+  "tmdb_name": "New Saga",
+  "tmdb_popularity": 14.2488,
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T06:39:39+00:00",
+  "stats": {
+    "to_fill": 12,
+    "needs_review": 0,
+    "unmatched": 0,
+    "already_done": 0,
+    "no_arabic_text": 0,
+    "specials_skipped": 0
+  },
+  "entries": [
+    {
+      "cr_episode_id": "GJWUQ1XE1",
+      "cr_season": 1,
+      "cr_episode": 1,
+      "cr_label": "1",
+      "cr_air_date": "2025-07-02",
+      "cr_title_en": "I'll Change My Fate",
+      "tmdb_tv": 212766,
+      "season": 1,
+      "episode": 1,
+      "tmdb_air_date": "2025-07-03",
+      "tmdb_name_en": "I'll Change My Fate",
+      "ar_name": "سأغيّر مصيري",
+      "ar_overview": "يشنّ كايل ورفاقه مهمة انتحارية في محاولة يائسة للقضاء على ملك الشياطين، لكن يحدث أمر غريب لكايل.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GN7UNJ7VD",
+      "cr_season": 1,
+      "cr_episode": 2,
+      "cr_label": "2",
+      "cr_air_date": "2025-07-09",
+      "cr_title_en": "The Hero's Conditions",
+      "tmdb_tv": 212766,
+      "season": 1,
+      "episode": 2,
+      "tmdb_air_date": "2025-07-10",
+      "tmdb_name_en": "The Hero's Conditions",
+      "ar_name": "شروط البطل",
+      "ar_overview": "يبدأ كايل التدريب ليصبح أقوى والتخطيط ليصبح أكثر تأثيرًا لمنع المأساة المستقبلية لكن تغيّره يثير فضول من حوله",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GK9UGN4DG",
+      "cr_season": 1,
+      "cr_episode": 3,
+      "cr_label": "3",
+      "cr_air_date": "2025-07-16",
+      "cr_title_en": "Application of the Contract",
+      "tmdb_tv": 212766,
+      "season": 1,
+      "episode": 3,
+      "tmdb_air_date": "2025-07-17",
+      "tmdb_name_en": "Application of the Contract",
+      "ar_name": "تطبيق العقد",
+      "ar_overview": "ينطلق كايل في رحلة مع رفاقه والإلف التي تعرّف ليصبح بطلًا قادرًا على إيقاف المأساة المستقبلية.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G50UMD41G",
+      "cr_season": 1,
+      "cr_episode": 4,
+      "cr_label": "4",
+      "cr_air_date": "2025-07-23",
+      "cr_title_en": "The Perfect Start to a Heroic Tale",
+      "tmdb_tv": 212766,
+      "season": 1,
+      "episode": 4,
+      "tmdb_air_date": "2025-07-24",
+      "tmdb_name_en": "The Perfect Start to a Heroic Tale",
+      "ar_name": "البداية المثالية لقصّة بطولية",
+      "ar_overview": "يستعد كايل ورفاقه للتدخل وإنقاذ الأميرة من هجوم الوحوش المتوقع ليبدأ حكايته البطولية.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GWDU73KQZ",
+      "cr_season": 1,
+      "cr_episode": 5,
+      "cr_label": "5",
+      "cr_air_date": "2025-07-30",
+      "cr_title_en": "Reunion at Dawn",
+      "tmdb_tv": 212766,
+      "season": 1,
+      "episode": 5,
+      "tmdb_air_date": "2025-07-31",
+      "tmdb_name_en": "Reunion at Dawn",
+      "ar_name": "لقاء عند الفجر",
+      "ar_overview": "ينجح كايل ورفاقه في إنقاذ الأميرة من الوحوش لكن مهمتهم لم تنته بعد وعليهم الآن إنقاذها من مطارديها.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GG1UXVEZK",
+      "cr_season": 1,
+      "cr_episode": 6,
+      "cr_label": "6",
+      "cr_air_date": "2025-08-06",
+      "cr_title_en": "Brothers in Arms",
+      "tmdb_tv": 212766,
+      "season": 1,
+      "episode": 6,
+      "tmdb_air_date": "2025-08-07",
+      "tmdb_name_en": "Brothers in Arms",
+      "ar_name": "رفاق السلاح",
+      "ar_overview": "ينجح كايل ورفاقه في إنقاذ الأميرة ويحين وقت نيل مكافأته لتبدأ ملحمته البطولية أخيرًا.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G0DUMX0JQ",
+      "cr_season": 1,
+      "cr_episode": 7,
+      "cr_label": "7",
+      "cr_air_date": "2025-08-13",
+      "cr_title_en": "To the Blacksmith's Nation",
+      "tmdb_tv": 212766,
+      "season": 1,
+      "episode": 7,
+      "tmdb_air_date": "2025-08-14",
+      "tmdb_name_en": "To the Blacksmith's Nation",
+      "ar_name": "إلى دولة الحدّاد",
+      "ar_overview": "يذهب كايل ورفاقه إلى مدينة كاران المستقلة للقاء حاكمها لكنهم يتفاجأون بصعوبة لقائه.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GEVUWQGNP",
+      "cr_season": 1,
+      "cr_episode": 8,
+      "cr_label": "8",
+      "cr_air_date": "2025-08-20",
+      "cr_title_en": "Those Who Act Out of Sight",
+      "tmdb_tv": 212766,
+      "season": 1,
+      "episode": 8,
+      "tmdb_air_date": "2025-08-21",
+      "tmdb_name_en": "Those Who Act Out of Sight",
+      "ar_name": "الذين يتحركون في الخفاء",
+      "ar_overview": "يتفاجأ كايل بمهاجمة إحدى الشياطين لألزارد ثم تلي ذلك مجموعة من الحوادث العنيفة تجعل كايل ورفاقه في حيرة.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G7PU3DVJW",
+      "cr_season": 1,
+      "cr_episode": 9,
+      "cr_label": "9",
+      "cr_air_date": "2025-08-27",
+      "cr_title_en": "Hidden Ambitions",
+      "tmdb_tv": 212766,
+      "season": 1,
+      "episode": 9,
+      "tmdb_air_date": "2025-08-28",
+      "tmdb_name_en": "Hidden Ambitions",
+      "ar_name": "مطامح خفية",
+      "ar_overview": "يدمّر قصر الحاكم فيأتي كايل ورفاقه للبحث عن ممر سري تحت الأنقاض لعله يقودهم إلى غازوس.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G9DU92PGP",
+      "cr_season": 1,
+      "cr_episode": 10,
+      "cr_label": "10",
+      "cr_air_date": "2025-09-03",
+      "cr_title_en": "Duel",
+      "tmdb_tv": 212766,
+      "season": 1,
+      "episode": 10,
+      "tmdb_air_date": "2025-09-04",
+      "tmdb_name_en": "Duel",
+      "ar_name": "نزال",
+      "ar_overview": "يكتشف كايل ورفاقه سرّ ما يحدث في كاران ويؤجلون المواجهة الحاسمة إلى موعد آخر لغاية في نفس كايل.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GX9U347Z9",
+      "cr_season": 1,
+      "cr_episode": 11,
+      "cr_label": "11",
+      "cr_air_date": "2025-09-10",
+      "cr_title_en": "Secret Red-Hot Strategy",
+      "tmdb_tv": 212766,
+      "season": 1,
+      "episode": 11,
+      "tmdb_air_date": "2025-09-11",
+      "tmdb_name_en": "Secret Red-Hot Strategy",
+      "ar_name": "الخطّة السرية الحامية",
+      "ar_overview": "يخوض كايل والفتاتين مواجهتين حاسمتين ضد الشيطانين من أجل السيف المقدّس الجديد ولاكتشاف ما يخطط له الشياطين.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G4VUW7X8E",
+      "cr_season": 1,
+      "cr_episode": 12,
+      "cr_label": "12",
+      "cr_air_date": "2025-09-17",
+      "cr_title_en": "The Heroic Tale Continues",
+      "tmdb_tv": 212766,
+      "season": 1,
+      "episode": 12,
+      "tmdb_air_date": "2025-09-18",
+      "tmdb_name_en": "The Heroic Tale Continues",
+      "ar_name": "تستمرّ الحكاية البطولية",
+      "ar_overview": "يُنهي كايل ورفاقه مهمتهم في كاران ويشدّون الرحال عائدين إلى زيرغوس لكن لقاءً مفاجئًا يغيّر خططهم.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ],
+  "needs_review": [],
+  "unmatched": [],
+  "already_done": 0,
+  "specials_skipped": [],
+  "canon_map": ""
+}

@@ -1,0 +1,670 @@
+{
+  "version": 1,
+  "name": "genesis-climber-mospeada",
+  "source": "crunchyroll",
+  "series_id": "G24H1NW50",
+  "series_slug": "genesis-climber-mospeada",
+  "series_title": "Genesis Climber MOSPEADA",
+  "tmdb_tv": 13511,
+  "tmdb_name": "Genesis Climber MOSPEADA",
+  "tmdb_popularity": 10.9893,
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T06:39:27+00:00",
+  "stats": {
+    "to_fill": 22,
+    "needs_review": 3,
+    "unmatched": 0,
+    "already_done": 0,
+    "no_arabic_text": 0,
+    "specials_skipped": 0
+  },
+  "entries": [
+    {
+      "cr_episode_id": "GMKUX1X5Q",
+      "cr_season": 1,
+      "cr_episode": 2,
+      "cr_label": "2",
+      "cr_air_date": "1983-10-09",
+      "cr_title_en": "March of a Girl with a Broken Heart",
+      "tmdb_tv": 13511,
+      "season": 1,
+      "episode": 2,
+      "tmdb_air_date": "1983-10-09",
+      "tmdb_name_en": "The Broken Hearted Girl's March",
+      "ar_name": "مسيرة فتاة بقلب مفجوع",
+      "ar_overview": "يصادق ستيغ راي، شخص يقابله أثناء سفره إلى مدينة على جزيرة. بعدها يقابلات فتاة صغيرة تدعى مينت تقودها لجزيرة مجاورة للبحث عن جنود آخرين",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=0.46"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GVWU0M0P7",
+      "cr_season": 1,
+      "cr_episode": 3,
+      "cr_label": "3",
+      "cr_air_date": "1983-10-16",
+      "cr_title_en": "Midday Duel Concert",
+      "tmdb_tv": 13511,
+      "season": 1,
+      "episode": 3,
+      "tmdb_air_date": "1983-10-16",
+      "tmdb_name_en": "Showdown Concert at High Noon",
+      "ar_name": "حفل مبارزة منتصف النهار",
+      "ar_overview": "ستيغ، راي، ومينت يصادفون مدينة حدودية منهارة بسب الحروب المستمرة والفتور. بعد يصادفون هوكيه إيروز، الجندي الحمراء راكبة الدرع التي ساعدتهم ضد الإنبيت",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=0.38"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GPWUK9K5N",
+      "cr_season": 1,
+      "cr_episode": 4,
+      "cr_label": "4",
+      "cr_air_date": "1983-10-23",
+      "cr_title_en": "Feeling Like a Survival Song",
+      "tmdb_tv": 13511,
+      "season": 1,
+      "episode": 4,
+      "tmdb_air_date": "1983-10-23",
+      "tmdb_name_en": "Survival Song Feeling",
+      "ar_name": "الشعور كأغنية نجاة",
+      "ar_overview": "يعلّم راي هذا الفريق الجديد كيفية النجاة في البرية عبر صيد الأسماك ومكافحة العلقات المروعة، في تلك الأثناء، يتعرضون لكمين من طرف دورية إنبيت",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=0.53"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G2XU07031",
+      "cr_season": 1,
+      "cr_episode": 5,
+      "cr_label": "5",
+      "cr_air_date": "1983-10-30",
+      "cr_title_en": "Live-In Robbery Operation",
+      "tmdb_tv": 13511,
+      "season": 1,
+      "episode": 5,
+      "tmdb_air_date": "1983-10-30",
+      "tmdb_name_en": "Live Inn Scorched Earth Policy",
+      "ar_name": "عملية اقتحام وسلب",
+      "ar_overview": "تستولي مجموعة ستيغ على الإتش بي تي للأنبيت من أجل الإمدادات، مستغلين الانشغال بحفل يلو لكن يلاحقهم الأمن.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=0.40"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GD9UVMVWE",
+      "cr_season": 1,
+      "cr_episode": 6,
+      "cr_label": "6",
+      "cr_air_date": "1983-11-06",
+      "cr_title_en": "Pretend Tough Girl Blues",
+      "tmdb_tv": 13511,
+      "season": 1,
+      "episode": 6,
+      "tmdb_air_date": "1983-11-06",
+      "tmdb_name_en": "Support Girl Blues",
+      "ar_name": "مدعية الصلابة بلوز",
+      "ar_overview": "بعد مواجهة ماضيها، تنضم هوكي مجددًا لستيغ وراي عند وقوعهما في كمين من قبل الإنبيت.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=0.67"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GWDU828K4",
+      "cr_season": 1,
+      "cr_episode": 8,
+      "cr_label": "8",
+      "cr_air_date": "1983-11-20",
+      "cr_title_en": "Jonathan's Elegy",
+      "tmdb_tv": 13511,
+      "season": 1,
+      "episode": 8,
+      "tmdb_air_date": "1983-11-20",
+      "tmdb_name_en": "Jonathan's Elegy",
+      "ar_name": "رثاء جوناتان",
+      "ar_overview": "يصاب فريق ستيغ بصدمة عند وصولهم إلى مستوطنة عسكرية بقيادة العقيد جوناثان حيث اكتشفوا خيانته.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G0DUN2N03",
+      "cr_season": 1,
+      "cr_episode": 9,
+      "cr_label": "9",
+      "cr_air_date": "1983-11-27",
+      "cr_title_en": "Lost World Fugue",
+      "tmdb_tv": 13511,
+      "season": 1,
+      "episode": 9,
+      "tmdb_air_date": "1983-11-27",
+      "tmdb_name_en": "Lost World Fugue",
+      "ar_name": "هارب العالم المفقود",
+      "ar_overview": "يعثر فريق ستيغ على مختبر إنبيت، حيث يجري قائدهم تجارب لاستبدال البشر بالشكل النهائي لإنبيت.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G4VUQ5QXJ",
+      "cr_season": 1,
+      "cr_episode": 10,
+      "cr_label": "10",
+      "cr_air_date": "1983-12-04",
+      "cr_title_en": "Battlefield Requiem",
+      "tmdb_tv": 13511,
+      "season": 1,
+      "episode": 10,
+      "tmdb_air_date": "1983-12-04",
+      "tmdb_name_en": "Requiem of the Battlefield",
+      "ar_name": "قداس ساحة المعركة",
+      "ar_overview": "تصل مجموعة ستيغ إلى نقطة الهبوط في قاعدة المريخ، ومعهم عميلًا من ريفليكس متنكرًا بهيئة أحد من الناجين.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=0.49"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G14U474ED",
+      "cr_season": 1,
+      "cr_episode": 11,
+      "cr_label": "11",
+      "cr_air_date": "1983-12-11",
+      "cr_title_en": "Lullaby of Far Away Hope",
+      "tmdb_tv": 13511,
+      "season": 1,
+      "episode": 11,
+      "tmdb_air_date": "1983-12-11",
+      "tmdb_name_en": "Lullaby of Distant Hope",
+      "ar_name": "تهويدة أمل بعيد",
+      "ar_overview": "تشتري مجموعة ستيغ خريطة لأجل تجاوز قاعدة إنبيت في النقطة ريفليكس. وفي الوقت نفسه، يتواجه يلو مع ماضيه.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=0.72"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GJWU2W2XZ",
+      "cr_season": 1,
+      "cr_episode": 12,
+      "cr_label": "12",
+      "cr_air_date": "1983-12-18",
+      "cr_title_en": "Break Through the Fort Boogie",
+      "tmdb_tv": 13511,
+      "season": 1,
+      "episode": 12,
+      "tmdb_air_date": "1983-12-18",
+      "tmdb_name_en": "Fortress Siege Boogie",
+      "ar_name": "اختراق الحصن",
+      "ar_overview": "بعد توصّلهم بخريطة حقيقية للجبال، يكتشف الثوار أن الطريقة الوحيدة للعبور هي عبر قاعدة إينبيت. يتوصل ستيغ إلى خطة لمهاجمة الحصن بمساعدة من راي.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=0.44"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GK9U3E34D",
+      "cr_season": 1,
+      "cr_episode": 13,
+      "cr_label": "13",
+      "cr_air_date": "1983-12-25",
+      "cr_title_en": "Sand Storm Playback",
+      "tmdb_tv": 13511,
+      "season": 1,
+      "episode": 13,
+      "tmdb_air_date": "1983-12-25",
+      "tmdb_name_en": "Sandstorm Playback",
+      "ar_name": "هبوب عاصفة رملية من جديد",
+      "ar_overview": "يعلق راي داخل عاصفة رملية فتراوده أحلام غريبة عن هدف الإينبيت واختطاف تنين نافث للنيران لأيشا وذهابه لإنقاذها.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=0.97"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GWDU828KJ",
+      "cr_season": 1,
+      "cr_episode": 14,
+      "cr_label": "14",
+      "cr_air_date": "1984-01-08",
+      "cr_title_en": "Mint's Wedding March",
+      "tmdb_tv": 13511,
+      "season": 1,
+      "episode": 14,
+      "tmdb_air_date": "1984-01-08",
+      "tmdb_name_en": "Mint's Wedding March",
+      "ar_name": "مسيرة زواج مينت",
+      "ar_overview": "تستمر رحلة راي والبقية نحو حصن الإينبيت فيصادفون عشيرة قرويين يعيشون بالغابة فيحدث سوء فهم، فيما تخطط مينت للظفر بابن شيخ القرية.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G0DUN2N4G",
+      "cr_season": 1,
+      "cr_episode": 15,
+      "cr_label": "15",
+      "cr_air_date": "1984-01-15",
+      "cr_title_en": "Breaking Up Ballad",
+      "tmdb_tv": 13511,
+      "season": 1,
+      "episode": 15,
+      "tmdb_air_date": "1984-01-15",
+      "tmdb_name_en": "The Ballad of Breaking Up",
+      "ar_name": "أغنية الانفصال",
+      "ar_overview": "ينطلق راي والبقية تاركين مينت خلفهم بعد زواجها وبينما يقتربون من قاعدة الإينبيت يزداد الهجوم عليهم شراسة فيلجؤون إلى كهف حيث يتسلل الشك إلى قلوبهم وتض",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=0.51"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G7PU4740D",
+      "cr_season": 1,
+      "cr_episode": 16,
+      "cr_label": "16",
+      "cr_air_date": "1984-01-22",
+      "cr_title_en": "Trap Reggae",
+      "tmdb_tv": 13511,
+      "season": 1,
+      "episode": 16,
+      "tmdb_air_date": "1984-01-22",
+      "tmdb_name_en": "Trap Reggae",
+      "ar_name": "فخّ ريجيه",
+      "ar_overview": "بينما يخطط فريق ستيغ لعبور المحيط، يواجهون أفراد من العائلة المالكة من إنبيت الذين تم إرسالهم لردعهم.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G9DUE0E7E",
+      "cr_season": 1,
+      "cr_episode": 17,
+      "cr_label": "17",
+      "cr_air_date": "1984-01-29",
+      "cr_title_en": "White Night Serenade",
+      "tmdb_tv": 13511,
+      "season": 1,
+      "episode": 17,
+      "tmdb_air_date": "1984-01-29",
+      "tmdb_name_en": "White Night Serenade",
+      "ar_name": "سيرينادا اللّيلة البيضاء",
+      "ar_overview": "بعد عبور خليج المكسيك، يواجه المتمردون هجمات مستمرة في الجبال الثلجية من سورجي التي تعاني من عواطفها تجاه يلو.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G4VUQ5QZD",
+      "cr_season": 1,
+      "cr_episode": 18,
+      "cr_label": "18",
+      "cr_air_date": "1984-02-05",
+      "cr_title_en": "Old Soldier's Polka",
+      "tmdb_tv": 13511,
+      "season": 1,
+      "episode": 18,
+      "tmdb_air_date": "1984-02-05",
+      "tmdb_name_en": "Tachi the Old Soldier's Polka",
+      "ar_name": "بولكا الجنود القدماء",
+      "ar_overview": "في بلدة صحراوية، يتم سرقة ستيغ وراي. تجبر هجمة من الإنبيت على تحالف غير متوقع مع لصوص محليين.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=0.79"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GMKUX1XW5",
+      "cr_season": 1,
+      "cr_episode": 20,
+      "cr_label": "20",
+      "cr_air_date": "1984-02-19",
+      "cr_title_en": "Birthday Song in the Night Sky",
+      "tmdb_tv": 13511,
+      "season": 1,
+      "episode": 20,
+      "tmdb_air_date": "1984-02-19",
+      "tmdb_name_en": "Birthday Song of the Night Sky",
+      "ar_name": "أغنية عيد ميلاد في سماء اللّيل",
+      "ar_overview": "تريد مينت الاحتفال بعيد ميلادها، لكن بوجود معقل إنبيت قريب، يحتاج الفريق لاتّخاذ إجراءات أمان مشدّدة.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=0.93"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G2XU070JW",
+      "cr_season": 1,
+      "cr_episode": 21,
+      "cr_label": "21",
+      "cr_air_date": "1984-02-26",
+      "cr_title_en": "Arpeggio of a Killer",
+      "tmdb_tv": 13511,
+      "season": 1,
+      "episode": 21,
+      "tmdb_air_date": "1984-02-26",
+      "tmdb_name_en": "Arpeggio of Assassination",
+      "ar_name": "نغمات قاتل متعاقبة",
+      "ar_overview": "يبدو أنّ فوكيه هي الوحيدة الّتي تفهم مشاعر فتى المطر المجنون. هل تتمكّن من كبح جماحه؟",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=0.62"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G8WUNJNEX",
+      "cr_season": 1,
+      "cr_episode": 22,
+      "cr_label": "22",
+      "cr_air_date": "1984-03-04",
+      "cr_title_en": "NY Bebop",
+      "tmdb_tv": 13511,
+      "season": 1,
+      "episode": 22,
+      "tmdb_air_date": "1984-03-04",
+      "tmdb_name_en": "New York Bebop",
+      "ar_name": "بيبوب نيويورك",
+      "ar_overview": "يصل مقاتلو الحرّية إلى أطلال مدينة نيويورك بنيّة إعادة التزوّد بالأسلحة والوقود قبل توجّههم إلى نقطة الانعكاس للمواجهة الأخيرة.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=0.73"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GZ7UVGVJZ",
+      "cr_season": 1,
+      "cr_episode": 23,
+      "cr_label": "23",
+      "cr_air_date": "1984-03-11",
+      "cr_title_en": "Brunet's Partita",
+      "tmdb_tv": 13511,
+      "season": 1,
+      "episode": 23,
+      "tmdb_air_date": "1984-03-11",
+      "tmdb_name_en": "Black Hair's Partita",
+      "ar_name": "بارتيتا سوداء الشّعر",
+      "ar_overview": "مع اقتراب المجموعة من نقطة الانعكاس، يمرّون بمقبرة لجنود تابعين لقوّات التّحرير الثّانية. تتعرّض المجموعة لهجوم بواسطة الإنبيت.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=0.67"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GD9UVMVDX",
+      "cr_season": 1,
+      "cr_episode": 24,
+      "cr_label": "24",
+      "cr_air_date": "1984-03-18",
+      "cr_title_en": "Darkness' Finale",
+      "tmdb_tv": 13511,
+      "season": 1,
+      "episode": 24,
+      "tmdb_air_date": "1984-03-18",
+      "tmdb_name_en": "The Dark Finale",
+      "ar_name": "خاتمة الظّلام",
+      "ar_overview": "مع احتدام المعركة في نقطة الانعكاس وإرشاد آيشا للآخرين إلى داخلها، ستيغ يقاتل باتلر، بينما تحاول آيشا والآخرون إقناع ريفليس بمغادرة الأرض.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=0.73"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GWDU828GJ",
+      "cr_season": 1,
+      "cr_episode": 25,
+      "cr_label": "25",
+      "cr_air_date": "1984-03-25",
+      "cr_title_en": "Symphony of Light",
+      "tmdb_tv": 13511,
+      "season": 1,
+      "episode": 25,
+      "tmdb_air_date": "1984-03-25",
+      "tmdb_name_en": "Symphony of Light",
+      "ar_name": "سيمفونيّة النُّور",
+      "ar_overview": "تقتنع ريفليس أخيراً بمغادرة الأرض هي وقوّاتها الإنبيت، لكن قوّات التّحرير القادمة من المرّيخ أمرت بإطلاق صواريخ نيوترونيّة مدمّرة على الأرض.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ],
+  "needs_review": [
+    {
+      "cr_episode_id": "GK9U3E38D",
+      "cr_season": 1,
+      "cr_episode": 1,
+      "cr_label": "1",
+      "cr_air_date": "1983-10-02",
+      "cr_title_en": "Shugeki no Pureryudo",
+      "tmdb_tv": 13511,
+      "season": 1,
+      "episode": 1,
+      "tmdb_air_date": "1983-10-02",
+      "tmdb_name_en": "Prelude to the Offensive",
+      "ar_name": "تمهيد للهجوم",
+      "ar_overview": "تُرسَل بعثة تحرير ثانية من قاعدة المريخ لغزو الأرض التي يسيطر عليها الإنبيت من أجل استعادة الكوكب. لم تكلل جهودهم بالنجاح لكن وصل بعض الناجين للأرض",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=0.32"
+      ],
+      "canon": null,
+      "reason": "match not confirmed by air date + title/number"
+    },
+    {
+      "cr_episode_id": "G50UZ0Z43",
+      "cr_season": 1,
+      "cr_episode": 7,
+      "cr_label": "7",
+      "cr_air_date": "1983-11-13",
+      "cr_title_en": "Ragtime for a Brave Dead Man",
+      "tmdb_tv": 13511,
+      "season": 1,
+      "episode": 7,
+      "tmdb_air_date": "1983-11-13",
+      "tmdb_name_en": "Fallen Hero's Ragtime",
+      "ar_name": "راغتايم رجل ميت شجاع",
+      "ar_overview": "أثناء البحث عن دورية إنبيت، يتجه الفريق إلى مدينة لتسليم كتاب، لكنهم لم يتوقعوا هكذا استقبال.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=0.29"
+      ],
+      "canon": null,
+      "reason": "match not confirmed by air date + title/number"
+    },
+    {
+      "cr_episode_id": "GN7UDMDG5",
+      "cr_season": 1,
+      "cr_episode": 19,
+      "cr_label": "19",
+      "cr_air_date": "1984-02-12",
+      "cr_title_en": "Icy City Forte",
+      "tmdb_tv": 13511,
+      "season": 1,
+      "episode": 19,
+      "tmdb_air_date": "1984-02-12",
+      "tmdb_name_en": "Forte of the Ice River City",
+      "ar_name": "فورتيه مدينة الجليد",
+      "ar_overview": "في مدينة تحت الجليد، تنشأ صداقة بين ستيغ وآيشا، بينما تتوتر علاقة راي وهوكي. يواصل باترا السعي.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=0.34"
+      ],
+      "canon": null,
+      "reason": "match not confirmed by air date + title/number"
+    }
+  ],
+  "unmatched": [],
+  "already_done": 0,
+  "specials_skipped": [],
+  "canon_map": ""
+}

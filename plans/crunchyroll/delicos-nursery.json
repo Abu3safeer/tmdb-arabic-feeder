@@ -1,0 +1,302 @@
+{
+  "version": 1,
+  "name": "delicos-nursery",
+  "source": "crunchyroll",
+  "series_id": "GKEH2G04K",
+  "series_slug": "delicos-nursery",
+  "series_title": "Delico's Nursery",
+  "tmdb_tv": 232252,
+  "tmdb_name": "Delico's Nursery",
+  "tmdb_popularity": 13.8023,
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T06:39:19+00:00",
+  "stats": {
+    "to_fill": 6,
+    "needs_review": 3,
+    "unmatched": 4,
+    "already_done": 0,
+    "no_arabic_text": 0,
+    "specials_skipped": 1
+  },
+  "entries": [
+    {
+      "cr_episode_id": "GJWU2W0XQ",
+      "cr_season": 1,
+      "cr_episode": 1,
+      "cr_label": "1",
+      "cr_air_date": "2024-08-07",
+      "cr_title_en": "Welcome to the Nursery",
+      "tmdb_tv": 232252,
+      "season": 1,
+      "episode": 1,
+      "tmdb_air_date": "2024-08-08",
+      "tmdb_name_en": "Welcome to the Nursery",
+      "ar_name": "مرحبًا بكم في دار الحضانة",
+      "ar_overview": "تقع جرائم قتل مصّاصي دماء في أماكن مختلفة. يزور كلّ من دالي وهيرغارد اللّورد يوهانيس الّذي يطلب منهما التّحقيق في هذه القضيّة، لكنّ دالي يرفض بداعٍ أنّه مشغول. لاحقًا، يذهب هيرغارد رفقة إينريد ودينو لإقناعه بالموافقة ليتفاجؤوا برؤية السّبب الحقيقيّ الّذي جعله يرفض.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GN7UDM170",
+      "cr_season": 1,
+      "cr_episode": 2,
+      "cr_label": "2",
+      "cr_air_date": "2024-08-14",
+      "cr_title_en": "Creeping Intrigue and Child-Rearing",
+      "tmdb_tv": 232252,
+      "season": 1,
+      "episode": 2,
+      "tmdb_air_date": "2024-08-15",
+      "tmdb_name_en": "Creeping Intrigue and Child-Rearing",
+      "ar_name": "المؤامرات الدّائرة وتربية الأطفال",
+      "ar_overview": "كشرط لقبول مهمّة التّحقيق وموافقة البقيّة على شرط دالي، قام غيرهارد وإينريك ودينو، بإحضار أطفالهم إلى العمل أيضًا. أنشأ دالي مقرّ تحقيقه في غرفة الأطفال في قصر دِليكو، وأطلق عليها اسم دار حضانة دِليكو. بما أنّهم أرستقراطيّون مصّاصو دماء تركوا تربية الأطفال للمربّيات، يجدون أنفسكم في حيرة من أمرهم بسبب وظيفتهم الأولى في مجالسة الأطفال، ويحاولون الموازنة بين واجباتهم وتربية الأطفال.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GK9U3EK4P",
+      "cr_season": 1,
+      "cr_episode": 3,
+      "cr_label": "3",
+      "cr_air_date": "2024-08-21",
+      "cr_title_en": "The Approaching Shadow",
+      "tmdb_tv": 232252,
+      "season": 1,
+      "episode": 3,
+      "tmdb_air_date": "2024-08-22",
+      "tmdb_name_en": "The Approaching Shadow",
+      "ar_name": "الظّل المقترب",
+      "ar_overview": "تقف منظّمة تسمى النّوّاس خلف جرائم القتل، وهي تبجّل ترامب. قبل عام واحد، توفّيت فريدا زوجة دالي في هجوم مفاجئ شنّه النّوّاسعلى قصر دِليكو. أثناء التّحقيق، يقوم دالي أيضًا بإعداد وجبات الأطفال بنفسه دون مساعدة الخدم من أجل تربية أطفاله بشكل مثاليّ، لكنّه ينهار بسبب قلّة النّوم.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GMKUX1P4N",
+      "cr_season": 1,
+      "cr_episode": 4,
+      "cr_label": "4",
+      "cr_air_date": "2024-08-28",
+      "cr_title_en": "A Curse Called Love",
+      "tmdb_tv": 232252,
+      "season": 1,
+      "episode": 4,
+      "tmdb_air_date": "2024-08-29",
+      "tmdb_name_en": "A Curse Called Love",
+      "ar_name": "لعنة تُدعى الحبّ",
+      "ar_overview": "دخل رافاييل بن دالي مرحلة التّمرّد. وبسبب حسده من الاهتمام الّذي يوليه دالي لابنه الأصغر أُول، يتمنّى رافاييل بغيرة موت أخيه الصّغير...",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GVWU0M7ZD",
+      "cr_season": 1,
+      "cr_episode": 5,
+      "cr_label": "5",
+      "cr_air_date": "2024-09-04",
+      "cr_title_en": "The Second Nursery",
+      "tmdb_tv": 232252,
+      "season": 1,
+      "episode": 5,
+      "tmdb_air_date": "2024-09-05",
+      "tmdb_name_en": "The Second Nursery",
+      "ar_name": "دار الحضانة الثّانية",
+      "ar_overview": "خوفًا من احتمال وقوع هجوم من النّوّاس على منزل عائلة دِليكو، يرسل الآباء الأطفال للإقامة مع كلارا، مربّية عائلة دِليكو. لكنّ شيئًا غريبًا يحدث للطّفل الأكبر ثيودور...",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G31UXN43P",
+      "cr_season": 1,
+      "cr_episode": 6,
+      "cr_label": "6",
+      "cr_air_date": "2024-09-11",
+      "cr_title_en": "A Small Adventure",
+      "tmdb_tv": 232252,
+      "season": 1,
+      "episode": 6,
+      "tmdb_air_date": "2024-09-12",
+      "tmdb_name_en": "A Small Adventure",
+      "ar_name": "مغامرة صغيرة",
+      "ar_overview": "اندهشت كلارا والآخرون من ظهور علامات دخول ثيودور الصّغير مرحلة الشّرنقة في سنّ مبكّرة. وفي الوقت نفسه، أخذ رافاييل أُول ومعه بقيّة الأطفال في مغامرة صغيرة خارج القصر.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ],
+  "needs_review": [
+    {
+      "cr_episode_id": "GQJUG539J",
+      "cr_season": 1,
+      "cr_episode": 11,
+      "cr_label": "11",
+      "cr_air_date": "2024-10-16",
+      "cr_title_en": "The Clan Festival",
+      "tmdb_tv": 232252,
+      "season": 1,
+      "episode": 7,
+      "tmdb_air_date": "2024-10-17",
+      "tmdb_name_en": "Battle Amidst Flames",
+      "ar_name": "مهرجان الكلان",
+      "ar_overview": "يلاحق النّوّاس أستاذًا يُدعى كراوس، الشّخصيّة البديلة لترامب. ولمنعهما من الاتّصال، يهرع دالي والفريق إلى الكلان.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_diff",
+        "title_sim=0.38"
+      ],
+      "canon": null,
+      "reason": "match not confirmed by air date + title/number"
+    },
+    {
+      "cr_episode_id": "G50UZ0V4Q",
+      "cr_season": 1,
+      "cr_episode": 12,
+      "cr_label": "12",
+      "cr_air_date": "2024-10-23",
+      "cr_title_en": "Sweet Dreams",
+      "tmdb_tv": 232252,
+      "season": 1,
+      "episode": 8,
+      "tmdb_air_date": "2024-10-24",
+      "tmdb_name_en": "Thus Spoke Juras",
+      "ar_name": "أحلام سعيدة",
+      "ar_overview": "بصفته دامبير، لم يتبقّ لجوراس وقت طويل ليعيشه. في محاولة لقتل ترامب قبل وفاته، استخدم قوّة مرحلة الشّرنقة خاصّته لدخول عقل الإله.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_diff",
+        "title_sim=0.43"
+      ],
+      "canon": null,
+      "reason": "match not confirmed by air date + title/number"
+    },
+    {
+      "cr_episode_id": "GWDU7VJJV",
+      "cr_season": 1,
+      "cr_episode": 13,
+      "cr_label": "13",
+      "cr_air_date": "2024-10-30",
+      "cr_title_en": "Goodbye, Nursery",
+      "tmdb_tv": 232252,
+      "season": 1,
+      "episode": 9,
+      "tmdb_air_date": "2024-10-31",
+      "tmdb_name_en": "The Battle of Gray Cat Town",
+      "ar_name": "وداعًا يا دار الحضانة",
+      "ar_overview": "تمّ حلّ قضية الّتي بدأت بالقتل التّسلسليّ لمصّاصي الدّماء الّتي سبّبتها جماعة النّوّاس، وتمّ تفكيك دار حضانة دِليكو، مقرّ التّحقيق. ونتيجة لهذه الحادثة، يبدأ رافاييل في إدراك أنّه الأخ الأكبر، وعند قبر والدته الرّاحلة فريدا، يتعّهد بأن يصبح الحارس الّذي سيحمي شقيقه الأصغر أُول.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_diff",
+        "title_sim=0.14"
+      ],
+      "canon": null,
+      "reason": "match not confirmed by air date + title/number"
+    }
+  ],
+  "unmatched": [
+    {
+      "cr_episode_id": "G2XU07G33",
+      "cr_season": 1,
+      "cr_episode": 7,
+      "cr_label": "7",
+      "cr_air_date": "2024-09-18",
+      "cr_title_en": "Battle Amidst Flames",
+      "reason": "no TMDB episode with matching air date/number",
+      "ar_name": "معركة وسط النّيران"
+    },
+    {
+      "cr_episode_id": "G8WUNJ1WE",
+      "cr_season": 1,
+      "cr_episode": 8,
+      "cr_label": "8",
+      "cr_air_date": "2024-09-25",
+      "cr_title_en": "Thus Spoke Juras",
+      "reason": "no TMDB episode with matching air date/number",
+      "ar_name": "هكذا تكلم جوراس"
+    },
+    {
+      "cr_episode_id": "GZ7UVGEX0",
+      "cr_season": 1,
+      "cr_episode": 9,
+      "cr_label": "9",
+      "cr_air_date": "2024-10-02",
+      "cr_title_en": "The Battle of Gray Cat Town",
+      "reason": "no TMDB episode with matching air date/number",
+      "ar_name": "معركة بلدة القطّ الرّماديّ"
+    },
+    {
+      "cr_episode_id": "GD9UVM3WJ",
+      "cr_season": 1,
+      "cr_episode": 10,
+      "cr_label": "10",
+      "cr_air_date": "2024-10-09",
+      "cr_title_en": "How to Kill God",
+      "reason": "no TMDB episode with matching air date/number",
+      "ar_name": "كيفية قتل إله"
+    }
+  ],
+  "already_done": 0,
+  "specials_skipped": [
+    {
+      "cr_episode_id": "GPWUK9V50",
+      "cr_label": "6.5",
+      "season_title": "Delico's Nursery",
+      "air_date": "2024-10-09"
+    }
+  ],
+  "canon_map": ""
+}

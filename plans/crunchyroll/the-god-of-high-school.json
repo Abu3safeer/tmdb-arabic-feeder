@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "name": "the-god-of-high-school",
+  "source": "crunchyroll",
+  "series_id": "GRVD0ZDQR",
+  "series_slug": "the-god-of-high-school",
+  "series_title": "The God of High School",
+  "tmdb_tv": 99778,
+  "tmdb_name": "The God of High School",
+  "tmdb_popularity": 23.2229,
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T06:40:09+00:00",
+  "stats": {
+    "to_fill": 1,
+    "needs_review": 0,
+    "unmatched": 0,
+    "already_done": 12,
+    "no_arabic_text": 0,
+    "specials_skipped": 1
+  },
+  "entries": [
+    {
+      "cr_episode_id": "G6ZJNKX4Y",
+      "cr_season": 1,
+      "cr_episode": 9,
+      "cr_label": "9",
+      "cr_air_date": "2020-08-31",
+      "cr_title_en": "curse/cornered",
+      "tmdb_tv": 99778,
+      "season": 1,
+      "episode": 9,
+      "tmdb_air_date": "2020-08-31",
+      "tmdb_name_en": "curse/cornered",
+      "ar_name": "لعنة/محاصر",
+      "ar_overview": "يتلقّى جين خريطة بمكان تواجد جدّه ويهرع إليه تاركًا البطولة. تبدأ مباراة فريق سول من دون جين وتخوض ميرا النّزال الأوّل ضدّ سيفها القديم!",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ],
+  "needs_review": [],
+  "unmatched": [],
+  "already_done": 12,
+  "specials_skipped": [
+    {
+      "cr_episode_id": "GYNV45ZJR",
+      "cr_label": "EX",
+      "season_title": "Behind the Scenes of The God of High School",
+      "air_date": "2020-07-20"
+    }
+  ],
+  "canon_map": ""
+}

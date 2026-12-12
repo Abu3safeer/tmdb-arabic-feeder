@@ -1,0 +1,340 @@
+{
+  "version": 1,
+  "name": "afterlost",
+  "source": "crunchyroll",
+  "series_id": "G0XHWM5XQ",
+  "series_slug": "afterlost",
+  "series_title": "AFTERLOST",
+  "tmdb_tv": 87457,
+  "tmdb_name": "Afterlost",
+  "tmdb_popularity": 9.109,
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T06:39:13+00:00",
+  "stats": {
+    "to_fill": 12,
+    "needs_review": 0,
+    "unmatched": 0,
+    "already_done": 0,
+    "no_arabic_text": 0,
+    "specials_skipped": 0
+  },
+  "entries": [
+    {
+      "cr_episode_id": "G14U4NV80",
+      "cr_season": 1,
+      "cr_episode": 1,
+      "cr_label": "1",
+      "cr_air_date": "2019-04-07",
+      "cr_title_en": "Lost",
+      "tmdb_tv": 87457,
+      "season": 1,
+      "episode": 1,
+      "tmdb_air_date": "2019-04-07",
+      "tmdb_name_en": "Lost",
+      "ar_name": "لوست",
+      "ar_overview": "يقوم تاكويا بإنقاذ يوكي، الناجية الوحيدة من المدينة المفقودة التي اختفى سكانها دون أن يتركوا أثراً، ويسافران معًا إلى هناك للعثور على إجابات.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GJWU2ZQ43",
+      "cr_season": 1,
+      "cr_episode": 2,
+      "cr_label": "2",
+      "cr_air_date": "2019-04-14",
+      "cr_title_en": "Sacrifice",
+      "tmdb_tv": 87457,
+      "season": 1,
+      "episode": 2,
+      "tmdb_air_date": "2019-04-14",
+      "tmdb_name_en": "Sacrifice",
+      "ar_name": "التضحية",
+      "ar_overview": "تصطدم رحلة الثنائي بعقبة عندما يصيب فتى غامض تاكويا وتحاول سوزونا والوكالة منع يوكي والآخرين من الهرب.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GN7UDQN5Q",
+      "cr_season": 1,
+      "cr_episode": 3,
+      "cr_label": "3",
+      "cr_air_date": "2019-04-21",
+      "cr_title_en": "Memory",
+      "tmdb_tv": 87457,
+      "season": 1,
+      "episode": 3,
+      "tmdb_air_date": "2019-04-21",
+      "tmdb_name_en": "Memory",
+      "ar_name": "الذكرى",
+      "ar_overview": "يعلق تاكويا ويوكي وغيك في بُعد زمني غريب يلتقي فيه غيك بعضوات فرقة إس بي آر 5 اللواتي يحبهم كثيرًا",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GK9U31G7X",
+      "cr_season": 1,
+      "cr_episode": 4,
+      "cr_label": "4",
+      "cr_air_date": "2019-04-28",
+      "cr_title_en": "Suspicion",
+      "tmdb_tv": 87457,
+      "season": 1,
+      "episode": 4,
+      "tmdb_air_date": "2019-04-28",
+      "tmdb_name_en": "Suspicion",
+      "ar_name": "الاشتباه",
+      "ar_overview": "تصبح يوكي مضطربة وبمفردها بعدما تصيب تاكويا بشكل كافٍ ليحتاج إلى رعاية طبية؛ تظهر شخصيات جديدة على كلا الجانبين من القضية.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G50UZQMJ1",
+      "cr_season": 1,
+      "cr_episode": 5,
+      "cr_label": "5",
+      "cr_air_date": "2019-05-05",
+      "cr_title_en": "Affection",
+      "tmdb_tv": 87457,
+      "season": 1,
+      "episode": 5,
+      "tmdb_air_date": "2019-05-05",
+      "tmdb_name_en": "Affection",
+      "ar_name": "العاطفة",
+      "ar_overview": "تتصدر عناوين الأخبار خبر اكتشاف الكنز الأسطوري \"دموع تسوكي\" بعد غرقه مع السفينة التي كان يتم نقلها عليها.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GWDU817NE",
+      "cr_season": 1,
+      "cr_episode": 6,
+      "cr_label": "6",
+      "cr_air_date": "2019-05-12",
+      "cr_title_en": "Parting",
+      "tmdb_tv": 87457,
+      "season": 1,
+      "episode": 6,
+      "tmdb_air_date": "2019-05-12",
+      "tmdb_name_en": "Parting Ways",
+      "ar_name": "الفراق",
+      "ar_overview": "تتواصل المواجهة بين سوما ويوكي وتاكويا، وعضوي عصابة اللصوص جاك وروي",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=0.74"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GG1U28X7N",
+      "cr_season": 1,
+      "cr_episode": 7,
+      "cr_label": "7",
+      "cr_air_date": "2019-05-19",
+      "cr_title_en": "Regret",
+      "tmdb_tv": 87457,
+      "season": 1,
+      "episode": 7,
+      "tmdb_air_date": "2019-05-19",
+      "tmdb_name_en": "Regret",
+      "ar_name": "الندم",
+      "ar_overview": "تعود ذكريات مظلمة من ماضي تاكويا لتطارده عندما يدخل أكاديمية نور الأمل للأطفال المعاقين في مهمة للعثور على أدلة ضد شركة لاكونا.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G0DUN7MQ2",
+      "cr_season": 1,
+      "cr_episode": 8,
+      "cr_label": "8",
+      "cr_air_date": "2019-05-26",
+      "cr_title_en": "Choice",
+      "tmdb_tv": 87457,
+      "season": 1,
+      "episode": 8,
+      "tmdb_air_date": "2019-05-26",
+      "tmdb_name_en": "Choice",
+      "ar_name": "الاختيار",
+      "ar_overview": "تحاول العصابة كشف المنظمة من خلال التسلل إلى مختبر شركة لاكونا. يساعد يوشياكي في إنذار العامة بعمليات المنظمة غير القانونية.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GX9UQ53DQ",
+      "cr_season": 1,
+      "cr_episode": 9,
+      "cr_label": "9",
+      "cr_air_date": "2019-06-02",
+      "cr_title_en": "Fate",
+      "tmdb_tv": 87457,
+      "season": 1,
+      "episode": 9,
+      "tmdb_air_date": "2019-06-02",
+      "tmdb_name_en": "Fate",
+      "ar_name": "القدر",
+      "ar_overview": "يبدأ ثلاثة ناجين، دايتشي، تايو وتسوكي، مشروع نوح على أمل إنقاذ العامة؛ لقاء عابر مع ميوكي يهز عزيمة دايتشي.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GG1U28XMN",
+      "cr_season": 1,
+      "cr_episode": 10,
+      "cr_label": "10",
+      "cr_air_date": "2019-06-09",
+      "cr_title_en": "Decision",
+      "tmdb_tv": 87457,
+      "season": 1,
+      "episode": 10,
+      "tmdb_air_date": "2019-06-09",
+      "tmdb_name_en": "Decision",
+      "ar_name": "القرار",
+      "ar_overview": "يتجادل إيجي وكيكيو مع يوكي وتاكويا حول الذهاب إلى لوست في حين يقترب تايو أكثر من إعداد البوابة.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GEVUZ9W8J",
+      "cr_season": 1,
+      "cr_episode": 11,
+      "cr_label": "11",
+      "cr_air_date": "2019-06-16",
+      "cr_title_en": "Trust",
+      "tmdb_tv": 87457,
+      "season": 1,
+      "episode": 11,
+      "tmdb_air_date": "2019-06-16",
+      "tmdb_name_en": "Trust",
+      "ar_name": "الثقة",
+      "ar_overview": "يصل يوكي وتاكويا إلى لوست ولكنهما يواجهان فيضا من الذكريات التي تهدد بإيقاف تقدمهما.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G9DUE89D2",
+      "cr_season": 1,
+      "cr_episode": 12,
+      "cr_label": "12",
+      "cr_air_date": "2019-06-23",
+      "cr_title_en": "Future",
+      "tmdb_tv": 87457,
+      "season": 1,
+      "episode": 12,
+      "tmdb_air_date": "2019-06-23",
+      "tmdb_name_en": "Future",
+      "ar_name": "المستقبل",
+      "ar_overview": "داخل لوست، يجد تاكويا ويوكي والد يوكي، الذي يحاول الدفاع عن نفسه ضد تايو.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ],
+  "needs_review": [],
+  "unmatched": [],
+  "already_done": 0,
+  "specials_skipped": [],
+  "canon_map": ""
+}

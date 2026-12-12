@@ -1,0 +1,296 @@
+{
+  "version": 1,
+  "name": "ancient-girls-frame",
+  "source": "crunchyroll",
+  "series_id": "GKEH2GQKX",
+  "series_slug": "ancient-girls-frame",
+  "series_title": "Ancient Girl's Frame",
+  "tmdb_tv": 135691,
+  "tmdb_name": "Ancient Girl's Frame",
+  "tmdb_popularity": 4.7148,
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T06:39:13+00:00",
+  "stats": {
+    "to_fill": 1,
+    "needs_review": 10,
+    "unmatched": 1,
+    "already_done": 0,
+    "no_arabic_text": 0,
+    "specials_skipped": 0
+  },
+  "entries": [
+    {
+      "cr_episode_id": "GWDU8XK94",
+      "cr_season": 1,
+      "cr_episode": 1,
+      "cr_label": "1",
+      "cr_air_date": "2021-10-11",
+      "cr_title_en": "G's Frame",
+      "tmdb_tv": 135691,
+      "season": 1,
+      "episode": 1,
+      "tmdb_air_date": "2021-10-11",
+      "tmdb_name_en": "G’s Frame",
+      "ar_name": "جيش من الفتيات العريقات",
+      "ar_overview": "ترغب تشينغ-لان بالانضمام إلى وحدة الفتيات العريقات للعثور على أختها المفقودة لكن تجد نفسها عالقة في صراع خطر.",
+      "match_method": "air_date+number",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ],
+  "needs_review": [
+    {
+      "cr_episode_id": "GG1U29EM7",
+      "cr_season": 1,
+      "cr_episode": 2,
+      "cr_label": "2",
+      "cr_air_date": "2021-10-18",
+      "cr_title_en": "Army of Ancient Girls",
+      "tmdb_tv": 135691,
+      "season": 1,
+      "episode": 3,
+      "tmdb_air_date": "2021-10-18",
+      "tmdb_name_en": "Toward The Universe",
+      "ar_name": "جيش من الفتيات العريقات",
+      "ar_overview": "تزداد الأمور صعوبة عندما يهاجم نيرغال موقع بورنيو، ولا تستطيع الفتيات الأخريات الفرار قبل الانفجار.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_diff",
+        "title_sim=0.45"
+      ],
+      "canon": null,
+      "reason": "match not confirmed by air date + title/number"
+    },
+    {
+      "cr_episode_id": "G0DUNP033",
+      "cr_season": 1,
+      "cr_episode": 3,
+      "cr_label": "3",
+      "cr_air_date": "2021-10-25",
+      "cr_title_en": "Toward the Universe",
+      "tmdb_tv": 135691,
+      "season": 1,
+      "episode": 4,
+      "tmdb_air_date": "2021-10-25",
+      "tmdb_name_en": "The Gravestone on the Moon",
+      "ar_name": "نحو الكون",
+      "ar_overview": "عقب معركة جزيرة بورنيو، يقرر المقر إرسال الفتيات في مهمتهن الأولى إلى الفضاء الخارجي.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_diff",
+        "title_sim=0.36"
+      ],
+      "canon": null,
+      "reason": "match not confirmed by air date + title/number"
+    },
+    {
+      "cr_episode_id": "GEVUZMGP8",
+      "cr_season": 1,
+      "cr_episode": 4,
+      "cr_label": "4",
+      "cr_air_date": "2021-11-01",
+      "cr_title_en": "The Gravestone on the Moon",
+      "tmdb_tv": 135691,
+      "season": 1,
+      "episode": 5,
+      "tmdb_air_date": "2021-11-01",
+      "tmdb_name_en": "Rebellion",
+      "ar_name": "شاهدُ القبر على القمر",
+      "ar_overview": "بعد الإعلان عن اختفاء القائدة جوديث، تتولى لونا قيادة وحدة الفتيات العريقات حيث تتضح لها أسباب عن وفاة والدها.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_diff",
+        "title_sim=0.23"
+      ],
+      "canon": null,
+      "reason": "match not confirmed by air date + title/number"
+    },
+    {
+      "cr_episode_id": "G9DUEJPX7",
+      "cr_season": 1,
+      "cr_episode": 5,
+      "cr_label": "5",
+      "cr_air_date": "2021-11-08",
+      "cr_title_en": "Rebellion",
+      "tmdb_tv": 135691,
+      "season": 1,
+      "episode": 6,
+      "tmdb_air_date": "2021-11-08",
+      "tmdb_name_en": "Relics on Mars",
+      "ar_name": "تمرد",
+      "ar_overview": "بعد تضرر الأنظمة إثر الغزو الأخير للنيرغال، تجبر الوحدة على تغيير المسار نحو المريخ برفقة بطلة الحرب بيترسون.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_diff",
+        "title_sim=0.52"
+      ],
+      "canon": null,
+      "reason": "match not confirmed by air date + title/number"
+    },
+    {
+      "cr_episode_id": "G14U4DE3D",
+      "cr_season": 1,
+      "cr_episode": 6,
+      "cr_label": "6",
+      "cr_air_date": "2021-11-15",
+      "cr_title_en": "Relics on Mars",
+      "tmdb_tv": 135691,
+      "season": 1,
+      "episode": 7,
+      "tmdb_air_date": "2021-11-15",
+      "tmdb_name_en": "The Universe in Dream",
+      "ar_name": "آثار على المريخ",
+      "ar_overview": "في طريقهن إلى المشتري، اضطرت الفتيات للتوقف عند المريخ للبحث عن طريقة لإصلاح أنظمة الديفاين غريس المحمولة.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_diff",
+        "title_sim=0.17"
+      ],
+      "canon": null,
+      "reason": "match not confirmed by air date + title/number"
+    },
+    {
+      "cr_episode_id": "GN7UDE7Z4",
+      "cr_season": 1,
+      "cr_episode": 7,
+      "cr_label": "7",
+      "cr_air_date": "2021-11-22",
+      "cr_title_en": "The Universe in Dream",
+      "tmdb_tv": 135691,
+      "season": 1,
+      "episode": 8,
+      "tmdb_air_date": "2021-11-22",
+      "tmdb_name_en": "Gandharva in the Deep Ocean",
+      "ar_name": "الكون في الحلم",
+      "ar_overview": "تجد الفتيات مجسم لامع في أثناء بحثهن عن ناجين من الحرب ولكن منذ تلك اللحظة، تبدأ أمور غريبة بالحدوث...",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_diff",
+        "title_sim=0.38"
+      ],
+      "canon": null,
+      "reason": "match not confirmed by air date + title/number"
+    },
+    {
+      "cr_episode_id": "GMKUX24ZQ",
+      "cr_season": 1,
+      "cr_episode": 8,
+      "cr_label": "8",
+      "cr_air_date": "2021-11-29",
+      "cr_title_en": "Gandharva in the Deep Ocean",
+      "tmdb_tv": 135691,
+      "season": 1,
+      "episode": 9,
+      "tmdb_air_date": "2021-11-29",
+      "tmdb_name_en": "Heralds from the Extra Dimension",
+      "ar_name": "غاندارفا في المحيط العميق",
+      "ar_overview": "يقرر المسؤولين استرداد غاندارفا نظرًا لأهميتها ولكن هناك من يستاء إزاء هذا القرار ويقرر إنشاء وحدة إنقاذ سرية.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_diff",
+        "title_sim=0.41"
+      ],
+      "canon": null,
+      "reason": "match not confirmed by air date + title/number"
+    },
+    {
+      "cr_episode_id": "GVWU0EZV7",
+      "cr_season": 1,
+      "cr_episode": 9,
+      "cr_label": "9",
+      "cr_air_date": "2021-12-06",
+      "cr_title_en": "Heralds from the Extra Dimension",
+      "tmdb_tv": 135691,
+      "season": 1,
+      "episode": 10,
+      "tmdb_air_date": "2021-12-06",
+      "tmdb_name_en": "Battles in the Mega Red Spotted Area",
+      "ar_name": "نذير من البعد الإضافي",
+      "ar_overview": "تنقطع الطاقة عن المركبة وتظهر الآلاف من النيرغال. توجد بينها واحدة أكبر بعشر مرات من المعتاد والأسوأ هو...",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_diff",
+        "title_sim=0.38"
+      ],
+      "canon": null,
+      "reason": "match not confirmed by air date + title/number"
+    },
+    {
+      "cr_episode_id": "GPWUK750N",
+      "cr_season": 1,
+      "cr_episode": 10,
+      "cr_label": "10",
+      "cr_air_date": "2021-12-13",
+      "cr_title_en": "Battles in the Mega Red Spotted Area",
+      "tmdb_tv": 135691,
+      "season": 1,
+      "episode": 11,
+      "tmdb_air_date": "2021-12-13",
+      "tmdb_name_en": "The Giant’s Resurrection",
+      "ar_name": "المعارك في المنطقة الحمراء الضخمة",
+      "ar_overview": "بعد الأحداث الأخيرة، يصل أمر من الأرض بإيقاف جميع العمليات، ولكن تنطلق شينونغ على الرغم من ذلك.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_diff",
+        "title_sim=0.40"
+      ],
+      "canon": null,
+      "reason": "match not confirmed by air date + title/number"
+    },
+    {
+      "cr_episode_id": "GZ7UVKXPV",
+      "cr_season": 1,
+      "cr_episode": 11,
+      "cr_label": "11",
+      "cr_air_date": "2021-12-20",
+      "cr_title_en": "The Giant's Resurrection",
+      "tmdb_tv": 135691,
+      "season": 1,
+      "episode": 12,
+      "tmdb_air_date": "2021-12-20",
+      "tmdb_name_en": "Human’s Decision",
+      "ar_name": "قيامة العملاق",
+      "ar_overview": "بعد اجتياح النيرغال، يصل تحالف الأرض إلى قرار بإيقاف أنظمة الديفاين غريس مما يخلف اضطربات في أماكن عدة.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_diff",
+        "title_sim=0.55"
+      ],
+      "canon": null,
+      "reason": "match not confirmed by air date + title/number"
+    }
+  ],
+  "unmatched": [
+    {
+      "cr_episode_id": "GQJUGJ9EW",
+      "cr_season": 1,
+      "cr_episode": 12,
+      "cr_label": "12",
+      "cr_air_date": "2021-12-27",
+      "cr_title_en": "Human's Decision",
+      "reason": "no TMDB episode with matching air date/number",
+      "ar_name": "قرار البشر"
+    }
+  ],
+  "already_done": 0,
+  "specials_skipped": [],
+  "canon_map": ""
+}

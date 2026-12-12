@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "name": "my-status-as-an-assassin-obviously-exceeds-the-heros",
+  "source": "crunchyroll",
+  "series_id": "G0XHWM1JP",
+  "series_slug": "my-status-as-an-assassin-obviously-exceeds-the-heros",
+  "series_title": "My Status as an Assassin Obviously Exceeds the Hero's",
+  "tmdb_tv": 284644,
+  "tmdb_name": "My Status as an Assassin Obviously Exceeds the Hero's",
+  "tmdb_popularity": 6.8218,
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T06:39:38+00:00",
+  "stats": {
+    "to_fill": 1,
+    "needs_review": 0,
+    "unmatched": 0,
+    "already_done": 11,
+    "no_arabic_text": 0,
+    "specials_skipped": 0
+  },
+  "entries": [
+    {
+      "cr_episode_id": "GE00362165JAJP",
+      "cr_season": 1,
+      "cr_episode": 12,
+      "cr_label": "12",
+      "cr_air_date": "2025-12-22",
+      "cr_title_en": "Oda Akira Becomes an Assassin",
+      "tmdb_tv": 284644,
+      "season": 1,
+      "episode": 12,
+      "tmdb_air_date": "2025-12-23",
+      "tmdb_name_en": "Oda Akira Becomes An Assassin",
+      "ar_name": "يصبح أودا أكيرا قاتلًا",
+      "ar_overview": "يلتقي أكيرًا غرام أخيرًا ويرى طبيعته بأم عينيه ثم يكتشف ما تركه له القائد ساران.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ],
+  "needs_review": [],
+  "unmatched": [],
+  "already_done": 11,
+  "specials_skipped": [],
+  "canon_map": ""
+}

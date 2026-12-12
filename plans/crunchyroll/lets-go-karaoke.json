@@ -1,0 +1,156 @@
+{
+  "version": 1,
+  "name": "lets-go-karaoke",
+  "source": "crunchyroll",
+  "series_id": "GJ0H7QGVM",
+  "series_slug": "lets-go-karaoke",
+  "series_title": "Let's Go Karaoke!",
+  "tmdb_tv": 274546,
+  "tmdb_name": "Let's Go Karaoke!",
+  "tmdb_popularity": 4.0644,
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T06:39:35+00:00",
+  "stats": {
+    "to_fill": 4,
+    "needs_review": 1,
+    "unmatched": 0,
+    "already_done": 0,
+    "no_arabic_text": 0,
+    "specials_skipped": 0
+  },
+  "entries": [
+    {
+      "cr_episode_id": "G50UMD5ZK",
+      "cr_season": 1,
+      "cr_episode": 1,
+      "cr_label": "1",
+      "cr_air_date": "2025-07-24",
+      "cr_title_en": "The Encounter",
+      "tmdb_tv": 274546,
+      "season": 1,
+      "episode": 1,
+      "tmdb_air_date": "2025-07-24",
+      "tmdb_name_en": "The Encounter",
+      "ar_name": "المقابلة",
+      "ar_overview": "يجد فتى جوقة موهوب نفسه في ورطة عندما يُجبره رجل ياكوزا على أن يصبح مُدرّبه الخاص للغناء.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GWDU73D8M",
+      "cr_season": 1,
+      "cr_episode": 2,
+      "cr_label": "2",
+      "cr_air_date": "2025-07-31",
+      "cr_title_en": "Nightmare",
+      "tmdb_tv": 274546,
+      "season": 1,
+      "episode": 2,
+      "tmdb_air_date": "2025-07-31",
+      "tmdb_name_en": "Nightmare",
+      "ar_name": "كابوس",
+      "ar_overview": "يجبر كيوجي ساتومي على تعليمه ورفاقه من الياكوزا الغناء، مما يورطه في مواقف كوميدية وخطيرة.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GG1UXVG2V",
+      "cr_season": 1,
+      "cr_episode": 3,
+      "cr_label": "3",
+      "cr_air_date": "2025-08-07",
+      "cr_title_en": "Parting Ways",
+      "tmdb_tv": 274546,
+      "season": 1,
+      "episode": 3,
+      "tmdb_air_date": "2025-08-07",
+      "tmdb_name_en": "Parting Ways",
+      "ar_name": "فِراق",
+      "ar_overview": "عشيّة أدائه الأخير، يواجه ساتومي أزمة في صوته وفي علاقته المتوترة مع الياكوزا كيوجي.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G0DUMX8NN",
+      "cr_season": 1,
+      "cr_episode": 4,
+      "cr_label": "4",
+      "cr_air_date": "2025-08-14",
+      "cr_title_en": "Crimson",
+      "tmdb_tv": 274546,
+      "season": 1,
+      "episode": 4,
+      "tmdb_air_date": "2025-08-14",
+      "tmdb_name_en": "Crimson",
+      "ar_name": "قُرمزيّ",
+      "ar_overview": "بعد أن يصله خبر وفاة كيوجي، يُجبر ساتومي على غناء مرثية مؤثرة له في حانة كاريوكي يديرها الياكوزا.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ],
+  "needs_review": [
+    {
+      "cr_episode_id": "GEVUWQEZW",
+      "cr_season": 1,
+      "cr_episode": 5,
+      "cr_label": "5",
+      "cr_air_date": "2025-09-25",
+      "cr_title_en": "Cog",
+      "tmdb_tv": 274546,
+      "season": 1,
+      "episode": 5,
+      "tmdb_air_date": "2025-09-25",
+      "tmdb_name_en": "Life Gone Awry",
+      "ar_name": "حياةٌ انحرفت عن مسارها",
+      "ar_overview": "بعد خروجه من السجن، يجد كيوجي نفسه متورطًا في طقوس جماعته الغريبة، مما يعيد إلى الواجهة علاقته بمعلمه ساتومي.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=0.12"
+      ],
+      "canon": null,
+      "reason": "match not confirmed by air date + title/number"
+    }
+  ],
+  "unmatched": [],
+  "already_done": 0,
+  "specials_skipped": [],
+  "canon_map": ""
+}

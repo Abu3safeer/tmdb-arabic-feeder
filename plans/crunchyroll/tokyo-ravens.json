@@ -1,0 +1,652 @@
+{
+  "version": 1,
+  "name": "tokyo-ravens",
+  "source": "crunchyroll",
+  "series_id": "G6QW4EZQ6",
+  "series_slug": "tokyo-ravens",
+  "series_title": "Tokyo Ravens",
+  "tmdb_tv": 67395,
+  "tmdb_name": "Tokyo Ravens",
+  "tmdb_popularity": 14.0633,
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T06:40:14+00:00",
+  "stats": {
+    "to_fill": 24,
+    "needs_review": 0,
+    "unmatched": 0,
+    "already_done": 0,
+    "no_arabic_text": 0,
+    "specials_skipped": 0
+  },
+  "entries": [
+    {
+      "cr_episode_id": "GYEX54Z86",
+      "cr_season": 1,
+      "cr_episode": 1,
+      "cr_label": "1",
+      "cr_air_date": "2013-10-09",
+      "cr_title_en": "SHAMAN CLAN -Promise",
+      "tmdb_tv": 67395,
+      "season": 1,
+      "episode": 1,
+      "tmdb_air_date": "2013-10-09",
+      "tmdb_name_en": "SHAMAN*CLAN Promise",
+      "ar_name": "عشيرة شامان: الوعد",
+      "ar_overview": "يتذكر هاروتورا تسوشيميكادو وعد طفولته أثناء نومه أثناء المدرسة الصيفية قبل أن يتقابل هو وصديقه توجي.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=0.95"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G6XJ0N88R",
+      "cr_season": 1,
+      "cr_episode": 2,
+      "cr_label": "2",
+      "cr_air_date": "2013-10-16",
+      "cr_title_en": "SHAMAN CLAN -Confession",
+      "tmdb_tv": 67395,
+      "season": 1,
+      "episode": 2,
+      "tmdb_air_date": "2013-10-16",
+      "tmdb_name_en": "SHAMAN*CLAN Confession",
+      "ar_name": "عشيرة شامان: اعتراف",
+      "ar_overview": "تكشف هوكوتو بشكل غير مباشر أنها تحب هاروتورا لكنها تتجنبه في اليوم التالي.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=0.95"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GY1X9E7EY",
+      "cr_season": 1,
+      "cr_episode": 3,
+      "cr_label": "3",
+      "cr_air_date": "2013-10-23",
+      "cr_title_en": "SHAMAN CLAN -Calling the Dead",
+      "tmdb_tv": 67395,
+      "season": 1,
+      "episode": 3,
+      "tmdb_air_date": "2013-10-23",
+      "tmdb_name_en": "SHAMAN*CLAN Calling the Dead",
+      "ar_name": "عشيرة شامان: استدعاء الموتى",
+      "ar_overview": "يشق ناتسوم وهاروتورا طريقهما إلى الضريح بركوب يوكيكاج (في شكل حصان أبيض) لإيقاف سوزوكا لكنها تنتقم بإرسالها الطاغوت وأسورا.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=0.96"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G6NVQWZGY",
+      "cr_season": 1,
+      "cr_episode": 4,
+      "cr_label": "4",
+      "cr_air_date": "2013-10-30",
+      "cr_title_en": "RAVEN'S NEST -School",
+      "tmdb_tv": 67395,
+      "season": 1,
+      "episode": 4,
+      "tmdb_air_date": "2013-10-30",
+      "tmdb_name_en": "RAVEN'S NEST School",
+      "ar_name": "عش الغراب: مدرسة",
+      "ar_overview": "يصل هاروتورا وتوجي إلى أكاديمية أونميو. يتم الترحيب بالاثنين من قبل شيكيغامي من صنع الإنسان الذي يحرس المدخل، ألفا وأوميغا.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GRMEG5Z7Y",
+      "cr_season": 1,
+      "cr_episode": 5,
+      "cr_label": "5",
+      "cr_air_date": "2013-11-06",
+      "cr_title_en": "RAVEN'S NEST -Bonds",
+      "tmdb_tv": 67395,
+      "season": 1,
+      "episode": 5,
+      "tmdb_air_date": "2013-11-06",
+      "tmdb_name_en": "RAVEN'S NEST Bonds",
+      "ar_name": "عش الغراب: روابط",
+      "ar_overview": "خلال قتالها مع هاروتورا، تتذكر كيوكو وعد طفولتها مع صبي توسكيميكادو.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GR3KV954R",
+      "cr_season": 1,
+      "cr_episode": 6,
+      "cr_label": "6",
+      "cr_air_date": "2013-11-13",
+      "cr_title_en": "days in nest -Holiday",
+      "tmdb_tv": 67395,
+      "season": 1,
+      "episode": 6,
+      "tmdb_air_date": "2013-11-13",
+      "tmdb_name_en": "Days in Nest: Holiday",
+      "ar_name": "أيام في العش: عطلة",
+      "ar_overview": "تقوم الأمهات ماكو فوجينو وأكو كيفو برصد هاريوتورا بشيكيغامي الذي يشبه ناتسوم وإن كان بجسد ذكر.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GY24P7QPR",
+      "cr_season": 1,
+      "cr_episode": 7,
+      "cr_label": "7",
+      "cr_air_date": "2013-11-20",
+      "cr_title_en": "cHImAirA DanCE -Ogre Eater",
+      "tmdb_tv": 67395,
+      "season": 1,
+      "episode": 7,
+      "tmdb_air_date": "2013-11-20",
+      "tmdb_name_en": "Chimaira Dance: Ogre Eater",
+      "ar_name": "رقصة الكيميرا: الغول الآكل",
+      "ar_overview": "مرت ستة أشهر منذ أن التحق هاروتورا وتوجي بأكاديمية أونميو ويستعد الطلاب لامتحانات نهاية العام.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GYZJXM14R",
+      "cr_season": 1,
+      "cr_episode": 8,
+      "cr_label": "8",
+      "cr_air_date": "2013-11-27",
+      "cr_title_en": "cHImAirA DanCE -Half-Ogre",
+      "tmdb_tv": 67395,
+      "season": 1,
+      "episode": 8,
+      "tmdb_air_date": "2013-11-27",
+      "tmdb_name_en": "Chimaira Dance: Half-Ogre",
+      "ar_name": "رقصة الكيميرا: نصف الغول",
+      "ar_overview": "في أحداث من الماضي، يتذكر توجي ماضيه خلال الوقت الذي كان يتلقى فيه العلاج من والد هاروتورا.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GRQW4E5QR",
+      "cr_season": 1,
+      "cr_episode": 9,
+      "cr_label": "9",
+      "cr_air_date": "2013-12-04",
+      "cr_title_en": "cHImAirA DanCE -Purification",
+      "tmdb_tv": 67395,
+      "season": 1,
+      "episode": 9,
+      "tmdb_air_date": "2013-12-04",
+      "tmdb_name_en": "Chimaira Dance: Purification",
+      "ar_name": "رقصة الكيميرا: تطهير",
+      "ar_overview": "بعد مشاهدة تقدم الكيميرا 01 إلى ظاهرة المرحلة 4، يبدأ نيو في الهروب مع ناتسومي وزينجيرو.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G6W4EJ90R",
+      "cr_season": 1,
+      "cr_episode": 10,
+      "cr_label": "10",
+      "cr_air_date": "2013-12-11",
+      "cr_title_en": "GIRL RETURN -Prodigy",
+      "tmdb_tv": 67395,
+      "season": 1,
+      "episode": 10,
+      "tmdb_air_date": "2013-12-11",
+      "tmdb_name_en": "Girl Return: Prodigy",
+      "ar_name": "عودة الفتاة: معجزة",
+      "ar_overview": "بعد شهر واحد من الكارثة الروحية، \"التطهير العظيم الثاني في 3 مارس\" الذي تسببت فيه نقابة توين هورن، أقيم حفل دخول أكاديمية أونميو وتسجيل سوزوكا ديرينجي.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GY0X90ZW6",
+      "cr_season": 1,
+      "cr_episode": 11,
+      "cr_label": "11",
+      "cr_air_date": "2013-12-18",
+      "cr_title_en": "GIRL RETURN -Tiger",
+      "tmdb_tv": 67395,
+      "season": 1,
+      "episode": 11,
+      "tmdb_air_date": "2013-12-18",
+      "tmdb_name_en": "Girl Return: Tiger",
+      "ar_name": "عودة الفتاة: نمر",
+      "ar_overview": "بعد التعرف على الجنس الحقيقي لناتسومي، تواصل سوزوكا التنمر على كل من هاروتورا و ناتسومي على الرغم من أنها اختارت عدم الكشف عن السر لأي شخص.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GRXJ0ND8Y",
+      "cr_season": 1,
+      "cr_episode": 12,
+      "cr_label": "12",
+      "cr_air_date": "2013-12-25",
+      "cr_title_en": "GIRL RETURN -Love",
+      "tmdb_tv": 67395,
+      "season": 1,
+      "episode": 12,
+      "tmdb_air_date": "2013-12-25",
+      "tmdb_name_en": "Girl Return: Love",
+      "ar_name": "عودة الفتاة: حب",
+      "ar_overview": "يذهب فصل هاروتورا بأكمله في معسكر تدريب الشيكيغامي في مكان ما في الجبال.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GRNVQWKG6",
+      "cr_season": 1,
+      "cr_episode": 13,
+      "cr_label": "13",
+      "cr_air_date": "2014-01-08",
+      "cr_title_en": "Black Shaman ASSAULT -Priest",
+      "tmdb_tv": 67395,
+      "season": 1,
+      "episode": 13,
+      "tmdb_air_date": "2014-01-08",
+      "tmdb_name_en": "Black Shaman Assault: Priest",
+      "ar_name": "اقتحام الشامان الأسود: كاهن",
+      "ar_overview": "أكادمية أونميو تعقد اجتماعًا حول تحركات دومان حيث يتوقع زينجيرو أن أكاديمية أونميو ستتعرض للهجوم.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GY3KV994Y",
+      "cr_season": 1,
+      "cr_episode": 14,
+      "cr_label": "14",
+      "cr_air_date": "2014-01-15",
+      "cr_title_en": "Black Shaman ASSAULT -Face-Off",
+      "tmdb_tv": 67395,
+      "season": 1,
+      "episode": 14,
+      "tmdb_air_date": "2014-01-15",
+      "tmdb_name_en": "Black Shaman Assault: Face Off",
+      "ar_name": "اقتحام الشامان الأسود: اعتداء",
+      "ar_overview": "يتواجه هاروتورا والآخرون ضد أشيا وقومون بغزو أكاديمية أونيمو مع جيشه.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G6ZJXMM4Y",
+      "cr_season": 1,
+      "cr_episode": 15,
+      "cr_label": "15",
+      "cr_air_date": "2014-01-22",
+      "cr_title_en": "_DARKNESS_EMERGE_ -Encounter",
+      "tmdb_tv": 67395,
+      "season": 1,
+      "episode": 15,
+      "tmdb_air_date": "2014-01-22",
+      "tmdb_name_en": "Darkness Emerge: Encounter",
+      "ar_name": "ظهور الظلام: لقاء",
+      "ar_overview": "في أعقاب هجوم دومان، يواجه هاروتورا وناتسومي أمرًا غريبًا ويتعلمان معلومات جديدة.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=0.92"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GRW4EJJ0Y",
+      "cr_season": 1,
+      "cr_episode": 16,
+      "cr_label": "16",
+      "cr_air_date": "2014-01-29",
+      "cr_title_en": "_DARKNESS_EMERGE_ -Divine Fan",
+      "tmdb_tv": 67395,
+      "season": 1,
+      "episode": 16,
+      "tmdb_air_date": "2014-01-29",
+      "tmdb_name_en": "Darkness Emerge: Divine Fan",
+      "ar_name": "ظهور الظلام: المروحة الإلهية",
+      "ar_overview": "يبدأ أعضاء نقابة توين هورن بالذعر عندما تبدأ خطة القضاء عليهم من أكاديمية أونميو.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=0.93"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GREX5448Y",
+      "cr_season": 1,
+      "cr_episode": 17,
+      "cr_label": "17",
+      "cr_air_date": "2014-02-05",
+      "cr_title_en": "_DARKNESS_EMERGE_ -Razor",
+      "tmdb_tv": 67395,
+      "season": 1,
+      "episode": 17,
+      "tmdb_air_date": "2014-02-05",
+      "tmdb_name_en": "Darkness Emerge: Razor",
+      "ar_name": "ظهور الظلام: شفرة",
+      "ar_overview": "يهاجم شافير فجأة عندما يقترب إيتو من هاروتورا والآخرين، ويتوجب على هاروتورا إيجاد طريقة لمنعه من التسبب في المزيد من الضرر.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=0.91"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GYXJ0NN86",
+      "cr_season": 1,
+      "cr_episode": 18,
+      "cr_label": "18",
+      "cr_air_date": "2014-02-12",
+      "cr_title_en": "over-cry -Assault",
+      "tmdb_tv": 67395,
+      "season": 1,
+      "episode": 18,
+      "tmdb_air_date": "2014-02-12",
+      "tmdb_name_en": "Over-cry: Assault",
+      "ar_name": "الإفراط في البكاء: اعتداء",
+      "ar_overview": "يعود هاروتورا والآخرون إلى المدرسة لأول مرة بعد الحادثة التي كشفت عن جنس ناتسومي الحقيقي.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GYNVQWWGR",
+      "cr_season": 1,
+      "cr_episode": 19,
+      "cr_label": "19",
+      "cr_air_date": "2014-02-19",
+      "cr_title_en": "over-cry -Princess",
+      "tmdb_tv": 67395,
+      "season": 1,
+      "episode": 19,
+      "tmdb_air_date": "2014-02-19",
+      "tmdb_name_en": "Over-cry: Princess",
+      "ar_name": "الإفراط في البكاء: بكاء",
+      "ar_overview": "تاكيكو يزور هاروتورا وناتسومي في أكاديمية أونميو بينما هم لا يزالان في منتصف معركتهم مع كيوكو.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G63KV9346",
+      "cr_season": 1,
+      "cr_episode": 20,
+      "cr_label": "20",
+      "cr_air_date": "2014-02-26",
+      "cr_title_en": "over-cry -Fireworks",
+      "tmdb_tv": 67395,
+      "season": 1,
+      "episode": 20,
+      "tmdb_air_date": "2014-02-26",
+      "tmdb_name_en": "Over-cry: Fireworks",
+      "ar_name": "الإفراط في البكاء: ألعاب نارية",
+      "ar_overview": "تأمل ناتسومي في علاقتها مع هاروتورا ويذهبون مع الآخرين إلى مهرجان الألعاب النارية.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GY8DVN0DY",
+      "cr_season": 1,
+      "cr_episode": 21,
+      "cr_label": "21",
+      "cr_air_date": "2014-03-05",
+      "cr_title_en": "to The DarkSky -Dark Night",
+      "tmdb_tv": 67395,
+      "season": 1,
+      "episode": 21,
+      "tmdb_air_date": "2014-03-05",
+      "tmdb_name_en": "To the Dark Sky: Dark Night",
+      "ar_name": "السماء المظلمة: ليلة مظلمة",
+      "ar_overview": "بينما يحاول هاروتورا التصالح مع ما حدث، يقترح ياشامارو عليه اقتراحًا.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=0.98"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G6QW4ENQ6",
+      "cr_season": 1,
+      "cr_episode": 22,
+      "cr_label": "22",
+      "cr_air_date": "2014-03-12",
+      "cr_title_en": "to The DarkSky -Protector",
+      "tmdb_tv": 67395,
+      "season": 1,
+      "episode": 22,
+      "tmdb_air_date": "2014-03-12",
+      "tmdb_name_en": "To the Dark Sky: Protector",
+      "ar_name": "السماء المظلمة: الحامي",
+      "ar_overview": "يتم إحضار هاروتورا إلى مكتب الزعيم كوراهاشي بينما يقود توجي والسيد أوهتومو هجمات منفصلة على أكاديمية أونميو.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=0.98"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GR0X90KWY",
+      "cr_season": 1,
+      "cr_episode": 23,
+      "cr_label": "23",
+      "cr_air_date": "2014-03-19",
+      "cr_title_en": "to The DarkSky -Onmyo",
+      "tmdb_tv": 67395,
+      "season": 1,
+      "episode": 23,
+      "tmdb_air_date": "2014-03-19",
+      "tmdb_name_en": "To the Dark Sky: Onmyou",
+      "ar_name": "السماء المظلمة: أونميو",
+      "ar_overview": "تصل الأمور إلى ذروتها في أكاديمية أونميو حيث يجد تينما طريقه إلى المبنى وينضم إلى الآخرين.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=0.95"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G6XJ0NW8R",
+      "cr_season": 1,
+      "cr_episode": 24,
+      "cr_label": "24",
+      "cr_air_date": "2014-03-26",
+      "cr_title_en": "to The DarkSky -Calling the Dead",
+      "tmdb_tv": 67395,
+      "season": 1,
+      "episode": 24,
+      "tmdb_air_date": "2014-03-26",
+      "tmdb_name_en": "To the Dark Sky: Calling the Dead",
+      "ar_name": "السماء المظلمة: اتسدعاء الموتى",
+      "ar_overview": "تختلط ذكريات الماضي بالحاضر بينما يحاول هاروتورا إعادة ناتسومي من الموت.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=0.98"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ],
+  "needs_review": [],
+  "unmatched": [],
+  "already_done": 0,
+  "specials_skipped": [],
+  "canon_map": ""
+}

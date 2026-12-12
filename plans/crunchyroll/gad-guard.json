@@ -1,0 +1,668 @@
+{
+  "version": 1,
+  "name": "gad-guard",
+  "source": "crunchyroll",
+  "series_id": "GY24KV85R",
+  "series_slug": "gad-guard",
+  "series_title": "Gad Guard",
+  "tmdb_tv": 31666,
+  "tmdb_name": "Gad Guard",
+  "tmdb_popularity": 7.0356,
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T06:39:26+00:00",
+  "stats": {
+    "to_fill": 22,
+    "needs_review": 2,
+    "unmatched": 2,
+    "already_done": 0,
+    "no_arabic_text": 0,
+    "specials_skipped": 0
+  },
+  "entries": [
+    {
+      "cr_episode_id": "GYZJ308DR",
+      "cr_season": 1,
+      "cr_episode": 1,
+      "cr_label": "1",
+      "cr_air_date": "2003-04-17",
+      "cr_title_en": "Looking Up At the Same Sky",
+      "tmdb_tv": 31666,
+      "season": 1,
+      "episode": 1,
+      "tmdb_air_date": "2003-04-16",
+      "tmdb_name_en": "Looking Up at the Same Sky",
+      "ar_name": "التطلع لنفس السماء",
+      "ar_overview": "صبي يُدعى هاجيكي سانادا يتم تكليفه بتسليم طرد خاص لعميل غامض، ثم يكتشف بالصدفة المكعب الأسود الغامض المعروف بالـ\"غاد\" بداخله.",
+      "match_method": "air_date+number",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GRQWGN1PR",
+      "cr_season": 1,
+      "cr_episode": 2,
+      "cr_label": "2",
+      "cr_air_date": "2003-04-24",
+      "cr_title_en": "Putting the Pieces Together",
+      "tmdb_tv": 31666,
+      "season": 1,
+      "episode": 2,
+      "tmdb_air_date": "2003-04-23",
+      "tmdb_name_en": "Putting the Pieces Together",
+      "ar_name": "تجميع القطع",
+      "ar_overview": "يعود كاتانا ليسبب المتاعب لهاجيكي سانادا، خاصة بعد ما صار لديه تيكود خاص به يسميه \"زيرو\". هل سيكون لدى هاجيكي وبرق ما يكفي من القوة لهزمهما؟",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G6W4G53KR",
+      "cr_season": 1,
+      "cr_episode": 3,
+      "cr_label": "3",
+      "cr_air_date": "2003-05-01",
+      "cr_title_en": "On a Street Corner in Night Town",
+      "tmdb_tv": 31666,
+      "season": 1,
+      "episode": 3,
+      "tmdb_air_date": "2003-04-30",
+      "tmdb_name_en": "On a Street Corner in Night Town",
+      "ar_name": "في ركن شارع في بلدة الليل",
+      "ar_overview": "تظهر فتاة جديدة تدعى أيكو هارموني على الساحة بروبوت ضخم (تيكود). فهل ستكون حليفة جديدة لهاجيكي سانادا، أم عدوة؟",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GY0XVKP26",
+      "cr_season": 1,
+      "cr_episode": 4,
+      "cr_label": "4",
+      "cr_air_date": "2003-05-08",
+      "cr_title_en": "With Bright Eyes",
+      "tmdb_tv": 31666,
+      "season": 1,
+      "episode": 4,
+      "tmdb_air_date": "2003-05-07",
+      "tmdb_name_en": "With Bright Eyes",
+      "ar_name": "بعيون مشرقة",
+      "ar_overview": "انتشرت موجة من عمليات السرقة في بلدة الليل، حيث تُجرى كل عملية سرقة من قبل عصابة تمتلك روبوتًا يمكن للمجرمين من خلاله الدخول والخروج قبل وصول الشرطة إلى موقع الجريمة.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GY79VG0NR",
+      "cr_season": 1,
+      "cr_episode": 5,
+      "cr_label": "5",
+      "cr_air_date": "2003-05-15",
+      "cr_title_en": "And Then the Rain Will Fall",
+      "tmdb_tv": 31666,
+      "season": 1,
+      "episode": 5,
+      "tmdb_air_date": "2003-05-13",
+      "tmdb_name_en": "And Then the Rain Will Fall",
+      "ar_name": "ثم سينهمر المطر",
+      "ar_overview": "بينما يبحث هاجيكي عن كاتانا، ترغب كاترين في التحقيق في جوهرة نادرة تُعرف باسم \"مونلايت وايف\"، والتي تعتقد بأنها \"غاد\".",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=2d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G61XKD216",
+      "cr_season": 1,
+      "cr_episode": 7,
+      "cr_label": "7",
+      "cr_air_date": "2003-05-22",
+      "cr_title_en": "If I Can Fly",
+      "tmdb_tv": 31666,
+      "season": 1,
+      "episode": 7,
+      "tmdb_air_date": "2003-05-21",
+      "tmdb_name_en": "If I Could Fly",
+      "ar_name": "لو كان بإمكاني التحليق",
+      "ar_overview": "تطلب كاترين من هاجيكي سرقة تابوت يحتمل أنه يحتوي على غاد، وبعد مطاردة مع الشرطة، يعجز هاجيكي عن العثور على الغاد، مما يترك الجميع في حيرة من أمرهم.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=0.77"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GYME4X946",
+      "cr_season": 1,
+      "cr_episode": 9,
+      "cr_label": "9",
+      "cr_air_date": "2003-06-19",
+      "cr_title_en": "Snow Melts the Heart",
+      "tmdb_tv": 31666,
+      "season": 1,
+      "episode": 9,
+      "tmdb_air_date": "2003-06-18",
+      "tmdb_name_en": "Snow Melts the Heart",
+      "ar_name": "الثلج يذيب القلوب",
+      "ar_overview": "يتوجه كاتانا وسايوري إلى الوحدة الرمادية بحثًا عن راديغي، وهو ميكانيكي يمكنه تزويد زيرو بذراع جديدة. يقوم محقق بتعقب راديغي عن طريق سايوري دون علمها، وتحدث مواجهة مميتة.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G624KV35Y",
+      "cr_season": 1,
+      "cr_episode": 11,
+      "cr_label": "11",
+      "cr_air_date": "2003-07-10",
+      "cr_title_en": "No Returning to Rainbow Town",
+      "tmdb_tv": 31666,
+      "season": 1,
+      "episode": 11,
+      "tmdb_air_date": "2003-07-09",
+      "tmdb_name_en": "No Returning to Rainbow Town",
+      "ar_name": "لا عودة إلى بلدة قوس قزح",
+      "ar_overview": "اندلعت حرب بين عائلتي عصابتين متنافستين عندما عُثر على ضابط تحقيق ميتًا في نهر بلدة الليل.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G6ZJ30NDY",
+      "cr_season": 1,
+      "cr_episode": 12,
+      "cr_label": "12",
+      "cr_air_date": "2003-07-17",
+      "cr_title_en": "Bluebird",
+      "tmdb_tv": 31666,
+      "season": 1,
+      "episode": 12,
+      "tmdb_air_date": "2003-07-16",
+      "tmdb_name_en": "Blue Bird",
+      "ar_name": "طائر أزرق",
+      "ar_overview": "يُكلف هاجيكي بتوصيل مئة دعوة زفاف في المدينة، لكن الأمور لا تسير كما هو متوقع حيث يتعرض هاجيكي لسلسلة من الأحداث السيئة.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=0.94"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GYQWGNVPY",
+      "cr_season": 1,
+      "cr_episode": 13,
+      "cr_label": "13",
+      "cr_air_date": "2003-07-24",
+      "cr_title_en": "Dwellers of the Dark",
+      "tmdb_tv": 31666,
+      "season": 1,
+      "episode": 13,
+      "tmdb_air_date": "2003-07-23",
+      "tmdb_name_en": "Dwellers of the Dark",
+      "ar_name": "سكان الظلام",
+      "ar_overview": "يتحالف هاجيكي مع كاتانا لمواجهة قاتل محترف يمتلك القدرة على دمج جسم الإنسان مع الروبوتات.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GRW4G57KY",
+      "cr_season": 1,
+      "cr_episode": 14,
+      "cr_label": "14",
+      "cr_air_date": "2003-07-31",
+      "cr_title_en": "Seeking Lost Time",
+      "tmdb_tv": 31666,
+      "season": 1,
+      "episode": 14,
+      "tmdb_air_date": "2003-07-30",
+      "tmdb_name_en": "Searching For A Long Lost Time",
+      "ar_name": "التوق إلى السنوات الضائعة",
+      "ar_overview": "والد أيكو، الذي يجمع أنواع مختلفة من الغاد، يحاول الحصول على غاد فريد ومحروس في أحد المتاحف",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=0.64"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G60XVKN2R",
+      "cr_season": 1,
+      "cr_episode": 15,
+      "cr_label": "15",
+      "cr_air_date": "2003-08-14",
+      "cr_title_en": "A Garden in the Sun",
+      "tmdb_tv": 31666,
+      "season": 1,
+      "episode": 15,
+      "tmdb_air_date": "2003-08-13",
+      "tmdb_name_en": "The Sunlit Garden",
+      "ar_name": "حديقة تحت أشعة الشمس",
+      "ar_overview": "يكتشف تاكومي أن ماري، واحدة من ضباط الشرطة، تعمل بوظيفة إضافية في قصر الأحلام. ويقوم والد أيكو بدعوة جميع مالكي التيكودات لتناول العشاء في منزله",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=0.39"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G679VGENY",
+      "cr_season": 1,
+      "cr_episode": 16,
+      "cr_label": "16",
+      "cr_air_date": "2003-08-21",
+      "cr_title_en": "The Day We Bare Our Fangs",
+      "tmdb_tv": 31666,
+      "season": 1,
+      "episode": 16,
+      "tmdb_air_date": "2003-08-20",
+      "tmdb_name_en": "The Day the Fangs Bared",
+      "ar_name": "اليوم الذي نكشر فيه عن أنيابنا",
+      "ar_overview": "تدعو أيكو أصدقائها، بما في ذلك تاكومي حيث يتم تعريفهم بمجموعة كبيرة بأحجار الغاد التي يملكها لاري هارموني. وبعدها يبدأ رعد في مهاجمة ميسا شميت فجأة",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=0.62"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GYXJ7WXN6",
+      "cr_season": 1,
+      "cr_episode": 17,
+      "cr_label": "17",
+      "cr_air_date": "2003-09-04",
+      "cr_title_en": "Guns - Swords - Beasts",
+      "tmdb_tv": 31666,
+      "season": 1,
+      "episode": 17,
+      "tmdb_air_date": "2003-09-03",
+      "tmdb_name_en": "Gun. Sword. Beast",
+      "ar_name": "مسدسات ♪ سيوف ♪ وحوش",
+      "ar_overview": "يحدث خطب ما في رعد ويعجز تاكومي عن إنقاذه. فهل يستطيع هاجيكي فعل شيء لإنقاذ التيكود الهائج من نفسه؟",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=0.91"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GR1XKDM1R",
+      "cr_season": 1,
+      "cr_episode": 18,
+      "cr_label": "18",
+      "cr_air_date": "2003-09-11",
+      "cr_title_en": "The Logic of Those Who Leave",
+      "tmdb_tv": 31666,
+      "season": 1,
+      "episode": 18,
+      "tmdb_air_date": "2003-09-10",
+      "tmdb_name_en": "His Reason For Leaving",
+      "ar_name": "منطق أولئك الذين يرحلون",
+      "ar_overview": "يحدث كاتانا الكثير من الدمار في جميع أنحاء بلدة الليل، ولكن هاجيكي بعجز عن حماية البلدة، وفي النهاية يقرر أن يحزم أمتعته ويغادر الوحدة مع التيكود الخاص به.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=0.36"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G6ME4W44R",
+      "cr_season": 1,
+      "cr_episode": 20,
+      "cr_label": "20",
+      "cr_air_date": "2003-09-25",
+      "cr_title_en": "The End of the World",
+      "tmdb_tv": 31666,
+      "season": 1,
+      "episode": 20,
+      "tmdb_air_date": "2003-09-24",
+      "tmdb_name_en": "The Limit of This World",
+      "ar_name": "نهاية العالم",
+      "ar_overview": "أثناء رحلتهما، تصاب أراشي بالحمى، ويأخذ هاجيكي على عاتقه رعايتها أثناء تواجدهما في إحدى المزارع.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=0.74"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G63K4N4V6",
+      "cr_season": 1,
+      "cr_episode": 21,
+      "cr_label": "21",
+      "cr_air_date": "2003-12-30",
+      "cr_title_en": "Blue Slumber",
+      "tmdb_tv": 31666,
+      "season": 1,
+      "episode": 21,
+      "tmdb_air_date": "2003-12-29",
+      "tmdb_name_en": "Blue Slumber",
+      "ar_name": "السبات الأزرق",
+      "ar_overview": "عندما يتعطل زيرو في خضم مواجهة مع الشرطة، يجد كاتانا نفسه في موقف صعب قبل أن يظهر منقذ غير متوقع.",
+      "match_method": "air_date+number",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GR24KJK56",
+      "cr_season": 1,
+      "cr_episode": 22,
+      "cr_label": "22",
+      "cr_air_date": "2003-12-30",
+      "cr_title_en": "Spiral Dance of Glass",
+      "tmdb_tv": 31666,
+      "season": 1,
+      "episode": 22,
+      "tmdb_air_date": "2003-12-29",
+      "tmdb_name_en": "The Rondo of the Glass",
+      "ar_name": "رقصة الزجاج الحلزونية",
+      "ar_overview": "أثناء بحث هاجيكي عن والده، يقيم في منزل مهجور حيث يلتقي بكيرارا، وهي صانعة قطع زجاجية متدربة",
+      "match_method": "air_date+number",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=0.51"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GRZJ3V3D6",
+      "cr_season": 1,
+      "cr_episode": 23,
+      "cr_label": "23",
+      "cr_air_date": "2003-12-30",
+      "cr_title_en": "The Atoning Man",
+      "tmdb_tv": 31666,
+      "season": 1,
+      "episode": 23,
+      "tmdb_air_date": "2003-12-29",
+      "tmdb_name_en": "Atoning Man",
+      "ar_name": "الرجل التائب",
+      "ar_overview": "أثناء سفرهما عبر المحيط، يصل هاجيكي وأراشي إلى جزيرة تونس ويلتقيان برجل غامض.",
+      "match_method": "air_date+number",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=0.85"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G6QWG7GP6",
+      "cr_season": 1,
+      "cr_episode": 24,
+      "cr_label": "24",
+      "cr_air_date": "2003-12-30",
+      "cr_title_en": "The Will to Aspire to the Heavens",
+      "tmdb_tv": 31666,
+      "season": 1,
+      "episode": 24,
+      "tmdb_air_date": "2003-12-29",
+      "tmdb_name_en": "The Heaven Aimed Will",
+      "ar_name": "إرادة التطلع إلى السماء",
+      "ar_overview": "يتبين أن الرجل الذي اعتقد هاجيكي أنه والده هو تيكود في شكل بشري. يحاول هاجيكي وسايوري الصعود إلى الفضاء. ولكن قبل أن يتمكنا من المغادرة، يظهر كاتانا وزيرو طمعًا في الانتقام",
+      "match_method": "air_date+number",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=0.37"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GYW4GNGK6",
+      "cr_season": 1,
+      "cr_episode": 25,
+      "cr_label": "25",
+      "cr_air_date": "2003-12-30",
+      "cr_title_en": "Time For the Sky",
+      "tmdb_tv": 31666,
+      "season": 1,
+      "episode": 25,
+      "tmdb_air_date": "2003-12-29",
+      "tmdb_name_en": "The Time That Approaches The Skies",
+      "ar_name": "وقت السماء",
+      "ar_overview": "بينما تستعد سايوري للمغادرة مع هاجيكي وأراشي، يظهر كاتانا مرة أخرى ويمنع إطلاق الصاروخ ويمسك بسايوري. يضطر هاجيكي لخوض معركة أخيرة مع كاتانا.",
+      "match_method": "air_date+number",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=0.52"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GR0XV4V2Y",
+      "cr_season": 1,
+      "cr_episode": 26,
+      "cr_label": "26",
+      "cr_air_date": "2003-12-30",
+      "cr_title_en": "Young Traveler",
+      "tmdb_tv": 31666,
+      "season": 1,
+      "episode": 26,
+      "tmdb_air_date": "2003-12-29",
+      "tmdb_name_en": "The Young Traveler",
+      "ar_name": "مسافر شاب",
+      "ar_overview": "انطلق هاجيكي بنجاح نحو الفضاء بفضل تضحيات زيرو وهاياتي، فهل ستكون رحلة ذات اتجاه واحد؟",
+      "match_method": "air_date+number",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=0.88"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ],
+  "needs_review": [
+    {
+      "cr_episode_id": "GRNV0D996",
+      "cr_season": 1,
+      "cr_episode": 8,
+      "cr_label": "8",
+      "cr_air_date": "2003-06-12",
+      "cr_title_en": "Two Lost Souls",
+      "tmdb_tv": 31666,
+      "season": 1,
+      "episode": 8,
+      "tmdb_air_date": "2003-06-11",
+      "tmdb_name_en": "Wandering Pair",
+      "ar_name": "الثنائي المتجول",
+      "ar_overview": "يسافر سيكاي وإيسا على متن روبوتاتهما، بحثًا عن روبوتات الغادريان للقضاء عليهم، ويطلب منهما أحد رجال جاك برونو مطاردة برق.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=0.14"
+      ],
+      "canon": null,
+      "reason": "match not confirmed by air date + title/number"
+    },
+    {
+      "cr_episode_id": "GYNV0D49R",
+      "cr_season": 1,
+      "cr_episode": 19,
+      "cr_label": "19",
+      "cr_air_date": "2003-09-18",
+      "cr_title_en": "A Road Companion",
+      "tmdb_tv": 31666,
+      "season": 1,
+      "episode": 19,
+      "tmdb_air_date": "2003-09-17",
+      "tmdb_name_en": "Travelmates",
+      "ar_name": "رفيق الطريق",
+      "ar_overview": "مع رحيل هاجيكي، تشعر أراشي ورفاقها بالقلق ولا يستطيعون العثور عليه. وبعد لقاء مضطرب مع والدها، تقرر أراشي غادرة المدينة والبحث عن هاجيكي مع تيكودها هاياتي.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=0.15"
+      ],
+      "canon": null,
+      "reason": "match not confirmed by air date + title/number"
+    }
+  ],
+  "unmatched": [
+    {
+      "cr_episode_id": "GRXJ7WPNY",
+      "cr_season": 1,
+      "cr_episode": 6,
+      "cr_label": "6",
+      "cr_air_date": "2003-05-17",
+      "cr_title_en": "Five Masks",
+      "reason": "no TMDB episode with matching air date/number",
+      "ar_name": "خمسة أقنعة"
+    },
+    {
+      "cr_episode_id": "GY3K432VY",
+      "cr_season": 1,
+      "cr_episode": 10,
+      "cr_label": "10",
+      "cr_air_date": "2003-06-26",
+      "cr_title_en": "Bundles of Bills in the Setting Sun",
+      "reason": "no TMDB episode with matching air date/number",
+      "ar_name": "أكوام من الفواتير في غروب الشمس"
+    }
+  ],
+  "already_done": 0,
+  "specials_skipped": [],
+  "canon_map": ""
+}

@@ -1,0 +1,626 @@
+{
+  "version": 1,
+  "name": "uniteup",
+  "source": "crunchyroll",
+  "series_id": "GJ0H7Q5J9",
+  "series_slug": "uniteup",
+  "series_title": "UniteUp!",
+  "tmdb_tv": 210899,
+  "tmdb_name": "UniteUp!",
+  "tmdb_popularity": 26.5971,
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T06:40:17+00:00",
+  "stats": {
+    "to_fill": 19,
+    "needs_review": 3,
+    "unmatched": 2,
+    "already_done": 0,
+    "no_arabic_text": 0,
+    "specials_skipped": 2
+  },
+  "entries": [
+    {
+      "cr_episode_id": "GPWUKG2X3",
+      "cr_season": 1,
+      "cr_episode": 1,
+      "cr_label": "1",
+      "cr_air_date": "2023-01-07",
+      "cr_title_en": "Let's Be Idols & Unite",
+      "tmdb_tv": 210899,
+      "season": 1,
+      "episode": 1,
+      "tmdb_air_date": "2023-01-07",
+      "tmdb_name_en": "Let's Be Idols & Unite",
+      "ar_name": "",
+      "ar_overview": "لطالما كان يحلم أكيرا بأن يصبح بطلًا لكنه تخلى عن أحلامه وأصبح يقضي وقته رفقة صديقه في الكاراوكي، لكن تُغير رسالة مفاجئة نظرته ودربه.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G2XU0QPVZ",
+      "cr_season": 1,
+      "cr_episode": 2,
+      "cr_label": "2",
+      "cr_air_date": "2023-01-14",
+      "cr_title_en": "Let's Try Singing & Unite",
+      "tmdb_tv": 210899,
+      "season": 1,
+      "episode": 2,
+      "tmdb_air_date": "2023-01-14",
+      "tmdb_name_en": "Let's Try Singing & Unite",
+      "ar_name": "لنجرب أن نغني ونتحد",
+      "ar_overview": "يتجاوز أكيرا تفاجؤه ويقرر أن يخوض تجربة الغناء في فرقة غنائية ثم يلتقي بزميليه في الفرقة في وكالة سمايلي فيقرروا التعرف على بعضهم وتوطيد علاقتهم.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G8WUNMQPD",
+      "cr_season": 1,
+      "cr_episode": 3,
+      "cr_label": "3",
+      "cr_air_date": "2023-01-21",
+      "cr_title_en": "Let's Clash and Unite",
+      "tmdb_tv": 210899,
+      "season": 1,
+      "episode": 3,
+      "tmdb_air_date": "2023-01-21",
+      "tmdb_name_en": "Let's Clash & Unite",
+      "ar_name": "لنتصادم ونتحد",
+      "ar_overview": "يُطلب من الثلاثي مراقبة فرقة \"ليجيت\" والتعلم منهم قدر المستطاع قبل البدء في دروس الرقص والغناء لكن لا يبدو أن أعضاء \"ليجيت\" بالتناغم الذي يظنونه.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=0.90"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GQJUG28Z7",
+      "cr_season": 1,
+      "cr_episode": 4,
+      "cr_label": "4",
+      "cr_air_date": "2023-02-11",
+      "cr_title_en": "Let's Prevail & Unite",
+      "tmdb_tv": 210899,
+      "season": 1,
+      "episode": 4,
+      "tmdb_air_date": "2023-02-11",
+      "tmdb_name_en": "Let's Prevail & Unite",
+      "ar_name": "لنسُد ونتحد",
+      "ar_overview": "يُلهم حضور دايكي على المسرح أكيرا الذي ذكّره ببطله المفضل في أنمي \"كروسفاير\" فيتحمس أكيرا ورفيقاه لتداريبهم لكن تبدو تداريب الرقص ميؤوسًا منها.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G50UZ53D7",
+      "cr_season": 1,
+      "cr_episode": 5,
+      "cr_label": "5",
+      "cr_air_date": "2023-02-18",
+      "cr_title_en": "Let's Stand Up & Unite",
+      "tmdb_tv": 210899,
+      "season": 1,
+      "episode": 5,
+      "tmdb_air_date": "2023-02-18",
+      "tmdb_name_en": "Let's Stand Up & Unite",
+      "ar_name": "لنقف ونتحد",
+      "ar_overview": "بعد تحديد موعد ظهورهم الأول ينشغل أكيرا وزميليه بالفرقة بجلسات التصوير والمقابلات الصحفية بينما تُعرض حلقة خاصة تُسلط الضوء على ثنائي أنيلا واعتزالهما.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GWDU8DZ3W",
+      "cr_season": 1,
+      "cr_episode": 6,
+      "cr_label": "6",
+      "cr_air_date": "2023-02-25",
+      "cr_title_en": "Let's Communicate & Unite",
+      "tmdb_tv": 210899,
+      "season": 1,
+      "episode": 6,
+      "tmdb_air_date": "2023-02-25",
+      "tmdb_name_en": "Let's Communicate & Unite",
+      "ar_name": "لنتواصل ونتحد",
+      "ar_overview": "في اليوم الذي سيُزاح فيه الستار عن مجموعة أكيرا يُجبرهم إعصار على إلغاء حفلهم فيقترح الثلاثة إقامة حفل في الاستوديو ويُبث للجمهور لكن تعترض طريقهم مجموعة من العقبات.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GG1U2GPV9",
+      "cr_season": 1,
+      "cr_episode": 7,
+      "cr_label": "7",
+      "cr_air_date": "2023-03-04",
+      "cr_title_en": "Let's Confront & Unite",
+      "tmdb_tv": 210899,
+      "season": 1,
+      "episode": 7,
+      "tmdb_air_date": "2023-03-04",
+      "tmdb_name_en": "Let's Confront & Unite",
+      "ar_name": "لنتواجه ونتحد",
+      "ar_overview": "بعد نجاح عرض فرقة \"بروتوستار\" الأول يبدو تشيهيرو متضارب المشاعر وغير قادر على التركيز في التمرين. فما المشكلة التي يواجهها وكيف ستؤثر على الفرقة؟",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G0DUN8EX7",
+      "cr_season": 1,
+      "cr_episode": 8,
+      "cr_label": "8",
+      "cr_air_date": "2023-03-11",
+      "cr_title_en": "Let's Go Beyond & Unite",
+      "tmdb_tv": 210899,
+      "season": 1,
+      "episode": 8,
+      "tmdb_air_date": "2023-03-11",
+      "tmdb_name_en": "Let's Go Beyond & Unite",
+      "ar_name": "لنذهب إلى أبعد حد ونتحد",
+      "ar_overview": "يذهب أعضاء الفرق الثلاثة التابعة لوكالة \"سمايلي\" رفقة لين وماوتو في رحلة إلى هاواي لالتقاط صور لاحدى المجلات لكن يبدو أن وقت الفراغ الذي لديهم لا يكفي للاستمتاع بالمكان.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G7PU49NDJ",
+      "cr_season": 1,
+      "cr_episode": 9,
+      "cr_label": "9",
+      "cr_air_date": "2023-03-25",
+      "cr_title_en": "Let's Soar & Unite",
+      "tmdb_tv": 210899,
+      "season": 1,
+      "episode": 9,
+      "tmdb_air_date": "2023-03-25",
+      "tmdb_name_en": "Let's Soar & Unite",
+      "ar_name": "لنُحلق ونتحد",
+      "ar_overview": "منذ بضع سنوات، عاش هوماري وإيزومي وجون وكاناتا في منزل مشترك كفرقة أيدول، لكنهم طُردوا فجأة من وكالتهم ليصادفوا غاكوتو في نفس اليوم. بعد أن ألهمهم غاكوتو بغنائه تُقرر المجموعة أخذ منعطف في مسارها.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G9DUE3V25",
+      "cr_season": 1,
+      "cr_episode": 10,
+      "cr_label": "10",
+      "cr_air_date": "2023-04-01",
+      "cr_title_en": "Let's Choose & Unite",
+      "tmdb_tv": 210899,
+      "season": 1,
+      "episode": 10,
+      "tmdb_air_date": "2023-04-01",
+      "tmdb_name_en": "Let's Choose & Unite",
+      "ar_name": "لنختر ونتحد",
+      "ar_overview": "تنتهي جولة \"جاكس/جاكس\" ويُعلن لين وماوتو عن إقامة وكالة سمايلي لحفل حي مشترك بين الفرق الثلاث. تتحمس فرقة أكيرا لحفلهم الأول بينما يواجه الجميع صعوبة في اختيار المغني الرئيسي.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G50UZ1N51",
+      "cr_season": 1,
+      "cr_episode": 11,
+      "cr_label": "11",
+      "cr_air_date": "2023-04-08",
+      "cr_title_en": "Let's Believe & Unite",
+      "tmdb_tv": 210899,
+      "season": 1,
+      "episode": 11,
+      "tmdb_air_date": "2023-04-08",
+      "tmdb_name_en": "Let's Believe & Unite",
+      "ar_name": "لنثق ونتحد",
+      "ar_overview": "تعم الفوضى والارتباك وكالة سمايلي بعد أن نشرت احدى المجلات مقالًا يتهم دايكي بإجباره لين على الاعتزال وتنتشر الشائعات بشأن إلغاء الحفل المشترك.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GWDU8QMDE",
+      "cr_season": 1,
+      "cr_episode": 12,
+      "cr_label": "12",
+      "cr_air_date": "2023-04-15",
+      "cr_title_en": "Let's Connect & Unite Up!",
+      "tmdb_tv": 210899,
+      "season": 1,
+      "episode": 12,
+      "tmdb_air_date": "2023-04-15",
+      "tmdb_name_en": "Let's Connect & Unite Up!",
+      "ar_name": "لنتّصل ونتحد",
+      "ar_overview": "تعود الأمور إلى نصابها داخل وكالة سمايلي بفضل رفض أكيرا الاستسلام وثقته بدايكي ليقترح هذا الأخير أن يكون أكيرا المغني الرئيسي. وها هو ذا الستار يُرفع أخيرا عن حفل سمايلي المشترك.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GJWUQ7D5D",
+      "cr_season": 2,
+      "cr_episode": 1,
+      "cr_label": "1",
+      "cr_air_date": "2025-01-11",
+      "cr_title_en": "Let's Be More Idols & Unite",
+      "tmdb_tv": 210899,
+      "season": 2,
+      "episode": 1,
+      "tmdb_air_date": "2025-01-11",
+      "tmdb_name_en": "Let's Be More Idols & Unite",
+      "ar_name": "لنكن نجوم غناء أفضل ونتحد",
+      "ar_overview": "بعد فوز بروتوستار بجائزة أفضل فرقة غنائية جديدة، يتفاجأ أكيرا ورفاقه أن الوكالة ستقيم منافسة تتبارى فيها فرقها الثلاث. مع أن أكيرا لا يعرف ما الذي تنطوي عليه هذه المنافسة، إلا أنه يتطلع للمشاركة فيها.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GN7UNK3P8",
+      "cr_season": 2,
+      "cr_episode": 2,
+      "cr_label": "2",
+      "cr_air_date": "2025-01-18",
+      "cr_title_en": "Let's Make a Decision & Unite",
+      "tmdb_tv": 210899,
+      "season": 2,
+      "episode": 2,
+      "tmdb_air_date": "2025-01-18",
+      "tmdb_name_en": "Let's Make a Decision & Unite",
+      "ar_name": "لنتخذ قرارًا ونتحد",
+      "ar_overview": "يحاول أعضاء الفرق الثلاث التوصل إلى موضوع يتّسم يه عرضهم الغنائي الحيّ ما يشعل جدالًا بين إيشيرو ودايكي لكن يحسم فوغا جدالهما دون قصد.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GK9UG2P57",
+      "cr_season": 2,
+      "cr_episode": 3,
+      "cr_label": "3",
+      "cr_air_date": "2025-01-25",
+      "cr_title_en": "Let's Prove It & Unite",
+      "tmdb_tv": 210899,
+      "season": 2,
+      "episode": 3,
+      "tmdb_air_date": "2025-01-25",
+      "tmdb_name_en": "Let's Prove It & Unite",
+      "ar_name": "لنثبت ذلك ونتحد",
+      "ar_overview": "يطلب فوغا تغيير موضوع معركة الإصدار ثم يتجنب مناقشة الأمر مع دايكي وإيشيرو ما يجعلهما في حيرة من أمرهما. فكيف يمكنهم تجاوز الأمر كفرقة؟",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GMKUEMD8Z",
+      "cr_season": 2,
+      "cr_episode": 4,
+      "cr_label": "4",
+      "cr_air_date": "2025-02-01",
+      "cr_title_en": "Let's Go Home & Unite",
+      "tmdb_tv": 210899,
+      "season": 2,
+      "episode": 4,
+      "tmdb_air_date": "2025-02-01",
+      "tmdb_name_en": "Go Home & Unite",
+      "ar_name": "لنعد إلى مدينتي ونتحد",
+      "ar_overview": "تُنهي فرقة ليجيت حفلها الغنائي بينما ما زال أكيرا وزميليه بالفرقة يبحثون عن موضوع فكرة الإصدار.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=0.83"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GVWU8XGQP",
+      "cr_season": 2,
+      "cr_episode": 5,
+      "cr_label": "5",
+      "cr_air_date": "2025-02-08",
+      "cr_title_en": "Let's Gaze & Unite",
+      "tmdb_tv": 210899,
+      "season": 2,
+      "episode": 5,
+      "tmdb_air_date": "2025-02-08",
+      "tmdb_name_en": "Let's Gaze & Unite",
+      "ar_name": "لنحدق ونتحد",
+      "ar_overview": "يتلقى غاكوتو عرضًا للمشاركة في حفل جاز في أمريكا بينما يحاول باقي أعضاء الفرقة النمو وعدم الاعتماد عليه كليًا.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G31UVEJ03",
+      "cr_season": 2,
+      "cr_episode": 6,
+      "cr_label": "6",
+      "cr_air_date": "2025-02-15",
+      "cr_title_en": "Let's Find It & Unite",
+      "tmdb_tv": 210899,
+      "season": 2,
+      "episode": 6,
+      "tmdb_air_date": "2025-02-15",
+      "tmdb_name_en": "Let's Find It & Unite",
+      "ar_name": "لنعثر عليه ونتحد",
+      "ar_overview": "يعود غاكوتو ليجد مقطع الفرقة قد أصبح دائعًا في وسائل التواصل الاجتماعي بينما تتملك كاناتا مشاعر متضاربة.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GPWU8J21E",
+      "cr_season": 2,
+      "cr_episode": 7,
+      "cr_label": "7",
+      "cr_air_date": "2025-02-22",
+      "cr_title_en": "Let's Stand Up to It & Unite",
+      "tmdb_tv": 210899,
+      "season": 2,
+      "episode": 7,
+      "tmdb_air_date": "2025-02-22",
+      "tmdb_name_en": "Let's Stand Up to It & Unite",
+      "ar_name": "لنواجه الأمر ونتّحد",
+      "ar_overview": "يواجه لين وماوتو تحديات في الحصول على أعمال مناسبة لفرق وكالة سمايلي بينما يخطط أكيرا والرفاق لأمر في الخفاء.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ],
+  "needs_review": [
+    {
+      "cr_episode_id": "GZ7UD350K",
+      "cr_season": 2,
+      "cr_episode": 9,
+      "cr_label": "9",
+      "cr_air_date": "2025-03-08",
+      "cr_title_en": "Let's Contend for the Best & Unite",
+      "tmdb_tv": 210899,
+      "season": 2,
+      "episode": 8,
+      "tmdb_air_date": "2025-03-08",
+      "tmdb_name_en": "Let's Accept It & Unite",
+      "ar_name": "لنتنافس من الأفضل ونتحد",
+      "ar_overview": "تدخل معركة الإصدار آخر مراحلها ويستعد أكيرا وزميليه في فرقة بروتوستار لتقديم عرضهم وأغنيتهم الجديدة.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_diff",
+        "title_sim=0.63",
+        "better_title_elsewhere=1.00"
+      ],
+      "canon": null,
+      "reason": "match not confirmed by air date + title/number"
+    },
+    {
+      "cr_episode_id": "GQJUM08P2",
+      "cr_season": 2,
+      "cr_episode": 10,
+      "cr_label": "10",
+      "cr_air_date": "2025-03-15",
+      "cr_title_en": "Horror Night",
+      "tmdb_tv": 210899,
+      "season": 2,
+      "episode": 9,
+      "tmdb_air_date": "2025-03-15",
+      "tmdb_name_en": "Let's Contend for the Best & Unite",
+      "ar_name": "",
+      "ar_overview": "يأخذ ماوتو ولين فرق وكالة سمايلي إلى مخيم تدريبي فيطغى اللهو في الثلج على يومهم الأول لكن تحدث أمور غريبة فجأة",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_diff",
+        "title_sim=0.30"
+      ],
+      "canon": null,
+      "reason": "match not confirmed by air date + title/number"
+    },
+    {
+      "cr_episode_id": "G7PU32JN4",
+      "cr_season": 2,
+      "cr_episode": 12,
+      "cr_label": "12",
+      "cr_air_date": "2025-03-29",
+      "cr_title_en": "Let's Create a Bond & Unite",
+      "tmdb_tv": 210899,
+      "season": 2,
+      "episode": 10,
+      "tmdb_air_date": "2025-03-29",
+      "tmdb_name_en": "Horror Night",
+      "ar_name": "عزم جاك/جاك",
+      "ar_overview": "فرق الفنانين تتأمل معنى \"الروابط\" وتُقدم عروضًا رائعة في حفل سمايلي لايف.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_diff",
+        "title_sim=0.20"
+      ],
+      "canon": null,
+      "reason": "match not confirmed by air date + title/number"
+    }
+  ],
+  "unmatched": [
+    {
+      "cr_episode_id": "G8WU7VQ48",
+      "cr_season": 2,
+      "cr_episode": 8,
+      "cr_label": "8",
+      "cr_air_date": "2025-03-01",
+      "cr_title_en": "Let's Accept It & Unite",
+      "reason": "no TMDB episode with matching air date/number",
+      "ar_name": "لنتقبّل الأمر ونتحد"
+    },
+    {
+      "cr_episode_id": "G50UMN371",
+      "cr_season": 2,
+      "cr_episode": 11,
+      "cr_label": "11",
+      "cr_air_date": "2025-03-22",
+      "cr_title_en": "Let's Make Him Smile & Unite",
+      "reason": "no TMDB episode with matching air date/number",
+      "ar_name": "لنرسم الابتسامة على وجهه ونتحد"
+    }
+  ],
+  "already_done": 0,
+  "specials_skipped": [
+    {
+      "cr_episode_id": "G2XUN1P88",
+      "cr_label": "SP1",
+      "season_title": "UniteUp! -Uni:Birth-",
+      "air_date": "2025-03-01"
+    },
+    {
+      "cr_episode_id": "GD9UEZ0P5",
+      "cr_label": "SP2",
+      "season_title": "UniteUp! -Uni:Birth-",
+      "air_date": "2025-03-22"
+    }
+  ],
+  "canon_map": ""
+}

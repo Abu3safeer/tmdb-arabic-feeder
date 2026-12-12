@@ -1,0 +1,652 @@
+{
+  "version": 1,
+  "name": "kaginado",
+  "source": "crunchyroll",
+  "series_id": "G3KHEV73Z",
+  "series_slug": "kaginado",
+  "series_title": "KAGINADO",
+  "tmdb_tv": 123684,
+  "tmdb_name": "KAGINADO",
+  "tmdb_popularity": 12.0627,
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T06:39:34+00:00",
+  "stats": {
+    "to_fill": 24,
+    "needs_review": 0,
+    "unmatched": 0,
+    "already_done": 0,
+    "no_arabic_text": 0,
+    "specials_skipped": 0
+  },
+  "entries": [
+    {
+      "cr_episode_id": "G8WUNW335",
+      "cr_season": 1,
+      "cr_episode": 1,
+      "cr_label": "1",
+      "cr_air_date": "2021-10-13",
+      "cr_title_en": "The Climax, Etc.",
+      "tmdb_tv": 123684,
+      "season": 1,
+      "episode": 1,
+      "tmdb_air_date": "2021-10-13",
+      "tmdb_name_en": "Climax and Such",
+      "ar_name": "الذروة، إلخ",
+      "ar_overview": "تزور فتاة ظريفة القبة الفلكية الموجودة في مكان نائي فتُنير ذكريات خالدة سماء الليل. تبدأ حكاية معجزة صغيرة.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=0.55"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GZ7UVXQQ5",
+      "cr_season": 1,
+      "cr_episode": 2,
+      "cr_label": "2",
+      "cr_air_date": "2021-10-20",
+      "cr_title_en": "The Title, Etc.",
+      "tmdb_tv": 123684,
+      "season": 1,
+      "episode": 2,
+      "tmdb_air_date": "2021-10-20",
+      "tmdb_name_en": "The Title, Etc.",
+      "ar_name": "العنوان، إلخ",
+      "ar_overview": "تجتمع فوجيباياشي ريو مع بضعة فتيات لمناقشة شخصياتهن. لا بد من وجود طريقة لتحسين مكانتها ضمن الطاقم.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GD9UVW991",
+      "cr_season": 1,
+      "cr_episode": 3,
+      "cr_label": "3",
+      "cr_air_date": "2021-10-27",
+      "cr_title_en": "Club Activities, Etc.",
+      "tmdb_tv": 123684,
+      "season": 1,
+      "episode": 3,
+      "tmdb_air_date": "2021-10-27",
+      "tmdb_name_en": "Club Activities, Etc.",
+      "ar_name": "أنشطة النادي، إلخ",
+      "ar_overview": "أنشطة النادي هي مركز الحياة المدرسية. يتنافس الشباب من أجل فخرهم وقيمهم، إنه ربيع الحياة.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GQJUG9NN4",
+      "cr_season": 1,
+      "cr_episode": 4,
+      "cr_label": "4",
+      "cr_air_date": "2021-11-03",
+      "cr_title_en": "Swimwear, Etc.",
+      "tmdb_tv": 123684,
+      "season": 1,
+      "episode": 4,
+      "tmdb_air_date": "2021-11-03",
+      "tmdb_name_en": "Swimwear, Etc.",
+      "ar_name": "ثياب السباحة، إلخ",
+      "ar_overview": "في العادة لا يقاوم الشباب اختلاس النظر على الفتيات في ثياب السباحة لكن يحدث أمر غريب لمقاسات الفتيات.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G7PU4VDKQ",
+      "cr_season": 1,
+      "cr_episode": 5,
+      "cr_label": "5",
+      "cr_air_date": "2021-11-10",
+      "cr_title_en": "Holiday, Etc.",
+      "tmdb_tv": 123684,
+      "season": 1,
+      "episode": 5,
+      "tmdb_air_date": "2021-11-10",
+      "tmdb_name_en": "Holiday, Etc.",
+      "ar_name": "إجازة، إلخ",
+      "ar_overview": "يُقام مهرجان مدرسي فيحاول كل طالب إنشاء مشروع مربح لجذب الزبائن، من منتوجات ومأكولات إلى قراءة الطالع.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G9DUEP2W3",
+      "cr_season": 1,
+      "cr_episode": 6,
+      "cr_label": "6",
+      "cr_air_date": "2021-11-17",
+      "cr_title_en": "Little Sisters, Etc.",
+      "tmdb_tv": 123684,
+      "season": 1,
+      "episode": 6,
+      "tmdb_air_date": "2021-11-17",
+      "tmdb_name_en": "Little Sisters, Etc.",
+      "ar_name": "الأخوات الصغيرات، إلخ",
+      "ar_overview": "يجتمع الإخوة الكبار لمناقشة حبهن لأخواتهن الصغيرات وحقيقة أنه لا عيب في هوسهم بهن.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GX9UQ74NZ",
+      "cr_season": 1,
+      "cr_episode": 7,
+      "cr_label": "7",
+      "cr_air_date": "2021-11-24",
+      "cr_title_en": "Charades, Etc.",
+      "tmdb_tv": 123684,
+      "season": 1,
+      "episode": 7,
+      "tmdb_air_date": "2021-11-24",
+      "tmdb_name_en": "Charades, Etc.",
+      "ar_name": "تمثيليات، إلخ",
+      "ar_overview": "يجتمع الإخوة الكبار مجددًا لكن هذه المرة لإثبات أن حبهن لأخواتهن الصغيرات هو الأقوى.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G4VUQX7P1",
+      "cr_season": 1,
+      "cr_episode": 8,
+      "cr_label": "8",
+      "cr_air_date": "2021-12-01",
+      "cr_title_en": "Soulmates, Etc.",
+      "tmdb_tv": 123684,
+      "season": 1,
+      "episode": 8,
+      "tmdb_air_date": "2021-12-01",
+      "tmdb_name_en": "Soulmates, Etc.",
+      "ar_name": "توأم الروح، إلخ",
+      "ar_overview": "ما الذي يربط توأم الروح؟ القدر؟ حبهما لبعضهما؟ علاقة قرابة؟ أم... صوتين متشابهين؟",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G14U4EP81",
+      "cr_season": 1,
+      "cr_episode": 9,
+      "cr_label": "9",
+      "cr_air_date": "2021-12-08",
+      "cr_title_en": "Protagonists, Etc.",
+      "tmdb_tv": 123684,
+      "season": 1,
+      "episode": 9,
+      "tmdb_air_date": "2021-12-08",
+      "tmdb_name_en": "Protagonists, Etc.",
+      "ar_name": "أبطال، إلخ",
+      "ar_overview": "يجتمع أبطال السلاسل الرئيسية الخمس لمنقشة المحن التي يواجهونها. ليس من السهل أن تكون بطلًا محاطًا بالجميلات!",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GJWU2X14W",
+      "cr_season": 1,
+      "cr_episode": 10,
+      "cr_label": "10",
+      "cr_air_date": "2021-12-15",
+      "cr_title_en": "Carnival Preparations, Etc.",
+      "tmdb_tv": 123684,
+      "season": 1,
+      "episode": 10,
+      "tmdb_air_date": "2021-12-15",
+      "tmdb_name_en": "Carnival Preparations, Etc.",
+      "ar_name": "استعدادات المهرجان، إلخ",
+      "ar_overview": "بدأت التجهيزات للمهرجان المدرسي وها هي شخصياتنا المفضلة تعمل بجد للاستعداد ليوم المهرجان.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GN7UD7JZX",
+      "cr_season": 1,
+      "cr_episode": 11,
+      "cr_label": "11",
+      "cr_air_date": "2021-12-22",
+      "cr_title_en": "Day of the Carnival, Etc.",
+      "tmdb_tv": 123684,
+      "season": 1,
+      "episode": 11,
+      "tmdb_air_date": "2021-12-22",
+      "tmdb_name_en": "Day of the Carnival, Etc.",
+      "ar_name": "يوم المهرجان، إلخ",
+      "ar_overview": "ها قد بدأ المهرجان المدرسي! يتم تجاهل السيرورة الزمكانية بالكامل للسماح بلقاءات إعجازية.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GK9U34NZ2",
+      "cr_season": 1,
+      "cr_episode": 12,
+      "cr_label": "12",
+      "cr_air_date": "2021-12-29",
+      "cr_title_en": "The School Carnival Ends, and Then... Etc.",
+      "tmdb_tv": 123684,
+      "season": 1,
+      "episode": 12,
+      "tmdb_air_date": "2021-12-29",
+      "tmdb_name_en": "The School Carnival Ends, and Then… Etc.",
+      "ar_name": "نهاية المهرجان المدرسي، ثم... إلخ",
+      "ar_overview": "يبلغ المهرجان المدرسي ذروته وها قد حان العرض المنتظر، مسابقة ملكة جمال كاغينادو... أو هذا ما كنا نعتقده.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=0.99"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G8WUN4NGN",
+      "cr_season": 2,
+      "cr_episode": 13,
+      "cr_label": "13",
+      "cr_air_date": "2022-04-13",
+      "cr_title_en": "Before the Second Half Begins, Etc.",
+      "tmdb_tv": 123684,
+      "season": 2,
+      "episode": 1,
+      "tmdb_air_date": "2022-04-13",
+      "tmdb_name_en": "Before the Second Half Begins, Etc.",
+      "ar_name": "قبل بداية النصف الثاني، إلخ",
+      "ar_overview": "تنضم شخصيات من سلسلة أخرى لتدخل القصة في فصل جديد أو هذا ما يبدو عليه الأمر.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_diff",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GZ7UV0V2D",
+      "cr_season": 2,
+      "cr_episode": 14,
+      "cr_label": "14",
+      "cr_air_date": "2022-04-20",
+      "cr_title_en": "Academy in the Afterlife, Etc.",
+      "tmdb_tv": 123684,
+      "season": 2,
+      "episode": 2,
+      "tmdb_air_date": "2022-04-20",
+      "tmdb_name_en": "Academy in the Afterlife, etc.",
+      "ar_name": "أكاديمية الآخرة، إلخ",
+      "ar_overview": "تظهر جبهة الآخرة وهم مقتنعون أن هذه السلسلة هي مؤامرة شنيعة. يبدو أنهم يملكون دليلًا على هذا أو هذا ما يظنون.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_diff",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GD9UVPVQ7",
+      "cr_season": 2,
+      "cr_episode": 15,
+      "cr_label": "15",
+      "cr_air_date": "2022-04-27",
+      "cr_title_en": "Mascots, Etc.",
+      "tmdb_tv": 123684,
+      "season": 2,
+      "episode": 3,
+      "tmdb_air_date": "2022-04-27",
+      "tmdb_name_en": "Mascots, Etc.",
+      "ar_name": "تمائم الحظ، إلخ",
+      "ar_overview": "مع أنهم يبدون مستمتعين بالحياة المدرسية في أكاديمية كاغينادو إلا أن يوري والبقية ما زالوا مصرين على تدمير المكان.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_diff",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GQJUGPGV8",
+      "cr_season": 2,
+      "cr_episode": 16,
+      "cr_label": "16",
+      "cr_air_date": "2022-05-04",
+      "cr_title_en": "Trauma, Etc.",
+      "tmdb_tv": 123684,
+      "season": 2,
+      "episode": 4,
+      "tmdb_air_date": "2022-05-04",
+      "tmdb_name_en": "Trauma, Etc.",
+      "ar_name": "صدمة، إلخ",
+      "ar_overview": "يستقل الجميع الحافلة وينطلقون صوب الشاطئ من أجل حصصهم الصيفية.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_diff",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G50UZ7ZX8",
+      "cr_season": 2,
+      "cr_episode": 17,
+      "cr_label": "17",
+      "cr_air_date": "2022-05-11",
+      "cr_title_en": "The Beach, Etc.",
+      "tmdb_tv": 123684,
+      "season": 2,
+      "episode": 5,
+      "tmdb_air_date": "2022-05-11",
+      "tmdb_name_en": "The Beach, Etc.",
+      "ar_name": "الشاطئ، إلخ",
+      "ar_overview": "يصل الطلاب بصحبة البالغين والمختطفين الفاشلين إلى الشاطئ ويبدؤون أنشطتهم الشاطئية.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_diff",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GWDU858EN",
+      "cr_season": 2,
+      "cr_episode": 18,
+      "cr_label": "18",
+      "cr_air_date": "2022-05-18",
+      "cr_title_en": "Music Festival, Etc.",
+      "tmdb_tv": 123684,
+      "season": 2,
+      "episode": 6,
+      "tmdb_air_date": "2022-05-18",
+      "tmdb_name_en": "Music Festival, Etc.",
+      "ar_name": "مهرجان موسيقي، إلخ",
+      "ar_overview": "تحاول يوري استثارة الطاقة الثورية لدى الجميع باستخدام موسيقى الروك أند رول.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_diff",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GG1U2324M",
+      "cr_season": 2,
+      "cr_episode": 19,
+      "cr_label": "19",
+      "cr_air_date": "2022-05-25",
+      "cr_title_en": "The Strongest, Etc.",
+      "tmdb_tv": 123684,
+      "season": 2,
+      "episode": 7,
+      "tmdb_air_date": "2022-05-25",
+      "tmdb_name_en": "The Strongest, Etc.",
+      "ar_name": "الأقوى، إلخ",
+      "ar_overview": "حان الوقت لتحديد أي شخصية من كي هي الأقوى. تنطلق أحداث بطولة كي الكبرى.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_diff",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G0DUN5ND9",
+      "cr_season": 2,
+      "cr_episode": 20,
+      "cr_label": "20",
+      "cr_air_date": "2022-06-01",
+      "cr_title_en": "Heroines, Etc.",
+      "tmdb_tv": 123684,
+      "season": 2,
+      "episode": 8,
+      "tmdb_air_date": "2022-06-01",
+      "tmdb_name_en": "Heroines, Etc.",
+      "ar_name": "بطلات، إلخ",
+      "ar_overview": "تمر بطلات كي من محن عديدة لكنهن ينعمن براحة البال خلال حفل ملابس النوم.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_diff",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GEVUZ4ZXG",
+      "cr_season": 2,
+      "cr_episode": 21,
+      "cr_label": "21",
+      "cr_air_date": "2022-06-08",
+      "cr_title_en": "The Student Council President is a God, Etc.",
+      "tmdb_tv": 123684,
+      "season": 2,
+      "episode": 9,
+      "tmdb_air_date": "2022-06-08",
+      "tmdb_name_en": "The Student Council President Is a God, Etc.",
+      "ar_name": "رئيس مجلس الطلبة بمثابة إله، إلخ",
+      "ar_overview": "حان موعد انتخابات رئيس مجلس الطلبة وهو المنصب الذي يُشاع أنه يُعطي سلطة إلهية.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_diff",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G7PU4X4M0",
+      "cr_season": 2,
+      "cr_episode": 22,
+      "cr_label": "22",
+      "cr_air_date": "2022-06-15",
+      "cr_title_en": "Confusion in the Student Council Presidential Election, Etc.",
+      "tmdb_tv": 123684,
+      "season": 2,
+      "episode": 10,
+      "tmdb_air_date": "2022-06-15",
+      "tmdb_name_en": "Confusion in the Student Council Presidential Election, Etc.",
+      "ar_name": "ارتباك خلال انتخابات رئيس مجلس الطلبة",
+      "ar_overview": "يرتفع عدد المترشحين لانتخابات فتحتدم الأوضاع. فهل تنجح خطة يوري لنيل المنصب؟",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_diff",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G9DUE1E51",
+      "cr_season": 2,
+      "cr_episode": 23,
+      "cr_label": "23",
+      "cr_air_date": "2022-06-22",
+      "cr_title_en": "Cast My Vote for You, Etc.",
+      "tmdb_tv": 123684,
+      "season": 2,
+      "episode": 11,
+      "tmdb_air_date": "2022-06-22",
+      "tmdb_name_en": "Cast My Vote for You, Etc.",
+      "ar_name": "أصوت لك... إلخ",
+      "ar_overview": "اقتربت ساعة الحسم. فمن سيفوز بالانتخابات؟ وهل سينال حقًا سلطة إلهية؟",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_diff",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GX9UQPQJG",
+      "cr_season": 2,
+      "cr_episode": 24,
+      "cr_label": "24",
+      "cr_air_date": "2022-06-29",
+      "cr_title_en": "The Shape of a Miracle... Etc.",
+      "tmdb_tv": 123684,
+      "season": 2,
+      "episode": 12,
+      "tmdb_air_date": "2022-06-29",
+      "tmdb_name_en": "The Shape of a Miracle… Etc.",
+      "ar_name": "شكل المعجزة... إلخ",
+      "ar_overview": "تنتهي أحداث انتخابات رئيس مجلس الطلبة فتعود الحياة إلى طبيعتها. لكن تبقى الحياة الطبيعية مثيرة في عالم أشبه بالمعجزة.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_diff",
+        "title_sim=0.98"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ],
+  "needs_review": [],
+  "unmatched": [],
+  "already_done": 0,
+  "specials_skipped": [],
+  "canon_map": ""
+}

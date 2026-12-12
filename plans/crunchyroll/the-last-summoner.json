@@ -1,0 +1,338 @@
+{
+  "version": 1,
+  "name": "the-last-summoner",
+  "source": "crunchyroll",
+  "series_id": "GG5H5X05J",
+  "series_slug": "the-last-summoner",
+  "series_title": "The Last Summoner",
+  "tmdb_tv": 102927,
+  "tmdb_name": "The Last Summoner",
+  "tmdb_popularity": 4.2451,
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T06:40:10+00:00",
+  "stats": {
+    "to_fill": 11,
+    "needs_review": 1,
+    "unmatched": 0,
+    "already_done": 0,
+    "no_arabic_text": 0,
+    "specials_skipped": 0
+  },
+  "entries": [
+    {
+      "cr_episode_id": "GE00253596ZHCN",
+      "cr_season": 1,
+      "cr_episode": 1,
+      "cr_label": "1",
+      "cr_air_date": "2022-04-25",
+      "cr_title_en": "Awakening",
+      "tmdb_tv": 102927,
+      "season": 1,
+      "episode": 1,
+      "tmdb_air_date": "2022-04-26",
+      "tmdb_name_en": "Awakening",
+      "ar_name": "صحوة",
+      "ar_overview": "آه جي شاب في الثانوية لا يهتم بالدراسة ولا بالعلاقات الرومانسية لكنه طباخ ماهر. تظهر أمامه ذات يوم إلهة جائعة فتُغير حياته إلى الأبد.",
+      "match_method": "air_date+number",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GE00253597ZHCN",
+      "cr_season": 1,
+      "cr_episode": 2,
+      "cr_label": "2",
+      "cr_air_date": "2022-04-25",
+      "cr_title_en": "Flower",
+      "tmdb_tv": 102927,
+      "season": 1,
+      "episode": 2,
+      "tmdb_air_date": "2022-04-26",
+      "tmdb_name_en": "Flower",
+      "ar_name": "زهرة",
+      "ar_overview": "بعد تعاقدها مع آه جي بفترة قصيرة تُختطف دورا من طرف نبتة فيحاول آه جي إنقاذها لتظهر بعد ذلك فتاة غامضة في المدرسة.",
+      "match_method": "air_date+number",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G50UZ78DM",
+      "cr_season": 1,
+      "cr_episode": 3,
+      "cr_label": "3",
+      "cr_air_date": "2022-05-02",
+      "cr_title_en": "Miaowu",
+      "tmdb_tv": 102927,
+      "season": 1,
+      "episode": 3,
+      "tmdb_air_date": "2022-05-03",
+      "tmdb_name_en": "Miaowu",
+      "ar_name": "مياوو",
+      "ar_overview": "تهرب الحيوانات من الحديقة وتجتاح المدينة بكاملها، لم تسلم مدرسة آه جي أيضًا من اجتياحها. تواجه هانا المستدعية بحضور آه جي لكن الأمر ليس كما يبدو عليه...",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GE00253599ZHCN",
+      "cr_season": 1,
+      "cr_episode": 4,
+      "cr_label": "4",
+      "cr_air_date": "2022-05-09",
+      "cr_title_en": "The Last Supper",
+      "tmdb_tv": 102927,
+      "season": 1,
+      "episode": 4,
+      "tmdb_air_date": "2022-05-10",
+      "tmdb_name_en": "The Last Supper",
+      "ar_name": "العشاء الأخير",
+      "ar_overview": "يتلقى آه جي دعوة لزيارة مسكن هانا وتناول العشاء رفقة جدها الذي يخبر آه جي بالمزيد من المعلومات عن الأرواح والمستدعين.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GE00253600ZHCN",
+      "cr_season": 1,
+      "cr_episode": 5,
+      "cr_label": "5",
+      "cr_air_date": "2022-05-16",
+      "cr_title_en": "Destroyer",
+      "tmdb_tv": 102927,
+      "season": 1,
+      "episode": 5,
+      "tmdb_air_date": "2022-05-17",
+      "tmdb_name_en": "Destroyer",
+      "ar_name": "مدمِّر",
+      "ar_overview": "تنتهي المعركة في قلعة الوردة السوداء بطريقة مأساوية وتترك آه جي في حيرة من أمره فيسعى للعثور على طريقة يكتشف من خلالها المزيد من المعلومات عن المدمرين.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GE00253601ZHCN",
+      "cr_season": 1,
+      "cr_episode": 6,
+      "cr_label": "6",
+      "cr_air_date": "2022-05-23",
+      "cr_title_en": "Transform! Roll Out!",
+      "tmdb_tv": 102927,
+      "season": 1,
+      "episode": 6,
+      "tmdb_air_date": "2022-05-24",
+      "tmdb_name_en": "Transform! Roll Out!",
+      "ar_name": "تحوّل! انطلاق!",
+      "ar_overview": "يجد آه جي والبقية أنفسهم ملاحقين من طرف أرواح آلية وبينما يحاولون النجاة بأنفسهم يكتشوف حقيقة مفاجئة عن هوية ستان.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GE00253602ZHCN",
+      "cr_season": 1,
+      "cr_episode": 7,
+      "cr_label": "7",
+      "cr_air_date": "2022-05-30",
+      "cr_title_en": "Flower-Seeking Journey",
+      "tmdb_tv": 102927,
+      "season": 1,
+      "episode": 7,
+      "tmdb_air_date": "2022-05-31",
+      "tmdb_name_en": "Flower-Seeking Journey",
+      "ar_name": "رحلة البحث عن الزهرة",
+      "ar_overview": "يقود البحث عن المدمرين آه جي والبقية إلى قرية مهجورة بين الجبال ليصادفوا بعد ذلك حقلًا كبيرًا من الأزهار، فهل يجدون هدفهم هناك؟",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GE00253604ZHCN",
+      "cr_season": 1,
+      "cr_episode": 9,
+      "cr_label": "9",
+      "cr_air_date": "2022-06-13",
+      "cr_title_en": "Demon Furnace",
+      "tmdb_tv": 102927,
+      "season": 1,
+      "episode": 9,
+      "tmdb_air_date": "2022-06-14",
+      "tmdb_name_en": "Demon Furnace",
+      "ar_name": "فرن الشيطان",
+      "ar_overview": "يلحق المدمرون بآه جي والبقية فيندلع القتال بين المجموعتين فيحاول آه جي وستان استخدام كل ما بجعبتهما للتخلص من المدمرين لينتهي بهم المطاف في مكان غير متوقع.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GE00253605ZHCN",
+      "cr_season": 1,
+      "cr_episode": 10,
+      "cr_label": "10",
+      "cr_air_date": "2022-06-20",
+      "cr_title_en": "Furnace Island",
+      "tmdb_tv": 102927,
+      "season": 1,
+      "episode": 10,
+      "tmdb_air_date": "2022-06-21",
+      "tmdb_name_en": "Furnace Island",
+      "ar_name": "جزيرة الفرن",
+      "ar_overview": "يلتقي آه جي والبقية بتاجر متنقل بعد وصولهم إلى جزيرة فرن الشيطان فيُريهم بلدة الفرن ويرشدهم إلى مكان التسجيل.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GE00253606ZHCN",
+      "cr_season": 1,
+      "cr_episode": 11,
+      "cr_label": "11",
+      "cr_air_date": "2022-06-27",
+      "cr_title_en": "Endless Trials",
+      "tmdb_tv": 102927,
+      "season": 1,
+      "episode": 11,
+      "tmdb_air_date": "2022-06-28",
+      "tmdb_name_en": "Endless Trials",
+      "ar_name": "اختبارات لا حصر لها",
+      "ar_overview": "تبدأ الاختبارات في فندق الفرن قبل أن يُدرك المتنافسون ذلك ليجدوا أنفسهم في مواجهة فخاخ لا حصر لها. فهل ينجح آه جي والرفاق في تجاوز الطابق الأول؟",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GE00253607ZHCN",
+      "cr_season": 1,
+      "cr_episode": 12,
+      "cr_label": "12",
+      "cr_air_date": "2022-07-04",
+      "cr_title_en": "Sacrifice",
+      "tmdb_tv": 102927,
+      "season": 1,
+      "episode": 12,
+      "tmdb_air_date": "2022-07-05",
+      "tmdb_name_en": "Sacrifice",
+      "ar_name": "تضحية",
+      "ar_overview": "تحتدم المنافسة في فرن الشيطان ويقاتل كل المتنافسون للتقدم نحو الطابق التالي لكن يبدو أن الغاية من اختبارات فرن الشيطان ليست كما يظن الجميع.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ],
+  "needs_review": [
+    {
+      "cr_episode_id": "GE00253603ZHCN",
+      "cr_season": 1,
+      "cr_episode": 8,
+      "cr_label": "8",
+      "cr_air_date": "2022-06-06",
+      "cr_title_en": "Manjusaka",
+      "tmdb_tv": 102927,
+      "season": 1,
+      "episode": 8,
+      "tmdb_air_date": "2022-06-07",
+      "tmdb_name_en": "Flowers from Abroad",
+      "ar_name": "مانجوساكا",
+      "ar_overview": "يُخبر مودو آه جي والبقية بماضيه وقصة الفتاة وما حدث لقرية الصخرة السوداء وبينما يُدرك المدمرون أن مودو في مأزق، يخرج الوضع عن السيطرة في غابة الصخور.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=0.21"
+      ],
+      "canon": null,
+      "reason": "match not confirmed by air date + title/number"
+    }
+  ],
+  "unmatched": [],
+  "already_done": 0,
+  "specials_skipped": [],
+  "canon_map": ""
+}

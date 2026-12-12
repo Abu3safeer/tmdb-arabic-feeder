@@ -1,0 +1,366 @@
+{
+  "version": 1,
+  "name": "snack-basue",
+  "source": "crunchyroll",
+  "series_id": "GDKHZEJ1K",
+  "series_slug": "snack-basue",
+  "series_title": "Snack Basue",
+  "tmdb_tv": 236930,
+  "tmdb_name": "Snack Basue",
+  "tmdb_popularity": 6.8244,
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T06:40:00+00:00",
+  "stats": {
+    "to_fill": 13,
+    "needs_review": 0,
+    "unmatched": 0,
+    "already_done": 0,
+    "no_arabic_text": 0,
+    "specials_skipped": 0
+  },
+  "entries": [
+    {
+      "cr_episode_id": "GZ7UVE52J",
+      "cr_season": 1,
+      "cr_episode": 1,
+      "cr_label": "1",
+      "cr_air_date": "2024-01-13",
+      "cr_title_en": "Let's Stay Together / I Ain't Gonna Stand For It / God's Gift To The World",
+      "tmdb_tv": 236930,
+      "season": 1,
+      "episode": 1,
+      "tmdb_air_date": "2024-01-13",
+      "tmdb_name_en": "Let's Stay Together / I Ain't Gonna Stand for It / God's Gift to the World",
+      "ar_name": "لنبقَ معًا / لن أتحمّل هذا / هبة الربّ للعالم",
+      "ar_overview": "يدخل رجل إلى حانة تُدعى \"وجبات باسو الخفيفة\" في هوكايدو فتُصبح تجربته الأولى بحانة وجبات خفيفة ليلة يصعب نسيانها بعد لقائه بالسيدتين غريبتي الأطوار اللتين تديران المحل.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GD9UV30QP",
+      "cr_season": 1,
+      "cr_episode": 2,
+      "cr_label": "2",
+      "cr_air_date": "2024-01-20",
+      "cr_title_en": "Come Rain or Come Shine / Sweet Baby / Still Waiting",
+      "tmdb_tv": 236930,
+      "season": 1,
+      "episode": 2,
+      "tmdb_air_date": "2024-01-20",
+      "tmdb_name_en": "Come Rain or Come Shine / Sweet Baby / Still Waiting",
+      "ar_name": "في السرّاء والضرّاء / الطفل العزيز / ما زلتُ أنتظر",
+      "ar_overview": "يحاول لص السطو على حانة باسو للوجبات الخفيفة فتُربكه الأم وأكيمي بسوء فهمهما للموقف بينما تستمر مشكلة موريتا مع النساء فيحاول معرفة نوع الرجل الذي يحلمن به.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GQJUG38V1",
+      "cr_season": 1,
+      "cr_episode": 3,
+      "cr_label": "3",
+      "cr_air_date": "2024-01-27",
+      "cr_title_en": "You're Still My Brother / As The Years Go Passing By / Try Me",
+      "tmdb_tv": 236930,
+      "season": 1,
+      "episode": 3,
+      "tmdb_air_date": "2024-01-27",
+      "tmdb_name_en": "You're Still My Brother / As the Years Go Passing By / Try Me",
+      "ar_name": "ما زلت أخي / مع مرور الأعوام / جرب ذلك معي",
+      "ar_overview": "يأخذ يامادا زميله الأكبر إلى حانة باسو فيتفاجآن بوضع غريب ثم يتحول الوضع إلى محادثة مزعجة. يزور تاتسو الحانة متحدثًا عن بكائه خلال مشاهدة فيلم أطفال ويحاول أزوما إيقاع أكيمي في حبه.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G50UZV3XP",
+      "cr_season": 1,
+      "cr_episode": 4,
+      "cr_label": "4",
+      "cr_air_date": "2024-02-03",
+      "cr_title_en": "There Is Love / If I Should Die Tonight / Soul Shadows",
+      "tmdb_tv": 236930,
+      "season": 1,
+      "episode": 4,
+      "tmdb_air_date": "2024-02-03",
+      "tmdb_name_en": "There Is Love (When You Fall in Love) / If I Should Die Tonight (I'm Done for Tonight) / Soul Shadows (It Was Like an Illusion)",
+      "ar_name": "هنالك حبّ / إن كنتُ سأموت الليلة / ظلال الروح",
+      "ar_overview": "يحاول موريتا استغلال نظام تنقيط أكيمي للرجال بينما يقارن تاتسو صفات الفتيان الذين يحظون بالشعبية بين الحاضر والماضي ثم ينال الضغط من أكيمي بعد عدم تمكنها من فتح كيس صغير.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=0.62"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GWDU8JZE1",
+      "cr_season": 1,
+      "cr_episode": 5,
+      "cr_label": "5",
+      "cr_air_date": "2024-02-10",
+      "cr_title_en": "Get on the Good Foot / Talkin' Loud And Saying Nothin' / My Funny Valentine",
+      "tmdb_tv": 236930,
+      "season": 1,
+      "episode": 5,
+      "tmdb_air_date": "2024-02-10",
+      "tmdb_name_en": "Get on the Good Foot (Put Best Foot Forward) / Talki'  Loud and Saying Nothin' (Don't Say Mean Things.) / My Funny Valentine (To My Dearest Love)",
+      "ar_name": "فلتكن بدايتك موفقة / التحدث بصخب دون قول أي شيء / عيد حبي المضحك",
+      "ar_overview": "يحاول أزوما استخدام ما جاء في كتب دوغلاس هامادا للتقرب من كوسامي بينما تستمر محاولات موريتا اليائسة لنيل حب أكيمي مستغلًا عيد الحب هذه المرة.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=0.69"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GG1U2NP4G",
+      "cr_season": 1,
+      "cr_episode": 6,
+      "cr_label": "6",
+      "cr_air_date": "2024-02-17",
+      "cr_title_en": "Hello Stranger / What a Wonderful World / As / Mean Old World",
+      "tmdb_tv": 236930,
+      "season": 1,
+      "episode": 6,
+      "tmdb_air_date": "2024-02-17",
+      "tmdb_name_en": "Hello Stranger (Seeds of Salvation...) / What a Wonderful World (Welcome to the Lifestyle of the Wonderful Other World) / As (Let's Meet at That Place) / Mean Old World (It's of the Past...)",
+      "ar_name": "مرحبًا أيها الغريب / مِثلُ / عالم دنيء",
+      "ar_overview": "يزور غريبٌ المحل لأول مرة خلال بحثه عن طريقة الوصول إلى العالم الآخر بينما يقلب كازاما على موريتا المواجع بتذكيره بلحظاته المحرجة خلال المدرسة المتوسطة.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=0.52"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G0DUNKEDJ",
+      "cr_season": 1,
+      "cr_episode": 7,
+      "cr_label": "7",
+      "cr_air_date": "2024-02-24",
+      "cr_title_en": "Closer / What a Fool Believes / God Blessed Our Love",
+      "tmdb_tv": 236930,
+      "season": 1,
+      "episode": 7,
+      "tmdb_air_date": "2024-02-24",
+      "tmdb_name_en": "Closer (Don't Leave Me Behind) / What a Fool Believes (Don't Make Fun of Me) / God Blessed Our Love (None of Your Business)",
+      "ar_name": "خاتمة / ما يُصدّقه الأحمق / بارك الرب حُبنا",
+      "ar_overview": "تتواصل معاناة موريتا فيحاول جرّ يامادا إلى صفّه لمواساته بينما يستعيد أزوما ذكرياته بالمدرسة المتوسطة ومعاناته مع التنمر بتصفحه لكتابه السنوي رفقة أكيمي وموريتا.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=0.61"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GEVUZDVXX",
+      "cr_season": 1,
+      "cr_episode": 8,
+      "cr_label": "8",
+      "cr_air_date": "2024-03-02",
+      "cr_title_en": "None Of Us Are Free (See me as I am)/In The Midnight Hour (Dedicated to the strong enemies... ...!)/Twinkle Twinkle Little Me (Embrace your inner child)/Angel (That honest girl)",
+      "tmdb_tv": 236930,
+      "season": 1,
+      "episode": 8,
+      "tmdb_air_date": "2024-03-02",
+      "tmdb_name_en": "None of Us Are Free (See Me as I Am) / In the Midnight Hour (Dedicated to the Strong Enemies......!) / Twinkle Twinkle Little Me (Embrace Your Inner Child) / Angel (That Honest Girl)",
+      "ar_name": "ليس بيننا شخصٌ حر / في منتصف الليل / تلألئي تلألئي يا أنا الصغيرة / ملاك",
+      "ar_overview": "تُخضع الأم وأكيمي، كوسامي لاختبار لتقييم جاهزيتها لاستضافة الزبائن بمفردها فيكون زبونها الأول هو موريتا بينما يستمر ظهور زبائن غريبين بحانة الوجبات الخفيفة.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=0.99"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G7PU41NM1",
+      "cr_season": 1,
+      "cr_episode": 9,
+      "cr_label": "9",
+      "cr_air_date": "2024-03-09",
+      "cr_title_en": "Release Yourself (You're thinking too much)/Bad, Bad Whiskey (The me who can't get drunk)/Can't Get Any Harder (Don't make me wait)",
+      "tmdb_tv": 236930,
+      "season": 1,
+      "episode": 9,
+      "tmdb_air_date": "2024-03-09",
+      "tmdb_name_en": "Release Yourself (You're Thinking Too Much) / Bad, Bad Whiskey (The Me Who Can't Get Drunk) / Can't Get Any Harder (Don't Make Me Wait)",
+      "ar_name": "حرّر نفسك / شراب ويسكي سيء للغاية / الأمر بالغ الصعوبة",
+      "ar_overview": "يزور البطل حانة الوجبات الخفيفة مجددًا، هذه المرة بحثًا عن جواب لسؤال يجعله يحصل على السيف المقدس فيما تشرح أكيمي لكوسامي طريقة التخلص من قارورات الشراب التي انتهت مدة الاحتفاظ بها.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=0.99"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G9DUEMV50",
+      "cr_season": 1,
+      "cr_episode": 10,
+      "cr_label": "10",
+      "cr_air_date": "2024-03-16",
+      "cr_title_en": "Friend To Friend (Please be my friend?)/Wednesday Night (How about a night like this?)/Only Sixteen (It must be nice being young)",
+      "tmdb_tv": 236930,
+      "season": 1,
+      "episode": 10,
+      "tmdb_air_date": "2024-03-16",
+      "tmdb_name_en": "Friend to Friend (Please Be My Friend?) / Wednesday Night (How About a Night Like This?) / Only Sixteen (It Must Be Nice Being Young)",
+      "ar_name": "من صديقٍ لصديق / ليلة الأربعاء / ستة عشر فقط",
+      "ar_overview": "يتحدث أزوما وموريتا عن مدى صعوبة عقد صداقات جديدة بالنسبة للبالغين بينما يفقد تاتسو شهيّته ويجد صعوبة في إيجاد وجبات منتظمة لتناولها.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=0.99"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GX9UQW8W1",
+      "cr_season": 1,
+      "cr_episode": 11,
+      "cr_label": "11",
+      "cr_air_date": "2024-03-23",
+      "cr_title_en": "Under The Cherry Moon (Solange du mich liebst)",
+      "tmdb_tv": 236930,
+      "season": 1,
+      "episode": 11,
+      "tmdb_air_date": "2024-03-23",
+      "tmdb_name_en": "Under the Cherry Moon (As Long as You Love Me) / Adult Education (An Adult`s Reason) / Solitude (I Don`t Have a Lot of Friends)",
+      "ar_name": "تحت القمر الأحمر / تعليم الكبار / العزلة",
+      "ar_overview": "يشكو موريتا أمر عذريته مجددًا فيحاول كازاما مواساته بينما يحاول تاتسو التوصل لمعنى أن يكون المرء بالغًا لائقًا. يزور البطل والزعيم الأخير الحانة وهما على وفاق على نحو مفاجئ.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=0.42"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G4VUQV4V0",
+      "cr_season": 1,
+      "cr_episode": 12,
+      "cr_label": "12",
+      "cr_air_date": "2024-03-30",
+      "cr_title_en": "The Great Pretender (I'll become who I want to be)/Let Me Into Your World (It's hard to understand)/Trouble Man (Who do you think you are?)",
+      "tmdb_tv": 236930,
+      "season": 1,
+      "episode": 12,
+      "tmdb_air_date": "2024-03-29",
+      "tmdb_name_en": "The Great Pretender (I'll Become Who I Want to Be) / Let Me into Your World (It's Hard to Understand) / Trouble Man (Who Do You Think You Are?)",
+      "ar_name": "متظاهر رائع / دعني أدخل عالمك / رجل متاعب",
+      "ar_overview": "يشرح يامادا وتاتسو وموريتا لأكيمي حب الرجال للتكنولوجيا واقتناء آخر المعدّات بينما يستمر كازاما في طرح أسئلته البذيئة على الآخرين.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=0.99"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G14U41Z1P",
+      "cr_season": 1,
+      "cr_episode": 13,
+      "cr_label": "13",
+      "cr_air_date": "2024-04-05",
+      "cr_title_en": "Risen' To the Top / Just One Look",
+      "tmdb_tv": 236930,
+      "season": 1,
+      "episode": 13,
+      "tmdb_air_date": "2024-04-05",
+      "tmdb_name_en": "Risen' to the Top (If You're a Man, You Desire) / Try a Little Tenderness (With Kindness) / Just One Look (A Gift from the Heart)",
+      "ar_name": "ارتقاءٌ للقمّة / حاولي أن تكوني أكثر لطفًا / نظرة واحدة فقط",
+      "ar_overview": "يتباهى كازاما وأزوما بعضلاتهما بينما يقدم موريتا هدية اليوم الأبيض لأكيمي لكن يتضح أن لهديته شكلًا غريبًا فيما تحاول الأم منع أكيمي من إلقاء عباراتها الساخرة البذيئة.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=0.42"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ],
+  "needs_review": [],
+  "unmatched": [],
+  "already_done": 0,
+  "specials_skipped": [],
+  "canon_map": ""
+}

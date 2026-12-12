@@ -1,0 +1,702 @@
+{
+  "version": 1,
+  "name": "glass-fleet",
+  "source": "crunchyroll",
+  "series_id": "GY8D2D88Y",
+  "series_slug": "glass-fleet",
+  "series_title": "Glass Fleet",
+  "tmdb_tv": 26383,
+  "tmdb_name": "Glass Fleet",
+  "tmdb_popularity": 10.3529,
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T06:39:28+00:00",
+  "stats": {
+    "to_fill": 22,
+    "needs_review": 4,
+    "unmatched": 0,
+    "already_done": 0,
+    "no_arabic_text": 0,
+    "specials_skipped": 0
+  },
+  "entries": [
+    {
+      "cr_episode_id": "GRDK0KZGY",
+      "cr_season": 1,
+      "cr_episode": 1,
+      "cr_label": "1",
+      "cr_air_date": "2006-04-03",
+      "cr_title_en": "Like a Shooting Star",
+      "tmdb_tv": 26383,
+      "season": 1,
+      "episode": 1,
+      "tmdb_air_date": "2006-04-05",
+      "tmdb_name_en": "Like a Shooting Star",
+      "ar_name": "مثل شهاب",
+      "ar_overview": "تشتعل نار الثورة عبر المجرّة بينما يسعى ميشيل فولبان، قائد الجيش الشعبي، لتحرير الشعوب من اضطهاد النبلاء. لكن يبقى الأمل ضئيلًا ضد أسطول الإمبراطورية الجبّار.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=2d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G65P2P8D6",
+      "cr_season": 1,
+      "cr_episode": 2,
+      "cr_label": "2",
+      "cr_air_date": "2006-04-10",
+      "cr_title_en": "Like the Wind",
+      "tmdb_tv": 26383,
+      "season": 1,
+      "episode": 2,
+      "tmdb_air_date": "2006-04-12",
+      "tmdb_name_en": "Like the Wind",
+      "ar_name": "مثل الرياح",
+      "ar_overview": "ينجو ميشيل ومن معه من قوات الإمبراطورية بعد تدخل سفينة زجاجية غامضة لكن لا يبدو أن من عليها يتحلون بالنبل الذي يتخيله ميشيل.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=2d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GYG5N5DEY",
+      "cr_season": 1,
+      "cr_episode": 3,
+      "cr_label": "3",
+      "cr_air_date": "2006-04-17",
+      "cr_title_en": "Like Destiny",
+      "tmdb_tv": 26383,
+      "season": 1,
+      "episode": 3,
+      "tmdb_air_date": "2006-04-19",
+      "tmdb_name_en": "Like Destiny",
+      "ar_name": "مثل القدر",
+      "ar_overview": "يلحق ميشيل بكليو متسلقًا جبلًا ثلجيًا دون معرفة وجهته فينتهي به المطاف متحديًا كليو بعد أن شعر بالإهانة من كلامه.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=2d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GYEXEX3N6",
+      "cr_season": 1,
+      "cr_episode": 4,
+      "cr_label": "4",
+      "cr_air_date": "2006-04-25",
+      "cr_title_en": "Like Scars",
+      "tmdb_tv": 26383,
+      "season": 1,
+      "episode": 4,
+      "tmdb_air_date": "2006-04-26",
+      "tmdb_name_en": "Like Scars",
+      "ar_name": "مثل الندوب",
+      "ar_overview": "يجمع القدر بين كليو وفيتي على نحو أسرع من المتوقع فيُشهر كل منهما سيفه دون تردد لخوض المبارزة التي تتحول إلى معركة ضارية.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GR9VGV2D6",
+      "cr_season": 1,
+      "cr_episode": 5,
+      "cr_label": "5",
+      "cr_air_date": "2006-05-02",
+      "cr_title_en": "Like a Mask",
+      "tmdb_tv": 26383,
+      "season": 1,
+      "episode": 5,
+      "tmdb_air_date": "2006-05-03",
+      "tmdb_name_en": "Like a Mask",
+      "ar_name": "مثل قناع",
+      "ar_overview": "بينما يتعافى كليو من جراحه يحاول ميشيل إقناعه بتغيير مساره بينما تستمر جهود فيتي في إقناع البابا وابنته بإتمام الزواج لترسيخ سلطته.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GR4P2P4PY",
+      "cr_season": 1,
+      "cr_episode": 6,
+      "cr_label": "6",
+      "cr_air_date": "2006-05-09",
+      "cr_title_en": "Like a Clown",
+      "tmdb_tv": 26383,
+      "season": 1,
+      "episode": 6,
+      "tmdb_air_date": "2006-05-10",
+      "tmdb_name_en": "Like a Clown",
+      "ar_name": "مثل مهرج",
+      "ar_overview": "يُرسل فيتي فرقة من قواته بقيادة كاز لمحاولة التسلل إلى السفينة الزجاجية مُدعين أنهم ناجون من سفينة شحن مدمرة. فهل تنطلي حيلتهم على كليو ومن معه؟",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GRJ070ZVY",
+      "cr_season": 1,
+      "cr_episode": 7,
+      "cr_label": "7",
+      "cr_air_date": "2006-05-16",
+      "cr_title_en": "Like a Rebuke",
+      "tmdb_tv": 26383,
+      "season": 1,
+      "episode": 7,
+      "tmdb_air_date": "2006-05-17",
+      "tmdb_name_en": "Like a Rebuke",
+      "ar_name": "مثل توبيخ",
+      "ar_overview": "يصل ميشيل وكليو والبقية إلى معقل الجيش الشعبي فيُستقبلون استقبال الأبطال. ينعزل ميشيل متأثرًا بالحادثة السابقة فيحاول من حوله إخراجه من عزلته لكن يؤدي هذا إلى كشف سرّه.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GRKEDEZPR",
+      "cr_season": 1,
+      "cr_episode": 8,
+      "cr_label": "8",
+      "cr_air_date": "2006-05-23",
+      "cr_title_en": "Like the Truth",
+      "tmdb_tv": 26383,
+      "season": 1,
+      "episode": 8,
+      "tmdb_air_date": "2006-05-24",
+      "tmdb_name_en": "Like the Truth",
+      "ar_name": "مثل الحقيقة",
+      "ar_overview": "يخوض الجيش الشعبي معركة ضارية ضد قوات الإمبراطورية بينما تُقام مراسم بلوغ الفتاة المقنعة التي يحضرها فيتي.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GYVD9D8ZY",
+      "cr_season": 1,
+      "cr_episode": 9,
+      "cr_label": "9",
+      "cr_air_date": "2006-05-29",
+      "cr_title_en": "Like Constant Change",
+      "tmdb_tv": 26383,
+      "season": 1,
+      "episode": 9,
+      "tmdb_air_date": "2006-05-31",
+      "tmdb_name_en": "Like Constant Change",
+      "ar_name": "مثل تغيير مستمر",
+      "ar_overview": "تتواصل هزائم قوات الإمبراطور ضد الجيش الشعبي فيما يحاول الجانبان استمالة قوات محايدة لصفوفهما لكسب الأفضلية في الحرب.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=2d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GRP575ZGR",
+      "cr_season": 1,
+      "cr_episode": 10,
+      "cr_label": "10",
+      "cr_air_date": "2006-06-05",
+      "cr_title_en": "Like a Demon",
+      "tmdb_tv": 26383,
+      "season": 1,
+      "episode": 10,
+      "tmdb_air_date": "2006-06-07",
+      "tmdb_name_en": "Like a Demon",
+      "ar_name": "مثل شيطان",
+      "ar_overview": "يذهب ميشيل وكليو لزيارة دوقة باردو لإقناعها بالتحالف معهما في حربهما ضد فيتي بينما يزورها فيتي أيضًا ليطلب منها التحالف معه. فلمن ستميل الكفة؟",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=2d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G68D2DK86",
+      "cr_season": 1,
+      "cr_episode": 11,
+      "cr_label": "11",
+      "cr_air_date": "2006-06-12",
+      "cr_title_en": "Like a Hungry Wolf",
+      "tmdb_tv": 26383,
+      "season": 1,
+      "episode": 11,
+      "tmdb_air_date": "2006-06-14",
+      "tmdb_name_en": "Like a Hungry Wolf",
+      "ar_name": "مثل ذئب جائع",
+      "ar_overview": "يتمكن الجيش الشعبي من ضم باقي النبلاء بعد تحالفهم مع بيبي لكن يبدأ فيتي تحركاته استعدادًا للحرب.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=2d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GYDK0K2G6",
+      "cr_season": 1,
+      "cr_episode": 12,
+      "cr_label": "12",
+      "cr_air_date": "2006-06-19",
+      "cr_title_en": "Like the Setting Sun",
+      "tmdb_tv": 26383,
+      "season": 1,
+      "episode": 12,
+      "tmdb_air_date": "2006-06-21",
+      "tmdb_name_en": "Like the Setting Sun",
+      "ar_name": "مثل شمس الغروب",
+      "ar_overview": "تبدأ الحرب أخيرًا بين الجيش الشعبي وجيش الإمبراطور المقدس، وبينما يتكبد الطرفان الخسائر يحاول كونراد إنهاء الحرب بمكيدة.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=2d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GR5P2P1DR",
+      "cr_season": 1,
+      "cr_episode": 13,
+      "cr_label": "13",
+      "cr_air_date": "2006-06-26",
+      "cr_title_en": "Like a Labyrinth",
+      "tmdb_tv": 26383,
+      "season": 1,
+      "episode": 13,
+      "tmdb_air_date": "2006-06-28",
+      "tmdb_name_en": "Like a Labyrinth",
+      "ar_name": "مثل متاهة",
+      "ar_overview": "حلقة تُلخص أحداث النصف الأول من المسلسل ومرت به ميشيل والرفاق حتى هذه اللحظة.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=2d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G6G5N5ZE6",
+      "cr_season": 1,
+      "cr_episode": 14,
+      "cr_label": "14",
+      "cr_air_date": "2006-07-03",
+      "cr_title_en": "Like Daybreak",
+      "tmdb_tv": 26383,
+      "season": 1,
+      "episode": 14,
+      "tmdb_air_date": "2006-07-05",
+      "tmdb_name_en": "Like Daybreak",
+      "ar_name": "مثل الفجر",
+      "ar_overview": "تنتهي الحرب بمكيدة اتفاقية السلام فيجد كليو ومن معه أنفسهم في سجن مليء لمجرمين شنيعين بينما يقع ميشيل في قبضة فيتي.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=2d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G6EXEXZNR",
+      "cr_season": 1,
+      "cr_episode": 15,
+      "cr_label": "15",
+      "cr_air_date": "2006-07-10",
+      "cr_title_en": "Like Majesty",
+      "tmdb_tv": 26383,
+      "season": 1,
+      "episode": 15,
+      "tmdb_air_date": "2006-07-12",
+      "tmdb_name_en": "Like Majesty",
+      "ar_name": "مثل فخامة",
+      "ar_overview": "تستمر معاناة كليو ومن معه في السجن فيبدأ بالتخطيط للهرب، لكن أثناء محاولته الهرب يكتشف كليو أمرًا غريبًا عن نفسه.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=2d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GYJ0704V6",
+      "cr_season": 1,
+      "cr_episode": 18,
+      "cr_label": "18",
+      "cr_air_date": "2006-07-24",
+      "cr_title_en": "Like Flight",
+      "tmdb_tv": 26383,
+      "season": 1,
+      "episode": 17,
+      "tmdb_air_date": "2006-07-26",
+      "tmdb_name_en": "Like Flight",
+      "ar_name": "مثل رحلة طيران",
+      "ar_overview": "يهرب كليو ومن معه من السجناء عبر الصحراء بقيادة الأميرال غاواين وصولًا إلى مكان زاره كليو من قبل بينما يحاول بقية الرفاق إنقاذ ميشيل.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=2d",
+        "number_diff",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GYKEDE1PY",
+      "cr_season": 1,
+      "cr_episode": 19,
+      "cr_label": "19",
+      "cr_air_date": "2006-07-31",
+      "cr_title_en": "Like a Lion",
+      "tmdb_tv": 26383,
+      "season": 1,
+      "episode": 18,
+      "tmdb_air_date": "2006-08-02",
+      "tmdb_name_en": "Like a Lion",
+      "ar_name": "مثل أسد",
+      "ar_overview": "يقترب أسطول الإمبراطور المقدس من مكان وجود كليو ومن معه بينما ما يزالون يصلحون السفينة بينما يستمر ميشيل والرفاق في الهرب من مطارديهم.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=2d",
+        "number_diff",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G6VD9D7Z6",
+      "cr_season": 1,
+      "cr_episode": 20,
+      "cr_label": "20",
+      "cr_air_date": "2006-08-07",
+      "cr_title_en": "Like a Royal Road",
+      "tmdb_tv": 26383,
+      "season": 1,
+      "episode": 19,
+      "tmdb_air_date": "2006-08-09",
+      "tmdb_name_en": "Like a Royal Road",
+      "ar_name": "مثل دربٍ ملكي",
+      "ar_overview": "ينطلق كليو ومن معه نحو الفضاء على متن سفينة غاواين الحربية بينما يخوض ميشيل والرفاق معركة ضارية ضد الأسطول الإمبراطوري.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=2d",
+        "number_diff",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G6DK0KGGR",
+      "cr_season": 1,
+      "cr_episode": 23,
+      "cr_label": "23",
+      "cr_air_date": "2006-08-21",
+      "cr_title_en": "Like Scarlet",
+      "tmdb_tv": 26383,
+      "season": 1,
+      "episode": 21,
+      "tmdb_air_date": "2006-08-23",
+      "tmdb_name_en": "Like Scarlet",
+      "ar_name": "مثل اللون القرمزي",
+      "ar_overview": "تجد ميشيل نفسها تحت ضغط شديد بسبب مفاوضاتها مع النبلاء لاستمالتهم إلى صف الجيش الثوري بينما تستمر نوبات ألم كليو.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=2d",
+        "number_diff",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GY5P2PGDY",
+      "cr_season": 1,
+      "cr_episode": 24,
+      "cr_label": "24",
+      "cr_air_date": "2006-08-28",
+      "cr_title_en": "Like Bloodshed",
+      "tmdb_tv": 26383,
+      "season": 1,
+      "episode": 22,
+      "tmdb_air_date": "2006-08-30",
+      "tmdb_name_en": "Like Bloodshed",
+      "ar_name": "مثل إراقة الدماء",
+      "ar_overview": "يكتشف فيتي أخيرًا سر النبوءة فينطلق نحو المكان الذي يحمل حلّ لغزها لكن قدره المشترك هو وكليو يضعهما في المكان نفسه.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=2d",
+        "number_diff",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GRG5N57ER",
+      "cr_season": 1,
+      "cr_episode": 25,
+      "cr_label": "25",
+      "cr_air_date": "2006-09-04",
+      "cr_title_en": "Like a Blood Edict",
+      "tmdb_tv": 26383,
+      "season": 1,
+      "episode": 23,
+      "tmdb_air_date": "2006-09-06",
+      "tmdb_name_en": "Like a Blood Edict",
+      "ar_name": "مثل مرسوم دماء",
+      "ar_overview": "حان الوقت أخيرًا للمعركة الأخيرة التي ستُحدد مصير المجرة. يُفاجئ فيتي الجيش الثوري بأسطوله الجديد فيما يضع كليو استراتيجية ماكرة للتصدي للقوات الإمبراطورية. فلمن ستكون الغلبة يا ترى؟",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=2d",
+        "number_diff",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GREXEX0NY",
+      "cr_season": 1,
+      "cr_episode": 26,
+      "cr_label": "26",
+      "cr_air_date": "2006-09-20",
+      "cr_title_en": "Like an Ovation",
+      "tmdb_tv": 26383,
+      "season": 1,
+      "episode": 24,
+      "tmdb_air_date": "2006-09-22",
+      "tmdb_name_en": "Like an Ovation",
+      "ar_name": "مثل تصفيق",
+      "ar_overview": "تبلغ المعركة ذروتها وتنحرف عن مسارها بعد تدخل أتباع ديانة الصليب النجمي لكن في نهاية المطاف يتواجه كليو وفيتي لتحديد مصير المجرّة.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=2d",
+        "number_diff",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ],
+  "needs_review": [
+    {
+      "cr_episode_id": "GY4P2PWP6",
+      "cr_season": 1,
+      "cr_episode": 17,
+      "cr_label": "17",
+      "cr_air_date": "2006-07-17",
+      "cr_title_en": "Like an Embrace",
+      "tmdb_tv": 26383,
+      "season": 1,
+      "episode": 16,
+      "tmdb_air_date": "2006-07-19",
+      "tmdb_name_en": "Like an Epoch",
+      "ar_name": "مثل حضن",
+      "ar_overview": "يحكي الأميرال لكليو قصة والده الملك ولقائه بوالدته وولاء صديق طفولته إيكاردو بينما يستمر فرارهم من مطارديهم.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=2d",
+        "number_diff",
+        "title_sim=0.71",
+        "number_diff_and_title_not_strong"
+      ],
+      "canon": null,
+      "reason": "two Crunchyroll episodes map to the same TMDB episode (GY9VGV9DR)"
+    },
+    {
+      "cr_episode_id": "GR8D2D78R",
+      "cr_season": 1,
+      "cr_episode": 22,
+      "cr_label": "22",
+      "cr_air_date": "2006-08-14",
+      "cr_title_en": "Like Adoration",
+      "tmdb_tv": 26383,
+      "season": 1,
+      "episode": 20,
+      "tmdb_air_date": "2006-08-16",
+      "tmdb_name_en": "Like a House of Cards",
+      "ar_name": "مثل عشق",
+      "ar_overview": "مشهد كليو وهو يُمضي الوقت بصحبة ميشيل يجعل أيمير تستعيد ذكريات لقائها بكليو أول مرة وما قاسته في طفولتها.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=2d",
+        "number_diff",
+        "title_sim=0.40"
+      ],
+      "canon": null,
+      "reason": "two Crunchyroll episodes map to the same TMDB episode (GYP575QGY)"
+    },
+    {
+      "cr_episode_id": "GY9VGV9DR",
+      "cr_season": 1,
+      "cr_episode": 16,
+      "cr_label": "16",
+      "cr_air_date": "2006-07-17",
+      "cr_title_en": "Like an Epoch",
+      "tmdb_tv": 26383,
+      "season": 1,
+      "episode": 16,
+      "tmdb_air_date": "2006-07-19",
+      "tmdb_name_en": "Like an Epoch",
+      "ar_name": "مثل عصر",
+      "ar_overview": "يُصادف كليو أثناء هربه عجوزًا جالسًا في غرفة مليئة بالكتب ويتفاجأ بأن هناك أمورًا غير متوقعة تربطهما.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=2d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ],
+      "reason": "TMDB episode claimed by two Crunchyroll episodes"
+    },
+    {
+      "cr_episode_id": "GYP575QGY",
+      "cr_season": 1,
+      "cr_episode": 21,
+      "cr_label": "21",
+      "cr_air_date": "2006-08-14",
+      "cr_title_en": "Like a House of Cards",
+      "tmdb_tv": 26383,
+      "season": 1,
+      "episode": 20,
+      "tmdb_air_date": "2006-08-16",
+      "tmdb_name_en": "Like a House of Cards",
+      "ar_name": "مثل بيتٍ من ورق",
+      "ar_overview": "يعود كليو وميشيل ومن معهما إلى إقليم باردو للتفاوض مع بيبي مجددًا لكن العدو يستغل الفرصة للتسلل إلى الإقليم في غفلة منهم.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=2d",
+        "number_diff",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ],
+      "reason": "TMDB episode claimed by two Crunchyroll episodes"
+    }
+  ],
+  "unmatched": [],
+  "already_done": 0,
+  "specials_skipped": [],
+  "canon_map": ""
+}

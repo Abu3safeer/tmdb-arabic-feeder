@@ -1,0 +1,652 @@
+{
+  "version": 1,
+  "name": "knights-of-sidonia",
+  "source": "crunchyroll",
+  "series_id": "GEXH3WKNN",
+  "series_slug": "knights-of-sidonia",
+  "series_title": "Knights of Sidonia",
+  "tmdb_tv": 60831,
+  "tmdb_name": "Knights of Sidonia",
+  "tmdb_popularity": 26.0423,
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T06:39:35+00:00",
+  "stats": {
+    "to_fill": 24,
+    "needs_review": 0,
+    "unmatched": 0,
+    "already_done": 0,
+    "no_arabic_text": 0,
+    "specials_skipped": 0
+  },
+  "entries": [
+    {
+      "cr_episode_id": "G4VUQJ87V",
+      "cr_season": 1,
+      "cr_episode": 1,
+      "cr_label": "1",
+      "cr_air_date": "2014-04-10",
+      "cr_title_en": "Commencement",
+      "tmdb_tv": 60831,
+      "season": 1,
+      "episode": 1,
+      "tmdb_air_date": "2014-04-11",
+      "tmdb_name_en": "Commencement",
+      "ar_name": "بدء",
+      "ar_overview": "منعزلًا طيلة حياته، يجب على ناغاتي أن يتأقلم مع الحياة في مستعمرة فضائية عمرها قرون بينما يتدرب كطيار مُجند لمحاربة تهديد قديم",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G14U40GP7",
+      "cr_season": 1,
+      "cr_episode": 2,
+      "cr_label": "2",
+      "cr_air_date": "2014-04-17",
+      "cr_title_en": "Oblivion",
+      "tmdb_tv": 60831,
+      "season": 1,
+      "episode": 2,
+      "tmdb_air_date": "2014-04-18",
+      "tmdb_name_en": "Oblivion",
+      "ar_name": "نسيان",
+      "ar_overview": "يعاني ناغاتي بسبب تجربته القتالية الأولى ضد الغاونا. لاحقًا، يلتقي بنخبة طياري سيدونيا",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GJWU2GE2N",
+      "cr_season": 1,
+      "cr_episode": 3,
+      "cr_label": "3",
+      "cr_air_date": "2014-04-24",
+      "cr_title_en": "Glory",
+      "tmdb_tv": 60831,
+      "season": 1,
+      "episode": 3,
+      "tmdb_air_date": "2014-04-25",
+      "tmdb_name_en": "Glory",
+      "ar_name": "مجد",
+      "ar_overview": "مستكشفًا سيدونيا، يجعل ناغاتي من كوناتو عدوًا له بينما يحمي صديقًا. هجوم الغاونا يستدعي الطيارين إلى العمل",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GN7UD9VDK",
+      "cr_season": 1,
+      "cr_episode": 4,
+      "cr_label": "4",
+      "cr_air_date": "2014-05-02",
+      "cr_title_en": "Sacrifices",
+      "tmdb_tv": 60831,
+      "season": 1,
+      "episode": 4,
+      "tmdb_air_date": "2014-05-02",
+      "tmdb_name_en": "Sacrifices",
+      "ar_name": "تضحيات",
+      "ar_overview": "بعد وقوع كارثة على متن سيدونيا، يُأمَر ناغاتي وفريقه باستعادة سلاح ثمين. يتحدى الأوامر لاحقًا لإنقاذ صديقة",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GK9U30D3N",
+      "cr_season": 1,
+      "cr_episode": 5,
+      "cr_label": "5",
+      "cr_air_date": "2014-05-09",
+      "cr_title_en": "Adrift",
+      "tmdb_tv": 60831,
+      "season": 1,
+      "episode": 5,
+      "tmdb_air_date": "2014-05-09",
+      "tmdb_name_en": "Adrift",
+      "ar_name": "ضالّ",
+      "ar_overview": "ناغاتي وشيزوكا، الضالان في الفضاء، تنفد منهما الإمدادات ببطء بينما ينتظران الإنقاذ من سيدونيا المُغادرة، التي تبعد بمسافة بعيدة جدًا لا تُخوّل لها إرسال المساعدة",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G50UZ91ZZ",
+      "cr_season": 1,
+      "cr_episode": 6,
+      "cr_label": "6",
+      "cr_air_date": "2014-05-16",
+      "cr_title_en": "Salutations",
+      "tmdb_tv": 60831,
+      "season": 1,
+      "episode": 6,
+      "tmdb_air_date": "2014-05-16",
+      "tmdb_name_en": "Salutations",
+      "ar_name": "تحيّات",
+      "ar_overview": "يتخرج ناغاتي وفرقته بصفتهم طيارين وسرعان ما يتم إرسالهم إلى القتال عند عودة العدو، يستكشف كوناتو تاريخ ناغاتي",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GEVUZ2NZ1",
+      "cr_season": 1,
+      "cr_episode": 7,
+      "cr_label": "7",
+      "cr_air_date": "2014-05-23",
+      "cr_title_en": "Resolve",
+      "tmdb_tv": 60831,
+      "season": 1,
+      "episode": 7,
+      "tmdb_air_date": "2014-05-23",
+      "tmdb_name_en": "Resolve",
+      "ar_name": "عزم",
+      "ar_overview": "تم الكشف على أنَّ العدو أضخم وأكثر فتكًا مما اعتُقِد سابقًا، ما أدى لمشاركة ثلاث فرق في قتال مميت",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G7PU4ZJ4K",
+      "cr_season": 1,
+      "cr_episode": 8,
+      "cr_label": "8",
+      "cr_air_date": "2014-05-30",
+      "cr_title_en": "Immortality",
+      "tmdb_tv": 60831,
+      "season": 1,
+      "episode": 8,
+      "tmdb_air_date": "2014-05-30",
+      "tmdb_name_en": "Immortality",
+      "ar_name": "خلود",
+      "ar_overview": "يُلام ناغاتي على الهزيمة ويشعر بالذنب بسبب ضحية. كُشفت السنوات الأولى لسيدونيا",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GJWU2GE25",
+      "cr_season": 1,
+      "cr_episode": 9,
+      "cr_label": "9",
+      "cr_air_date": "2014-06-06",
+      "cr_title_en": "Empathy",
+      "tmdb_tv": 60831,
+      "season": 1,
+      "episode": 9,
+      "tmdb_air_date": "2014-06-06",
+      "tmdb_name_en": "Empathy",
+      "ar_name": "تعاطف",
+      "ar_overview": "يجد الغاونا طريقة مؤلمة لإضعاف معنويات القوة الهجومية والتغلب عليها. يعود ناغاتي إلى سيدونيا بجائزة قد تساعد في القتال",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GK9U30D3J",
+      "cr_season": 1,
+      "cr_episode": 10,
+      "cr_label": "10",
+      "cr_air_date": "2014-06-13",
+      "cr_title_en": "Decisions",
+      "tmdb_tv": 60831,
+      "season": 1,
+      "episode": 10,
+      "tmdb_air_date": "2014-06-13",
+      "tmdb_name_en": "Decisions",
+      "ar_name": "قرارات",
+      "ar_overview": "يعرّض دعاة السلام أنفسهم للخطر بمغادرتهم سيدونيا التي توفر أمانًا نسبيًا، بينما يظهر العدو بحجم أضخم وأكثر شراسة من ذي قبل",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GMKUX7GXK",
+      "cr_season": 1,
+      "cr_episode": 11,
+      "cr_label": "11",
+      "cr_air_date": "2014-06-20",
+      "cr_title_en": "Collision",
+      "tmdb_tv": 60831,
+      "season": 1,
+      "episode": 11,
+      "tmdb_air_date": "2014-06-20",
+      "tmdb_name_en": "Collision",
+      "ar_name": "اصطدام",
+      "ar_overview": "قوات ضاربة كبيرة تواجه وحدة مُعادية تباغثهم. وناغاتي يفعل ما بوسعه بغية حماية أصدقائه",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GVWU05409",
+      "cr_season": 1,
+      "cr_episode": 12,
+      "cr_label": "12",
+      "cr_air_date": "2014-06-27",
+      "cr_title_en": "Home",
+      "tmdb_tv": 60831,
+      "season": 1,
+      "episode": 12,
+      "tmdb_air_date": "2014-06-27",
+      "tmdb_name_en": "Home",
+      "ar_name": "منزل",
+      "ar_overview": "يتقاتل ناغاتي وجًها لوجه مع قلب عدوه بينما لا تُقدّم القوة الضاربة أداءُا جيدًا في هجومها على الغاونا",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G4VUQ99G1",
+      "cr_season": 2,
+      "cr_episode": 1,
+      "cr_label": "1",
+      "cr_air_date": "2015-04-10",
+      "cr_title_en": "Conflict",
+      "tmdb_tv": 60831,
+      "season": 2,
+      "episode": 1,
+      "tmdb_air_date": "2015-04-11",
+      "tmdb_name_en": "Conflict",
+      "ar_name": "صراع",
+      "ar_overview": "تانيكازي ناغاتي قلق بخصوص اختفاء إنا هوشيجيرو",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G14U4DDK1",
+      "cr_season": 2,
+      "cr_episode": 2,
+      "cr_label": "2",
+      "cr_air_date": "2015-04-17",
+      "cr_title_en": "Ability",
+      "tmdb_tv": 60831,
+      "season": 2,
+      "episode": 2,
+      "tmdb_air_date": "2015-04-18",
+      "tmdb_name_en": "Ability",
+      "ar_name": "قدرة",
+      "ar_overview": "يواجه ناغاتي وفريقه الغاونا 549 ويتلقى مساعدة من طرف غاونا آخر في خضم المعركة",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GJWU233PW",
+      "cr_season": 2,
+      "cr_episode": 3,
+      "cr_label": "3",
+      "cr_air_date": "2015-04-24",
+      "cr_title_en": "Course",
+      "tmdb_tv": 60831,
+      "season": 2,
+      "episode": 3,
+      "tmdb_air_date": "2015-04-25",
+      "tmdb_name_en": "Course",
+      "ar_name": "مسار",
+      "ar_overview": "تقرر القائدة كوباياشي أخذ سيدونيا إلى نظام نجم ليم، حيث يهدد تجمع الغاونا الأم المستعمرين",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GN7UDEE5X",
+      "cr_season": 2,
+      "cr_episode": 4,
+      "cr_label": "4",
+      "cr_air_date": "2015-05-01",
+      "cr_title_en": "Rage",
+      "tmdb_tv": 60831,
+      "season": 2,
+      "episode": 4,
+      "tmdb_air_date": "2015-05-02",
+      "tmdb_name_en": "Rage",
+      "ar_name": "غضب",
+      "ar_overview": "يظهر خطر جديد: الغاونا 550 الذي يتجه لاعتراض سفينة سيدونيا",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GK9U3JJ72",
+      "cr_season": 2,
+      "cr_episode": 5,
+      "cr_label": "5",
+      "cr_air_date": "2015-05-08",
+      "cr_title_en": "Hope",
+      "tmdb_tv": 60831,
+      "season": 2,
+      "episode": 5,
+      "tmdb_air_date": "2015-05-09",
+      "tmdb_name_en": "Hope",
+      "ar_name": "أمل",
+      "ar_overview": "تتعرض تسوموغي لأضرار أثناء دفاعها عن سيدونيا، وتتخذ إيزانا قرارًا كبيرًا",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GMKUX22J3",
+      "cr_season": 2,
+      "cr_episode": 6,
+      "cr_label": "6",
+      "cr_air_date": "2015-05-15",
+      "cr_title_en": "Engage",
+      "tmdb_tv": 60831,
+      "season": 2,
+      "episode": 6,
+      "tmdb_air_date": "2015-05-16",
+      "tmdb_name_en": "Engage",
+      "ar_name": "اشتباك",
+      "ar_overview": "يطلب ناغاتي من إيزانا إن كان بوسعه المبيت معها بعد إخراجه من مسكنه",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G31UX11MV",
+      "cr_season": 2,
+      "cr_episode": 7,
+      "cr_label": "7",
+      "cr_air_date": "2015-05-22",
+      "cr_title_en": "Rumbling",
+      "tmdb_tv": 60831,
+      "season": 2,
+      "episode": 7,
+      "tmdb_air_date": "2015-05-23",
+      "tmdb_name_en": "Rumbling",
+      "ar_name": "دمدمة",
+      "ar_overview": "يؤدي اختبار سلاح الباعث الجديد إلى أزمة محتملة عندما يعجز طاقم سيدونيا التقني عن إيقاف تشغيله",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G2XU0KKZP",
+      "cr_season": 2,
+      "cr_episode": 8,
+      "cr_label": "8",
+      "cr_air_date": "2015-05-29",
+      "cr_title_en": "Reunion",
+      "tmdb_tv": 60831,
+      "season": 2,
+      "episode": 8,
+      "tmdb_air_date": "2015-05-30",
+      "tmdb_name_en": "Reunion",
+      "ar_name": "لقاء",
+      "ar_overview": "يصلح الطيارون وتسوموغي السفينة سيدونيا المتضررة للاستعداد للذهاب إلى الكوكب ناين",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G50UZPPJ4",
+      "cr_season": 2,
+      "cr_episode": 9,
+      "cr_label": "9",
+      "cr_air_date": "2015-06-05",
+      "cr_title_en": "Mission",
+      "tmdb_tv": 60831,
+      "season": 2,
+      "episode": 9,
+      "tmdb_air_date": "2015-06-06",
+      "tmdb_name_en": "Mission",
+      "ar_name": "مهمة",
+      "ar_overview": "لا يمضي موعد إيزانا مع ناغاتي كما هو مخطط وتتوتر الأمور بعدها. لاحقًا تُختار للمساعدة في استطلاع الكوكب ناين",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GWDU8XXNG",
+      "cr_season": 2,
+      "cr_episode": 10,
+      "cr_label": "10",
+      "cr_air_date": "2015-06-12",
+      "cr_title_en": "Entry",
+      "tmdb_tv": 60831,
+      "season": 2,
+      "episode": 10,
+      "tmdb_air_date": "2015-06-13",
+      "tmdb_name_en": "Entry",
+      "ar_name": "دخول",
+      "ar_overview": "يباغث غاونا متخفي فريق الاستطلاع ويهاجمه مما يؤدي لعواقب وخيمة",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G0DUNPPQ1",
+      "cr_season": 2,
+      "cr_episode": 11,
+      "cr_label": "11",
+      "cr_air_date": "2015-06-19",
+      "cr_title_en": "Encounter",
+      "tmdb_tv": 60831,
+      "season": 2,
+      "episode": 11,
+      "tmdb_air_date": "2015-06-20",
+      "tmdb_name_en": "Encounter",
+      "ar_name": "مواجهة",
+      "ar_overview": "يطارد الغاونا العملاق الشبيه بالبشر إيزانا وفريق الاستطلاع وفي تلك الأثناء، الهجينة تسوموغي تقاتل عثة الصقر القرمزية",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GEVUZMM5M",
+      "cr_season": 2,
+      "cr_episode": 12,
+      "cr_label": "12",
+      "cr_air_date": "2015-06-26",
+      "cr_title_en": "Battle",
+      "tmdb_tv": 60831,
+      "season": 2,
+      "episode": 12,
+      "tmdb_air_date": "2015-06-27",
+      "tmdb_name_en": "Battle",
+      "ar_name": "معركة",
+      "ar_overview": "يواجه ناغاتي فراشة الصقر القرمزية أثناء محاولته إنقاذ تسوموغي لكن شيئًا غير متوقع يحدث",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ],
+  "needs_review": [],
+  "unmatched": [],
+  "already_done": 0,
+  "specials_skipped": [],
+  "canon_map": ""
+}

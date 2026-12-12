@@ -1,0 +1,659 @@
+{
+  "version": 1,
+  "name": "tsugumomo",
+  "source": "crunchyroll",
+  "series_id": "G675QE8JR",
+  "series_slug": "tsugumomo",
+  "series_title": "Tsugumomo",
+  "tmdb_tv": 71000,
+  "tmdb_name": "Tsugumomo",
+  "tmdb_popularity": 17.6903,
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T06:40:15+00:00",
+  "stats": {
+    "to_fill": 24,
+    "needs_review": 0,
+    "unmatched": 0,
+    "already_done": 0,
+    "no_arabic_text": 0,
+    "specials_skipped": 1
+  },
+  "entries": [
+    {
+      "cr_episode_id": "GR193M826",
+      "cr_season": 1,
+      "cr_episode": 1,
+      "cr_label": "1",
+      "cr_air_date": "2017-04-03",
+      "cr_title_en": "The Scent of Cherry Blossoms",
+      "tmdb_tv": 71000,
+      "season": 1,
+      "episode": 1,
+      "tmdb_air_date": "2017-04-02",
+      "tmdb_name_en": "The Scent of Cherry Blossoms",
+      "ar_name": "رائحة أزهار الكرز",
+      "ar_overview": "كاغامي كازويا هو تلميذ عاديّ جدّاً ولديه عادة غريبة قليلاً وهي أنّه يأخذ معه حزام كيمونو ينتمي لأمّه الرّاحلة. كان كلّ شيء يسير على ما يرام إلى أنّ يكشف الحزام عن نفسه ليتبيّن بأنّه تسوكوموغامي، وهو شيء يحظى بوعي قائم بذاته بعد مضيّ فترة طويلة من الزمن! يبدو أنّ المزيد من الظواهر الخارقة باتت قريبة بعد ظهور هذا الحزام...",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GYX0QXZKR",
+      "cr_season": 1,
+      "cr_episode": 2,
+      "cr_label": "2",
+      "cr_air_date": "2017-04-10",
+      "cr_title_en": "The Library and the Childhood Friend",
+      "tmdb_tv": 71000,
+      "season": 1,
+      "episode": 2,
+      "tmdb_air_date": "2017-04-09",
+      "tmdb_name_en": "The Library and the Childhood Friend",
+      "ar_name": "المكتبة وصديقة الطفولة",
+      "ar_overview": "كازويا وعرّيفة الصفّ تشيساتو يجدان نفسيهما عالقين في مكتبة المدرسة. وأمر إخراجهما من هذه المكتبة يعود إلى معرفة كيريها ودرايتها بالأرواح والأشكال التي تتّخذها.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GRJQJ7Z0Y",
+      "cr_season": 1,
+      "cr_episode": 3,
+      "cr_label": "3",
+      "cr_air_date": "2017-04-17",
+      "cr_title_en": "Kukuri-hime",
+      "tmdb_tv": 71000,
+      "season": 1,
+      "episode": 3,
+      "tmdb_air_date": "2017-04-16",
+      "tmdb_name_en": "Princess Kukuri",
+      "ar_name": "كوكوري-هيمي",
+      "ar_overview": "يغضب شيراميني شيرو من كازويا كثيراً وذلك لأنه كان السبب وراء إفلاسه وغرقه في الديون لصالح أوسامو. كان السّبب هو أنّه قد دعا امرأة على حسابه كانت تبحث عن كازويا فأراد أن يساعدها لكن مقابل أن يستغلّها جنسيّاً فوقع في شرِّ أعماله. وأمّا هذه المرّأة فقد كانت مكلّفة بإحضار كازويا بأمر من الإلهة المحلّية كوكوري-هيمي فماذا تريد منه يا ترى؟",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=0.46"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GY0929M0Y",
+      "cr_season": 1,
+      "cr_episode": 4,
+      "cr_label": "4",
+      "cr_air_date": "2017-04-24",
+      "cr_title_en": "Trials of the Local God",
+      "tmdb_tv": 71000,
+      "season": 1,
+      "episode": 4,
+      "tmdb_air_date": "2017-04-23",
+      "tmdb_name_en": "Trials of the Local God",
+      "ar_name": "مِحَن الإله المحلّي",
+      "ar_overview": "تستمرّ المعركة الطّاحنة بين كوكوري وكيريها حيث تصرُّ كيريها على ألّا يطيع كازويا طلبَ كوكوري ألا وهو العمل كمُطهِّر للعنة الـ\"سوسو\". لكنّها تواجه صعوبة بالغة في مواجهتها فإلهة الماء تتمتّع بقوّة هائلة يكمن سرّها في قناع نو. هل تتمكّن كيريها من حماية كازويا ومن تكون كاناكا التي تظهر في حلم كازويا؟",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GRP82PVJR",
+      "cr_season": 1,
+      "cr_episode": 5,
+      "cr_label": "5",
+      "cr_air_date": "2017-05-01",
+      "cr_title_en": "Training",
+      "tmdb_tv": 71000,
+      "season": 1,
+      "episode": 5,
+      "tmdb_air_date": "2017-04-30",
+      "tmdb_name_en": "Training",
+      "ar_name": "تدريب",
+      "ar_overview": "كيريها تخبر كازويا أنّها ستبدأ بتدريبه. أثناء التدريب، كيريها تُحبَط من افتقار كازويا للمهارات الأساسيّة فتبدأ بشرح نقاط ضعف التسوغومومو وحدود قدراته. يلتقي كازيا برئيس مجلس الطلبة تاداتا حيث يخبره عن مشكلة تحدث في المدرسة خلاصتها هي أنّ ناكاجيما يريد من تاداتا أن يوافق على تأسيس نادي لعبة تقمّص أدوار ويحتاج إلى إمضائه لكن يرفض تاداتا ذلك فيلجأ ناكاجيما للعنف مستخدماً أماسوغي دفتر رسم تخطيطي...",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GR0921V4R",
+      "cr_season": 1,
+      "cr_episode": 6,
+      "cr_label": "6",
+      "cr_air_date": "2017-05-08",
+      "cr_title_en": "Memories and Childhood Friends",
+      "tmdb_tv": 71000,
+      "season": 1,
+      "episode": 6,
+      "tmdb_air_date": "2017-05-07",
+      "tmdb_name_en": "Memories and Childhood Friends",
+      "ar_name": "ذكريات وأصدقاء طفولة",
+      "ar_overview": "يفصح أوكادو هيروشي عن مشاعره لتشيساتو لكنّها ترفضه وبشدّة ممّا يغضب أوكادو كثيراً وينشأ نتيجة مشاعره أماسوغي لعبة فتيات جميلات تدعى لعبة القلب الطّاهر. يستخدم أوكادو قدراته في اللّعبة لإيقاع تشيساتو في حبِّه ممّا يغضب كازويا كثيراً وتجعله عازماً على استعادة صديقة طفولته تشيساتو وهزيمة أوكادو. لكن يبدو أنّ هذا غير ممكن من دون مساعدة أوسامو الخبير في اللّعبة...",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GY19Z577R",
+      "cr_season": 1,
+      "cr_episode": 7,
+      "cr_label": "7",
+      "cr_air_date": "2017-05-15",
+      "cr_title_en": "Kanayama-san",
+      "tmdb_tv": 71000,
+      "season": 1,
+      "episode": 7,
+      "tmdb_air_date": "2017-05-14",
+      "tmdb_name_en": "Kanayama-san",
+      "ar_name": "كاناياما-سان",
+      "ar_overview": "تذهب كوكوري لاستدانة المال من كاناياما تاغوري، وهي إلهة محلّية، لكن تشترط كاناياما أن تلعب معها هي وكازويا وكيريها لعبة تدعى \"تركيز\" وهي عبارة عن لعبة ورق الشدّة يتوجّب على اللّاعب فيها قلب ورقتين متشابهتين كي يكسب. هل تتمكّن كوكوري من الحصول على المال وإعادة هيبتها كإلهة بعد أن دُمّر مزارها؟",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GR19ZJ5Z6",
+      "cr_season": 1,
+      "cr_episode": 8,
+      "cr_label": "8",
+      "cr_air_date": "2017-05-22",
+      "cr_title_en": "A Certain Day in the Kagami Household / The Super Popular Fragrance",
+      "tmdb_tv": 71000,
+      "season": 1,
+      "episode": 8,
+      "tmdb_air_date": "2017-05-21",
+      "tmdb_name_en": "A Certain Day in the Kagami Household / The Super Popular Fragrance",
+      "ar_name": "يوماً ما في منزل كاغامي",
+      "ar_overview": "شيرامين شيرو هو تلميذ غير مشهور بين الفتيات لدرجة أنّه كلّما اعترف لفتاة بحبّه لها فإنّها ترفض طلبه حتّى ضاق ذرعاً من ذلك ولجأ إلى استخدام عطر فائق إذا ما رشّ منه رشّة واحدة فإنّه يجذب كافّة الفتيات إليه ليتبيّن لاحقاً أنّ هذا العطر هو أماسوغي. يقع شيرو في ورطة الشّهرة الزائدة رغم أنّه يبدو سعيداً بذلك لكن أبت كيريها إلا أن تستأصل هذا الأماسوغي الخطير لينعكس ذلك لاحقاً على كازويا...",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G6092EGM6",
+      "cr_season": 1,
+      "cr_episode": 9,
+      "cr_label": "9",
+      "cr_air_date": "2017-05-29",
+      "cr_title_en": "Letter",
+      "tmdb_tv": 71000,
+      "season": 1,
+      "episode": 9,
+      "tmdb_air_date": "2017-05-28",
+      "tmdb_name_en": "Letter",
+      "ar_name": "رسالة",
+      "ar_overview": "يتم استدعاء كازويا وأوسامو وتشيساتو إلى مكتب مجلس الطلبة بواسطة الرئيس تاداتاكا حيث يخبرهم عن ظهور فتاة غريبة ليلاً أمام مجموعة من التلاميذ تدعى ناغو إيكو. والغريب أنّ هذه الفتاة قد ماتت منذ زمن عامين! فمن هي هذه الفتاة وما هي رسالتها؟",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GY5VZ408Y",
+      "cr_season": 1,
+      "cr_episode": 10,
+      "cr_label": "10",
+      "cr_air_date": "2017-06-05",
+      "cr_title_en": "Nude in the Futon",
+      "tmdb_tv": 71000,
+      "season": 1,
+      "episode": 10,
+      "tmdb_air_date": "2017-06-04",
+      "tmdb_name_en": "Naked in the Futon",
+      "ar_name": "عارية في الفِراش",
+      "ar_overview": "فجأة ومن دون سابق إنذار تظهر فتاة ذات شعر أحمر تدعى سوميراغي سوناو تحمل تسوغومومو سيف. تريد سوميراغي الانتقام من قاتل أخيها فإذا بوالدة كازويا، كاناكا، تقتل من قتله فتغضب سوناو كثيراً وتقرّر هزيمة كاناكا فتذهب وتتدرّب لكن عندما تعود تجد كاناكا قد توفّيت فلم يبقَ لها سوى أن تهزم ابنها كازويا الضعيف...",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=0.86"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GRGGXQD7R",
+      "cr_season": 1,
+      "cr_episode": 11,
+      "cr_label": "11",
+      "cr_air_date": "2017-06-12",
+      "cr_title_en": "Duel",
+      "tmdb_tv": 71000,
+      "season": 1,
+      "episode": 11,
+      "tmdb_air_date": "2017-06-11",
+      "tmdb_name_en": "Duel",
+      "ar_name": "مُبارزة",
+      "ar_overview": "تقرِّر كوكوري عقد مبارزة بين كازويا والتسوموغومو الخاصّ بها كيريها وسوميراغي والتسوموغومو الخاصّ بها كوتيتسو على أن يكون تحت رعايتها وأن تؤمّن الحماية لهما بواسطة الدمى المائيّة بحيث لا يتأذّى أي منهما. والغاية من هذه المبارزة هي تعيين الأكثر كفاءة بينهما ليكون المطهّر. فمن ينتصر في هذه المبارزة الشرسة يا ترى؟",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GYE53WEGR",
+      "cr_season": 1,
+      "cr_episode": 12,
+      "cr_label": "12",
+      "cr_air_date": "2017-06-19",
+      "cr_title_en": "Partner",
+      "tmdb_tv": 71000,
+      "season": 1,
+      "episode": 12,
+      "tmdb_air_date": "2017-06-18",
+      "tmdb_name_en": "Partner",
+      "ar_name": "شريك",
+      "ar_overview": "تستمرّ المعركة الطاحنة بين كازويا وسوميراغي وهي المعركة الأخيرة التي يتمّ فيها اختيار المؤهّل ليكون المطهّر. تكشف سوميراغي عن تقنيّتها السرّية التي سبق واستخدمتها ضدّ هونوكو-ساما. هل يتمكّن كازويا وكيريها من الصّمود أمامها وهل لديهما استراتيجيّة خفيّة ما مثل سوميراغي؟",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GRME7513Y",
+      "cr_season": 2,
+      "cr_episode": 1,
+      "cr_label": "1",
+      "cr_air_date": "2020-04-05",
+      "cr_title_en": "The Troubleshooters' Office",
+      "tmdb_tv": 71000,
+      "season": 2,
+      "episode": 1,
+      "tmdb_air_date": "2020-04-05",
+      "tmdb_name_en": "The Troubleshooters' Office",
+      "ar_name": "مكتب حلّ الأزمات",
+      "ar_overview": "يقوم كاغامي وكيريها بإطلاع أصدقائهم على حقيقة التسوكوموغامي والأماسوغي وذلك عن طريق إنشاء مكتب لحلّ الأزمات",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GY2487W9R",
+      "cr_season": 2,
+      "cr_episode": 2,
+      "cr_label": "2",
+      "cr_air_date": "2020-04-12",
+      "cr_title_en": "The False Fiancée",
+      "tmdb_tv": 71000,
+      "season": 2,
+      "episode": 2,
+      "tmdb_air_date": "2020-04-12",
+      "tmdb_name_en": "The False Fiancée",
+      "ar_name": "الخطيبة المزيّفة",
+      "ar_overview": "تقوم سوناو بدعوة كاغويا لمنزلها للاعتذار منه لكنها تخفي نوايا أخرى هي ووالدتها",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G6NV9W18Y",
+      "cr_season": 2,
+      "cr_episode": 3,
+      "cr_label": "3",
+      "cr_air_date": "2020-04-19",
+      "cr_title_en": "Shirou-kun's Big Day!",
+      "tmdb_tv": 71000,
+      "season": 2,
+      "episode": 3,
+      "tmdb_air_date": "2020-04-19",
+      "tmdb_name_en": "Shirou-kun's Big Day!",
+      "ar_name": "!يوم شيرو-كن الكبير",
+      "ar_overview": "يعثر شيرو أخيرا على حبيبة لكن أمرا ما ليس على ما يرام خاصة وأنّ صديقتها المقربة هي من محبوباته أيضا بالإضافة إلى تدخّل الأماتسوغي بينهما",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GRNV9W886",
+      "cr_season": 2,
+      "cr_episode": 4,
+      "cr_label": "4",
+      "cr_air_date": "2020-04-26",
+      "cr_title_en": "Swapped!",
+      "tmdb_tv": 71000,
+      "season": 2,
+      "episode": 4,
+      "tmdb_air_date": "2020-04-26",
+      "tmdb_name_en": "Swapped!",
+      "ar_name": "تبادل",
+      "ar_overview": "ظاهرة غريبة تصيب المدرسة حيث يتغيّب الطلاب ويغطّون في نوم عميق دون استفاق، هل هو أماسوغي أم شيءٌ آخر؟",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GR5PW4E7R",
+      "cr_season": 2,
+      "cr_episode": 5,
+      "cr_label": "5",
+      "cr_air_date": "2020-05-03",
+      "cr_title_en": "Sunao and Kotetsu",
+      "tmdb_tv": 71000,
+      "season": 2,
+      "episode": 5,
+      "tmdb_air_date": "2020-05-03",
+      "tmdb_name_en": "Sunao and Koketsu",
+      "ar_name": "سوناو وكوتيتسو",
+      "ar_overview": "تأتي سوناو لطلب المساعدة من كازويا وكيريها لإنقاذ كوتيتسو الذي غطّ في نوم عميق وشارف على الموت فهل ستتمكّن من إنقاذه؟",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=0.94"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GYME75V36",
+      "cr_season": 2,
+      "cr_episode": 6,
+      "cr_label": "6",
+      "cr_air_date": "2020-05-10",
+      "cr_title_en": "The Lost Village",
+      "tmdb_tv": 71000,
+      "season": 2,
+      "episode": 6,
+      "tmdb_air_date": "2020-05-10",
+      "tmdb_name_en": "The Lost Village",
+      "ar_name": "القرية المفقودة",
+      "ar_overview": "يكشف الستار عن قصّة التسوكوموغامي الثلاثة وسبب سعيهم لنشر الفساد في المدرسة والبلدة",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GR3KQ9GZR",
+      "cr_season": 2,
+      "cr_episode": 7,
+      "cr_label": "7",
+      "cr_air_date": "2020-05-17",
+      "cr_title_en": "Versus",
+      "tmdb_tv": 71000,
+      "season": 2,
+      "episode": 7,
+      "tmdb_air_date": "2020-05-17",
+      "tmdb_name_en": "Versus",
+      "ar_name": "لعبة الاختبار الرومنسي",
+      "ar_overview": "يعلق أكيتو وميماني رفقة كيريها وكازويا في ألعاب أماسوغي لا يستطيعون الخروج منها إلا بالفوز، هل سيتمكّن أكيتو من إخفاء هويته وهوية ميماني وكيف ستكون ردة فعل أزامي عند رؤيتهم؟",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G6W43JX3R",
+      "cr_season": 2,
+      "cr_episode": 8,
+      "cr_label": "8",
+      "cr_air_date": "2020-05-24",
+      "cr_title_en": "New Club Members",
+      "tmdb_tv": 71000,
+      "season": 2,
+      "episode": 8,
+      "tmdb_air_date": "2020-05-24",
+      "tmdb_name_en": "New Club Members",
+      "ar_name": "أعضاء نادٍ جدد",
+      "ar_overview": "يصل أربعة تسوكوموغامي إلى المدينة ويطالبون بملاقاة الآلهة الإقليمية لكنّ الجميع يشكّ في أمرهم ويستعدون لمواجهتهم للحصول على أجوبة",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GY790JM5R",
+      "cr_season": 2,
+      "cr_episode": 9,
+      "cr_label": "9",
+      "cr_air_date": "2020-05-31",
+      "cr_title_en": "Assassins",
+      "tmdb_tv": 71000,
+      "season": 2,
+      "episode": 9,
+      "tmdb_air_date": "2020-05-31",
+      "tmdb_name_en": "Assassins",
+      "ar_name": "قتلة",
+      "ar_overview": "تدور معركة طاحنة ما بين طاردي اللعنات وتسوكوموغامي مايويغا ليكتشف أكيرا وميماني أنّ هنالك شيئًا غير منطقيّ في الهجوم فهل سيتمكّنون من إنقاذ الآلهة الإقليمية؟",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GRQW1EM7R",
+      "cr_season": 2,
+      "cr_episode": 10,
+      "cr_label": "10",
+      "cr_air_date": "2020-06-07",
+      "cr_title_en": "Revolt",
+      "tmdb_tv": 71000,
+      "season": 2,
+      "episode": 10,
+      "tmdb_air_date": "2020-06-07",
+      "tmdb_name_en": "Revolt",
+      "ar_name": "تمرّد",
+      "ar_overview": "تأتي سوناو رفقة كوتيتسو لمساعدة كازويا وكيريها على التدرّب من أجل مواجهتهم القادمة. في هذه الأثناء، يعقد اجتماع في مايويغا تعلن فيها الحرب على الإلهة الإقليمية وطاردي اللعنات",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GRXJPNEMY",
+      "cr_season": 2,
+      "cr_episode": 11,
+      "cr_label": "11",
+      "cr_air_date": "2020-06-14",
+      "cr_title_en": "Total War",
+      "tmdb_tv": 71000,
+      "season": 2,
+      "episode": 11,
+      "tmdb_air_date": "2020-06-14",
+      "tmdb_name_en": "Total War",
+      "ar_name": "حرب كاملة",
+      "ar_overview": "يتّجه تسوكوموغامي مايويغا نحو كاميوكا لمواجهة كوكوري والحصول على شظيتها لكنّ المعركة تقاطع من قبل شخص غير متوقّع وتأخذ الأمور منحى آخر بالكامل",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G68DENJ76",
+      "cr_season": 2,
+      "cr_episode": 12,
+      "cr_label": "12",
+      "cr_air_date": "2020-06-21",
+      "cr_title_en": "Decision",
+      "tmdb_tv": 71000,
+      "season": 2,
+      "episode": 12,
+      "tmdb_air_date": "2020-06-21",
+      "tmdb_name_en": "Decision",
+      "ar_name": "قرار",
+      "ar_overview": "حان موعد المعركة الأخيرة، هل سيتمكّن كازويا من إلقاء الضربة القاضية على والدته؟ وما الثمن الذي سيدفعه البقية جرّاء ذلك؟",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ],
+  "needs_review": [],
+  "unmatched": [],
+  "already_done": 0,
+  "specials_skipped": [
+    {
+      "cr_episode_id": "GR1QKN4G6",
+      "cr_label": "1",
+      "season_title": "OVA",
+      "air_date": "2020-01-22"
+    }
+  ],
+  "canon_map": ""
+}

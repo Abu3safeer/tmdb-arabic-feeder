@@ -1,0 +1,114 @@
+{
+  "version": 1,
+  "name": "burn-the-witch",
+  "source": "crunchyroll",
+  "series_id": "GRPP77VJR",
+  "series_slug": "burn-the-witch",
+  "series_title": "BURN THE WITCH",
+  "tmdb_tv": 110911,
+  "tmdb_name": "BURN THE WITCH",
+  "tmdb_popularity": 9.6096,
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T06:39:15+00:00",
+  "stats": {
+    "to_fill": 3,
+    "needs_review": 0,
+    "unmatched": 1,
+    "already_done": 0,
+    "no_arabic_text": 0,
+    "specials_skipped": 0
+  },
+  "entries": [
+    {
+      "cr_episode_id": "G68M22G46",
+      "cr_season": 1,
+      "cr_episode": 1,
+      "cr_label": "1",
+      "cr_air_date": "2020-10-01",
+      "cr_title_en": "Witches Blow a New Pipe",
+      "tmdb_tv": 110911,
+      "season": 1,
+      "episode": 1,
+      "tmdb_air_date": "2020-10-02",
+      "tmdb_name_en": "Witches Blow a New Pipe",
+      "ar_name": "",
+      "ar_overview": "نيني سبانغكول ونويل نيهاشي عازفتا مزمار في وينغ بايند، تساعدان سرًا في الحفاظ على السلام في لندن الأمامية والسيطرة على التنانين في لندن الخلفية.",
+      "match_method": "air_date+number",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GR5J2290R",
+      "cr_season": 1,
+      "cr_episode": 2,
+      "cr_label": "2",
+      "cr_air_date": "2020-10-01",
+      "cr_title_en": "Ghillie Suit / She Makes Me Special",
+      "tmdb_tv": 110911,
+      "season": 1,
+      "episode": 2,
+      "tmdb_air_date": "2020-10-02",
+      "tmdb_name_en": "Ghillie Suit / She Makes Me Special",
+      "ar_name": "",
+      "ar_overview": "تحاول نيني ونويل محاربة المارشن الذي ظهر قبل أن يدمر لندن بأكملها.",
+      "match_method": "air_date+number",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GYDV0071Y",
+      "cr_season": 1,
+      "cr_episode": 3,
+      "cr_label": "3",
+      "cr_air_date": "2020-10-01",
+      "cr_title_en": "If a lion could speak, we couldn't understand",
+      "tmdb_tv": 110911,
+      "season": 1,
+      "episode": 3,
+      "tmdb_air_date": "2020-10-02",
+      "tmdb_name_en": "If a Lion Could Speak, We Couldn't Understand",
+      "ar_name": "",
+      "ar_overview": "يريد برونو بانغنايف القضاء على بالغو لكونه متقمص تنين ليحصل على المكافأة. تظهر ميسي، زميلة نيني القديمة، أمامها مرة أخرى وهي تمتلك تنينًا.",
+      "match_method": "air_date+number",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "overview"
+      ]
+    }
+  ],
+  "needs_review": [],
+  "unmatched": [
+    {
+      "cr_episode_id": "G4VUQVWDP",
+      "cr_season": 2,
+      "cr_episode": 1,
+      "cr_label": "1",
+      "cr_air_date": "2023-12-29",
+      "cr_title_en": "Don't Judge A Book By Its Cover",
+      "reason": "no TMDB episode with matching air date/number",
+      "ar_name": "لا تحكم على الكتاب من غلافه"
+    }
+  ],
+  "already_done": 0,
+  "specials_skipped": [],
+  "canon_map": ""
+}

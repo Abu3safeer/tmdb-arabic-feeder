@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "name": "magia-record-puella-magi-madoka-magica-side-story",
+  "source": "crunchyroll",
+  "series_id": "G6QWDD096",
+  "series_slug": "magia-record-puella-magi-madoka-magica-side-story",
+  "series_title": "Magia Record: Puella Magi Madoka Magica Side Story",
+  "tmdb_tv": 94523,
+  "tmdb_name": "Magia Record: Puella Magi Madoka Magica Side Story",
+  "tmdb_popularity": 32.7167,
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T06:39:36+00:00",
+  "stats": {
+    "to_fill": 1,
+    "needs_review": 0,
+    "unmatched": 0,
+    "already_done": 0,
+    "no_arabic_text": 20,
+    "specials_skipped": 1
+  },
+  "entries": [
+    {
+      "cr_episode_id": "GVWU0Q2V4",
+      "cr_season": 2,
+      "cr_episode": 4,
+      "cr_label": "4",
+      "cr_air_date": "2022-04-03",
+      "cr_title_en": "No One Knows Our Record",
+      "tmdb_tv": 94523,
+      "season": 3,
+      "episode": 4,
+      "tmdb_air_date": "2022-04-03",
+      "tmdb_name_en": "No One Knows Our Record",
+      "ar_name": "لا أحد يعرف سجلنا",
+      "ar_overview": "إيروها يائسة لفشلها، وكيوبي يشكرها لأن أملها سبب اليأس، ودوبلها يعذبها، وتتسبب في ظهور المزيد من الساحرات، وعلى حافة اليأس تسمع صوتًا مألوفًا.",
+      "match_method": "air_date+number",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ],
+  "needs_review": [],
+  "unmatched": [],
+  "already_done": 0,
+  "specials_skipped": [
+    {
+      "cr_episode_id": "GN7UDW9E0",
+      "cr_label": "7.5",
+      "season_title": "Magia Record: Puella Magi Madoka Magica Side Story Season 2 -The Eve of Awakening-",
+      "air_date": "2021-09-19"
+    }
+  ],
+  "canon_map": ""
+}

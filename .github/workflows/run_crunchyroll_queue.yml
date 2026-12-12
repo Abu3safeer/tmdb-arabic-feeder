@@ -1,0 +1,58 @@
+name: Crunchyroll queue (all verified plans, self-chaining)
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: tmdb-writer        # same group as the other TMDB-editing workflows: one editor at a time
+  cancel-in-progress: false
+on:
+  workflow_dispatch:
+    inputs:
+      max_minutes: { description: "Minutes of editing per run (GitHub job limit is 6 h)", default: "300" }
+      min_delay: { description: "Seconds to wait after each finished save (min)", default: "3" }
+      max_delay: { description: "Seconds to wait after each finished save (max)", default: "3" }
+      auto_chain: { description: "Start the next run automatically while episodes remain", type: boolean, default: true }
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    env:
+      TMDB_USERNAME: ${{ secrets.TMDB_USERNAME }}
+      TMDB_PASSWORD: ${{ secrets.TMDB_PASSWORD }}
+      TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
+      COMMIT_STATE: "1"
+      PYTHONUNBUFFERED: "1"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Install Python deps + Playwright Chromium
+        run: |
+          pip install -r requirements.txt
+          python -m playwright install --with-deps chromium
+      - name: Fill the queue strictly from the verified plans
+        id: queue
+        run: python run_queue.py --min-delay "${{ inputs.min_delay }}" --max-delay "${{ inputs.max_delay }}" --max-minutes "${{ inputs.max_minutes }}" --commit-every 50
+      - name: Commit state back to main (also on partial runs)
+        if: always()
+        run: |
+          git config user.name "tmdb-arabic-feeder[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add state 2>/dev/null || true
+          if git diff --cached --quiet; then echo "no state changes"; exit 0; fi
+          git commit -q -m "state: ${{ github.workflow }} run ${{ github.run_id }} [skip ci]"
+          for i in 1 2 3; do git push -q origin HEAD:main && exit 0; git pull -q --rebase -X theirs origin main; done
+          exit 1
+      - name: Start the next run (self-chaining)
+        if: always() && inputs.auto_chain && steps.queue.outputs.remaining != '' && steps.queue.outputs.remaining != '0' && steps.queue.outputs.filled != '0' && !contains(fromJSON('["login_failed","login_lost","rate_limited","too_many_errors"]'), steps.queue.outputs.stop)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          echo "remaining=${{ steps.queue.outputs.remaining }} stop=${{ steps.queue.outputs.stop }} -> dispatching next run"
+          gh workflow run run_crunchyroll_queue.yml --repo "${{ github.repository }}" --ref main \
+            -f max_minutes="${{ inputs.max_minutes }}" -f min_delay="${{ inputs.min_delay }}" \
+            -f max_delay="${{ inputs.max_delay }}" -f auto_chain=true

@@ -1,0 +1,442 @@
+{
+  "version": 1,
+  "name": "fafner",
+  "source": "crunchyroll",
+  "series_id": "GW4HM757E",
+  "series_slug": "fafner",
+  "series_title": "Fafner",
+  "tmdb_tv": 42836,
+  "tmdb_name": "Fafner",
+  "tmdb_popularity": 13.2821,
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T06:39:23+00:00",
+  "stats": {
+    "to_fill": 1,
+    "needs_review": 0,
+    "unmatched": 38,
+    "already_done": 0,
+    "no_arabic_text": 26,
+    "specials_skipped": 1
+  },
+  "entries": [
+    {
+      "cr_episode_id": "G4VUQNJW5",
+      "cr_season": 1,
+      "cr_episode": 1,
+      "cr_label": "1",
+      "cr_air_date": "2004-07-04",
+      "cr_title_en": "Beginning (Paradise)",
+      "tmdb_tv": 42836,
+      "season": 1,
+      "episode": 1,
+      "tmdb_air_date": "2004-07-05",
+      "tmdb_name_en": "Paradise ~ The Beginning",
+      "ar_name": "البداية",
+      "ar_overview": "عِندما يتحطّم سلام الفردوس، يُرشد سوشي كازوكي لقيادة فافنر في معركة مصيريّة لإنقاذ جزيرتهم!",
+      "match_method": "air_date+number",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=0.43"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ],
+  "needs_review": [],
+  "unmatched": [
+    {
+      "cr_episode_id": "GR7573JZY",
+      "cr_season": 3,
+      "cr_episode": 1,
+      "cr_label": "1",
+      "cr_air_date": "2015-01-08",
+      "cr_title_en": "Visitor",
+      "reason": "no TMDB episode with matching air date/number",
+      "ar_name": "زائر"
+    },
+    {
+      "cr_episode_id": "G6X01KN8Y",
+      "cr_season": 3,
+      "cr_episode": 2,
+      "cr_label": "2",
+      "cr_air_date": "2015-01-15",
+      "cr_title_en": "The Name of Hope",
+      "reason": "no TMDB episode with matching air date/number",
+      "ar_name": "اسم الأمل"
+    },
+    {
+      "cr_episode_id": "GY19N1EER",
+      "cr_season": 3,
+      "cr_episode": 3,
+      "cr_label": "3",
+      "cr_air_date": "2015-01-22",
+      "cr_title_en": "The Price of a Conversation",
+      "reason": "no TMDB episode with matching air date/number",
+      "ar_name": "ثمن محادثة"
+    },
+    {
+      "cr_episode_id": "G6NQPGWG6",
+      "cr_season": 3,
+      "cr_episode": 4,
+      "cr_label": "4",
+      "cr_air_date": "2015-01-29",
+      "cr_title_en": "The Successors",
+      "reason": "no TMDB episode with matching air date/number",
+      "ar_name": "الخلفاء"
+    },
+    {
+      "cr_episode_id": "GRMGDW57R",
+      "cr_season": 3,
+      "cr_episode": 5,
+      "cr_label": "5",
+      "cr_air_date": "2015-02-05",
+      "cr_title_en": "To a New World",
+      "reason": "no TMDB episode with matching air date/number",
+      "ar_name": "إلى عالم جديد"
+    },
+    {
+      "cr_episode_id": "GR3V7N346",
+      "cr_season": 3,
+      "cr_episode": 6,
+      "cr_label": "6",
+      "cr_air_date": "2015-02-12",
+      "cr_title_en": "Blessed Time",
+      "reason": "no TMDB episode with matching air date/number",
+      "ar_name": "زمَن مُبارَك"
+    },
+    {
+      "cr_episode_id": "GY2P1JVPY",
+      "cr_season": 3,
+      "cr_episode": 7,
+      "cr_label": "7",
+      "cr_air_date": "2015-02-19",
+      "cr_title_en": "Battle in a New Dimension",
+      "reason": "no TMDB episode with matching air date/number",
+      "ar_name": "معركة في بُعد جديد"
+    },
+    {
+      "cr_episode_id": "GYZX2V046",
+      "cr_season": 3,
+      "cr_episode": 8,
+      "cr_label": "8",
+      "cr_air_date": "2015-02-26",
+      "cr_title_en": "Dreaming of Peace",
+      "reason": "no TMDB episode with matching air date/number",
+      "ar_name": "الحلم بالسّلام"
+    },
+    {
+      "cr_episode_id": "GRQ4K7NQY",
+      "cr_season": 3,
+      "cr_episode": 9,
+      "cr_label": "9",
+      "cr_air_date": "2015-03-05",
+      "cr_title_en": "The Two Heroes",
+      "reason": "no TMDB episode with matching air date/number",
+      "ar_name": "البطَلان"
+    },
+    {
+      "cr_episode_id": "G6WEZN506",
+      "cr_season": 3,
+      "cr_episode": 10,
+      "cr_label": "10",
+      "cr_air_date": "2015-03-12",
+      "cr_title_en": "To the Land of Hope",
+      "reason": "no TMDB episode with matching air date/number",
+      "ar_name": "إلى أرض الأمل"
+    },
+    {
+      "cr_episode_id": "GY0914KWY",
+      "cr_season": 3,
+      "cr_episode": 11,
+      "cr_label": "11",
+      "cr_air_date": "2015-03-19",
+      "cr_title_en": "Transformation",
+      "reason": "no TMDB episode with matching air date/number",
+      "ar_name": "التحوُّل"
+    },
+    {
+      "cr_episode_id": "GY7573GZ6",
+      "cr_season": 3,
+      "cr_episode": 12,
+      "cr_label": "12",
+      "cr_air_date": "2015-03-26",
+      "cr_title_en": "Children of the Battlefield",
+      "reason": "no TMDB episode with matching air date/number",
+      "ar_name": "أبناء ساحة المعركة"
+    },
+    {
+      "cr_episode_id": "GRX01KW86",
+      "cr_season": 3,
+      "cr_episode": 13,
+      "cr_label": "13",
+      "cr_air_date": "2015-04-02",
+      "cr_title_en": "A Future Within the Darkness",
+      "reason": "no TMDB episode with matching air date/number",
+      "ar_name": "مُستقبل داخل الظلام"
+    },
+    {
+      "cr_episode_id": "GYJQVPEE6",
+      "cr_season": 3,
+      "cr_episode": 14,
+      "cr_label": "14",
+      "cr_air_date": "2015-10-02",
+      "cr_title_en": "The March for Dawn",
+      "reason": "no TMDB episode with matching air date/number",
+      "ar_name": "الزحف نحو الفجر"
+    },
+    {
+      "cr_episode_id": "GYK53Q74R",
+      "cr_season": 3,
+      "cr_episode": 15,
+      "cr_label": "15",
+      "cr_air_date": "2015-10-09",
+      "cr_title_en": "ROE Alpha",
+      "reason": "no TMDB episode with matching air date/number",
+      "ar_name": "ر.و.ي ألفا"
+    },
+    {
+      "cr_episode_id": "G6VN3JQ0R",
+      "cr_season": 3,
+      "cr_episode": 16,
+      "cr_label": "16",
+      "cr_air_date": "2015-10-16",
+      "cr_title_en": "Where Life Is",
+      "reason": "no TMDB episode with matching air date/number",
+      "ar_name": "حيث توجد حياة"
+    },
+    {
+      "cr_episode_id": "GYP8DEEWY",
+      "cr_season": 3,
+      "cr_episode": 17,
+      "cr_label": "17",
+      "cr_air_date": "2015-10-23",
+      "cr_title_en": "Flames of the Final Farewell",
+      "reason": "no TMDB episode with matching air date/number",
+      "ar_name": "نيران الوداع الأخير"
+    },
+    {
+      "cr_episode_id": "GR8V1PPDR",
+      "cr_season": 3,
+      "cr_episode": 18,
+      "cr_label": "18",
+      "cr_air_date": "2015-10-30",
+      "cr_title_en": "Layering Sins Upon Sins",
+      "reason": "no TMDB episode with matching air date/number",
+      "ar_name": "تراكُم خطايا فوق خطايا"
+    },
+    {
+      "cr_episode_id": "G6DQDJJDR",
+      "cr_season": 3,
+      "cr_episode": 19,
+      "cr_label": "19",
+      "cr_air_date": "2015-11-06",
+      "cr_title_en": "The Oath of the Living",
+      "reason": "no TMDB episode with matching air date/number",
+      "ar_name": "قسَمُ الحياة"
+    },
+    {
+      "cr_episode_id": "GY5VKMMEY",
+      "cr_season": 3,
+      "cr_episode": 20,
+      "cr_label": "20",
+      "cr_air_date": "2015-11-13",
+      "cr_title_en": "The Soldiers Return Home",
+      "reason": "no TMDB episode with matching air date/number",
+      "ar_name": "عودة الجنود إلى الديار"
+    },
+    {
+      "cr_episode_id": "GRGG4MM2R",
+      "cr_season": 3,
+      "cr_episode": 21,
+      "cr_label": "21",
+      "cr_air_date": "2015-11-20",
+      "cr_title_en": "Time of Awakening",
+      "reason": "no TMDB episode with matching air date/number",
+      "ar_name": "زمن الصحوة"
+    },
+    {
+      "cr_episode_id": "GRE51DD86",
+      "cr_season": 3,
+      "cr_episode": 22,
+      "cr_label": "22",
+      "cr_air_date": "2015-11-27",
+      "cr_title_en": "Memories of Hatred",
+      "reason": "no TMDB episode with matching air date/number",
+      "ar_name": "ذكريات الكراهية"
+    },
+    {
+      "cr_episode_id": "G69P3QQ8Y",
+      "cr_season": 3,
+      "cr_episode": 23,
+      "cr_label": "23",
+      "cr_air_date": "2015-12-04",
+      "cr_title_en": "Power Without Reason",
+      "reason": "no TMDB episode with matching air date/number",
+      "ar_name": "قوّة بلا سبب"
+    },
+    {
+      "cr_episode_id": "G6491KKWY",
+      "cr_season": 3,
+      "cr_episode": 24,
+      "cr_label": "24",
+      "cr_air_date": "2015-12-11",
+      "cr_title_en": "The Third Alvis",
+      "reason": "no TMDB episode with matching air date/number",
+      "ar_name": "الألفيس الثالث"
+    },
+    {
+      "cr_episode_id": "G6JQVPPER",
+      "cr_season": 3,
+      "cr_episode": 25,
+      "cr_label": "25",
+      "cr_air_date": "2015-12-18",
+      "cr_title_en": "Azure Sky Plan",
+      "reason": "no TMDB episode with matching air date/number",
+      "ar_name": "خطّة السماء الزرقاء"
+    },
+    {
+      "cr_episode_id": "G6K53QQ4Y",
+      "cr_season": 3,
+      "cr_episode": 26,
+      "cr_label": "26",
+      "cr_air_date": "2015-12-25",
+      "cr_title_en": "Tatsumiyajima",
+      "reason": "no TMDB episode with matching air date/number",
+      "ar_name": "خطّة السماء الزرقاء"
+    },
+    {
+      "cr_episode_id": "G4VUW0N2Q",
+      "cr_season": 4,
+      "cr_episode": 1,
+      "cr_label": "1",
+      "cr_air_date": "2019-05-17",
+      "cr_title_en": "Operation Azure",
+      "reason": "no TMDB episode with matching air date/number",
+      "ar_name": "عملية أزور"
+    },
+    {
+      "cr_episode_id": "G14UVJNMV",
+      "cr_season": 4,
+      "cr_episode": 2,
+      "cr_label": "2",
+      "cr_air_date": "2019-05-17",
+      "cr_title_en": "Child in Paradise",
+      "reason": "no TMDB episode with matching air date/number",
+      "ar_name": "طفل الجنة"
+    },
+    {
+      "cr_episode_id": "GJWUQ7ZVK",
+      "cr_season": 4,
+      "cr_episode": 3,
+      "cr_label": "3",
+      "cr_air_date": "2019-05-17",
+      "cr_title_en": "Destined Vessel",
+      "reason": "no TMDB episode with matching air date/number",
+      "ar_name": "سفينة القدر"
+    },
+    {
+      "cr_episode_id": "GN7UNKQ43",
+      "cr_season": 4,
+      "cr_episode": 4,
+      "cr_label": "4",
+      "cr_air_date": "2019-11-08",
+      "cr_title_en": "The Powerless",
+      "reason": "no TMDB episode with matching air date/number",
+      "ar_name": "العاجزون"
+    },
+    {
+      "cr_episode_id": "GK9UG21X9",
+      "cr_season": 4,
+      "cr_episode": 5,
+      "cr_label": "5",
+      "cr_air_date": "2019-11-08",
+      "cr_title_en": "Student",
+      "reason": "no TMDB episode with matching air date/number",
+      "ar_name": "تلميذ"
+    },
+    {
+      "cr_episode_id": "GVWU8XK9V",
+      "cr_season": 4,
+      "cr_episode": 6,
+      "cr_label": "6",
+      "cr_air_date": "2019-11-08",
+      "cr_title_en": "By Your Side",
+      "reason": "no TMDB episode with matching air date/number",
+      "ar_name": "بجانبك"
+    },
+    {
+      "cr_episode_id": "GPWU8JPG5",
+      "cr_season": 4,
+      "cr_episode": 7,
+      "cr_label": "7",
+      "cr_air_date": "2020-11-13",
+      "cr_title_en": "Those Who Won't Return",
+      "reason": "no TMDB episode with matching air date/number",
+      "ar_name": "الأشخاص الذين لن يعودوا"
+    },
+    {
+      "cr_episode_id": "G8WU7VZM4",
+      "cr_season": 4,
+      "cr_episode": 8,
+      "cr_label": "8",
+      "cr_air_date": "2020-11-13",
+      "cr_title_en": "Legacies Passed On",
+      "reason": "no TMDB episode with matching air date/number",
+      "ar_name": "تم نقل الرسالة"
+    },
+    {
+      "cr_episode_id": "GZ7UD3Z48",
+      "cr_season": 4,
+      "cr_episode": 9,
+      "cr_label": "9",
+      "cr_air_date": "2020-11-13",
+      "cr_title_en": "Second Plan L",
+      "reason": "no TMDB episode with matching air date/number",
+      "ar_name": "الخطة الثانية إل"
+    },
+    {
+      "cr_episode_id": "GQJUM0K2K",
+      "cr_season": 4,
+      "cr_episode": 10,
+      "cr_label": "10",
+      "cr_air_date": "2021-11-05",
+      "cr_title_en": "The Storm Cometh",
+      "reason": "no TMDB episode with matching air date/number",
+      "ar_name": "العاصفة تأتي وتذهب"
+    },
+    {
+      "cr_episode_id": "G50UMNQ55",
+      "cr_season": 4,
+      "cr_episode": 11,
+      "cr_label": "11",
+      "cr_air_date": "2021-11-05",
+      "cr_title_en": "Heroes, Both",
+      "reason": "no TMDB episode with matching air date/number",
+      "ar_name": "البطلان"
+    },
+    {
+      "cr_episode_id": "GWDU7M1DQ",
+      "cr_season": 4,
+      "cr_episode": 12,
+      "cr_label": "12",
+      "cr_air_date": "2021-11-05",
+      "cr_title_en": "Beyond the Azure",
+      "reason": "no TMDB episode with matching air date/number",
+      "ar_name": "ما وراء أزور"
+    }
+  ],
+  "already_done": 0,
+  "specials_skipped": [
+    {
+      "cr_episode_id": "GE00385634JAJP",
+      "cr_label": "1",
+      "season_title": "Fafner Special: Right of Left",
+      "air_date": "2005-12-29"
+    }
+  ],
+  "canon_map": ""
+}

@@ -1,0 +1,338 @@
+{
+  "version": 1,
+  "name": "gravion",
+  "source": "crunchyroll",
+  "series_id": "GYW4HPEK1",
+  "series_slug": "gravion",
+  "series_title": "Gravion",
+  "tmdb_tv": 12333,
+  "tmdb_name": "Gravion",
+  "tmdb_popularity": 18.6064,
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T06:39:30+00:00",
+  "stats": {
+    "to_fill": 2,
+    "needs_review": 11,
+    "unmatched": 0,
+    "already_done": 0,
+    "no_arabic_text": 12,
+    "specials_skipped": 0
+  },
+  "entries": [
+    {
+      "cr_episode_id": "G7PU49ZJZ",
+      "cr_season": 1,
+      "cr_episode": 1,
+      "cr_label": "1",
+      "cr_air_date": "2002-10-07",
+      "cr_title_en": "The Fortress of the Deity",
+      "tmdb_tv": 12333,
+      "season": 1,
+      "episode": 1,
+      "tmdb_air_date": "2002-10-08",
+      "tmdb_name_en": "Fortress of the Diety",
+      "ar_name": "قلعة السيد",
+      "ar_overview": "يجمع الملياردير الغامض أبرز شخصيات الدولة والمجالات الصناعية ليكشف لهم عن خطر محدق يُهدد البشرية.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=0.87"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GPWUKG4ZK",
+      "cr_season": 1,
+      "cr_episode": 8,
+      "cr_label": "8",
+      "cr_air_date": "2002-11-25",
+      "cr_title_en": "Super Heavyweight Battle Zone",
+      "tmdb_tv": 12333,
+      "season": 1,
+      "episode": 8,
+      "tmdb_air_date": "2002-11-26",
+      "tmdb_name_en": "Storming the Castle",
+      "ar_name": "ساحة القتال الثقيل",
+      "ar_overview": "يتسلل الزيرافاير إلى حظيرة مركبات الغران ديفا فيجد فرسان غران صعوبة في التصدي لهم ليقع مصير الجميع بين يدي إيجي.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=0.38"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ],
+  "needs_review": [
+    {
+      "cr_episode_id": "G9DUE3QGJ",
+      "cr_season": 1,
+      "cr_episode": 2,
+      "cr_label": "2",
+      "cr_air_date": "2002-10-21",
+      "cr_title_en": "Mission of Gravity",
+      "tmdb_tv": 12333,
+      "season": 1,
+      "episode": 3,
+      "tmdb_air_date": "2002-10-22",
+      "tmdb_name_en": "Labyrinth",
+      "ar_name": "مهمة الجاذبية",
+      "ar_overview": "تتعرض البشرية لهجوم كائنات فضائية تُدعى زيرافاير وبينما تقف الأسلحة العادية عاجزة أمامها يبدو أن غرافيون هو الوحيد القادر على إيقافها.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_diff",
+        "title_sim=0.22"
+      ],
+      "canon": null,
+      "reason": "match not confirmed by air date + title/number"
+    },
+    {
+      "cr_episode_id": "GX9UQ0GZ5",
+      "cr_season": 1,
+      "cr_episode": 3,
+      "cr_label": "3",
+      "cr_air_date": "2002-10-28",
+      "cr_title_en": "Labyrinth",
+      "tmdb_tv": 12333,
+      "season": 1,
+      "episode": 4,
+      "tmdb_air_date": "2002-10-29",
+      "tmdb_name_en": "The Princess in the Tower",
+      "ar_name": "المتاهة",
+      "ar_overview": "يصارح ساندمان إيجي بشأن الرسالة التي توصل بها فيُقرر إيجي البقاء في القلعة للعثور على أخته بينما تستمر المعركة ضد الزيرافاير.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_diff",
+        "title_sim=0.29"
+      ],
+      "canon": null,
+      "reason": "match not confirmed by air date + title/number"
+    },
+    {
+      "cr_episode_id": "G14U4M0GG",
+      "cr_season": 1,
+      "cr_episode": 4,
+      "cr_label": "4",
+      "cr_air_date": "2002-11-04",
+      "cr_title_en": "The Princess in the Tower",
+      "tmdb_tv": 12333,
+      "season": 1,
+      "episode": 5,
+      "tmdb_air_date": "2002-11-05",
+      "tmdb_name_en": "The Girl Who Wouldn't Laugh",
+      "ar_name": "أميرة البرج",
+      "ar_overview": "تتفاجأ الخادمات برؤية شبح في منتصف الليل فيذهب إيجي وتوغا لتحري الأمر أملًا في أن يكون له علاقة بأخت إيجي.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_diff",
+        "title_sim=0.39"
+      ],
+      "canon": null,
+      "reason": "match not confirmed by air date + title/number"
+    },
+    {
+      "cr_episode_id": "GN7UD49V1",
+      "cr_season": 1,
+      "cr_episode": 5,
+      "cr_label": "5",
+      "cr_air_date": "2002-11-11",
+      "cr_title_en": "The Girl Who Won't Laugh",
+      "tmdb_tv": 12333,
+      "season": 1,
+      "episode": 6,
+      "tmdb_air_date": "2002-11-12",
+      "tmdb_name_en": "Toga's Day Off",
+      "ar_name": "الفتاة التي لا تضحك",
+      "ar_overview": "يتعرف إيجي والبقية على ليل، الفتاة التي تقود جي-شادو فتُنظم لونا نزهة للترحيب بليل والتعرف عليها أكثر بينما يشن الزيرافاير هجومًا آخر.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_diff",
+        "title_sim=0.21"
+      ],
+      "canon": null,
+      "reason": "match not confirmed by air date + title/number"
+    },
+    {
+      "cr_episode_id": "GK9U3X0DE",
+      "cr_season": 1,
+      "cr_episode": 6,
+      "cr_label": "6",
+      "cr_air_date": "2002-11-18",
+      "cr_title_en": "Toga's Day Off",
+      "tmdb_tv": 12333,
+      "season": 1,
+      "episode": 7,
+      "tmdb_air_date": "2002-11-19",
+      "tmdb_name_en": "Drill Girl on the Beach",
+      "ar_name": "يوم عطلة توغا",
+      "ar_overview": "تذهب الخادمات للتسوق فيتسلل إيجي وتوغا برفقتهن إلى المدينة للاستمتاع بوقتهما إلا أن الزيرافاير تهاجم قبل عودتهما.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_diff",
+        "title_sim=0.16"
+      ],
+      "canon": null,
+      "reason": "match not confirmed by air date + title/number"
+    },
+    {
+      "cr_episode_id": "GVWU095WX",
+      "cr_season": 1,
+      "cr_episode": 7,
+      "cr_label": "7",
+      "cr_air_date": "2002-11-18",
+      "cr_title_en": "The Drill Girl of the Beach",
+      "tmdb_tv": 12333,
+      "season": 1,
+      "episode": 7,
+      "tmdb_air_date": "2002-11-19",
+      "tmdb_name_en": "Drill Girl on the Beach",
+      "ar_name": "فتاة المثقاب على الشاطئ",
+      "ar_overview": "تعود لونا إلى موطنها يوم ذكرى وفاة والدها ليلحق بها بقية الرفاق للاستجمام على الشاطئ بينما يهاجم الزيرافاير قمة السلام.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=0.88"
+      ],
+      "canon": null,
+      "reason": "two Crunchyroll episodes map to the same TMDB episode (GK9U3X0DE)"
+    },
+    {
+      "cr_episode_id": "GD9UVXJQ1",
+      "cr_season": 1,
+      "cr_episode": 10,
+      "cr_label": "10",
+      "cr_air_date": "2002-12-02",
+      "cr_title_en": "Crack",
+      "tmdb_tv": 12333,
+      "season": 1,
+      "episode": 9,
+      "tmdb_air_date": "2002-12-03",
+      "tmdb_name_en": "A Distant Embrace",
+      "ar_name": "صدع",
+      "ar_overview": "يهاجم الزيرافاير المدينة فيتصدى له غرافيون لكن يستخدم الزيرافاير هذه المرة أساليب جديدة ويضع إيجي ورفاقه أمام معضلة حقيقية.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_diff",
+        "title_sim=0.27"
+      ],
+      "canon": null,
+      "reason": "two Crunchyroll episodes map to the same TMDB episode (G8WUNM8G5)"
+    },
+    {
+      "cr_episode_id": "GWDU8DWEP",
+      "cr_season": 1,
+      "cr_episode": 11,
+      "cr_label": "11",
+      "cr_air_date": "2002-12-09",
+      "cr_title_en": "The Thing Which Was Lost",
+      "tmdb_tv": 12333,
+      "season": 1,
+      "episode": 10,
+      "tmdb_air_date": "2002-12-10",
+      "tmdb_name_en": "Crack",
+      "ar_name": "الشيء المفقود",
+      "ar_overview": "تذهب ليل لإقناع إيجي بالعودة إلى القلعة لكن تهاجم الزيرافاير في الوقت ذاته فينطلق غرافيون بنظام الشبح لكنه يجد صعوبة في هزيمة الزيرافاير.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_diff",
+        "title_sim=0.14"
+      ],
+      "canon": null,
+      "reason": "match not confirmed by air date + title/number"
+    },
+    {
+      "cr_episode_id": "G0DUN81D4",
+      "cr_season": 1,
+      "cr_episode": 12,
+      "cr_label": "12",
+      "cr_air_date": "2002-12-09",
+      "cr_title_en": "Because You're With Me",
+      "tmdb_tv": 12333,
+      "season": 1,
+      "episode": 10,
+      "tmdb_air_date": "2002-12-10",
+      "tmdb_name_en": "Crack",
+      "ar_name": "لأنك برفقتي",
+      "ar_overview": "يختبئ إيجي وليل في الملجأ رفقة السكان لكن بعد مراقبة الوضع يدركان أن غرافيون لا يستطيع الانتصار بدونهما فيهرعا للخارج.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_diff",
+        "title_sim=0.15"
+      ],
+      "canon": null,
+      "reason": "two Crunchyroll episodes map to the same TMDB episode (GWDU8DWEP)"
+    },
+    {
+      "cr_episode_id": "GEVUZE2X4",
+      "cr_season": 1,
+      "cr_episode": 13,
+      "cr_label": "13",
+      "cr_air_date": "2002-12-16",
+      "cr_title_en": "White Steel Fang",
+      "tmdb_tv": 12333,
+      "season": 1,
+      "episode": 11,
+      "tmdb_air_date": "2002-12-17",
+      "tmdb_name_en": "The Thing That Was Lost",
+      "ar_name": "الناب الفولاذي الأبيض",
+      "ar_overview": "يهاجم الزيرافاير مبنى حلف الأرض الاتحادي بينما يعرض الرئيس سلاحهم الجديد فيما يتردد ساندمان في إرسال غرافيون بعد معرفة هدف الزيرافاير.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_diff",
+        "title_sim=0.31"
+      ],
+      "canon": null,
+      "reason": "match not confirmed by air date + title/number"
+    },
+    {
+      "cr_episode_id": "G8WUNM8G5",
+      "cr_season": 1,
+      "cr_episode": 9,
+      "cr_label": "9",
+      "cr_air_date": "2002-12-02",
+      "cr_title_en": "A Distant Embrace",
+      "tmdb_tv": 12333,
+      "season": 1,
+      "episode": 9,
+      "tmdb_air_date": "2002-12-03",
+      "tmdb_name_en": "A Distant Embrace",
+      "ar_name": "عناق بعيد",
+      "ar_overview": "يتمكن أخيرًا إيجي من التسلل إلى البرج الغربي بمساعدة ميزوكي للبحث عن أدلة تقودهما إلى مكان أياكا لكن تقع حادثة غريبة خلال تواجدهما هناك.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ],
+      "reason": "TMDB episode claimed by two Crunchyroll episodes"
+    }
+  ],
+  "unmatched": [],
+  "already_done": 0,
+  "specials_skipped": [],
+  "canon_map": ""
+}

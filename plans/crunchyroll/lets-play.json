@@ -1,0 +1,340 @@
+{
+  "version": 1,
+  "name": "lets-play",
+  "source": "crunchyroll",
+  "series_id": "GEXH3W2N9",
+  "series_slug": "lets-play",
+  "series_title": "Let's Play",
+  "tmdb_tv": 293010,
+  "tmdb_name": "Let's Play",
+  "tmdb_popularity": 6.1372,
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T06:39:35+00:00",
+  "stats": {
+    "to_fill": 12,
+    "needs_review": 0,
+    "unmatched": 0,
+    "already_done": 0,
+    "no_arabic_text": 0,
+    "specials_skipped": 0
+  },
+  "entries": [
+    {
+      "cr_episode_id": "GE00354964JAJP",
+      "cr_season": 1,
+      "cr_episode": 1,
+      "cr_label": "1",
+      "cr_air_date": "2025-10-01",
+      "cr_title_en": "Life is S-Rank",
+      "tmdb_tv": 293010,
+      "season": 1,
+      "episode": 1,
+      "tmdb_air_date": "2025-10-02",
+      "tmdb_name_en": "Life is S-Rank",
+      "ar_name": "الحياة بدرجة S",
+      "ar_overview": "سام شابة عادية شغفها ألعاب الفيديو وكل ما يتعلق بها.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GE00354965JAJP",
+      "cr_season": 1,
+      "cr_episode": 2,
+      "cr_label": "2",
+      "cr_air_date": "2025-10-08",
+      "cr_title_en": "I am N00b",
+      "tmdb_tv": 293010,
+      "season": 1,
+      "episode": 2,
+      "tmdb_air_date": "2025-10-09",
+      "tmdb_name_en": "I am N00b",
+      "ar_name": "المرحلة 2: أنا مبتدئة",
+      "ar_overview": "تنهار سام بعد أن تسبب مارشال في تعليق لعبتها، فتخفي هويتها عنه رغم انتقاله ليصبح جارًا لها.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GE00354966JAJP",
+      "cr_season": 1,
+      "cr_episode": 3,
+      "cr_label": "3",
+      "cr_air_date": "2025-10-15",
+      "cr_title_en": "Unity of the Guild",
+      "tmdb_tv": 293010,
+      "season": 1,
+      "episode": 3,
+      "tmdb_air_date": "2025-10-16",
+      "tmdb_name_en": "Unity of the Guild",
+      "ar_name": "المرحلة 3: وحدة الفرقة",
+      "ar_overview": "تحتفل نقابة نادري الظهور بترقيها، بينما تنهار سام بسبب فشل لعبتها قبل أن تحفزها أوليفيا للنهوض من جديد",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GE00354967JAJP",
+      "cr_season": 1,
+      "cr_episode": 4,
+      "cr_label": "4",
+      "cr_air_date": "2025-10-22",
+      "cr_title_en": "Witch, Wizard, Sword Master and The King of Beasts",
+      "tmdb_tv": 293010,
+      "season": 1,
+      "episode": 4,
+      "tmdb_air_date": "2025-10-23",
+      "tmdb_name_en": "Witch, Wizard, Sword Master and The King of Beasts",
+      "ar_name": "المرحلة 4: الساحرة، والساحر، وسيّد السيف، وملك الوحوش",
+      "ar_overview": "سام تكتشف مشاعر لينك تجاهها، وتتردد بشأن المواعدة، بينما يحاول مارشال الاعتذار ويواجه صديقاتها الغاضبات",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GE00354968JAJP",
+      "cr_season": 1,
+      "cr_episode": 5,
+      "cr_label": "5",
+      "cr_air_date": "2025-10-29",
+      "cr_title_en": "Peel",
+      "tmdb_tv": 293010,
+      "season": 1,
+      "episode": 5,
+      "tmdb_air_date": "2025-10-30",
+      "tmdb_name_en": "Peel",
+      "ar_name": "قشر",
+      "ar_overview": "سام تواجه تشارلز وتكتشف سبب قسوته، وتطلب من مارشال مراجعة لعبتها مقابل إصلاح ملفه التالف",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GE00354969JAJP",
+      "cr_season": 1,
+      "cr_episode": 6,
+      "cr_label": "6",
+      "cr_air_date": "2025-11-05",
+      "cr_title_en": "ADS -Aim Down Sights-",
+      "tmdb_tv": 293010,
+      "season": 1,
+      "episode": 6,
+      "tmdb_air_date": "2025-11-06",
+      "tmdb_name_en": "ADS -Aim Down Sights-",
+      "ar_name": "المرحلة 6: صوّب نحو الهدف",
+      "ar_overview": "تقضي سام يومًا مع لينك في حديقة الكلاب، تزداد مشاعره نحوه، لكنها تُصدم حين ينفي لينك أن الموعد كان غراميًا.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GE00354970JAJP",
+      "cr_season": 1,
+      "cr_episode": 7,
+      "cr_label": "7",
+      "cr_air_date": "2025-11-12",
+      "cr_title_en": "Good Game",
+      "tmdb_tv": 293010,
+      "season": 1,
+      "episode": 7,
+      "tmdb_air_date": "2025-11-13",
+      "tmdb_name_en": "Good Game",
+      "ar_name": "لعبة جيدة",
+      "ar_overview": "تحصل سام على ترقية غير متوقعة، وتبدأ باكتساب مهارات الإدارة بينما تواجه عشاء عمل متوتر.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GE00354971JAJP",
+      "cr_season": 1,
+      "cr_episode": 8,
+      "cr_label": "8",
+      "cr_air_date": "2025-11-19",
+      "cr_title_en": "Unalive",
+      "tmdb_tv": 293010,
+      "season": 1,
+      "episode": 8,
+      "tmdb_air_date": "2025-11-20",
+      "tmdb_name_en": "Unalive",
+      "ar_name": "غير حي",
+      "ar_overview": "يمرض مارشال أثناء سفر مونيكا، فتصادفه سام وتلاحظ مرضه، فتساعدة برفقة لينك.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GE00354972JAJP",
+      "cr_season": 1,
+      "cr_episode": 9,
+      "cr_label": "9",
+      "cr_air_date": "2025-11-26",
+      "cr_title_en": "Replay",
+      "tmdb_tv": 293010,
+      "season": 1,
+      "episode": 9,
+      "tmdb_air_date": "2025-11-27",
+      "tmdb_name_en": "Replay",
+      "ar_name": "إعادة لعب",
+      "ar_overview": "تتداخل مساعي التطور والثقة لدى سام مع توتر علاقاتها، فيما يعيد مارشال تجربة رومينيت وسط تحديات متصاعدة.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GE00354973JAJP",
+      "cr_season": 1,
+      "cr_episode": 10,
+      "cr_label": "10",
+      "cr_air_date": "2025-12-03",
+      "cr_title_en": "Ruminate Journey",
+      "tmdb_tv": 293010,
+      "season": 1,
+      "episode": 10,
+      "tmdb_air_date": "2025-12-04",
+      "tmdb_name_en": "Ruminate Journey",
+      "ar_name": "رحلة رومينيت",
+      "ar_overview": "تُكشف مهامّ مارشال في رومينيت بين إنقاذ المخلوقات وكشف سرّ الأميرة الشبح وسط عالم مليء بالأساطير.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GE00354974JAJP",
+      "cr_season": 1,
+      "cr_episode": 11,
+      "cr_label": "11",
+      "cr_air_date": "2025-12-10",
+      "cr_title_en": "Bard",
+      "tmdb_tv": 293010,
+      "season": 1,
+      "episode": 11,
+      "tmdb_air_date": "2025-12-11",
+      "tmdb_name_en": "Bard",
+      "ar_name": "الشاعر",
+      "ar_overview": "مارشال ينضم للفارسة لمواجهة التنين، ويكتشف أن السلام لا يتحقق بالعنف بل بالتفاهم في رومينيت.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GE00354975JAJP",
+      "cr_season": 1,
+      "cr_episode": 12,
+      "cr_label": "12",
+      "cr_air_date": "2025-12-17",
+      "cr_title_en": "CONTINUE",
+      "tmdb_tv": 293010,
+      "season": 1,
+      "episode": 12,
+      "tmdb_air_date": "2025-12-18",
+      "tmdb_name_en": "CONTINUE",
+      "ar_name": "لنلعب",
+      "ar_overview": "انهار مارشال فجأة، فاتصلت سام بالإسعاف، ويأتي لينك بسيارة الإسعاف لنقله إلى المستشفى.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ],
+  "needs_review": [],
+  "unmatched": [],
+  "already_done": 0,
+  "specials_skipped": [],
+  "canon_map": ""
+}

@@ -1,0 +1,366 @@
+{
+  "version": 1,
+  "name": "chronos-ruler",
+  "source": "crunchyroll",
+  "series_id": "GR2P942JR",
+  "series_slug": "chronos-ruler",
+  "series_title": "CHRONOS RULER",
+  "tmdb_tv": 72528,
+  "tmdb_name": "Chronos Ruler",
+  "tmdb_popularity": 7.5655,
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T06:39:16+00:00",
+  "stats": {
+    "to_fill": 13,
+    "needs_review": 0,
+    "unmatched": 0,
+    "already_done": 0,
+    "no_arabic_text": 0,
+    "specials_skipped": 0
+  },
+  "entries": [
+    {
+      "cr_episode_id": "GRZXZJG8Y",
+      "cr_season": 1,
+      "cr_episode": 1,
+      "cr_label": "1",
+      "cr_air_date": "2017-07-07",
+      "cr_title_en": "Being and Nothingness",
+      "tmdb_tv": 72528,
+      "season": 1,
+      "episode": 1,
+      "tmdb_air_date": "2017-07-08",
+      "tmdb_name_en": "Being and Nothingness",
+      "ar_name": "الوجود والفراغ",
+      "ar_overview": "يعتري كويوكي الندم على فقدان شقيقها وبسبب شوقها لرؤيته تصبح هدفًا للكائنات التي تتغذى على يأس البشر.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GRE5ZMW96",
+      "cr_season": 1,
+      "cr_episode": 2,
+      "cr_label": "2",
+      "cr_air_date": "2017-07-14",
+      "cr_title_en": "Memory and Reminiscence",
+      "tmdb_tv": 72528,
+      "season": 1,
+      "episode": 2,
+      "tmdb_air_date": "2017-07-14",
+      "tmdb_name_en": "Memory and Reminiscence",
+      "ar_name": "ذكرى وتذكّر",
+      "ar_overview": "يصادف فيكتو من كان يسعى للانتقام منه طوال هذه السنين، وتظهر فتاة غامضة لمساعدته",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GRNQZX4XR",
+      "cr_season": 1,
+      "cr_episode": 3,
+      "cr_label": "3",
+      "cr_air_date": "2017-07-21",
+      "cr_title_en": "Twilight of the Idols",
+      "tmdb_tv": 72528,
+      "season": 1,
+      "episode": 3,
+      "tmdb_air_date": "2017-07-21",
+      "tmdb_name_en": "Twilight of the Idols",
+      "ar_name": "شفق المعبود",
+      "ar_overview": "يصل فيكتو والبقية إلى المقر الرئيسي لكرونوس، ويكون بانتظارهم رجل يدعى سنيك، فما الذي سينتظرهم هناك؟",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GYGGZ2W8Y",
+      "cr_season": 1,
+      "cr_episode": 4,
+      "cr_label": "4",
+      "cr_air_date": "2017-07-28",
+      "cr_title_en": "The Concept of Anxiety",
+      "tmdb_tv": 72528,
+      "season": 1,
+      "episode": 4,
+      "tmdb_air_date": "2017-07-28",
+      "tmdb_name_en": "The Concept of Anxiety",
+      "ar_name": "مفهوم القلق",
+      "ar_overview": "يتفاجأ فيكتو بمعرفته أنّ الفتاة التي التقته للتو هي أيسريدر، ذرية إله الزمن كرونوس الوحيدة، والتي تبدأ بمقاتلته فجأة، فمن سيكون المنتصر؟",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GYQ4Z0M96",
+      "cr_season": 1,
+      "cr_episode": 5,
+      "cr_label": "5",
+      "cr_air_date": "2017-08-04",
+      "cr_title_en": "Beyond Good and Evil",
+      "tmdb_tv": 72528,
+      "season": 1,
+      "episode": 5,
+      "tmdb_air_date": "2017-08-04",
+      "tmdb_name_en": "Beyond Good and Evil",
+      "ar_name": "ما بعد الخير والشر",
+      "ar_overview": "يستمر قتال بليز وكيري، وقتال فيكتو وأيسريدر، وأثناء ذلك لا تكف أيسريدر عن الشك فيما إن كان فيكتو يستحق يونيك أم لا.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GRQ4Z212Y",
+      "cr_season": 1,
+      "cr_episode": 6,
+      "cr_label": "6",
+      "cr_air_date": "2017-08-11",
+      "cr_title_en": "Will and Representation",
+      "tmdb_tv": 72528,
+      "season": 1,
+      "episode": 6,
+      "tmdb_air_date": "2017-08-11",
+      "tmdb_name_en": "Will and Representation",
+      "ar_name": "الإرادة والنيابة",
+      "ar_overview": "يبدأ فيكتو بالبحث في سجلات ماضيه، ولكن بما أنّها عبارة عن شفرات، فسيتوجب عليها فكها كلها، والقيام بهذا صعبٌ للغاية.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GRE5ZZD06",
+      "cr_season": 1,
+      "cr_episode": 7,
+      "cr_label": "7",
+      "cr_air_date": "2017-08-18",
+      "cr_title_en": "The Poverty of Philosophy",
+      "tmdb_tv": 72528,
+      "season": 1,
+      "episode": 7,
+      "tmdb_air_date": "2017-08-17",
+      "tmdb_name_en": "The Poverty of Philosophy",
+      "ar_name": "بؤس الفلسفة",
+      "ar_overview": "تواجه المجموعة عدوًا يتحكم بشيطان زمن وهم على متن الطائرة متوجهين نحو كوجور، ويواجهون صعوبة بمواجهته نظرًا لمكانهم.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G609E03V6",
+      "cr_season": 1,
+      "cr_episode": 8,
+      "cr_label": "8",
+      "cr_air_date": "2017-08-25",
+      "cr_title_en": "Fact and Fiction",
+      "tmdb_tv": 72528,
+      "season": 1,
+      "episode": 8,
+      "tmdb_air_date": "2017-08-24",
+      "tmdb_name_en": "Fact and Fiction",
+      "ar_name": "الحقيقة والخيال",
+      "ar_overview": "يصل فيكتو والبقيّة إلى كوجور أخيرًا، بلدة فيكتو الأم، ويتفاجأ فيكتو بمصادفة والدته المتوفاة أمامه فجأة، فما سبب وجودها؟",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GYJQZPM26",
+      "cr_season": 1,
+      "cr_episode": 9,
+      "cr_label": "9",
+      "cr_air_date": "2017-09-01",
+      "cr_title_en": "Responsibility and Principle",
+      "tmdb_tv": 72528,
+      "season": 1,
+      "episode": 9,
+      "tmdb_air_date": "2017-08-31",
+      "tmdb_name_en": "Responsibilty and Principle",
+      "ar_name": "المبدأ والمسؤوليّة",
+      "ar_overview": "تسوء حالة والدة فيكتو فجأة، ويستنجد أليكساندر لأيّ شخص للمساعدة، ولكنها تحتاج فصيلة دم نادرة لا تتواجد إلا في كل شخص من 2000 شخص، فهل سيتمكنون من إنقاذها؟",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=0.98"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G6Q4Z10ER",
+      "cr_season": 1,
+      "cr_episode": 10,
+      "cr_label": "10",
+      "cr_air_date": "2017-09-08",
+      "cr_title_en": "Conjectures and Refutations",
+      "tmdb_tv": 72528,
+      "season": 1,
+      "episode": 10,
+      "tmdb_air_date": "2017-09-07",
+      "tmdb_name_en": "Conjectures and Refutations",
+      "ar_name": "التخمين والتفنيد",
+      "ar_overview": "يصادف كيري وبليز ومينا عدوان في الغابة بعد استنتاجات كيري، ويبقى فيكتو في المدينة باحثًا عن الإجابة، ويتقاتل كلًا من مينا وبليز مع العدوان.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GY19PKMQR",
+      "cr_season": 1,
+      "cr_episode": 11,
+      "cr_label": "11",
+      "cr_air_date": "2017-09-15",
+      "cr_title_en": "The Transcendence of the Ego",
+      "tmdb_tv": 72528,
+      "season": 1,
+      "episode": 11,
+      "tmdb_air_date": "2017-09-16",
+      "tmdb_name_en": "The Transcendence of the Ego",
+      "ar_name": "تجاوز الذات",
+      "ar_overview": "تقاتل مينا كيوسكي المُتحكم بالثعبان، ويقاتل بليز رايكو ويُصدم بحقيفته الغير متوقعة، وفي تلك الأثناء، يواصل كيري قتاله مع آيكس العدو الأقوى في أثناء تيهان فيكتو في أفكاره.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G65VGPGQ6",
+      "cr_season": 1,
+      "cr_episode": 12,
+      "cr_label": "12",
+      "cr_air_date": "2017-09-22",
+      "cr_title_en": "Process and Reality",
+      "tmdb_tv": 72528,
+      "season": 1,
+      "episode": 12,
+      "tmdb_air_date": "2017-09-23",
+      "tmdb_name_en": "Process and Reality",
+      "ar_name": "المنهج والواقع",
+      "ar_overview": "يقتنع فيكتو أخيرًا بفكرة ترك زمن والداه يمضي، ويقرر أن يُنهي آيكس وينهي تلاعبه بوالداه.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GRNQKPMXR",
+      "cr_season": 1,
+      "cr_episode": 13,
+      "cr_label": "13",
+      "cr_air_date": "2017-09-29",
+      "cr_title_en": "Fantasy Future",
+      "tmdb_tv": 72528,
+      "season": 1,
+      "episode": 13,
+      "tmdb_air_date": "2017-09-30",
+      "tmdb_name_en": "Fantasy Future",
+      "ar_name": "المستقبل الخيالي",
+      "ar_overview": "بعد تحوّل آيكس إلى هيئته الحقيقيّة، لا يستطيع الثلاثة مجاراته أبدًا، إلى أن تراود فيكتو فكرة قد تنهي حياته.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ],
+  "needs_review": [],
+  "unmatched": [],
+  "already_done": 0,
+  "specials_skipped": [],
+  "canon_map": ""
+}

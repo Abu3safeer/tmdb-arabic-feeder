@@ -1,0 +1,659 @@
+{
+  "version": 1,
+  "name": "the-faraway-paladin",
+  "source": "crunchyroll",
+  "series_id": "GEXH3W8G1",
+  "series_slug": "the-faraway-paladin",
+  "series_title": "The Faraway Paladin",
+  "tmdb_tv": 123525,
+  "tmdb_name": "The Faraway Paladin",
+  "tmdb_popularity": 22.59,
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T06:40:08+00:00",
+  "stats": {
+    "to_fill": 24,
+    "needs_review": 0,
+    "unmatched": 0,
+    "already_done": 0,
+    "no_arabic_text": 0,
+    "specials_skipped": 1
+  },
+  "entries": [
+    {
+      "cr_episode_id": "G0DUN92J4",
+      "cr_season": 1,
+      "cr_episode": 1,
+      "cr_label": "1",
+      "cr_air_date": "2021-10-09",
+      "cr_title_en": "The Boy from the City of the Dead",
+      "tmdb_tv": 123525,
+      "season": 1,
+      "episode": 1,
+      "tmdb_air_date": "2021-10-09",
+      "tmdb_name_en": "The Boy from the City of the Dead",
+      "ar_name": "الفتى من مدينة الموتى",
+      "ar_overview": "يستيقظ ويل كطفل رضيع في عالم آخر ليتفاجأ باحتضان هيكل عظمي ومومياء وشبح له! بذكريات ضبابيّة ومُبهمة عن حياته السّابقة، يتساءل ويل عمّا أوصله إلى هنا. يعلّمه الموتى الأحياء الثّلاثة كلّ ما يمكن تعليمه ويربّونه، لكن يبدو أنّ هناك بعض الأمور التي ما زالوا يتكتّمون عنها ويبقونها سرّاً عنه.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GEVUZ87N4",
+      "cr_season": 1,
+      "cr_episode": 2,
+      "cr_label": "2",
+      "cr_air_date": "2021-10-16",
+      "cr_title_en": "The Wandering Sage",
+      "tmdb_tv": 123525,
+      "season": 1,
+      "episode": 2,
+      "tmdb_air_date": "2021-10-16",
+      "tmdb_name_en": "The Wandering Sage",
+      "ar_name": "الحكيم الهائم",
+      "ar_overview": "يصلّي ويل مع ماري الصّلاة الصّامتة لأمّ الأرض لمدّة خمسة أيّام. وبعدها يكثّف غاس دروسه وتعليمه أكثر فأكثر. بينما يقوم بلود بأخذ ويل إلى تحت أرض المدينة المُدمّرة ليدرّبه على مواجهة خصوم أقوى. لكن يلاحظ ويل أنّ أمراً غامضاً مُريباً ما يُحيط بغاس.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G7PU4W7JZ",
+      "cr_season": 1,
+      "cr_episode": 3,
+      "cr_label": "3",
+      "cr_air_date": "2021-10-23",
+      "cr_title_en": "Payday",
+      "tmdb_tv": 123525,
+      "season": 1,
+      "episode": 3,
+      "tmdb_air_date": "2021-10-23",
+      "tmdb_name_en": "Payday",
+      "ar_name": "يوم الدّفع",
+      "ar_overview": "يصل ويل لسنّ البلوغ وحان الوقت أخيراً للنزال الاختباري الأخير بينه وبين بلود. بعد انتهاء الاختبار بينه وبين بلود، يروي بلود وماري قصّة الملك الرّفيع وملك ملوك الشّيطان الّذي اجتاح قارّة ساوثمارك وعن العقد الّذي أبرموه مع الإله ستاغنيت.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G9DUED0GJ",
+      "cr_season": 1,
+      "cr_episode": 4,
+      "cr_label": "4",
+      "cr_air_date": "2021-10-30",
+      "cr_title_en": "The Goddess of the Divine Torch",
+      "tmdb_tv": 123525,
+      "season": 1,
+      "episode": 4,
+      "tmdb_air_date": "2021-10-30",
+      "tmdb_name_en": "The Goddess of the Divine Torch",
+      "ar_name": "إلاهة الشّعلة القدسيّة",
+      "ar_overview": "قبل أن يتمكّن ستاغنيت من بلود وماري، يتصدّى له غاس حيث تندلع معركة شرسة بينهما وينجح غاس في نهاية المطاف من إبعاد خطر ستاغنيت مؤقتاً. يبدأ ويل بجلد ذاته وحياته التي لا قيمة لها سواء الحياة السابقة أو الحياة الحالية. إلاهة النّور غريسفيل تمنحه الهداية.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GX9UQKEZ5",
+      "cr_season": 1,
+      "cr_episode": 5,
+      "cr_label": "5",
+      "cr_air_date": "2021-11-06",
+      "cr_title_en": "The Helmet of Will",
+      "tmdb_tv": 123525,
+      "season": 1,
+      "episode": 5,
+      "tmdb_air_date": "2021-11-06",
+      "tmdb_name_en": "The Helmet of Will",
+      "ar_name": "خوذة الإرادة",
+      "ar_overview": "بعد أن أدرك ويل بأنّ هدف ستاغنيت هو بلود وماري وغاس وأنّه كان يتحايل عليه ويوهمه بأنّ هدفه هو، يهمّ مُسرعاً نحو المعبد ليتصدّى لستاغنيت بقوّة الإلاهة غريسفيل. هل يتمكّن من التصدّي لستاغنيت؟ وما السرّ وراء اسم ويليام؟",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G4VUQM582",
+      "cr_season": 1,
+      "cr_episode": 6,
+      "cr_label": "6",
+      "cr_air_date": "2021-11-13",
+      "cr_title_en": "Archer of Beast Woods",
+      "tmdb_tv": 123525,
+      "season": 1,
+      "episode": 6,
+      "tmdb_air_date": "2021-11-13",
+      "tmdb_name_en": "Archer of Beast Woods",
+      "ar_name": "نشّاب غابة الوحوش",
+      "ar_overview": "أثناء تجوّل ويليام في غابة الوحوش، يلتقي ويتعرّف على مينيلدور، صيّاد نشّاب يعمل على اصطياد الحيوانات في الغابة ويقتات منها. ينزل وحي على ويليام بأنّ قرية مجاورة على وشك أن تتعرّض لهجوم، فإذا به ينطلق نحو تلك القرية فيتفاجأ بأنّ المُهاجِم هو مينيلدور دون سواه.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G14U4X7GG",
+      "cr_season": 1,
+      "cr_episode": 7,
+      "cr_label": "7",
+      "cr_air_date": "2021-11-20",
+      "cr_title_en": "Traumatic Memory",
+      "tmdb_tv": 123525,
+      "season": 1,
+      "episode": 7,
+      "tmdb_air_date": "2021-11-20",
+      "tmdb_name_en": "Traumatic Memory",
+      "ar_name": "ذكرى صادمة",
+      "ar_overview": "يتوجّه ويليام ومينيل إلى قرية مينيل والّتي أبادها الشّياطين ويقاتلان هناك الشّياطين والوحوش الشيطانيّة. تتعزّز الروابط بين ويليام ومينيل ويكتشف مينيل الجانب الجيّد والوجه المشرق من ويليام وكذلك الأمر بالنسبة لويليام، حيث يكتشف ماضي مينيل المؤلم.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GN7UDWMV1",
+      "cr_season": 1,
+      "cr_episode": 8,
+      "cr_label": "8",
+      "cr_air_date": "2021-12-04",
+      "cr_title_en": "Songs of Heroism",
+      "tmdb_tv": 123525,
+      "season": 1,
+      "episode": 8,
+      "tmdb_air_date": "2021-12-04",
+      "tmdb_name_en": "Songs of Heroism",
+      "ar_name": "أغاني البطولة",
+      "ar_overview": "أثناء ترحال ويليام ومينيل، يسمعان صوت نجدة من بائع متجوّل وطفلة هالفلينغ يهربان من قرد عملاق. ينقذهما ويليام ثمّ يتعرّفان عليهما. الطفلة المغنّية والشّاعرة بي والبائع المتجوّل أنطونيو. ما قصّتهما يا ترى؟ وما سبب تردّد أصداء بطولات بلوم وماري وغاس في كلّ مكان؟",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GK9U38EDE",
+      "cr_season": 1,
+      "cr_episode": 9,
+      "cr_label": "9",
+      "cr_air_date": "2021-12-11",
+      "cr_title_en": "Whitesails",
+      "tmdb_tv": 123525,
+      "season": 1,
+      "episode": 9,
+      "tmdb_air_date": "2021-12-11",
+      "tmdb_name_en": "Whitesails",
+      "ar_name": "وايت سيلز",
+      "ar_overview": "يصل ويليام ومينيل وبي وطونيو إلى وايت سيلز أخيراً. يذهب ويليام لزيارة المعبد هناك حيث يلتقي برئيس المعبد. في وقت لاحق، يشنّ وايفرن هجوماً على وايت سيلز وبشكل مفاجئ ليتصدّى له كلّ من ويليام ومينيل.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GMKUX51Q9",
+      "cr_season": 1,
+      "cr_episode": 10,
+      "cr_label": "10",
+      "cr_air_date": "2021-12-18",
+      "cr_title_en": "Renowned Glory",
+      "tmdb_tv": 123525,
+      "season": 1,
+      "episode": 10,
+      "tmdb_air_date": "2021-12-18",
+      "tmdb_name_en": "Renowned Glory",
+      "ar_name": "مجد مرموق",
+      "ar_overview": "يغضب رئيس المعبد، باغلي، من وليّ العهد إيثيبالد وذلك لأنّه استدعى ويليام إلى قصره دون إذن من رئيس المعبد. يقرّر إيثيبالد أن يعيّن ويليام فارساً ويعلن ذلك رسميّاً ليصبح ويليام بعدها جزءاً من المعبد أيضاً وينال البركات فيه. لتحقيق هدفه، يبحث ويليام ومينيل عن مُغامرين أكفياء يرافقونهم في رحلتهم للقضاء على زعيم الشّياطين في غابة الوحوش.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GVWU0PMWX",
+      "cr_season": 1,
+      "cr_episode": 11,
+      "cr_label": "11",
+      "cr_air_date": "2021-12-25",
+      "cr_title_en": "Valley of Despair",
+      "tmdb_tv": 123525,
+      "season": 1,
+      "episode": 11,
+      "tmdb_air_date": "2021-12-25",
+      "tmdb_name_en": "Valley of Despair",
+      "ar_name": "وادي اليأس",
+      "ar_overview": "يسمع ريستوف عن فقدان مجموعة بيب التي ذهبت للاستكشاف والتحرّي وتأخّرت في العودة. ريستوف يخبر ويليام فيقرّر ويليام جمع فريقه والانطلاق بحثاً عن الفريق المفقود. يصلون إلى مكان يجدون فيه جثث بيب والآخرين ملقاة في الأرض وبصورة بشعة فإذا بهم يقعون في فخّ الوحوش الشيطانيّة ومن بينهم الكيمايرا.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G31UX7NW2",
+      "cr_season": 1,
+      "cr_episode": 12,
+      "cr_label": "12",
+      "cr_air_date": "2022-01-03",
+      "cr_title_en": "The Faraway Paladin",
+      "tmdb_tv": 123525,
+      "season": 1,
+      "episode": 12,
+      "tmdb_air_date": "2022-01-03",
+      "tmdb_name_en": "The Faraway Paladin",
+      "ar_name": "الفارس البعيد",
+      "ar_overview": "يقرّر ويل الذهاب بمفرده بعد أن ارتأى أنّ بذهابه مع مُغامرين آخرين، سيُعرّضهم لأذى. لكن يمنعه مينيلدور من القيام بذلك ويعترض على ذهابه وحيداً. يقتنع ويل أخيراً ثمّ يحشد قوّاته من جديد بمن فيهم مينيلدور وريستوف ويتوجّهون لمواجهة الكيمايرا. فهل يتمكّنون منه هذه المرّة.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GN7UD2PQK",
+      "cr_season": 2,
+      "cr_episode": 1,
+      "cr_label": "1",
+      "cr_air_date": "2023-10-07",
+      "cr_title_en": "The Paladin and the Troubadour",
+      "tmdb_tv": 123525,
+      "season": 2,
+      "episode": 1,
+      "tmdb_air_date": "2023-10-07",
+      "tmdb_name_en": "The Paladin and the Troubadour",
+      "ar_name": "الفارس والشّاعرة المُتجوِّلة",
+      "ar_overview": "يذهب ويل والشّاعرة المُتجوّلة بي في رحلة إلى الأكاديميّة وذلك بطلب من بي. لكن يجدان صعوبة في دخول الأكاديميّة ويعلقان في الغابة المُحيطة. يصادفان رجلاً عجوزاً يدّعي بأنّه حارس حدود الأكاديميّة.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GK9U3M51N",
+      "cr_season": 2,
+      "cr_episode": 2,
+      "cr_label": "2",
+      "cr_air_date": "2023-10-14",
+      "cr_title_en": "The Mad Forest",
+      "tmdb_tv": 123525,
+      "season": 2,
+      "episode": 2,
+      "tmdb_air_date": "2023-10-14",
+      "tmdb_name_en": "The Mad Forest",
+      "ar_name": "الغابة المجنونة",
+      "ar_overview": "تطرأ تغيُّرات غريبة على الغابة وهي عدم تواتُر فصول السّنة كما ينبغي، وبالتّالي كساد في الحصاد. يتحرّى ويل ومينيل حول الأمر فإذا بمشكلة يواجهها حاكم السّنديان في نقل السّلطة الملكيّة على الغابة إلى حاكم البهشيّة. ما السّبب الّذي يمنعه من ذلك يا تُرى؟ وما هي القوّة الّتي يحصل عليها مينيل؟ وماذا يريد وليّ العهد أيثيل من ويل يا تُرى؟",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G50UZX7QZ",
+      "cr_season": 2,
+      "cr_episode": 3,
+      "cr_label": "3",
+      "cr_air_date": "2023-10-21",
+      "cr_title_en": "The Last King",
+      "tmdb_tv": 123525,
+      "season": 2,
+      "episode": 3,
+      "tmdb_air_date": "2023-10-21",
+      "tmdb_name_en": "The Last King",
+      "ar_name": "الملِك الأخير",
+      "ar_overview": "يتحلّى عِرق الأقزام بالشّجاعة والقوّة والمهارات الحِرفيّة، وهو عِرق مُهاجِر من جِبال الحديد بعد أن هاجمتهم الشّياطين وكان يقود الأقزامَ مَلِكٌ عظيم يُدعى أورفانغر. أمّا رو، هو واحدٌ من الأقزام، لكن مشكلته، وبعكس بني جلدته، جبان وضعيف الإرادة. يتعرّف عليه ويل بالصّدفة ويقرّر أن يجعله حارساً له.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GWDU8E517",
+      "cr_season": 2,
+      "cr_episode": 4,
+      "cr_label": "4",
+      "cr_air_date": "2023-10-28",
+      "cr_title_en": "The Meaning of Courage",
+      "tmdb_tv": 123525,
+      "season": 2,
+      "episode": 4,
+      "tmdb_air_date": "2023-10-28",
+      "tmdb_name_en": "The Meaning of Courage",
+      "ar_name": "معنى الشّجاعة",
+      "ar_overview": "يتناوب ويل ومينيل على تدريب رو أساسيّات القتال وتعاليم أخرى، بينما يزداد رو قوّة وشجاعة مع كلّ جولة. يجري حديث بين ويل ورو حول معنى الشّجاعة الحقيقيّ. في وقت لاحق، ترِد أنباء عن مشاهدة ميّت حيّ في الغابة. يذهب ويل ورو للتحرّي حول الأمر.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GG1U24381",
+      "cr_season": 2,
+      "cr_episode": 5,
+      "cr_label": "5",
+      "cr_air_date": "2023-11-04",
+      "cr_title_en": "The Messenger in the Burial Chamber",
+      "tmdb_tv": 123525,
+      "season": 2,
+      "episode": 5,
+      "tmdb_air_date": "2023-11-04",
+      "tmdb_name_en": "The Messenger in the Burial Chamber",
+      "ar_name": "الرّسول في حُجرة الدّفن",
+      "ar_overview": "في حجرة الدّفن، ستاغنيت تُخبر ويليام عن تنّين الشرّ القادم فاراكياكا. تُخبره عن طريق بشير بأنّه لن يستطيع هزيمة التنّين بمفرده، الأمر الّذي يؤرق ويليام الّذي لا يريد التّضحية بأحد. يأبى مُحاربو الأقزام إلّا أن يرافقوه في رحلته لاستعادة جبالهم.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G0DUND57E",
+      "cr_season": 2,
+      "cr_episode": 6,
+      "cr_label": "6",
+      "cr_air_date": "2023-11-11",
+      "cr_title_en": "A Brief Return Home",
+      "tmdb_tv": 123525,
+      "season": 2,
+      "episode": 6,
+      "tmdb_air_date": "2023-11-11",
+      "tmdb_name_en": "A Brief Return Home",
+      "ar_name": "عودة قصيرة إلى الدّيار",
+      "ar_overview": "ينطلق ويل وشركاؤه في رحلة إلى الجبال الصّدئة لمقاتلة التنّين فاراكياكا. في الطريق، يعبرون مدينة الموتى، فيقرّر ويل أن يزور موطنه القديم.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GEVUZX491",
+      "cr_season": 2,
+      "cr_episode": 7,
+      "cr_label": "7",
+      "cr_air_date": "2023-11-18",
+      "cr_title_en": "Asleep Beneath the Water",
+      "tmdb_tv": 123525,
+      "season": 2,
+      "episode": 7,
+      "tmdb_air_date": "2023-11-18",
+      "tmdb_name_en": "Asleep Beneath the Water",
+      "ar_name": "نائم تحت الماء",
+      "ar_overview": "بينما يرتاح الفريق في مدينة الموتى، غاس يحذّر ويل من خطورة فاراكياكا ويخبره بأنّه لا بأس من التّراجع. لكن ويل كان قد اتّخذ قراره ولا رجوع عنه. كلّ ما يستطيع غاس فعله هو إسداء نصيحة له.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G7PU4MXQK",
+      "cr_season": 2,
+      "cr_episode": 8,
+      "cr_label": "8",
+      "cr_air_date": "2023-11-25",
+      "cr_title_en": "The Land of Flowers",
+      "tmdb_tv": 123525,
+      "season": 2,
+      "episode": 8,
+      "tmdb_air_date": "2023-11-25",
+      "tmdb_name_en": "The Land of Flowers",
+      "ar_name": "أرض الزُّهور",
+      "ar_overview": "طاقم ويل ينقذ داين، وهي إيلف، من هجوم هيدرا. تخبرهم داين بأنّ الجوّ الخانق للتنّين قد لوّث موطن لوثدور وأمرضَ سكّانه، لذا يقرّر ويل أن يذهب إلى هناك ويعالجهم.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G9DUE518X",
+      "cr_season": 2,
+      "cr_episode": 9,
+      "cr_label": "9",
+      "cr_air_date": "2023-12-02",
+      "cr_title_en": "A Warrior's Fire",
+      "tmdb_tv": 123525,
+      "season": 2,
+      "episode": 9,
+      "tmdb_air_date": "2023-12-02",
+      "tmdb_name_en": "A Warrior's Fire",
+      "ar_name": "نار مُحارِب",
+      "ar_overview": "يتقدّم ويل وشركاؤه عبر المعابر تحت الأرض والمهجورة بواسطة الأقزام دون ذرّة مقاومة. بعد أن فاجأهم عدم تعرّضهم لأي هجوم بواسطة الشّياطين، يصلون إلى قاعة الحجر حيث يعثرون على بقايا المُحاربين الأقزام الّذين دافعوا عن أرضهم حتّى الموت.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GX9UQJP5K",
+      "cr_season": 2,
+      "cr_episode": 10,
+      "cr_label": "10",
+      "cr_air_date": "2023-12-09",
+      "cr_title_en": "The Lord of the Rust Mountains",
+      "tmdb_tv": 123525,
+      "season": 2,
+      "episode": 10,
+      "tmdb_air_date": "2023-12-09",
+      "tmdb_name_en": "The Lord of the Rust Mountains",
+      "ar_name": "حاكِم الجِبال الصّدِئة",
+      "ar_overview": "عندما يواجه فريقُ ويل القوّة القاهرة لتنّين فاراكياكا، يستعدّون لمعركة حتّى الموت... لكن بعدها يعرض التنّينُ فجأة أن يصبح خادم ويل. ما الّذي يفكّر فيه فاراكياكا، وما الخيار الّذي سيختاره ويل؟",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G4VUQ1ENX",
+      "cr_season": 2,
+      "cr_episode": 11,
+      "cr_label": "11",
+      "cr_air_date": "2023-12-16",
+      "cr_title_en": "The Evil Dragon and the Goddess",
+      "tmdb_tv": 123525,
+      "season": 2,
+      "episode": 11,
+      "tmdb_air_date": "2023-12-16",
+      "tmdb_name_en": "The Evil Dragon and the Goddess",
+      "ar_name": "تنّين الشرّ والإلاهة",
+      "ar_overview": "المعركة بين ويل وفاراكياكا تستعرّ. ويل قد استنفد قوّته واستنزف المانا خاصّته، شركاؤه قد سقطوا، وسلاحه المُحبّب، القمر الشّاحب، قد انكسر. ثمّ في خضمّ الورطة...",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G14U49WN2",
+      "cr_season": 2,
+      "cr_episode": 12,
+      "cr_label": "12",
+      "cr_air_date": "2023-12-23",
+      "cr_title_en": "Calldawn",
+      "tmdb_tv": 123525,
+      "season": 2,
+      "episode": 12,
+      "tmdb_air_date": "2023-12-23",
+      "tmdb_name_en": "Calldawn",
+      "ar_name": "كولدون",
+      "ar_overview": "عندما بدا أنّ قدر ويل يُختّم، تظهر ستاغنيت وتبعث سكّان بلد الحديد السّابقين. غريسفيل تنقل أرواحهم إلى ويل، لتمدّه بالشّجاعة لمواجهة فاراكياكا من جديد. تبلغ معركة ويل الملحميّة ذروتها...",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=0d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ],
+  "needs_review": [],
+  "unmatched": [],
+  "already_done": 0,
+  "specials_skipped": [
+    {
+      "cr_episode_id": "GJWU2JWE9",
+      "cr_label": "7.5",
+      "season_title": "The Faraway Paladin",
+      "air_date": "2021-11-27"
+    }
+  ],
+  "canon_map": ""
+}

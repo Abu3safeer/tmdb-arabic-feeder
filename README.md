@@ -27,3 +27,7 @@ Feeds **Arabic (ar-SA) episode titles and overviews** into TMDB from official so
 - **Catalog backfill** (`catalog_backfill.yml`): plans the next N catalog shows, then runs them
 
 Secrets: `TMDB_USERNAME`, `TMDB_PASSWORD`, `TMDB_API_KEY`.
+
+## Whole Crunchyroll catalog (map first, then queue)
+- `build_all_crunchyroll_plans.py` (run locally, read-only): maps every Arabic Crunchyroll series to TMDB and writes `plans/crunchyroll/<slug>.json` (only shows with >= 1 verified missing episode) + `plans/crunchyroll_index.json` (most popular first). Uncertain shows -> `state/unmatched_shows.json` (fix with `data/show_overrides.json`), shows without a main Arabic title -> `state/missing_show_titles.json`, progress -> `state/plan_build_progress.json`.
+- **Crunchyroll queue** (`run_crunchyroll_queue.yml`): `run_queue.py` fills the index in order (3 s after each save), commits `state/` every 50 saves, and starts the next run itself while episodes remain (no chaining after HTTP 429, a login failure, 3 errors in a row or a run with no progress).

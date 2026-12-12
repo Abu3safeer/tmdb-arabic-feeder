@@ -1,0 +1,80 @@
+{
+  "version": 1,
+  "name": "gakuen-handsome",
+  "source": "crunchyroll",
+  "series_id": "G64901MJY",
+  "series_slug": "gakuen-handsome",
+  "series_title": "Gakuen Handsome",
+  "tmdb_tv": 68088,
+  "tmdb_name": "Gakuen Handsome",
+  "tmdb_popularity": 5.3798,
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T06:39:26+00:00",
+  "stats": {
+    "to_fill": 2,
+    "needs_review": 0,
+    "unmatched": 0,
+    "already_done": 0,
+    "no_arabic_text": 10,
+    "specials_skipped": 0
+  },
+  "entries": [
+    {
+      "cr_episode_id": "G6MG1DPZ6",
+      "cr_season": 1,
+      "cr_episode": 1,
+      "cr_label": "1",
+      "cr_air_date": "2016-10-04",
+      "cr_title_en": "Welcome to Baramon High School",
+      "tmdb_tv": 68088,
+      "season": 1,
+      "episode": 1,
+      "tmdb_air_date": "2016-10-03",
+      "tmdb_name_en": "Welcome to Baramon High School",
+      "ar_name": "مرحبًا بك في ثانوية بارامون",
+      "ar_overview": "بسبب انتقال والديه إزّاء العمل، ينتقل يوشيكي إلى ثانوية أولاد. ثانوية بارامون، حيث يلتقي ثانيةً بصديق طفولته الذي لم يره منذ سبع سنوات. تاكويا ويلتقي بمعلمه الجانح تيروهيكو سايونجي!",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GR2PW1EJR",
+      "cr_season": 1,
+      "cr_episode": 2,
+      "cr_label": "2",
+      "cr_air_date": "2016-10-10",
+      "cr_title_en": "Full Of Excitement! Baramon High School",
+      "tmdb_tv": 68088,
+      "season": 1,
+      "episode": 2,
+      "tmdb_air_date": "2016-10-09",
+      "tmdb_name_en": "Full Of Excitement! Baramon High School",
+      "ar_name": "غاية في الحماس! ثانوية بارامون",
+      "ar_overview": "مضى أسبوع على انضمام يوشيكي إلى ثانوية بارامون. يدخل في الصورة رئيس مجلس الطلبة الأنيق رينجي كاغامي وقائد فريق كرة القدم، ساكويا ميتسوروغي، ما جعل حياة الثانوية مثيرة أكثر!",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ],
+  "needs_review": [],
+  "unmatched": [],
+  "already_done": 0,
+  "specials_skipped": [],
+  "canon_map": ""
+}

@@ -1,0 +1,652 @@
+{
+  "version": 1,
+  "name": "my-love-story",
+  "source": "crunchyroll",
+  "series_id": "G6MGPGZ86",
+  "series_slug": "my-love-story",
+  "series_title": "MY love STORY!!",
+  "tmdb_tv": 62565,
+  "tmdb_name": "My Love Story!!",
+  "tmdb_popularity": 18.1483,
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T06:39:38+00:00",
+  "stats": {
+    "to_fill": 24,
+    "needs_review": 0,
+    "unmatched": 0,
+    "already_done": 0,
+    "no_arabic_text": 0,
+    "specials_skipped": 0
+  },
+  "entries": [
+    {
+      "cr_episode_id": "G63VMVXMY",
+      "cr_season": 1,
+      "cr_episode": 1,
+      "cr_label": "1",
+      "cr_air_date": "2015-04-08",
+      "cr_title_en": "My Story",
+      "tmdb_tv": 62565,
+      "season": 1,
+      "episode": 1,
+      "tmdb_air_date": "2015-04-09",
+      "tmdb_name_en": "My Story",
+      "ar_name": "قصتي",
+      "ar_overview": "غودا تاكيو تلميذ في السنة الأولى من الثانوية، طوله متران ويزن 120 كغ، وهو شاب ساذج وصريح. في يوم ما، سينقذ تلميذة في الثانوية من متحرش في القطار وسيُعجَب بها في اليوم التالي حيث ستأتي لشكره، ولكنه سيظن أنها أُعجبت بصديقه الوسيم سونا بدلا عنه...",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GR2PEP9MR",
+      "cr_season": 1,
+      "cr_episode": 2,
+      "cr_label": "2",
+      "cr_air_date": "2015-04-15",
+      "cr_title_en": "My Romance",
+      "tmdb_tv": 62565,
+      "season": 1,
+      "episode": 2,
+      "tmdb_air_date": "2015-04-16",
+      "tmdb_name_en": "My Romance",
+      "ar_name": "حبي",
+      "ar_overview": "يتواصل تاكيو وياماتو عبر الرسائل النصية. يخفق قلب تاكيو بشدة كلما توصل برسالة من ياماتو، لكنه يعتقد أنها معجبة بسونا، لذا أقسم على أن يحقق حلمها.",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GRZXDXZKY",
+      "cr_season": 1,
+      "cr_episode": 3,
+      "cr_label": "3",
+      "cr_air_date": "2015-04-22",
+      "cr_title_en": "My Blue Ogre",
+      "tmdb_tv": 62565,
+      "season": 1,
+      "episode": 3,
+      "tmdb_air_date": "2015-04-23",
+      "tmdb_name_en": "My Blue Ogre",
+      "ar_name": "غولي الأزرق",
+      "ar_overview": "يلتقي تاكيو وياماتو بمفردهما أخيرًا، إلا أن تاكيو يعتقد أن ياماتو بحاجة إلى نصيحة للاقتراب من سوناكاوا، وحينها يتفاجأ عندما تبدأ ياماتو بالبكاء",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G6Q4Q4Z2R",
+      "cr_season": 1,
+      "cr_episode": 4,
+      "cr_label": "4",
+      "cr_air_date": "2015-04-29",
+      "cr_title_en": "My Boyfriend",
+      "tmdb_tv": 62565,
+      "season": 1,
+      "episode": 4,
+      "tmdb_air_date": "2015-04-30",
+      "tmdb_name_en": "My Boyfriend",
+      "ar_name": "حبيبي",
+      "ar_overview": "اتضح أن ياماتو ليست معجبة بسوناكاوا بل بتاكيو! قلب تاكيو على وشك الانفجار فرحا بامتلاكه لحبيبة للمرة الأولى في حياته، لكن قوة تاكيو سيُختَبَر بعد وقوع حادثة مهولة خلال لقاء عزّاب بين أصدقاءه وصديقات ياماتو...",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GYWE2E88Y",
+      "cr_season": 1,
+      "cr_episode": 5,
+      "cr_label": "5",
+      "cr_air_date": "2015-05-06",
+      "cr_title_en": "I'm Dense",
+      "tmdb_tv": 62565,
+      "season": 1,
+      "episode": 5,
+      "tmdb_air_date": "2015-05-07",
+      "tmdb_name_en": "I'm Dense",
+      "ar_name": "أنا بليد",
+      "ar_overview": "يلتقي تاكيو وياماتو في القطار الصباحي لأول مرة، حيث يفوّت تاكيو محطته خلال مساعدته لياماتو للنزول من القطار مما أثار إعجاب كوريهارا الذي صوره ونشر الفيديو في الصف.تعود أخت سونا الكبرى بعد طول سفر لتكتشف أن غودا يملك حبيبة، وهذا جعلها تغضب ولا تتقبل الأمر لذا أرادت ملاقاة ياماتو، وعندها تكتشف أن ياماتو تخفي سرًا ما",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GR09G9E0R",
+      "cr_season": 1,
+      "cr_episode": 6,
+      "cr_label": "6",
+      "cr_air_date": "2015-05-13",
+      "cr_title_en": "My Wish",
+      "tmdb_tv": 62565,
+      "season": 1,
+      "episode": 6,
+      "tmdb_air_date": "2015-05-14",
+      "tmdb_name_en": "My Wish",
+      "ar_name": "أمنيتي",
+      "ar_overview": "تواجه آي ياماتو مباشرة وتسألها عن السر الذي تخفيه عن تاكيو كن فتخبرها أنها ليست الفتاة البريئة التي يظنها تاكيو، وبعد حوار قصير تفنعها آي بإخبار تاكيو بالحقيقة، وهذ ما ستفعله ياماتو حيث ستسرع نحو منزل تاكيو",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GR75K5N3Y",
+      "cr_season": 1,
+      "cr_episode": 7,
+      "cr_label": "7",
+      "cr_air_date": "2015-05-20",
+      "cr_title_en": "My Strength",
+      "tmdb_tv": 62565,
+      "season": 1,
+      "episode": 7,
+      "tmdb_air_date": "2015-05-21",
+      "tmdb_name_en": "My Strength",
+      "ar_name": "قوّتي",
+      "ar_overview": "في طريق عودة تاكيو وسونا وياماتو، يظهر تلميذان بلباس نادي الجودو، ويطلبان من تاكيو مساعدتهما بالاضمام إلى النادي من أجل خوض مباراة مهمة ضد غريمة ثانوية شوي، فيوافق تاكيو ويبدأ تمارينه من أجل المباراة، وهذه التمارين ستمنع ياماتو وتاكيو من اللقاء لمدة شهر",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G6X0308PY",
+      "cr_season": 1,
+      "cr_episode": 8,
+      "cr_label": "8",
+      "cr_air_date": "2015-05-27",
+      "cr_title_en": "My Friend",
+      "tmdb_tv": 62565,
+      "season": 1,
+      "episode": 8,
+      "tmdb_air_date": "2015-05-28",
+      "tmdb_name_en": "My Friend",
+      "ar_name": "صديقي",
+      "ar_overview": "تاكيو وسونا يخططان كيف يقضي تاكيو وياماتو عيد ميلادها وشراء هدية لها لكن تاكيو ينصدم بخبر عن سونا",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GY1909PKR",
+      "cr_season": 1,
+      "cr_episode": 9,
+      "cr_label": "9",
+      "cr_air_date": "2015-06-03",
+      "cr_title_en": "My Friend and I",
+      "tmdb_tv": 62565,
+      "season": 1,
+      "episode": 9,
+      "tmdb_air_date": "2015-06-04",
+      "tmdb_name_en": "My Friend and I",
+      "ar_name": "أنا وصديقي",
+      "ar_overview": "الوصف: تظهر كو-ساما على حقيقتها، ويعرف الغاتشامان هيّتها ويريدون القضاء عليها، ماذا قد يحصل مع الناس ومع غيلسادرا وتسوباسا؟",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GYQ4Q4546",
+      "cr_season": 1,
+      "cr_episode": 10,
+      "cr_label": "10",
+      "cr_air_date": "2015-06-10",
+      "cr_title_en": "My Mountain",
+      "tmdb_tv": 62565,
+      "season": 1,
+      "episode": 10,
+      "tmdb_air_date": "2015-06-11",
+      "tmdb_name_en": "My Mountain",
+      "ar_name": "جبلي",
+      "ar_overview": "ياماتو وتاكيو يذهبان للتنزه في الجبل ويضيعان هناك، هل يستطيعان العودة سالمين؟ أم ستواجههم المشاكل",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GRWE2E9MR",
+      "cr_season": 1,
+      "cr_episode": 11,
+      "cr_label": "11",
+      "cr_air_date": "2015-06-17",
+      "cr_title_en": "My Ocean",
+      "tmdb_tv": 62565,
+      "season": 1,
+      "episode": 11,
+      "tmdb_air_date": "2015-06-18",
+      "tmdb_name_en": "My Ocean",
+      "ar_name": "بحري",
+      "ar_overview": "تتفق ياماتو وتاكيو للذهاب إلى الشاطئ رفقة أصدقائهما للمرح، وهنا تحاول ياماتو إثارة إعجاب تاكيو لجعل قلبه يخفق بشدة، فهل ستنجح أم لا؟",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G609G9ZG6",
+      "cr_season": 1,
+      "cr_episode": 12,
+      "cr_label": "12",
+      "cr_air_date": "2015-06-24",
+      "cr_title_en": "My Grades",
+      "tmdb_tv": 62565,
+      "season": 1,
+      "episode": 12,
+      "tmdb_air_date": "2015-06-25",
+      "tmdb_name_en": "My Grades",
+      "ar_name": "علاماتي",
+      "ar_overview": "يلتقي تاكيو وأصدقاؤه بياماتو وصديقاته للتزلج بعد انتهاء الفتيان من دوري لكرة القدم كانوا قد فازوا به، بعد ذلك دار حديث بين ياماتو عن اختيارات الجامعات ياماتو على استعداد لتغيير اختيارها ليلائم اختيار تاكيو في رغبة منها لولوج نفس الجامعة، لكن تاكيو رفض الأمر وقرّر أن يدرس بجدّ ليلج الجامعة التي اختارتها هي والتي يصعب الالتحاق بها، وهنا يساعده سونا وياماتو في الدراسة، فكيف ستكون النتيجة؟",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G675K5DMR",
+      "cr_season": 1,
+      "cr_episode": 13,
+      "cr_label": "13",
+      "cr_air_date": "2015-07-01",
+      "cr_title_en": "Today Is on Me",
+      "tmdb_tv": 62565,
+      "season": 1,
+      "episode": 13,
+      "tmdb_air_date": "2015-07-02",
+      "tmdb_name_en": "Today Is on Me",
+      "ar_name": "اليوم على حسابي",
+      "ar_overview": "MM تظهر شخصية جديدة وهي أودا زميل أخت سونا والذي يحبها، لكنها رفضته بسبب حبها لتاكيو ما جعله يذهب إلى المقهى الذي يعمل به تاكيو لملاقاته، لكن آي تأتي في الوقت المناسب لطرده، لكنه لم يرحل وبقي في المدينة إلى أن سنحت له فرصة الذهاب مع الجميع إى عالم",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GYX030D2R",
+      "cr_season": 1,
+      "cr_episode": 14,
+      "cr_label": "14",
+      "cr_air_date": "2015-07-08",
+      "cr_title_en": "My Jinx",
+      "tmdb_tv": 62565,
+      "season": 1,
+      "episode": 14,
+      "tmdb_air_date": "2015-07-09",
+      "tmdb_name_en": "My Jinx",
+      "ar_name": "نذيري",
+      "ar_overview": "وهناك يستمتعون بوقتهم بينما يبحث أودا عن فرصة لترك تاكيو وآي بمفردها كي تفصح له عن مشاعرها، وبالفعل يجدها، لكن آي رفضت البوح في البداية، وكانت مترددة، إلاّ أنها في النهاية اتخذت قرارًا MM يصل الخمسة إلى عالم",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GR1909PZ6",
+      "cr_season": 1,
+      "cr_episode": 15,
+      "cr_label": "15",
+      "cr_air_date": "2015-07-15",
+      "cr_title_en": "My Girlfriend",
+      "tmdb_tv": 62565,
+      "season": 1,
+      "episode": 15,
+      "tmdb_air_date": "2015-07-16",
+      "tmdb_name_en": "My Girlfriend",
+      "ar_name": "حبيبتي",
+      "ar_overview": "يستعد غودا للمشاركة في المهرجان الرياضي، وياماتو تخشى أن يكون غودا محبوبًا من قبل الفتيات مع أنه أكد لها أنه ليس كذلك، لكن بعد أن قام بمساعدة إحدى زميلاته في التمرين بدأت الأمور تختلف قليلا فقد بدأت زميلته بالاقتراب منه ما زاد من قلق وشكوك ياماتو",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GYNQXQKZY",
+      "cr_season": 1,
+      "cr_episode": 16,
+      "cr_label": "16",
+      "cr_air_date": "2015-07-22",
+      "cr_title_en": "My Disciple",
+      "tmdb_tv": 62565,
+      "season": 1,
+      "episode": 16,
+      "tmdb_air_date": "2015-07-23",
+      "tmdb_name_en": "My Disciple",
+      "ar_name": "تلميذتي",
+      "ar_overview": "يذهب غودا وسونا وياماتو وسايجو إلى مهرجانِ مدرسي حيث تسنح الفرصة لياماتو وسايجو للحديث عن تاكيو، وبعد ذلك اليوم ورغم قول سايجو أنها معجبة بتاكيو كإنسان، إلا أن سوناكاوا يكشفها، وهذا دفعها إلى الاعتراف بمشاعرها الحقيقية لتاكيو",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G6MGPGN56",
+      "cr_season": 1,
+      "cr_episode": 17,
+      "cr_label": "17",
+      "cr_air_date": "2015-07-29",
+      "cr_title_en": "My Christmas",
+      "tmdb_tv": 62565,
+      "season": 1,
+      "episode": 17,
+      "tmdb_air_date": "2015-07-30",
+      "tmdb_name_en": "My Christmas",
+      "ar_name": "ميلادي المجيد",
+      "ar_overview": "يتفق تاكيو وياماتو على الاحتفال بعيد الميلاد رفقة أصدقائه وصديقاتها، وحينها يكتشف كل منهما أن ناناكو وكوريهارا معجبان ببعضهما وأن هذا الأخير يريد طلب مواعدتها، وهنا يحاول كلٌّ من ياماتو وتاكيو مساعدتهما والجمع بينهما",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G63VMV5NY",
+      "cr_season": 1,
+      "cr_episode": 18,
+      "cr_label": "18",
+      "cr_air_date": "2015-08-05",
+      "cr_title_en": "My Birthday",
+      "tmdb_tv": 62565,
+      "season": 1,
+      "episode": 18,
+      "tmdb_air_date": "2015-08-06",
+      "tmdb_name_en": "My Birthday",
+      "ar_name": "عيد ميلادي",
+      "ar_overview": "يصادف يوم عيد ميلاد تاكيو رأس السنة، لذا تخطط ياماتو لعمل عيد ميلاد لا ينساه، فتبدأ بالتفكير فيما ستفعل وأي كعكة ستخبز، وتسأل سونا وأخته عن ذلك، وأيضًا تريد تقبيله في ذلك اليوم، فما الذي سيحدث؟",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GR2PEPQ8R",
+      "cr_season": 1,
+      "cr_episode": 19,
+      "cr_label": "19",
+      "cr_air_date": "2015-08-12",
+      "cr_title_en": "My Mom",
+      "tmdb_tv": 62565,
+      "season": 1,
+      "episode": 19,
+      "tmdb_air_date": "2015-08-13",
+      "tmdb_name_en": "My Mom",
+      "ar_name": "والدتي",
+      "ar_overview": "في هذه الحلقة يبدي تاكيو اهتمامه وقلقه الكبيرين على والدته التي على بعد أيام معدودة على ولادة طفلها الثان، مع أنها لا تنفك تطمئنه أنها بخير، إلى أن اشتد عليها الألم واستدعى ذلك نقلها إلى المستشفى قبل يومين من الولادة",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GRZXDXM3Y",
+      "cr_season": 1,
+      "cr_episode": 20,
+      "cr_label": "20",
+      "cr_air_date": "2015-08-19",
+      "cr_title_en": "My Chocolate",
+      "tmdb_tv": 62565,
+      "season": 1,
+      "episode": 20,
+      "tmdb_air_date": "2015-08-20",
+      "tmdb_name_en": "My Chocolate",
+      "ar_name": "شوكولاتتي",
+      "ar_overview": "يتحمس تاكيو للحصول على شوكولاتة من فتاة معجبة به لأول مرة في حياته مع اقتراب عيد الحب، والذي سيقضيه مع أصدقائه رفقة ياماتو وصديقاتها، لكن في النهاية لم يحصل على ما كان يريد، ما جعله محبطًا",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "G6Q4Q4E4R",
+      "cr_season": 1,
+      "cr_episode": 21,
+      "cr_label": "21",
+      "cr_air_date": "2015-08-26",
+      "cr_title_en": "The Letter and Me",
+      "tmdb_tv": 62565,
+      "season": 1,
+      "episode": 21,
+      "tmdb_air_date": "2015-08-27",
+      "tmdb_name_en": "The Letter and Me",
+      "ar_name": "الرسالة وأنا",
+      "ar_overview": "يكتشف تاكيو هوية الفتاة التي كانت ترسل الشوكولاتة لسونا دون اسم، وتخبره بمشاعرها تجاه سونا، ويقرر تاكيو برفقة ياماتو مساعدتها في إيصال مشاعرها إليه",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GYWE2EJMY",
+      "cr_season": 1,
+      "cr_episode": 22,
+      "cr_label": "22",
+      "cr_air_date": "2015-09-02",
+      "cr_title_en": "The Letter to Me",
+      "tmdb_tv": 62565,
+      "season": 1,
+      "episode": 22,
+      "tmdb_air_date": "2015-09-03",
+      "tmdb_name_en": "The Letter to Me",
+      "ar_name": "رسالة لي",
+      "ar_overview": "يذهب سوناكاوا ويوكيكا وياماتو وتاكيو إلى حديقة الحيوانات كما اتفقوا من قبل، وكالعادة لا يمكن ليوكيكا التحدث مع سوناكاوا في البداية، لكن في النهاية يتغير الحال. بعد ذلك تقرر يوكيكا الاستسلام والخروج من حياة الجميع",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GR09G90GR",
+      "cr_season": 1,
+      "cr_episode": 23,
+      "cr_label": "23",
+      "cr_air_date": "2015-09-09",
+      "cr_title_en": "My Spring Break",
+      "tmdb_tv": 62565,
+      "season": 1,
+      "episode": 23,
+      "tmdb_air_date": "2015-09-10",
+      "tmdb_name_en": "My Spring Break",
+      "ar_name": "عطلة الربيع خاصتي",
+      "ar_overview": "تبدأ ياماتو العمل في محل الحلوى ليسريز المعروف بجودة كعكه العالية، تاكيو هو من شجعها على ذلك، لكن الشكوك تساوره بعد أن علم أنّ صانع الحلوى هناك معجب بياماتو",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "cr_episode_id": "GR75K5JMY",
+      "cr_season": 1,
+      "cr_episode": 24,
+      "cr_label": "24",
+      "cr_air_date": "2015-09-23",
+      "cr_title_en": "My Heart",
+      "tmdb_tv": 62565,
+      "season": 1,
+      "episode": 24,
+      "tmdb_air_date": "2015-09-24",
+      "tmdb_name_en": "My Heart",
+      "ar_name": "قلبي",
+      "ar_overview": "يستعد إيتشينوسي لمسابقته بمساعدة من ياماتو، بينما تاكيو قلق من أن يخسرها، ينوي إيتشينوسي ربح الميدالية الذهبية في المسابقة والإفصاح عن مشاعره لياماتو بعد ذلك بينما يرفض تاكيو أن يدعه يحظى بها",
+      "match_method": "air_date",
+      "verification": [
+        "air_date_diff=1d",
+        "number_same",
+        "title_sim=1.00"
+      ],
+      "canon": null,
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ],
+  "needs_review": [],
+  "unmatched": [],
+  "already_done": 0,
+  "specials_skipped": [],
+  "canon_map": ""
+}
