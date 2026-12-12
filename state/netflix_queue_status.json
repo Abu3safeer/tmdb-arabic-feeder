@@ -4,20 +4,20 @@
   "state": "running",
   "shows_pending": 1869,
   "episodes_pending_at_start": 26709,
-  "filled": 61,
-  "failed": 44,
-  "remaining": 26604,
+  "filled": 74,
+  "failed": 46,
+  "remaining": 26589,
   "current_show": {
-    "title": "Blue Box",
-    "tmdb_tv": 207347,
-    "plan": "plans/netflix/blue-box-81663323.json",
+    "title": "Grifters",
+    "tmdb_tv": 336108,
+    "plan": "plans/netflix/grifters-81942854.json",
     "title_ar": ""
   },
-  "attempted": 105,
+  "attempted": 120,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "207347 S1E21",
-    "result": "filled",
-    "at": "2026-12-12T22:59:50+00:00"
+    "episode": "336108 S1E2",
+    "result": "failed",
+    "at": "2026-12-12T23:03:37+00:00"
   }
 }
