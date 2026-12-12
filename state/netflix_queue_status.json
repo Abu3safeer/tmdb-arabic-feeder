@@ -4,20 +4,20 @@
   "state": "running",
   "shows_pending": 1929,
   "episodes_pending_at_start": 30683,
-  "filled": 26,
+  "filled": 41,
   "failed": 3,
-  "remaining": 30653,
+  "remaining": 30638,
   "current_show": {
-    "title": "Sesame Street",
-    "tmdb_tv": 502,
-    "plan": "plans/netflix/sesame-street-83075543.json",
+    "title": "Pokémon The Series: Indigo League",
+    "tmdb_tv": 60572,
+    "plan": "plans/netflix/pokemon-the-series-indigo-league-70297439.json",
     "title_ar": ""
   },
-  "attempted": 30,
+  "attempted": 45,
   "skipped_already_on_tmdb": 1,
   "last": {
-    "episode": "502 S56E11",
+    "episode": "60572 S1E10",
     "result": "filled",
-    "at": "2026-12-12T10:04:37+00:00"
+    "at": "2026-12-12T10:06:42+00:00"
   }
 }
