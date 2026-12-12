@@ -1032,22 +1032,121 @@
       "updated_at": "2026-12-12T09:35:05+00:00"
     },
     "4656:33:1:ar-SA": {
-      "failures": 1,
+      "failures": 3,
       "status": "failed",
-      "error": "FieldsNotFound('https://www.themoviedb.org/tv/4656/season/33/episode/1/edit?active_nav_item=primary_facts&language=ar-SA')",
-      "updated_at": "2026-12-12T09:37:24+00:00"
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/4656/season/33/episode/1/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/4656-raw?language=ar-SA title='ترجمة مسلسل تلفزيوني - Raw — The Movie Database (TMDB)' h2='Raw' forms=['search_form']\")",
+      "updated_at": "2026-12-12T09:59:20+00:00",
+      "permanent": true
     },
     "4656:33:2:ar-SA": {
-      "failures": 1,
+      "failures": 3,
       "status": "failed",
-      "error": "FieldsNotFound('https://www.themoviedb.org/tv/4656/season/33/episode/2/edit?active_nav_item=primary_facts&language=ar-SA')",
-      "updated_at": "2026-12-12T09:39:43+00:00"
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/4656/season/33/episode/2/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/4656-raw?language=ar-SA title='ترجمة مسلسل تلفزيوني - Raw — The Movie Database (TMDB)' h2='Raw' forms=['search_form']\")",
+      "updated_at": "2026-12-12T10:00:19+00:00",
+      "permanent": true
     },
     "4656:33:12:ar-SA": {
-      "failures": 1,
+      "failures": 3,
       "status": "failed",
-      "error": "FieldsNotFound('https://www.themoviedb.org/tv/4656/season/33/episode/12/edit?active_nav_item=primary_facts&language=ar-SA')",
-      "updated_at": "2026-12-12T09:42:03+00:00"
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/4656/season/33/episode/12/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/4656-raw?language=ar-SA title='ترجمة مسلسل تلفزيوني - Raw — The Movie Database (TMDB)' h2='Raw' forms=['search_form']\")",
+      "updated_at": "2026-12-12T10:01:18+00:00",
+      "permanent": true
+    },
+    "15226:2:1:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-12T10:01:22+00:00"
+    },
+    "15226:2:2:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-12T10:01:30+00:00"
+    },
+    "15226:2:5:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-12T10:01:37+00:00"
+    },
+    "15226:2:6:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-12T10:01:45+00:00"
+    },
+    "15226:2:7:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-12T10:01:52+00:00"
+    },
+    "15226:2:9:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-12T10:02:00+00:00"
+    },
+    "15226:2:11:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-12T10:02:07+00:00"
+    },
+    "15226:2:12:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-12T10:02:15+00:00"
+    },
+    "15226:2:13:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-12T10:02:22+00:00"
+    },
+    "15226:2:14:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-12T10:02:30+00:00"
+    },
+    "15226:2:15:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-12T10:02:37+00:00"
+    },
+    "15226:2:16:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-12T10:02:45+00:00"
     }
   }
 }

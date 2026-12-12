@@ -1,23 +1,23 @@
 {
-  "started_at": "2026-12-12T09:19:54+00:00",
-  "run_id": "48957000715",
-  "state": "stopped_too_many_errors",
-  "shows_pending": 1931,
-  "episodes_pending_at_start": 30798,
-  "filled": 114,
+  "started_at": "2026-12-12T09:58:13+00:00",
+  "run_id": "48960513395",
+  "state": "running",
+  "shows_pending": 1929,
+  "episodes_pending_at_start": 30683,
+  "filled": 12,
   "failed": 3,
-  "remaining": 30683,
+  "remaining": 30668,
   "current_show": {
-    "title": "Raw",
-    "title_ar": "",
-    "tmdb_tv": 4656,
-    "plan": "plans/netflix/raw-81788927.json"
+    "title": "C.I.D",
+    "tmdb_tv": 15226,
+    "plan": "plans/netflix/c-i-d-80059132.json",
+    "title_ar": ""
   },
+  "attempted": 15,
+  "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "4656 S33E12",
-    "result": "failed",
-    "at": "2026-12-12T09:42:03+00:00"
-  },
-  "stop_reason": "too_many_errors",
-  "finished_at": "2026-12-12T09:42:03+00:00"
+    "episode": "15226 S2E16",
+    "result": "filled",
+    "at": "2026-12-12T10:02:45+00:00"
+  }
 }
