@@ -4,19 +4,19 @@
   "state": "running",
   "shows_pending": 947,
   "episodes_pending_at_start": 14496,
-  "filled": 0,
-  "failed": 30,
-  "remaining": 14466,
+  "filled": 6,
+  "failed": 39,
+  "remaining": 14451,
   "current_show": {
-    "title": "NieR:Automata Ver1.1a",
-    "tmdb_tv": 158373,
-    "plan": "plans/crunchyroll/nierautomata-ver11a.json"
+    "title": "The Case Study of Vanitas",
+    "tmdb_tv": 121964,
+    "plan": "plans/crunchyroll/the-case-study-of-vanitas.json"
   },
-  "attempted": 30,
+  "attempted": 45,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "158373 S1E6",
-    "result": "failed",
-    "at": "2026-12-12T19:36:37+00:00"
+    "episode": "121964 S1E6",
+    "result": "filled",
+    "at": "2026-12-12T19:46:12+00:00"
   }
 }
