@@ -4,19 +4,19 @@
   "state": "running",
   "shows_pending": 1001,
   "episodes_pending_at_start": 16809,
-  "filled": 252,
+  "filled": 267,
   "failed": 3,
-  "remaining": 16554,
+  "remaining": 16539,
   "current_show": {
-    "title": "Ace of the Diamond",
-    "tmdb_tv": 60761,
-    "plan": "plans/crunchyroll/ace-of-the-diamond.json"
+    "title": "Natsume's Book of Friends",
+    "tmdb_tv": 69500,
+    "plan": "plans/crunchyroll/natsumes-book-of-friends.json"
   },
-  "attempted": 255,
+  "attempted": 270,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "60761 S4E17",
+    "episode": "69500 S1E10",
     "result": "filled",
-    "at": "2026-12-12T12:41:17+00:00"
+    "at": "2026-12-12T12:43:27+00:00"
   }
 }
