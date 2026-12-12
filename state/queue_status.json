@@ -1,22 +1,24 @@
 {
   "started_at": "2026-12-12T15:03:56+00:00",
   "run_id": "48989054511",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 980,
   "episodes_pending_at_start": 15710,
-  "filled": 286,
+  "filled": 300,
   "failed": 14,
-  "remaining": 15410,
+  "remaining": 15396,
   "current_show": {
     "title": "Dragon Quest: The Adventure of Dai (2020)",
     "tmdb_tv": 96884,
     "plan": "plans/crunchyroll/dragon-quest-the-adventure-of-dai-2020.json"
   },
-  "attempted": 300,
+  "attempted": 314,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "96884 S1E33",
+    "episode": "96884 S1E48",
     "result": "filled",
-    "at": "2026-12-12T16:01:38+00:00"
-  }
+    "at": "2026-12-12T16:03:54+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-12T16:03:57+00:00"
 }
