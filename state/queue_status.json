@@ -1,24 +1,22 @@
 {
-  "started_at": "2026-12-12T14:03:14+00:00",
-  "run_id": "48983056781",
-  "state": "stopped_deadline",
-  "shows_pending": 986,
-  "episodes_pending_at_start": 16056,
-  "filled": 334,
-  "failed": 12,
-  "remaining": 15710,
+  "started_at": "2026-12-12T15:03:56+00:00",
+  "run_id": "48989054511",
+  "state": "running",
+  "shows_pending": 980,
+  "episodes_pending_at_start": 15710,
+  "filled": 4,
+  "failed": 11,
+  "remaining": 15695,
   "current_show": {
     "title": "Fairy Tail",
     "tmdb_tv": 46261,
     "plan": "plans/crunchyroll/fairy-tail.json"
   },
-  "attempted": 346,
+  "attempted": 15,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "46261 S6E1",
+    "episode": "46261 S6E6",
     "result": "filled",
-    "at": "2026-12-12T15:03:11+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-12T15:03:14+00:00"
+    "at": "2026-12-12T15:15:26+00:00"
+  }
 }
