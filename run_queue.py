@@ -39,6 +39,15 @@ def pending(index, synced):
     return out
 
 
+def refresh_dashboard():
+    """Rebuild docs/data.json for the GitHub Pages dashboard; never allowed to break the queue."""
+    try:
+        import build_dashboard_data
+        build_dashboard_data.main()
+    except Exception as e:  # noqa: BLE001
+        log.warning("dashboard refresh failed (ignored): %s", e)
+
+
 def write_outputs(**kv):
     path = os.environ.get("GITHUB_OUTPUT")
     if path:
@@ -83,6 +92,7 @@ def main():
                       last={"episode": "%s S%sE%s" % (p["tv"], p["s"], p["n"]), "result": rec.get("status"), "at": now()})
         save_json(STATUS, status)
         if ed.attempted % a.commit_every == 0:
+            refresh_dashboard()
             gitsync.commit_state("state: queue %d saved, %d remaining" % (ed.filled, status["remaining"]))
 
     with sync_playwright() as pw:
@@ -110,6 +120,7 @@ def main():
                   filled=ed.filled if ed else 0, failed=ed.failed if ed else 0,
                   remaining=remaining, finished_at=now())
     save_json(STATUS, status)
+    refresh_dashboard()
     gitsync.commit_state("state: queue run end (%s), %d remaining" % (status["state"], remaining))
     write_outputs(remaining=remaining, stop=stop or "finished", filled=status["filled"])
     log.info("END %s filled=%d failed=%d remaining=%d", status["state"], status["filled"], status["failed"], remaining)

@@ -42,7 +42,8 @@ jobs:
         run: |
           git config user.name "tmdb-arabic-feeder[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add state 2>/dev/null || true
+          python3 build_dashboard_data.py || echo "dashboard refresh failed (ignored)"
+          git add state docs/data.json 2>/dev/null || true
           if git diff --cached --quiet; then echo "no state changes"; exit 0; fi
           git commit -q -m "state: ${{ github.workflow }} run ${{ github.run_id }} [skip ci]"
           for i in 1 2 3; do git push -q origin HEAD:main && exit 0; git pull -q --rebase -X theirs origin main; done

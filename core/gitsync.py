@@ -15,6 +15,8 @@ def commit_state(message):
     if os.environ.get("COMMIT_STATE") != "1":
         return False
     _git("add", "state", "data/cr_cache")
+    if os.path.exists(os.path.join(ROOT, "docs", "data.json")):
+        _git("add", "docs/data.json")
     if _git("diff", "--cached", "--quiet").returncode == 0:
         return False
     _git("-c", "user.name=tmdb-arabic-feeder[bot]", "-c", "user.email=41898282+github-actions[bot]@users.noreply.github.com",
