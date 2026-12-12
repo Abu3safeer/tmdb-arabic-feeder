@@ -1,23 +1,25 @@
 {
   "started_at": "2026-12-12T19:06:14+00:00",
   "run_id": "49013964258",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 1887,
   "episodes_pending_at_start": 27381,
-  "filled": 243,
+  "filled": 250,
   "failed": 27,
-  "remaining": 27111,
+  "remaining": 27104,
   "current_show": {
     "title": "Power Rangers",
     "tmdb_tv": 2328,
     "plan": "plans/netflix/power-rangers-70184128.json",
     "title_ar": ""
   },
-  "attempted": 270,
+  "attempted": 277,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "2328 S1E38",
+    "episode": "2328 S1E45",
     "result": "filled",
-    "at": "2026-12-12T20:05:13+00:00"
-  }
+    "at": "2026-12-12T20:06:13+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-12T20:06:16+00:00"
 }
