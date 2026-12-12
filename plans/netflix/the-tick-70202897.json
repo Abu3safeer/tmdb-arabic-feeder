@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "the-tick-70202897",
+  "netflix_id": "70202897",
+  "netflix_title_en": "The Tick",
+  "netflix_title_ar": "",
+  "tmdb_tv": 67487,
+  "tmdb_name": "The Tick",
+  "tmdb_popularity": 15.6858,
+  "tmdb_genres": [
+    "Comedy",
+    "Sci-Fi & Fantasy",
+    "Action & Adventure"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:04:19+00:00",
+  "show_match": {
+    "how": "search",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 1,
+    "disagree": 0,
+    "comparable": 1,
+    "pairs": 1,
+    "method": "english_title"
+  },
+  "stats": {
+    "to_fill": 1,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 9,
+    "mapped": 1
+  },
+  "entries": [
+    {
+      "tmdb_tv": 67487,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 70090850,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "The Tick vs. Justice",
+      "tmdb_name_en": "The Tick",
+      "tmdb_air_date": "2016-08-19",
+      "ar_name": "\"البطل الأزرق\" في مواجهة العدالة",
+      "ar_overview": "يُطلب من \"البطل الأزرق\" الإدلاء بشهادته ضدّ الشرير الخارق سيّئ السمعة \"ديسترويو\"، الذي ضُبط متلبسًا وهو ينقل أسلحة دمار شامل في صندوق سيارته.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

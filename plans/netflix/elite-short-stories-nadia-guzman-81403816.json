@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "elite-short-stories-nadia-guzman-81403816",
+  "netflix_id": "81403816",
+  "netflix_title_en": "Elite Short Stories: Nadia Guzmán",
+  "netflix_title_ar": "",
+  "tmdb_tv": 126526,
+  "tmdb_name": "Elite Short Stories: Nadia Guzmán",
+  "tmdb_popularity": 3.7971,
+  "tmdb_genres": [
+    "Drama"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:08:43+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 0,
+    "disagree": 0,
+    "comparable": 0,
+    "pairs": 3,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 3,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 3,
+    "mapped": 3
+  },
+  "entries": [
+    {
+      "tmdb_tv": 126526,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81350792,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Part 1",
+      "tmdb_name_en": "Part 1",
+      "tmdb_air_date": "2021-06-15",
+      "ar_name": "جزء 1",
+      "ar_overview": "بعد اعتياد \"نادية\" على الحياة في \"نيويورك\"، تظهر أمامها فرصة لزيارة \"مدريد\"… لكنّها تتردّد بين أمرين، إخبار \"غوزمان\" أو كتمان الأمر عنه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 126526,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81350793,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Part 2",
+      "tmdb_name_en": "Part 2",
+      "tmdb_air_date": "2021-06-15",
+      "ar_name": "جزء 2",
+      "ar_overview": "تتوصّل \"نادية\" و\"غوزمان\" إلى اتفاق يتعلّق برؤية كلّ منهما للآخر، بينما تسدي \"مي\" المتزوّجة حديثًا إلى شقيقتها الصغرى نصيحة حول الحبّ.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 126526,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81350794,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Part 3",
+      "tmdb_name_en": "Part 3",
+      "tmdb_air_date": "2021-06-15",
+      "ar_name": "جزء 3",
+      "ar_overview": "تحاول \"نادية\" التحكّم في عواطفها وتطلب من \"غوزمان\" اتّباع قواعد محدّدة جدًّا خلال الموعد الذي يجمع شملهما… فهل يمكن للحبّ أن تقيّده الضوابط؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

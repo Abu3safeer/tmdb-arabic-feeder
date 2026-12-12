@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "taken-natalee-holloway-81764501",
+  "netflix_id": "81764501",
+  "netflix_title_en": "Taken: Natalee Holloway",
+  "netflix_title_ar": "",
+  "tmdb_tv": 338684,
+  "tmdb_name": "Taken: Natalee Holloway",
+  "tmdb_popularity": 2.0853,
+  "tmdb_genres": [
+    "Documentary"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:10:36+00:00",
+  "show_match": {
+    "how": "search",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 3,
+    "disagree": 0,
+    "comparable": 3,
+    "pairs": 3,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 3,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 3,
+    "mapped": 3
+  },
+  "entries": [
+    {
+      "tmdb_tv": 338684,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81951129,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Natalee is Missing",
+      "tmdb_name_en": "Natalee is Missing",
+      "tmdb_air_date": "2026-11-04",
+      "ar_name": "اختفاء ناتالي",
+      "ar_overview": "تختفي \"ناتالي هولواي\" ذات الـ18 عامًا في الليلة الأخيرة من رحلة تخرجها إلى \"أروبا\"، فتسارع والدتها \"بيث\" إلى الجزيرة ويبدأ سباق محموم للعثور عليها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 338684,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81951130,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Tangle with the Devil",
+      "tmdb_name_en": "Tangle with the Devil",
+      "tmdb_air_date": "2026-11-04",
+      "ar_name": "مواجهة مع الشيطان",
+      "ar_overview": "تتصاعد حدة التوتر مع السكان المحليين، فيما يظل المشتبه به الرئيسي طليقًا. ويقود منعطف قاتم في التحقيق \"بيث\" إلى التعاون مع مكتب التحقيقات الفيدرالي.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 338684,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81951131,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "I Knew He Would Kill Again",
+      "tmdb_name_en": "I Knew He Would Kill Again",
+      "tmdb_air_date": "2026-11-04",
+      "ar_name": "كنت أعلم أنه سيقتل مجددًا",
+      "ar_overview": "بعد خمس سنوات بالتمام من اختفاء \"ناتالي\"، تقع جريمة قتل في النصف الآخر من العالم. وسرعان ما تغتنم \"بيث\" فرصة مواجهة الرجل الذي يُشتبه في قتله ابنتها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "ridley-jones-81074666",
+  "netflix_id": "81074666",
+  "netflix_title_en": "Ridley Jones",
+  "netflix_title_ar": "",
+  "tmdb_tv": 127289,
+  "tmdb_name": "Ridley Jones",
+  "tmdb_popularity": 8.1097,
+  "tmdb_genres": [
+    "Animation",
+    "Kids"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:07:23+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 5,
+    "disagree": 0,
+    "comparable": 5,
+    "pairs": 5,
+    "method": "english_title"
+  },
+  "stats": {
+    "to_fill": 5,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 35,
+    "mapped": 5
+  },
+  "entries": [
+    {
+      "tmdb_tv": 127289,
+      "season": 2,
+      "episode": 7,
+      "netflix_episode_id": 81228827,
+      "nf_season": 2,
+      "nf_episode": 4,
+      "nf_title_en": "Compass Eye of the Storm",
+      "tmdb_name_en": "Compass Eye of the Storm",
+      "tmdb_air_date": "2021-11-02",
+      "ar_name": "عين البوصلة في قلب العاصفة",
+      "ar_overview": "تتوق \"ريدلي\" للحصول على عين البوصلة الخاصّة بها، ولكن السيّد \"بيبادي\" يعبث بسحر المتحف ويتسبّب في عواصف هوجاء داخل صالات العرض المختلفة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 127289,
+      "season": 3,
+      "episode": 2,
+      "netflix_episode_id": 81228835,
+      "nf_season": 3,
+      "nf_episode": 1,
+      "nf_title_en": "Peaches Beyond the Infinite / A Quiet Chase",
+      "tmdb_name_en": "A Quiet Chase",
+      "tmdb_air_date": "2022-02-15",
+      "ar_name": "خوخة وراء اللانهائية \\ مطاردة هادئة",
+      "ar_overview": "ترتدي \"ريدلي\" ورفاقها زيّ رواد الفضاء بحثًا عن صالة عرض ضائعة في الفضاء الخارجي، وعلى \"العيون\" الهدوء أثناء البحث عن فأرة صديقة تحبّ الطبل.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 127289,
+      "season": 3,
+      "episode": 3,
+      "netflix_episode_id": 81228836,
+      "nf_season": 3,
+      "nf_episode": 2,
+      "nf_title_en": "Rocket Monkey / Masked Mayhem",
+      "tmdb_name_en": "Rocket Monkey",
+      "tmdb_air_date": "2022-02-15",
+      "ar_name": "قردة الفضاء \\ الفوضى المقنّعة",
+      "ar_overview": "تتعلّم \"خوخة\" أن تطلب الدعم أثناء مهمّة عبر الفضاء، وتبدأ أشياء غريبة في الحدوث حين يجرّب السيّد \"بيبادي\" و\"لوني\" قناعين من صالة عرض جديدة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 127289,
+      "season": 3,
+      "episode": 6,
+      "netflix_episode_id": 81228837,
+      "nf_season": 3,
+      "nf_episode": 3,
+      "nf_title_en": "Art of the Steal / Gift of the Mummy",
+      "tmdb_name_en": "Gift of the Mummy",
+      "tmdb_air_date": "2022-02-15",
+      "ar_name": "فنّ السرقة \\ هدية المومياء",
+      "ar_overview": "تقع \"ريدلي\" في المشكلات بعد نقل لوحة لا تُقدّر بثمن خلسة من المخزن. أمّا \"عصمت\"، فتحاول العثور على الهدية المثالية لأجل ذكرى أبويها الاثنين.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 127289,
+      "season": 4,
+      "episode": 9,
+      "netflix_episode_id": 81228849,
+      "nf_season": 4,
+      "nf_episode": 5,
+      "nf_title_en": "Heart of the Museum",
+      "tmdb_name_en": "Heart of the Museum",
+      "tmdb_air_date": "2022-08-22",
+      "ar_name": "قلب المتحف",
+      "ar_overview": "يفقد \"قلب المتحف\" قوّته وتتحوّل كلّ الحيوانات إلى حجارة، فهل تستطيع \"ريدلي\" معرفة كيفيّة إصلاحه قبل فوات الأوان؟",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

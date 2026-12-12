@@ -1,0 +1,109 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "mr-good-cop-or-crook-81311768",
+  "netflix_id": "81311768",
+  "netflix_title_en": "Mr. Good: Cop or Crook?",
+  "netflix_title_ar": "",
+  "tmdb_tv": 202065,
+  "tmdb_name": "Mr. Good: Cop or Crook?",
+  "tmdb_popularity": 0.3013,
+  "tmdb_genres": [
+    "Documentary"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:08:24+00:00",
+  "show_match": {
+    "how": "search",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 4,
+    "disagree": 0,
+    "comparable": 4,
+    "pairs": 4,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 4,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 4,
+    "mapped": 4
+  },
+  "entries": [
+    {
+      "tmdb_tv": 202065,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81397932,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Old-school Cop",
+      "tmdb_name_en": "Old School Cop",
+      "tmdb_air_date": "2022-06-03",
+      "ar_name": "شرطيّ من الطراز القديم",
+      "ar_overview": "يستخدم \"آيريك ينسن\"، ضابط الشرطة الذي يقود دراجة نارية، طرقًا غير تقليدية لحلّ القضايا، ويأخذه القدر لمقابلة مهرّب المخدرات \"غيرموند كابلن\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 202065,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81397933,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Operation Silent",
+      "tmdb_name_en": "Operation Silent",
+      "tmdb_air_date": "2022-06-03",
+      "ar_name": "العملية: صمت",
+      "ar_overview": "يُثبت استخدام \"كابلن\" كمخبر جنائي نجاعته، بشكل من الأشكال، بالنسبة لـ\"ينسن\"... ولكن لهذا الأمر عواقب وخيمة أيضًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 202065,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81397934,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "The Connection",
+      "tmdb_name_en": "The Connection",
+      "tmdb_air_date": "2022-06-03",
+      "ar_name": "العلاقة",
+      "ar_overview": "يمثل \"آيريك ينسن\"، ضابط الشرطة المجرّد من رتبته، أمام المحكمة بسبب أخذ الرشاوي ومساعدة \"غيرموند كابلن\" في عملياته لتهريب المخدرات.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 202065,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81397981,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "The Fall",
+      "tmdb_name_en": "The Fall",
+      "tmdb_air_date": "2022-06-03",
+      "ar_name": "السقوط",
+      "ar_overview": "بعد صدور حكم مدمّر، تقوم \"راغنا\" حبيبة \"ينسن\"، بالتدقيق في ملفات القضية، على أمل الكشف عن أدلة جوهرية في الوقت المناسب لعملية الاستئناف.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

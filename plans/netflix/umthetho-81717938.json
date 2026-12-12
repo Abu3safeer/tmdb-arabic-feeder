@@ -1,0 +1,164 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "umthetho-81717938",
+  "netflix_id": "81717938",
+  "netflix_title_en": "Umthetho",
+  "netflix_title_ar": "",
+  "tmdb_tv": 331650,
+  "tmdb_name": "Umthetho",
+  "tmdb_popularity": 1.6141,
+  "tmdb_genres": [
+    "Crime",
+    "Drama"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:10:20+00:00",
+  "show_match": {
+    "how": "search",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 7,
+    "disagree": 0,
+    "comparable": 7,
+    "pairs": 7,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 7,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 7,
+    "mapped": 7
+  },
+  "entries": [
+    {
+      "tmdb_tv": 331650,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81728169,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Ruthless Mercy",
+      "tmdb_name_en": "Ruthless Mercy",
+      "tmdb_air_date": "2026-08-14",
+      "ar_name": "\"رحمة لا ترحم\"",
+      "ar_overview": "تجد مبالي نفسها أمام قضية غامضة تجعلها تدرك أنّ وفاة شقيقها الراحل قد تكون أكثر تعقيدًا ممّا كانت تظن في البداية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 331650,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81728170,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "I Got You",
+      "tmdb_name_en": "I Got You",
+      "tmdb_air_date": "2026-08-14",
+      "ar_name": "\"أنا بجانبك\"",
+      "ar_overview": "يُلفَّق اتهام بحيازة المخدرات لـ \"سبيليله\"، فتضطر \"مبالي\" إلى عقد صفقة خطرة مع المحقق \"تاو\" لإبعاد شقيقها الأصغر عن السجن.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 331650,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81728171,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Rat Trap",
+      "tmdb_name_en": "Rat Trap",
+      "tmdb_air_date": "2026-08-14",
+      "ar_name": "\"مصيدة الفئران\"",
+      "ar_overview": "تبدأ \"مبالي\" بكسب ثقة عصابة \"غازلام\" عندما تحوم الشكوك حول وجود مخبر بينهم، ويواجه \"سبي\" شقيقته بشأن ملفات قضية \"موسس\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 331650,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81728172,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "One Way Ticket",
+      "tmdb_name_en": "One Way Ticket",
+      "tmdb_air_date": "2026-08-14",
+      "ar_name": "\"ذهاب بلا عودة\"",
+      "ar_overview": "يحاول \"زولا\" و\"مبالي\" التصالح مع تبعات آخر مواجهة لهما مع \"أوروس\"، فيما يحاول \"سبي\" إقحام نفسه في أعمال شقيقه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 331650,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 81728173,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "The Tunnel",
+      "tmdb_name_en": "The Tunnel",
+      "tmdb_air_date": "2026-08-14",
+      "ar_name": "\"النفق\"",
+      "ar_overview": "مع وجود \"موسس\" و\"سكارا\" مجددًا في السجن نفسه، يندلع صراع على النفوذ بينهما. وتظن \"مبالي\" أنها سددت ديونها، لتجد نفسها عالقة في اللعبة من جديد.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 331650,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 81728174,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "Decisions",
+      "tmdb_name_en": "Decisions",
+      "tmdb_air_date": "2026-08-14",
+      "ar_name": "\"قرارات\"",
+      "ar_overview": "يضع مصير \"سبيليله\" حياته على حافة الخطر. ولكن مع استمرار خطط الهروب، تتوسل \"مبالي\" إلى \"موسس\" في محاولة أخيرة لحماية شقيقها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 331650,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 81728175,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "Blood On Your Hands",
+      "tmdb_name_en": "Blood On Your Hands",
+      "tmdb_air_date": "2026-08-14",
+      "ar_name": "\"يداك ملطخة بالدم\"",
+      "ar_overview": "تساور \"كريستال\" الشكوك فور رؤية \"سبي\" و\"تاو\" في المستشفى… فهل يُعقل أن يكون الواشي بجماعة \"الأخوية\" أقرب إليها مما تظن؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

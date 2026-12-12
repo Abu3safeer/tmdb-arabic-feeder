@@ -1,0 +1,127 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "the-family-that-sings-together-the-camargos-81406126",
+  "netflix_id": "81406126",
+  "netflix_title_en": "The Family That Sings Together: The Camargos",
+  "netflix_title_ar": "",
+  "tmdb_tv": 138995,
+  "tmdb_name": "The Family That Sings Together: The Camargos",
+  "tmdb_popularity": 0.8773,
+  "tmdb_genres": [
+    "Reality"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:08:44+00:00",
+  "show_match": {
+    "how": "search",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 5,
+    "disagree": 0,
+    "comparable": 5,
+    "pairs": 5,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 5,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 5,
+    "mapped": 5
+  },
+  "entries": [
+    {
+      "tmdb_tv": 138995,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81416246,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "A New Beginning at Every Turn",
+      "tmdb_name_en": "A New Beginning at Every Turn",
+      "tmdb_air_date": "2021-12-09",
+      "ar_name": "بداية جديدة في كل ناحية",
+      "ar_overview": "يتذكّر \"زيزي\" والده الراحل عندما يصطحب \"فانيسا\" في جولة إلى منزل طفولته، ويجتمعان بعد ذلك مع بقيّة أفراد العائلة في مزرعتهم وسط \"البرازيل\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 138995,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81416247,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Fear Not and be Happy",
+      "tmdb_name_en": "Fear Not and be Happy",
+      "tmdb_air_date": "2021-12-09",
+      "ar_name": "افرح ولا تخف",
+      "ar_overview": "فيما يواصل آل \"كامارغو\" العمل على ألبومهم الجديد، يتحدّثون عن العائلة وكيف أنّ الشهرة منحت \"فانيسا\" مزيدًا من التفحّص… وعدم الشعور بالأمان.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 138995,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81416248,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Pieces of a Broken Heart",
+      "tmdb_name_en": "Pieces of a Broken Heart",
+      "tmdb_air_date": "2021-12-09",
+      "ar_name": "شظايا قلب محطم",
+      "ar_overview": "تتحدّث \"فانيسا\" عن مواجهة الانتقاد والمقارنات مع الفنّانين الآخرين، فيما يزور \"زيزي\" و\"غرا\" عيادة الخصوبة، ويمرّ \"ليو سانتانا\" على المزرعة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 138995,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81416249,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Love, Love",
+      "tmdb_name_en": "Love, Love",
+      "tmdb_air_date": "2021-12-09",
+      "ar_name": "الحب",
+      "ar_overview": "يصارح \"زيزي\" \"زيلو\" بشأن قلقه على \"فانيسا\". وفي المزرعة، تُعدّ \"غرا\" خططًا مميّزة لعيد الحبّ، فيما تعزف \"بولا فيرنانديز\" الموسيقى مع \"زيزي\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 138995,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 81416250,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Two Hearts and One History",
+      "tmdb_name_en": "Two Hearts and One History",
+      "tmdb_air_date": "2021-12-09",
+      "ar_name": "قلبان وماض واحد",
+      "ar_overview": "يتذكّر \"زيزي\" فترة عصيبة في مسيرته المهنية ويركز اهتمامه على الحاضر والمستقبل. وفي استوديو التسجيل، تبدأ ملامح الألبوم الغنائي بالتبلور.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

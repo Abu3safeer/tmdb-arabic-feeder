@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "is-it-cake-holiday-81927150",
+  "netflix_id": "81927150",
+  "netflix_title_en": "Is It Cake? Holiday",
+  "netflix_title_ar": "",
+  "tmdb_tv": 275144,
+  "tmdb_name": "Is It Cake? Holiday",
+  "tmdb_popularity": 8.0166,
+  "tmdb_genres": [
+    "Reality"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:10:49+00:00",
+  "show_match": {
+    "how": "search",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 7,
+    "disagree": 0,
+    "comparable": 7,
+    "pairs": 7,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 3,
+    "already_on_tmdb": 4,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 7,
+    "mapped": 7
+  },
+  "entries": [
+    {
+      "tmdb_tv": 275144,
+      "season": 2,
+      "episode": 1,
+      "netflix_episode_id": 82065563,
+      "nf_season": 2,
+      "nf_episode": 1,
+      "nf_title_en": "A Very Merry Cakemas",
+      "tmdb_name_en": "A Very Merry Cakemas",
+      "tmdb_air_date": "2025-11-25",
+      "ar_name": "عيد ميلاد مليء بالكعكات",
+      "ar_overview": "يُهدي الخبازون البارعون في برنامج \"كعكة أم لا؟\" تقديرًا مُحلّى لذكريات عطلاتهم المفضلة، ويقدّمونه للحكّام \"ويندي ماكليندون كوفي\" و\"داستن ميليغان\" و\"كيل ميتشيل\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 275144,
+      "season": 2,
+      "episode": 2,
+      "netflix_episode_id": 82065564,
+      "nf_season": 2,
+      "nf_episode": 2,
+      "nf_title_en": "It’s a Wonderful Cake",
+      "tmdb_name_en": "It’s a Wonderful Cake",
+      "tmdb_air_date": "2025-11-25",
+      "ar_name": "يا لها من كعكة رائعة",
+      "ar_overview": "تُهدي مجموعة ثانية من الخبازين البارعين تكريمًا مُحلّى لتقاليدهم العريقة، فهل تُراهم يتمكنون من خداع الحكّام \"كريستن بيل\" و\"بيرسون فودي\" و\"لامورن موريس\"؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 275144,
+      "season": 2,
+      "episode": 3,
+      "netflix_episode_id": 82065565,
+      "nf_season": 2,
+      "nf_episode": 3,
+      "nf_title_en": "A Winner Wonderland",
+      "tmdb_name_en": "A Winner Wonderland",
+      "tmdb_air_date": "2025-11-25",
+      "ar_name": "غنائم الفائز",
+      "ar_overview": "في المواجهة النهائية، يستعد الخبازون لتحضير حلويات متقنة التفاصيل، تدور في واجهة العرض المخصصة لموسم الأعياد أمام الحكام \"لاسي تشابيرت\" و\"كينغ باتش\" و\"مايكل يوري\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

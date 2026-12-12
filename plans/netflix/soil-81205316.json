@@ -1,0 +1,182 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "soil-81205316",
+  "netflix_id": "81205316",
+  "netflix_title_en": "Soil",
+  "netflix_title_ar": "",
+  "tmdb_tv": 137650,
+  "tmdb_name": "Soil",
+  "tmdb_popularity": 2.6699,
+  "tmdb_genres": [
+    "Drama",
+    "Comedy"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:07:53+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 8,
+    "disagree": 0,
+    "comparable": 8,
+    "pairs": 8,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 8,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 8,
+    "mapped": 8
+  },
+  "entries": [
+    {
+      "tmdb_tv": 137650,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81288299,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Pilot",
+      "tmdb_name_en": "Pilot",
+      "tmdb_air_date": "2021-10-26",
+      "ar_name": "حلقة تجريبية",
+      "ar_overview": "يتقاعد \"عمر\"، مهاجر مغربي من الجيل الأول وصاحب مشروع لترتيب الجنائز في بروكسل لتحل محله ابنته التي تساعده دائمًا وابنه صاحب الأفكار الثورية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 137650,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81288300,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Barking Dogs",
+      "tmdb_name_en": "Barking Dogs",
+      "tmdb_air_date": "2021-11-02",
+      "ar_name": "كلاب نابحة",
+      "ar_overview": "ينطلق \"إسماعيل\" في مساعيه التسويقية برفقة \"جي بي\" بعد أن يؤمن بأن فكرته ستكون مستقبل المشروع. وفي الأثناء، يخفي \"عمر\" سرًا كبيرًا عن عائلته.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 137650,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81288301,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Death of a Promise",
+      "tmdb_name_en": "Death of a Promise",
+      "tmdb_air_date": "2021-11-09",
+      "ar_name": "موت الوعد",
+      "ar_overview": "يصبح الدفن الفريد من نوعه الذي تولى أمره \"إسماعيل\" الخدمة التي تميز الشركة، ويبدأ مع \"ناديا\" في التحضير للدفن التالي… وهي مهمة صعبة وحسّاسة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 137650,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81288302,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "He Who Digs a Well",
+      "tmdb_name_en": "He Who Digs a Well",
+      "tmdb_air_date": "2021-11-16",
+      "ar_name": "من حفر بئرًا",
+      "ar_overview": "يفكر \"إسماعيل\" و\"جي بي\" بأسلوب محتال ومبتكر لإنقاذ المشروع وإقناع \"فانيسا\" بأن تلتزم الصمت، ويواجه \"رشيد\" المسكين الانتقاد من قبل الجالية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 137650,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 81288303,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Palace Street",
+      "tmdb_name_en": "Palace Street",
+      "tmdb_air_date": "2021-11-23",
+      "ar_name": "شارع القصر",
+      "ar_overview": "بعد أن يزدهر العمل ويتم ترشيح الشركة لجائزة، يعمل \"إسماعيل\" من أجل الحصول على تمويل لتوسعة المشروع في ظل مناوشات مع \"رشيد\" حول الزبائن.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 137650,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 81288304,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "Concession F24",
+      "tmdb_name_en": "Concession F24",
+      "tmdb_air_date": "2021-11-30",
+      "ar_name": "الموافقة أف 24",
+      "ar_overview": "تنتهي رحلة \"عمر\" إثر حادث مأساوي، وتقود عودته إلى اكتشافات ومصادمات متسلسلة تجعل \"إسماعيل في وضع معقد... وتظهر حقيقة \"إبراهيم\" إلى العلن.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 137650,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 81288305,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "Diwan Awards",
+      "tmdb_name_en": "Diwan Awards",
+      "tmdb_air_date": "2021-12-07",
+      "ar_name": "جوائز ديوان",
+      "ar_overview": "تكافح \"ناديا\" من أجل إنقاذ المشروع، وتطلب المساعدة من \"إسماعيل\" قبيل حفل جوائز \"ديوان\"... ويتسبب وصول مفاجئ لضيفة ما ببعض الدراما العائلية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 137650,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 81288306,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "Nejma",
+      "tmdb_name_en": "Nejma",
+      "tmdb_air_date": "2021-12-14",
+      "ar_name": "نجمة",
+      "ar_overview": "يذهب \"إسماعيل\" الغاضب إلى مسقط رأسه \"طنجة\" في المغرب، ليقوم بمهمة خطرة تهدّد الروابط العائلية والمشروع التجاري.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

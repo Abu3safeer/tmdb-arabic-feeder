@@ -1,0 +1,702 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "glow-up-81075536",
+  "netflix_id": "81075536",
+  "netflix_title_en": "Glow Up",
+  "netflix_title_ar": "",
+  "tmdb_tv": 87387,
+  "tmdb_name": "Glow Up: Britain's Next Make-Up Star",
+  "tmdb_popularity": 7.3186,
+  "tmdb_genres": [
+    "Reality"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:07:24+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 0.33
+  },
+  "episode_match": {
+    "agree": 27,
+    "disagree": 3,
+    "comparable": 32,
+    "pairs": 40,
+    "method": "season_episode"
+  },
+  "stats": {
+    "to_fill": 37,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 40,
+    "mapped": 37
+  },
+  "entries": [
+    {
+      "tmdb_tv": 87387,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81143328,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Magazine Beauty Editorial",
+      "tmdb_name_en": "Magazine Beauty  Editorial",
+      "tmdb_air_date": "2019-03-05",
+      "ar_name": "افتتاحيات الجمال",
+      "ar_overview": "تصمم مجموعة من المتنافسين وجوهًا عابسة تعكس طابع التمرد من أجل مجلة \"ماري كلير\"، ثم يبتكرون مظاهر شخصية عصرية تُعبّر عمّا يعنيه المكياج لهم.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 87387,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81143329,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Movie Prosthetics",
+      "tmdb_name_en": "Movie Prosthetics",
+      "tmdb_air_date": "2019-03-12",
+      "ar_name": "بدليات الوجه في الأفلام",
+      "ar_overview": "ينتقل الفنانون من إبداع شخصيات جميلة إلى ابتكار شخصيات مُخيفة من قصصهم المفضلة، فيما يستشري غرور متسابقة في تحدّي الفريق السينمائي.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 87387,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81143330,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Social Media",
+      "tmdb_name_en": "Social Media",
+      "tmdb_air_date": "2019-03-19",
+      "ar_name": "منصّات التواصل الاجتماعي",
+      "ar_overview": "يتطاير الطعام وتنهمر الدموع في تحدّيات لتصوير فيديو لمنصات التواصل الاجتماعي باستخدام أطعمة كمستحضرات تجميل ووضع مكياج كامل بعينين معصوبتين.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 87387,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81143331,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Red Carpet",
+      "tmdb_name_en": "Red Carpet",
+      "tmdb_air_date": "2019-03-26",
+      "ar_name": "السجادة الحمراء",
+      "ar_overview": "تملأ الإثارة المكان عند إبداع إطلالات للمشاهير تناسب ظهورهم أمام الكاميرا، لكن سرعان ما يعود المتسابقون لصنع مظهر فني باللون الأبيض والأسود.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 87387,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 81143332,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "West End Theatre",
+      "tmdb_name_en": "West End Theatre",
+      "tmdb_air_date": "2019-04-02",
+      "ar_name": "مسرح ويست إند",
+      "ar_overview": "يستكشف الفنانون التحول الجنسي والمزيد باستخدام المكياج، ويحاولون إتقان فن التنكر بأزياء النساء بأسلوب درامي في كواليس عرض فرقة \"كينكي بوتس\".",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 87387,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 81143333,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "London Fashion Week",
+      "tmdb_name_en": "London Fashion Week",
+      "tmdb_air_date": "2019-04-09",
+      "ar_name": "أسبوع الموضة في لندن",
+      "ar_overview": "يُشكّل الأسلوب والدقة عاملين مهمّين، حيث يعمل المتنافسون تحت الضغط لأجل عرض أزياء، ويُبدعون أيضًا لوحة مكياج لتكملة مجموعة للمصممين.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 87387,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 81143334,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "Makeup Through the Decades",
+      "tmdb_name_en": "Makeup Through the Decades",
+      "tmdb_air_date": "2019-04-16",
+      "ar_name": "ماكياج على مرّ العقود الزمنية",
+      "ar_overview": "يبدع المتأهلون لنصف النهائي مظاهر مقتبسة من أغانيهم المميزة ويستعرضون قدرات مكياجهم لاستعادة أذواق الماضي بمساعدة أصدقاء في شارع \"كارنابي\".",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 87387,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 81143335,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "The Final",
+      "tmdb_name_en": "The Final",
+      "tmdb_air_date": "2019-04-23",
+      "ar_name": "المرحلة النهائية",
+      "ar_overview": "قبل المواجهة الأخيرة، يصل المتأهلون للنهائيات لآفاق غير مسبوقة في مكياج عرض افتتاحي لمجلة \"هانغر\" بتصميمات مستقبلية تعكس أكبر آمالهم.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 87387,
+      "season": 2,
+      "episode": 1,
+      "netflix_episode_id": 81248522,
+      "nf_season": 2,
+      "nf_episode": 1,
+      "nf_title_en": "Ad Campaign",
+      "tmdb_name_en": "Ad Campaign",
+      "tmdb_air_date": "2020-05-14",
+      "ar_name": "الحملة الدعائية",
+      "ar_overview": "تبتكر وجوه جديدة في البرنامج عروضًا لعلامات تجارية من أجل حملة ملابس رياضية في العطلة، ثم يعبّرون ببراعة عن مسيراتهم باستخدام المكياج.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 87387,
+      "season": 2,
+      "episode": 2,
+      "netflix_episode_id": 81248523,
+      "nf_season": 2,
+      "nf_episode": 2,
+      "nf_title_en": "Fashion Week",
+      "tmdb_name_en": "Fashion Week",
+      "tmdb_air_date": "2020-05-21",
+      "ar_name": "أسبوع الموضة",
+      "ar_overview": "على المتسابقين استنساخ وجوه \"مسيرة العار\" اللامعة بأسرع وقت من أجل ممر العرض، ويحكّم المصمم \"هنري هولاند\" بين وجوه مستوحاة من شخصيات مؤثّرة.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 87387,
+      "season": 2,
+      "episode": 3,
+      "netflix_episode_id": 81248524,
+      "nf_season": 2,
+      "nf_episode": 3,
+      "nf_title_en": "Theater Makeup: \"The Lion King\"",
+      "tmdb_name_en": "Theater Makeup: The Lion King",
+      "tmdb_air_date": "2020-05-28",
+      "ar_name": "الماكياج المسرحي: الملك الأسد",
+      "ar_overview": "هل تسمع زئيرهم؟ يتألّق الفنّانون في منافسة لاستنساخ مظاهر شخصيات \"الملك الأسد\"، ويبدعون أقنعة تُظهر أكثر ممّا تخفي... ثمّ يتلقّون مفاجأة.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 87387,
+      "season": 2,
+      "episode": 4,
+      "netflix_episode_id": 81248525,
+      "nf_season": 2,
+      "nf_episode": 4,
+      "nf_title_en": "Fashion Editorial",
+      "tmdb_name_en": "Fashion Editorial",
+      "tmdb_air_date": "2020-06-04",
+      "ar_name": "افتتاحية الموضة",
+      "ar_overview": "يتعين على المتسابقين إبداع صيحات جريئة وراقية لكي تُطبع أعمالهم، ثم يبهرون \"ميشيل فيزاج\" من RuPaul's Drag Race بإطلالات تشيد بثقافة النادي.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 87387,
+      "season": 2,
+      "episode": 5,
+      "netflix_episode_id": 81248526,
+      "nf_season": 2,
+      "nf_episode": 5,
+      "nf_title_en": "Special Effects",
+      "tmdb_name_en": "Special Effects",
+      "tmdb_air_date": "2020-06-11",
+      "ar_name": "المؤثرات الخاصة",
+      "ar_overview": "هل يتمكّن هؤلاء المتسابقون من النجاة؟ من الأفضل أن يتقنوا تنفيذ كدمات واقعية للدراما التلفزيونية الطبية Holby City قبل تجسيد أسوأ كوابيسهم.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 87387,
+      "season": 2,
+      "episode": 6,
+      "netflix_episode_id": 81248527,
+      "nf_season": 2,
+      "nf_episode": 6,
+      "nf_title_en": "'\"Strictly Come Dancing\"",
+      "tmdb_name_en": "Strictly Come Dancing",
+      "tmdb_air_date": "2020-06-18",
+      "ar_name": "ستريكلي كوم دانسينغ",
+      "ar_overview": "يطغى اللمعان على موقع تصوير Strictly Come Dancing المذهل، فهل تبهر إطلالات الأبطال الخارقين التي يبدعها المتسابقون الحكام؟ استعدّوا للصدمة!",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 87387,
+      "season": 2,
+      "episode": 7,
+      "netflix_episode_id": 81248528,
+      "nf_season": 2,
+      "nf_episode": 7,
+      "nf_title_en": "Beauty Editorial",
+      "tmdb_name_en": "Beauty Editorial",
+      "tmdb_air_date": "2020-06-25",
+      "ar_name": "افتتاحية الجمال",
+      "ar_overview": "مهمة لمجلة \"رانكين\"، \"هانغر\": جذب الانتباه بتصوير نثر المياه على وجوه مستقبلية داخل خزان ماء، ثم ابتكار مظهر مستوحًى من أحد العناصر الأربعة.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 87387,
+      "season": 2,
+      "episode": 8,
+      "netflix_episode_id": 81248529,
+      "nf_season": 2,
+      "nf_episode": 8,
+      "nf_title_en": "The Finale: A Master Class at Harrods",
+      "tmdb_name_en": "The Finale: A Master Class at Harrods",
+      "tmdb_air_date": "2020-07-02",
+      "ar_name": "المرحلة النهائية: فصل تدريب في هارودز",
+      "ar_overview": "تتّجه الأنظار نحو الجائزة، وتصبح المنافسة في أوجها مع ترأّس المتسابقين النهائيين لفصول تدريبية في \"هارودز\" وتجسيدهم لتطوّرهم، ويتوّج الفائز.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 87387,
+      "season": 3,
+      "episode": 1,
+      "netflix_episode_id": 81438377,
+      "nf_season": 3,
+      "nf_episode": 1,
+      "nf_title_en": "Beauty Campaign",
+      "tmdb_name_en": "Episode 1",
+      "tmdb_air_date": "2021-04-20",
+      "ar_name": "حملة التجميل",
+      "ar_overview": "جاهزون للتحدّي؟ يسعى المتنافسون لابتكار إطلالات جذّابة وشموليّة لنوافذ العرض في متاجر \"سوبر دراغ\"، ويروون لاحقًا قصصهم الشخصية مع المكياج.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 87387,
+      "season": 3,
+      "episode": 2,
+      "netflix_episode_id": 81438378,
+      "nf_season": 3,
+      "nf_episode": 2,
+      "nf_title_en": "TV Makeup: POSE",
+      "tmdb_name_en": "Episode 2",
+      "tmdb_air_date": "2021-04-27",
+      "ar_name": "المكياج التلفزيوني: POSE",
+      "ar_overview": "يقدّم المتسابقون أداء مذهلًا للفوز بفرصة عرض مكياجهم في المسلسل التلفزيوني POSE وإلا سيعودون أدراجهم… وتجسّد الطلّة القادمة معنى الحرّية.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 87387,
+      "season": 3,
+      "episode": 3,
+      "netflix_episode_id": 81438379,
+      "nf_season": 3,
+      "nf_episode": 3,
+      "nf_title_en": "Period Makeup: The Crown",
+      "tmdb_name_en": "Episode 3",
+      "tmdb_air_date": "2021-05-04",
+      "ar_name": "مكياج الحقبة الزمنية: The Crown",
+      "ar_overview": "هل يصنع المتسابقون التاريخ بإطلالات لحقبة زمنية؟ يتطلّب ذلك مهارة من الفنانين المفضلين للتركيز على دقّة ورواية القصة المستوحاة من The Crown.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 87387,
+      "season": 3,
+      "episode": 4,
+      "netflix_episode_id": 81438380,
+      "nf_season": 3,
+      "nf_episode": 4,
+      "nf_title_en": "Social Media: TikTok",
+      "tmdb_name_en": "Episode 4",
+      "tmdb_air_date": "2021-05-11",
+      "ar_name": "منصّات التواصل الاجتماعي: تيك توك",
+      "ar_overview": "من الإبداع إلى \"تيك توك\"… يصل الطامحون إلى \"سيلفي فاكتوري\" لصنع مقاطع فيديو عن المكياج على منصات التواصل، وتخلق تقنيات خيالية إطلالات رائعة.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 87387,
+      "season": 3,
+      "episode": 5,
+      "netflix_episode_id": 81438381,
+      "nf_season": 3,
+      "nf_episode": 5,
+      "nf_title_en": "Online Fashion Editorial",
+      "tmdb_name_en": "Episode 5",
+      "tmdb_air_date": "2021-05-18",
+      "ar_name": "افتتاحية الموضة على الإنترنت",
+      "ar_overview": "للمشاركة في حملة \"آسوس\" على منصّات التواصل، يبتكر المنافسون أفكارًا لمنع تمرير مجمّل الرموش، ثمّ يقدّمون إطلالات مدهشة بصور من عوالم أخرى.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 87387,
+      "season": 3,
+      "episode": 6,
+      "netflix_episode_id": 81438382,
+      "nf_season": 3,
+      "nf_episode": 6,
+      "nf_title_en": "Special Effects: Peaky Blinders",
+      "tmdb_name_en": "Episode 6",
+      "tmdb_air_date": "2021-05-25",
+      "ar_name": "",
+      "ar_overview": "رغبةً في إبهار الحكّام، يحاول الفنانون ترك أثر قوي بابتكار جروح من عالم Peaky Blinders، ويبدعون في إخراج جانبهم المظلم من وحي الخطايا السبع.",
+      "match_method": "season_episode",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 87387,
+      "season": 3,
+      "episode": 7,
+      "netflix_episode_id": 81438383,
+      "nf_season": 3,
+      "nf_episode": 7,
+      "nf_title_en": "Music Video",
+      "tmdb_name_en": "Episode 7",
+      "tmdb_air_date": "2021-06-01",
+      "ar_name": "فيديو موسيقي",
+      "ar_overview": "يبتكر الطامحون إطلالات جريئة تعبّر عن نفسها في فيديو موسيقي لـ\"جوناس بلو\" يُخرجه \"رانكين\"… أتثير إبداعاتهم النابعة من المتعة بالذنب الإعجاب؟",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 87387,
+      "season": 3,
+      "episode": 8,
+      "netflix_episode_id": 81438384,
+      "nf_season": 3,
+      "nf_episode": 8,
+      "nf_title_en": "The Finale: A Masterclass",
+      "tmdb_name_en": "Episode 8",
+      "tmdb_air_date": "2021-06-08",
+      "ar_name": "المرحلة النهائية: تقديم فصل تدريب",
+      "ar_overview": "يتعيّن على آخر ثلاثة متسابقين وضع بصماتهم في فصول تدريب مُكثّفة، لكنّ الثقة في التعبير عن مهارتهم والوجوه المثالية ستقود شخصًا واحدًا للفوز.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 87387,
+      "season": 4,
+      "episode": 1,
+      "netflix_episode_id": 81594679,
+      "nf_season": 4,
+      "nf_episode": 1,
+      "nf_title_en": "Social Media Campaign",
+      "tmdb_name_en": "Social Media Campaign",
+      "tmdb_air_date": "2022-05-11",
+      "ar_name": "حملة على منصّات التواصل الاجتماعي",
+      "ar_overview": "يلتمس الفنانون الإلهام من حملة على منصّات التواصل الاجتماعي لشركة ملابس رياضية قبل ابتكار إطلالات جريئة ودرامية تُظهر قوّتهم الخفية.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 87387,
+      "season": 4,
+      "episode": 2,
+      "netflix_episode_id": 81594680,
+      "nf_season": 4,
+      "nf_episode": 2,
+      "nf_title_en": "Theatre Make-Up: Cirque Du Soleil",
+      "tmdb_name_en": "Theatre Make-Up: Cirque Du Soleil",
+      "tmdb_air_date": "2022-05-18",
+      "ar_name": "المكياج المسرحي: سيرك دو سولاي",
+      "ar_overview": "يُجري المتسابقون المزج والتظليل لابتكار إطلالات مذهلة من أجل عرض \"سيرك دو سولاي\" المباشر ويؤدّون تحدّيًا غريبًا ورائعًا في الرسم على الجسد.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 87387,
+      "season": 4,
+      "episode": 3,
+      "netflix_episode_id": 81594681,
+      "nf_season": 4,
+      "nf_episode": 3,
+      "nf_title_en": "TV Special Effects: Doctor Who",
+      "tmdb_name_en": "TV Special Effects: Doctor Who",
+      "tmdb_air_date": "2022-05-25",
+      "ar_name": "مكياج المؤثرات الخاصة للبرنامج التلفزيوني: دكتور هو",
+      "ar_overview": "يستعرض الفنانون مهاراتهم في المؤثّرات الخاصّة من خلال ابتكار شخصيات لعالم خيال علمي مستوحاة من المسلسل الشهير \"دكتور هو\" ومن تجربة علمية باءت بالفشل.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 87387,
+      "season": 4,
+      "episode": 4,
+      "netflix_episode_id": 81594682,
+      "nf_season": 4,
+      "nf_episode": 4,
+      "nf_title_en": "H&M Beauty Campaign",
+      "tmdb_name_en": "H&M Beauty Campaign",
+      "tmdb_air_date": "2022-06-01",
+      "ar_name": "حملة تجميل إتش آند إم",
+      "ar_overview": "بعد تقديم أفضل إطلالات للحفلات الصيفية لأجل حملة عملاقة لوكالة بيع بالتجزئة عبر الإنترنت، يعمل الفنانون الآملون بأسلوب شخصي على إطلالة مكياج تروي قصّة.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 87387,
+      "season": 4,
+      "episode": 5,
+      "netflix_episode_id": 81594683,
+      "nf_season": 4,
+      "nf_episode": 5,
+      "nf_title_en": "Magazine Editorial Shoot",
+      "tmdb_name_en": "Magazine Editorial Shoot",
+      "tmdb_air_date": "2022-06-08",
+      "ar_name": "إطلالات جلسات تصوير المجلّات",
+      "ar_overview": "في جلسة تصوير لـ\"رولينغ ستون يو كي\"، يبدع المتنافسون في إطلالات مناسبة لحفلات التسعينيات قبل محاولة إبهار الحكّام بتماثيل ثلاثية الأبعاد.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 87387,
+      "season": 4,
+      "episode": 6,
+      "netflix_episode_id": 81594684,
+      "nf_season": 4,
+      "nf_episode": 6,
+      "nf_title_en": "Digital Make-Up: Instagram Filters",
+      "tmdb_name_en": "Digital Make-Up: Instagram Filters",
+      "tmdb_air_date": "2022-06-15",
+      "ar_name": "المكياج الرقمي: فلاتر إنستغرام",
+      "ar_overview": "يأمل المتسابقون المتبقون تقليل عدد المنافسين عن طريق ابتكار مؤثرات إبداعية مصممة لوسائل التواصل الاجتماعي وشخصيات أفاتار رقمية مثيرة للإعجاب.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 87387,
+      "season": 4,
+      "episode": 7,
+      "netflix_episode_id": 81594685,
+      "nf_season": 4,
+      "nf_episode": 7,
+      "nf_title_en": "London Fashion Week",
+      "tmdb_name_en": "London Fashion Week",
+      "tmdb_air_date": "2022-06-22",
+      "ar_name": "أسبوع الموضة في لندن",
+      "ar_overview": "خلال أسبوع الموضة في \"لندن\"، يتسابق الفنانون لإكمال تصميمين مختلفين قبل تكليفهم بابتكار إطلالات تمثّل لحظة تمرّد.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 87387,
+      "season": 4,
+      "episode": 8,
+      "netflix_episode_id": 81594686,
+      "nf_season": 4,
+      "nf_episode": 8,
+      "nf_title_en": "The Finale: Masterclasses",
+      "tmdb_name_en": "The Finale: Masterclasses",
+      "tmdb_air_date": "2022-06-29",
+      "ar_name": "مرحلة المواجهة النهائية: فصول التدريب",
+      "ar_overview": "يقدّم المتسابقون النهائيون فصولًا تدريبية أمام لجنة من الشخصيات البارزة في المجال، لكن من يبدع إطلالة نهائية مذهلة يقتنص بها لقب الفائز؟",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 87387,
+      "season": 5,
+      "episode": 1,
+      "netflix_episode_id": 81595434,
+      "nf_season": 5,
+      "nf_episode": 1,
+      "nf_title_en": "TV Make-Up: Bridgerton",
+      "tmdb_name_en": "Bridgerton",
+      "tmdb_air_date": "2023-05-01",
+      "ar_name": "المكياج التلفزيوني: بريدجرتون",
+      "ar_overview": "يتجه عشرة مشاركين جدد بمهاراتهم وشخصياتهم الفريدة إلى موقع تصوير المسلسل الدرامي الناجح \"بريدجرتون\" لابتكار إطلالات مثالية تناسب الحفلات الملكية الراقصة.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 87387,
+      "season": 5,
+      "episode": 3,
+      "netflix_episode_id": 81595436,
+      "nf_season": 5,
+      "nf_episode": 3,
+      "nf_title_en": "TV Special FX: Ghosts",
+      "tmdb_name_en": "Ghosts",
+      "tmdb_air_date": "2023-05-16",
+      "ar_name": "المؤثرات التلفزيونية الخاصة: الأشباح",
+      "ar_overview": "يسعى المتسابقون إلى إبداع إطلالات مرعبة في تحدٍ للمكياج السينمائي، إذ يبتكرون هيئات تناسب حقبة الطاعون لمسلسل Ghosts الذي تنتجه BBC، وتجسّد أبراجهم أيضًا.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 87387,
+      "season": 5,
+      "episode": 4,
+      "netflix_episode_id": 81595437,
+      "nf_season": 5,
+      "nf_episode": 4,
+      "nf_title_en": "Social Media: TikTok",
+      "tmdb_name_en": "TikTok",
+      "tmdb_air_date": "2023-05-22",
+      "ar_name": "منصّات التواصل الاجتماعي: تيك توك",
+      "ar_overview": "يظهر المتسابقون في بثّ مباشر على حساب \"بايج لويس\" على TikTok وهم مستعدون لإثارة الإعجاب والابتكار والتفاعل مع الجمهور. و يبتكرون لاحقًا مظهرًا يعبّر عن مهاراتهم الجمالية الحقيقية.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 87387,
+      "season": 5,
+      "episode": 6,
+      "netflix_episode_id": 81595439,
+      "nf_season": 5,
+      "nf_episode": 6,
+      "nf_title_en": "Global Campaign: MAC Cosmetics",
+      "tmdb_name_en": "Viva Glam Campaign",
+      "tmdb_air_date": "2023-06-06",
+      "ar_name": "الحملة العالمية: ماك لمستحضرات التجميل",
+      "ar_overview": "تصعّد ضيفة لجنة التحكيم \"تريكسي ماتيل\" من حدّة المسابقة بينما يبتكر المتسابقون إطلالات جديدة لفناني الدراغ المشاركين في حملة \"فيفا غلام\" المذهلة التي تنظّمها شركة \"ماك\".",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 87387,
+      "season": 5,
+      "episode": 8,
+      "netflix_episode_id": 81595441,
+      "nf_season": 5,
+      "nf_episode": 8,
+      "nf_title_en": "The Final: The Masterclass",
+      "tmdb_name_en": "The Master of Masterclasses",
+      "tmdb_air_date": "2023-06-20",
+      "ar_name": "المرحلة النهائية: فصل التدريب المتقدم",
+      "ar_overview": "يبتكر المتسابقون في المرحلة النهائية إطلالات تعكس تفرّد شخصياتهم، ويقدّمون، من جهة أخرى، فصل تدريب متقدمًا أمام جمع من عمالقة المجال... فمن منهم سيصعد إلى القمة؟",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

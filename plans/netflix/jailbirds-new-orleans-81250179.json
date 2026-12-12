@@ -1,0 +1,92 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "jailbirds-new-orleans-81250179",
+  "netflix_id": "81250179",
+  "netflix_title_en": "Jailbirds New Orleans",
+  "netflix_title_ar": "",
+  "tmdb_tv": 134678,
+  "tmdb_name": "Jailbirds New Orleans",
+  "tmdb_popularity": 0.2747,
+  "tmdb_genres": [
+    "Documentary",
+    "Reality"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:08:05+00:00",
+  "show_match": {
+    "how": "search",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 3,
+    "disagree": 0,
+    "comparable": 3,
+    "pairs": 3,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 3,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 3,
+    "mapped": 3
+  },
+  "entries": [
+    {
+      "tmdb_tv": 134678,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81251245,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "That's Why She Got Jacked",
+      "tmdb_name_en": "That's Why She Got Jacked",
+      "tmdb_air_date": "2021-09-24",
+      "ar_name": "لهذا تعرّضت للخداع",
+      "ar_overview": "تزداد الحياة في سجن \"أورليانز\" صخبًا واندفاعًا، حيث تُطلق \"جوسي\" وابلًا من الشتائم عبر المرحاض، وتختبر \"جايمي\" لاحقًا حدود الصداقة والصبر.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 134678,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81251246,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "You're A Horrible Criminal",
+      "tmdb_name_en": "You're A Horrible Criminal",
+      "tmdb_air_date": "2021-09-24",
+      "ar_name": "أنتِ مجرمة فظيعة",
+      "ar_overview": "تُفرض احتجازات صارمة بسبب حيلة المشتريات، وترتّد تجارة \"هيذر\" النشطة في الأدوية سلبًا عليها، وينفطر قلب \"ميغين\"، وتُقدِم \"هارلي\" على مخاطرة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 134678,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81251247,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Y'all Might Want to Run",
+      "tmdb_name_en": "Y'all Might Want To Run",
+      "tmdb_air_date": "2021-09-24",
+      "ar_name": "خير لكم أن تهربوا",
+      "ar_overview": "يحظى الجمال بأهمّية بالغة في السجن، ويواجه \"فو فو\" خيارًا، وتُختَبر متانة الصداقات عندما تُفقَد رقائق البطاطس، في حين تتجهّز \"هارلي\" للخروج.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

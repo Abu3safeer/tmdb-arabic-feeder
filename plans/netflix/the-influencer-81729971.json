@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "the-influencer-81729971",
+  "netflix_id": "81729971",
+  "netflix_title_en": "The Influencer",
+  "netflix_title_ar": "",
+  "tmdb_tv": 243149,
+  "tmdb_name": "The Influencer",
+  "tmdb_popularity": 2.8163,
+  "tmdb_genres": [
+    "Reality"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:10:24+00:00",
+  "show_match": {
+    "how": "search",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 7,
+    "disagree": 0,
+    "comparable": 7,
+    "pairs": 7,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 3,
+    "already_on_tmdb": 4,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 7,
+    "mapped": 7
+  },
+  "entries": [
+    {
+      "tmdb_tv": 243149,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 81740224,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Proof",
+      "tmdb_name_en": "Proof",
+      "tmdb_air_date": "2024-08-13",
+      "ar_name": "دليل",
+      "ar_overview": "تتشاجر الثنائيات بسبب صورهم بعد ظهور نتائج غير متوقعة، فهل يا ترى يَفي إظهار المزيد من الجسد بالغرض؟ وفي الجولة الرابعة، يتحتم على المؤثرين كسب احترام بعضهم بعضًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 243149,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 81740225,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "All In",
+      "tmdb_name_en": "All In",
+      "tmdb_air_date": "2024-08-13",
+      "ar_name": "المراهنة بكل شيء",
+      "ar_overview": "توضع جميع المهارات تحت الاختبار قبل الجولة الأخيرة، من إنشاء منشور يحصد النصيب الأكبر من الضجة إلى وضع مراهنات على محتوى رائج… فمَن الأربعة الذين سيتأهلون للنهائيات؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 243149,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 81740226,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "The Influencer",
+      "tmdb_name_en": "The Influencer",
+      "tmdb_air_date": "2024-08-13",
+      "ar_name": "المؤثر الأول",
+      "ar_overview": "حان وقت المواجهة الأخيرة الحاسمة، وفيها يتعين على المتسابقين النهائيين كسب استحسان جمهور في عرض مباشر وجذب أكبر عدد من المعجبين… فمَن سيفوز بلقب أفضل مؤثر في \"كوريا\"؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

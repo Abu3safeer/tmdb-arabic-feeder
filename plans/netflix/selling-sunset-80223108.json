@@ -1,0 +1,415 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "selling-sunset-80223108",
+  "netflix_id": "80223108",
+  "netflix_title_en": "Selling Sunset",
+  "netflix_title_ar": "",
+  "tmdb_tv": 87826,
+  "tmdb_name": "Selling Sunset",
+  "tmdb_popularity": 22.7491,
+  "tmdb_genres": [
+    "Reality"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:06:20+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 100,
+    "disagree": 0,
+    "comparable": 100,
+    "pairs": 100,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 21,
+    "already_on_tmdb": 79,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 100,
+    "mapped": 100
+  },
+  "entries": [
+    {
+      "tmdb_tv": 87826,
+      "season": 9,
+      "episode": 1,
+      "netflix_episode_id": 81749874,
+      "nf_season": 9,
+      "nf_episode": 1,
+      "nf_title_en": "Gossip Girls",
+      "tmdb_name_en": "Gossip Girls",
+      "tmdb_air_date": "2025-10-29",
+      "ar_name": "فتيات النميمة",
+      "ar_overview": "لا تزال الانقسامات تسود أجواء المكتب رغم سعي \"جيسون\" لوحدة الجميع، بينما تفاوض \"بري\" على صفقة بقيمة 16 مليون دولار، وترى \"إيما\" أنّ محاولة \"نيكول\" للاعتذار ليست سوى خطوة فاشلة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 87826,
+      "season": 9,
+      "episode": 2,
+      "netflix_episode_id": 81705171,
+      "nf_season": 9,
+      "nf_episode": 2,
+      "nf_title_en": "Girlsgiving",
+      "tmdb_name_en": "Girlsgiving",
+      "tmdb_air_date": "2025-10-29",
+      "ar_name": "عيد شكر الفتيات",
+      "ar_overview": "تحصل \"كريشيل\" على عرضٍ مُبهر من المغنية \"جوجو سيوا\"، وتدعو \"أمانزا\" في \"حفلة شكر الفتيات\" إلى الامتنان والسلام، لكن تفوّه إحداهن بتعليق جارح يفجّر الأجواء.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 87826,
+      "season": 9,
+      "episode": 3,
+      "netflix_episode_id": 81705172,
+      "nf_season": 9,
+      "nf_episode": 3,
+      "nf_title_en": "Too Far Gone",
+      "tmdb_name_en": "Too Far Gone",
+      "tmdb_air_date": "2025-10-29",
+      "ar_name": "الأمر تجاوز الحد",
+      "ar_overview": "تتفاقم التوترات بعد \"حفلة شكر الفتيات\"، وتُعيد إهانة في حفلة \"إطلاق فطائر إيما\" خلافًا قديمًا إلى الواجهة. أمّا \"جيسون\" و\"بريت\"، فيتخذان قرارًا صعبًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 87826,
+      "season": 9,
+      "episode": 4,
+      "netflix_episode_id": 81705173,
+      "nf_season": 9,
+      "nf_episode": 4,
+      "nf_title_en": "One Less Agent, One New Boyfriend",
+      "tmdb_name_en": "One Less Agent, One New Boyfriend",
+      "tmdb_air_date": "2025-10-29",
+      "ar_name": "وكيلة تغادر وظهور حبيب جديد",
+      "ar_overview": "تُصعَق الوكالة بالتغييرات التي تطرأ على الفريق، وتنجح \"بري\" في تأمين معاينة منزل بإطلالات ساحرة للاعب كرة القدم الأمريكية \"لافار أرينغتون\"، وتثير حياة \"إيما\" العاطفية دهشة الآخرين.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 87826,
+      "season": 9,
+      "episode": 5,
+      "netflix_episode_id": 81705174,
+      "nf_season": 9,
+      "nf_episode": 5,
+      "nf_title_en": "Stronger Together",
+      "tmdb_name_en": "Stronger Together",
+      "tmdb_air_date": "2025-10-29",
+      "ar_name": "معًا نحن أقوى",
+      "ar_overview": "في أعقاب الحرائق التي اندلعت في \"لوس أنجلوس\"، تحشد مكاتب مجموعة \"أوبنهيم\" جهودها لدعم الضحايا، بينما تتعرض \"ماري\" لعملية سطو مُستهدفة تسبب لها صدمة نفسية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 87826,
+      "season": 9,
+      "episode": 6,
+      "netflix_episode_id": 81705175,
+      "nf_season": 9,
+      "nf_episode": 6,
+      "nf_title_en": "Taking Out the Trash",
+      "tmdb_name_en": "Taking Out the Trash",
+      "tmdb_air_date": "2025-10-29",
+      "ar_name": "التخلص ممّا لا قيمة له",
+      "ar_overview": "هل تتحسن الأجواء في المكتب مع انضمام وجه جديد إلى المجموعة؟ وفي الوقت الذي تلجأ فيه \"ماري\" إلى \"بري\" للمساعدة، يُساء فهم لفتة مساندة ودعم من وكيلة أخرى.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 87826,
+      "season": 9,
+      "episode": 7,
+      "netflix_episode_id": 81705176,
+      "nf_season": 9,
+      "nf_episode": 7,
+      "nf_title_en": "A Diamond in the Rough",
+      "tmdb_name_en": "A Diamond in the Rough",
+      "tmdb_air_date": "2025-10-29",
+      "ar_name": "ماسة خام",
+      "ar_overview": "بينما تذهب \"إيما\" للتسوق وتجربة خاتم ألماس مع \"تشيلسي\"، تفكر \"ماري\" في اتخاذ خطوة كبيرة في حياتها. وتساعد \"كريشيل\" نجمة البوب \"تيناشي\" في البحث عن الاستوديو المنزلي المناسب لها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 87826,
+      "season": 9,
+      "episode": 8,
+      "netflix_episode_id": 81705177,
+      "nf_season": 9,
+      "nf_episode": 8,
+      "nf_title_en": "Scary Mary",
+      "tmdb_name_en": "Scary Mary",
+      "tmdb_air_date": "2025-10-29",
+      "ar_name": "ماري المرعبة",
+      "ar_overview": "خلال يوم معاينة الوكلاء العقاريين الذي ينظمه \"جيسون\"، تفاجئ \"إيما\" الجميع بخبر صادم عن حياتها الشخصية. ويشهد عشاء الفريق الذي تقيمه \"ماري\" توترًا حادًا يعمّق الانقسام داخل الوكالة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 87826,
+      "season": 9,
+      "episode": 9,
+      "netflix_episode_id": 81705178,
+      "nf_season": 9,
+      "nf_episode": 9,
+      "nf_title_en": "There's No Going Back",
+      "tmdb_name_en": "There's No Going Back",
+      "tmdb_air_date": "2025-10-29",
+      "ar_name": "لا سبيل للرجعة",
+      "ar_overview": "مع تغيّر موازين القوى في المكتب، تتلقى الوكيلات دعوات لحفل \"عيد حب الفتيات\" بشكل مبالغ فيه. وتُفكّر \"كريشيل\" في خططها العائلية وتستعرض منزلًا برفقة مصفف الشعر الشهير \"كريس أبلتون\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 87826,
+      "season": 9,
+      "episode": 10,
+      "netflix_episode_id": 81705179,
+      "nf_season": 9,
+      "nf_episode": 10,
+      "nf_title_en": "Time to Clean House",
+      "tmdb_name_en": "Time to Clean House",
+      "tmdb_air_date": "2025-10-29",
+      "ar_name": "حان الوقت لتنظيف المكان",
+      "ar_overview": "مَن هي الصديقة الحقيقية، ومَن تتظاهر بذلك؟ تُختبر العلاقات وتُكسر الحدود عندما تُقيم \"بري\" حفلة باذخة بمناسبة \"عيد حب الفتيات\"، بينما تتطلع \"كريشيل\" و\"إيما\" و\"تشيلسي\" إلى المستقبل.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 87826,
+      "season": 9,
+      "episode": 11,
+      "netflix_episode_id": 83074696,
+      "nf_season": 9,
+      "nf_episode": 11,
+      "nf_title_en": "The Reunion",
+      "tmdb_name_en": "The Reunion",
+      "tmdb_air_date": "2025-11-05",
+      "ar_name": "لمّ الشمل",
+      "ar_overview": "في حلقة لمّ الشمل التي يقدّمها \"تان فرانس\"، يجتمع الوكلاء للحديث عن الأحداث المشوقة في هذا الموسم، وينضم إليهم عدد من الضيوف المميزين.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 87826,
+      "season": 10,
+      "episode": 1,
+      "netflix_episode_id": 82694431,
+      "nf_season": 10,
+      "nf_episode": 1,
+      "nf_title_en": "Something Wicked This Way Comes",
+      "tmdb_name_en": "Something Wicked This Way Comes",
+      "tmdb_air_date": "2026-12-04",
+      "ar_name": "ثمة شر يقترب من هذا الاتجاه",
+      "ar_overview": "تتولى مجموعة \"أوبنهيم\" بيع أحد أضخم العقارات في تاريخها، وهو قصر في \"بيل إير\" بقيمة 88 مليون دولار. وتنضم أربع وكيلات جديدات إلى الفريق، لكن عودة مفاجئة لوجه قديم تهدد الوئام.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 87826,
+      "season": 10,
+      "episode": 2,
+      "netflix_episode_id": 82694432,
+      "nf_season": 10,
+      "nf_episode": 2,
+      "nf_title_en": "Frenemies Forever",
+      "tmdb_name_en": "Frenemies Forever",
+      "tmdb_air_date": "2026-12-04",
+      "ar_name": "أصدقاء أعداء إلى الأبد",
+      "ar_overview": "تخطف \"كريستين\" الأنظار لحظة دخولها، وذلك قبل أن تواجه \"هيذر\". وفي الأثناء، تتعامل وكيلتان مع طلب عميلة مشتركة بينهما، فيما يتطلع \"بريت\" و\"جيسون\" إلى التوسع عالميًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 87826,
+      "season": 10,
+      "episode": 3,
+      "netflix_episode_id": 82694433,
+      "nf_season": 10,
+      "nf_episode": 3,
+      "nf_title_en": "Sink or Swim",
+      "tmdb_name_en": "Sink or Swim",
+      "tmdb_air_date": "2026-12-04",
+      "ar_name": "اسبح أو اغرق",
+      "ar_overview": "تتشجّع \"جوردين\" للدفاع عن نفسها بعد حديث مع \"كريستين\" في منزل أحد العملاء المشاهير. وفي الأثناء، تشتعل الأجواء في حفلة \"سوني\" عند المسبح، وذلك حين تواجه \"تارا\" وكيلًا آخر علنًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 87826,
+      "season": 10,
+      "episode": 4,
+      "netflix_episode_id": 82694434,
+      "nf_season": 10,
+      "nf_episode": 4,
+      "nf_title_en": "A Midcentury Confrontation",
+      "tmdb_name_en": "A Midcentury Confrontation",
+      "tmdb_air_date": "2026-12-04",
+      "ar_name": "مواجهة في منتصف القرن",
+      "ar_overview": "تعرض \"جوردين\" و\"ساشا\" منزل أحلام بقيمة 5 ملايين دولار على عميلتهما \"ويزي\"، النجمة الإعلامية. ولاحقًا، تحمل \"هيذر\" صينية إلى حفل الاستقبال الذي تقيمه \"كريستين\"، لترد لها الصاع بمرح.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 87826,
+      "season": 10,
+      "episode": 5,
+      "netflix_episode_id": 82694435,
+      "nf_season": 10,
+      "nf_episode": 5,
+      "nf_title_en": "Rumor Has It",
+      "tmdb_name_en": "Rumor Has It",
+      "tmdb_air_date": "2026-12-04",
+      "ar_name": "حسب الشائعات",
+      "ar_overview": "تقيم \"جوردين\" معاينة مفتوحة لعقار جديد تتولى بيعه، فيجد الوكلاء أنفسهم في ورطة مع أغطية الأحذية. وفي حفل \"يوم النبيذ الوردي\"، تُحدث مشادة حادة شرخًا بين \"بري\" و\"سوني\" و\"ساشا\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 87826,
+      "season": 10,
+      "episode": 6,
+      "netflix_episode_id": 82694436,
+      "nf_season": 10,
+      "nf_episode": 6,
+      "nf_title_en": "A Bootcamp Breakdown",
+      "tmdb_name_en": "A Bootcamp Breakdown",
+      "tmdb_air_date": "2026-12-04",
+      "ar_name": "انهيار في المعسكر التدريبي",
+      "ar_overview": "تُبهر \"بري\" نجم كرة السلة الأمريكية \"دوايت هوارد\" بعقار على طراز المنتجعات بقيمة 12 مليون دولار. وتتحول حصة رياضة جماعية إلى مشادة حادة بين الصديقتين المقربتين \"تارا\" و\"سوني\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 87826,
+      "season": 10,
+      "episode": 7,
+      "netflix_episode_id": 82694437,
+      "nf_season": 10,
+      "nf_episode": 7,
+      "nf_title_en": "Kiss and Tell",
+      "tmdb_name_en": "Kiss and Tell",
+      "tmdb_air_date": "2026-12-04",
+      "ar_name": "شائعات العلاقات",
+      "ar_overview": "تعرض \"ساشا\" عقارًا مترامي الأطراف بقيمة 18 مليون دولار، ثم تتلقى مكالمة صادمة من \"بري\". وفي الأثناء، تتساءل \"سوني\" عن مستقبلها في مجموعة \"أوبنهيم\" بعد صدامها مع \"تارا\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 87826,
+      "season": 10,
+      "episode": 8,
+      "netflix_episode_id": 82694438,
+      "nf_season": 10,
+      "nf_episode": 8,
+      "nf_title_en": "The Royal Oppenheims",
+      "tmdb_name_en": "The Royal Oppenheims",
+      "tmdb_air_date": "2026-12-04",
+      "ar_name": "عائلة أوبنهيم الملكية",
+      "ar_overview": "عندما ترفض \"بري\" التسويق مجانًا لعقار بقيمة 35 مليون دولار، تتولى \"تارا\" و\"كريستين\" جلسة التصوير بأنفسهما. وتأتي محاولة \"جيسون\" و\"بريت\" لتعزيز ترابط الفريق بنتائج عكسية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 87826,
+      "season": 10,
+      "episode": 9,
+      "netflix_episode_id": 82694439,
+      "nf_season": 10,
+      "nf_episode": 9,
+      "nf_title_en": "We Go Low, They Go High",
+      "tmdb_name_en": "We Go Low, They Go High",
+      "tmdb_air_date": "2026-12-04",
+      "ar_name": "نحن ننخفض، وهم يرتفعون",
+      "ar_overview": "تقدّم \"كريستين\" و\"تارا\" فيديو تسويقيًا متميزًا، وتقلب تطورات جديدة الموازين في صفقة بيع بقيمة 88 مليون دولار. وفي الأثناء، تبلغ التوترات المتراكمة بين \"أمانزا\" و\"بري\" ذروتها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 87826,
+      "season": 10,
+      "episode": 10,
+      "netflix_episode_id": 82694440,
+      "nf_season": 10,
+      "nf_episode": 10,
+      "nf_title_en": "Agents Assemble",
+      "tmdb_name_en": "Agents Assemble",
+      "tmdb_air_date": "2026-12-04",
+      "ar_name": "اجتمعن أيتها الوسيطات",
+      "ar_overview": "تمانع \"تارا\" حين تطلب منها \"جوردين\" إشراكها في تسويق عقار معروض للبيع، وتتعكّر أجواء نزهة على متن يخت حين تواجه \"ساشا\" \"أمانزا\". أمّا \"كريستين\" فتفكّر في خطوة جديدة… وفي سؤال مهم.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

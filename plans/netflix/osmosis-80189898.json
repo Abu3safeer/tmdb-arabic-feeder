@@ -1,0 +1,182 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "osmosis-80189898",
+  "netflix_id": "80189898",
+  "netflix_title_en": "Osmosis",
+  "netflix_title_ar": "",
+  "tmdb_tv": 85424,
+  "tmdb_name": "Osmosis",
+  "tmdb_popularity": 4.7629,
+  "tmdb_genres": [
+    "Sci-Fi & Fantasy",
+    "Drama"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:05:44+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 8,
+    "disagree": 0,
+    "comparable": 8,
+    "pairs": 8,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 8,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 8,
+    "mapped": 8
+  },
+  "entries": [
+    {
+      "tmdb_tv": 85424,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 80190331,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "The Test",
+      "tmdb_name_en": "The Test",
+      "tmdb_air_date": "2019-03-29",
+      "ar_name": "الاختبار",
+      "ar_overview": "ما إن يستقطب \"بول\" و\"إستير فانهوف\" مجموعة من الشباب لاختبار الرقاقة الثوريّة وإيجاد توأم الروح، حتّى يفاجئ المستثمرون الجميع بخبر صادم.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 85424,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 80190332,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Soulmate",
+      "tmdb_name_en": "Soulmate",
+      "tmdb_air_date": "2019-03-29",
+      "ar_name": "توأم الروح",
+      "ar_overview": "بينما يخرج المُختبرون إلى العالم لإيجاد توأم أرواحهم، يتألّم \"بول\" من غياب \"جوزفين\" وتُقدِم \"إستير\" على خطوة كبيرة لتساعد والدتها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 85424,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 80190333,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Troubles",
+      "tmdb_name_en": "Troubles",
+      "tmdb_air_date": "2019-03-29",
+      "ar_name": "المشاكل",
+      "ar_overview": "بعد ظهور دليل على مصير \"جوزفين\"، تشكّ \"إستير\" بوجود جاسوس ما في الشركة. ويطلب \"بيلي\" من \"نيلز\" التوقّف عن رؤية \"كلير\" لفترة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 85424,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 80190334,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Crisis",
+      "tmdb_name_en": "Crisis",
+      "tmdb_air_date": "2019-03-29",
+      "ar_name": "الأزمة",
+      "ar_overview": "تحاول \"إستير\" مساعدة \"بول\" للتواصل مع \"جوزفين\" في الفضاء الافتراضي، ويدرك \"نيلز\" أن وضعه في الاختبار محفوف بالخطر وتعيد \"آنا\" النظر بمهمتها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 85424,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 80190335,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Betrayal",
+      "tmdb_name_en": "Betrayal",
+      "tmdb_air_date": "2019-03-29",
+      "ar_name": "الخيانة",
+      "ar_overview": "يدرك \"بول\" الحقيقة حول اختفاء \"جوزفين\"، ويسعى \"نيلز\" للحصول على المساعدة في عيادة داخليّة، في حين تأخذ هلوسات المُختبرين منحًى مظلمًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 85424,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 80190336,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "Separation",
+      "tmdb_name_en": "Separation",
+      "tmdb_air_date": "2019-03-29",
+      "ar_name": "الانفصال",
+      "ar_overview": "تعود \"إستير\" إلى منزل العائلة القديم أملًا في تنشيط ذاكرة والدتها، لكنّها تكتشف سرًّا عائليًّا صادمًا، ويتفاجأ \"نيلز\" بزائرة غير متوقّعة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 85424,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 80190337,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "Redemption",
+      "tmdb_name_en": "Redemption",
+      "tmdb_air_date": "2019-03-29",
+      "ar_name": "الفداء",
+      "ar_overview": "بينما يجد \"لوكاس\" و\"إستير\" صعوبة في تقبّل واقعهما الجديد، يُقدّم \"بيلي\" المساعدة لـ\"آنا\" في محنتها، وتتّخذ تصرّفات \"مارتن\" طابعًا أهوجَ.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 85424,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 80190338,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "Rebirth",
+      "tmdb_name_en": "Rebirth",
+      "tmdb_air_date": "2019-03-29",
+      "ar_name": "العودة للحياة",
+      "ar_overview": "بعدما تصبح حياة المُختبرين على المحكّ، تخاطر \"إستير\" لإعادة إحياء \"مارتن\"، بينما يحضّر \"بول\" والشركة ليوم إطلاق المنتج.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

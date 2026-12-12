@@ -1,0 +1,110 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "the-nurse-81473355",
+  "netflix_id": "81473355",
+  "netflix_title_en": "The Nurse",
+  "netflix_title_ar": "",
+  "tmdb_tv": 221802,
+  "tmdb_name": "The Nurse",
+  "tmdb_popularity": 4.074,
+  "tmdb_genres": [
+    "Crime",
+    "Drama"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:09:04+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 4,
+    "disagree": 0,
+    "comparable": 4,
+    "pairs": 4,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 4,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 4,
+    "mapped": 4
+  },
+  "entries": [
+    {
+      "tmdb_tv": 221802,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81486105,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "I Will Survive",
+      "tmdb_name_en": "I Will Survive",
+      "tmdb_air_date": "2023-04-27",
+      "ar_name": "سأنجو",
+      "ar_overview": "مع شعورها بالتوتر خلال أول مناوبة لها كممرضة في مستشفى جديد، تسارع \"بيرنيلي\" إلى مصادقة مرشدتها \"كريستينا\" ذات الشخصية الجذابة والتي تم تكليفها بالعمل معها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 221802,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81486106,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Dream Team",
+      "tmdb_name_en": "Dream Team",
+      "tmdb_air_date": "2023-04-27",
+      "ar_name": "فريق الأحلام",
+      "ar_overview": "تتلقى \"بيرنيلي\" تحذيرًا من زميلة معها يدفعها لإعادة النظر في صداقتها مع \"كريستينا\"، رُغم لقب \"فريق الأحلام\" الذي أُطلق عليهما بعد نجاحهما في إنقاذ حياة أحد المرضى.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 221802,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81486107,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "So Take My Heart",
+      "tmdb_name_en": "So Take My Heart",
+      "tmdb_air_date": "2023-04-27",
+      "ar_name": "خذ قلبي",
+      "ar_overview": "حين تحاول \"بيرنيلي\" تحذير مرؤوسيها، يُضرَب بكلامها عرض الحائط ويتم اعتبارها نمامة تحب إثارة الفتن ونشر الفضائح، فتلجأ للتواصل مع موظفة سابقة لتبوح لها بما يقضّ مضجعها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 221802,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81486108,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "The Night Shift",
+      "tmdb_name_en": "The Night Shift",
+      "tmdb_air_date": "2023-04-27",
+      "ar_name": "المناوبة الليلية",
+      "ar_overview": "متسلحة بدعم أحد المقرّبين، تستعد \"بيرنيلي\" لمناوبة عمل عصيبة كي تؤكد شكوكها، غير أن الليلة تتخذ منعطفًا غير متوقع.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

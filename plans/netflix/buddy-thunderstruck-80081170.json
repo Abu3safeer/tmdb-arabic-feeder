@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "buddy-thunderstruck-80081170",
+  "netflix_id": "80081170",
+  "netflix_title_en": "Buddy Thunderstruck",
+  "netflix_title_ar": "",
+  "tmdb_tv": 70454,
+  "tmdb_name": "Buddy Thunderstruck",
+  "tmdb_popularity": 7.1538,
+  "tmdb_genres": [
+    "Comedy",
+    "Animation",
+    "Family",
+    "Sci-Fi & Fantasy"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:05:00+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 1,
+    "disagree": 0,
+    "comparable": 1,
+    "pairs": 1,
+    "method": "english_title"
+  },
+  "stats": {
+    "to_fill": 1,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 12,
+    "mapped": 1
+  },
+  "entries": [
+    {
+      "tmdb_tv": 70454,
+      "season": 1,
+      "episode": 23,
+      "netflix_episode_id": 80097201,
+      "nf_season": 1,
+      "nf_episode": 12,
+      "nf_title_en": "Moneybags Changes Everything",
+      "tmdb_name_en": "Moneybags Changes Everything",
+      "tmdb_air_date": "2017-03-10",
+      "ar_name": "بنكنوت يغير كل شيء",
+      "ar_overview": "يحصل \"بنكنوت\" أخيرًا على فرصته للتسابق مع \"بادي\" ويحاول خداع \"دارنيل\" لمساعدته على الفوز في السباق... ويسيطر على سائر بلدة \"غريسبيت\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

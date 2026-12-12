@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "13-reasons-why-beyond-the-reasons-80996791",
+  "netflix_id": "80996791",
+  "netflix_title_en": "13 Reasons Why: Beyond the Reasons",
+  "netflix_title_ar": "",
+  "tmdb_tv": 80865,
+  "tmdb_name": "13 Reasons Why: Beyond the Reasons",
+  "tmdb_popularity": 2.9851,
+  "tmdb_genres": [
+    "Talk"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:06:44+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 3,
+    "disagree": 0,
+    "comparable": 3,
+    "pairs": 3,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 3,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 3,
+    "mapped": 3
+  },
+  "entries": [
+    {
+      "tmdb_tv": 80865,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 80996796,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Beyond the Reasons Season 1",
+      "tmdb_name_en": "Beyond the Reasons Season 1",
+      "tmdb_air_date": "2017-03-31",
+      "ar_name": "",
+      "ar_overview": "يناقش طاقم التمثيل والمنتجون وخبراء الصحّة النفسيّة المشاهد التي تتعامل مع القضايا الصعبة، بما في ذلك التنمّر والاكتئاب والاعتداء الجنسيّ.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80865,
+      "season": 2,
+      "episode": 1,
+      "netflix_episode_id": 80220678,
+      "nf_season": 2,
+      "nf_episode": 1,
+      "nf_title_en": "Beyond the Reasons Season 2",
+      "tmdb_name_en": "Beyond the Reasons Season 2",
+      "tmdb_air_date": "2018-05-18",
+      "ar_name": "",
+      "ar_overview": "يجتمع فريق التمثيل والكُتّاب والمنتجين وينضمّ إليهم خبراء الصحة النفسيّة لاستكشاف مواضيع الموسم الثاني، ومنها التدخّلات والتعافي والعدالة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80865,
+      "season": 3,
+      "episode": 1,
+      "netflix_episode_id": 81116146,
+      "nf_season": 3,
+      "nf_episode": 1,
+      "nf_title_en": "Beyond the Reasons Season 3",
+      "tmdb_name_en": "Beyond the Reasons Season 3",
+      "tmdb_air_date": "2019-08-23",
+      "ar_name": "",
+      "ar_overview": "يناقش طاقم التمثيل والإنتاج وخبراء الصحّة النفسيّة المشاهد التي تتناول الاعتداء الجنسيّ، والشعور بالخزي، وقضايا أخرى، وكيفيّة طلب المساعدة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    }
+  ]
+}

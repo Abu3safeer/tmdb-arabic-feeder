@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "dave-chappelle-equanimity-and-the-bird-revelation-80230402",
+  "netflix_id": "80230402",
+  "netflix_title_en": "Dave Chappelle: Equanimity & The Bird Revelation",
+  "netflix_title_ar": "",
+  "tmdb_tv": 77124,
+  "tmdb_name": "Dave Chappelle: Equanimity & The Bird Revelation",
+  "tmdb_popularity": 1.3401,
+  "tmdb_genres": [
+    "Comedy"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:06:20+00:00",
+  "show_match": {
+    "how": "search",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 2,
+    "disagree": 0,
+    "comparable": 2,
+    "pairs": 2,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 2,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 2,
+    "mapped": 2
+  },
+  "entries": [
+    {
+      "tmdb_tv": 77124,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 80171759,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Dave Chappelle: Equanimity",
+      "tmdb_name_en": "Equanimity",
+      "tmdb_air_date": "2017-12-31",
+      "ar_name": "ديف تشابيل: رباطة الجأش",
+      "ar_overview": "يتحدث \"تشابيل\" عن النشأة في الفقر والمعجبين المزعجين والهجوم عليه بعد انتخاب \"ترامب\" في عرض كوميدي ارتجالي حازم تم تصويره في \"واشنطن العاصمة\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 77124,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 80230404,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Dave Chappelle: The Bird Revelation",
+      "tmdb_name_en": "The Bird Revelation",
+      "tmdb_air_date": "2017-12-31",
+      "ar_name": "ديف تشابيل: سقوط الأقنعة",
+      "ar_overview": "في عرض عفوي وحميم، يتحدث \"تشابيل\" عن أزمة الاعتداءات الجنسية المشتعلة في هوليوود حاليًا، ويُفصح عن أسرار ابتعاده لفترة طويلة عن مجال العروض.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

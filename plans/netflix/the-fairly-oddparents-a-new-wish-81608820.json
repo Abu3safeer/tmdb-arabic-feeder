@@ -1,0 +1,93 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "the-fairly-oddparents-a-new-wish-81608820",
+  "netflix_id": "81608820",
+  "netflix_title_en": "The Fairly OddParents: A New Wish",
+  "netflix_title_ar": "",
+  "tmdb_tv": 247246,
+  "tmdb_name": "The Fairly OddParents: A New Wish",
+  "tmdb_popularity": 22.2262,
+  "tmdb_genres": [
+    "Animation",
+    "Sci-Fi & Fantasy",
+    "Kids"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:09:37+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 3,
+    "disagree": 0,
+    "comparable": 3,
+    "pairs": 3,
+    "method": "english_title"
+  },
+  "stats": {
+    "to_fill": 3,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 20,
+    "mapped": 3
+  },
+  "entries": [
+    {
+      "tmdb_tv": 247246,
+      "season": 1,
+      "episode": 17,
+      "netflix_episode_id": 81652715,
+      "nf_season": 1,
+      "nf_episode": 10,
+      "nf_title_en": "Lost and Founder's Day Pt. 1 / Lost and Founder's Day Pt. 2",
+      "tmdb_name_en": "Lost and Founder's Day",
+      "tmdb_air_date": "2024-07-22",
+      "ar_name": "خسارة وأمل جديد، جزء 1 \\ خسارة وأمل جديد، جزء 2",
+      "ar_overview": "يَعلَق \"ديف\" المضطرب بين المطرقة والسندان حين يتعطل تطبيق لمراقبة طاقة أمنيات الأطفال، طوره والده الخبير في التكنولوجيا، بشكل غير متوقع بسبب... \"هيزل\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 247246,
+      "season": 1,
+      "episode": 28,
+      "netflix_episode_id": 81652722,
+      "nf_season": 2,
+      "nf_episode": 5,
+      "nf_title_en": "Operation Birthday Takeback Pt. 1 / Operation Birthday Takeback Pt. 2",
+      "tmdb_name_en": "Operation: Birthday Takeback",
+      "tmdb_air_date": "2024-07-31",
+      "ar_name": "عملية استرجاع حفلة عيد الميلاد جزء 1 \\ عملية استرجاع حفلة عيد الميلاد جزء 2",
+      "ar_overview": "يتنكر عدو معروف كأميرة حفلات ويقتحم عنوة حفل عيد ميلاد \"ديف\"، بينما تعثر الجنيات على غرفة سرية شريرة أثناء تخطيط \"هيزل\" للتمرد.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 247246,
+      "season": 1,
+      "episode": 36,
+      "netflix_episode_id": 81652727,
+      "nf_season": 2,
+      "nf_episode": 10,
+      "nf_title_en": "The Battle of Big Wand Pt. 1 / The Battle of Big Wand Pt. 2",
+      "tmdb_name_en": "The Battle of Big Wand",
+      "tmdb_air_date": "2024-08-08",
+      "ar_name": "معركة العصا السحرية الكبيرة جزء 1 \\ معركة العصا السحرية الكبيرة جزء 2",
+      "ar_overview": "بعد أن حققت أمنيتها المليون، تحظى \"هيزل\" بأمنية جديدة خاصة من دون قواعد تمامًا، غير أن الفوضى تندلع في \"عالم الجنّيات\" قبل أن تتمكن من استخدامها.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

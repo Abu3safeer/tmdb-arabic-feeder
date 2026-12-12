@@ -1,0 +1,542 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "busted-80209553",
+  "netflix_id": "80209553",
+  "netflix_title_en": "Busted!",
+  "netflix_title_ar": "",
+  "tmdb_tv": 78798,
+  "tmdb_name": "Busted!",
+  "tmdb_popularity": 17.124,
+  "tmdb_genres": [
+    "Comedy",
+    "Mystery"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:06:01+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 28,
+    "disagree": 0,
+    "comparable": 28,
+    "pairs": 28,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 28,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 28,
+    "mapped": 28
+  },
+  "entries": [
+    {
+      "tmdb_tv": 78798,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 80209625,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Forewarned Murder",
+      "tmdb_name_en": "Forewarned Murder",
+      "tmdb_air_date": "2018-05-04",
+      "ar_name": "قتل مع سبق التحذير",
+      "ar_overview": "يدعو رجل يُدعى \"إم\" سبعة أشخاص لحضور حفلة لعبة قتل... ومن بين ثمانية أشخاص داخل الغرفة، سيصبح أحدهم الضحية والآخر هو الجاني.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 78798,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 80209626,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Treasure Island",
+      "tmdb_name_en": "Treasure Island",
+      "tmdb_air_date": "2018-05-04",
+      "ar_name": "جزيرة الكنز",
+      "ar_overview": "تقديرًا لأدائهم المتميّز، يذهب المحققون إلى جزيرة \"جيجو\"، حيث يكلّفهم موكّلهم الأول بالمشاركة في البحث عن الكنوز.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 78798,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 80209627,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Kwang-soo, a Murderer",
+      "tmdb_name_en": "Kwang-soo, a Murderer",
+      "tmdb_air_date": "2018-05-11",
+      "ar_name": "هل كوانغ سو قاتل؟",
+      "ar_overview": "أثناء استمتاعهم براحتهم على جزيرة \"جيجو\"، يتلقّى المتحرّون مكالمة صادمة من \"كيه\" ليخبرهم أن \"كوانغ سو\" مشتبه رئيسي في جريمة قتل، وهو هارب.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 78798,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 80209628,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Messages from the Dead",
+      "tmdb_name_en": "Messages from the Dead",
+      "tmdb_air_date": "2018-05-11",
+      "ar_name": "رسائل من الميتة",
+      "ar_overview": "يعثر \"جونغ مين\" على مذكّرات فتاة مراهقة ميتة ومن المحتمل أنها قُتلت... ولكشف الحقيقة، يقوم بجمع المتحرّين في المدرسة التي كانت ترتادها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 78798,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 80209629,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "The Last Vampire",
+      "tmdb_name_en": "The Last Vampire",
+      "tmdb_air_date": "2018-05-18",
+      "ar_name": "آخر مصاص دماء",
+      "ar_overview": "تظهر جثّة امرأة على جزيرة مقابل ساحل \"إنتشون\"، ويتمّ إخبار المُحقّقين بالأسطورة التي تمتدّ إلى قرون عن مصّاص الدماء الذي أرعب أهل الجزيرة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 78798,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 80209630,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "Battle of the Detectives",
+      "tmdb_name_en": "Battle of the Detectives",
+      "tmdb_air_date": "2018-05-18",
+      "ar_name": "صراع بين محققين",
+      "ar_overview": "للعثور على اللوحة الشخصيّة المفقودة لرسّامة متوفّاة حديثًا، تُعيّن كلّ من القيّمتين الخصمين في \"متحف سيول للفنون\" فريقًا لها من المحقّقين.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 78798,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 80209631,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "The Vanished Magician",
+      "tmdb_name_en": "The Vanished Magician",
+      "tmdb_air_date": "2018-05-25",
+      "ar_name": "اختفاء الساحر",
+      "ar_overview": "دون أيّة قضايا لإيجاد حلّ لها، يستمتع المُحقّقون بمشاهدة التدريب على عرضٍ سحري... إلى أن يختفي الساحر نجم العرض فجأة دون أثر.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 78798,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 80209632,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "The Mysterious Gentleman",
+      "tmdb_name_en": "The Mysterious Gentleman",
+      "tmdb_air_date": "2018-05-25",
+      "ar_name": "عرض الرجل النبيل",
+      "ar_overview": "يُقدّم رجل نفسه على أنّه صديق \"كيه\" القديم، ويعرض على المُحقّقين مبلغًا سخيًّا وفرصة المشاركة في مهمّة خاصّة... ولكنّ ثمّة خدعة في الأمر.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 78798,
+      "season": 1,
+      "episode": 9,
+      "netflix_episode_id": 80209633,
+      "nf_season": 1,
+      "nf_episode": 9,
+      "nf_title_en": "Operation: Criminal Transport",
+      "tmdb_name_en": "Operation: Criminal Transport",
+      "tmdb_air_date": "2018-06-01",
+      "ar_name": "العملية السريّة",
+      "ar_overview": "يطلب الجاني من المُحقّقين تحديدًا أن يرافقوه إلى قسم الشّرطة. وفي المقابل، يعدهم بأن يخبرهم بكلّ ما يرغبون في معرفته.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 78798,
+      "season": 1,
+      "episode": 10,
+      "netflix_episode_id": 80209634,
+      "nf_season": 1,
+      "nf_episode": 10,
+      "nf_title_en": "The Disappearance of K",
+      "tmdb_name_en": "The Disappearance of K",
+      "tmdb_air_date": "2018-06-01",
+      "ar_name": "البحث عن كيه",
+      "ar_overview": "يتلقّى المُحقّقون رسالة نصيّة من \"كيه\" كُتِبَت منذ ثلاثة أشهر، تطلب منهم الحضور إلى \"إنتشون\"، حيث ينتظرهم اختبارهم النهائيّ.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 78798,
+      "season": 2,
+      "episode": 1,
+      "netflix_episode_id": 81030900,
+      "nf_season": 2,
+      "nf_episode": 1,
+      "nf_title_en": "Hell of the Gods: Tartarus",
+      "tmdb_name_en": "Hell of the Gods: Tartarus",
+      "tmdb_air_date": "2019-11-08",
+      "ar_name": "جحيم الآلهة: تارتاروس",
+      "ar_overview": "يحاول كل محقق معرفة سبل الهروب لدى محاصرتهم في غرفٍ فردية مليئة تزخر بتحديات عديدة ومتنوعة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 78798,
+      "season": 2,
+      "episode": 2,
+      "netflix_episode_id": 81033760,
+      "nf_season": 2,
+      "nf_episode": 2,
+      "nf_title_en": "Serial Killing",
+      "tmdb_name_en": "Serial Killing",
+      "tmdb_air_date": "2019-11-08",
+      "ar_name": "القاتل المتسلسل",
+      "ar_overview": "تتعقد عملية البحث عن قاتل \"كيه\" عندما يتم العثور على عدد من الجثث، وتحتوي جميعها على رمز الاستجابة السريعة الغامض.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 78798,
+      "season": 2,
+      "episode": 3,
+      "netflix_episode_id": 81033761,
+      "nf_season": 2,
+      "nf_episode": 3,
+      "nf_title_en": "Odd Eye: Detective Team vs Phantom Thief",
+      "tmdb_name_en": "Odd Eye: Detective Team vs Phantom Thief",
+      "tmdb_air_date": "2019-11-08",
+      "ar_name": "\"أود آي\": المحققون في مواجهة السارق الشبح",
+      "ar_overview": "بعد أن تتعاقد معهم عميلة ينوي \"اللص الشبح\" سرقة الكنز الذي توارثته عائلتها، يهرع المحققون للوصول للكنز أولًا. فهل يسبقونه؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 78798,
+      "season": 2,
+      "episode": 4,
+      "netflix_episode_id": 81033762,
+      "nf_season": 2,
+      "nf_episode": 4,
+      "nf_title_en": "Along with the Gods; The Return of the Genius Detective Team",
+      "tmdb_name_en": "Along with the Gods; The Return of the Genius Detective Team",
+      "tmdb_air_date": "2019-11-08",
+      "ar_name": "مع الآلهة: عودة فريق المحققين العباقرة",
+      "ar_overview": "عند احتياج شامان إلى المساعدة في العثور على الأعداد المبعثرة لبطاقة يانصيب رابحة، يتنافس المحققون ضد فريق آخر للحصول على مكافأة كبيرة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 78798,
+      "season": 2,
+      "episode": 5,
+      "netflix_episode_id": 81033763,
+      "nf_season": 2,
+      "nf_episode": 5,
+      "nf_title_en": "There Lives a Devil",
+      "tmdb_name_en": "There Lives a Devil",
+      "tmdb_air_date": "2019-11-08",
+      "ar_name": "موطن الشيطان",
+      "ar_overview": "يرحب الفريق بالمتدرب الجديد، الذي يقودهم إلى قضية مروعة تخص زوجين مطلقين وابنهما وجارًا مثيرًا للشبهات يعيش بالجوار.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 78798,
+      "season": 2,
+      "episode": 6,
+      "netflix_episode_id": 81033764,
+      "nf_season": 2,
+      "nf_episode": 6,
+      "nf_title_en": "The Curse of the Shaman",
+      "tmdb_name_en": "The Curse of the Shaman",
+      "tmdb_air_date": "2019-11-08",
+      "ar_name": "لعنة الكاهنة",
+      "ar_overview": "أثناء التحقيق في حادث انتحار، يذهب المحققون إلى قرية مخيفة حيث تحدث أشياء غامضة للشابات، والغرباء غير مرحب بهم.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 78798,
+      "season": 2,
+      "episode": 7,
+      "netflix_episode_id": 81033765,
+      "nf_season": 2,
+      "nf_episode": 7,
+      "nf_title_en": "The Chairman's Secret",
+      "tmdb_name_en": "The Chairman's Secret",
+      "tmdb_air_date": "2019-11-08",
+      "ar_name": "سرّ الرئيس",
+      "ar_overview": "ينقسم المحققون عندما يوظفهم ثلاثة أشقاء مُبعدين من عائلة ثرية، وجميعهم حريصون على العثور على وصية والدهم الراحل.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 78798,
+      "season": 2,
+      "episode": 8,
+      "netflix_episode_id": 81033766,
+      "nf_season": 2,
+      "nf_episode": 8,
+      "nf_title_en": "The Two Clients: The Guys' and Girls' Case Records",
+      "tmdb_name_en": "The Two Clients: The Guys' and Girls' Case Records",
+      "tmdb_air_date": "2019-11-08",
+      "ar_name": "فريقان، ولكلّ منهما قضيّة",
+      "ar_overview": "يستمتع المحققون بالمشاركة في عرض لعبة جريمة مع مجموعة \"كيه-بوب\" حتى ينقلب الهزل إلى حقيقة مؤرّقة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 78798,
+      "season": 2,
+      "episode": 9,
+      "netflix_episode_id": 81033767,
+      "nf_season": 2,
+      "nf_episode": 9,
+      "nf_title_en": "The 5 Flower Killers",
+      "tmdb_name_en": "The 5 Flower Killers",
+      "tmdb_air_date": "2019-11-08",
+      "ar_name": "\"القتلة ذوو الزهرة\" الـ5",
+      "ar_overview": "انطلاقًا من حرصهم على الحصول على مزيد من المعلومات حول \"القاتل ذو الزهرة\"، يحضر الفريق حدثًا ويواجه المحققون خطرًا غير متوقع.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 78798,
+      "season": 2,
+      "episode": 10,
+      "netflix_episode_id": 81033768,
+      "nf_season": 2,
+      "nf_episode": 10,
+      "nf_title_en": "The Flower Of Death",
+      "tmdb_name_en": "The Flower of Death",
+      "tmdb_air_date": "2019-11-08",
+      "ar_name": "زهرة الموت",
+      "ar_overview": "في غمرة سعادتهم بمحاكمة \"القاتل ذو الزهرة\"، يتتبع المحققون متاهة من الأدلة التي تقودهم من منزله إلى مخبئه السري حيث يدركون حقيقة مروعة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 78798,
+      "season": 3,
+      "episode": 1,
+      "netflix_episode_id": 81268479,
+      "nf_season": 3,
+      "nf_episode": 1,
+      "nf_title_en": "Share House Food Lupin",
+      "tmdb_name_en": "Share House Food Lupin",
+      "tmdb_air_date": "2021-01-22",
+      "ar_name": "لص الطعام في المنزل المشترك",
+      "ar_overview": "يعود \"كوانغ سو\" من جديد. وحين يطلب الموكّل من المحقّقين الكشف عن هويّة زميله في الغرفة الذي يسرق طعامه، يدخلون منزلًا مليئًا بالأسرار.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 78798,
+      "season": 3,
+      "episode": 2,
+      "netflix_episode_id": 81268480,
+      "nf_season": 3,
+      "nf_episode": 2,
+      "nf_title_en": "Detectives Reunited;\r\nTwo New Cases",
+      "tmdb_name_en": "Detectives Reunited; Two New Cases",
+      "tmdb_air_date": "2021-01-22",
+      "ar_name": "لم شمل المحققين، قضيتان جديدتان",
+      "ar_overview": "ينقسم الفريق ليتولّى أمر قضيّتين: الأولى تتعلّق بأستاذة جامعية مفقودة، والأخرى تتعلّق بجريمة قتل دمويّة داخل وكر للمقامرة غير قانوني.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 78798,
+      "season": 3,
+      "episode": 3,
+      "netflix_episode_id": 81268481,
+      "nf_season": 3,
+      "nf_episode": 3,
+      "nf_title_en": "The Missing Body",
+      "tmdb_name_en": "The Missing Body",
+      "tmdb_air_date": "2021-01-22",
+      "ar_name": "الجثة المفقودة",
+      "ar_overview": "يتحرّى المحقّقون حول اختفاء جثّة امرأة من المشرحة، فيصطدمون بعملية مروّعة تنطوي على مخطّطات مثيرة للقلق… إنّها أحداث أغرب من الخيال!",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 78798,
+      "season": 3,
+      "episode": 4,
+      "netflix_episode_id": 81268482,
+      "nf_season": 3,
+      "nf_episode": 4,
+      "nf_title_en": "Nam Uk-gun And Seonnyeo",
+      "tmdb_name_en": "Nam Uk-gun and Seonnyeo",
+      "tmdb_air_date": "2021-01-22",
+      "ar_name": "\"نام أوك غون\" و\"سيونيو\"",
+      "ar_overview": "حين تدّعي ثلاث سيّدات أنّ كلًّا منهنّ هي خطيبته الحقيقيّة، يستدعي الوريث الثريّ المحقّقين كي يكتشفوا الفتاة التي عليه أن يتزوّجها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 78798,
+      "season": 3,
+      "episode": 5,
+      "netflix_episode_id": 81268483,
+      "nf_season": 3,
+      "nf_episode": 5,
+      "nf_title_en": "Hostage; The Live",
+      "tmdb_name_en": "Hostage; The Live",
+      "tmdb_air_date": "2021-01-22",
+      "ar_name": "الرهينة: البث الحي",
+      "ar_overview": "يتعقّب أفراد الفريق الأدلّة من رسالة مُرعبة ووحدة تخزين مليئة بالألغاز، ويُسابقون الزمن من أجل إنقاذ رهينة قبل أن تلقى حتفها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 78798,
+      "season": 3,
+      "episode": 6,
+      "netflix_episode_id": 81268484,
+      "nf_season": 3,
+      "nf_episode": 6,
+      "nf_title_en": "I Just Died",
+      "tmdb_name_en": "I Just Died",
+      "tmdb_air_date": "2021-01-22",
+      "ar_name": "متّ للتو",
+      "ar_overview": "بعد تلقّي رسالة غريبة من رجل ميّت، يبحث المحقّقون عن إجابات في مسقط رأسه ويستنبطون أدلّة من أصدقائه الأربعة المُريبين.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 78798,
+      "season": 3,
+      "episode": 7,
+      "netflix_episode_id": 81268485,
+      "nf_season": 3,
+      "nf_episode": 7,
+      "nf_title_en": "The Ghost Client;\r\nThe Case of the Imposter Detectives",
+      "tmdb_name_en": "The Ghost Client; The Case of the Imposter Detectives",
+      "tmdb_air_date": "2021-01-22",
+      "ar_name": "الموكلة الشبح، قضية المحققين المحتالين",
+      "ar_overview": "تتواصل موكّلة مع الفريق من أجل المساعدة في العثور على حبيبها المفقود، لكنّ أفراد فريق المحقّقين الخاصّ ليسوا وحدهم من يريدون تولّي القضيّة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 78798,
+      "season": 3,
+      "episode": 8,
+      "netflix_episode_id": 81268486,
+      "nf_season": 3,
+      "nf_episode": 8,
+      "nf_title_en": "The Scale of Destiny",
+      "tmdb_name_en": "The Scale of Destiny",
+      "tmdb_air_date": "2021-01-22",
+      "ar_name": "ميزان القدر",
+      "ar_overview": "بينما يكتشف أفراد الفريق الحقائق المخفيّة خلف ستار منظّمة سرّية، يتساءلون عمّا إذا كان أحد أفراد فريقهم يخفي هويّة ماكرة شرّيرة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

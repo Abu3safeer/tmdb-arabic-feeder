@@ -1,0 +1,139 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "high-water-81318108",
+  "netflix_id": "81318108",
+  "netflix_title_en": "High Water",
+  "netflix_title_ar": "",
+  "tmdb_tv": 130477,
+  "tmdb_name": "High Water",
+  "tmdb_popularity": 4.0525,
+  "tmdb_genres": [
+    "Drama"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:08:27+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 0,
+    "disagree": 0,
+    "comparable": 0,
+    "pairs": 6,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 6,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 6,
+    "mapped": 6
+  },
+  "entries": [
+    {
+      "tmdb_tv": 130477,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81387423,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Episode 1",
+      "tmdb_name_en": "Episode 1",
+      "tmdb_air_date": "2022-10-05",
+      "ar_name": "",
+      "ar_overview": "تجتمع خبيرة في علم المياه الجوفية مع أحد السياسيين وعمدة البلدة لبحث الحلول الممكنة لمواجهة ارتفاع منسوب المياه الذي يهدّد الآلاف في المنطقة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 130477,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81387424,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Episode 2",
+      "tmdb_name_en": "Episode 2",
+      "tmdb_air_date": "2022-10-05",
+      "ar_name": "",
+      "ar_overview": "تقوم \"تريمر\" بتسوية بعض الأمور العالقة وتحاول إقناع والدتها بالإخلاء بينما تنتشر شائعات عن الفيضان عبر المدينة ممّا يتسبّب في حالة من الذعر.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 130477,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81387425,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Episode 3",
+      "tmdb_name_en": "Episode 3",
+      "tmdb_air_date": "2022-10-05",
+      "ar_name": "",
+      "ar_overview": "عندما يعترض سكّان \"كيتي\" على قرار إغراق المدينة، يستغلّ \"مارتشاك\" الفرصة لكسب الدعم السياسي.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 130477,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81387426,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Episode 4",
+      "tmdb_name_en": "Episode 4",
+      "tmdb_air_date": "2022-10-05",
+      "ar_name": "",
+      "ar_overview": "يهرع طاقم المستشفى لإخلاء المرضى بعدما يفيض النهر ويغرق القبو، ويصل الجيش والحاكم إلى \"كيتي\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 130477,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 81387427,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Episode 5",
+      "tmdb_name_en": "Episode 5",
+      "tmdb_air_date": "2022-10-05",
+      "ar_name": "",
+      "ar_overview": "بسبب عدم اليقين من سلامة \"كلارا\"، يهرع \"مارتشاك\" عبر البلدة للعثور عليها. وتلجأ \"تريمر\" إلى صديق قديم لمساعدة والدتها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 130477,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 81387428,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "Episode 6",
+      "tmdb_name_en": "Episode 6",
+      "tmdb_air_date": "2022-10-05",
+      "ar_name": "",
+      "ar_overview": "بينما ينحسر الماء ويبدأ السكّان في إعادة بناء المدينة، يتعيّن على \"تريمر\" أن تقرّر بشأن إخبار \"كلارا\" بحقيقة ماضيها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    }
+  ]
+}

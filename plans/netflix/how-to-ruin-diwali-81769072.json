@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "how-to-ruin-diwali-81769072",
+  "netflix_id": "81769072",
+  "netflix_title_en": "How to Ruin Diwali",
+  "netflix_title_ar": "",
+  "tmdb_tv": 336241,
+  "tmdb_name": "How to Ruin Diwali: Meet the Parents",
+  "tmdb_popularity": 2.087,
+  "tmdb_genres": [
+    "Comedy"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:10:38+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 0.68
+  },
+  "episode_match": {
+    "agree": 3,
+    "disagree": 0,
+    "comparable": 3,
+    "pairs": 3,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 3,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 3,
+    "mapped": 3
+  },
+  "entries": [
+    {
+      "tmdb_tv": 336241,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81976504,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Bang! Bang!",
+      "tmdb_name_en": "Bang! Bang!",
+      "tmdb_air_date": "2026-10-30",
+      "ar_name": "مفاجآت مدوّية",
+      "ar_overview": "يتحول أول عيد تقضيه الطبيبة \"ماباثو\" مع أسرة خطيبها من أجواء احتفالية إلى كارثة حين تعلن واحدة من الضيوف قرارًا صادمًا بإلغاء عيد الديوالي.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 336241,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81976505,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Sparks Fly!",
+      "tmdb_name_en": "Sparks Fly!",
+      "tmdb_air_date": "2026-10-30",
+      "ar_name": "الشرار يتطاير",
+      "ar_overview": "تلجأ \"ماباثو\" لطلب المساعدة من صديقتها، وتبدأ من الصفر لإطلاق عملية \"إنقاذ الديوالي\"، وهي غير مدركة أن والديها يُخططان لأمر آخر وحدهما.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 336241,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81976506,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Love Reignited!",
+      "tmdb_name_en": "Love Reignited!",
+      "tmdb_air_date": "2026-10-30",
+      "ar_name": "إعادة جذوة الحب",
+      "ar_overview": "بعد أن بات الاحتفال بعيد الديوالي مهددًا، تضطرّ العائلتان إلى مواجهة حقائق مؤلمة كي تتمكنا من تبديد الظلام بنور الأمل والسير نحو المستقبل كعائلة واحدة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

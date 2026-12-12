@@ -1,0 +1,271 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "j-style-trip-81216119",
+  "netflix_id": "81216119",
+  "netflix_title_en": "J-Style Trip",
+  "netflix_title_ar": "",
+  "tmdb_tv": 100833,
+  "tmdb_name": "J-Style Trip",
+  "tmdb_popularity": 7.3821,
+  "tmdb_genres": [
+    "Reality"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:07:57+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 13,
+    "disagree": 0,
+    "comparable": 13,
+    "pairs": 13,
+    "method": "season_episode"
+  },
+  "stats": {
+    "to_fill": 13,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 13,
+    "mapped": 13
+  },
+  "entries": [
+    {
+      "tmdb_tv": 100833,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81216678,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Paris",
+      "tmdb_name_en": "Paris",
+      "tmdb_air_date": "2020-03-21",
+      "ar_name": "باريس",
+      "ar_overview": "في جولة باريسية تضم ملعب \"بيغال\" لكرة السلة ومركز \"بومبيدو\" وضفة \"السين\" اليسرى، يلعب \"جاي تشو\" و\"جام شياو\" السلة ويبهران المارة بخدع سحرية.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 100833,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81216680,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Singapore (I)",
+      "tmdb_name_en": "Singapore (I)",
+      "tmdb_air_date": "2020-03-28",
+      "ar_name": "سنغافورة (1)",
+      "ar_overview": "سنغافورة: من \"فورمولا 1\" وتمثال \"ميرليون\" إلى ساحة \"سيم ليم\"، يستعرض \"جاي\" سحر التحريك ويغني \"لاف كونفيشن\" مع \"جيه جيه لين\" في قاعة كاريوكي.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 100833,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81216681,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Singapore (II)",
+      "tmdb_name_en": "Singapore (II)",
+      "tmdb_air_date": "2020-04-04",
+      "ar_name": "سنغافورة (2)",
+      "ar_overview": "نتابع في \"سنغافورة\" زيارة فندق \"مارينا باي ساندز\" وحلبة الكارتينغ وجزيرة \"سنتوسا\"، ويذهلنا الساحر \"ويل تساي\" بإخفائه لعقد في حوض الأسماك.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 100833,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81216679,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Taipei",
+      "tmdb_name_en": "Taipei",
+      "tmdb_air_date": "2020-04-11",
+      "ar_name": "تايبيه",
+      "ar_overview": "بعد خدع الشاي بالحليب، يستعيد \"جاي تشو\" ورفاقه ذكريات المدرسة في جولة عبر \"تايبيه\" تضمّ المنطقة الشرقية وحيّ \"شيمندينغ\" وسوق \"شيلين\" الليلي.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 100833,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 81216682,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Vienna, Innsbruck",
+      "tmdb_name_en": "Vienna, Innsbruck",
+      "tmdb_air_date": "2020-04-18",
+      "ar_name": "فيينا، إنسبروك",
+      "ar_overview": "تضمّ جولة \"فيينا\" مجمّع فيينا الموسيقي ومتحف \"موزارت\" وقصر \"هوفبورغ\"، ويتناول \"لانغ لانغ\" الموسيقى والفنّ والتاريخ، ويقصد الفريق \"إنسبروك\".",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 100833,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 81216683,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "Gold Coast (I)",
+      "tmdb_name_en": "Gold Coast (I)",
+      "tmdb_air_date": "2020-04-25",
+      "ar_name": "غولد كوست (1)",
+      "ar_overview": "في \"غولد كوست\"، يزور \"جاي\" وطاقمه محمية \"كورومبين\" وجادة \"كافيل\"، ويجرّبون أداة الكيد. وفي \"سيدني\"، يشاهدون الكوالا ويستعرضون بعض خدع الورق.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 100833,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 81216684,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "Gold Coast (II)",
+      "tmdb_name_en": "Gold Coast (II)",
+      "tmdb_air_date": "2020-05-02",
+      "ar_name": "غولد كوست (2)",
+      "ar_overview": "استمتعوا بمزيد من مغامرات \"غولد كوست\" مع اليخت وقشريات اليابي ومنتجع \"سي وورلد\"، فيما يستكشف \"جاي\" التزلج الهوائي ويطهو سمكة لعشاء الطاقم.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 100833,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 81216685,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "Shenzhen (I)",
+      "tmdb_name_en": "Shenzhen (I)",
+      "tmdb_air_date": "2020-05-09",
+      "ar_name": "شنجن (1)",
+      "ar_overview": "في \"شنجن\"، يتنكّر \"جاي\" و\"لانغ لانغ\" والفريق في \"عالم (لانغ لانغ) للموسيقى\" ويلهمون عازفي البيانو الصغار... فأهلًا بكم في أكاديمية الموسيقى.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 100833,
+      "season": 1,
+      "episode": 9,
+      "netflix_episode_id": 81216686,
+      "nf_season": 1,
+      "nf_episode": 9,
+      "nf_title_en": "Shenzhen (II)",
+      "tmdb_name_en": "Shenzhen (II)",
+      "tmdb_air_date": "2020-05-16",
+      "ar_name": "شنجن (2)",
+      "ar_overview": "نتابع جولة الفريق في مدينة \"شنجن\"، إذ يناقش \"لانغ لانغ\" إبداعاته المشتركة، ويستعدّ \"جاي\" للعرض الكبير في استاد \"يونيفرسياد سبورتس سنتر\".",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 100833,
+      "season": 1,
+      "episode": 10,
+      "netflix_episode_id": 81216687,
+      "nf_season": 1,
+      "nf_episode": 10,
+      "nf_title_en": "Tokyo (I)",
+      "tmdb_name_en": "Tokyo (I)",
+      "tmdb_air_date": "2020-05-23",
+      "ar_name": "طوكيو (1)",
+      "ar_overview": "\"طوكيو\": \"هاراجوكو\" و\"دايكانياما\" والصوبا... إذ يؤدي الساحر \"سيريل تاكاياما\" خدعًا سحرية بالطعام، وضيف الشرف هو نجم البوب \"ريوتا كاتايوسي\".",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 100833,
+      "season": 1,
+      "episode": 11,
+      "netflix_episode_id": 81216688,
+      "nf_season": 1,
+      "nf_episode": 11,
+      "nf_title_en": "Tokyo (II)",
+      "tmdb_name_en": "Tokyo (II)",
+      "tmdb_air_date": "2020-05-30",
+      "ar_name": "طوكيو (2)",
+      "ar_overview": "في \"طوكيو\"، نشاهد الغروب و\"كابوكيتشو\" و\"شيبويا\"، ويتنكّر \"جاي\" ليلة الهالووين في زيّ \"كيتو\" جاذبًا الحشود، مع زيارة خاصّة من فريق \"مايداي\".",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 100833,
+      "season": 1,
+      "episode": 12,
+      "netflix_episode_id": 81216689,
+      "nf_season": 1,
+      "nf_episode": 12,
+      "nf_title_en": "Mount Fuji",
+      "tmdb_name_en": "Mount Fuji",
+      "tmdb_air_date": "2020-06-06",
+      "ar_name": "جبل فوجي",
+      "ar_overview": "في رحلة من \"طوكيو\" إلى \"جبل فوجي\" مرورًا بمكتب \"يوهجي ياماموتو\" وجسر قوس قزح، يلتقي \"جاي\" وطاقمه بـ\"نيكولاس تسي\"، ممثل وطاهٍ من \"هونغ كونغ\".",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 100833,
+      "season": 1,
+      "episode": 13,
+      "netflix_episode_id": 81284088,
+      "nf_season": 1,
+      "nf_episode": 13,
+      "nf_title_en": "Havana",
+      "tmdb_name_en": "Havana",
+      "tmdb_air_date": "2020-06-13",
+      "ar_name": "هافانا",
+      "ar_overview": "تضمّ جولة \"هافانا\" قلعة \"مورو\" والميدان القديم ورقصة السالسا، إذ يصطحب المغنّي التايواني \"آلان كو\" \"جاي\" ورفاقه في جولة لرؤية أشهر المعالم.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

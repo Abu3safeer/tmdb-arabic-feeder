@@ -1,0 +1,311 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "hello-me-81323200",
+  "netflix_id": "81323200",
+  "netflix_title_en": "Hello, Me!",
+  "netflix_title_ar": "",
+  "tmdb_tv": 116045,
+  "tmdb_name": "Hello, Me!",
+  "tmdb_popularity": 4.5548,
+  "tmdb_genres": [
+    "Drama",
+    "Sci-Fi & Fantasy",
+    "Comedy"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:08:28+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 0,
+    "disagree": 0,
+    "comparable": 0,
+    "pairs": 16,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 16,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 16,
+    "mapped": 16
+  },
+  "entries": [
+    {
+      "tmdb_tv": 116045,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81323204,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Episode 1",
+      "tmdb_name_en": "Episode 1",
+      "tmdb_air_date": "2021-02-17",
+      "ar_name": "",
+      "ar_overview": "في يوم مشؤوم، تواجه \"بان ها ني\" مشكلة كبيرة في العمل، وموقفًا عسيرًا داخل قسم الشرطة، ومُصادفات عديدة بـ\"هان يو هيون\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 116045,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81323557,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Episode 2",
+      "tmdb_name_en": "Episode 2",
+      "tmdb_air_date": "2021-02-18",
+      "ar_name": "",
+      "ar_overview": "يصعب تقبّل \"ها ني\" الصغرى لحالتها المزرية في الحياة حين تشاهد ذاتها بعد عشرين عامًا، ويلجأ \"يو هيون\" إلى \"ها ني\" لانقطاع التمويل المالي عنه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 116045,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81323558,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Episode 3",
+      "tmdb_name_en": "Episode 3",
+      "tmdb_air_date": "2021-02-24",
+      "ar_name": "",
+      "ar_overview": "يبدو من المستحيل إيجاد طريقة لإعادة \"ها ني\" الصغرى إلى زمنها، إلى أن يظهر شامان غامض. أمّا \"يو هيون\"، فيطرق رجال إحدى العصابات بابه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 116045,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81323559,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Episode 4",
+      "tmdb_name_en": "Episode 4",
+      "tmdb_air_date": "2021-02-25",
+      "ar_name": "",
+      "ar_overview": "تجد شخصيتا \"ها ني\" مكانًا خاصًّا للعيش فيه وتتلقّيان خبرًا مفاجئًا من شركة الوجبات الخفيفة، ويبذل \"أنثوني\" قصارى جهده لإنقاذ مسيرته المهنية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 116045,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 81323560,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Episode 5",
+      "tmdb_name_en": "Episode 5",
+      "tmdb_air_date": "2021-03-03",
+      "ar_name": "",
+      "ar_overview": "على نحو مفاجئ، يجتمع شمل \"ها ني\" بصديقة قديمة في أوّل يوم لها في وظيفتها الجديدة، وتقتنص \"ها ني\" الصغرى دورًا صغيرًا في جلسة تصوير إعلان.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 116045,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 81323561,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "Episode 6",
+      "tmdb_name_en": "Episode 6",
+      "tmdb_air_date": "2021-03-04",
+      "ar_name": "",
+      "ar_overview": "أثناء قضائها حاجة لـ\"أوه جي إيون\"، لا تتردّد \"ها ني\" عن أداء الواجب حين ترى شخصًا في خطر. وعلى جانب آخر، تعبث \"ها ني\" الصغرى برأس \"أنثوني\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 116045,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 81323562,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "Episode 7",
+      "tmdb_name_en": "Episode 7",
+      "tmdb_air_date": "2021-03-10",
+      "ar_name": "",
+      "ar_overview": "عند زيارة منزل \"ها ني\" الصغيرة، يجد \"أنثوني\" نفسه أمام اكتشاف صادم، وتأتي \"ها ني\" بفكرة ذكيّة حين يواجه فريقها في العمل تحدّيًا صعبًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 116045,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 81323563,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "Episode 8",
+      "tmdb_name_en": "Episode 8",
+      "tmdb_air_date": "2021-03-11",
+      "ar_name": "",
+      "ar_overview": "يوافق \"يو هيون\" على التعاون مع \"ها ني\" في مسابقة الشركة، ويحاول \"أنثوني\" تحسين صورته العامة، فيجمع أصدقاءه متصيّدي الإنترنت لأجل جلسة تصوير.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 116045,
+      "season": 1,
+      "episode": 9,
+      "netflix_episode_id": 81323564,
+      "nf_season": 1,
+      "nf_episode": 9,
+      "nf_title_en": "Episode 9",
+      "tmdb_name_en": "Episode 9",
+      "tmdb_air_date": "2021-03-17",
+      "ar_name": "",
+      "ar_overview": "تقترح وكالة الترفيه التي يمتلكها \"أنثوني\" توقيع عقد مع \"ها ني\" الصغرى. وأثناء زيارة \"ها ني\" لعائلتها، تختفي جدّتها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 116045,
+      "season": 1,
+      "episode": 10,
+      "netflix_episode_id": 81323566,
+      "nf_season": 1,
+      "nf_episode": 10,
+      "nf_title_en": "Episode 10",
+      "tmdb_name_en": "Episode 10",
+      "tmdb_air_date": "2021-03-18",
+      "ar_name": "",
+      "ar_overview": "تحضر والدة \"ها ني\" وفي جعبتها بضعة أسئلة وغرض من الجدّة، وتطوّر \"ها ني\" و\"يو هيون\" نموذجًا أوّليًّا لوجبتهما الخفيفة الجديدة لأجل المسابقة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 116045,
+      "season": 1,
+      "episode": 11,
+      "netflix_episode_id": 81323567,
+      "nf_season": 1,
+      "nf_episode": 11,
+      "nf_title_en": "Episode 11",
+      "tmdb_name_en": "Episode 11",
+      "tmdb_air_date": "2021-03-24",
+      "ar_name": "",
+      "ar_overview": "تهرع شخصيتا \"ها ني\" لمقابلة الشامان بسبب توقّعات بهطول الأمطار، ويرى \"يو هيون\" رسالة نصّية غريبة على الهاتف الذي تركته \"ها ني\" وراءها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 116045,
+      "season": 1,
+      "episode": 12,
+      "netflix_episode_id": 81323568,
+      "nf_season": 1,
+      "nf_episode": 12,
+      "nf_title_en": "Episode 12",
+      "tmdb_name_en": "Episode 12",
+      "tmdb_air_date": "2021-03-25",
+      "ar_name": "",
+      "ar_overview": "تواجه \"ها ني\" اتهامًا باطلًا في العمل، فتستاء من نفسها، فيما يدرك \"يو هيون\" و\"يانغ دو يون\" أنّ هناك شيئًا مريبًا يحدث.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 116045,
+      "season": 1,
+      "episode": 13,
+      "netflix_episode_id": 81323569,
+      "nf_season": 1,
+      "nf_episode": 13,
+      "nf_title_en": "Episode 13",
+      "tmdb_name_en": "Episode 13",
+      "tmdb_air_date": "2021-03-31",
+      "ar_name": "",
+      "ar_overview": "تُطالب \"ها ني\" الصغرى بمعرفة سبب عدم تمكّنها من الخروج. وفي خضمّ أزمة تتعرّض لها الشركة، يكتشف \"يو هيون\" بعضًا من أسرار عائلته.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 116045,
+      "season": 1,
+      "episode": 14,
+      "netflix_episode_id": 81323570,
+      "nf_season": 1,
+      "nf_episode": 14,
+      "nf_title_en": "Episode 14",
+      "tmdb_name_en": "Episode 14",
+      "tmdb_air_date": "2021-04-01",
+      "ar_name": "",
+      "ar_overview": "يكشف \"يو هيون\" عن هويّته الحقيقية، ويتعاون مع الموظّفين للمساعدة في حماية الشركة التي يحبّونها جميعًا، ويخرج ماضي \"أنثوني\" البغيض إلى العلن.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 116045,
+      "season": 1,
+      "episode": 15,
+      "netflix_episode_id": 81323571,
+      "nf_season": 1,
+      "nf_episode": 15,
+      "nf_title_en": "Episode 15",
+      "tmdb_name_en": "Episode 15",
+      "tmdb_air_date": "2021-04-07",
+      "ar_name": "",
+      "ar_overview": "تدخل \"ها ني\" الصغرى في صراع مع واقع مُحطّم للقلوب، وتتلقّى \"ها ني\" اتّصالًا هاتفيًّا مفزعًا، ويطلب \"أنثوني\" النصح بشأن خطواته التالية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 116045,
+      "season": 1,
+      "episode": 16,
+      "netflix_episode_id": 81323572,
+      "nf_season": 1,
+      "nf_episode": 16,
+      "nf_title_en": "Episode 16",
+      "tmdb_name_en": "Episode 16",
+      "tmdb_air_date": "2021-04-08",
+      "ar_name": "",
+      "ar_overview": "ليس لدى \"ها ني\" الصغرى متّسع من الوقت لتكتشف طريق العودة إلى زمنها، غير أنّها ترى أباها في المنام وهو يُلمّح لأمر قد يفيد مسعاها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    }
+  ]
+}

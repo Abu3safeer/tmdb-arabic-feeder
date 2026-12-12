@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "the-final-problem-81731510",
+  "netflix_id": "81731510",
+  "netflix_title_en": "The Final Problem",
+  "netflix_title_ar": "",
+  "tmdb_tv": 290720,
+  "tmdb_name": "The Final Problem",
+  "tmdb_popularity": 4.5132,
+  "tmdb_genres": [
+    "Crime",
+    "Mystery"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:10:24+00:00",
+  "show_match": {
+    "how": "search",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 0,
+    "disagree": 0,
+    "comparable": 0,
+    "pairs": 4,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 4,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 4,
+    "mapped": 4
+  },
+  "entries": [
+    {
+      "tmdb_tv": 290720,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81930299,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Episode 1",
+      "tmdb_name_en": "The Detective’s Shadow in Eden",
+      "tmdb_air_date": "2026-09-25",
+      "ar_name": "",
+      "ar_overview": "يسافر \"بنجامين باسيل\" إلى \"مايوركا\" أملًا في إحياء مسيرته الفنية، لكن وفاةً تقلب خططه، فتحوّل الممثل إلى محقق، وتجعل نزلاء الفندق جميعًا مشتبهًا بهم.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 290720,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81930300,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Episode 2",
+      "tmdb_name_en": "Suspicions Under the Storm",
+      "tmdb_air_date": "2026-09-25",
+      "ar_name": "",
+      "ar_overview": "بعد العثور على سلاح الجريمة في غرفته، يخشى \"بنجامين\" أن يضرب القاتل مجددًا. وتوجّه \"فيكي\" اتهامًا، لكن شيئًا في روايتها لا يبدو منطقيًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 290720,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81930301,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Episode 3",
+      "tmdb_name_en": "Hidden Clues and Broken Alibis",
+      "tmdb_air_date": "2026-09-25",
+      "ar_name": "",
+      "ar_overview": "تتخذ إدارة الفندق إجراءات صارمة مع نجاح الشرطة أخيرًا في التواصل معهم، بينما يتنامى شكّ \"بنجامين\" والنزلاء المتبادل.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 290720,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81930302,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Episode 4",
+      "tmdb_name_en": "The Last Case of Benjamin Basil",
+      "tmdb_air_date": "2026-09-25",
+      "ar_name": "",
+      "ar_overview": "يعجز \"بنجامين\" عن ترك ما حدث في \"سانتا أغيدا\" خلفه، بينما يكشف تصوير فيلم جديد عن الوجوه الحقيقية للجميع ويضع حدًّا للمشكلة الأخيرة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    }
+  ]
+}

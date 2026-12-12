@@ -1,0 +1,127 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "far-from-home-81282563",
+  "netflix_id": "81282563",
+  "netflix_title_en": "Far From Home",
+  "netflix_title_ar": "",
+  "tmdb_tv": 215874,
+  "tmdb_name": "Far from Home",
+  "tmdb_popularity": 1.8033,
+  "tmdb_genres": [
+    "Drama"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:08:14+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 5,
+    "disagree": 0,
+    "comparable": 5,
+    "pairs": 5,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 5,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 5,
+    "mapped": 5
+  },
+  "entries": [
+    {
+      "tmdb_tv": 215874,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81314081,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Welcome to Wilmer",
+      "tmdb_name_en": "Welcome to Wilmer",
+      "tmdb_air_date": "2022-12-16",
+      "ar_name": "أهلًا بكم في ويلمر",
+      "ar_overview": "ما إن يحصل على فرصة من شأنها أن تغير حياته، حتى يجد \"إشايا\" وعائلته الفقيرة أنفسهم في أزمة، الأمر الذي يدفعه إلى اتخاذ بعض القرارات الخطيرة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 215874,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81314096,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "No Way Out",
+      "tmdb_name_en": "No Way Out",
+      "tmdb_air_date": "2022-12-16",
+      "ar_name": "لا مهرب",
+      "ar_overview": "يعرض \"إشايا\" أن يقوم ببيع حبوب النشوة في أكاديمية \"ويلمر\"، ويبدأ في التأثير على الطلبة ذوي الشعبية، لكنه يشهد بالصدفة حدثًا مشبوهًا خلال حفلة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 215874,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81314097,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "The Dr. High Effect",
+      "tmdb_name_en": "The Dr. High Effect",
+      "tmdb_air_date": "2022-12-16",
+      "ar_name": "تأثير الدكتور انتشاء",
+      "ar_overview": "ينتشر مقطع فيديو من الحفلة كالنار في الهشيم، ما يجبر \"كارمن\" على مواجهة عواقب أفعالها. من جهته، يطلق \"إشايا\" مشروعه التجاري الجديد.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 215874,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81314098,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "A Founder's Day Affair",
+      "tmdb_name_en": "A Founder's Day Affair",
+      "tmdb_air_date": "2022-12-16",
+      "ar_name": "فضيحة حفل يوم المؤسّس",
+      "ar_overview": "تتسبب إجراءات أمنية مشددة في المدرسة بالفوضى والاحتجاجات. على صعيد آخر، يقابل \"إشايا\" بطله… فيتحطم جراء هذه التجربة، أمّا \"أدوفي\" فترتكب خطأً فادحًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 215874,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 81314099,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Revelations Are Forever",
+      "tmdb_name_en": "Revelations Are Forever",
+      "tmdb_air_date": "2022-12-16",
+      "ar_name": "تكشّف الأسرار",
+      "ar_overview": "يبحث \"إشايا\" باستماتة عن مَخرج، إلّا أنّ \"أدوفي\" تتورط أكثر في أعمال العصابة لترويج المخدرات... فيما يشن \"رامبو\" هجومًا على أكاديمية \"ويلمر\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,218 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "cursed-80199393",
+  "netflix_id": "80199393",
+  "netflix_title_en": "Cursed",
+  "netflix_title_ar": "",
+  "tmdb_tv": 83125,
+  "tmdb_name": "Cursed",
+  "tmdb_popularity": 8.9288,
+  "tmdb_genres": [
+    "Action & Adventure",
+    "Sci-Fi & Fantasy"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:05:52+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 10,
+    "disagree": 0,
+    "comparable": 10,
+    "pairs": 10,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 10,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 10,
+    "mapped": 10
+  },
+  "entries": [
+    {
+      "tmdb_tv": 83125,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 80226444,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Nimue",
+      "tmdb_name_en": "Nimue",
+      "tmdb_air_date": "2020-07-16",
+      "ar_name": "نيموي",
+      "ar_overview": "تتجرّع شابّة ذات قوًى مرارة الازدراء لكونها ساحرة، فتغادر قريتها لتبدأ حياة جديدة، في حين يجوب جيش غاشم الريف بحثًا عن أمثالها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 83125,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 80994110,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Cursed",
+      "tmdb_name_en": "Cursed",
+      "tmdb_air_date": "2020-07-16",
+      "ar_name": "ملعون",
+      "ar_overview": "رغم وحدتها وعدم تعافيها من صدمتها، تمضي \"نيموي\" في مهمّتها بكل عزم، فيما تكشف ومضات من الماضي مواجهة مروّعة حدثت منذ سنوات غيرت مسار حياتها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 83125,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 80994111,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Alone",
+      "tmdb_name_en": "Alone",
+      "tmdb_air_date": "2020-07-16",
+      "ar_name": "وحدي",
+      "ar_overview": "تستفيق \"نيموي\" في دير لتجد نفسها مُحاطة بغرباء، ومضطرّة إلى تمريض \"الفرسان الحمر\"، فيما ينطلق \"آرثر\" ليخوض مغامرة تخصّه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 83125,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 80994112,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "The Red Lake",
+      "tmdb_name_en": "The Red Lake",
+      "tmdb_air_date": "2020-07-16",
+      "ar_name": "البحيرة الحمراء",
+      "ar_overview": "في الطريق إلى \"غرامير\"، تعلم \"نيموي\" عن حركة مقاومة متنامية من معشر الجنّ، ويتودّد \"ميرلين\" إلى \"روغن\"، ويساور الشكّ \"أيريس\" تجاه \"مورغانا\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 83125,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 80994113,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "The Joining",
+      "tmdb_name_en": "The Joining",
+      "tmdb_air_date": "2020-07-16",
+      "ar_name": "التجمّع",
+      "ar_overview": "تحثّ \"مورغانا\" \"نيموي\" على استخدام السيف كورقة رابحة، ويتعرّض الأب \"كاردين\" لإزلال مرير. أمّا \"أوثر\"، فينفد صبره على \"ميرلين\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 83125,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 80994114,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "Festa and Moreii",
+      "tmdb_name_en": "Festa and Moreii",
+      "tmdb_air_date": "2020-07-16",
+      "ar_name": "فيستا وموري",
+      "ar_overview": "عند أطلال إحدى القلاع، تتقابل \"نيموي\" و\"ميرلين\" أخيرًا وجهًا لوجه، ويتكشّف المزيد من أسرار الماضي المريرة والعنيفة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 83125,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 80994115,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "Bring Us In Good Ale",
+      "tmdb_name_en": "Bring Us In Good Ale",
+      "tmdb_air_date": "2020-07-16",
+      "ar_name": "أحضر لنا جعة فاخرة",
+      "ar_overview": "بينما تلجأ \"نيموي\" و\"مورغانا\" و\"كازيه\" إلى الاحتماء داخل شبكة أنفاق عتيقة، يفكّ \"آرثر\" و\"غواين\" حصارًا فرضه \"الناسك الباكي\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 83125,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 80994116,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "The Fey Queen",
+      "tmdb_name_en": "The Fey Queen",
+      "tmdb_air_date": "2020-07-16",
+      "ar_name": "ملكة الجن",
+      "ar_overview": "مع اقتراب \"الفرسان الحمر\" أكثر وأكثر من مخبأ معشر الجنّ، تحوك \"نيموي\" خطّة جريئة لكسب بعض الوقت وتأمين مهرب لقومها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 83125,
+      "season": 1,
+      "episode": 9,
+      "netflix_episode_id": 80994117,
+      "nf_season": 1,
+      "nf_episode": 9,
+      "nf_title_en": "Poisons",
+      "tmdb_name_en": "Poisons",
+      "tmdb_air_date": "2020-07-16",
+      "ar_name": "السم",
+      "ar_overview": "تمعن \"نيموي\" التفكير في قرار مصيري، ويُقدِم \"أوثر\" على خطوة جريئة، فيما يكتشف \"غواين\" أن ليس كل ما داخل معسكر \"الفرسان الحمر\" كما يبدو عليه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 83125,
+      "season": 1,
+      "episode": 10,
+      "netflix_episode_id": 80994118,
+      "nf_season": 1,
+      "nf_episode": 10,
+      "nf_title_en": "The Sacrifice",
+      "tmdb_name_en": "The Sacrifice",
+      "tmdb_air_date": "2020-07-16",
+      "ar_name": "التضحية",
+      "ar_overview": "حين يصبح مستقبل \"معشر الجنّ\" على المحكّ ويضيّق الأعداء الخناق من كل جانب، تمضي \"نيموي\" في تنفيذ الخطوات الأخيرة من خطّتها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,290 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "flaked-80046249",
+  "netflix_id": "80046249",
+  "netflix_title_en": "Flaked",
+  "netflix_title_ar": "",
+  "tmdb_tv": 65315,
+  "tmdb_name": "Flaked",
+  "tmdb_popularity": 8.523,
+  "tmdb_genres": [
+    "Drama",
+    "Comedy"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:04:50+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 14,
+    "disagree": 0,
+    "comparable": 14,
+    "pairs": 14,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 14,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 14,
+    "mapped": 14
+  },
+  "entries": [
+    {
+      "tmdb_tv": 65315,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 80046185,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Westminster",
+      "tmdb_name_en": "Westminster",
+      "tmdb_air_date": "2016-03-11",
+      "ar_name": "ويستمنستر",
+      "ar_overview": "يتقمص \"تشيب\" المقيم في فينيس في ولاية كاليفورنيا والمتعافي من إدمان الكحول شخصية مرشد روحي مستقل، لكنه يعاني من متابعة أكاذيبه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65315,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 80046186,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Horizon",
+      "tmdb_name_en": "Horizon",
+      "tmdb_air_date": "2016-03-11",
+      "ar_name": "أفق",
+      "ar_overview": "يتّضح أخيرًا وضع متجر \"تشيب\" بعد مواجهته لصاحب العقار، ثم يساعد دون قصد في أن يتمّ الموعد الغرامي الأول لـ \"لندن\" و\"دنيس\" بكل سلاسة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65315,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 80046187,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Rose",
+      "tmdb_name_en": "Rose",
+      "tmdb_air_date": "2016-03-11",
+      "ar_name": "زهرة",
+      "ar_overview": "يزور \"تشيب\" زوجته السابقة - النجمة \"تيلي\" - سعيًا لإنقاذ متجره. ويخرج \"دنيس\" و\"لندن\" في موعد على العشاء، ويخيّب \"تشيب\" ظن \"كارا\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65315,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 80046188,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Palms",
+      "tmdb_name_en": "Palms",
+      "tmdb_air_date": "2016-03-11",
+      "ar_name": "نخيل",
+      "ar_overview": "تتحول رحلة \"دنيس\" إلى \"بالم سبرينغز\" في زيارة لوالدته \"جاكي\"، بصحبة رفيقيه \"تشيب\" و\"لندن\" إلى رحلة عاطفية متقلبة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65315,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 80046189,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Electric",
+      "tmdb_name_en": "Electric",
+      "tmdb_air_date": "2016-03-11",
+      "ar_name": "كهربي",
+      "ar_overview": "يكفل \"تشيب\" عضو لجنة الدعم الجديد \"توفر\" والذي يقدم عرضًا مفاجئا ويساعد \"دنيس\" \"كارا\" في مشكلة قانونية ويحظى \"تشيب\" و\"لندن\" بلحظة رومانسية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65315,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 80046190,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "Shell",
+      "tmdb_name_en": "Shell",
+      "tmdb_air_date": "2016-03-11",
+      "ar_name": "صَدفة",
+      "ar_overview": "ينزل \"تشيب\" ضيفًا على \"كولر\" بعد شجاره مع \"دينيس\"، وتتوطد علاقة \"دنيس\" بـ \"كارا\"، بينما يُكشف سر خطير عن \"لندن\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65315,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 80046191,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "7th",
+      "tmdb_name_en": "7th",
+      "tmdb_air_date": "2016-03-11",
+      "ar_name": "سابع",
+      "ar_overview": "رغم أنه لا يزال يعاني من تداعيات سر \"لندن\"، إلا أن \"تشيب\" يفاوض بكل قوة مع \"تيلي\" لإنقاذ \"فينيس\"، ويكنّ \"دنيس\" المشاعر لـ \"كارا\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65315,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 80046192,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "Sunset",
+      "tmdb_name_en": "Sunset",
+      "tmdb_air_date": "2016-03-11",
+      "ar_name": "غروب الشمس",
+      "ar_overview": "يبادر \"توفر\" لاتخاذ خطوة انتقامية تهز كل أرجاء مدينة فينيس، ويكتشف \"دنيس\" حقيقة أكثر احتيالين أهميةً قام بهما \"تشيب\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65315,
+      "season": 2,
+      "episode": 1,
+      "netflix_episode_id": 80133233,
+      "nf_season": 2,
+      "nf_episode": 1,
+      "nf_title_en": "Day One",
+      "tmdb_name_en": "Day One",
+      "tmdb_air_date": "2017-06-02",
+      "ar_name": "اليوم الأول",
+      "ar_overview": "يتمّ نبذ \"تشيب\" بفضل دفاعه عن فندق \"توفر\"، ويخفي \"دينيس\" حقيقة تعافيه عن حبه الجديد \"روزا\"، بينما يتعرّض \"كولر\" للطّرد.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65315,
+      "season": 2,
+      "episode": 2,
+      "netflix_episode_id": 80133234,
+      "nf_season": 2,
+      "nf_episode": 2,
+      "nf_title_en": "Day Two",
+      "tmdb_name_en": "Day Two",
+      "tmdb_air_date": "2017-06-02",
+      "ar_name": "اليوم الثاني",
+      "ar_overview": "يصحب \"تشيب\" \"لندن\" في \"أول موعد رومانسي\" غير مألوف ويقابل \"كاريل\" مرشدها الروحي، بينما يكتشف \"دينيس\" رابطًا بين \"روزا\" و \"جورج\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65315,
+      "season": 2,
+      "episode": 3,
+      "netflix_episode_id": 80133235,
+      "nf_season": 2,
+      "nf_episode": 3,
+      "nf_title_en": "Day Three",
+      "tmdb_name_en": "Day Three",
+      "tmdb_air_date": "2017-06-02",
+      "ar_name": "اليوم الثالث",
+      "ar_overview": "يقيم \"تشيب\" مع أحد معارفه الجدد بعد تأزم مشكلة سكنه، ويطلب \"جورج\" من \"دينيس\" أن يعيد تواصله مع \"روزا\"، بينما يُلهم أمرٌ ما \"كولر\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65315,
+      "season": 2,
+      "episode": 4,
+      "netflix_episode_id": 80133236,
+      "nf_season": 2,
+      "nf_episode": 4,
+      "nf_title_en": "Day Four",
+      "tmdb_name_en": "Day Four",
+      "tmdb_air_date": "2017-06-02",
+      "ar_name": "اليوم الرابع",
+      "ar_overview": "يعود تعويض \"تشيب\" لـ \"دينيس\" و \"جيري\" عليه بطرق غير متوقعة، وينظّم \"كولر\" حفل عيد ميلاد لنفسه، بينما تعرف \"روزا\" حقيقة \"دينيس\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65315,
+      "season": 2,
+      "episode": 5,
+      "netflix_episode_id": 80133237,
+      "nf_season": 2,
+      "nf_episode": 5,
+      "nf_title_en": "Day Five",
+      "tmdb_name_en": "Day Five",
+      "tmdb_air_date": "2017-06-02",
+      "ar_name": "اليوم الخامس",
+      "ar_overview": "يتسبب اختفاء \"لندن\" في بحث \"تشيب\" المُضني لاستبدالها، ويفزع \"دينيس\" عندما تؤثر انتكاسته لِشربه الكحول مجدّدًا على رجاحة عقله وعمله.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65315,
+      "season": 2,
+      "episode": 6,
+      "netflix_episode_id": 80133238,
+      "nf_season": 2,
+      "nf_episode": 6,
+      "nf_title_en": "Day Six",
+      "tmdb_name_en": "Day Six",
+      "tmdb_air_date": "2017-06-02",
+      "ar_name": "اليوم السادس",
+      "ar_overview": "ينقذ \"تشيب\" و \"كولر\" \"دينيس\" من غرقه في الكحوليات، ثم يتجهان شمالًا لإيقاف زواج \"لندن\"... وتنتهي الرحلة باكتشافٍ مذهل.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

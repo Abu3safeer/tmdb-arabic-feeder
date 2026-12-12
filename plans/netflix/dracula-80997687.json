@@ -1,0 +1,92 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "dracula-80997687",
+  "netflix_id": "80997687",
+  "netflix_title_en": "Dracula",
+  "netflix_title_ar": "",
+  "tmdb_tv": 86850,
+  "tmdb_name": "Dracula",
+  "tmdb_popularity": 9.6876,
+  "tmdb_genres": [
+    "Drama",
+    "Action & Adventure"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:06:45+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 3,
+    "disagree": 0,
+    "comparable": 3,
+    "pairs": 3,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 3,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 3,
+    "mapped": 3
+  },
+  "entries": [
+    {
+      "tmdb_tv": 86850,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 80997695,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "The Rules of the Beast",
+      "tmdb_name_en": "The Rules of the Beast",
+      "tmdb_air_date": "2020-01-01",
+      "ar_name": "قواعد الوحش",
+      "ar_overview": "تساعد راهبة غير تقليدية محاميًا تعرّض للتعذيب على جمع تفاصيل رحلة عمله المشؤومة إلى قلعة الكونت \"دراكولا\"، فماذا واجه في رحلته؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 86850,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 80997696,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Blood Vessel",
+      "tmdb_name_en": "Blood Vessel",
+      "tmdb_air_date": "2020-01-02",
+      "ar_name": "سفينة الدماء",
+      "ar_overview": "تنحرف سفينة متّجهة إلى \"إنجلترا\" نحو مصير فظيع دبّره مسافر غامض، ولكن سرعان ما تعترض عقبةٌ طريقَ \"دراكولا\"... فما هي ردّة فعله؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 86850,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 80997697,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "The Dark Compass",
+      "tmdb_name_en": "The Dark Compass",
+      "tmdb_air_date": "2020-01-03",
+      "ar_name": "بوصلة الظلام",
+      "ar_overview": "يظهر \"دراكولا\" في أرض لا يألفها، حيث يعود لأساليبه القديمة في أماكن مختلفة حين يلتقي بعروس جديدة جذّابة، ويواجه تحدّيًا مخيفًا... فما هو؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

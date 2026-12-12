@@ -1,0 +1,326 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "love-next-door-81739044",
+  "netflix_id": "81739044",
+  "netflix_title_en": "Love Next Door",
+  "netflix_title_ar": "",
+  "tmdb_tv": 241454,
+  "tmdb_name": "Love Next Door",
+  "tmdb_popularity": 13.907,
+  "tmdb_genres": [
+    "Drama",
+    "Comedy"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:10:28+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 16,
+    "disagree": 0,
+    "comparable": 16,
+    "pairs": 16,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 16,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 16,
+    "mapped": 16
+  },
+  "entries": [
+    {
+      "tmdb_tv": 241454,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81739058,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Comeback",
+      "tmdb_name_en": "Comeback",
+      "tmdb_air_date": "2024-08-17",
+      "ar_name": "العودة",
+      "ar_overview": "تعود \"سيوك ريو باي\"، المقبلة على الزواج، إلى كوريا، حيث تصادف صديقها القديم \"سيونغ هيو تشوي\". لكنها تتصرف حوله بغرابة وتخفي سرًّا ما.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 241454,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81739059,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Hate",
+      "tmdb_name_en": "Hate",
+      "tmdb_air_date": "2024-08-18",
+      "ar_name": "الكراهية",
+      "ar_overview": "تُخفي \"سيوك ريو\" نقاط ضعفها حتى عندما يطالبها أحباؤها بتفسير. وبعد مواجهة لها مع والدتها، يجد \"سيونغ هيو\" أن لا مناص له من مساعدتها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 241454,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81739060,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Stop Line",
+      "tmdb_name_en": "Stop Line",
+      "tmdb_air_date": "2024-08-24",
+      "ar_name": "خط التوقف",
+      "ar_overview": "بينما تحاول \"سيوك ريو باي\" التأقلم مع وضعها من دون عمل، تثير حياتها الراكدة شعورها بالقلق. من جهته، يتصادم \"سيونغ هيو تشوي\" مع شريكه بعد اجتماع عمل محتدم.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 241454,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81739061,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Past Perfect",
+      "tmdb_name_en": "Past Perfect",
+      "tmdb_air_date": "2024-08-25",
+      "ar_name": "الماضي التام",
+      "ar_overview": "عندما تقدم شركة \"سيوك ريو\" السابقة فرصة واعدة، تتعاون هي و\"سيونغ هيو\". وثمة لقاء مزعج يُربك نفس \"سيوك ريو\" في وقت لاحق.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 241454,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 81739062,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Go Back",
+      "tmdb_name_en": "Go Back",
+      "tmdb_air_date": "2024-08-31",
+      "ar_name": "العودة",
+      "ar_overview": "بسبب مشاعره التي عاودت الظهور، يبدأ \"سيونغ هيو\" التصرف بغرابة حول \"سيوك ريو\". فيما يواجه وضعًا دقيقًا في عمله، مما يزيد الأمور تعقيدًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 241454,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 81739063,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "Your First",
+      "tmdb_name_en": "Your First",
+      "tmdb_air_date": "2024-09-01",
+      "ar_name": "الحب الأول",
+      "ar_overview": "تستكشف \"سيوك ريو\" مسارًا مهنيًا جديدًا مُستغلة شغفًا من الطفولة. غير أن انكشاف سر والدها للعلن يضع عائلتها في مأزق.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 241454,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 81739064,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "Love is All About Timing",
+      "tmdb_name_en": "Love Is All About Timing",
+      "tmdb_air_date": "2024-09-07",
+      "ar_name": "الحب مرتبط بالوقت المناسب",
+      "ar_overview": "يعود شخص من ماضي \"سيوك ريو\" إلى حياتها من جديد، مما يدفع كل من حولها للاستفسار عن الأمر، بمن فيهم \"سيونغ هيو\" الذي يخوض رحلة اكتشاف مشاعره المعقدة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 241454,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 81739065,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "His Secret",
+      "tmdb_name_en": "His Secret",
+      "tmdb_air_date": "2024-09-08",
+      "ar_name": "سره",
+      "ar_overview": "حين تُكشف الحقيقة في نهاية المطاف، ينتظر \"سيونغ هيو\" ردًا من \"سيوك ريو\". وفي غضون ذلك، يكتشف والدا \"سيوك ريو\" خطتها الجديدة، الأمر الذي يثير غضبهم.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 241454,
+      "season": 1,
+      "episode": 9,
+      "netflix_episode_id": 81739066,
+      "nf_season": 1,
+      "nf_episode": 9,
+      "nf_title_en": "Darkness in Life",
+      "tmdb_name_en": "Darkness in Life",
+      "tmdb_air_date": "2024-09-14",
+      "ar_name": "الظلمة في الحياة",
+      "ar_overview": "بينما تعاني \"سيوك ريو\" من علّة ما في صحتها، يتنافس \"سيونغ هيو\" و\"هيون جون سونغ\" للفوز بقلبها… لكن سرعان ما يكتشف \"سيونغ هيو\" السبب الحقيقي وراء عودتها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 241454,
+      "season": 1,
+      "episode": 10,
+      "netflix_episode_id": 81739067,
+      "nf_season": 1,
+      "nf_episode": 10,
+      "nf_title_en": "Bear in the Cave",
+      "tmdb_name_en": "Bear in the Cave",
+      "tmdb_air_date": "2024-09-15",
+      "ar_name": "دب في الكهف",
+      "ar_overview": "ينكشف سرّ \"سيوك ريو\"، الأمر الذي يجعل المحبين لها يعانون من هول الصدمة. وعندما تختفي، يخرج \"سيونغ هيو\" وهو في حالة يائسة بحثًا عنها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 241454,
+      "season": 1,
+      "episode": 11,
+      "netflix_episode_id": 81739068,
+      "nf_season": 1,
+      "nf_episode": 11,
+      "nf_title_en": "Belated",
+      "tmdb_name_en": "Belated",
+      "tmdb_air_date": "2024-09-21",
+      "ar_name": "متأخر",
+      "ar_overview": "يمر الوقت منذ اعتراف \"سيونغ هيو\" وهو لا زال ينتظر رد \"سيوك ريو\" الصريح والصادق، لكنه يتلقّى خبرًا مفاجئًا وصادمًا من والديه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 241454,
+      "season": 1,
+      "episode": 12,
+      "netflix_episode_id": 81739069,
+      "nf_season": 1,
+      "nf_episode": 12,
+      "nf_title_en": "Puppy Love",
+      "tmdb_name_en": "Puppy Love",
+      "tmdb_air_date": "2024-09-22",
+      "ar_name": "حب طائش",
+      "ar_overview": "يحاول \"سيونغ هيو\" و\"سيوك ريو\" التأقلم مع طبيعة علاقتهما الجديدة، ولكن سرعان ما تطفو مشاعر الغيرة بينهما، ويعجزان عن حل خلاف يواجهانه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 241454,
+      "season": 1,
+      "episode": 13,
+      "netflix_episode_id": 81739070,
+      "nf_season": 1,
+      "nf_episode": 13,
+      "nf_title_en": "Love",
+      "tmdb_name_en": "Love",
+      "tmdb_air_date": "2024-09-28",
+      "ar_name": "حب",
+      "ar_overview": "مع ازدهار علاقتهما، يحاول \"سيونغ هيو\" و\"سيوك ريو\" بقدر الإمكان التكتم على سرّ حالتهما العاطفية. وتكتشف \"مو إيوم جونغ\" سبب تصرفات \"دان هو كانغ\" الفاترة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 241454,
+      "season": 1,
+      "episode": 14,
+      "netflix_episode_id": 81739071,
+      "nf_season": 1,
+      "nf_episode": 14,
+      "nf_title_en": "Sweet Love",
+      "tmdb_name_en": "Sweet Love",
+      "tmdb_air_date": "2024-09-29",
+      "ar_name": "الحب وحلاوته",
+      "ar_overview": "يحمل \"سيونغ هيو\" على عاتقه دعم طموحات \"سيوك ريو\" في مجال الطهي. وعند اقتناعه بأنّ اللحظة المناسبة قد حانت، يطرح عليها سؤالًا مهمًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 241454,
+      "season": 1,
+      "episode": 15,
+      "netflix_episode_id": 81739072,
+      "nf_season": 1,
+      "nf_episode": 15,
+      "nf_title_en": "Bravo, My Life",
+      "tmdb_name_en": "Bravo, My Life",
+      "tmdb_air_date": "2024-10-05",
+      "ar_name": "أحسنت يا حياتي",
+      "ar_overview": "يواجه \"سيونغ هيو\" و\"سيوك ريو\" غضب والديهما بعد أن ينكشف سرّهما… الأمر الذي يرفع حدة التوترات بين والدة كل منهما إلى درجة الانفجار.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 241454,
+      "season": 1,
+      "episode": 16,
+      "netflix_episode_id": 81739073,
+      "nf_season": 1,
+      "nf_episode": 16,
+      "nf_title_en": "The End",
+      "tmdb_name_en": "The End",
+      "tmdb_air_date": "2024-10-06",
+      "ar_name": "النهاية",
+      "ar_overview": "يتحضر \"سيونغ هيو\" و\"سيوك ريو\"، السعيدان في علاقتهما، إلى حياة مشتركة تستمر طيلة العمر ويلهم أحدهما الآخر من خلال العمل على تحقيق أهدافهما الشخصية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

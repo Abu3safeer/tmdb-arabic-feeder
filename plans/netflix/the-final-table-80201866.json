@@ -1,0 +1,217 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "the-final-table-80201866",
+  "netflix_id": "80201866",
+  "netflix_title_en": "The Final Table",
+  "netflix_title_ar": "",
+  "tmdb_tv": 84216,
+  "tmdb_name": "The Final Table",
+  "tmdb_popularity": 3.888,
+  "tmdb_genres": [
+    "Reality"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:05:55+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 9,
+    "disagree": 0,
+    "comparable": 9,
+    "pairs": 10,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 10,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 10,
+    "mapped": 10
+  },
+  "entries": [
+    {
+      "tmdb_tv": 84216,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 80201932,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Mexico",
+      "tmdb_name_en": "Mexico",
+      "tmdb_air_date": "2018-11-20",
+      "ar_name": "المكسيك",
+      "ar_overview": "تطهو الفرق أطباق التاكو الشهية لـ\"خوليو سيزار شافيز\" و\"مارتا هيغريدا\" و\"ماريانا كاماتشو\" ويعلن \"إنريكي أولفيرا\" تحدي البرنامج الأخير الشائك.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 84216,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 80201736,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Spain",
+      "tmdb_name_en": "Spain",
+      "tmdb_air_date": "2018-11-20",
+      "ar_name": "إسبانيا",
+      "ar_overview": "تُقيّم \"أنا بولفوروسا\" و\"ميغيل بوسى\" و\"بورها بنيتو\" مجموعة لذيذة من أطباق الـ\"باييا\"، ويختار \"أندوني أدوريز\" مكوّنًا زلقًا للتحدّي الأخير.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 84216,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 80201737,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "UK",
+      "tmdb_name_en": "UK",
+      "tmdb_air_date": "2018-11-20",
+      "ar_name": "المملكة المتّحدة",
+      "ar_overview": "حان وقت إعداد السجق، حين تطلب \"كات ديلي\" و\"غاري لينيكر\" و\"جاي راينر\" إفطارًا إنجليزيًّا. وتلفت الطاهية \"كلير سميث\" الأنظار بخضار بسيط.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 84216,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 80201738,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Brazil",
+      "tmdb_name_en": "Brazil",
+      "tmdb_air_date": "2018-11-20",
+      "ar_name": "البرازيل",
+      "ar_overview": "تطهو تسعة فرق طبق \"فيجوادا\" لـ\"أليساندرا أمبروزيو\" و\"بابيل جيلبيرتو\" و\"جوزيمار ميلو\". وتُبرز الطاهية \"هيلينا إيزو\" جذور مطبخ بلدها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 84216,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 80201739,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "India",
+      "tmdb_name_en": "India",
+      "tmdb_air_date": "2018-11-20",
+      "ar_name": "الهند",
+      "ar_overview": "يطلب \"حسن منهاج\" و\"آر مادهافان\" و\"راشمي عدي سينغ\" طبق دجاج بالزبدة، مع تعديل بسيط. ويختار الطاهي \"فنيت باتيا\" مكونًا استوائيًا كأساس للطبق.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 84216,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 80201740,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "USA",
+      "tmdb_name_en": "USA",
+      "tmdb_air_date": "2018-11-20",
+      "ar_name": "الولايات المتّحدة الأمريكيّة",
+      "ar_overview": "يعيد المتسابقون ابتكار عشاء عيد الشكر لـ\"داكس شيبرد\" و\"كولن هانكس\" و\"سام سيفتون\". ويسعى الطاهي \"غرانت أكيتز\" لإضفاء إبداعه على ثمرة خريف.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 84216,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 80201741,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "Italy",
+      "tmdb_name_en": "Italy",
+      "tmdb_air_date": "2018-11-20",
+      "ar_name": "إيطاليا",
+      "ar_overview": "تتنافس ستة فرق لإبهار \"أندريا بيتريني\" و\"أليساندرو دل بييرو\" و\"ألينورا كوزيلا\" بالمعكرونة. ويختار الطاهي \"كارلو كراكو\" مكونًا أخيرًا معقدًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 84216,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 80201742,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "Japan",
+      "tmdb_name_en": "Japan",
+      "tmdb_air_date": "2018-11-20",
+      "ar_name": "اليابان",
+      "ar_overview": "يزداد التوتر حين تعدّ الفرق طبق الكايسيكي لـ\"هيكاري موري\" و\"يوجي أيابي\" و\"أكيكو كاتياما\". ويستمد الطاهي \"يوشيهيرو ناريساوا\" إلهامه من البحر.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 84216,
+      "season": 1,
+      "episode": 9,
+      "netflix_episode_id": 80201743,
+      "nf_season": 1,
+      "nf_episode": 9,
+      "nf_title_en": "France",
+      "tmdb_name_en": "France",
+      "tmdb_air_date": "2018-11-20",
+      "ar_name": "فرنسا",
+      "ar_overview": "بعدما حسم \"فرانسوا ريجي غودري\" و\"إستريل بايني\" القرار في تحدي طبق الأرنب الملكيّ الصعب، تقدّم الطاهية \"آن صوفي بيك\" اختبارًا لآخر فريق.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 84216,
+      "season": 1,
+      "episode": 10,
+      "netflix_episode_id": 80201744,
+      "nf_season": 1,
+      "nf_episode": 10,
+      "nf_title_en": "The Finale",
+      "tmdb_name_en": "The Finale",
+      "tmdb_air_date": "2018-11-20",
+      "ar_name": "النهائيّات",
+      "ar_overview": "يبدع المتسابقون النهائيون، كلّ على حدة، أطباقًا مُميّزة للجنة من تسعة طهاه أسطوريّين... ولكنّ متسابقًا واحدًا فقط سينال مقعدًا على طاولتهم.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2450 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "shameless-u-s-70184207",
+  "netflix_id": "70184207",
+  "netflix_title_en": "Shameless (U.S.)",
+  "netflix_title_ar": "",
+  "tmdb_tv": 34307,
+  "tmdb_name": "Shameless",
+  "tmdb_popularity": 172.7913,
+  "tmdb_genres": [
+    "Drama",
+    "Comedy"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:04:22+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 0.82
+  },
+  "episode_match": {
+    "agree": 134,
+    "disagree": 0,
+    "comparable": 134,
+    "pairs": 134,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 134,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 134,
+    "mapped": 134
+  },
+  "entries": [
+    {
+      "tmdb_tv": 34307,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 70249326,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Pilot",
+      "tmdb_name_en": "Pilot",
+      "tmdb_air_date": "2011-01-09",
+      "ar_name": "حلقة تجريبية",
+      "ar_overview": "تعرّف على عائلة \"غالاغر\" المفككة بشكل لا تصدق؛ حيث الأب مدمن على الكحول، والأمّ تركت العائلة منذ زمن طويل، والابنة الكبرى \"فيونا\" تحاول الحفاظ على تماسك الأسرة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34307,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 70249327,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Frank the Plank",
+      "tmdb_name_en": "Frank the Plank",
+      "tmdb_air_date": "2011-01-16",
+      "ar_name": "فرانك التائه",
+      "ar_overview": "تعجز العائلة عن العثور على \"فرانك\" في يوم استلام الشيك الذي يُدفع لسداد احتياجاته الخاصة كونه من ذوي الإعاقة، فيعمّ الذعر وتنطلق العائلة في بحث محموم عنه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34307,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 70249328,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Aunt Ginger",
+      "tmdb_name_en": "Aunt Ginger",
+      "tmdb_air_date": "2011-01-23",
+      "ar_name": "العمّة جينجر",
+      "ar_overview": "حينما يشتبه موظف حكومي في احتمال صرف شيكات الضمان الاجتماعي التي تُدفع للعمّة \"جينجر\" من قبل شخص مجهول، تنطلق عائلة \"غالاغر\" للبحث عن العمّة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34307,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 70249329,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Casey Casden",
+      "tmdb_name_en": "Casey Casden",
+      "tmdb_air_date": "2011-01-30",
+      "ar_name": "كايسي كاسدن",
+      "ar_overview": "بعد أن اختطفت \"ديبي\"، الغارقة في وحدتها، صبيًا من حفلة عيد ميلاد، تضع العائلة خطة لإعادة الطفل دون جذب انتباه الشرطة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34307,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 70249330,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Three Boys",
+      "tmdb_name_en": "Three Boys",
+      "tmdb_air_date": "2011-02-06",
+      "ar_name": "ثلاثة فتيان",
+      "ar_overview": "تساعد عائلة \"غالاغر\" في تنظيم حفل زفاف مزيّف لـ\"كيفن\" المتزوج حين تقدّم والدة \"فيرونيكا\" هدية نقدية ليوم زفافها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34307,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 70249331,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "Killer Carl",
+      "tmdb_name_en": "Killer Carl",
+      "tmdb_air_date": "2011-02-13",
+      "ar_name": "كارل المشاغب",
+      "ar_overview": "تتسلّم عائلة \"غالاغر\" رسالة من معلم \"كارل\"، فتضطر \"فيونا\" لإثبات أن منزلهم مناسب لإعادة تأهيل الجانحين عن القانون.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34307,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 70249332,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "Frank Gallagher: Loving Husband, Devoted Father",
+      "tmdb_name_en": "Frank Gallagher: Loving Husband, Devoted Father",
+      "tmdb_air_date": "2011-02-20",
+      "ar_name": "فرانك غالاغر: الزوج المحب، والأب المتفاني",
+      "ar_overview": "بعد يأسه من تدبير خطة لسداد مبلغ ستة آلاف دولار لدائنيْن يبحثان عن المال الذي يدين به لهما، يجد \"فرانك\" حلًا محفوفًا بالمخاطر قد يكتب له النجاح.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34307,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 70249333,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "It's Time To Kill the Turtle",
+      "tmdb_name_en": "It's Time to Kill the Turtle",
+      "tmdb_air_date": "2011-02-27",
+      "ar_name": "حان وقت قتل السلحفاة",
+      "ar_overview": "يستمتع \"كارل\" و\"ديبي\" بعودة والدهما بعد توقف \"فرانك\" عن الشراب، رغم تحذير \"ليب\" بأن هذا الحال لن يدوم.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34307,
+      "season": 1,
+      "episode": 9,
+      "netflix_episode_id": 70249334,
+      "nf_season": 1,
+      "nf_episode": 9,
+      "nf_title_en": "But at Last Came a Knock",
+      "tmdb_name_en": "But at Last Came a Knock",
+      "tmdb_air_date": "2011-03-06",
+      "ar_name": "وأخيرًا… جاء الطرق على الباب",
+      "ar_overview": "في ظل ترقّب \"فرانك\" للحصول على بعض أموال التسوية من زوجته السابقة، يجب على الأخيرة توقيع الوثائق المطلوبة لضمان استلامه ذلك المال.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34307,
+      "season": 1,
+      "episode": 10,
+      "netflix_episode_id": 70249335,
+      "nf_season": 1,
+      "nf_episode": 10,
+      "nf_title_en": "Nana Gallagher Had An Affair",
+      "tmdb_name_en": "Nana Gallagher Had an Affair",
+      "tmdb_air_date": "2011-03-13",
+      "ar_name": "الجدة غالاغر وخيانتها الزوجية",
+      "ar_overview": "تندلع الفوضى وسط عائلة \"غالاغر\" بعد عودة \"مونيكا\" إليها، فيصمم الأبناء على اكتشاف ما إذا كان \"فرانك\" هو والدهم الحقيقي أم لا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34307,
+      "season": 1,
+      "episode": 11,
+      "netflix_episode_id": 70249336,
+      "nf_season": 1,
+      "nf_episode": 11,
+      "nf_title_en": "Daddyz Girl",
+      "tmdb_name_en": "Daddyz Girl",
+      "tmdb_air_date": "2011-03-20",
+      "ar_name": "داديز غيرل",
+      "ar_overview": "تعمد \"ديبي\" إلى إقناع \"فيونا\" بالانضمام إلى مجموعة \"أمهات الصفّ\"، حيث تجد \"فيونا\" صديقة جديدة في الفتاة الجذابة \"جاسمين\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34307,
+      "season": 1,
+      "episode": 12,
+      "netflix_episode_id": 70249337,
+      "nf_season": 1,
+      "nf_episode": 12,
+      "nf_title_en": "Father Frank, Full of Grace",
+      "tmdb_name_en": "Father Frank, Full of Grace",
+      "tmdb_air_date": "2011-03-27",
+      "ar_name": "فرانك، الأب المتسامح",
+      "ar_overview": "يحاول \"ستيف\" إقناع \"فيونا\" بمغادرة المدينة معه بعد أن يكتشف \"توني\" مصدر رزقه الحقيقي ويهدده بالسجن إن لم يغادر.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34307,
+      "season": 2,
+      "episode": 1,
+      "netflix_episode_id": 80028621,
+      "nf_season": 2,
+      "nf_episode": 1,
+      "nf_title_en": "Summertime",
+      "tmdb_name_en": "Summertime",
+      "tmdb_air_date": "2012-01-08",
+      "ar_name": "موسم الصيف",
+      "ar_overview": "تنشغل عائلة \"غالاغر\" في صيف \"شيكاغو\" حيث تعمل \"فيونا\" كنادلة في مكان حيوي، لكن \"فرانك\" يخسر \"ليام\" خلال رهان... بسبب حظه العاثر.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34307,
+      "season": 2,
+      "episode": 2,
+      "netflix_episode_id": 80028622,
+      "nf_season": 2,
+      "nf_episode": 2,
+      "nf_title_en": "Summer Loving",
+      "tmdb_name_en": "Summer Loving",
+      "tmdb_air_date": "2012-01-15",
+      "ar_name": "حبّ الصيف",
+      "ar_overview": "بينما تُحرز \"شيلا\" تقدمًا في التغلب على رهاب الساحات، يوجّه \"فرانك\" أنظاره نحو زبون مريض في الحانة يراه كفرصة سانحة لكسب المال.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34307,
+      "season": 2,
+      "episode": 3,
+      "netflix_episode_id": 80028623,
+      "nf_season": 2,
+      "nf_episode": 3,
+      "nf_title_en": "I'll Light a Candle For You Every Day",
+      "tmdb_name_en": "I'll Light a Candle for You Every Day",
+      "tmdb_air_date": "2012-01-22",
+      "ar_name": "سأُوقد لكِ شمعة كل يوم",
+      "ar_overview": "تتواصل \"فيونا\" مع حبيبها في المدرسة الثانوية على الرغم من زواجه، ويفكر \"فرانك\" في الزواج من \"دوتي\"، فيما يتملك \"ديبي\" هوسًا بالموت.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34307,
+      "season": 2,
+      "episode": 4,
+      "netflix_episode_id": 80028624,
+      "nf_season": 2,
+      "nf_episode": 4,
+      "nf_title_en": "A Beautiful Mess",
+      "tmdb_name_en": "A Beautiful Mess",
+      "tmdb_air_date": "2012-01-29",
+      "ar_name": "فوضى جميلة",
+      "ar_overview": "تُجبَر \"فيونا\" على مواجهة عواقب قضائها ليلة مع \"كريغ\" حين تظهر زوجته عند عتبة بابها، بينما يتآمر \"فرانك\" لترهيب \"شيلا\" لإجبارها على العودة إلى داخل المنزل.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34307,
+      "season": 2,
+      "episode": 5,
+      "netflix_episode_id": 80028625,
+      "nf_season": 2,
+      "nf_episode": 5,
+      "nf_title_en": "Father's Day",
+      "tmdb_name_en": "Father's Day",
+      "tmdb_air_date": "2012-02-05",
+      "ar_name": "يوم الأب",
+      "ar_overview": "يرغب \"فرانك\" بالمطالبة بامتيازات التأمين الخاصة بأ\"إيدي\"، رغم أنه أيضًا أحد المشتبه بهم الرئيسيين في اختفائه، فيما تضطر \"فيونا\" للكذب في حفل زفاف رفيع المستوى.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34307,
+      "season": 2,
+      "episode": 6,
+      "netflix_episode_id": 80028626,
+      "nf_season": 2,
+      "nf_episode": 6,
+      "nf_title_en": "Can I Have a Mother?",
+      "tmdb_name_en": "Can I Have a Mother",
+      "tmdb_air_date": "2012-02-12",
+      "ar_name": "ألا أستحق أمًّا؟",
+      "ar_overview": "يُفضي وصول الجدة \"غالاغر\" إلى جمع \"فرانك\" و\"فيونا\" معًا، في الوقت الذي يعود فيه \"ستيف\" ويطلب من \"فيونا\" الخروج في موعد مزدوج.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34307,
+      "season": 2,
+      "episode": 7,
+      "netflix_episode_id": 80028627,
+      "nf_season": 2,
+      "nf_episode": 7,
+      "nf_title_en": "A Bottle of Jean Nate",
+      "tmdb_name_en": "A Bottle of Jean Nate",
+      "tmdb_air_date": "2012-02-19",
+      "ar_name": "زجاجة من عطر جان ناتي",
+      "ar_overview": "تقوم \"جاسمين\" بدعوة \"فيونا\" إلى قارب \"ديفيد\" لحضور حفلة، لكن \"ستيف\" و\"إستيفانيا\" سيحضرانها أيضًا. ويرغب \"فرانك\" أثناء ذلك في طرد الجدة بشدة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34307,
+      "season": 2,
+      "episode": 8,
+      "netflix_episode_id": 80028628,
+      "nf_season": 2,
+      "nf_episode": 8,
+      "nf_title_en": "Parenthood",
+      "tmdb_name_en": "Parenthood",
+      "tmdb_air_date": "2012-03-04",
+      "ar_name": "تربية الأبناء",
+      "ar_overview": "حين يترك \"ليب\" المدرسة، تعقد \"فيونا\" صفقة معه بتحصيلها الدبلوم إن حصل عليه هو الآخر، غير أنه يواجه مشاكل أكبر مع \"كارين\" وطفلهما.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34307,
+      "season": 2,
+      "episode": 9,
+      "netflix_episode_id": 80028629,
+      "nf_season": 2,
+      "nf_episode": 9,
+      "nf_title_en": "Hurricane Monica",
+      "tmdb_name_en": "Hurricane Monica",
+      "tmdb_air_date": "2012-03-11",
+      "ar_name": "إعصار مونيكا",
+      "ar_overview": "تعود \"مونيكا\" بنمطها المعتاد في الطبخ والاحتفال والاحتيال مع \"فرانك\" وكعهدها في الأيام الخوالي، لكن الأطفال يتساءلون ما إذا كانت عودتها تلك لتبقى بشكل دائم.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34307,
+      "season": 2,
+      "episode": 10,
+      "netflix_episode_id": 80028630,
+      "nf_season": 2,
+      "nf_episode": 10,
+      "nf_title_en": "A Great Cause",
+      "tmdb_name_en": "A Great Cause",
+      "tmdb_air_date": "2012-03-18",
+      "ar_name": "هدف نبيل",
+      "ar_overview": "في ظل وجود \"مونيكا\" للمساعدة، تكمل \"فيونا\" سعيها نحو تحصيل شهادتها في تعليم الدبلوم العام وضمان منصب إدارة في النادي، بينما يخطط \"ستيف\" لاستعادة قلبها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34307,
+      "season": 2,
+      "episode": 11,
+      "netflix_episode_id": 80028631,
+      "nf_season": 2,
+      "nf_episode": 11,
+      "nf_title_en": "Just Like the Pilgrims Intended",
+      "tmdb_name_en": "Just Like the Pilgrims Intended",
+      "tmdb_air_date": "2012-03-25",
+      "ar_name": "على طريقة أسلافنا تمامًا",
+      "ar_overview": "بينما تخطط \"فيونا\" لاحتفال لطيف بعيد الشكر، يتفاقم اكتئاب \"مونيكا\" بشكل أكبر من أي وقت مضى، فيما تتعقد خطة \"ستيف\" لاستعادة \"فيونا\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34307,
+      "season": 2,
+      "episode": 12,
+      "netflix_episode_id": 80028632,
+      "nf_season": 2,
+      "nf_episode": 12,
+      "nf_title_en": "Fiona Interrupted",
+      "tmdb_name_en": "Fiona Interrupted",
+      "tmdb_air_date": "2012-04-01",
+      "ar_name": "فيونا تواجه المقاطعة",
+      "ar_overview": "يتمكن \"جيمي\" (\"ستيف\") أخيرًا من الظفر بقلب \"فيونا\" من جديد، بينما يريد \"فرانك\"، الذي يشعر بالوحدة، إنقاذ \"مونيكا\" من المصحة النفسية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34307,
+      "season": 3,
+      "episode": 1,
+      "netflix_episode_id": 80028633,
+      "nf_season": 3,
+      "nf_episode": 1,
+      "nf_title_en": "El Gran Cañon",
+      "tmdb_name_en": "El Gran Cañon",
+      "tmdb_air_date": "2013-01-13",
+      "ar_name": "إل غران كانيون",
+      "ar_overview": "تثقل \"فيونا\" كاهل العائلة بالديون للترويج لليلتها الخاصة في النادي، فيما يستيقظ \"فرانك\" من حالة سُكر في \"المكسيك\"؛ من دون مال ولا جواز سفر.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34307,
+      "season": 3,
+      "episode": 2,
+      "netflix_episode_id": 80028634,
+      "nf_season": 3,
+      "nf_episode": 2,
+      "nf_title_en": "The American Dream",
+      "tmdb_name_en": "The American Dream",
+      "tmdb_air_date": "2013-01-20",
+      "ar_name": "الحلم الأمريكي",
+      "ar_overview": "تشعر \"فيونا\" بالذعر بسبب المال الذي أنفقته على ليلة النادي، فيما يعود \"فرانك\" إلى المنزل ليجد نفسه غير مرحب به. أما \"ليب\"، فيحوّل الخدمة المجتمعية المكلّف بها إلى عملية احتيال.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34307,
+      "season": 3,
+      "episode": 3,
+      "netflix_episode_id": 80028635,
+      "nf_season": 3,
+      "nf_episode": 3,
+      "nf_title_en": "May I Trim Your Hedges?",
+      "tmdb_name_en": "May I Trim Your Hedges?",
+      "tmdb_air_date": "2013-01-27",
+      "ar_name": "هل يمكنني تقليم الأطراف؟",
+      "ar_overview": "يتظاهر \"فرانك\" بأن \"كارل\" مصاب بالسرطان من أجل خداع مؤسسة خيرية، وتتعرض \"فيونا\" للمضايقة في وظيفتها الجديدة. أما \"ديبي\"، فتكلّف \"ليب\" بالبحث عن المتحرشين بالأطفال في المنطقة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34307,
+      "season": 3,
+      "episode": 4,
+      "netflix_episode_id": 80028636,
+      "nf_season": 3,
+      "nf_episode": 4,
+      "nf_title_en": "The Helpful Gallaghers",
+      "tmdb_name_en": "The Helpful Gallaghers",
+      "tmdb_air_date": "2013-02-10",
+      "ar_name": "آل غالاغر المسعفون",
+      "ar_overview": "يحقق \"كارل\" استفادة عظمى من معسكر السرطان، وتشجع \"شيلا\" \"فرانك\" على أن يكون مدرب \"جودي\" للجنس. أما \"فيونا\"، فتجمع زملاءها في العمل، ويمد \"ليب\" يد المساعدة لـ\"ماندى\" لإنقاذ أختها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34307,
+      "season": 3,
+      "episode": 5,
+      "netflix_episode_id": 80028637,
+      "nf_season": 3,
+      "nf_episode": 5,
+      "nf_title_en": "The Sins of My Caretaker",
+      "tmdb_name_en": "The Sins of My Caretaker",
+      "tmdb_air_date": "2013-02-17",
+      "ar_name": "خطايا راعي شؤوني",
+      "ar_overview": "يُجبَر \"فرانك\" على البحث عن الهيكل العظمي للعمّة \"جينجر\"، فيما يواجه \"جيمي\" أول أزمة عائلية حقيقية له، فيلجأ إلى \"إيستي\" بعدما خذلته \"فيونا\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34307,
+      "season": 3,
+      "episode": 6,
+      "netflix_episode_id": 80028638,
+      "nf_season": 3,
+      "nf_episode": 6,
+      "nf_title_en": "Cascading Failures",
+      "tmdb_name_en": "Cascading Failures",
+      "tmdb_air_date": "2013-02-24",
+      "ar_name": "انهيارات متسلسلة",
+      "ar_overview": "يشعر \"فرانك\" و\"فيونا\" بالقلق حين تأخذ إدارة خدمات الأسرة أطفالهما، ويتحمل \"ليب\" و\"إيان\" حياة كالسجن في دار جماعية. أما \"كارل\" و\"ليام\"، فيعيشان بأسلوب راقٍ مع زوجين من المثليين.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34307,
+      "season": 3,
+      "episode": 7,
+      "netflix_episode_id": 80028639,
+      "nf_season": 3,
+      "nf_episode": 7,
+      "nf_title_en": "A Long Way from Home",
+      "tmdb_name_en": "A Long Way from Home",
+      "tmdb_air_date": "2013-03-03",
+      "ar_name": "بعيدًا عن الديار",
+      "ar_overview": "يبذل \"فرانك\" و\"فيونا\" أقصى جهدهما في المحكمة في سبيل الحصول على الحضانة الكاملة لأطفالهما، فيما تُجبَر \"ديبي\" على العمل كخادمة، وتدبر \"شيلا\" تدخلًا من أجل \"جودي\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34307,
+      "season": 3,
+      "episode": 8,
+      "netflix_episode_id": 80028640,
+      "nf_season": 3,
+      "nf_episode": 8,
+      "nf_title_en": "When There's a Will",
+      "tmdb_name_en": "Where There's a Will",
+      "tmdb_air_date": "2013-03-10",
+      "ar_name": "عندما تكون هناك وصية",
+      "ar_overview": "حين تجتمع العائلة في جنازة العمّة \"جينجر\" المزيفة، فيما يظهر قريب \"فرانك\" بوثيقة وصية مزورة تخصه؛ تمنحه ملكية المنزل.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34307,
+      "season": 3,
+      "episode": 9,
+      "netflix_episode_id": 80028641,
+      "nf_season": 3,
+      "nf_episode": 9,
+      "nf_title_en": "Frank the Plumber",
+      "tmdb_name_en": "Frank the Plumber",
+      "tmdb_air_date": "2013-03-17",
+      "ar_name": "فرانك السبّاك",
+      "ar_overview": "تبدأ \"فيونا\" وظيفة جديدة، حيث تُجبَر على التأقلم مع ثقافة العمل في المكتب؛ بينما يقاتل \"فرانك\" من أجل الحقوق الطبية ويصبح الوجه الجديد لحركة حقوق المثليين.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34307,
+      "season": 3,
+      "episode": 10,
+      "netflix_episode_id": 80028642,
+      "nf_season": 3,
+      "nf_episode": 10,
+      "nf_title_en": "Civil Wrongs",
+      "tmdb_name_en": "Civil Wrongs",
+      "tmdb_air_date": "2013-03-24",
+      "ar_name": "لعبة الحقوق المدنية",
+      "ar_overview": "يُعلن \"جيمي\"عن خبر مفاجئ؛ يعكّر حياة \"فيونا\" المتوازنة التي تعيشها مؤخرًا، ويفكر \"فرانك\" في تغيير موقفه باعتباره الوجه الرسمي لحقوق المثليين، فيما يستاء \"إيان\" من خطط زواج \"ميكي\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34307,
+      "season": 3,
+      "episode": 11,
+      "netflix_episode_id": 80028643,
+      "nf_season": 3,
+      "nf_episode": 11,
+      "nf_title_en": "Order Room Service",
+      "tmdb_name_en": "Order Room Service",
+      "tmdb_air_date": "2013-03-31",
+      "ar_name": "اطلب خدمة الغرف!",
+      "ar_overview": "تذهب \"فيونا\" والأطفال للتخييم، فيما يقوم \"كارل\" بإخفاء \"فرانك\" في شاحنة عائلة \"غالاغر\" لليلة كونه لا مأوى له أصلًا، وتأتي لا مبالاة \"جيمي\" بتكلفة باهظة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34307,
+      "season": 3,
+      "episode": 12,
+      "netflix_episode_id": 80028644,
+      "nf_season": 3,
+      "nf_episode": 12,
+      "nf_title_en": "Survival of the Fittest",
+      "tmdb_name_en": "Survival of the Fittest",
+      "tmdb_air_date": "2013-04-07",
+      "ar_name": "البقاء للأصلح",
+      "ar_overview": "يُمنح \"فرانك\" إذنًا مؤقتًا للخروج من السجن لأسباب طبية، وتعلم \"فيونا\" عن وظيفة جديدة في \"وورلد وايد كب\". أما \"ليب\"، فيتخرج من المدرسة الثانوية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34307,
+      "season": 4,
+      "episode": 1,
+      "netflix_episode_id": 80028560,
+      "nf_season": 4,
+      "nf_episode": 1,
+      "nf_title_en": "Simple Pleasures",
+      "tmdb_name_en": "Simple Pleasures",
+      "tmdb_air_date": "2014-01-12",
+      "ar_name": "ملذّات بسيطة",
+      "ar_overview": "رغم انشغال \"فيونا\" بوظيفتها وحبيبها، تنقلب حياتها رأسًا على عقب مع عودة \"فرانك\" مدمنًا على المخدرات ومريضًا بشكل خطير، في الوقت الذي لا يزال فيه \"إيان\" مفقودًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34307,
+      "season": 4,
+      "episode": 2,
+      "netflix_episode_id": 80028561,
+      "nf_season": 4,
+      "nf_episode": 2,
+      "nf_title_en": "My Oldest Daughter",
+      "tmdb_name_en": "My Oldest Daughter",
+      "tmdb_air_date": "2014-01-19",
+      "ar_name": "ابنتي الكبرى",
+      "ar_overview": "حين تتسبب حادثة غضب على الطريق في تلف سيارة الشركة، تضطر \"فيونا\" للكذب عن كيفية حدوث ذلك، فيما يعاني \"ليب\" في المدرسة... ومع الفتيات.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34307,
+      "season": 4,
+      "episode": 3,
+      "netflix_episode_id": 80028562,
+      "nf_season": 4,
+      "nf_episode": 3,
+      "nf_title_en": "Like Father, Like Daughter",
+      "tmdb_name_en": "Like Father, Like Daughter",
+      "tmdb_air_date": "2014-01-26",
+      "ar_name": "الابنة على صورة أبيها",
+      "ar_overview": "يكتشف \"فرانك\" أنه أصبح جدًّا ويدعو \"مايك\" \"فيونا\" لتناول العشاء مع عائلته، فيما يحاول \"كارل\" كسب بعض أموال للمخدرات من أجل \"فرانك\"؛ عن طريق اختطاف الكلاب.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34307,
+      "season": 4,
+      "episode": 4,
+      "netflix_episode_id": 80028563,
+      "nf_season": 4,
+      "nf_episode": 4,
+      "nf_title_en": "Strangers on a Train",
+      "tmdb_name_en": "Strangers on a Train",
+      "tmdb_air_date": "2014-02-02",
+      "ar_name": "غريبان على متن قطار",
+      "ar_overview": "تستمر \"فيونا\" في علاقتها السرية مع \"روبي\"، ويحاول \"فرانك\" تدبير \"حادث\" يضمن له تعويضًا من التأمين لتغطية زراعته.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34307,
+      "season": 4,
+      "episode": 5,
+      "netflix_episode_id": 80028564,
+      "nf_season": 4,
+      "nf_episode": 5,
+      "nf_title_en": "There's the Rub",
+      "tmdb_name_en": "There's the Rub",
+      "tmdb_air_date": "2014-02-09",
+      "ar_name": "هنا تكمن العلّة",
+      "ar_overview": "تتفاقم قرارات \"فيونا\" السيئة المتعلقة بـ\"روبي\" أخيرًا حين يخبر \"مايك\" عن علاقتهما، وتساعد \"سامي\" \"فرانك\" في السعي لإيجاد علاج لمشكلة الكبد التي يعاني منها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34307,
+      "season": 4,
+      "episode": 6,
+      "netflix_episode_id": 80028565,
+      "nf_season": 4,
+      "nf_episode": 6,
+      "nf_title_en": "Iron City",
+      "tmdb_name_en": "Iron City",
+      "tmdb_air_date": "2014-02-16",
+      "ar_name": "المدينة الحديدية",
+      "ar_overview": "تتسبب عواقب حادث \"ليام\" في سجن \"فيونا\"، فيما تترقب العائلة، باستثناء \"فرانك\"، آخر المستجدات من المستشفى، رغم عدم تيقنها من حالة \"ليام\" أو مستقبلها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34307,
+      "season": 4,
+      "episode": 7,
+      "netflix_episode_id": 80028566,
+      "nf_season": 4,
+      "nf_episode": 7,
+      "nf_title_en": "A Jailbird, Invalid, Martyr, Cutter, Retard, and Parasitic Twin",
+      "tmdb_name_en": "A Jailbird, Invalid, Martyr, Cutter, Retard, and Parasitic Twin",
+      "tmdb_air_date": "2014-02-23",
+      "ar_name": "سجن ومرض وتضحية وأذى وبلاهة… وتوأم متطفل",
+      "ar_overview": "في ظل بقاء \"فيونا\" في المنزل بموجب أمر من المحكمة ومرض \"فرانك\"، يعاني \"ليب\" من ضغط المسؤوليات، إلى أن يحصل على مساعدة غير متوقعة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34307,
+      "season": 4,
+      "episode": 8,
+      "netflix_episode_id": 80028567,
+      "nf_season": 4,
+      "nf_episode": 8,
+      "nf_title_en": "Hope Springs Paternal",
+      "tmdb_name_en": "Hope Springs Paternal",
+      "tmdb_air_date": "2014-03-09",
+      "ar_name": "ينابيع الأمل الأبوية",
+      "ar_overview": "تعمد \"فيونا\" إلى تنظيف المنزل قبل زيارة ضابط المراقبة المُعيّن لها، فيما يُطرد \"إيان\" من منزل \"ميكي\" ويعود أخيرًا إلى منزل عائلة \"غالاغر\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34307,
+      "season": 4,
+      "episode": 9,
+      "netflix_episode_id": 80028568,
+      "nf_season": 4,
+      "nf_episode": 9,
+      "nf_title_en": "The Legend of Bonnie and Carl",
+      "tmdb_name_en": "The Legend of Bonnie and Carl",
+      "tmdb_air_date": "2014-03-16",
+      "ar_name": "أسطورة بوني وكارل",
+      "ar_overview": "يتواصل \"كارل\" مع فتاة مضطربة، ويتقرّب \"ليب\" من الحبيبة السابقة لرفيقه في السكن، وتعاني \"فيونا\" في عملية البحث عن عمل في ظل سجلها الجنائي.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34307,
+      "season": 4,
+      "episode": 10,
+      "netflix_episode_id": 80028569,
+      "nf_season": 4,
+      "nf_episode": 10,
+      "nf_title_en": "Liver, I Hardly Know Her",
+      "tmdb_name_en": "Liver, I Hardly Know Her",
+      "tmdb_air_date": "2014-03-23",
+      "ar_name": "الكبد، بالكاد أعرفها",
+      "ar_overview": "تتخطى \"فيونا\" كل الحدود، منتهكة عدة شروط من فترة وضعها تحت المراقبة. وتنطلق العائلة في عملية بحث، كما فعلوا مع \"فرانك\" سابقًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34307,
+      "season": 4,
+      "episode": 11,
+      "netflix_episode_id": 80028570,
+      "nf_season": 4,
+      "nf_episode": 11,
+      "nf_title_en": "Emily",
+      "tmdb_name_en": "Emily",
+      "tmdb_air_date": "2014-03-30",
+      "ar_name": "إميلي",
+      "ar_overview": "تدخل \"فيونا\" إلى مؤسسة إصلاحية قاسية ويستيقظ \"فرانك\" من الجراحة وهو في حالة من الهذيان، فيما يعطي \"إيان\" إنذارًا لـ\"ميكي\"، وتلتقي \"ديبي\" بطالب أكبر منها سنًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34307,
+      "season": 4,
+      "episode": 12,
+      "netflix_episode_id": 80028571,
+      "nf_season": 4,
+      "nf_episode": 12,
+      "nf_title_en": "Lazarus",
+      "tmdb_name_en": "Lazarus",
+      "tmdb_air_date": "2014-04-06",
+      "ar_name": "العائد إلى الحياة",
+      "ar_overview": "يتعافى \"فرانك\" من عملية زراعة الكبد وتنافس \"شيلا\" للفوز بحضانة الأطفال الأمريكيين الأصليين. أما \"فيونا\"، فتجتاز اختبار المخدرات وتعود إلى المنزل وتحصل على وظيفة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34307,
+      "season": 5,
+      "episode": 1,
+      "netflix_episode_id": 80095412,
+      "nf_season": 5,
+      "nf_episode": 1,
+      "nf_title_en": "Milk of the Gods",
+      "tmdb_name_en": "Milk of the Gods",
+      "tmdb_air_date": "2015-01-11",
+      "ar_name": "شراب الآلهة",
+      "ar_overview": "يعود \"ليب\" إلى الديار، وتجد \"فيونا\" نفسها على أعتاب علاقة رومانسية غير متوقعة أثناء عملها كنادلة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34307,
+      "season": 5,
+      "episode": 2,
+      "netflix_episode_id": 80095413,
+      "nf_season": 5,
+      "nf_episode": 2,
+      "nf_title_en": "I'm the Liver",
+      "tmdb_name_en": "I'm the Liver",
+      "tmdb_air_date": "2015-01-18",
+      "ar_name": "احتفال بالحياة",
+      "ar_overview": "يُطل شبح مشروع تطويري برأسه القبيح على الحيّ، وتنتهي فترة الإقامة الجبرية لـ\"فيونا\" حيث تكون مستعدة للانطلاق.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34307,
+      "season": 5,
+      "episode": 3,
+      "netflix_episode_id": 80095414,
+      "nf_season": 5,
+      "nf_episode": 3,
+      "nf_title_en": "The Two Lisas",
+      "tmdb_name_en": "The Two Lisas",
+      "tmdb_air_date": "2015-01-25",
+      "ar_name": "ليسا وليسا",
+      "ar_overview": "تجد \"ديبي\" نفسها في موقف غير متوقع مع \"ماتي\"، ويحصل \"فرانك\" على مساعدة من \"كارل\" في إحباط النساء اللواتي يرغبن في شراء المنزل.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34307,
+      "season": 5,
+      "episode": 4,
+      "netflix_episode_id": 80095415,
+      "nf_season": 5,
+      "nf_episode": 4,
+      "nf_title_en": "A Night to Remem...Wait, What?",
+      "tmdb_name_en": "A Night to Remem... Wait, What?",
+      "tmdb_air_date": "2015-02-01",
+      "ar_name": "ليلة لا تُنسى... مهلًا، ماذا؟",
+      "ar_overview": "يُصعَق \"فرانك\" بخبر صادم للغاية حين يتوجّه إلى \"لو\" متوقعًا حصوله على مبلغِ تعويضٍ كبيرٍ من التأمين... حيث سبق له استلامه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34307,
+      "season": 5,
+      "episode": 5,
+      "netflix_episode_id": 80095416,
+      "nf_season": 5,
+      "nf_episode": 5,
+      "nf_title_en": "Rite of Passage",
+      "tmdb_name_en": "Rite of Passage",
+      "tmdb_air_date": "2015-02-08",
+      "ar_name": "مراسم العبور",
+      "ar_overview": "يحاول \"ليب\" التباهي ولكنه يغرق في المشاكل من رأسه حتى أخمص قدميه، وتحاول \"فيونا\" إيجاد طريقة تخبر بها الجميع أنها متزوجة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34307,
+      "season": 5,
+      "episode": 6,
+      "netflix_episode_id": 80095417,
+      "nf_season": 5,
+      "nf_episode": 6,
+      "nf_title_en": "Crazy Love",
+      "tmdb_name_en": "Crazy Love",
+      "tmdb_air_date": "2015-02-15",
+      "ar_name": "الحبّ وجنونه",
+      "ar_overview": "يفرّ \"إيان\" من المكان وهو يحمل طفلًا، وتتفاجأ \"فيونا\" حين يظهر \"جيمي\" مرة أخرى معلنًا لها عن حبه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34307,
+      "season": 5,
+      "episode": 7,
+      "netflix_episode_id": 80095418,
+      "nf_season": 5,
+      "nf_episode": 7,
+      "nf_title_en": "Tell Me You F**king Need Me",
+      "tmdb_name_en": "Tell Me You F**king Need Me",
+      "tmdb_air_date": "2015-03-01",
+      "ar_name": "اعترف باحتياجك إليَّ!",
+      "ar_overview": "ينتهي المطاف بـ\"إيان\" وهو ملقًى في المستشفى، وتواجه \"فيونا\" نقطة تحوّل في زواجها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34307,
+      "season": 5,
+      "episode": 8,
+      "netflix_episode_id": 80095419,
+      "nf_season": 5,
+      "nf_episode": 8,
+      "nf_title_en": "Uncle Carl",
+      "tmdb_name_en": "Uncle Carl",
+      "tmdb_air_date": "2015-03-08",
+      "ar_name": "العم كارل",
+      "ar_overview": "يتورط \"ليب\" في بعض الأنشطة غير القانونية من أجل دفع رسوم دراسته، ويأتي \"ليب\" و\"فيونا\" لإعادة \"إيان\" من المستشفى.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34307,
+      "season": 5,
+      "episode": 9,
+      "netflix_episode_id": 80095420,
+      "nf_season": 5,
+      "nf_episode": 9,
+      "nf_title_en": "Carl's First Sentencing",
+      "tmdb_name_en": "Carl's First Sentencing",
+      "tmdb_air_date": "2015-03-15",
+      "ar_name": "جلسة حكم كارل الأولى",
+      "ar_overview": "بينما يتعرف \"فرانك\" وطبيبته على بعضهما بشكل أفضل، تحاول \"فيونا\" مساعدة \"كارل\" على مواجهة العواقب عندما يحين موعد الحكم عليه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34307,
+      "season": 5,
+      "episode": 10,
+      "netflix_episode_id": 80095421,
+      "nf_season": 5,
+      "nf_episode": 10,
+      "nf_title_en": "South Side Rules",
+      "tmdb_name_en": "South Side Rules",
+      "tmdb_air_date": "2015-03-22",
+      "ar_name": "عُرف ساوث سايد",
+      "ar_overview": "تبدأ مشاعر غير متوقعة في التشكّل بين \"فرانك\" وطبيبته، ويعاني زملاء \"ليب\" في المدرسة من تجربة مخدرات سيئة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34307,
+      "season": 5,
+      "episode": 11,
+      "netflix_episode_id": 80095422,
+      "nf_season": 5,
+      "nf_episode": 11,
+      "nf_title_en": "Drugs Actually",
+      "tmdb_name_en": "Drugs Actually",
+      "tmdb_air_date": "2015-03-29",
+      "ar_name": "المخدرات، لا أكثر ولا أقل",
+      "ar_overview": "يساور \"فرانك\" القلق حيال \"بيانكا\" حين تبدأ في التصرف بشكل غريب وتعرّض نفسها لمواقف خطيرة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34307,
+      "season": 5,
+      "episode": 12,
+      "netflix_episode_id": 80095423,
+      "nf_season": 5,
+      "nf_episode": 12,
+      "nf_title_en": "Love Songs (In the Key of Gallagher)",
+      "tmdb_name_en": "Love Songs (in the Key of Gallagher)",
+      "tmdb_air_date": "2015-04-05",
+      "ar_name": "أغاني الحب (على طريقة غالاغر)",
+      "ar_overview": "يبذل \"فرانك\" أقصى جهده لإسعاد \"بيانكا\" قدر الإمكان، إلى أن تطلب منه طلبًا مزعجًا وغير متوقع.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34307,
+      "season": 6,
+      "episode": 1,
+      "netflix_episode_id": 80118826,
+      "nf_season": 6,
+      "nf_episode": 1,
+      "nf_title_en": "I Only Miss Her When I'm Breathing",
+      "tmdb_name_en": "I Only Miss Her When I'm Breathing",
+      "tmdb_air_date": "2016-01-10",
+      "ar_name": "أشتاق إليها مع كل نفس",
+      "ar_overview": "بينما يعيش \"فرانك\" صدمة إثر تعرّضه لخسارة مدمرة، تحاول \"فيونا\" إقناع \"إيان\" بتناول أدويته، فيما يخرج \"كارل\" من السجن، وتكذب \"ديبي\" على \"فيونا\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34307,
+      "season": 6,
+      "episode": 2,
+      "netflix_episode_id": 80118827,
+      "nf_season": 6,
+      "nf_episode": 2,
+      "nf_title_en": "#AbortionRules",
+      "tmdb_name_en": "#Abortion Rules",
+      "tmdb_air_date": "2016-01-17",
+      "ar_name": "#الإجهاض_حق",
+      "ar_overview": "تحاول \"ديبي\" إثبات قدرتها على تربية طفل لـ\"فيونا\"، لكن الأخيرة تنشغل بمشكلة كبيرة تمرّ بها. ويُفضي وجع \"فرانك\"إلى وضع خطة جديدة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34307,
+      "season": 6,
+      "episode": 3,
+      "netflix_episode_id": 80118828,
+      "nf_season": 6,
+      "nf_episode": 3,
+      "nf_title_en": "The F Word",
+      "tmdb_name_en": "The F Word",
+      "tmdb_air_date": "2016-01-24",
+      "ar_name": "أغنية فيونا",
+      "ar_overview": "يقدّم \"فرانك\" الدعم لـ\"ديبي\" ويخطط الاثنان لمواجهة \"فيونا\"، التي تحاول إعادة الاتصال بـ\"غاس\". أما \"كيفن\"، فيحاول تصحيح الأمور مع \"يانيس\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34307,
+      "season": 6,
+      "episode": 4,
+      "netflix_episode_id": 80118829,
+      "nf_season": 6,
+      "nf_episode": 4,
+      "nf_title_en": "Going Once, Going Twice",
+      "tmdb_name_en": "Going Once, Going Twice",
+      "tmdb_air_date": "2016-01-31",
+      "ar_name": "لأعلى سعر",
+      "ar_overview": "تحاول \"فيونا\" تأمين الأموال لشراء منزل عائلة \"غالاغر\" في المزاد، ويعلم \"إيان\" أنه أُنقِذ على يد رجل إطفاء مثليّ. أما حانة \"أليبي\"، فتواجه مشاكل مالية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34307,
+      "season": 6,
+      "episode": 5,
+      "netflix_episode_id": 80118830,
+      "nf_season": 6,
+      "nf_episode": 5,
+      "nf_title_en": "Refugees",
+      "tmdb_name_en": "Refugees",
+      "tmdb_air_date": "2016-02-07",
+      "ar_name": "اللاجئون",
+      "ar_overview": "مع تشتت أفراد عائلة \"غالاغر\"، تحاول \"ديبي\" و\"فرانك\" إثبات جدارتهما لعائلة \"ويكسلر\" لضمان حصولهم على مكان للإقامة، بينما تقيم \"فيونا\" مع \"شون\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34307,
+      "season": 6,
+      "episode": 6,
+      "netflix_episode_id": 80118831,
+      "nf_season": 6,
+      "nf_episode": 6,
+      "nf_title_en": "NSFW",
+      "tmdb_name_en": "NSFW",
+      "tmdb_air_date": "2016-02-14",
+      "ar_name": "لا يصلح للمشاهدة في العمل",
+      "ar_overview": "يشهد \"ليب\" أمام لجنة تأديبية حول فضيحة \"هيلين\" وتتوقف \"فيونا\" لزيارة المنزل. فيما تتفاوض \"ديبي\" عن موقف غير مريح.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34307,
+      "season": 6,
+      "episode": 7,
+      "netflix_episode_id": 80118832,
+      "nf_season": 6,
+      "nf_episode": 7,
+      "nf_title_en": "Pimp's Paradise",
+      "tmdb_name_en": "Pimp's Paradise",
+      "tmdb_air_date": "2016-02-21",
+      "ar_name": "جنة سماسرة الفاحشة",
+      "ar_overview": "يأخذ \"كارل\" منزل عائلة \"غالاغر\" ويحوّله إلى \"مسكنه الخاص\"، ويعود \"فرانك\" أيضًا إلى المنزل مع \"كويني\". أما \"إيان\" و\"كيلب\"، فيحضران حفل زفاف.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34307,
+      "season": 6,
+      "episode": 8,
+      "netflix_episode_id": 80118833,
+      "nf_season": 6,
+      "nf_episode": 8,
+      "nf_title_en": "Be a Good Boy. Come for Grandma",
+      "tmdb_name_en": "Be a Good Boy. Come for Grandma.",
+      "tmdb_air_date": "2016-03-06",
+      "ar_name": "كن طيبًا وتعالَ للجدّة",
+      "ar_overview": "تحاول \"فيونا\" الاقتراب من \"ويل\" ابن \"شون\"، ويرغب \"كارل\" في تصحيح مسار حياته، لكن يبدو أن ذلك لن يكون بالأمر الهيّن. أما \"ليب\"، فيواجه تجربة غريبة مع \"كويني\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34307,
+      "season": 6,
+      "episode": 9,
+      "netflix_episode_id": 80118834,
+      "nf_season": 6,
+      "nf_episode": 9,
+      "nf_title_en": "A Yurt of One's Own",
+      "tmdb_name_en": "A Yurt of One's Own",
+      "tmdb_air_date": "2016-03-13",
+      "ar_name": "خيمة خاصة بي",
+      "ar_overview": "أثناء هروبه من \"جي دوغ\"، ينضم \"فرانك\" إلى \"ديبي\" و\"كويني\" في جمعية مشتركة. وفيما تحاول \"فيونا\" إصلاح الأمور مع \"شون\"، تخرج حفلة \"ليب\" عن السيطرة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34307,
+      "season": 6,
+      "episode": 10,
+      "netflix_episode_id": 80118835,
+      "nf_season": 6,
+      "nf_episode": 10,
+      "nf_title_en": "Paradise Lost",
+      "tmdb_name_en": "Paradise Lost",
+      "tmdb_air_date": "2016-03-20",
+      "ar_name": "النعيم المفقود",
+      "ar_overview": "ينتقل \"شون\" إلى منزل عائلة \"غالاغر\" وتخطط \"في\" و\"سفيتلانا\" للزواج بهدف الحصول على بطاقة الإقامة، فيما تطلب \"ديبي\" من \"فرانك\" أن يخرجها من الجمعية المشتركة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34307,
+      "season": 6,
+      "episode": 11,
+      "netflix_episode_id": 80118836,
+      "nf_season": 6,
+      "nf_episode": 11,
+      "nf_title_en": "Sleep No More",
+      "tmdb_name_en": "Sleep No More",
+      "tmdb_air_date": "2016-03-27",
+      "ar_name": "لا نوم بعد اليوم",
+      "ar_overview": "يعرض \"فرانك\" على \"فيونا\" تحمّل تكاليف حفل زفافها، ثم يتصادم مع \"شون\". فيما يستمر \"ليب\" و\"يوينز\" في المشاحنات. أما \"إيان\"، فيصبح متدربًا في خدمات الطوارئ الطبية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34307,
+      "season": 6,
+      "episode": 12,
+      "netflix_episode_id": 80118837,
+      "nf_season": 6,
+      "nf_episode": 12,
+      "nf_title_en": "Familia Supra Gallegorious Omnia!",
+      "tmdb_name_en": "Familia Supra Gallegorious Omnia!",
+      "tmdb_air_date": "2016-04-03",
+      "ar_name": "فلتحيا عائلة غالاغر!",
+      "ar_overview": "تجتمع عائلة \"غالاغر\" في حفل الزفاف، وتحضر \"ديبي\" الحفل مع \"فراني\"، فيما يظهر \"إيان\" مع \"كيلب\". وفي أثناء ذلك، يكشف \"فرانك\" خبرًا صادمًا عن \"شون\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34307,
+      "season": 7,
+      "episode": 1,
+      "netflix_episode_id": 80194489,
+      "nf_season": 7,
+      "nf_episode": 1,
+      "nf_title_en": "Hiraeth",
+      "tmdb_name_en": "Hiraeth",
+      "tmdb_air_date": "2016-10-02",
+      "ar_name": "حنين لا يهدأ",
+      "ar_overview": "بعد إفاقة \"فرانك\" من غيبوبة، يبدأ بالبحث عن إجابات، فيما تلجأ الأمّ العزباء \"ديبي\" للحيلة والخداع لإيجاد قوت يومها. أما \"إيان\"، فيبدأ في التشكيك في \"كيلب\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34307,
+      "season": 7,
+      "episode": 2,
+      "netflix_episode_id": 80194490,
+      "nf_season": 7,
+      "nf_episode": 2,
+      "nf_title_en": "Swipe, F**k, Leave",
+      "tmdb_name_en": "Swipe, F**k, Leave",
+      "tmdb_air_date": "2016-10-09",
+      "ar_name": "شؤون غرامية بلا قيود",
+      "ar_overview": "يسوّر \"فرانك\" منزل \"غالاغر\" بجدران من حوله، وثمة نادلة جديدة في مقهى \"باتسي باي\" تُعرّف \"فيونا\" على تطبيقات للمواعدة. فيما يتعقد وضع تعدد الزوجات مع \"كيف\" و\"في\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34307,
+      "season": 7,
+      "episode": 3,
+      "netflix_episode_id": 80194491,
+      "nf_season": 7,
+      "nf_episode": 3,
+      "nf_title_en": "Home Sweet Homeless Shelter",
+      "tmdb_name_en": "Home Sweet Homeless Shelter",
+      "tmdb_air_date": "2016-10-16",
+      "ar_name": "ما أجمل حياة المشردين!",
+      "ar_overview": "تعطي \"فيونا\" باقي أبناء \"غالاغر\" إنذارًا صارمًا، فيما يعثر \"فرانك\" على عائلة جديدة. أما \"كيف\" و\"في\" و\"سفيتلانا\" فيطلقون مشروعًا جديدًا غريبًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34307,
+      "season": 7,
+      "episode": 4,
+      "netflix_episode_id": 80194492,
+      "nf_season": 7,
+      "nf_episode": 4,
+      "nf_title_en": "I Am a Storm",
+      "tmdb_name_en": "I Am a Storm",
+      "tmdb_air_date": "2016-10-23",
+      "ar_name": "أنا العاصفة",
+      "ar_overview": "يبادر \"فرانك\" بالتحرّك حين يساوره القلق على مستقبل مأوى المشردين، فيما تُقيم \"فيونا\" حفلة سرية في مقهى \"باتسي\" ويلتقي \"إيان\" بشخص جديد يكنّ له مشاعر الحب.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34307,
+      "season": 7,
+      "episode": 5,
+      "netflix_episode_id": 80194493,
+      "nf_season": 7,
+      "nf_episode": 5,
+      "nf_title_en": "Own Your Sh*t",
+      "tmdb_name_en": "Own Your Sh*t",
+      "tmdb_air_date": "2016-10-30",
+      "ar_name": "اجمع شتات حياتك!",
+      "ar_overview": "تفكر \"فيونا\" الجريئة في اتخاذ خطوة لبدء عمل جديد، فيما ينتهي الحال بـ\"ديبي\" للوقوع في ورطة بسبب تصرفاتها العابثة لجني المال. أما \"كارل\"، فيبدأ البحث في تراث عائلته.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34307,
+      "season": 7,
+      "episode": 6,
+      "netflix_episode_id": 80194494,
+      "nf_season": 7,
+      "nf_episode": 6,
+      "nf_title_en": "The Defenestration of Frank",
+      "tmdb_name_en": "The Defenestration of Frank",
+      "tmdb_air_date": "2016-11-06",
+      "ar_name": "التخلص من فرانك",
+      "ar_overview": "يواجه \"فرانك\" بعض ردود الفعل السلبية من عائلته الجديدة، فيما يتلاعب \"ليب\" بـ\"سييرا\" ومخططه للاحتيال عبر الأسلاك، ويعاني \"إيان\" من مشاعره المختلطة تجاه \"تريفور\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34307,
+      "season": 7,
+      "episode": 7,
+      "netflix_episode_id": 80194495,
+      "nf_season": 7,
+      "nf_episode": 7,
+      "nf_title_en": "You'll Never Ever Get a Chicken in Your Whole Entire Life",
+      "tmdb_name_en": "You'll Never Ever Get a Chicken in Your Whole Entire Life",
+      "tmdb_air_date": "2016-11-13",
+      "ar_name": "لن تحصل على دجاجة أبدًا في حياتك كلها!",
+      "ar_overview": "يقدّم \"ليب\" المساعدة لـ\"سيير\"ا خلال وضع صعب ويوافق \"فرانك\" على مساعدة \"ليام\" في الالتحاق بمدرسة خاصة، فيما تعدّ \"ديبي\" المتوترة للغاية قائمة مهام حاسمة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34307,
+      "season": 7,
+      "episode": 8,
+      "netflix_episode_id": 80194496,
+      "nf_season": 7,
+      "nf_episode": 8,
+      "nf_title_en": "You Sold Me the Laundromat, Remember?",
+      "tmdb_name_en": "You Sold Me the Laundromat, Remember?",
+      "tmdb_air_date": "2016-11-20",
+      "ar_name": "لقد بعتني المغسلة، هل تذكرين؟",
+      "ar_overview": "تحصل \"فيونا\" على بعض المساعدة للحفاظ على مغسلة الملابس، ويساور \"كيف\" القلق حول تقبّل \"في\" لسلوك \"سفيتلانا\" المثير للشك.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34307,
+      "season": 7,
+      "episode": 9,
+      "netflix_episode_id": 80194497,
+      "nf_season": 7,
+      "nf_episode": 9,
+      "nf_title_en": "Ouroboros",
+      "tmdb_name_en": "Ouroboros",
+      "tmdb_air_date": "2016-11-27",
+      "ar_name": "ثعبان يبتلع ذيله",
+      "ar_overview": "تعود \"مونيكا\" إلى عائلة \"غالاغر\" المرتابة وهي تحمل معها حقائق مثيرة للدهشة، وتحاول \"فيونا\" الحفاظ على هدوئها بعد حصولها على تقييم سيئ من \"يلب\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34307,
+      "season": 7,
+      "episode": 10,
+      "netflix_episode_id": 80194498,
+      "nf_season": 7,
+      "nf_episode": 10,
+      "nf_title_en": "Ride or Die",
+      "tmdb_name_en": "Ride or Die",
+      "tmdb_air_date": "2016-12-04",
+      "ar_name": "معًا أيًا كانت النتيجة",
+      "ar_overview": "يتحتم على \"إيان\" المتحيّر اتخاذ قرار صعب بشأن علاقته بعد حصول تطور مفاجئ، وتُسدي \"فيونا\" النصح لـ\" كيف\" حول كيفية التعامل مع \"سفيتلانا\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34307,
+      "season": 7,
+      "episode": 11,
+      "netflix_episode_id": 80194499,
+      "nf_season": 7,
+      "nf_episode": 11,
+      "nf_title_en": "Happily Ever After",
+      "tmdb_name_en": "Happily Ever After",
+      "tmdb_air_date": "2016-12-11",
+      "ar_name": "سعيدان إلى الأبد",
+      "ar_overview": "يحاول \"فرانك\" و\"مونيكا\" تجديد عهود زواجهما، فيما تغيّر \"فيونا\" توجّه حياتها المهنية. أما \"ليب\"، فيعاني من انتكاسة مع عودته لتعاطي الكحول.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34307,
+      "season": 7,
+      "episode": 12,
+      "netflix_episode_id": 80194800,
+      "nf_season": 7,
+      "nf_episode": 12,
+      "nf_title_en": "Requiem for a Slut",
+      "tmdb_name_en": "Requiem for a Slut",
+      "tmdb_air_date": "2016-12-18",
+      "ar_name": "رثاء الساقطة",
+      "ar_overview": "يجمع حدث مؤسف أفراد عائلة \"غالاغر\" ويكشف عن سرّ عائلي ويتبادل \"إيان\" أطراف الحديث مع \"تريفور\"، فيما تتعلم \"ديبي\" مهنة جديدة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34307,
+      "season": 8,
+      "episode": 1,
+      "netflix_episode_id": 80238163,
+      "nf_season": 8,
+      "nf_episode": 1,
+      "nf_title_en": "We Become What We... Frank!",
+      "tmdb_name_en": "We Become What We... Frank!",
+      "tmdb_air_date": "2017-11-05",
+      "ar_name": "نصبح على صورة... فرانك!",
+      "ar_overview": "تقرر \"فيونا\" إجراء بعض التغييرات في الوقت الذي يحاول فيه \"فرانك\" إصلاح الأمور. ويأتي زوار غير متوقعين للمطعم، فيما يُخفي \"كيفن\" أمرًا مذهلًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34307,
+      "season": 8,
+      "episode": 2,
+      "netflix_episode_id": 80238164,
+      "nf_season": 8,
+      "nf_episode": 2,
+      "nf_title_en": "Where's My Meth?!",
+      "tmdb_name_en": "Where's My Meth?",
+      "tmdb_air_date": "2017-11-12",
+      "ar_name": "أين بضاعتي؟!",
+      "ar_overview": "يحصل \"فرانك\" على وظيفة وتتأقلم \"فيونا\" مع دورها كصاحبة عقار، فيما يبحث \"كيفن\" عن الدعم قبل الخضوع لجراحة، وتؤثر لعبة مشبوهة سلبًا على \"ليب\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34307,
+      "season": 8,
+      "episode": 3,
+      "netflix_episode_id": 80238165,
+      "nf_season": 8,
+      "nf_episode": 3,
+      "nf_title_en": "God Bless Her Rotting Soul",
+      "tmdb_name_en": "God Bless Her Rotting Soul",
+      "tmdb_air_date": "2017-11-19",
+      "ar_name": "بارك الرب روحها الفاسدة",
+      "ar_overview": "يمد \"ليب\" يد المساعدة لـ\"يوينز\" بعد خلاف يتعرّض له، وتُفضي اهتمامات \"كيفن\" في علم الوراثة إلى نتائج مفاجئة. أما عائلة \"غالاغر\"، فتضطر للتعمق في الأمر لتلبية طلب \"إريك\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34307,
+      "season": 8,
+      "episode": 4,
+      "netflix_episode_id": 80238166,
+      "nf_season": 8,
+      "nf_episode": 4,
+      "nf_title_en": "F**k Paying It Forward",
+      "tmdb_name_en": "F**k Paying It Forward",
+      "tmdb_air_date": "2017-11-26",
+      "ar_name": "اللعنة على فكرة ردّ الجميل",
+      "ar_overview": "تؤخذ \"فيونا\" على حين غرة إثر عودة غير متوقعة، ويضطر \"كارل\" للتحرّك بعد تعرّض محارب قديم في المنطقة للسطو. أما \"في\"، فترافق \"كيفن\" في رحلة طويلة إلى \"كنتاكي\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34307,
+      "season": 8,
+      "episode": 5,
+      "netflix_episode_id": 80238167,
+      "nf_season": 8,
+      "nf_episode": 5,
+      "nf_title_en": "The (Mis)Education of Liam Fergus Beircheart Gallagher",
+      "tmdb_name_en": "The (Mis)Education of Liam Fergus Beircheart Gallagher",
+      "tmdb_air_date": "2017-12-03",
+      "ar_name": "تعليم ليام فيرغوس بيرشارت غالاغر بشكل خاطئ",
+      "ar_overview": "يتخذ \"كارل\" تدابير صارمة مع مدمن معين، ويُظهر أحد الآباء الآخرين اهتمامًا كبيرًا بـ\"فرانك\"، فيما تطلب \"فيونا\" معروفًا من \"ميل\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34307,
+      "season": 8,
+      "episode": 6,
+      "netflix_episode_id": 80238168,
+      "nf_season": 8,
+      "nf_episode": 6,
+      "nf_title_en": "Icarus Fell. And Rusty Ate Him.",
+      "tmdb_name_en": "Icarus Fell and Rusty Ate Him",
+      "tmdb_air_date": "2017-12-10",
+      "ar_name": "راستي، آكل لحوم البشر",
+      "ar_overview": "تواجه \"فيونا\" مشكلة مع أحد المستأجرين، ويُكرَّم \"فرانك\" لجهوده في العمل، فيما تعيش \"ديبي\" عواقب أيام جامحة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34307,
+      "season": 8,
+      "episode": 7,
+      "netflix_episode_id": 80238169,
+      "nf_season": 8,
+      "nf_episode": 7,
+      "nf_title_en": "Occupy Fiona",
+      "tmdb_name_en": "Occupy Fiona",
+      "tmdb_air_date": "2017-12-17",
+      "ar_name": "احتلوا فيونا!",
+      "ar_overview": "يرغب \"كيفن\" في فرض سيطرته ويحشد \"إيان\" الجموع لمضايقة \"فيونا\"، فيما يجرّب \"فرانك\" الانخراط في سوق العمل. أما \"كارل\"، فتتوسّع خطته التي تركز على مساعدته في التعليم.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34307,
+      "season": 8,
+      "episode": 8,
+      "netflix_episode_id": 80238170,
+      "nf_season": 8,
+      "nf_episode": 8,
+      "nf_title_en": "Frank's Northern Shuttle Express",
+      "tmdb_name_en": "Frank's Northern Southern Express",
+      "tmdb_air_date": "2017-12-31",
+      "ar_name": "فرانك للتصدير والاستيراد",
+      "ar_overview": "يبلغ مشروع \"فرانك\" الجديد ذروته وتطول إقامة \"براد\" أكثر من اللازم، فيما تتجاوز جرأة \"كيفن\" غرفة النوم. أما \"إيان\"، فيتولى مسؤولية الكنيسة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34307,
+      "season": 8,
+      "episode": 9,
+      "netflix_episode_id": 80238171,
+      "nf_season": 8,
+      "nf_episode": 9,
+      "nf_title_en": "The Fugees",
+      "tmdb_name_en": "The Fugees",
+      "tmdb_air_date": "2018-01-07",
+      "ar_name": "اللاجئان",
+      "ar_overview": "يستمر \"إيان\" في متابعة قضية جديدة ويواجه \"فرانك\" عائقًا شمال الحدود. أما \"كيفن\"، فيغير تعامله مع \"سفيتلانا\"، بينما تتعرف \"فيونا\" على \"فورد\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34307,
+      "season": 8,
+      "episode": 10,
+      "netflix_episode_id": 80238172,
+      "nf_season": 8,
+      "nf_episode": 10,
+      "nf_title_en": "The Church of Gay Jesus",
+      "tmdb_name_en": "Church of Gay Jesus",
+      "tmdb_air_date": "2018-01-14",
+      "ar_name": "رمز المثليين",
+      "ar_overview": "تتلقى \"ليب\" مفاجأة أثناء زيارة السجن وتزداد شهرة \"إيان\" غير المتوقعة.. أما \"فيونا\"، فتتأذى من أثر أعمالها الخيرية، ويتعرّض\"كارل\" للضغوط من \"كاسيدي\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34307,
+      "season": 8,
+      "episode": 11,
+      "netflix_episode_id": 80238173,
+      "nf_season": 8,
+      "nf_episode": 11,
+      "nf_title_en": "A Gallagher Pedicure",
+      "tmdb_name_en": "A Gallagher Pedicure",
+      "tmdb_air_date": "2018-01-21",
+      "ar_name": "تقليم على طريقة غالاغر",
+      "ar_overview": "تواجه \"ديبي\" و\"فيونا\" عواقب إصابتين وتتلقى \"سييرا\" خبرًا مقلقًا للغاية. فيما ينطلق \"فرانك\" و\"سفيتلانا\" في مهمة للبحث عن المال.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34307,
+      "season": 8,
+      "episode": 12,
+      "netflix_episode_id": 80238174,
+      "nf_season": 8,
+      "nf_episode": 12,
+      "nf_title_en": "Sleepwalking",
+      "tmdb_name_en": "Sleepwalking",
+      "tmdb_air_date": "2018-01-28",
+      "ar_name": "مغيب العقل",
+      "ar_overview": "تصبح \"كاسيدي\" متملّكة بشكل كبير ويعمد \"كيف\" و\"في\" إلى مساعدة \"سفيتلانا\" في خطة في الوقت الذي يضع فيه \"فرانك\" مخططه الخاص. أما \"فيونا\"، فتواجه مشاكلها القانونية بشكل مباشر.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34307,
+      "season": 9,
+      "episode": 1,
+      "netflix_episode_id": 81054159,
+      "nf_season": 9,
+      "nf_episode": 1,
+      "nf_title_en": "Are You There Shim? It's Me, Ian.",
+      "tmdb_name_en": "Are You There Shim? It's Me, Ian.",
+      "tmdb_air_date": "2018-09-09",
+      "ar_name": "هل أنت هناك، شيم؟ إنه أنا، إيان.",
+      "ar_overview": "يؤثر سلوك \"فرانك\" الجنسي على رابطة آباء طلبة أكاديمية \"هوبكنز\" بشكل غير متوقع، وتستمر حملة \"إيان\" التي يتظاهر فيها بأنه \"يسوع المثليّ\" في السجن. أما \"ليب\"، فيكافح للاعتناء بـ\"زان\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34307,
+      "season": 9,
+      "episode": 2,
+      "netflix_episode_id": 81054160,
+      "nf_season": 9,
+      "nf_episode": 2,
+      "nf_title_en": "Mo White!",
+      "tmdb_name_en": "Mo White For President",
+      "tmdb_air_date": "2018-09-16",
+      "ar_name": "مو وايت!",
+      "ar_overview": "تتجاهل \"فيونا\" نصيحة \"فورد\" بشأن استثمار عالي المخاطر ويكتشف \"فرانك\" فرصة ربح الأموال من السياسة المحلية، فيما ينغمر \"إيان\" بحركة \"يسوع المثليّ\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34307,
+      "season": 9,
+      "episode": 3,
+      "netflix_episode_id": 81054161,
+      "nf_season": 9,
+      "nf_episode": 3,
+      "nf_title_en": "Weirdo Gallagher Vortex",
+      "tmdb_name_en": "Weirdo Gallagher Vortex",
+      "tmdb_air_date": "2018-09-23",
+      "ar_name": "دوامة غالاغر الغريبة",
+      "ar_overview": "يطلب \"كارل\" المساعدة للحصول على توصية لـ\"ويست بوينت\" من الكونغرس، وينطلق \"إيان\" في رحلة روحية، فيما تؤثر إصابة \"زان\" على \"ليب\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34307,
+      "season": 9,
+      "episode": 4,
+      "netflix_episode_id": 81054162,
+      "nf_season": 9,
+      "nf_episode": 4,
+      "nf_title_en": "Do Right, Vote White!",
+      "tmdb_name_en": "Do Right, Vote White!",
+      "tmdb_air_date": "2018-09-30",
+      "ar_name": "افعلوا الصواب وصوتوا لوايت!",
+      "ar_overview": "قبيل يوم الانتخابات، يحاول \"فرانك\" و\"فيونا\" جمع الأصوات للمرشحين المتنافسين، ويتلقّى \"كارل\" تحديًا لخوض نزال، مما يدفعه للتساؤل عمّا إذا أصبح ضعيفًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34307,
+      "season": 9,
+      "episode": 5,
+      "netflix_episode_id": 81054163,
+      "nf_season": 9,
+      "nf_episode": 5,
+      "nf_title_en": "Black-Haired Ginger",
+      "tmdb_name_en": "Black-Haired Ginger",
+      "tmdb_air_date": "2018-10-07",
+      "ar_name": "من الشعر الأحمر إلى الأسود",
+      "ar_overview": "تتسبب أدوية الكبد الجديدة لـ\"فرانك\" في آثار جانبية مؤلمة وتحاول \"ديبي\" تصحيح الأمور مع \"أليكس\"، فيما يصارع \"ليب\" في يوم عطلة لمقاومة المغريات.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34307,
+      "season": 9,
+      "episode": 6,
+      "netflix_episode_id": 81054164,
+      "nf_season": 9,
+      "nf_episode": 6,
+      "nf_title_en": "Face It, You're Gorgeous",
+      "tmdb_name_en": "Face It, You're Gorgeous",
+      "tmdb_air_date": "2018-10-14",
+      "ar_name": "واجهي الحقيقة، أنت رائعة",
+      "ar_overview": "يصبح \"ليب\" مدربًا متزنًا لممثلة مشهورة، وتحضر ابنة \"كيف\" و\"في\" لعبة جنسية لتعرضها في الاحتفال، فيما تكافح \"فيونا\" لإدارة استثماراتها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34307,
+      "season": 9,
+      "episode": 7,
+      "netflix_episode_id": 81054165,
+      "nf_season": 9,
+      "nf_episode": 7,
+      "nf_title_en": "Down Like the Titanic",
+      "tmdb_name_en": "Down Like the Titanic",
+      "tmdb_air_date": "2018-10-21",
+      "ar_name": "غارقة مثل التايتانيك",
+      "ar_overview": "تحاول \"ديبي\" مساعدة \"فيونا\" حين تصل إلى الحضيض، ويستمتع \"فرانك\" و\"إنغريد\" بمرحلة الصفاء القصيرة بينهما، فيما يختلف \"كيف\" و\"في\" حول تكوين عائلة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34307,
+      "season": 9,
+      "episode": 8,
+      "netflix_episode_id": 81054166,
+      "nf_season": 9,
+      "nf_episode": 8,
+      "nf_title_en": "The Apple Doesn't Fall Far from the Alibi",
+      "tmdb_name_en": "The Apple Doesn't Fall Far from the Alibi",
+      "tmdb_air_date": "2019-01-20",
+      "ar_name": "على خطى أهله... حتى في اختلاق الأعذار!",
+      "ar_overview": "تستمر \"فيونا\" في دوامة انحدارها المقلقة ويستمر \"كارل\" و\"كيلي\" في علاقتهما السرّية، وتعمد \"إنغريد\" إلى توظيف \"فرانك\" لتحقيق حلم العمر.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34307,
+      "season": 9,
+      "episode": 9,
+      "netflix_episode_id": 81054167,
+      "nf_season": 9,
+      "nf_episode": 9,
+      "nf_title_en": "BOOOOOOOOOOOONE!",
+      "tmdb_name_en": "BOOOOOOOOOOOONE!",
+      "tmdb_air_date": "2019-01-27",
+      "ar_name": "بون!",
+      "ar_overview": "يحتاج \"فرانك\" إلى المال لتحقيق رؤية \"إنغريد\" لمستقبلهما، ويتسبب غضب \"فيونا\" في مشكلة لدى \"باتسي\". أما \"ليب\"، فيواجه مشاعره الحقيقية تجاه \"تامي\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34307,
+      "season": 9,
+      "episode": 10,
+      "netflix_episode_id": 81054168,
+      "nf_season": 9,
+      "nf_episode": 10,
+      "nf_title_en": "Los Diablos!",
+      "tmdb_name_en": "Los Diablos!",
+      "tmdb_air_date": "2019-02-10",
+      "ar_name": "الشياطين!",
+      "ar_overview": "يلتقي \"فرانك\" بنظيره المنافس في \"هوبو لوكو\"، وتشعر \"فيونا\" بذعر يدفعها لتحسين سلوكها. فيما يحصل \"كارل\" على وظيفة خطيرة، ويرى \"ليب\" جانبًا جديدًا من \"تامي\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34307,
+      "season": 9,
+      "episode": 11,
+      "netflix_episode_id": 81054169,
+      "nf_season": 9,
+      "nf_episode": 11,
+      "nf_title_en": "The Hobo Games",
+      "tmdb_name_en": "The Hobo Games",
+      "tmdb_air_date": "2019-02-17",
+      "ar_name": "مسابقة هوبو",
+      "ar_overview": "تنتهي الأمور في \"هوبو لوكو\" إلى \"فرانك\" وصديقه وأكبر خصم له. في غضون ذلك، تشعر \"إنغريد\" بالتوتر حيال التزامه بمستقبلهما معًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34307,
+      "season": 9,
+      "episode": 12,
+      "netflix_episode_id": 81054170,
+      "nf_season": 9,
+      "nf_episode": 12,
+      "nf_title_en": "You'll Know the Bottom When You Hit It",
+      "tmdb_name_en": "You'll Know the Bottom When You Hit It",
+      "tmdb_air_date": "2019-02-24",
+      "ar_name": "ستعرف الحضيض حين تبلغه",
+      "ar_overview": "حين يتعرّض جانب الجنوب لانقطاع في التيار الكهربائي، يحاول \"كيف\" و\"في\" توحيد سكّان الحيّ، ويبدأ \"كارل\" بالارتياب حيال محاولات \"ديبي\" لتكوين صداقة مع \"كيلي\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34307,
+      "season": 9,
+      "episode": 13,
+      "netflix_episode_id": 81054171,
+      "nf_season": 9,
+      "nf_episode": 13,
+      "nf_title_en": "Lost",
+      "tmdb_name_en": "Lost",
+      "tmdb_air_date": "2019-03-03",
+      "ar_name": "ضياع",
+      "ar_overview": "تتسبب إصابة \"فرانك\" في تعطيل أعمال جميع أفراد الأسرة وتحاول \"فيونا\" إعادة تنظيم حياتها، فيما يتلقى \"كارل\" أخبارًا سيئة، وتُقدِم \"ديبي\" على اتخاذ خطوة للتحرّك.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34307,
+      "season": 9,
+      "episode": 14,
+      "netflix_episode_id": 81054172,
+      "nf_season": 9,
+      "nf_episode": 14,
+      "nf_title_en": "Found",
+      "tmdb_name_en": "Found",
+      "tmdb_air_date": "2019-03-10",
+      "ar_name": "عُثر عليه",
+      "ar_overview": "يُحضر أولاد \"فرانك\" ممرضًا له، ويعود \"كارل\" إلى المدرسة، وتتخذ \"فيونا\" قرارًا مهمًا يتعلق بمستقبلها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34307,
+      "season": 10,
+      "episode": 1,
+      "netflix_episode_id": 81236845,
+      "nf_season": 10,
+      "nf_episode": 1,
+      "nf_title_en": "We Few, We Lucky Few, We Band of Gallaghers!",
+      "tmdb_name_en": "We Few, We Lucky Few, We Band of Gallaghers!",
+      "tmdb_air_date": "2019-11-10",
+      "ar_name": "نحن عائلة غالاغر، القلة المحظوظة!",
+      "ar_overview": "يستغل \"فرانك\" إصابته بينما تضع \"ديبي\"، التي عيّنت نفسها المديرة الجديدة للأسرة، خططها الخاصة، فيما يعود \"كارل\" إلى الديار من المدرسة العسكرية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34307,
+      "season": 10,
+      "episode": 2,
+      "netflix_episode_id": 81236846,
+      "nf_season": 10,
+      "nf_episode": 2,
+      "nf_title_en": "Sleep Well My Prince for Tomorrow You Shall Be King",
+      "tmdb_name_en": "Sleep Well My Prince For Tomorrow You Shall Be King",
+      "tmdb_air_date": "2019-11-17",
+      "ar_name": "نم مطمئنًا يا أميري فغدًا ستصير ملكًا",
+      "ar_overview": "يحاول \"فرانك\" كسب المال لتأمين نفسه في المنزل، لكن يبدو أن \"مايك\" يخطط لأمور أخرى. ويجد \"ليب\" صعوبة في تلبية مسؤوليات الأبوة، وثمة زميل غامض في العمل يشغل بال \"كارل\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34307,
+      "season": 10,
+      "episode": 3,
+      "netflix_episode_id": 81236847,
+      "nf_season": 10,
+      "nf_episode": 3,
+      "nf_title_en": "Which America?",
+      "tmdb_name_en": "Which America?",
+      "tmdb_air_date": "2019-11-24",
+      "ar_name": "أي أمريكا؟",
+      "ar_overview": "يتعرف \"ليام\" على العائلة ويستمتع \"فرانك\" بدوره الجديد في المنزل. فيما يبحث \"ليب\" عن الدعم ويتخذ \"إيان\" و\"ميكي\" قرارًا حول مستقبلهما. أما \"كارل\"، فيحاول التودد لـ\"آن\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34307,
+      "season": 10,
+      "episode": 4,
+      "netflix_episode_id": 81236848,
+      "nf_season": 10,
+      "nf_episode": 4,
+      "nf_title_en": "A Little Gallagher Goes a Long Way",
+      "tmdb_name_en": "A Little Gallagher Goes a Long Way",
+      "tmdb_air_date": "2019-12-01",
+      "ar_name": "الصغير في آل غالاغر بإمكانه فعل الكثير",
+      "ar_overview": "يعيش \"فرانك\" و\"ميكي\" يومًا مليئًا بالمغامرات وتجد \"ديبي\" مصدرًا جديدًا للدخل، فيما تساور \"ليام\" الشكوك حول معلمه المثالي، ويعرض \"كارل\" المساعدة على \"آن\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34307,
+      "season": 10,
+      "episode": 5,
+      "netflix_episode_id": 81236849,
+      "nf_season": 10,
+      "nf_episode": 5,
+      "nf_title_en": "Sparky",
+      "tmdb_name_en": "Sparky",
+      "tmdb_air_date": "2019-12-08",
+      "ar_name": "سباركي",
+      "ar_overview": "ثمة زائر للمنزل يُلهم \"فرانك\" بخطة جديدة، وتعود \"تامي\" للمنزل في ظل تردّد \"ليب\" في تسليم الأمور لـ\"فريد\". أما \"ديبي\"، فتكافح للحصول على نفقة الطفل.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34307,
+      "season": 10,
+      "episode": 6,
+      "netflix_episode_id": 81236850,
+      "nf_season": 10,
+      "nf_episode": 6,
+      "nf_title_en": "Adios Gringos",
+      "tmdb_name_en": "Adios Gringos",
+      "tmdb_air_date": "2019-12-15",
+      "ar_name": "وداعًا أيها الغرباء",
+      "ar_overview": "تحاول \"ديبي\" حماية \"فراني\" من \"بيبا\"، بينما يلتقي \"فرانك\" و\"ليام\" بمشترين محتملين. ويأتي \"كارل\" بفكرة لحماية مشروع عائلة \"آن\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34307,
+      "season": 10,
+      "episode": 7,
+      "netflix_episode_id": 81236851,
+      "nf_season": 10,
+      "nf_episode": 7,
+      "nf_title_en": "Citizen Carl",
+      "tmdb_name_en": "Citizen Carl",
+      "tmdb_air_date": "2019-12-22",
+      "ar_name": "المواطن كارل",
+      "ar_overview": "يلتقي \"فرانك\" بامرأة أحلامه ويتورط \"إيان\" و\"ميكي\" في عملية احتيال. أما \"كيف\" و\"في\"، فيذهبان في مهمة سرية حين تحل كارثة على حانة \"أليبي\"، ويؤدي \"كارل\" واجبه المدني.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34307,
+      "season": 10,
+      "episode": 8,
+      "netflix_episode_id": 81236852,
+      "nf_season": 10,
+      "nf_episode": 8,
+      "nf_title_en": "Debbie Might Be a Prostitute",
+      "tmdb_name_en": "Debbie Might Be a Prostitute",
+      "tmdb_air_date": "2019-12-29",
+      "ar_name": "قد تكون ديبي فتاة ليل",
+      "ar_overview": "تفكر \"ديبي\" في خيار مهني ويعرف \"فرانك\" الحقيقة عن \"فاي\"، فيما يتشاجر \"ليب\" و\"تامي\" بشأن رعاية \"فريد\"، وثمة سوء تفاهم يحصل بين \"إيان\" و\"ميكي\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34307,
+      "season": 10,
+      "episode": 9,
+      "netflix_episode_id": 81236853,
+      "nf_season": 10,
+      "nf_episode": 9,
+      "nf_title_en": "O Captain! My Captain!",
+      "tmdb_name_en": "O Captain, My Captain",
+      "tmdb_air_date": "2020-01-05",
+      "ar_name": "يا أسفي على ما فات!",
+      "ar_overview": "يتذكر \"فرانك\" علاقته بـ\"فاي\" في الماضي، وتواجه \"ديبي\" يومًا صعبًا مع ابنة \"كلوديا\"، فيما يحاول \"كارل\" أن يقوّي طلابه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34307,
+      "season": 10,
+      "episode": 10,
+      "netflix_episode_id": 81236854,
+      "nf_season": 10,
+      "nf_episode": 10,
+      "nf_title_en": "Now Leaving Illinois",
+      "tmdb_name_en": "Now Leaving Illinois",
+      "tmdb_air_date": "2020-01-12",
+      "ar_name": "نغادر إلينوي الآن",
+      "ar_overview": "يحظى \"ليب\" و\"تامي\" بفرصة جديدة ويشعر \"فرانك\" بالخيانة إذ ينتهي به المطاف في المحكمة، فيما تتّسع الفجوة بين \"إيان\" و\"ميكي\"، ويكتشف \"كارل\" أمرًا مفاجئًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34307,
+      "season": 10,
+      "episode": 11,
+      "netflix_episode_id": 81236855,
+      "nf_season": 10,
+      "nf_episode": 11,
+      "nf_title_en": "Location, Location, Location",
+      "tmdb_name_en": "Location, Location, Location",
+      "tmdb_air_date": "2020-01-19",
+      "ar_name": "الموقع ثم الموقع ثم الموقع",
+      "ar_overview": "يجد \"فرانك\" منزلًا جديدًا ويتردد \"ليب\" في تقبّل خطط \"تامي\" المستقبلية، فيما يواجه مثلث الحب الذي تعيشه \"ديبي\" نهايته. أما \"إيان\"، فيرى جانبًا جديدًا من \"ميكي\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34307,
+      "season": 10,
+      "episode": 12,
+      "netflix_episode_id": 81236856,
+      "nf_season": 10,
+      "nf_episode": 12,
+      "nf_title_en": "Gallavich!",
+      "tmdb_name_en": "\"Gallavich!\"",
+      "tmdb_air_date": "2020-01-26",
+      "ar_name": "كالافيتش!",
+      "ar_overview": "يحاول \"ليب\" إقناع \"تامي\" بالبقاء ويكافح للتصرف بحكمة ورصانة، ويتفوّق \"ليام\" على \"فرانك\" بدهائه، فيما يثير يوم زفاف \"إيان\" و\"ميكي\" مشاعر عميقة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34307,
+      "season": 11,
+      "episode": 1,
+      "netflix_episode_id": 81404822,
+      "nf_season": 11,
+      "nf_episode": 1,
+      "nf_title_en": "This Is Chicago!",
+      "tmdb_name_en": "This Is Chicago!",
+      "tmdb_air_date": "2020-12-06",
+      "ar_name": "هذه هي شيكاغو!",
+      "ar_overview": "يحارب \"فرانك\" التهديد المتزايد لمشروع التطوير بينما تُجبر الجائحة \"كيفن\" و\"فيرونيكا\" على دخول مجال عمل جديد، ويبدأ \"كارل\" التدريب للانضمام إلى سلك الشرطة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34307,
+      "season": 11,
+      "episode": 2,
+      "netflix_episode_id": 81404823,
+      "nf_season": 11,
+      "nf_episode": 2,
+      "nf_title_en": "Go Home, Gentrifier!",
+      "tmdb_name_en": "Go Home, Gentrifier!",
+      "tmdb_air_date": "2020-12-13",
+      "ar_name": "عد إلى ديارك أيها المجتهد!",
+      "ar_overview": "يؤمّن \"ميكي\" مقابلة لـ\"إيان\" في مركز توزيع \"أمازون\"، وتسرف \"ديبي\" في الإنفاق على تحضيرات حفل عيد ميلاد \"فراني\" الخامس القادم.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34307,
+      "season": 11,
+      "episode": 3,
+      "netflix_episode_id": 81404824,
+      "nf_season": 11,
+      "nf_episode": 3,
+      "nf_title_en": "Frances Francis Franny Frank",
+      "tmdb_name_en": "Frances Francis Franny Frank",
+      "tmdb_air_date": "2020-12-20",
+      "ar_name": "فرانسس فرانسيس فراني فرانك",
+      "ar_overview": "تتفاقم المشاكل الزوجية بين \"إيان\" و\"ميكي\"، ويُفضي نجاح \"كيفن\" الجلي به إلى وقوع جريمة. فيما يشعر \"فرانك\" بالارتباك أثناء توصيل \"فراني\" إلى المدرسة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34307,
+      "season": 11,
+      "episode": 4,
+      "netflix_episode_id": 81404825,
+      "nf_season": 11,
+      "nf_episode": 4,
+      "nf_title_en": "NIMBY",
+      "tmdb_name_en": "NIMBY",
+      "tmdb_air_date": "2021-01-10",
+      "ar_name": "ليس في حينا",
+      "ar_overview": "يتآمر \"فرانك\" و\"كيفن\" و\"ليام\" للتخلص من \"ميلكوفيتش\" الذي انتقل إلى الحيّ، ويلتقي \"ليب\" بـ\"تامي\" ومعلمها السابق في الموسيقى على مضض.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34307,
+      "season": 11,
+      "episode": 5,
+      "netflix_episode_id": 81404826,
+      "nf_season": 11,
+      "nf_episode": 5,
+      "nf_title_en": "Slaughter",
+      "tmdb_name_en": "Slaughter",
+      "tmdb_air_date": "2021-01-31",
+      "ar_name": "مذبحة",
+      "ar_overview": "يذهب \"ليب\" و\"تامي\" للبحث عن منزل ويجدان عقارًا مشبوهًا، ويتعرّض \"إيان\" و\"ميكي\" للسرقة أثناء العمل، فيما تنظّم \"فيرونيكا\" حملة لتمرير قانون السيطرة على الإيجارات.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34307,
+      "season": 11,
+      "episode": 6,
+      "netflix_episode_id": 81404827,
+      "nf_season": 11,
+      "nf_episode": 6,
+      "nf_title_en": "Do Not Go Gentle Into That Good...Eh, Screw It",
+      "tmdb_name_en": "Do Not Go Gentle Into That Good... Eh, Screw It",
+      "tmdb_air_date": "2021-02-14",
+      "ar_name": "لا تترفق بهذا الـ... اللعنة",
+      "ar_overview": "يحصل \"فرانك\" على تشخيص للارتباك الذي يشعر به، وتندهش \"فيرونيكا\" من بروتوكولات الجائحة في مدرسة الفتيات، وتعلم \"ديبي\" أن \"ساندي\" متزوجة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34307,
+      "season": 11,
+      "episode": 7,
+      "netflix_episode_id": 81404828,
+      "nf_season": 11,
+      "nf_episode": 7,
+      "nf_title_en": "Two at a Biker Bar, One in the Lake",
+      "tmdb_name_en": "Two at a Biker Bar, One in the Lake",
+      "tmdb_air_date": "2021-03-07",
+      "ar_name": "اثنتان في نادي راكبي الدراجات وواحدة في البحيرة",
+      "ar_overview": "ترغب \"ليبي\" في بيع المنزل العائلي، ويشعر \"كارل\" بالذعر بعد قضاء ليلة في علاقة عابرة، ويحاول \"فرانك\" استغلال وضعه لمصلحته.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34307,
+      "season": 11,
+      "episode": 8,
+      "netflix_episode_id": 81404829,
+      "nf_season": 11,
+      "nf_episode": 8,
+      "nf_title_en": "Cancelled",
+      "tmdb_name_en": "Cancelled",
+      "tmdb_air_date": "2021-03-14",
+      "ar_name": "مُلغى",
+      "ar_overview": "تكتشف العائلة وضع \"فرانك\" الصحي، ويُكلَّف \"كارل\" بمهمة جديدة، فيما يخضع \"ليب\" للاستجواب من قبل المحققين. أما \"تيري\"، فتصبح تحت رعاية راهبة لا تخشى شيئًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34307,
+      "season": 11,
+      "episode": 9,
+      "netflix_episode_id": 81404830,
+      "nf_season": 11,
+      "nf_episode": 9,
+      "nf_title_en": "Survivors",
+      "tmdb_name_en": "Survivors",
+      "tmdb_air_date": "2021-03-21",
+      "ar_name": "ناجون",
+      "ar_overview": "تعمد \"ديبي\" إلى مقاومة التغيير وينتهي المطاف بـ\"ليب\" و\"براد\" بتعرضهما للاختطاف من قبل المافيا. ويرغب \"فرانك\" في تنفيذ آخر عملية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34307,
+      "season": 11,
+      "episode": 10,
+      "netflix_episode_id": 81404831,
+      "nf_season": 11,
+      "nf_episode": 10,
+      "nf_title_en": "DNR",
+      "tmdb_name_en": "DNR",
+      "tmdb_air_date": "2021-03-28",
+      "ar_name": "لا تعيدوا إنعاشي",
+      "ar_overview": "ترغب \"فيرونيكا\" في عودة والدتها إلى \"شيكاغو\"، لكن الأمر يأخذ منعطفًا غير متوقع في \"لويسفيل\"، فيما تبحث الشرطة عن لوحة سرقها \"فرانك\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34307,
+      "season": 11,
+      "episode": 11,
+      "netflix_episode_id": 81404832,
+      "nf_season": 11,
+      "nf_episode": 11,
+      "nf_title_en": "The Fickle Lady Is Calling It Quits",
+      "tmdb_name_en": "The Fickle Lady Is Calling It Quits",
+      "tmdb_air_date": "2021-04-04",
+      "ar_name": "السيدة المتقلبة تستسلم",
+      "ar_overview": "يمرّ \"إيان\" و\"ميكي\" بمواقف مختلفة مع منزلهما الجديد وجيرانهما أيضًا، ويقوم \"كارل\" باستغلال منصبه لمواجهة الأغنياء.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34307,
+      "season": 11,
+      "episode": 12,
+      "netflix_episode_id": 81404833,
+      "nf_season": 11,
+      "nf_episode": 12,
+      "nf_title_en": "Father Frank, Full of Grace",
+      "tmdb_name_en": "Father Frank, Full of Grace",
+      "tmdb_air_date": "2021-04-11",
+      "ar_name": "فرانك، الأب المتسامح",
+      "ar_overview": "تجتمع العائلة للاحتفال بذكرى الزواج الأولى لـ\"إيان\" و\"ميكي\"، بينما يواجه \"فرانك\" مصيره المحتوم بالموت.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

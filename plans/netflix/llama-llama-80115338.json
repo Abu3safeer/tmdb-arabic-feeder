@@ -1,0 +1,74 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "llama-llama-80115338",
+  "netflix_id": "80115338",
+  "netflix_title_en": "Llama Llama",
+  "netflix_title_ar": "",
+  "tmdb_tv": 76663,
+  "tmdb_name": "Llama Llama",
+  "tmdb_popularity": 8.5213,
+  "tmdb_genres": [
+    "Animation",
+    "Kids"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:05:13+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 2,
+    "disagree": 0,
+    "comparable": 2,
+    "pairs": 2,
+    "method": "english_title"
+  },
+  "stats": {
+    "to_fill": 2,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 25,
+    "mapped": 2
+  },
+  "entries": [
+    {
+      "tmdb_tv": 76663,
+      "season": 2,
+      "episode": 13,
+      "netflix_episode_id": 81085780,
+      "nf_season": 2,
+      "nf_episode": 7,
+      "nf_title_en": "New Year, New Me",
+      "tmdb_name_en": "New Year, New Me",
+      "tmdb_air_date": "2019-11-15",
+      "ar_name": "عام جديد، شخص جديد",
+      "ar_overview": "يُلهم حفل العام الجديد \"لاما\" وأصدقاءه بأشياء يودّون فعلها في السنة المقبلة، لكنهم يضعون أهدافًا كثيرة جدًّا حتى لم يعُد أحدهم يحظى بالمرح.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 76663,
+      "season": 2,
+      "episode": 18,
+      "netflix_episode_id": 81085784,
+      "nf_season": 2,
+      "nf_episode": 10,
+      "nf_title_en": "Llama Family Vacation",
+      "tmdb_name_en": "Llama Family Vacation",
+      "tmdb_air_date": "2019-11-15",
+      "ar_name": "إجازة عائلة لاما",
+      "ar_overview": "يسافر \"لاما\" في عطلته الأولى بصحبة والدته وجدّته لزيارة عائلته في جزيرة \"ساندي\"… فلِمَ ينتابه ذلك الشعور بالتوتر رغم حماسته؟",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

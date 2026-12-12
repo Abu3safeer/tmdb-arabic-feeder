@@ -1,0 +1,938 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "aggretsuko-80198505",
+  "netflix_id": "80198505",
+  "netflix_title_en": "Aggretsuko",
+  "netflix_title_ar": "",
+  "tmdb_tv": 78941,
+  "tmdb_name": "Aggretsuko",
+  "tmdb_popularity": 11.5405,
+  "tmdb_genres": [
+    "Animation",
+    "Comedy"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:05:53+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 50,
+    "disagree": 0,
+    "comparable": 50,
+    "pairs": 50,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 50,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 50,
+    "mapped": 50
+  },
+  "entries": [
+    {
+      "tmdb_tv": 78941,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 80198369,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "A Day in the Life of Retsuko",
+      "tmdb_name_en": "A Day in the Life of Retsuko",
+      "tmdb_air_date": "2018-04-20",
+      "ar_name": "يوم في حياة ريتسوكو",
+      "ar_overview": "تستهلّ \"ريتسوكو\" عامها الخامس في شركة التجارة المرموقة ببذل جهد كبير لتحفيز نفسها كلّ يوم، فالضغط النفسيّ الناتج عن العمل له تبعات ثقيلة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 78941,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 80198370,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "A Good, Hard-working Girl",
+      "tmdb_name_en": "A Good, Hard-working Girl",
+      "tmdb_air_date": "2018-04-20",
+      "ar_name": "فتاة صالحة ومسؤولة",
+      "ar_overview": "تشعر \"ريتسوكو\" بالملل من شخصية الفتاة الطيبة في العمل، وتنجذب لأسلوب الحياة المنطلق الذي تعيشه زميلتها السابقة في الدراسة الثانوية \"بوكو\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 78941,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 80198371,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Short-timer",
+      "tmdb_name_en": "Short-timer",
+      "tmdb_air_date": "2018-04-20",
+      "ar_name": "قريبة النهاية",
+      "ar_overview": "تخسر \"ريتسوكو\" إرادتها للتعامل مع ضغط العمل بعد أن طلبت \"بوكو\" منها الانضمام إليها في مشروع عمل جديد، وتجادل \"ريتسوكو\" المستاءة مديرها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 78941,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 80198372,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Walking Down the Aisle",
+      "tmdb_name_en": "Walking Down the Aisle",
+      "tmdb_air_date": "2018-04-20",
+      "ar_name": "الزواج هو الحلّ",
+      "ar_overview": "حين تفشل خطط \"ريتسوكو\" بترك عملها الناكر لجهودها، تواصل العمل على أمل أن تتزوّج يومًا، وتصبح ربّة منزل متفرّغة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 78941,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 80198373,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Exposed",
+      "tmdb_name_en": "Exposed",
+      "tmdb_air_date": "2018-04-20",
+      "ar_name": "انكشاف السرّ",
+      "ar_overview": "توشك حياة العزلة التي تعيشها \"ريتسوكو\" على أن تتغير حين تأخذها المديرة \"غوري\" و\"واشيمي\" إلى ملهى كاريوكي بعد تدريب اليوغا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 78941,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 80198374,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "Stoking Rebellion",
+      "tmdb_name_en": "Stoking Rebellion",
+      "tmdb_air_date": "2018-04-20",
+      "ar_name": "حركة تمرّد",
+      "ar_overview": "تعترف \"واشيمي\" بجهود \"ريتسوكو\" لتصحيح الأمور مع المدير \"تون\"، مُستخدمة منصبها كمساعدة للرئيس كوسيلة للمساعدة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 78941,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 80198375,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "The Duel",
+      "tmdb_name_en": "The Duel",
+      "tmdb_air_date": "2018-04-20",
+      "ar_name": "المبارزة",
+      "ar_overview": "بعد أن أقدم الرئيس على تنبيه المدير \"تون\" إلى سلوكه الوقح، يُحيّر تصرفه المهذب وغير المعتاد مرؤوسيه المباشرين ويخيفهم.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 78941,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 80198376,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "The \"Out of Pocket\" Prince",
+      "tmdb_name_en": "The Out of Pocket Prince",
+      "tmdb_air_date": "2018-04-20",
+      "ar_name": "أمير الجيوب",
+      "ar_overview": "بعد أن أقنعتها \"غوري\"، مديرة زملائها، و\"واشيمي\"، توافق \"ريتسوكو\" المتردّدة على الانضمام إلى حفل تعارف العزاب الذي تستضيفه \"تسونودا\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 78941,
+      "season": 1,
+      "episode": 9,
+      "netflix_episode_id": 80198377,
+      "nf_season": 1,
+      "nf_episode": 9,
+      "nf_title_en": "A Rosy World",
+      "tmdb_name_en": "A Rosy World",
+      "tmdb_air_date": "2018-04-20",
+      "ar_name": "عالم وردي",
+      "ar_overview": "تقوم المشرفة \"تسوبونيه\" بإرسال \"ريتسوكو\" في مهمة إلى قسم المبيعات حيث تقع في حبّ أحد زملائها، \"ريساسكيه\"، الذي قابلته في الليلة السابقة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 78941,
+      "season": 1,
+      "episode": 10,
+      "netflix_episode_id": 80198378,
+      "nf_season": 1,
+      "nf_episode": 10,
+      "nf_title_en": "The Dream Ends",
+      "tmdb_name_en": "The Dream Ends",
+      "tmdb_air_date": "2018-04-20",
+      "ar_name": "نهاية الحُلم",
+      "ar_overview": "رغم شعورها بالإحباط، يزداد ارتكاب \"ريتسوكو\" السعيدة للأخطاء في العمل. وفي ذات الوقت، ترتسم فترة عصيبة أمام قسم المحاسبة لإعداد تقارير فصلية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 78941,
+      "season": 2,
+      "episode": 1,
+      "netflix_episode_id": 81012528,
+      "nf_season": 2,
+      "nf_episode": 1,
+      "nf_title_en": "Time to Grow Up",
+      "tmdb_name_en": "Time to Grow Up",
+      "tmdb_air_date": "2019-06-14",
+      "ar_name": "عليك أن تنضجي",
+      "ar_overview": "يزداد شعور \"ريتسوكو\" بالإحباط تجاه أساليب أمّها المستبدة، ويأمر المدير \"تون\" الفريق أن يكون صارمًا مع الموظف الجديد القادم. ترقّبوا الأحداث!",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 78941,
+      "season": 2,
+      "episode": 2,
+      "netflix_episode_id": 81012529,
+      "nf_season": 2,
+      "nf_episode": 2,
+      "nf_title_en": "The New Hire Named Anai",
+      "tmdb_name_en": "The New Hire Named Anai",
+      "tmdb_air_date": "2019-06-14",
+      "ar_name": "الموظف الجديد المدعو أناي",
+      "ar_overview": "تجري \"ريتسوكو\" مقابلة زواج رتّبتها لها أمّها دون موافقتها. وللوهلة الأولى، يبدو أنّ \"أناي\" موظف لطيف وحريص على التعلّم، فهل ينال حب الآخرين؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 78941,
+      "season": 2,
+      "episode": 3,
+      "netflix_episode_id": 81012530,
+      "nf_season": 2,
+      "nf_episode": 3,
+      "nf_title_en": "Double Moratorium",
+      "tmdb_name_en": "Double Moratorium",
+      "tmdb_air_date": "2019-06-14",
+      "ar_name": "تأجيل مزدوج",
+      "ar_overview": "يوبخ المدير \"تون\" \"ريتسوكو\" لعدم إحراز \"أناي\" أي تقدم في عمله، ويستمر \"أناي\" في الرد بأسلوب سيّئ جدًا على كل ملاحظة من \"ريتسوكو\"، فما العمل؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 78941,
+      "season": 2,
+      "episode": 4,
+      "netflix_episode_id": 81012531,
+      "nf_season": 2,
+      "nf_episode": 4,
+      "nf_title_en": "Unavoidable Impact",
+      "tmdb_name_en": "Unavoidable Impact",
+      "tmdb_air_date": "2019-06-14",
+      "ar_name": "تأثير حتميّ",
+      "ar_overview": "يتعيّن على \"ريتسوكو\" و\"أناي\" استضافة كشك طعام لحدث \"يوم تقدير العائلة\" في الشركة، لكن \"ريتسوكو\" تؤدي العمل بنفسها لتتجنّب التصادم مع \"أناي\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 78941,
+      "season": 2,
+      "episode": 5,
+      "netflix_episode_id": 81012532,
+      "nf_season": 2,
+      "nf_episode": 5,
+      "nf_title_en": "United Front",
+      "tmdb_name_en": "United Front",
+      "tmdb_air_date": "2019-06-14",
+      "ar_name": "جبهة موحدة",
+      "ar_overview": "لا تنال معجنات \"ياكيسوبا\" الفظيعة التي أعدّتها \"ريتسوكو\" استحسان أحد، ولا يحرّك \"أناي\" ساكنًا للمساعدة. فهل يغيّر تشجيع \"كاباي\" له من موقفه؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 78941,
+      "season": 2,
+      "episode": 6,
+      "netflix_episode_id": 81012533,
+      "nf_season": 2,
+      "nf_episode": 6,
+      "nf_title_en": "Unknown Future",
+      "tmdb_name_en": "Unknown Future",
+      "tmdb_air_date": "2019-06-14",
+      "ar_name": "مستقبل مجهول",
+      "ar_overview": "حينما تعلم \"ريتسوكو\" أنّ \"شيروتا\" قد مضى قدمًا في حياته، تُقنع نفسها بحضور حفل تعارف، وهناك تقابل المديرة \"غوري\"... تابعوا مفاجآت هذا الحفل!",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 78941,
+      "season": 2,
+      "episode": 7,
+      "netflix_episode_id": 81012534,
+      "nf_season": 2,
+      "nf_episode": 7,
+      "nf_title_en": "Growing Affection",
+      "tmdb_name_en": "Growing Affection",
+      "tmdb_air_date": "2019-06-14",
+      "ar_name": "تطوّر المشاعر",
+      "ar_overview": "تأخذ \"ريتسوكو\" \"غوري\" و\"واشيمي\" في رحلة بالسيارة بعد حصولها على رخصة قيادة، لكن الأمور تسوء حين تدخل السيّدتان في جدال محتدم. تُرى ما السبب؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 78941,
+      "season": 2,
+      "episode": 8,
+      "netflix_episode_id": 81012535,
+      "nf_season": 2,
+      "nf_episode": 8,
+      "nf_title_en": "He Lives Above the Clouds",
+      "tmdb_name_en": "He Lives Above the Clouds",
+      "tmdb_air_date": "2019-06-14",
+      "ar_name": "شخص حالم",
+      "ar_overview": "بعد دعوتها لتناول الـ\"رامن\"، تكتشف \"ريتسوكو\" أنّ \"تادانو\" المتواضع خبير صاعد في التكنولوجيا وأنّ شخصيته تختلف عن تخيلاتها. فهل ينال إعجابها؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 78941,
+      "season": 2,
+      "episode": 9,
+      "netflix_episode_id": 81012536,
+      "nf_season": 2,
+      "nf_episode": 9,
+      "nf_title_en": "She's Dreaming",
+      "tmdb_name_en": "She's Dreaming",
+      "tmdb_air_date": "2019-06-14",
+      "ar_name": "لديها حلم",
+      "ar_overview": "يراود \"ريتسوكو\" حُلم بمستقبل سعيد مع \"تادانو\"، وتنضمّ إليه في نزهة عمل للعب الغولف، لكنها ترتعب عندما يظهر المدير \"تون\"... فكيف يتصرّف معها؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 78941,
+      "season": 2,
+      "episode": 10,
+      "netflix_episode_id": 81012537,
+      "nf_season": 2,
+      "nf_episode": 10,
+      "nf_title_en": "Wonderful Life",
+      "tmdb_name_en": "Wonderful Life",
+      "tmdb_air_date": "2019-06-14",
+      "ar_name": "حياة رائعة",
+      "ar_overview": "يعرف الجميع بأمر علاقة \"ريتسوكو\" رفيعة المستوى، ويعترف \"تادانو\" برغبته في البقاء معها للأبد، لكن دون زواج! فهل تتنازل عن رغبتها لأجله؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 78941,
+      "season": 3,
+      "episode": 1,
+      "netflix_episode_id": 81244350,
+      "nf_season": 3,
+      "nf_episode": 1,
+      "nf_title_en": "The Blessings of Life",
+      "tmdb_name_en": "The Blessings of Life",
+      "tmdb_air_date": "2020-08-27",
+      "ar_name": "نِعم الحياة",
+      "ar_overview": "بعد انتهاء العلاقة الرومانسية، تملأ \"ريتسوكو\" الفراغ بحبيب افتراضي، وتتعرّض مدّخراتها لضربة كبيرة عندما تنفق بتهوّر على مشتريات في اللعبة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 78941,
+      "season": 3,
+      "episode": 2,
+      "netflix_episode_id": 81244351,
+      "nf_season": 3,
+      "nf_episode": 2,
+      "nf_title_en": "Deep in the Hole",
+      "tmdb_name_en": "Deep in the Hole",
+      "tmdb_air_date": "2020-08-27",
+      "ar_name": "الوقوع في ورطة",
+      "ar_overview": "أثناء رجوعها للخلف، تصدم \"ريتسوكو\" سيارة واقفة دون قصد وتعطبها، فتلجأ إلى \"غوري\" لتقترض في محاولة مستميتة لجمع المال اللازم لإصلاحها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 78941,
+      "season": 3,
+      "episode": 3,
+      "netflix_episode_id": 81244352,
+      "nf_season": 3,
+      "nf_episode": 3,
+      "nf_title_en": "A Sheltered Life",
+      "tmdb_name_en": "A Sheltered Life",
+      "tmdb_air_date": "2020-08-27",
+      "ar_name": "حياة كريمة",
+      "ar_overview": "تبدأ \"ريتسوكو\" العمل كمديرة حسابات لفرقة نجمات سرّيات كي تسدّد دينها، لكنها تظلّ في الواقع رهن إشارتهنّ وتفعل كل ما يطلبنه منها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 78941,
+      "season": 3,
+      "episode": 4,
+      "netflix_episode_id": 81244353,
+      "nf_season": 3,
+      "nf_episode": 4,
+      "nf_title_en": "Winds of Change",
+      "tmdb_name_en": "Winds of Change",
+      "tmdb_air_date": "2020-08-27",
+      "ar_name": "رياح التغيير",
+      "ar_overview": "تُحقق \"فتيات أو تي إم\" ربحًا للمرة الأولى بفضل حنكة \"ريتسوكو\" التجارية، بينما ينسجم \"هايدا\" مع \"إنوي\" بعد لقاء غير متوقع.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 78941,
+      "season": 3,
+      "episode": 5,
+      "netflix_episode_id": 81244354,
+      "nf_season": 3,
+      "nf_episode": 5,
+      "nf_title_en": "An Urchin in the Desert",
+      "tmdb_name_en": "An Urchin in the Desert",
+      "tmdb_air_date": "2020-08-27",
+      "ar_name": "قنفذ البحر في الصحراء",
+      "ar_overview": "بعدما يرى \"هيودو\" \"ريتسوكو\" وهي تغني، يعرض عليها أن تصبح المطربة الرئيسية على حساب \"ماناكا\"... ترقبوا أحداثًا مشوّقة!",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 78941,
+      "season": 3,
+      "episode": 6,
+      "netflix_episode_id": 81244355,
+      "nf_season": 3,
+      "nf_episode": 6,
+      "nf_title_en": "Crossroads",
+      "tmdb_name_en": "Crossroads",
+      "tmdb_air_date": "2020-08-27",
+      "ar_name": "مفترق طرق",
+      "ar_overview": "تزداد شعبية الفرقة بعد إشادة مدوّن بها، ويقلق \"هايدا\" من سلوك \"ريتسوكو\" الغريب في الآونة الأخيرة فيتعقّبها سرًّا إلى \"هوكايدو\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 78941,
+      "season": 3,
+      "episode": 7,
+      "netflix_episode_id": 81244356,
+      "nf_season": 3,
+      "nf_episode": 7,
+      "nf_title_en": "An Impenetrable Wall",
+      "tmdb_name_en": "An Impenetrable Wall",
+      "tmdb_air_date": "2020-08-27",
+      "ar_name": "العائق المنيع",
+      "ar_overview": "تتلقى \"فتيات أو تي إم\" عرضًا للأداء في مهرجان \"روك\". وحين يعيد \"هيودو\" تسويق النجمات كفريق غنائي، يتعيّن عليهن تعلّم العزف على آلات موسيقية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 78941,
+      "season": 3,
+      "episode": 8,
+      "netflix_episode_id": 81244357,
+      "nf_season": 3,
+      "nf_episode": 8,
+      "nf_title_en": "Bursting Her Bubble",
+      "tmdb_name_en": "Bursting Her Bubble",
+      "tmdb_air_date": "2020-08-27",
+      "ar_name": "إلى أرض الواقع",
+      "ar_overview": "يُلهم تفاني \"ماناكا\" في إتقان العزف الأخريات ليُحسّنّ من أنفسهن، ويوافق \"هايدا\" على تعليم \"ريتسوكو\" الغيتار لكنه يدعو \"إنوي\" في اليوم نفسه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 78941,
+      "season": 3,
+      "episode": 9,
+      "netflix_episode_id": 81244358,
+      "nf_season": 3,
+      "nf_episode": 9,
+      "nf_title_en": "The End of the Moratorium",
+      "tmdb_name_en": "The End of the Moratorium",
+      "tmdb_air_date": "2020-08-27",
+      "ar_name": "سداد الديون",
+      "ar_overview": "تبوح \"إنوي\" لـ\"هايدا\" بمشاعرها، لكنه يعجز عن الرد... ويؤنّب المدير \"تون\" \"ريتسوكو\" بشدة حين يعلم أنها تعمل بوظيفة إضافية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 78941,
+      "season": 3,
+      "episode": 10,
+      "netflix_episode_id": 81244359,
+      "nf_season": 3,
+      "nf_episode": 10,
+      "nf_title_en": "When You Count to Ten",
+      "tmdb_name_en": "When You Count to Ten",
+      "tmdb_air_date": "2020-08-27",
+      "ar_name": "العدّ إلى عشرة",
+      "ar_overview": "تهتز \"ريتسوكو\" بعد تهجّم معجب مختل عليها لكنها تتصرف بشكل طبيعي أمام زميلاتها في الفرقة، ويعاني \"هايدا\" في الاختيار بين \"ريتسوكو\" و\"إنوي\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 78941,
+      "season": 4,
+      "episode": 1,
+      "netflix_episode_id": 81458623,
+      "nf_season": 4,
+      "nf_episode": 1,
+      "nf_title_en": "Someone from Work",
+      "tmdb_name_en": "Someone from Work",
+      "tmdb_air_date": "2021-12-16",
+      "ar_name": "مجرّد زميل عمل",
+      "ar_overview": "تتخطّى \"ريتسوكو\" الهجوم الذي تعرّضت له بانتقالها إلى شقّة جديدة واقتناء مجموعة من الأسلحة، لكنّ علاقتها مع \"هايدا\" تبقى دون أيّة تطوّرات.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 78941,
+      "season": 4,
+      "episode": 2,
+      "netflix_episode_id": 81458624,
+      "nf_season": 4,
+      "nf_episode": 2,
+      "nf_title_en": "The New Boss",
+      "tmdb_name_en": "The New Boss",
+      "tmdb_air_date": "2021-12-16",
+      "ar_name": "الرئيس الجديد",
+      "ar_overview": "بعد تجنّبه \"ريتسوكو\"، يُساعد \"هايدا\" الرئيس وينقله إلى المستشفى. وفي المكتب، تحدث تغييرات عند اختيار \"هيمورو\" رئيسًا جديدًا للشركة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 78941,
+      "season": 4,
+      "episode": 3,
+      "netflix_episode_id": 81458625,
+      "nf_season": 4,
+      "nf_episode": 3,
+      "nf_title_en": "Dirty Work",
+      "tmdb_name_en": "Dirty Work",
+      "tmdb_air_date": "2021-12-16",
+      "ar_name": "عمل قذر",
+      "ar_overview": "تسوء العلاقة بين \"ريتسوكو\" و\"هايدا\"، وتُصاب \"فينيكو\" بالذعر، ويأمر \"هيمورو\" \"تون\" بتسريح بعض الموظّفين لخفض التكاليف لكنّ الأخير يرفض ذلك.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 78941,
+      "season": 4,
+      "episode": 4,
+      "netflix_episode_id": 81458626,
+      "nf_season": 4,
+      "nf_episode": 4,
+      "nf_title_en": "Unkept Promises",
+      "tmdb_name_en": "Unkept Promises",
+      "tmdb_air_date": "2021-12-16",
+      "ar_name": "الوعود الكاذبة",
+      "ar_overview": "في ليلة ساهرة، تثرثر \"ريتسوكو\" و\"فينيكو\" مع \"هيمورو\" عن مضايقات \"تون\" السابقة، وتؤكّد \"ريتسوكو\" لـ\"هايدا\" أنها ترغب بأن تكون صديقته فقط.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 78941,
+      "season": 4,
+      "episode": 5,
+      "netflix_episode_id": 81458627,
+      "nf_season": 4,
+      "nf_episode": 5,
+      "nf_title_en": "Options",
+      "tmdb_name_en": "Options",
+      "tmdb_air_date": "2021-12-16",
+      "ar_name": "الخيارات",
+      "ar_overview": "يتضايق \"تون\" بشأن تخفيض منصبه، في حين يصبح \"ياغيو\" المدير الجديد. ويشعر \"هايدا\" بثقة كبيرة بعد تواصل \"ريتسوكو\" معه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 78941,
+      "season": 4,
+      "episode": 6,
+      "netflix_episode_id": 81458628,
+      "nf_season": 4,
+      "nf_episode": 6,
+      "nf_title_en": "Struggle for Survival",
+      "tmdb_name_en": "Struggle for Survival",
+      "tmdb_air_date": "2021-12-16",
+      "ar_name": "النضال لأجل النجاة",
+      "ar_overview": "يستقيل \"تون\" دون إخبار عائلته، ويضايق \"ياغيو\" \"كاباي\" بعد مغادرتها مبكرًا لرعاية ابنها. وتثير المزيد من التغييرات قلق \"ريتسوكو\" وأصدقائها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 78941,
+      "season": 4,
+      "episode": 7,
+      "netflix_episode_id": 81458629,
+      "nf_season": 4,
+      "nf_episode": 7,
+      "nf_title_en": "Moving Up",
+      "tmdb_name_en": "Moving Up",
+      "tmdb_air_date": "2021-12-16",
+      "ar_name": "الترقية",
+      "ar_overview": "يشيد \"هيمورو\" بعمل \"هايدا\"، وتعلم \"ريتسوكو\" عن وظيفة \"تون\" الجديدة. وتحاول التحدث إلى \"هايدا\" لشعورها بالذنب، لكنه منشغل بمزايدة \"هيمورو\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 78941,
+      "season": 4,
+      "episode": 8,
+      "netflix_episode_id": 81458630,
+      "nf_season": 4,
+      "nf_episode": 8,
+      "nf_title_en": "Headhunting",
+      "tmdb_name_en": "Headhunting",
+      "tmdb_air_date": "2021-12-16",
+      "ar_name": "استقطاب الكفاءات",
+      "ar_overview": "بتشجيع من \"تادانو\"، تحاول \"ريتسوكو\" حمل \"تون\" على إدارة قناة \"ديث فويس\". ويقبل \"هايدا\" مهمة شائنة من \"هيمورو\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 78941,
+      "season": 4,
+      "episode": 9,
+      "netflix_episode_id": 81458631,
+      "nf_season": 4,
+      "nf_episode": 9,
+      "nf_title_en": "Unauthorized Access",
+      "tmdb_name_en": "Unauthorized Access",
+      "tmdb_air_date": "2021-12-16",
+      "ar_name": "غير مسموح بالدخول",
+      "ar_overview": "تكشف \"ريتسوكو\" عن تصرفات \"هايدا\" بعد حصوله على مكتبه الخاص وتسعى للحصول على المشورة من \"تون\". وتقرّر \"ريتسوكو\" مواجهة \"هايدا\" في النهاية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 78941,
+      "season": 4,
+      "episode": 10,
+      "netflix_episode_id": 81458632,
+      "nf_season": 4,
+      "nf_episode": 10,
+      "nf_title_en": "Rendezvous",
+      "tmdb_name_en": "Rendezvous",
+      "tmdb_air_date": "2021-12-16",
+      "ar_name": "لقاء خاصّ",
+      "ar_overview": "ينضمّ أصدقاء \"ريتسوكو\" لجمع أدلة على الاحتيال. وبعد اعتراف \"هايدا\" بتورّطه وتوبيخ \"ريتسوكو\" له، يتّخذ قرارًا حاسمًا أخيرًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 78941,
+      "season": 5,
+      "episode": 1,
+      "netflix_episode_id": 81592659,
+      "nf_season": 5,
+      "nf_episode": 1,
+      "nf_title_en": "A Prison Called Freedom",
+      "tmdb_name_en": "A Prison Called Freedom",
+      "tmdb_air_date": "2023-02-16",
+      "ar_name": "سجن اسمه الحرية",
+      "ar_overview": "لا يزال \"هايدا\" عاطلًا عن العمل، ولا يبدو أنه مهتم بالبحث عن عمل جديد في الوقت الراهن... ما يثير حفيظة \"ريتسوكو\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 78941,
+      "season": 5,
+      "episode": 2,
+      "netflix_episode_id": 81592660,
+      "nf_season": 5,
+      "nf_episode": 2,
+      "nf_title_en": "Spooky Shikabane",
+      "tmdb_name_en": "Spooky Shikabane",
+      "tmdb_air_date": "2023-02-16",
+      "ar_name": "شيكاباني المخيفة",
+      "ar_overview": "بلا عمل ولا مأوى ولا حبيبة، يحط \"هايدا\" برحاله في مقهى للإنترنت، حيث تجمعه صدفة محرجة مع صديقة من الإنترنت في الحياة الواقعية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 78941,
+      "season": 5,
+      "episode": 3,
+      "netflix_episode_id": 81592661,
+      "nf_season": 5,
+      "nf_episode": 3,
+      "nf_title_en": "ANAGURA and Reality",
+      "tmdb_name_en": "ANAGURA and Reality",
+      "tmdb_air_date": "2023-02-16",
+      "ar_name": "أناغورا والواقع",
+      "ar_overview": "باستخدام جسد الأفاتار \"فينيلوبي\"، تصادق \"فينيكو\" كلًّا من \"هايدا\" و\"شيكاباني\" في اللعبة عبر الإنترنت وتدبّر لقاءً معهما في الواقع.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 78941,
+      "season": 5,
+      "episode": 4,
+      "netflix_episode_id": 81592662,
+      "nf_season": 5,
+      "nf_episode": 4,
+      "nf_title_en": "Restart",
+      "tmdb_name_en": "Restart",
+      "tmdb_air_date": "2023-02-16",
+      "ar_name": "البدء من جديد",
+      "ar_overview": "يتعيّن الآن على \"هايدا\" زيارة والدي \"ريتسوكو\" في غضون أسبوعين، وسيضطر إلى إخبارهما بأنه عاطل عن العمل… إلا إن استطاع العثور على وظيفة قبل الذهاب إليهما.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 78941,
+      "season": 5,
+      "episode": 5,
+      "netflix_episode_id": 81592663,
+      "nf_season": 5,
+      "nf_episode": 5,
+      "nf_title_en": "A Mysterious Messenger",
+      "tmdb_name_en": "A Mysterious Messenger",
+      "tmdb_air_date": "2023-02-16",
+      "ar_name": "رسول غامض",
+      "ar_overview": "يأتي رجل يبدو مريبًا للقاء \"ماناكا\" بعد عرض فرقة الفتيات \"أو تي إم\" ويسألها عن \"ريتسوكو الشرسة\"، بينما يلتقي \"هايدا\" بـ\"تادانو\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 78941,
+      "season": 5,
+      "episode": 6,
+      "netflix_episode_id": 81592664,
+      "nf_season": 5,
+      "nf_episode": 6,
+      "nf_title_en": "A Family Emergency",
+      "tmdb_name_en": "A Family Emergency",
+      "tmdb_air_date": "2023-02-16",
+      "ar_name": "حالة طوارئ عائلية",
+      "ar_overview": "يذهب \"هايدا\" في زيارة إلى منزل عائلته ويخبر \"ريتسوكو\" أنها ليست مضطرة إلى المجيء، لكنها تصرّ على مرافقته… فهل يكون الأمر كما توقعت؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 78941,
+      "season": 5,
+      "episode": 7,
+      "netflix_episode_id": 81592665,
+      "nf_season": 5,
+      "nf_episode": 7,
+      "nf_title_en": "Rage Mission",
+      "tmdb_name_en": "Rage Mission",
+      "tmdb_air_date": "2023-02-16",
+      "ar_name": "مهمة الغضب",
+      "ar_overview": "يتواصل مع \"ريتسوكو\" رجل غامض، لكنه مألوف المظهر على نحو ما، وهو يرغب بشدة في أن تترشح للانتخابات.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 78941,
+      "season": 5,
+      "episode": 8,
+      "netflix_episode_id": 81592666,
+      "nf_season": 5,
+      "nf_episode": 8,
+      "nf_title_en": "Rising to the Challenge",
+      "tmdb_name_en": "Rising to the Challenge",
+      "tmdb_air_date": "2023-02-16",
+      "ar_name": "على قدر التحدي",
+      "ar_overview": "يغمر \"ريتسوكو\" التوتر والندم بعد يوم من ارتقائها المنصة مع \"إيكاري\"... حان الوقت لجلسة كاريوكي أسطورية!",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 78941,
+      "season": 5,
+      "episode": 9,
+      "netflix_episode_id": 81592667,
+      "nf_season": 5,
+      "nf_episode": 9,
+      "nf_title_en": "A Disconnected World",
+      "tmdb_name_en": "A Disconnected World",
+      "tmdb_air_date": "2023-02-16",
+      "ar_name": "عالم منعزل",
+      "ar_overview": "الترشح لمنصب سياسي ليس لأصحاب القلوب الضعيفة… أو المفلسين، لذلك يتعيّن على الفريق جمع مبلغ ثلاثة ملايين ين كوديعة تأمين بأقصى سرعة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 78941,
+      "season": 5,
+      "episode": 10,
+      "netflix_episode_id": 81592668,
+      "nf_season": 5,
+      "nf_episode": 10,
+      "nf_title_en": "The Other Side of Rage",
+      "tmdb_name_en": "The Other Side of Rage",
+      "tmdb_air_date": "2023-02-16",
+      "ar_name": "الجانب الآخر للغضب",
+      "ar_overview": "على الرغم من أنّ الضغوط أوشكت على النيل من \"ريتسوكو\"، إلّا أنّها وبعد محادثة سريعة مع \"تون\" تلتقط الميكروفون للتحدّث إلى ناخبيها المحتملين.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

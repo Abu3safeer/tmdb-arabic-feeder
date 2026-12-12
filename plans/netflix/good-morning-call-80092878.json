@@ -1,0 +1,524 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "good-morning-call-80092878",
+  "netflix_id": "80092878",
+  "netflix_title_en": "Good Morning Call",
+  "netflix_title_ar": "",
+  "tmdb_tv": 65693,
+  "tmdb_name": "Good Morning Call",
+  "tmdb_popularity": 9.5271,
+  "tmdb_genres": [
+    "Comedy",
+    "Drama"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:05:02+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 27,
+    "disagree": 0,
+    "comparable": 27,
+    "pairs": 27,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 27,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 27,
+    "mapped": 27
+  },
+  "entries": [
+    {
+      "tmdb_tv": 65693,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 80093140,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Alone at Last",
+      "tmdb_name_en": "Alone at Last",
+      "tmdb_air_date": "2016-02-12",
+      "ar_name": "وحدي أخيرًا!",
+      "ar_overview": "تنتقل \"ناو\" إلى شقتها لكن يظهر زميل لها في الفصل ويدّعي أنه المستأجر الحقيقي، فيصلان إلى حل، لكنه لن يكون سهل التنفيذ على الإطلاق.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65693,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 80093141,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "A Kiss to Remember",
+      "tmdb_name_en": "A Kiss to Remember",
+      "tmdb_air_date": "2016-02-12",
+      "ar_name": "قُبلة لا تُنسى",
+      "ar_overview": "ما زالت \"ناو\" تترنّح من أثر أحداث الصباح لكن \"أوهارا\" لا يتذكر أي شيء، وتشتبه \"مارينا\" بحدوث شيء وتبدأ في طرح الأسئلة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65693,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 80093142,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Rumor Has It",
+      "tmdb_name_en": "Rumor Has It",
+      "tmdb_air_date": "2016-02-19",
+      "ar_name": "تقول الإشاعة",
+      "ar_overview": "تعتني \"ناو\" بـ \"أوهارا\" الذي يُعالج بسبب قيامه بعمل مُفرط، كما تظهر امرأة غامضة، وتسري إشاعة في المدرسة أن \"أوهارا\" و\"ناو\" على علاقة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65693,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 80093143,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Christmas is Coming",
+      "tmdb_name_en": "Christmas is Coming",
+      "tmdb_air_date": "2016-02-26",
+      "ar_name": "عيد الميلاد وشيك",
+      "ar_overview": "فيما عشية عيد الميلاد على الأبواب، تؤدي مقابلة مفاجئة مع عامل توصيل لحصول \"ناو\" على وظيفة جديدة، حيث تقابل \"آب\"، \"ملك الاعترافات\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65693,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 80093144,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Party of One",
+      "tmdb_name_en": "Party of One",
+      "tmdb_air_date": "2016-03-04",
+      "ar_name": "حفلة من شخص واحد",
+      "ar_overview": "يتسبب اعتراف سمعته \"آبي\" في إحداث مزيد من الإرباك في علاقة \"ناو\" بـ\"أوهارا\". ولاحقًا، تعلم بأنه سيقضي عيد الميلاد مع \"ناناكو\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65693,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 80093145,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "Faking Up is Hard to Do",
+      "tmdb_name_en": "Faking Up is Hard to Do",
+      "tmdb_air_date": "2016-03-11",
+      "ar_name": "التظاهر صعب",
+      "ar_overview": "باقتراح من \"مارينا\"، تتناول \"ناو\" و\"أوهارا\" علبة غداء معًا خارجًا. إنها متعة، ولكن تتساءل إن كان يفكر في \"يوري\" أثناء وجودهما معًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65693,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 80093146,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "Baby, It's Cold Outside",
+      "tmdb_name_en": "Baby, It's Cold Outside",
+      "tmdb_air_date": "2016-03-25",
+      "ar_name": "الجو بارد في الخارج",
+      "ar_overview": "تعلن \"يوري\" أنها ستحصل على الطلاق وتطلب المكوث في الشقة، ويعود \"أوهارا\" لدياره إلى شقيقه، تاركًا \"يوري\" و\"ناو\" تعيشان بمفردهما.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65693,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 80093147,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "He's Not Sexy, He's My Brother",
+      "tmdb_name_en": "He's Not Sexy, He's My Brother",
+      "tmdb_air_date": "2016-04-01",
+      "ar_name": "ليس جذابًا، إنه أخي",
+      "ar_overview": "يحاول \"تاكويا\"، شقيق \"أوهارا\" الأكبر تبرير موقفه، لكن \"يوري\" لا تقتنع وتُلقي بخاتم زفافها، وتسعى \"ناو\" للتوفيق بينهما.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65693,
+      "season": 1,
+      "episode": 9,
+      "netflix_episode_id": 80093148,
+      "nf_season": 1,
+      "nf_episode": 9,
+      "nf_title_en": "A Valentine Surprise",
+      "tmdb_name_en": "A Valentine Surprise",
+      "tmdb_air_date": "2016-04-08",
+      "ar_name": "مفاجأة عيد الحب",
+      "ar_overview": "تسمع \"ناو\" مصادفة حديث \"أوهارا\" عن مشاعره التي يكنها لها، فتتجنبه في كل مكان بسبب ذهولها، كما تقترح \"مارينا\" موعدًا في عيد الحب.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65693,
+      "season": 1,
+      "episode": 10,
+      "netflix_episode_id": 80093149,
+      "nf_season": 1,
+      "nf_episode": 10,
+      "nf_title_en": "A Change of Scenery",
+      "tmdb_name_en": "A Change of Scenery",
+      "tmdb_air_date": "2016-04-15",
+      "ar_name": "تغيير مناظر",
+      "ar_overview": "تكتشف \"ناو\" أن \"يوري\" قد باتت ليلتها وتعلن أنها ستنتقل للإقامة في مكانٍ ما، ويطلب \"دايتشي\" من \"أوهارا\" الاجتماع على سطح المدرسة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65693,
+      "season": 1,
+      "episode": 11,
+      "netflix_episode_id": 80093150,
+      "nf_season": 1,
+      "nf_episode": 11,
+      "nf_title_en": "Father Knows Best",
+      "tmdb_name_en": "Father Knows Best",
+      "tmdb_air_date": "2016-04-22",
+      "ar_name": "الأب أكثر خبرة",
+      "ar_overview": "يكتشف الوالدان الحقيقة ويغادر \"أوهارا\" للعيش في مسكنه، وتهرب \"ناو\" عندما يلغي والدها العقد؛ مما يدفع \"أوهارا\" إلى مواجهته.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65693,
+      "season": 1,
+      "episode": 12,
+      "netflix_episode_id": 80093151,
+      "nf_season": 1,
+      "nf_episode": 12,
+      "nf_title_en": "Tagging Along",
+      "tmdb_name_en": "Tagging Along",
+      "tmdb_air_date": "2016-04-29",
+      "ar_name": "مرافقة",
+      "ar_overview": "يدّعي \"إيتشان\" أنّ \"ناو\" هي صديقته الحميمة في محاولة لصدّ مبادرات \"يوكاري\"، ويسمع \"أوهارا\" ذلك صدفة، لكن غياب رد فعله يقلق \"ناو\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65693,
+      "season": 1,
+      "episode": 13,
+      "netflix_episode_id": 80093152,
+      "nf_season": 1,
+      "nf_episode": 13,
+      "nf_title_en": "The Getaway (Part 1)",
+      "tmdb_name_en": "The Getaway (1)",
+      "tmdb_air_date": "2016-05-13",
+      "ar_name": "المهرب (الجزء الأول)",
+      "ar_overview": "تواجه الطالبة المنتقلة \"نوزومي كيتورا\" \"ناو\" على السطح وتُفصح عن مشاعرها تجاه \"أوهارا\"، ثم تخطط \"ناو\" لموعد غرامي خاص مع \"أوهارا\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65693,
+      "season": 1,
+      "episode": 14,
+      "netflix_episode_id": 80093153,
+      "nf_season": 1,
+      "nf_episode": 14,
+      "nf_title_en": "The Getaway (Part 2)",
+      "tmdb_name_en": "The Getaway (2)",
+      "tmdb_air_date": "2016-05-20",
+      "ar_name": "المهرب (الجزء الثاني)",
+      "ar_overview": "يتسبب حضور \"أوهارا\" بمفرده في انفراج أسارير \"ناو\"، لكن تُلقي \"إيسي\" نظرات توحي بمشاعر مختلطة، وتشترك \"ناو\" مع \"إيسي\" في ليلة تحدٍ.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65693,
+      "season": 1,
+      "episode": 15,
+      "netflix_episode_id": 80093154,
+      "nf_season": 1,
+      "nf_episode": 15,
+      "nf_title_en": "Surprise!",
+      "tmdb_name_en": "Surprise!",
+      "tmdb_air_date": "2016-05-27",
+      "ar_name": "مفاجأة!",
+      "ar_overview": "تُودَع \"ناو\" في المستشفى للإصابة بتسمم غذائي بعد عودتها من الرحلة وتلتقي بطالب كلية لطيف، وتعرف أن \"أوهارا\" كان يدعو فتاة لمنزله.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65693,
+      "season": 1,
+      "episode": 16,
+      "netflix_episode_id": 80093155,
+      "nf_season": 1,
+      "nf_episode": 16,
+      "nf_title_en": "Two is Company...",
+      "tmdb_name_en": "Two is Company...",
+      "tmdb_air_date": "2016-06-03",
+      "ar_name": "الشخصان صحبة...",
+      "ar_overview": "انتقل \"إيسي\" إلى الشقة بعد شجار عائلي، وتولي \"مارينا\" طالب الجامعة الذي يزورهم جلّ اهتمامها، والذي تتعرف عليه \"ناو\" من المستشفى.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65693,
+      "season": 1,
+      "episode": 17,
+      "netflix_episode_id": 80093156,
+      "nf_season": 1,
+      "nf_episode": 17,
+      "nf_title_en": "A Modest Proposal",
+      "tmdb_name_en": "A Modest Proposal",
+      "tmdb_air_date": "2016-06-10",
+      "ar_name": "عرض بسيط",
+      "ar_overview": "تُقدّر \"ناو\" عن طريق الخطأ بأن \"أوهارا\" سيطلب منها الزواج، وتنتشر إشاعات الخطوبة في المدرسة. وحين يلتقيها ينكر الأمر، فتفقد وعيها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65693,
+      "season": 2,
+      "episode": 1,
+      "netflix_episode_id": 80187066,
+      "nf_season": 2,
+      "nf_episode": 1,
+      "nf_title_en": "Campus Life Is Full of Temptation",
+      "tmdb_name_en": "Campus Life Is Full of Temptation",
+      "tmdb_air_date": "2017-09-22",
+      "ar_name": "حياة الحرم الجامعي مليئة بالمغريات",
+      "ar_overview": "تتجه \"ناو\" و\"أوهارا\" إلى الجامعة، لكن تقلق \"ناو\" بسبب شعبية \"أوهارا\"، ويبدو أن زميلهما الجديد \"ناتسومي\" يريد تفريقهما.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65693,
+      "season": 2,
+      "episode": 2,
+      "netflix_episode_id": 80187067,
+      "nf_season": 2,
+      "nf_episode": 2,
+      "nf_title_en": "Mission: Get More Girly!!",
+      "tmdb_name_en": "Mission: Get More Girly!!",
+      "tmdb_air_date": "2017-09-22",
+      "ar_name": "المهمة: كوني أكثر أنوثة!!",
+      "ar_overview": "تتسبب قبلة عرضية مع \"ناتسومي\" في وقوع سوء تفاهم بين \"أوهارا\" و\"ناو\"، ويقبل هو بوظيفة في أحد المختبرات بينما تستقصي هي عن النوادي في الجامعة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65693,
+      "season": 2,
+      "episode": 3,
+      "netflix_episode_id": 80187068,
+      "nf_season": 2,
+      "nf_episode": 3,
+      "nf_title_en": "Love or Friendship?",
+      "tmdb_name_en": "Love or Friendship?",
+      "tmdb_air_date": "2017-09-22",
+      "ar_name": "الحبّ أم الصداقة؟",
+      "ar_overview": "تعرف \"ناو\" أن \"أوهارا\" على علاقة جيدة بـ\"سايكو\" في المختبر حيث يعمل، وتُفضي بمخاوفها إلى \"ناتسومي\" أثناء رحلة إلى حديقة الحيوانات الأليفة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65693,
+      "season": 2,
+      "episode": 4,
+      "netflix_episode_id": 80187069,
+      "nf_season": 2,
+      "nf_episode": 4,
+      "nf_title_en": "First Love Never Lasts?",
+      "tmdb_name_en": "First Love Never Lasts?",
+      "tmdb_air_date": "2017-09-22",
+      "ar_name": "ألا يدوم الحبّ الأول أبدًا؟",
+      "ar_overview": "مع اقتراب عيد ميلاد \"أوهارا\"، تقبل \"ناو\" بوظيفة في متجر حيث يعمل \"ناتسومي\"، ويحثهما طلب أحد الزبائن في التفكير فيما يرغبان فيه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65693,
+      "season": 2,
+      "episode": 5,
+      "netflix_episode_id": 80187070,
+      "nf_season": 2,
+      "nf_episode": 5,
+      "nf_title_en": "Playing a Tragic Heroine's Fun!",
+      "tmdb_name_en": "Playing a Tragic Heroine's Fun!",
+      "tmdb_air_date": "2017-09-22",
+      "ar_name": "من الممتع أداء دور البطلة المأساوي!",
+      "ar_overview": "يلعب \"ناتسومي\" و\"ناو\" أدوارًا رئيسية في مسرحية \"أبيتشي\"، لكن تُزعج مشاهد القبلات \"أوهارا\"، بينما يواجه كل من \"ميتشان\" و\"مارينا\" مصاعب جمّة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65693,
+      "season": 2,
+      "episode": 6,
+      "netflix_episode_id": 80187071,
+      "nf_season": 2,
+      "nf_episode": 6,
+      "nf_title_en": "His Birthday Surprise",
+      "tmdb_name_en": "His Birthday Surprise",
+      "tmdb_air_date": "2017-09-22",
+      "ar_name": "مفاجأة عيد ميلاده",
+      "ar_overview": "تخطط \"ناو\" حفل عيد ميلاد مفاجئ لـ\"أوهارا\" لكنه يكتشف سريعًا دون علمها، ويُسدي \"ناتسومي\" بعض النصائح إلى \"ناو\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65693,
+      "season": 2,
+      "episode": 7,
+      "netflix_episode_id": 80187072,
+      "nf_season": 2,
+      "nf_episode": 7,
+      "nf_title_en": "For Friendship.",
+      "tmdb_name_en": "For Friendship.",
+      "tmdb_air_date": "2017-09-22",
+      "ar_name": "لأجل الصداقة.",
+      "ar_overview": "يشك \"أوهارا\" أن \"ناتسومي\" يكنّ المشاعر لـ\"ناو\"، ويبوح \"ناتسومي\" بأسراره إلى \"سايكو\"، بينما تناقش \"ناناسي\" و\"ناو\" الحب أثناء العمل على مشروع.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65693,
+      "season": 2,
+      "episode": 8,
+      "netflix_episode_id": 80187073,
+      "nf_season": 2,
+      "nf_episode": 8,
+      "nf_title_en": "Careful When Camping at Night",
+      "tmdb_name_en": "Careful When Camping at Night",
+      "tmdb_air_date": "2017-09-22",
+      "ar_name": "احذر عند التخييم ليلًا",
+      "ar_overview": "لا تُخبر \"ناو\" \"أوهارا\" بقبلة \"ناتسومي\" لها لكنه يكشتف الأمر، ويذهب \"ناتسومي\" والمجموعة للتخييم بينما يحضر \"أوهارا\" و\"سايكو\" محاضرة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65693,
+      "season": 2,
+      "episode": 9,
+      "netflix_episode_id": 80187074,
+      "nf_season": 2,
+      "nf_episode": 9,
+      "nf_title_en": "Can You Fall Out of Love?",
+      "tmdb_name_en": "Can You Fall Out of Love?",
+      "tmdb_air_date": "2017-09-22",
+      "ar_name": "هل يمكنك الإقلاع عن الحبّ؟",
+      "ar_overview": "تشعر \"ناو\" بالتوتر بعد إخبار \"أوهارا\" لها بحاجته للابتعاد عنها، ويلكم \"ناتسومي\" \"أوهارا\" مدفوعًا بقلقه عليها، ثم يخبر \"ناو\" بحقيقة مشاعره.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65693,
+      "season": 2,
+      "episode": 10,
+      "netflix_episode_id": 80187075,
+      "nf_season": 2,
+      "nf_episode": 10,
+      "nf_title_en": "Give Me a Good Morning Call Tomorrow",
+      "tmdb_name_en": "Give Me a Good Morning Call Tomorrow",
+      "tmdb_air_date": "2017-09-22",
+      "ar_name": "اتصل بي غدًا لتتمنى لي نهارًا سعيدًا",
+      "ar_overview": "ينفصل \"أوهارا\" عن \"ناو\" بينما تحاول \"ناو\" تغيير حياتها، وتأمل أن يعودا سوية... لكن مشاعر \"سايكو\" لم تتغيّر.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

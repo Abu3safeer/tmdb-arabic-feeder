@@ -1,0 +1,92 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "mayor-of-kingstown-81630938",
+  "netflix_id": "81630938",
+  "netflix_title_en": "Mayor of Kingstown",
+  "netflix_title_ar": "",
+  "tmdb_tv": 97951,
+  "tmdb_name": "Mayor of Kingstown",
+  "tmdb_popularity": 56.801,
+  "tmdb_genres": [
+    "Drama",
+    "Crime"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:09:48+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 30,
+    "disagree": 0,
+    "comparable": 30,
+    "pairs": 30,
+    "method": "season_episode"
+  },
+  "stats": {
+    "to_fill": 3,
+    "already_on_tmdb": 27,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 30,
+    "mapped": 30
+  },
+  "entries": [
+    {
+      "tmdb_tv": 97951,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 82619338,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "The Price",
+      "tmdb_name_en": "The Price",
+      "tmdb_air_date": "2021-11-28",
+      "ar_name": "الثمن",
+      "ar_overview": "تثقل مطالب العمل والحياة المتضاربة كاهل \"مايك\"، لكنه يثبت للجميع أنه صاحب القرار. ولاحقًا، تزوره \"آيريس\" وتقدّم له عرضًا.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 97951,
+      "season": 3,
+      "episode": 8,
+      "netflix_episode_id": 82619362,
+      "nf_season": 3,
+      "nf_episode": 8,
+      "nf_title_en": "Captain of the Sh*t out of Luck",
+      "tmdb_name_en": "Captain of the Sh*t Out of Luck",
+      "tmdb_air_date": "2024-07-21",
+      "ar_name": "زعيم المنحوسين",
+      "ar_overview": "يستهدف هجوم مُدبّر ساحة سجن \"آنكور باي\"، بينما تلجأ \"ترايسي\" إلى \"مايك\" طلبًا للمساعدة، في حين يُحكم \"كونستانتين\" قبضته على \"آيريس\".",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 97951,
+      "season": 3,
+      "episode": 9,
+      "netflix_episode_id": 82619363,
+      "nf_season": 3,
+      "nf_episode": 9,
+      "nf_title_en": "Home on the Range",
+      "tmdb_name_en": "Home on the Range",
+      "tmdb_air_date": "2024-07-28",
+      "ar_name": "رجال غاضبون في المكان",
+      "ar_overview": "تخيّم على \"كينغستاون\" حسابات لم تُحسم بعد. وبينما تسعى عصابة \"باني\" للانتقام، تنهار خطط \"كالاهان\" وينشأ خلاف بين \"كايل\" و\"ترايسي\".",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

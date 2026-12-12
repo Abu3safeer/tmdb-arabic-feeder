@@ -1,0 +1,127 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "a-perfect-story-81388033",
+  "netflix_id": "81388033",
+  "netflix_title_en": "A Perfect Story",
+  "netflix_title_ar": "",
+  "tmdb_tv": 226216,
+  "tmdb_name": "A Perfect Story",
+  "tmdb_popularity": 3.2509,
+  "tmdb_genres": [
+    "Comedy"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:08:39+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 5,
+    "disagree": 0,
+    "comparable": 5,
+    "pairs": 5,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 5,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 5,
+    "mapped": 5
+  },
+  "entries": [
+    {
+      "tmdb_tv": 226216,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81437057,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "We Won't Look For Each Other",
+      "tmdb_name_en": "We Won't Look For Each Other",
+      "tmdb_air_date": "2023-07-28",
+      "ar_name": "لن نبحث عن بعضنا بعضًا",
+      "ar_overview": "بينما تُصاب \"مارغوت\" بنوبة هلع في يوم زفافها، يعاني \"دافيد\" ويلات انفطار القلب… لكن لقاءً عابرًا بينهما يثير شيئًا لم يكن في الحسبان.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 226216,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81437083,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "What Am I Supposed To Do?",
+      "tmdb_name_en": "What Am I Supposed To Do?",
+      "tmdb_air_date": "2023-07-28",
+      "ar_name": "ما المفترض عليّ فعله؟",
+      "ar_overview": "تخطط \"مارغوت\" لرحلة واعدة بالحرّية إلى مكان وقع عليه الاختيار انطلاقًا من لعبة عشوائية. وتتوصل هي و\"دافيد\" إلى اتفاق، لكن \"كانديلا\" تغرس بذور الشك.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 226216,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81437084,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Friends?",
+      "tmdb_name_en": "Friends?",
+      "tmdb_air_date": "2023-07-28",
+      "ar_name": "صديقان؟",
+      "ar_overview": "تتحاشى \"مارغوت\" التعبير عن مشاعرها رغم أنّ الصلة بينها وبين \"دافيد\" تزداد قوة. ومن خلال رسالة مثيرة للاهتمام، تكتشف أنها ليست وحدها من يتعلق بالطرف الآخر.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 226216,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81437085,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Expiration Date",
+      "tmdb_name_en": "Expiration Date",
+      "tmdb_air_date": "2023-07-28",
+      "ar_name": "تاريخ انتهاء الصلاحية",
+      "ar_overview": "يُعدّ \"دافيد\" مفاجأة لـ\"مارغوت\" بينما تستمر رحلتهما الهانئة، لكن أمور الحياة لا تظل وردية لفترة طويلة… ثم يقطعان عهدًا بشأن عودتهما إلى \"مدريد\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 226216,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 81437086,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "The Decision",
+      "tmdb_name_en": "The Decision",
+      "tmdb_air_date": "2023-07-28",
+      "ar_name": "القرار",
+      "ar_overview": "تبوح الأخوات بالأسرار والخطط المستقبلية، وتفتح \"مارغوت\" و\"دافيد\" الباب لاحتمالات جديدة بعد سفرهما إلى \"أفيلا\"... أم تراهما أوصداه إلى الأبد؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

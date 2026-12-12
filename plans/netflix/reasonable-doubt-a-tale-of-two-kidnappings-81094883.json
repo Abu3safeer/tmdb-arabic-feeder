@@ -1,0 +1,110 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "reasonable-doubt-a-tale-of-two-kidnappings-81094883",
+  "netflix_id": "81094883",
+  "netflix_title_en": "Reasonable Doubt: A Tale of Two Kidnappings",
+  "netflix_title_ar": "",
+  "tmdb_tv": 137717,
+  "tmdb_name": "Reasonable Doubt: A Tale of Two Kidnappings",
+  "tmdb_popularity": 0.5097,
+  "tmdb_genres": [
+    "Crime",
+    "Documentary"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:07:29+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 4,
+    "disagree": 0,
+    "comparable": 4,
+    "pairs": 4,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 4,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 4,
+    "mapped": 4
+  },
+  "entries": [
+    {
+      "tmdb_tv": 137717,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81193106,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "The Accident",
+      "tmdb_name_en": "The Accident",
+      "tmdb_air_date": "2021-11-23",
+      "ar_name": "الحادثة",
+      "ar_overview": "تحقيقًا في تأثيرات أحد أنظمة القانون الجنائي الجديدة، يقابل \"روبرتو\" أربعة سجناء متّهمين بجريمة اختطاف في \"تاباسكو\" يزعمون أنّهم أبرياء.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 137717,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81193107,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "The Kidnapping",
+      "tmdb_name_en": "The Kidnapping",
+      "tmdb_air_date": "2021-11-23",
+      "ar_name": "الاختطاف",
+      "ar_overview": "يقبل المحامي \"أندريس\" قضية السجناء بتوكيل من \"روبرتو\"، ممّا يبعث الأمل في نفوسهم. وتدلي السيّدة \"جي إل بي\" بشهادة صادمة أمام هيئة المحكمة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 137717,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81193108,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "The Accusation",
+      "tmdb_name_en": "The Accusation",
+      "tmdb_air_date": "2021-11-23",
+      "ar_name": "الاتّهام",
+      "ar_overview": "فيما يواجه الرجال تهمة جديدة، يسابق \"روبرتو\" الزمن للعثور على أيّ شاهد عيان مستعدّ للإدلاء بشهادته، ويعيد الدكتور \"وورال\" بناء مسرح الجريمة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 137717,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81193109,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "The Sentence",
+      "tmdb_name_en": "The Sentence",
+      "tmdb_air_date": "2021-11-23",
+      "ar_name": "الحُكم",
+      "ar_overview": "يقرّر \"أندريس\" التصريح بالحادثة المؤسفة التي أصابت شاحنته على وسائل الإعلام، وتسفر جلسة الاستماع الأخيرة عن نتيجة غير متوقّعة… بل ومؤلمة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

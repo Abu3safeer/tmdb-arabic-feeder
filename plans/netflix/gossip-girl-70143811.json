@@ -1,0 +1,2215 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "gossip-girl-70143811",
+  "netflix_id": "70143811",
+  "netflix_title_en": "Gossip Girl",
+  "netflix_title_ar": "",
+  "tmdb_tv": 1395,
+  "tmdb_name": "Gossip Girl",
+  "tmdb_popularity": 86.1607,
+  "tmdb_genres": [
+    "Drama"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:03:52+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 121,
+    "disagree": 0,
+    "comparable": 121,
+    "pairs": 121,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 121,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 121,
+    "mapped": 121
+  },
+  "entries": [
+    {
+      "tmdb_tv": 1395,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 70212576,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Pilot",
+      "tmdb_name_en": "Pilot",
+      "tmdb_air_date": "2007-09-19",
+      "ar_name": "حلقة تجريبيّة",
+      "ar_overview": "يعلم المراهقون المميزون في المدرسة الإعدادية في \"الناحية الشرقية العليا\" لمنهاتن أن \"سيرينا فان دير وودسن\" قد عادت.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1395,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 70212577,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "The Wild Brunch",
+      "tmdb_name_en": "The Wild Brunch",
+      "tmdb_air_date": "2007-09-26",
+      "ar_name": "الفطور الصاخب",
+      "ar_overview": "في أعقاب فضيحة حفلة \"قبلة على الشفاه\"، تحظى \"سيرينا\" باستقبال بارد من صديقتها المفضلة \"بلير\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1395,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 70212578,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Poison Ivy",
+      "tmdb_name_en": "Poison Ivy",
+      "tmdb_air_date": "2007-10-03",
+      "ar_name": "آيفي السامة",
+      "ar_overview": "تكتشف \"بلير\" أسرارًا فاضحة حول \"سيرينا\" قد لا تظل مجهولة بعد الآن.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1395,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 70212579,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Bad News Blair",
+      "tmdb_name_en": "Bad News Blair",
+      "tmdb_air_date": "2007-10-10",
+      "ar_name": "أخبار سيئة يا بلير",
+      "ar_overview": "تتحمس \"بلير\" جدًا عندما تختارها والدتها لتكون الوجه الجديد لخط الأزياء.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1395,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 70212580,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Dare Devil",
+      "tmdb_name_en": "Dare Devil",
+      "tmdb_air_date": "2007-10-17",
+      "ar_name": "تحدّي الشيطان",
+      "ar_overview": "يضع \"دان\" خططًا مُحكمة لاستهواء \"سيرينا\" في أول موعد رسمي لهما.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1395,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 70212581,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "The Handmaiden's Tale",
+      "tmdb_name_en": "The Handmaiden's Tale",
+      "tmdb_air_date": "2007-10-24",
+      "ar_name": "حكاية الوصيفة",
+      "ar_overview": "يشعر \"دان\" بالحيرة في مشاعره بين فتاتين بعد عودة صديقة الطفولة \"فانيسا\" والتي تعرب عن مشاعرها تجاهه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1395,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 70212582,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "Victor, Victrola",
+      "tmdb_name_en": "Victor, Victrola",
+      "tmdb_air_date": "2007-11-07",
+      "ar_name": "فيكتور، فكترولا",
+      "ar_overview": "تبوح \"سيرينا\" و\"دان\" بمشاعرهما أخيرًا، فيما تنتشر الخيانات في أنحاء \"نيويورك\" في ظل انكشاف سرٍ لكل من \"بلير\" و\"جيني\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1395,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 70212583,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "Seventeen Candles",
+      "tmdb_name_en": "Seventeen Candles",
+      "tmdb_air_date": "2007-11-14",
+      "ar_name": "سبع عشرة شمعة",
+      "ar_overview": "ترسم \"بلير\" البسمة على وجهها في حفل عيد ميلادها الـ 17 وتحاول إخفاء الحقيقة عن أصدقائها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1395,
+      "season": 1,
+      "episode": 9,
+      "netflix_episode_id": 70212584,
+      "nf_season": 1,
+      "nf_episode": 9,
+      "nf_title_en": "Blair Waldorf Must Pie!",
+      "tmdb_name_en": "Blair Waldorf Must Pie!",
+      "tmdb_air_date": "2007-11-28",
+      "ar_name": "فطيرة بلير والدورف",
+      "ar_overview": "عندما يكتشف \"دان\" أن \"سيرينا\" وعائلتها يحتفلون بـ \"عيد الشكر\" بمفردهم، يدعوهم بعفوية لقضاء العطلة مع عائلته.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1395,
+      "season": 1,
+      "episode": 10,
+      "netflix_episode_id": 70212585,
+      "nf_season": 1,
+      "nf_episode": 10,
+      "nf_title_en": "Hi, Society",
+      "tmdb_name_en": "Hi, Society",
+      "tmdb_air_date": "2007-12-05",
+      "ar_name": "أهلًا أيها المجتمع",
+      "ar_overview": "لا تنوي \"سيرينا\" مطلقًا حضور حفل التعارف المقبل... وذلك حتى تخبرها جدتها \"سيسي\" بأنه يجب عليها الحضور.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1395,
+      "season": 1,
+      "episode": 11,
+      "netflix_episode_id": 70212586,
+      "nf_season": 1,
+      "nf_episode": 11,
+      "nf_title_en": "Roman Holiday",
+      "tmdb_name_en": "Roman Holiday",
+      "tmdb_air_date": "2007-12-19",
+      "ar_name": "عيد رومان",
+      "ar_overview": "عندما يصل والدها إلى المنزل لقضاء العطلة بصحبة ضيف غير متوقع، تجد \"بلير\" صعوبة في إخفاء خيبة أملها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1395,
+      "season": 1,
+      "episode": 12,
+      "netflix_episode_id": 70212587,
+      "nf_season": 1,
+      "nf_episode": 12,
+      "nf_title_en": "School Lies",
+      "tmdb_name_en": "School Lies",
+      "tmdb_air_date": "2008-01-02",
+      "ar_name": "أكاذيب المدرسة",
+      "ar_overview": "تقتحم المجموعة مسبح المدرسة لقضاء ليلة ممتعة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1395,
+      "season": 1,
+      "episode": 13,
+      "netflix_episode_id": 70212588,
+      "nf_season": 1,
+      "nf_episode": 13,
+      "nf_title_en": "A Thin Line Between Chuck and Nate",
+      "tmdb_name_en": "The Thin Line Between Chuck and Nate",
+      "tmdb_air_date": "2008-01-09",
+      "ar_name": "خيط رفيع بين تشاك ونايت",
+      "ar_overview": "تستمتع \"فتاة النميمة\" بنشر خبر رؤية \"سيرينا فان دير وودسن\" وهي تشتري اختبار حمل، والخبر ينتشر كالنار في الهشيم.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1395,
+      "season": 1,
+      "episode": 14,
+      "netflix_episode_id": 70212589,
+      "nf_season": 1,
+      "nf_episode": 14,
+      "nf_title_en": "The Blair Bitch Project",
+      "tmdb_name_en": "The Blair Bitch Project",
+      "tmdb_air_date": "2008-04-21",
+      "ar_name": "مشروع بلير الساقط",
+      "ar_overview": "تعود \"بلير\" إلى المدرسة بعد خسارتها منصب \"كوين بي\"، وتجد \"سيرينا\" صعوبة في العيش مع أخيها غير الشقيق \"تشاك\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1395,
+      "season": 1,
+      "episode": 15,
+      "netflix_episode_id": 70212590,
+      "nf_season": 1,
+      "nf_episode": 15,
+      "nf_title_en": "Desperately Seeking Serena",
+      "tmdb_name_en": "Desperately Seeking Serena",
+      "tmdb_air_date": "2008-04-28",
+      "ar_name": "بحثٌ يائس عن سيرينا",
+      "ar_overview": "ينقلب عالم \"سيرينا\" رأسًا على عقب عندما تعود شريكتها السابقة في الجريمة \"جورجينا سباركس\" إلى مانهاتن لإثارة المتاعب.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1395,
+      "season": 1,
+      "episode": 16,
+      "netflix_episode_id": 70212591,
+      "nf_season": 1,
+      "nf_episode": 16,
+      "nf_title_en": "All About My Brother",
+      "tmdb_name_en": "All About My Brother",
+      "tmdb_air_date": "2008-05-05",
+      "ar_name": "كلّ شيءٍ عن أخي",
+      "ar_overview": "تصعّد \"بلير\" و \"جيني\" حرب الشهرة عن طريق نشر إشاعات فاضحة عن بعضهما من خلال \"فتاة النميمة\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1395,
+      "season": 1,
+      "episode": 17,
+      "netflix_episode_id": 70212592,
+      "nf_season": 1,
+      "nf_episode": 17,
+      "nf_title_en": "Woman on the Verge",
+      "tmdb_name_en": "Woman on the Verge",
+      "tmdb_air_date": "2008-05-12",
+      "ar_name": "امرأة على الحافّة",
+      "ar_overview": "تكشف \"جورجينا\" السبب الحقيقي وراء فرار \"سيرينا\" إلى مدرسة داخلية في مانهاتن، وسرعان ما تعود \"سيرينا\" إلى عاداتها القديمة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1395,
+      "season": 1,
+      "episode": 18,
+      "netflix_episode_id": 70212593,
+      "nf_season": 1,
+      "nf_episode": 18,
+      "nf_title_en": "Much 'I Do' About Nothing",
+      "tmdb_name_en": "Much 'I Do' About Nothing",
+      "tmdb_air_date": "2008-05-19",
+      "ar_name": "أفعل الكثير من أجل لا شيء",
+      "ar_overview": "مع وضع سمعة \"سيرينا\" على المحك، تتولى \"بلير\" الأمور بنفسها للتعامل مع \"جورجينا\" المتلاعبة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1395,
+      "season": 2,
+      "episode": 1,
+      "netflix_episode_id": 70212594,
+      "nf_season": 2,
+      "nf_episode": 1,
+      "nf_title_en": "Summer, Kind of Wonderful",
+      "tmdb_name_en": "Summer Kind of Wonderful",
+      "tmdb_air_date": "2008-09-01",
+      "ar_name": "صيفٌ رائعٌ نوعًا ما",
+      "ar_overview": "تذهب \"فتاة النميمة\" إلى شرق \"همبتونز\" بينما تقترب نهاية الصيف. تتظاهر \"سيرينا\" و\"نايت\" بعلاقة وهمية لإخفاء علاقته بامرأة متزوجة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1395,
+      "season": 2,
+      "episode": 2,
+      "netflix_episode_id": 70212595,
+      "nf_season": 2,
+      "nf_episode": 2,
+      "nf_title_en": "Never Been Marcused",
+      "tmdb_name_en": "Never Been Marcused",
+      "tmdb_air_date": "2008-09-08",
+      "ar_name": "لم يسبق لي أن أكون مع ماركوس",
+      "ar_overview": "تشعر \"بلير\" بسعادة لمواعدة شخصٍ من العائلة الملكية، ولكن لدى \"تشاك\" الماكر خطط أخرى لها. وتوافق \"سيرينا\" و \"دان\" على سرية ارتباطاتهما.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1395,
+      "season": 2,
+      "episode": 3,
+      "netflix_episode_id": 70212596,
+      "nf_season": 2,
+      "nf_episode": 3,
+      "nf_title_en": "The Dark Night",
+      "tmdb_name_en": "The Dark Night",
+      "tmdb_air_date": "2008-09-15",
+      "ar_name": "الليلة المظلمة",
+      "ar_overview": "يجب على \"سيرينا\" و \"دان\" حل مشاكلهما عندما يعلقان في المصعد. تتساءل \"بلير\" و\"تشاك\" عن سبب غياب العاطفة في علاقتهما.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1395,
+      "season": 2,
+      "episode": 4,
+      "netflix_episode_id": 70212597,
+      "nf_season": 2,
+      "nf_episode": 4,
+      "nf_title_en": "The Ex-Files",
+      "tmdb_name_en": "The Ex-Files",
+      "tmdb_air_date": "2008-09-22",
+      "ar_name": "الملفات السابقة",
+      "ar_overview": "عندما تلاحظ \"سيرينا\" تودد \"دان\" إلى الفتاة الجديدة في المدرسة، تقرر \"بلير\" المخلصة ورفاقها إحباط محاولات \"أماندا\" الرومانسية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1395,
+      "season": 2,
+      "episode": 5,
+      "netflix_episode_id": 70212598,
+      "nf_season": 2,
+      "nf_episode": 5,
+      "nf_title_en": "The Serena Also Rises",
+      "tmdb_name_en": "The Serena Also Rises",
+      "tmdb_air_date": "2008-09-29",
+      "ar_name": "سيرينا تسطع أيضًا",
+      "ar_overview": "تفسد \"بلير\" العرض الخاص بوالدتها في أسبوع الموضة، فيما يبدأ \"دان\" الخروج مع \"تشاك\" ويدرك أن التصرف بطريقة سيئة يسبب المخاطر.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1395,
+      "season": 2,
+      "episode": 6,
+      "netflix_episode_id": 70212599,
+      "nf_season": 2,
+      "nf_episode": 6,
+      "nf_title_en": "New Haven Can Wait",
+      "tmdb_name_en": "New Haven Can Wait",
+      "tmdb_air_date": "2008-10-13",
+      "ar_name": "نيو هايفن يمكنها الانتظار",
+      "ar_overview": "بعد خوض مشاحنة، تقرر \"سيرينا\" عدم التصالح مع\"بلير\"، فيما يحصل \"تشاك\" على ترحيب خاص أثناء زيارته لجامعة \"ييل\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1395,
+      "season": 2,
+      "episode": 7,
+      "netflix_episode_id": 70212600,
+      "nf_season": 2,
+      "nf_episode": 7,
+      "nf_title_en": "Chuck In Real Life",
+      "tmdb_name_en": "Chuck in Real Life",
+      "tmdb_air_date": "2008-10-20",
+      "ar_name": "تشاك في الحياة الواقعية",
+      "ar_overview": "تسعى \"بلير\" للانتقام من خلال تحريض \"تشاك\" لإغواء \"فانيسا\". وتثور \"سيرينا\" في حفل \"ليلي\". ويكتشف \"دان\" و \"جيني\" سرًا كان يُخبئه \"نايت\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1395,
+      "season": 2,
+      "episode": 8,
+      "netflix_episode_id": 70212601,
+      "nf_season": 2,
+      "nf_episode": 8,
+      "nf_title_en": "Pret-a-Poor-J",
+      "tmdb_name_en": "Pret-a-Poor J",
+      "tmdb_air_date": "2008-10-27",
+      "ar_name": "مجموعة ملابس جاي",
+      "ar_overview": "تصادق \"جيني\" إحدى عارضات الأزياء التي تشجعها على التعبير عن الجانب الجامح من شخصيتها، وتكتشف \"سيرينا\" التوافق بينها و بين أحد الفنانين.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1395,
+      "season": 2,
+      "episode": 9,
+      "netflix_episode_id": 70212602,
+      "nf_season": 2,
+      "nf_episode": 9,
+      "nf_title_en": "There Might Be Blood",
+      "tmdb_name_en": "There Might be Blood",
+      "tmdb_air_date": "2008-11-03",
+      "ar_name": "قد تسيل الدماء",
+      "ar_overview": "تدرك \"سيرينا\" أن \"آرون\" قد أخفى عنها سرًا، وتخطط \"جيني\" و\"أغنيس\" لعرض أزياء جنوني. أما \"بلير\"، فترافق ابنة متبرعَيْن لـ\"ييل\"",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1395,
+      "season": 2,
+      "episode": 10,
+      "netflix_episode_id": 70212603,
+      "nf_season": 2,
+      "nf_episode": 10,
+      "nf_title_en": "Bonfire of the Vanity",
+      "tmdb_name_en": "Bonfire of the Vanity",
+      "tmdb_air_date": "2008-11-10",
+      "ar_name": "نارٌ من الغرور",
+      "ar_overview": "يحاول \"دان\" التقرب من \"بارت باس\" على أمل كتابة مقالة لفضحه، ولكن تسوء الأمور عندما يكتشف \"تشاك\" ذلك.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1395,
+      "season": 2,
+      "episode": 11,
+      "netflix_episode_id": 70212604,
+      "nf_season": 2,
+      "nf_episode": 11,
+      "nf_title_en": "The Magnificent Archibalds",
+      "tmdb_name_en": "The Magnificent Archibalds",
+      "tmdb_air_date": "2008-11-17",
+      "ar_name": "أرتشيبالد الرائع",
+      "ar_overview": "يُدمر حبيب والدة \"بلير\" الجديد عادات عيد الشكر المفضّلة لديها، فيما تُخفي \"سيرينا\" ماضيها عن \"آرون\"... ليعمد \"دان\" إلى كشفه لاحقًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1395,
+      "season": 2,
+      "episode": 12,
+      "netflix_episode_id": 70212605,
+      "nf_season": 2,
+      "nf_episode": 12,
+      "nf_title_en": "It's a Wonderful Lie",
+      "tmdb_name_en": "It's a Wonderful Lie",
+      "tmdb_air_date": "2008-12-01",
+      "ar_name": "إنها كذبةٌ رائعة",
+      "ar_overview": "خلال \"حفل ندفة الثلج\" السنوي، تتراهن \"بلير\" و\"تشاك\" على من يستطيع العثور على موعد مثالي للآخر. تُبدي حبيبة \"آرون\" اهتمامها بـ \"دان\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1395,
+      "season": 2,
+      "episode": 13,
+      "netflix_episode_id": 70212606,
+      "nf_season": 2,
+      "nf_episode": 13,
+      "nf_title_en": "O Brother, Where Bart Thou?",
+      "tmdb_name_en": "O Brother, Where Bart Thou?",
+      "tmdb_air_date": "2008-12-08",
+      "ar_name": "يا أخي، أين أنت يا بارت؟",
+      "ar_overview": "تؤثر أحداث مفاجئة ومأساوية على حياة جميع من في \"الناحية الشرقية العليا\" وخصوصًا على \"تشاك\" وعائلة \"فان دير وودسن\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1395,
+      "season": 2,
+      "episode": 14,
+      "netflix_episode_id": 70212607,
+      "nf_season": 2,
+      "nf_episode": 14,
+      "nf_title_en": "In the Realm of the Basses",
+      "tmdb_name_en": "In the Realm of the Basses",
+      "tmdb_air_date": "2009-01-05",
+      "ar_name": "في عالم من آل باس",
+      "ar_overview": "يظهر \"جاك باس\" عم \"تشاك\" على الساحة. في الوقت نفسه، تعود \"جيني\" إلى المدرسة وتتحدى الفتيات اللئيمات.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1395,
+      "season": 2,
+      "episode": 15,
+      "netflix_episode_id": 70212608,
+      "nf_season": 2,
+      "nf_episode": 15,
+      "nf_title_en": "Gone with the Will",
+      "tmdb_name_en": "Gone with the Will",
+      "tmdb_air_date": "2009-01-12",
+      "ar_name": "ذهب مع الرغبة",
+      "ar_overview": "يعلم الجميع عن مصير إمبراطورية عائلة \"باس\" بعد قراءة الوصية، فيما يكتشف \"دان\" السر الخفي بين \"روفس\" و\"ليلي\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1395,
+      "season": 2,
+      "episode": 16,
+      "netflix_episode_id": 70212609,
+      "nf_season": 2,
+      "nf_episode": 16,
+      "nf_title_en": "You've Got Yale!",
+      "tmdb_name_en": "You've Got Yale",
+      "tmdb_air_date": "2009-01-19",
+      "ar_name": "قُبِلتُ في يال",
+      "ar_overview": "مَن مِن الطلاب سيتم قبوله في جامعة \"يال\"؟ يتحد \"تشاك\" مع حليف غير متوقع في حربه مع \"جاك\" للسيطرة على شركة \"باس للصناعات\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1395,
+      "season": 2,
+      "episode": 17,
+      "netflix_episode_id": 70212610,
+      "nf_season": 2,
+      "nf_episode": 17,
+      "nf_title_en": "Carrnal Knowledge",
+      "tmdb_name_en": "Carrnal Knowledge",
+      "tmdb_air_date": "2009-02-02",
+      "ar_name": "علاقه جنسية",
+      "ar_overview": "تُعد \"بلير\" خطة للانتقام من معلمتها. يستيقظ \"تشاك\" في أحد الفنادق ويحاول تذكر ما حدث في الليلة الماضية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1395,
+      "season": 2,
+      "episode": 18,
+      "netflix_episode_id": 70212611,
+      "nf_season": 2,
+      "nf_episode": 18,
+      "nf_title_en": "The Age of Dissonance",
+      "tmdb_name_en": "The Age of Dissonance",
+      "tmdb_air_date": "2009-03-16",
+      "ar_name": "سنّ عدم الانسجام",
+      "ar_overview": "يخطط طلاب السنة الأخيرة مسرحية \"سنّ البراءة\"، فيما يحصل \"تشاك\" على مساعدة من شخص غير متوقع إطلاقًا... وهو خصمه \"كارتر بايزن\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1395,
+      "season": 2,
+      "episode": 19,
+      "netflix_episode_id": 70212612,
+      "nf_season": 2,
+      "nf_episode": 19,
+      "nf_title_en": "The Grandfather",
+      "tmdb_name_en": "The Grandfather",
+      "tmdb_air_date": "2009-03-23",
+      "ar_name": "الجد",
+      "ar_overview": "بعد أن حطمتها المؤامرة الأخيرة التي غيرت مجرى حياتها، تخرج \"بلير\" عن النمط المتوقع لحياتها إلى حياة أكثر جموحًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1395,
+      "season": 2,
+      "episode": 20,
+      "netflix_episode_id": 70212613,
+      "nf_season": 2,
+      "nf_episode": 20,
+      "nf_title_en": "Remains of the J",
+      "tmdb_name_en": "Remains of the J",
+      "tmdb_air_date": "2009-03-30",
+      "ar_name": "بقايا جاي",
+      "ar_overview": "تقيم \"سيرينا\" حفلاً لـ \"جيني\" في عيد ميلادها السادس عشر، لكن الأمورتسوء عندما يحول \"بوبي ليفتون\" الحفل الصغير إلى حدث اجتماعي كبير.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1395,
+      "season": 2,
+      "episode": 21,
+      "netflix_episode_id": 70212614,
+      "nf_season": 2,
+      "nf_episode": 21,
+      "nf_title_en": "Seder Anything",
+      "tmdb_name_en": "Seder Anything",
+      "tmdb_air_date": "2009-04-20",
+      "ar_name": "سيدر أي شيء",
+      "ar_overview": "تعود \"سيرينا\" من رحلتها الى إسبانيا مع \"بوبي\" و \"غابريل\". تعقد \"بلير\" اتفاقًا سريًا مع جد \"نايت\"، ويحصل \"دان\" على وظيفة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1395,
+      "season": 2,
+      "episode": 22,
+      "netflix_episode_id": 70212615,
+      "nf_season": 2,
+      "nf_episode": 22,
+      "nf_title_en": "Southern Gentlemen Prefer Blondes",
+      "tmdb_name_en": "Southern Gentlemen Prefer Blondes",
+      "tmdb_air_date": "2009-04-27",
+      "ar_name": "السادة الجنوبيون يفضّلون الشقراوات",
+      "ar_overview": "مع عودة \"جورجينا\"، تصل صداقة \"تشاك\" و\"نيت\" إلى مفترق طرق... نتيجة لإعجاب كليهما بـ\"بلير\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1395,
+      "season": 2,
+      "episode": 23,
+      "netflix_episode_id": 70212616,
+      "nf_season": 2,
+      "nf_episode": 23,
+      "nf_title_en": "The Wrath of Con",
+      "tmdb_name_en": "The Wrath of Con",
+      "tmdb_air_date": "2009-05-04",
+      "ar_name": "غضب المحتال",
+      "ar_overview": "تضغط \"بلير\" على \"جورجينا\" لمساعدتها في صنع مؤامرة. وتتفاقم منافسة \"نايت\" و \"تشاك\" على \"بلير\". وتحيك \"ليلي\" مخطط سري لمساعدة \"روفس\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1395,
+      "season": 2,
+      "episode": 24,
+      "netflix_episode_id": 70212617,
+      "nf_season": 2,
+      "nf_episode": 24,
+      "nf_title_en": "Valley Girls",
+      "tmdb_name_en": "Valley Girls",
+      "tmdb_air_date": "2009-05-11",
+      "ar_name": "فتيات الوادي",
+      "ar_overview": "لإثبات استقلاليتها ترفض \"سيرينا\" مغادرة السجن مع أمها أو جدتها. و \"روفس\" غاضب من \"ليلي\" بسبب إلقاء القبض على \"سيرينا\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1395,
+      "season": 2,
+      "episode": 25,
+      "netflix_episode_id": 70212618,
+      "nf_season": 2,
+      "nf_episode": 25,
+      "nf_title_en": "The Goodbye Gossip Girl",
+      "tmdb_name_en": "The Goodbye Gossip Girl",
+      "tmdb_air_date": "2009-05-18",
+      "ar_name": "فتاة النميمة المودِّعة",
+      "ar_overview": "تثير \"فتاة النميمة\" المشاكل عندما ترسل بريدًا إلكترونيًا صادمًا أثناء حفل التخرج.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1395,
+      "season": 3,
+      "episode": 1,
+      "netflix_episode_id": 70212619,
+      "nf_season": 3,
+      "nf_episode": 1,
+      "nf_title_en": "Reversals of Fortune",
+      "tmdb_name_en": "Reversals of Fortune",
+      "tmdb_air_date": "2009-09-14",
+      "ar_name": "انعكاسات الثروة",
+      "ar_overview": "تتكيف \"بلير\" و \"تشاك\" مع الوضع الجديد كزوجين. تعود \"سيرينا\" من أوروبا بالكثير من الأسرار وعلاقة معقدة مع \"كارتر\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1395,
+      "season": 3,
+      "episode": 2,
+      "netflix_episode_id": 70212620,
+      "nf_season": 3,
+      "nf_episode": 2,
+      "nf_title_en": "The Freshmen",
+      "tmdb_name_en": "The Freshmen",
+      "tmdb_air_date": "2009-09-21",
+      "ar_name": "طلاب السنة الأولى",
+      "ar_overview": "تبدأ \"بلير\" سنتها الأولى في \"جامعة نيويورك\" وهي مصممة على الاحتفاظ بتمثال \"كوين بي\"، لكن \"جورجينا\" تضمر مخططًا آخر. أما \"سيرينا\"، فتستغل \"كارتر\" للانتقام من \"تشاك\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1395,
+      "season": 3,
+      "episode": 3,
+      "netflix_episode_id": 70212621,
+      "nf_season": 3,
+      "nf_episode": 3,
+      "nf_title_en": "The Lost Boy",
+      "tmdb_name_en": "The Lost Boy",
+      "tmdb_air_date": "2009-09-28",
+      "ar_name": "الفتى الضائع",
+      "ar_overview": "تتنافس \"بلير\" و\"تشاك\" على غرض معين وقعت أنظارهما عليه في مزاد في دار \"سوثبي\"، فيما يبدو أن \"جورجينا\" معجبة بـ\"دان\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1395,
+      "season": 3,
+      "episode": 4,
+      "netflix_episode_id": 70212622,
+      "nf_season": 3,
+      "nf_episode": 4,
+      "nf_title_en": "Dan de Fleurette",
+      "tmdb_name_en": "Dan De Fleurette",
+      "tmdb_air_date": "2009-10-05",
+      "ar_name": "دان دي فليوريت",
+      "ar_overview": "إنه يوم \"جيني\" الأول في منصب \"كوين بي\"، وتصبح الممثلة المشهورة \"أوليفيا بيرك\" شريكة \"فانيسا\" في الغرفة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1395,
+      "season": 3,
+      "episode": 5,
+      "netflix_episode_id": 70212623,
+      "nf_season": 3,
+      "nf_episode": 5,
+      "nf_title_en": "Rufus Getting Married",
+      "tmdb_name_en": "Rufus Getting Married",
+      "tmdb_air_date": "2009-10-12",
+      "ar_name": "روفس يتزوّج",
+      "ar_overview": "أتُرى \"ليلي\" و\"روفس\" يقيمان حفل زفافهما المخطط له؟ يُزجّ بـ\"دان\" و\"فانيسا\" في أحد مخططات \"جورجينا\"، فيما تقدم فرقة \"سونيك يوث\" حفلًا غنائيًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1395,
+      "season": 3,
+      "episode": 6,
+      "netflix_episode_id": 70212624,
+      "nf_season": 3,
+      "nf_episode": 6,
+      "nf_title_en": "Enough About Eve",
+      "tmdb_name_en": "Enough About Eve",
+      "tmdb_air_date": "2009-10-19",
+      "ar_name": "كفى كلامًا عن إيف",
+      "ar_overview": "يدعو \"دان\" \"أوليفيا\" لمقابلة \"روفس\" و \"ليلي\" مما يثير المشاكل للزوجين الجديدين. تتعاون \"سرينا\" و \"نايت\" لمساعدة \"كارتر بايزن\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1395,
+      "season": 3,
+      "episode": 7,
+      "netflix_episode_id": 70212625,
+      "nf_season": 3,
+      "nf_episode": 7,
+      "nf_title_en": "How to Succeed in Bassness",
+      "tmdb_name_en": "How to Succeed in Bassness",
+      "tmdb_air_date": "2009-10-26",
+      "ar_name": "كيفيّة النجاح في أعمال باس",
+      "ar_overview": "تساعد \"سيرينا\" \"تشاك\" ليفتح ناديه، وتشعر \"بلير\" بالإهمال. يفقد \"دان\" أعصابه عندما يرى مشهدًا فاضحًا لـ \"أوليفيا\" مع ممثل سابق.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1395,
+      "season": 3,
+      "episode": 8,
+      "netflix_episode_id": 70212626,
+      "nf_season": 3,
+      "nf_episode": 8,
+      "nf_title_en": "The Grandfather: Part ll",
+      "tmdb_name_en": "The Grandfather: Part II",
+      "tmdb_air_date": "2009-11-02",
+      "ar_name": "الجد - جزء 2",
+      "ar_overview": "تبوح \"أوليفيا\" بأمرٍ خلال ظهورها في برنامج حواري، لكنها تندم عليه لاحقًا وتحاول منع \"دان\" من اكتشاف ذلك.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1395,
+      "season": 3,
+      "episode": 9,
+      "netflix_episode_id": 70212627,
+      "nf_season": 3,
+      "nf_episode": 9,
+      "nf_title_en": "They Shoot Humphreys, Don't They?",
+      "tmdb_name_en": "They Shoot Humphreys, Don't They?",
+      "tmdb_air_date": "2009-11-09",
+      "ar_name": "لقد أطلقوا النار على هيمفري، ألم يفعلوا؟",
+      "ar_overview": "تتطلع \"جيني\" للحصول على مرافق معين لحفل \"كوتيليون\"، وينزعج \"دان\" حين تفكر \"أوليفيا\" في ترك المدرسة، فيما تقدم فرقة \"بلاستسين\" حفلًا غنائيًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1395,
+      "season": 3,
+      "episode": 10,
+      "netflix_episode_id": 70212628,
+      "nf_season": 3,
+      "nf_episode": 10,
+      "nf_title_en": "The Last Days of Disco Stick",
+      "tmdb_name_en": "The Last Days of Disco Stick",
+      "tmdb_air_date": "2009-11-16",
+      "ar_name": "آخر أيام عصا الديسكو",
+      "ar_overview": "يشترك \"دان\" و\"أوليفيا\" في كتابة مسرحية وأداء دوري البطولة فيها بالمدرسة، فيما تحاول \"بلير\" حجز حفل خاص لـ\"ليدي جاجا\" لإبهار زملائها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1395,
+      "season": 3,
+      "episode": 11,
+      "netflix_episode_id": 70212629,
+      "nf_season": 3,
+      "nf_episode": 11,
+      "nf_title_en": "The Treasure of Serena Madre",
+      "tmdb_name_en": "The Treasure of Serena Madre",
+      "tmdb_air_date": "2009-11-30",
+      "ar_name": "كنز سيرينا مادري",
+      "ar_overview": "ماذا عن حصة إضافية من دراما عيد الشكر؟ تقع \"سيرينا\" في موقف حرج حين تدعو \"ليلى\" \"تريب\" و\"مورين\" للانضمام إليهن لتناول العشاء.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1395,
+      "season": 3,
+      "episode": 12,
+      "netflix_episode_id": 70212630,
+      "nf_season": 3,
+      "nf_episode": 12,
+      "nf_title_en": "The Debarted",
+      "tmdb_name_en": "The Debarted",
+      "tmdb_air_date": "2009-12-07",
+      "ar_name": "المتيّم",
+      "ar_overview": "يجد \"تشاك\" صعوبة في مواجهة مخاوفه، ويقع حادث سير خطير يهزّ \"أبر إيست سايد\". فيما يسعى \"دان\" و\"فينيسا\" إلى رسم مسار لصداقتهما المعقدة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1395,
+      "season": 3,
+      "episode": 13,
+      "netflix_episode_id": 70212631,
+      "nf_season": 3,
+      "nf_episode": 13,
+      "nf_title_en": "The Hurt Locket",
+      "tmdb_name_en": "The Hurt Locket",
+      "tmdb_air_date": "2010-03-08",
+      "ar_name": "القلادة المؤلمة",
+      "ar_overview": "يتعقب \"تشاك\" امرأة رآها في مقبرة والده. توافق \"جيني\" على مساعدة \"داميان\". يصبح \"نايت\" و \"سيرينا\" حبيبين.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1395,
+      "season": 3,
+      "episode": 14,
+      "netflix_episode_id": 70212632,
+      "nf_season": 3,
+      "nf_episode": 14,
+      "nf_title_en": "The Lady Vanished",
+      "tmdb_name_en": "The Lady Vanished",
+      "tmdb_air_date": "2010-03-15",
+      "ar_name": "اختفاء السيدة",
+      "ar_overview": "يشك \"روفس\" و \"ليلي\" في وجود علاقة بين \"جيني\" و \"داميان\". ويعلم \"تشاك\" الكثير عن المرأة الغامضة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1395,
+      "season": 3,
+      "episode": 15,
+      "netflix_episode_id": 70212633,
+      "nf_season": 3,
+      "nf_episode": 15,
+      "nf_title_en": "The Sixteen Year Old Virgin",
+      "tmdb_name_en": "The Sixteen Year Old Virgin",
+      "tmdb_air_date": "2010-03-22",
+      "ar_name": "العذراء ذات الستة عشر عامًا",
+      "ar_overview": "تفكر \"جيني\" بما يمكنها فعله بـ\"دامين\"، ويحاول \"دان\" و\"فانيسا\" تحديد \"الجوانب\" المختلفة لعلاقتهما.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1395,
+      "season": 3,
+      "episode": 16,
+      "netflix_episode_id": 70212634,
+      "nf_season": 3,
+      "nf_episode": 16,
+      "nf_title_en": "The Empire Strikes Jack",
+      "tmdb_name_en": "The Empire Strikes Jack",
+      "tmdb_air_date": "2010-03-29",
+      "ar_name": "الإمبراطورية تضرب جاك",
+      "ar_overview": "يرسل \"روفس\" \"جيني\" لمساعدة \"إلينور\" في عرض الأزياء، ولكن تسوء الأمور عندما تعلم \"جيني\" أن \"آغنس\" من ضمن العارضات.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1395,
+      "season": 3,
+      "episode": 17,
+      "netflix_episode_id": 70212635,
+      "nf_season": 3,
+      "nf_episode": 17,
+      "nf_title_en": "Inglorius Bassterds",
+      "tmdb_name_en": "Inglourious Bassterds",
+      "tmdb_air_date": "2010-04-05",
+      "ar_name": "أوغاد مجهولون",
+      "ar_overview": "يواجه \"تشاك\" و \"بلير\" قرارًا صعبًا كزوجين. تخطط \"سيرينا\" لإقامة حفلة عيد ميلاد لـ \"نايت\"، لكن \"جيني\" تحاول تخريب جهود \"سيرينا\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1395,
+      "season": 3,
+      "episode": 18,
+      "netflix_episode_id": 70212636,
+      "nf_season": 3,
+      "nf_episode": 18,
+      "nf_title_en": "The Unblairable Lightness of Being",
+      "tmdb_name_en": "The Unblairable Lightness of Being",
+      "tmdb_air_date": "2010-04-12",
+      "ar_name": "كائن لا تحتمل خفته",
+      "ar_overview": "يعرض \"تشاك\" إقامة حفل زفاف لـ\"دوروتا\" الحامل. ولا تخبر \"سيرينا\" \"نايت\" بأنها تقابل \"كارتر بايزن\" سرًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1395,
+      "season": 3,
+      "episode": 19,
+      "netflix_episode_id": 70212637,
+      "nf_season": 3,
+      "nf_episode": 19,
+      "nf_title_en": "Dr. Estrangeloved",
+      "tmdb_name_en": "Dr. Estrangeloved",
+      "tmdb_air_date": "2010-04-26",
+      "ar_name": "الزوج السابق طبيب الحب",
+      "ar_overview": "يظهر زوج \"ليلي\" السابق فجأة، وتجتمع \"سيرينا\" مع والدها في لمّ شمل لطالما تاقت له بشدة... أتُرى ذلك ما تريده حقًا؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1395,
+      "season": 3,
+      "episode": 20,
+      "netflix_episode_id": 70212638,
+      "nf_season": 3,
+      "nf_episode": 20,
+      "nf_title_en": "It's a Dad, Dad, Dad, Dad World",
+      "tmdb_name_en": "It's a Dad, Dad, Dad, Dad World",
+      "tmdb_air_date": "2010-05-03",
+      "ar_name": "عالم أبي أبي أبي أبي",
+      "ar_overview": "تستمر عودة \"ويل\" إلى \"أبر إيست سايد\" في إثارة المشاكل لـ\"سيرينا\" و\"ليلي\"، وخصمه القديم \"روفس\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1395,
+      "season": 3,
+      "episode": 21,
+      "netflix_episode_id": 70212639,
+      "nf_season": 3,
+      "nf_episode": 21,
+      "nf_title_en": "Ex-Husbands and Wives",
+      "tmdb_name_en": "Ex-Husbands and Wives",
+      "tmdb_air_date": "2010-05-10",
+      "ar_name": "أزواج وزوجات سابقون",
+      "ar_overview": "عند نشوب نزاع بين \"روفس\" و\"ويل\"، تختار \"سيرينا\" الوقوف في صف والدها، الأمر الذي يُشعر \"روفس\" بالعزلة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1395,
+      "season": 3,
+      "episode": 22,
+      "netflix_episode_id": 70212640,
+      "nf_season": 3,
+      "nf_episode": 22,
+      "nf_title_en": "Last Tango, Then Paris",
+      "tmdb_name_en": "Last Tango, Then Paris",
+      "tmdb_air_date": "2010-05-17",
+      "ar_name": "آخر رقصة تانغو،ومن ثمّ باريس",
+      "ar_overview": "على \"بلير\" أن تقرر ما إذا كانت ستقابل \"تشاك\" على أعلى مبنى \"إمباير ستيت\" أم لا. تفجّر \"فتاة النميمة\" خبرًا عاجلاً عن \"دان\". وتعود \"جورجينا\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1395,
+      "season": 4,
+      "episode": 1,
+      "netflix_episode_id": 70212641,
+      "nf_season": 4,
+      "nf_episode": 1,
+      "nf_title_en": "Belles de Jour",
+      "tmdb_name_en": "Belles de Jour",
+      "tmdb_air_date": "2010-09-13",
+      "ar_name": "يوم جميل",
+      "ar_overview": "بينما تحاول \"سيرينا\" و\"بلير\" الاستفادة من وقتهما في \"باريس\" حتى آخر لحظة، يعجّل تواصل فرنسي من نوع مختلف بتعافي \"تشاك\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1395,
+      "season": 4,
+      "episode": 2,
+      "netflix_episode_id": 70212642,
+      "nf_season": 4,
+      "nf_episode": 2,
+      "nf_title_en": "Double Identity",
+      "tmdb_name_en": "Double Identity",
+      "tmdb_air_date": "2010-09-20",
+      "ar_name": "هويّة مزدوجة",
+      "ar_overview": "يُلاحق شاب \"بلير\" تشكّ بأنه من العائلة الملكية في \"موناكو\". ويتأقلم \"تشاك\" مع وضعه في باريس مع امرأة غامضة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1395,
+      "season": 4,
+      "episode": 3,
+      "netflix_episode_id": 70212643,
+      "nf_season": 4,
+      "nf_episode": 3,
+      "nf_title_en": "The Undergraduates",
+      "tmdb_name_en": "The Undergraduates",
+      "tmdb_air_date": "2010-09-27",
+      "ar_name": "طلبة الجامعة",
+      "ar_overview": "مع عودة من جديد إلى \"أبر إيست سايد\"، تبدأ \"بلير\" أول يوم لها في جامعة \"كولومبيا\"، وتراود \"سيرينا\" شكوكًا حول سعي \"جوليت\" لتدمير حياتها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1395,
+      "season": 4,
+      "episode": 4,
+      "netflix_episode_id": 70212644,
+      "nf_season": 4,
+      "nf_episode": 4,
+      "nf_title_en": "Touch of Eva",
+      "tmdb_name_en": "Touch of Eva",
+      "tmdb_air_date": "2010-10-04",
+      "ar_name": "لمسة إيفا",
+      "ar_overview": "يشتبه \"نايت\" في أن \"جولييت\" تخفي سرًا عنه، ويقرر مواجهتها. تخطط \"بلير\" لتدمير السعادة التي يعيشها \"تشاك\" مؤخرًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1395,
+      "season": 4,
+      "episode": 5,
+      "netflix_episode_id": 70212645,
+      "nf_season": 4,
+      "nf_episode": 5,
+      "nf_title_en": "Goodbye, Columbia",
+      "tmdb_name_en": "Goodbye, Columbia",
+      "tmdb_air_date": "2010-10-11",
+      "ar_name": "وداعًا كولومبيا",
+      "ar_overview": "تفجّر \"فتاة النميمة\" شائعة مدمرة عن \"سيرينا\"، وتقرر \"بلير\" أن تأخذ دروسًا مع سيدة أعمال قوية، غير أن خططها تبوء بالفشل.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1395,
+      "season": 4,
+      "episode": 6,
+      "netflix_episode_id": 70212646,
+      "nf_season": 4,
+      "nf_episode": 6,
+      "nf_title_en": "Easy J",
+      "tmdb_name_en": "Easy J",
+      "tmdb_air_date": "2010-10-25",
+      "ar_name": "هوّني عليك يا جاي",
+      "ar_overview": "بالرغم من توضيح \"بلير\" أن \"جيني\" لم يكن مرحبًا بها في مانهاتن بعدما حدث مع \"تشاك\"، تنتظر \"جيني\" الفرصة لمقابلة \"تيم جون\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1395,
+      "season": 4,
+      "episode": 7,
+      "netflix_episode_id": 70212647,
+      "nf_season": 4,
+      "nf_episode": 7,
+      "nf_title_en": "War at the Roses",
+      "tmdb_name_en": "War at the Roses",
+      "tmdb_air_date": "2010-11-01",
+      "ar_name": "حرب الورود",
+      "ar_overview": "يتم مفاجأة \"بلير\" على حين غرّة بواسطة أحد ضيوف حفل عيد ميلادها. بعد الاكتفاء من ألاعيب \"تشاك\" و\"بلير\"، تخطط \"سيرينا\" و\"نايت\" للتدخل.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1395,
+      "season": 4,
+      "episode": 8,
+      "netflix_episode_id": 70212648,
+      "nf_season": 4,
+      "nf_episode": 8,
+      "nf_title_en": "Juliet Doesn't Live Here Anymore",
+      "tmdb_name_en": "Juliet Doesn't Live Here Anymore",
+      "tmdb_air_date": "2010-11-08",
+      "ar_name": "جولييت لا تعيش هنا حاليّا",
+      "ar_overview": "يرى \"تشاك\" و\"بلير\" أنه من الأفضل فتح صفحة جديدة والتخلي عن الانتقام. و\"يواجه \"نايت\" \"جولييت\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1395,
+      "season": 4,
+      "episode": 9,
+      "netflix_episode_id": 70212649,
+      "nf_season": 4,
+      "nf_episode": 9,
+      "nf_title_en": "The Witches of Bushwick",
+      "tmdb_name_en": "The Witches of Bushwick",
+      "tmdb_air_date": "2010-11-15",
+      "ar_name": "سحرة بوشويك",
+      "ar_overview": "ينظم \"تشاك\" حفلة \"القديسين والآثمين\" التنكرية. تتطلع \"بلير\" إلى أن تصبح الوجه الجديد لمؤسسة \"آن أرتشيبالد\" للفتيات.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1395,
+      "season": 4,
+      "episode": 10,
+      "netflix_episode_id": 70212650,
+      "nf_season": 4,
+      "nf_episode": 10,
+      "nf_title_en": "Gaslit",
+      "tmdb_name_en": "Gaslit",
+      "tmdb_air_date": "2010-11-29",
+      "ar_name": "ضعيفة الأعصاب",
+      "ar_overview": "يواجه \"أبر إيست سايد\" أزمة عندما يُنقَل أحدهم إلى المستشفى، وتهرب \"جولييت\" من المدينة حين تتعرض للتهديد بافتضاح أمرها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1395,
+      "season": 4,
+      "episode": 11,
+      "netflix_episode_id": 70212651,
+      "nf_season": 4,
+      "nf_episode": 11,
+      "nf_title_en": "The Townie",
+      "tmdb_name_en": "The Townie",
+      "tmdb_air_date": "2010-12-06",
+      "ar_name": "أهل المدينة",
+      "ar_overview": "توحّد \"بلير\" و \"دان\" قواهما لتعقب \"جولييت\" المفقودة. يشك \"تشاك\" في أن \"ليلي\" لا تخبره الحقيقة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1395,
+      "season": 4,
+      "episode": 12,
+      "netflix_episode_id": 70212652,
+      "nf_season": 4,
+      "nf_episode": 12,
+      "nf_title_en": "The Kids Are Not All Right",
+      "tmdb_name_en": "The Kids Are Not Alright",
+      "tmdb_air_date": "2011-01-24",
+      "ar_name": "الولدان ليسا بخير",
+      "ar_overview": "يعود \"راسل ثورب\"، مساعد سابق لوالد \"تشاك\"، وابنته \"رينا\" إلى مانهاتن للاهتمام ببعض الأعمال التي لم تنته بعد.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1395,
+      "season": 4,
+      "episode": 13,
+      "netflix_episode_id": 70212653,
+      "nf_season": 4,
+      "nf_episode": 13,
+      "nf_title_en": "Damien Darko",
+      "tmdb_name_en": "Damien Darko",
+      "tmdb_air_date": "2011-01-31",
+      "ar_name": "دامين داركو",
+      "ar_overview": "تواجه \"بلير\" \"دان\" عندما يبدآن فترة تدريبية في مجلة \"دبليو\". ربما يجد \"تشاك\" الشخص المناسب له مع عودة \"راسل ثورب\" وابنته إلى المدينة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1395,
+      "season": 4,
+      "episode": 14,
+      "netflix_episode_id": 70212654,
+      "nf_season": 4,
+      "nf_episode": 14,
+      "nf_title_en": "Panic Roommate",
+      "tmdb_name_en": "Panic Roommate",
+      "tmdb_air_date": "2011-02-07",
+      "ar_name": "الفزع من رفيق السكن",
+      "ar_overview": "تطلب \"بلير\" مساعدة \"نايت\" في استمالة رئيستها سريعة الغضب في مجلة \"دابليو\". ويثير \"داميان\" المزيد من الدراما.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1395,
+      "season": 4,
+      "episode": 15,
+      "netflix_episode_id": 70212655,
+      "nf_season": 4,
+      "nf_episode": 15,
+      "nf_title_en": "It-Girl Happened One Night",
+      "tmdb_name_en": "It-Girl Happened One Night",
+      "tmdb_air_date": "2011-02-14",
+      "ar_name": "تتبع الفتاة الأنيقة لليلة واحدة",
+      "ar_overview": "يبذل \"تشاك\" محاولة أخيرة لإنقاذ شركة \"باس إندستريز\". توكل إلى \"بلير\" مهمة صعبة، وتعاني \"سيرينا\" بسبب مشاعرها نحو \"بن\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1395,
+      "season": 4,
+      "episode": 16,
+      "netflix_episode_id": 70212656,
+      "nf_season": 4,
+      "nf_episode": 16,
+      "nf_title_en": "While You Weren't Sleeping",
+      "tmdb_name_en": "While You Weren't Sleeping",
+      "tmdb_air_date": "2011-02-21",
+      "ar_name": "بينما لم تكوني نائمة",
+      "ar_overview": "أثناء الاحتفال بعيد ميلاد \"إيريك\" الثامن عشر، تقع الكثير من المشاكل والمشاحنات. فيما تضطر \"سيرينا\" للاختيار ما بين عائلتها و\"بن\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1395,
+      "season": 4,
+      "episode": 17,
+      "netflix_episode_id": 70212657,
+      "nf_season": 4,
+      "nf_episode": 17,
+      "nf_title_en": "Empire of the Son",
+      "tmdb_name_en": "Empire of the Son",
+      "tmdb_air_date": "2011-02-28",
+      "ar_name": "امبراطوريّة الابن",
+      "ar_overview": "تأتي أم \"بن\" إلى المدينة، وتتسبب في مشكلات بين \"بن\" و \"سيرينا\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1395,
+      "season": 4,
+      "episode": 18,
+      "netflix_episode_id": 70212658,
+      "nf_season": 4,
+      "nf_episode": 18,
+      "nf_title_en": "The Kids Stay in the Picture",
+      "tmdb_name_en": "The Kids Stay in the Picture",
+      "tmdb_air_date": "2011-04-18",
+      "ar_name": "سيبقى الأبناء في الصورة",
+      "ar_overview": "تعرض عائلة \"ليلي\" المساعدة وتشارك في التقاط صورة لكتاب \"تاسشين\" بعنوان \"الملكية العصرية\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1395,
+      "season": 4,
+      "episode": 19,
+      "netflix_episode_id": 70212659,
+      "nf_season": 4,
+      "nf_episode": 19,
+      "nf_title_en": "Petty in Pink",
+      "tmdb_name_en": "Petty in Pink",
+      "tmdb_air_date": "2011-04-25",
+      "ar_name": "مثيرة للشفقة في اللون الزهري",
+      "ar_overview": "تستعين \"سيرينا\" بـ \"تشارلي\" لتتخفى وتكتشف لماذا يقضي \"دان\" و \"بلير\" الكثير من الوقت معًا. تقرر \"رينا\" البحث عن والدتها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1395,
+      "season": 4,
+      "episode": 20,
+      "netflix_episode_id": 70212660,
+      "nf_season": 4,
+      "nf_episode": 20,
+      "nf_title_en": "The Princesses and the Frog",
+      "tmdb_name_en": "The Princesses and the Frog",
+      "tmdb_air_date": "2011-05-02",
+      "ar_name": "الأميرة والضفدع",
+      "ar_overview": "يبدو أن أحلام بلير تتحقق ولكن \"سيرينا\" قد تعرض كل شيء للخطر. \"نايت\" في حيرة بين علاقته بـ \"رينا\" وولائه لـ \"تشاك\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1395,
+      "season": 4,
+      "episode": 21,
+      "netflix_episode_id": 70212661,
+      "nf_season": 4,
+      "nf_episode": 21,
+      "nf_title_en": "Shattered Bass",
+      "tmdb_name_en": "Shattered Bass",
+      "tmdb_air_date": "2011-05-09",
+      "ar_name": "باس المحطّم",
+      "ar_overview": "عند اختيار \"شريك حياتها\"، تجد \"بلير\" نفسها في حيرة شديدة بين الرجال في حياتها. ويعود \"جاك باس\" إلى \"الناحية الشرقية العليا\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1395,
+      "season": 4,
+      "episode": 22,
+      "netflix_episode_id": 70212662,
+      "nf_season": 4,
+      "nf_episode": 22,
+      "nf_title_en": "The Wrong Goodbye",
+      "tmdb_name_en": "The Wrong Goodbye",
+      "tmdb_air_date": "2011-05-16",
+      "ar_name": "الوداع الخاطئ",
+      "ar_overview": "الجميع يبحث عن شخص ما… \"تشاك\" في مهمة لتحديد مكان \"بلير\" المفقودة، في حين يحاول \"دان\" و\"سيرينا\" و\"فانيسا\" الوصول إلى إجابات بخصوص \"تشارلي\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1395,
+      "season": 5,
+      "episode": 1,
+      "netflix_episode_id": 70245799,
+      "nf_season": 5,
+      "nf_episode": 1,
+      "nf_title_en": "Yes, Then Zero",
+      "tmdb_name_en": "Yes, Then Zero",
+      "tmdb_air_date": "2011-09-26",
+      "ar_name": "نعم ومن ثمّ لا شيء",
+      "ar_overview": "يزور \"تشاك\" و\"نايت\" \"سيرينا\" في \"لوس أنجلوس\"، ويحضران حفلاً رائعًا في \"هوليوود هيلز\"، حيث يلتقي \"نايت\" امرأة مثيرة للاهتمام تكبره سنًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1395,
+      "season": 5,
+      "episode": 2,
+      "netflix_episode_id": 70245800,
+      "nf_season": 5,
+      "nf_episode": 2,
+      "nf_title_en": "Beauty and the Feast",
+      "tmdb_name_en": "Beauty and the Feast",
+      "tmdb_air_date": "2011-10-03",
+      "ar_name": "الحسناء والوليمة",
+      "ar_overview": "يعود \"نايت\" إلى \"ديانا\" بشكل غير متوقع، والتي تعطيه فرصة ذهبية. تصل \"بياتريس\"، أخت زوج \"بلير\" المستقبلية، من موناكو.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1395,
+      "season": 5,
+      "episode": 3,
+      "netflix_episode_id": 70245801,
+      "nf_season": 5,
+      "nf_episode": 3,
+      "nf_title_en": "The Jewel of Denial",
+      "tmdb_name_en": "The Jewel of Denial",
+      "tmdb_air_date": "2011-10-10",
+      "ar_name": "جوهرة الإنكار",
+      "ar_overview": "يكوّن \"نايت\" علاقة مهنية هشّة مع \"ديانا\"، ويحاول \"تشاك\" مساعدة \"دان\" على تقبل قدره.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1395,
+      "season": 5,
+      "episode": 4,
+      "netflix_episode_id": 70245802,
+      "nf_season": 5,
+      "nf_episode": 4,
+      "nf_title_en": "Memoirs of an Invisible Dan",
+      "tmdb_name_en": "Memoirs of an Invisible Dan",
+      "tmdb_air_date": "2011-10-17",
+      "ar_name": "ذكريات دان المتخفّي",
+      "ar_overview": "يقرر \"دان\" أن يجمع عائلته وأصدقاءه ليفصح عن الحقيقة حول كتابه أملاً في الحصول على دعمهم في حفل إصدار الكتاب.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1395,
+      "season": 5,
+      "episode": 5,
+      "netflix_episode_id": 70245803,
+      "nf_season": 5,
+      "nf_episode": 5,
+      "nf_title_en": "The Fasting and the Furious",
+      "tmdb_name_en": "The Fasting and the Furious",
+      "tmdb_air_date": "2011-10-24",
+      "ar_name": "الممتنع والغاضب",
+      "ar_overview": "يتعين على \"سيرينا\" الاختيار بين وظيفتها الجديدة وعلاقتها مع \"دان\". من جهتها، تتوقع \"ديانا\" أن يمد لها \"نايت\" يد العون عندما يؤخر أمر مفاجئ إطلاق الموقع.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1395,
+      "season": 5,
+      "episode": 6,
+      "netflix_episode_id": 70245804,
+      "nf_season": 5,
+      "nf_episode": 6,
+      "nf_title_en": "I Am Number Nine",
+      "tmdb_name_en": "I Am Number Nine",
+      "tmdb_air_date": "2011-11-07",
+      "ar_name": "أنا رقم تسعة",
+      "ar_overview": "تجعل \"بلير\" مساعداتها السابقات و \"تشارلي\" يتنافسن لكي يصبحن إشبينات العروس في حفل زفافها. يستغل \"نايت\" \"تشارلي\" لإثارة غيرة \"ديانا\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1395,
+      "season": 5,
+      "episode": 7,
+      "netflix_episode_id": 70245805,
+      "nf_season": 5,
+      "nf_episode": 7,
+      "nf_title_en": "The Big Sleep No More",
+      "tmdb_name_en": "The Big Sleep No More",
+      "tmdb_air_date": "2011-11-14",
+      "ar_name": "مسرحية سليب نو مور الكبيرة",
+      "ar_overview": "قد يعني حضور عرض \"لا مزيد من النوم\" المسرحي الاستفزازي ارتداء الأقنعة وعدم الكشف عن الهوية والتعرض لبعض التقلبات الرومانسية المفاجئة، ولكن بالنسبة لمن؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1395,
+      "season": 5,
+      "episode": 8,
+      "netflix_episode_id": 70245806,
+      "nf_season": 5,
+      "nf_episode": 8,
+      "nf_title_en": "All the Pretty Sources",
+      "tmdb_name_en": "All the Pretty Sources",
+      "tmdb_air_date": "2011-11-21",
+      "ar_name": "كل المصادر الجميلة",
+      "ar_overview": "تجهز \"سيرينا\" حفلة رائعة لـ \"بلير\"، ولكن \"تشاك\" و \"دان\" ليسا مدعوين إليها. يكتشف \"نايت\" و \"سيرينا\" أمرًا في حرب \"ديانا\" ضد \"فتاة النميمة\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1395,
+      "season": 5,
+      "episode": 9,
+      "netflix_episode_id": 70245807,
+      "nf_season": 5,
+      "nf_episode": 9,
+      "nf_title_en": "Rhodes to Perdition",
+      "tmdb_name_en": "Rhodes to Perdition",
+      "tmdb_air_date": "2011-11-28",
+      "ar_name": "إلى الجحيم يا رودس",
+      "ar_overview": "تتشوّق \"ليلى\" و\"تشارلي\" و\"سيرينا\" حضور حفلة الاستوديو 54 التي تقام على شرف \"سي سي\". فيما يتولى \"نايت\" منصبًا جديدًا في موقع \"ذا سبكتيتور\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1395,
+      "season": 5,
+      "episode": 10,
+      "netflix_episode_id": 70245808,
+      "nf_season": 5,
+      "nf_episode": 10,
+      "nf_title_en": "Riding in Town Cars With Boys",
+      "tmdb_name_en": "Riding in Town Cars with Boys",
+      "tmdb_air_date": "2011-12-05",
+      "ar_name": "ركوب سيارات فارهة مع الأصدقاء",
+      "ar_overview": "\"ليلي\" تقدم \"تشارلي\" رسميًا إلى مجتمع نيويورك خلال حفل. بينما يفسد \"ماكس\"، صديق \"تشارلي\" السابق، خططها المستقبلية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1395,
+      "season": 5,
+      "episode": 11,
+      "netflix_episode_id": 70245809,
+      "nf_season": 5,
+      "nf_episode": 11,
+      "nf_title_en": "The End of the Affair?",
+      "tmdb_name_en": "The End of the Affair?",
+      "tmdb_air_date": "2012-01-16",
+      "ar_name": "نهاية العلاقة الغراميّة",
+      "ar_overview": "سلسلة ذكريات عاطفية من الماضي تكشف \"بلير\"من خلالها لـ \"سيرينا\" حقيقة ما حدث عقب حادث السيارة المأساوي الذي تعرضت له مع \"تشاك\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1395,
+      "season": 5,
+      "episode": 12,
+      "netflix_episode_id": 70245810,
+      "nf_season": 5,
+      "nf_episode": 12,
+      "nf_title_en": "Father and the Bride",
+      "tmdb_name_en": "Father and the Bride",
+      "tmdb_air_date": "2012-01-23",
+      "ar_name": "الأب و العروس",
+      "ar_overview": "تتجهز \"بلير\" لحفل نهاية العزوبية. يتحد \"نايت\" مع حليف مفاجئ لجمع أدلة حول حادث سيارة \"تشاك\" و \"بلير\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1395,
+      "season": 5,
+      "episode": 13,
+      "netflix_episode_id": 70245811,
+      "nf_season": 5,
+      "nf_episode": 13,
+      "nf_title_en": "G.G",
+      "tmdb_name_en": "G.G.",
+      "tmdb_air_date": "2012-01-30",
+      "ar_name": "جي جي",
+      "ar_overview": "يقترب زواج \"بلير\" من \"الأمير لوي\" وقد تجعل عودة \"جورجينا سباركس\" الشؤون الملكية كارثة ملكية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1395,
+      "season": 5,
+      "episode": 14,
+      "netflix_episode_id": 70245812,
+      "nf_season": 5,
+      "nf_episode": 14,
+      "nf_title_en": "The Backup Dan",
+      "tmdb_name_en": "The Backup Dan",
+      "tmdb_air_date": "2012-02-06",
+      "ar_name": "دان المساند",
+      "ar_overview": "تُناضل \"بلير\" لتقرر أمورًا عن مستقبلها و\"سيرينا\" تتحمل اللوم عن حادثة وقعت مع \"فتاة النميمة\" من أجل حماية شخص تحبه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1395,
+      "season": 5,
+      "episode": 15,
+      "netflix_episode_id": 70245813,
+      "nf_season": 5,
+      "nf_episode": 15,
+      "nf_title_en": "Crazy, Cupid, Love",
+      "tmdb_name_en": "Crazy, Cupid, Love",
+      "tmdb_air_date": "2012-02-13",
+      "ar_name": "جنون، كيوبيد، حب",
+      "ar_overview": "تقرر \"جورجينا\" في يوم الحب حضور حفلة \"نايت\" دون دعوة، وهي تضمر نوايا لافتعال المشاكل.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1395,
+      "season": 5,
+      "episode": 16,
+      "netflix_episode_id": 70245814,
+      "nf_season": 5,
+      "nf_episode": 16,
+      "nf_title_en": "Cross Rhodes",
+      "tmdb_name_en": "Cross Rhodes",
+      "tmdb_air_date": "2012-02-20",
+      "ar_name": "تخطّي رودز",
+      "ar_overview": "تعرض الفرقة الكوميدية \"أبرايت سيتيزينز بريغيد\" كتاب \"دان\"، وتحاول \"بلير\" إثبات عدم صحة شكوك \"سيرينا\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1395,
+      "season": 5,
+      "episode": 17,
+      "netflix_episode_id": 70245815,
+      "nf_season": 5,
+      "nf_episode": 17,
+      "nf_title_en": "The Princess Dowry",
+      "tmdb_name_en": "The Princess Dowry",
+      "tmdb_air_date": "2012-02-27",
+      "ar_name": "مهر الأميرة",
+      "ar_overview": "يتعاون \"تشاك\" و\"جورجينا\" لتنفيذ مخطط لا يمكن التنبؤ بنتائجه، ويعود \"ويليام فان دير وودسن\" إلى المدينة بسبب أزمة عائلية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1395,
+      "season": 5,
+      "episode": 18,
+      "netflix_episode_id": 70245816,
+      "nf_season": 5,
+      "nf_episode": 18,
+      "nf_title_en": "Con Heir",
+      "tmdb_name_en": "Con-Heir",
+      "tmdb_air_date": "2012-04-02",
+      "ar_name": "الوريثة المخادعة",
+      "ar_overview": "يعمد \"تشاك\" إلى دعوة \"جاك\" إلى البلدة، وتجد \"آيفي\" في \"ويليام\" شريكًا غير متوقع. أما \"بلير\" و\"دان\"، فيعانيان في العثور على وقت يختليان فيه بنفسيهما.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1395,
+      "season": 5,
+      "episode": 19,
+      "netflix_episode_id": 70245817,
+      "nf_season": 5,
+      "nf_episode": 19,
+      "nf_title_en": "It Girl, Interrupted",
+      "tmdb_name_en": "It Girl, Interrupted",
+      "tmdb_air_date": "2012-04-09",
+      "ar_name": "مقاطعة الفتاة المرغوبة",
+      "ar_overview": "تحاول \"سيرينا\" جعل \"لولا\"، المترددة حيال الأمر، فاتنة \"أبر إيست سايد\" المقبلة، مستهلةً بدفعها للعمل كعارضة في عرض \"كيكي دي مونتبارناس\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1395,
+      "season": 5,
+      "episode": 20,
+      "netflix_episode_id": 70245818,
+      "nf_season": 5,
+      "nf_episode": 20,
+      "nf_title_en": "Salon of the Dead",
+      "tmdb_name_en": "Salon of the Dead",
+      "tmdb_air_date": "2012-04-16",
+      "ar_name": "حفل استقبال الميت",
+      "ar_overview": "احتفالًا بارتباطهما، تستضيف \"بلير\" و\"دان\" صالونًا فاخرًا على الطراز البريطاني. وعلى صعيد آخر، تنشب مواجهة بين \"سيرينا\" و\"ديانا\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1395,
+      "season": 5,
+      "episode": 21,
+      "netflix_episode_id": 70245819,
+      "nf_season": 5,
+      "nf_episode": 21,
+      "nf_title_en": "Despicable B",
+      "tmdb_name_en": "Despicable B",
+      "tmdb_air_date": "2012-04-23",
+      "ar_name": "بي الدنيئة",
+      "ar_overview": "لدى \"ليلي\" اجتماع عائلي مع \"ويليام\" و \"كارول\" و \"لولا\". يحاول \"نايت\" اكتشاف ماضي \"ديانا\". تقلق \"بلير\" من حالتها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1395,
+      "season": 5,
+      "episode": 22,
+      "netflix_episode_id": 70245820,
+      "nf_season": 5,
+      "nf_episode": 22,
+      "nf_title_en": "Raiders of the Lost Art",
+      "tmdb_name_en": "Raiders of the Lost Art",
+      "tmdb_air_date": "2012-04-30",
+      "ar_name": "مداهمو الفن المفقود",
+      "ar_overview": "يتعاون \"تشاك\" و \"نايت\" و \"بلير\" و \"سيرينا\" و \"لولا\" للكشف عما يعتقدون بأنه سر مثير بين \"ديانا\" و \"جاك\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1395,
+      "season": 5,
+      "episode": 23,
+      "netflix_episode_id": 70245821,
+      "nf_season": 5,
+      "nf_episode": 23,
+      "nf_title_en": "The Fugitives",
+      "tmdb_name_en": "The Fugitives",
+      "tmdb_air_date": "2012-05-07",
+      "ar_name": "الهاربون",
+      "ar_overview": "تنتحل \"سيرينا\" شخصية \"بلير\" في اجتماع مهم. تتحد \"آيفي\" و \"لولا\" لمساعدة \"تشاك\". يتخذ \"نايت\" قرارًا بشأن مستقبله مع \"ديانا\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1395,
+      "season": 5,
+      "episode": 24,
+      "netflix_episode_id": 70245822,
+      "nf_season": 5,
+      "nf_episode": 24,
+      "nf_title_en": "The Return of the Ring",
+      "tmdb_name_en": "The Return of the Ring",
+      "tmdb_air_date": "2012-05-14",
+      "ar_name": "إعادة الخاتم",
+      "ar_overview": "عندما تطارد \"فتاة النميمة\" \"بلير\"، تعترف \"سيرينا\" بمشاركتها في كابوس \"بلير\" الأخير. وهل تختار \"بلير\" \"تشاك\" أم \"دان\"؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1395,
+      "season": 6,
+      "episode": 1,
+      "netflix_episode_id": 70264495,
+      "nf_season": 6,
+      "nf_episode": 1,
+      "nf_title_en": "Gone Maybe Gone",
+      "tmdb_name_en": "Gone Maybe Gone",
+      "tmdb_air_date": "2012-10-08",
+      "ar_name": "ذهبَ ربما ذهبَ",
+      "ar_overview": "حينما كانت \"سيرينا\" مفقودة، يقطع \"تشاك\" و\"بلير\" وعدًا خاصًا بعلاقتهما.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1395,
+      "season": 6,
+      "episode": 2,
+      "netflix_episode_id": 70264496,
+      "nf_season": 6,
+      "nf_episode": 2,
+      "nf_title_en": "High Infidelity",
+      "tmdb_name_en": "High Infidelity",
+      "tmdb_air_date": "2012-10-15",
+      "ar_name": "خيانة عالية",
+      "ar_overview": "تستضيف \"سيرينا\" حفلاً، وتجهز \"بلير\" لعرض مجموعة أزياء جديدة لأول مرة، ويقرر \"دان\" ما إذا كان عنده الاستعداد للتضحية بنزاهته لنشر عمل.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1395,
+      "season": 6,
+      "episode": 3,
+      "netflix_episode_id": 70264497,
+      "nf_season": 6,
+      "nf_episode": 3,
+      "nf_title_en": "Dirty Rotten Scandals",
+      "tmdb_name_en": "Dirty Rotten Scandals",
+      "tmdb_air_date": "2012-10-22",
+      "ar_name": "فضائح فاسدة قذرة",
+      "ar_overview": "تعتمد \"بلير\" على مساعدة من مصدر غير متوقع لإنجاح أول عرض أزياء لتصاميم \"والدورف\"، ولكن ثمة مكيدة تسبب فضيحة على الطريق.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1395,
+      "season": 6,
+      "episode": 4,
+      "netflix_episode_id": 70264498,
+      "nf_season": 6,
+      "nf_episode": 4,
+      "nf_title_en": "Portrait of a Lady Alexander",
+      "tmdb_name_en": "Portrait of a Lady Alexander",
+      "tmdb_air_date": "2012-11-05",
+      "ar_name": "لوحة للسيدة أليكساندر",
+      "ar_overview": "يُفضي تقصّي \"تشاك\" عن والده إلى مناوشة مع النخبة الدولية، فيما يفصح كل من \"سيرينا\" و\"ستيفن\" عن علاقاتهما الرومانسية السابقة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1395,
+      "season": 6,
+      "episode": 5,
+      "netflix_episode_id": 70264499,
+      "nf_season": 6,
+      "nf_episode": 5,
+      "nf_title_en": "Monstrous Ball",
+      "tmdb_name_en": "Monstrous Ball",
+      "tmdb_air_date": "2012-11-12",
+      "ar_name": "حفلٌ قبيح",
+      "ar_overview": "تعطي \"إليانور\" \"بلير\" تحذيرًا أخيرًا، و\"سيرينا\" قلقة إزاء موقف \"ستيفن\" نحوها، وينشر \"دان\" مقالاً آخر.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1395,
+      "season": 6,
+      "episode": 6,
+      "netflix_episode_id": 70264500,
+      "nf_season": 6,
+      "nf_episode": 6,
+      "nf_title_en": "Where the Vile Things Are",
+      "tmdb_name_en": "Where the Vile Things Are",
+      "tmdb_air_date": "2012-11-19",
+      "ar_name": "حيث توجد الأشياء الحقيرة",
+      "ar_overview": "بمساعدة \"آيفي\" يكتشف \"تشاك\" وجود أدلة تدين والده ويستعين بـ\"نايت\" ليساعده في الحصول عليها. وتتطوع \"سيرينا\" لمساعدة \"دان\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1395,
+      "season": 6,
+      "episode": 7,
+      "netflix_episode_id": 70264501,
+      "nf_season": 6,
+      "nf_episode": 7,
+      "nf_title_en": "Save the Last Chance",
+      "tmdb_name_en": "Save the Last Chance",
+      "tmdb_air_date": "2012-11-26",
+      "ar_name": "حافظ على الفرصة الأخيرة",
+      "ar_overview": "تتفق \"سيرينا\" و \"دان\" للتعويض على كل من أساؤوا إليهم. يوشك \"تشاك\" على الوصول إلى الأدلة التي يحتاج إليها ضد والده.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1395,
+      "season": 6,
+      "episode": 8,
+      "netflix_episode_id": 70264502,
+      "nf_season": 6,
+      "nf_episode": 8,
+      "nf_title_en": "It's Really Complicated",
+      "tmdb_name_en": "It's Really Complicated",
+      "tmdb_air_date": "2012-12-03",
+      "ar_name": "إنها حقًّا معقّدة",
+      "ar_overview": "كيف يكون \"عيد الشكر\" بدون عنصر الدراما؟ تقضي \"سيرينا\" و \"دان\" أول عيد لهما معًا، ولكن يبدو أن للجميع خططهم الخاصة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1395,
+      "season": 6,
+      "episode": 9,
+      "netflix_episode_id": 70264503,
+      "nf_season": 6,
+      "nf_episode": 9,
+      "nf_title_en": "The Revengers",
+      "tmdb_name_en": "The Revengers",
+      "tmdb_air_date": "2012-12-10",
+      "ar_name": "الانتقاميون",
+      "ar_overview": "بعد العمل مع \"بارت\"، تقلق \"بلير\" على سلامة \"تشاك\" وتضع خطة مع \"سيرينا\" و \"جورجينا\" و \"ساج\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1395,
+      "season": 6,
+      "episode": 10,
+      "netflix_episode_id": 70264504,
+      "nf_season": 6,
+      "nf_episode": 10,
+      "nf_title_en": "New York, I Love You, XOXO",
+      "tmdb_name_en": "New York, I Love You XOXO",
+      "tmdb_air_date": "2012-12-17",
+      "ar_name": "أحبك يا نيويورك، قبلات و عناق",
+      "ar_overview": "يُشكل سكان حيّ \"أبر إيست\" قوة عصرية لسهرة أخرى، وتكشف \"غوسيب غيرل\" أخيرًا عن هويتها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

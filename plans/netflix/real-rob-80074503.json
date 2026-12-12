@@ -1,0 +1,307 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "real-rob-80074503",
+  "netflix_id": "80074503",
+  "netflix_title_en": "Real Rob",
+  "netflix_title_ar": "",
+  "tmdb_tv": 64823,
+  "tmdb_name": "Real Rob",
+  "tmdb_popularity": 3.8065,
+  "tmdb_genres": [
+    "Comedy"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:05:00+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 15,
+    "disagree": 1,
+    "comparable": 16,
+    "pairs": 16,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 15,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 16,
+    "mapped": 15
+  },
+  "entries": [
+    {
+      "tmdb_tv": 64823,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 80074505,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Pilot",
+      "tmdb_name_en": "Pilot",
+      "tmdb_air_date": "2015-12-01",
+      "ar_name": "حلقة تجريبية",
+      "ar_overview": "يطرد \"روب\" صديقه ومساعده حسن النية \"جيمي\" كثير النسيان من العمل، ثم يتعهد بدعم فكرة زوجته الجديدة دون معرفة ماهية تلك الفكرة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 64823,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 80074506,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "The Penis Episode: Part I",
+      "tmdb_name_en": "The Penis Episode Part 1",
+      "tmdb_air_date": "2015-12-01",
+      "ar_name": "حلقة القضيب: الجزء الأول",
+      "ar_overview": "تعين \"باتريشيا\" راقص لشغل وظيفة المربية المقيمة، ويوافق \"روب\" على مضض على إجراء عملية تعقيم، لكنه يزور صديقًا قديمًا قبل العملية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 64823,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 80074507,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "The Penis Episode: Part II",
+      "tmdb_name_en": "The Penis Episode Part 2",
+      "tmdb_air_date": "2015-12-01",
+      "ar_name": "حلقة القضيب: الجزء الثاني",
+      "ar_overview": "يشعر \"روب\" بالإحراج بعد اكتشافه أن إعلانه للمقويات الجنسية للرجال ليس محدودًا بالبلاد الآسيوية، بل عُرض في لوحة إعلانات بهوليوود.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 64823,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 80074508,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "VIP Treatment",
+      "tmdb_name_en": "VIP Treatment",
+      "tmdb_air_date": "2015-12-01",
+      "ar_name": "معاملة خاصة",
+      "ar_overview": "يدرك \"روب\" أن شهرة المرء لا تعود عليه بالمحاسن دومًا، خاصةً بعد رؤيته لزميله \"ديفيد سبيد\" يحظى بكل الاهتمام والأضواء.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 64823,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 80074510,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Gaying In Shape",
+      "tmdb_name_en": "Gaying in Shape",
+      "tmdb_air_date": "2015-12-01",
+      "ar_name": "التحول إلى مخنث",
+      "ar_overview": "تصرح \"باتريشيا\" لـ\"روب\" أنه فقد لياقته البدنية وأن حتى الشواذ لن يعجبوا به، يتوجه إلى الصالة الرياضية لإثارة إعجاب مرتاديها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 64823,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 80074509,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "Cleaning House",
+      "tmdb_name_en": "Cleaning House",
+      "tmdb_air_date": "2015-12-01",
+      "ar_name": "تنظيف البيت",
+      "ar_overview": "عندما تأمر \"باتريشيا\" \"روب\" بالتخلص من أغراضه القديمة، يجلب شامانًا ليساعده في انتقاء الأغراض القيّمة من تلك التي تحمل طاقة شريرة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 64823,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 80074511,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "What's My Thing?",
+      "tmdb_name_en": "What's My Thing",
+      "tmdb_air_date": "2015-12-01",
+      "ar_name": "ما أمري؟",
+      "ar_overview": "يحاول \"روب\" إيجاد \"ميزته الشخصية\" التي تجعله متميزًا، ويعد بإحضار \"رايان غوسلينغ\" في ليلة افتتاح عرض زوجته المسرحي الساخر.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 64823,
+      "season": 2,
+      "episode": 1,
+      "netflix_episode_id": 80132801,
+      "nf_season": 2,
+      "nf_episode": 1,
+      "nf_title_en": "Acupuncture & Spring Rolls",
+      "tmdb_name_en": "Acupuncture & Spring Rolls",
+      "tmdb_air_date": "2017-09-29",
+      "ar_name": "وخز بالإبر مع سبرنغ رولز",
+      "ar_overview": "يتطفل \"روب\" على تصوير إعلان \"باتريشيا\". وعندما يصاب \"جيمي\"، يحاول \"روب\" علاجه بثمن زهيد بأخذه إلى معالج بالإبر الصينية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 64823,
+      "season": 2,
+      "episode": 2,
+      "netflix_episode_id": 80137870,
+      "nf_season": 2,
+      "nf_episode": 2,
+      "nf_title_en": "Priorities",
+      "tmdb_name_en": "Priorities",
+      "tmdb_air_date": "2017-09-29",
+      "ar_name": "اولويات",
+      "ar_overview": "يستكشف \"روب\" و\"باتريشيا\" بعض خيارات مريبة لمدرسة ابتدائية لـ\"ميراندا\"، ويذهب \"جيمي\" إلى موعد غرامي مدبر بعد مواجهة غير سارة مع عنكبوت.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 64823,
+      "season": 2,
+      "episode": 3,
+      "netflix_episode_id": 80137871,
+      "nf_season": 2,
+      "nf_episode": 3,
+      "nf_title_en": "Best Play Date Ever",
+      "tmdb_name_en": "Best Play Date Ever",
+      "tmdb_air_date": "2017-09-29",
+      "ar_name": "أفضل موعد لعب على الإطلاق",
+      "ar_overview": "يعرف \"روب\" المعنى الحقيقي لكلمة \"باهظ\" في روضة أطفال مُتقدّمة، وتنسق \"باتريشيا\" موعد لعبِ لـ \"ميراندا\" مع طالبة محبوبة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 64823,
+      "season": 2,
+      "episode": 4,
+      "netflix_episode_id": 80137872,
+      "nf_season": 2,
+      "nf_episode": 4,
+      "nf_title_en": "Zen What Happens",
+      "tmdb_name_en": "Zen What Happens",
+      "tmdb_air_date": "2017-09-29",
+      "ar_name": "كتاب \"زين\" هو السبب",
+      "ar_overview": "بعد أن تسبب تأخيرٌ مدته ساعة في إغضاب \"روب\"، يحصل على مقدمة عن فن \"الزين\" من زميله الراكب \"داني تريهو\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 64823,
+      "season": 2,
+      "episode": 5,
+      "netflix_episode_id": 80137873,
+      "nf_season": 2,
+      "nf_episode": 5,
+      "nf_title_en": "Coffee Business",
+      "tmdb_name_en": "Coffee Business",
+      "tmdb_air_date": "2017-09-29",
+      "ar_name": "تجارة البن",
+      "ar_overview": "يراقب \"روب\" الغيور بعناية مسلسل \"باتريشيا\" الجديد، ويُسدي مُترصد نصيحة إلى \"روب\" عن عملية خاصة جدًا لإعداد القهوة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 64823,
+      "season": 2,
+      "episode": 6,
+      "netflix_episode_id": 80137874,
+      "nf_season": 2,
+      "nf_episode": 6,
+      "nf_title_en": "Authentic Self",
+      "tmdb_name_en": "Authentic Self",
+      "tmdb_air_date": "2017-09-29",
+      "ar_name": "مدلول حقيقي",
+      "ar_overview": "يوافق \"روب\" على التحدث في فصل \"ميراندا\" بدلًا من \"باتريشيا\". وبعد معرفة أخبار صديقه \"آدم ساندلر\"، يبدأ \"روب\" العمل في فيلم قليل الكلفة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 64823,
+      "season": 2,
+      "episode": 7,
+      "netflix_episode_id": 80137875,
+      "nf_season": 2,
+      "nf_episode": 7,
+      "nf_title_en": "Who Loves You",
+      "tmdb_name_en": "Who Loves You",
+      "tmdb_air_date": "2017-09-29",
+      "ar_name": "أنا من يحبك",
+      "ar_overview": "يستعير \"جيمي\" مصباح الطوارئ من \"روب\" لرحلة تخييم مع \"أليسون\"، ويسافر \"روب\" إلى المكسيك لمساندة \"باتريشيا\" في جولتها الترويجية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 64823,
+      "season": 2,
+      "episode": 8,
+      "netflix_episode_id": 80137876,
+      "nf_season": 2,
+      "nf_episode": 8,
+      "nf_title_en": "Now Boarding",
+      "tmdb_name_en": "Now Boarding",
+      "tmdb_air_date": "2017-09-29",
+      "ar_name": "الصعود إلى الطائرة الآن",
+      "ar_overview": "بعد سماع \"جيمي\" لأخبار مهمة من \"أليسون\"، يعيد التفكير في مستقبله مع آل \"شنايدر\"، ويحصل \"روب\" على عرض لأداء دور قد يغير حياته.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

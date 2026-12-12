@@ -1,0 +1,112 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "masha-and-the-bear-70286901",
+  "netflix_id": "70286901",
+  "netflix_title_en": "Masha and the Bear",
+  "netflix_title_ar": "",
+  "tmdb_tv": 46080,
+  "tmdb_name": "Masha and the Bear",
+  "tmdb_popularity": 34.7453,
+  "tmdb_genres": [
+    "Animation",
+    "Family",
+    "Kids",
+    "Comedy"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:04:32+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 4,
+    "disagree": 0,
+    "comparable": 4,
+    "pairs": 4,
+    "method": "english_title"
+  },
+  "stats": {
+    "to_fill": 4,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 53,
+    "mapped": 4
+  },
+  "entries": [
+    {
+      "tmdb_tv": 46080,
+      "season": 4,
+      "episode": 8,
+      "netflix_episode_id": 81210470,
+      "nf_season": 4,
+      "nf_episode": 3,
+      "nf_title_en": "The Secret of Mashuko / When Cacti Bloom / Tales from the East",
+      "tmdb_name_en": "When Cacti Bloom",
+      "tmdb_air_date": "2020-03-05",
+      "ar_name": "سرّ ماشوكو \\ هنا الصبّار حيوي \\ قصص من الشرق",
+      "ar_overview": "عندما يتعطل روبوتها، تبتكر \"ماشا\" حيلة لإصلاحه. ووسط البرد القارس، تحلم هي و\"الدبّ\" برحلة إلى \"المكسيك\"، ثم يوقظ \"الدبّ\" جنيًا من مصباح سحري.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 46080,
+      "season": 7,
+      "episode": 1,
+      "netflix_episode_id": 82658317,
+      "nf_season": 7,
+      "nf_episode": 1,
+      "nf_title_en": "April Fool’s Day; the Lost World; Arts and Crafts Day; Slippery Slope",
+      "tmdb_name_en": "Arts and Crafts Day",
+      "tmdb_air_date": "2023-11-16",
+      "ar_name": "يوم خدعة أبريل \\ العالم المفقود \\ يوم الفنون والحِرَف \\ الأرنب الزلق",
+      "ar_overview": "تتبادل \"ماشا\" والأصدقاء المزاح والمقالب. وفي وقت لاحق، يحاول الدبّ التسلل بعيدًا، وتجمِّع \"ماشا\" أدوات الرسم، بينما يحاول الأرنب سرقة جزر الدبّ.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 46080,
+      "season": 7,
+      "episode": 2,
+      "netflix_episode_id": 82658319,
+      "nf_season": 7,
+      "nf_episode": 3,
+      "nf_title_en": "When Life Gives You Lemons; Anything for a Tooth; the Sound of Music",
+      "tmdb_name_en": "When Life Gives You Lemons",
+      "tmdb_air_date": "2024-07-11",
+      "ar_name": "ركن الليموناضة \\ أي شيء مقابل سِنّ \\ صوت الموسيقى",
+      "ar_overview": "تفشل خطة الدبّ لإسعاد الدبّة بعصير ليمون منعش، وتذهب \"ماشا\" برفقة \"فيفي\" لرؤية جنّية الأسنان، بينما يقدّم الدبّ إلى \"ماشا\" هدية بمناسبة العام الجديد.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 46080,
+      "season": 7,
+      "episode": 3,
+      "netflix_episode_id": 82658323,
+      "nf_season": 7,
+      "nf_episode": 7,
+      "nf_title_en": "Don’t Lose Your Head; Crash Course; Lucky Charms",
+      "tmdb_name_en": "Lucky Charms",
+      "tmdb_air_date": "2023-11-02",
+      "ar_name": "لا تفقد رأسك \\ تدريب مكثّف \\ تمائم الحظ",
+      "ar_overview": "بينما يقدّم \"الدبّ\" عرضًا على المسرح للأطفال في الفندق، يستغل محتال متنكر الفرصة للعب مع \"ماشا\". ثم يتدرّب \"الدبّ المنافس\" لمباراة كبرى، فيما يتعثّر حظ \"الدبّ\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

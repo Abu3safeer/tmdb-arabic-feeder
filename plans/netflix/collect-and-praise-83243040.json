@@ -1,0 +1,145 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "collect-and-praise-83243040",
+  "netflix_id": "83243040",
+  "netflix_title_en": "Collect & Praise",
+  "netflix_title_ar": "",
+  "tmdb_tv": 340862,
+  "tmdb_name": "Collect & Praise",
+  "tmdb_popularity": 6.301,
+  "tmdb_genres": [
+    "Comedy"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:11:21+00:00",
+  "show_match": {
+    "how": "search",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 6,
+    "disagree": 0,
+    "comparable": 6,
+    "pairs": 6,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 6,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 6,
+    "mapped": 6
+  },
+  "entries": [
+    {
+      "tmdb_tv": 340862,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 83243050,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Sunday Service",
+      "tmdb_name_en": "Sunday Service",
+      "tmdb_air_date": "2026-12-01",
+      "ar_name": "قدّاس الأحد",
+      "ar_overview": "يجني القسّ \"جونسون\" والشمّاس \"براون\" أرباحًا طائلة من تجارة الدين، لكنّ توسّعهما في نطاق نفوذ قسّ آخر يجرّ عليهما المتاعب.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 340862,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 83243051,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Rest in Tithes",
+      "tmdb_name_en": "Rest in Tithes",
+      "tmdb_air_date": "2026-12-01",
+      "ar_name": "ارقد في العُشور",
+      "ar_overview": "حين يُحدّد موعد واحد لجنازتين، يخوض القسّ \"جونسون\" والشمّاس \"براون\" سباقًا محمومًا لإرضاء عائلتين مكلومتين دون أن يمسّ ذلك أرباحهما.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 340862,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 83243052,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Zimbabwe Foundation",
+      "tmdb_name_en": "Zimbabwe Foundation",
+      "tmdb_air_date": "2026-12-01",
+      "ar_name": "تبرعات وتسبيح",
+      "ar_overview": "ينقل القسّ \"جونسون\" والشمّاس \"براون\" مشاريعهما إلى الساحة العالمية، إذ يتخذان من مؤسسة خيرية دولية ستارًا لمخطّط مالي احتيالي.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 340862,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 83243053,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "False Prophets",
+      "tmdb_name_en": "False Prophets",
+      "tmdb_air_date": "2026-12-01",
+      "ar_name": "الأنبياء الكَذَبة",
+      "ar_overview": "يحتدم الصراع بين قسّين حين تتحوّل موعظتهما المشتركة إلى معركة ضروس على السلطة والنفوذ.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 340862,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 83243054,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Incarcerated Faith",
+      "tmdb_name_en": "Incarcerated Faith",
+      "tmdb_air_date": "2026-12-01",
+      "ar_name": "الإيمان في السجن",
+      "ar_overview": "ينتهي المطاف بالقسّ \"جونسون\" خلف القضبان، حيث لم يعد نفوذه ولا صيته يغنيان عنه شيئًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 340862,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 83243055,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "Judgment Day",
+      "tmdb_name_en": "Judgment Day",
+      "tmdb_air_date": "2026-12-01",
+      "ar_name": "يوم الحساب",
+      "ar_overview": "في ظلّ الغموض الذي يكتنف مستقبله، يأخذ القسّ \"جونسون\" زمام الأمور بيده، واضعًا مصيره على المحكّ.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

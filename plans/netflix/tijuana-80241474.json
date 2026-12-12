@@ -1,0 +1,236 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "tijuana-80241474",
+  "netflix_id": "80241474",
+  "netflix_title_en": "Tijuana",
+  "netflix_title_ar": "",
+  "tmdb_tv": 88189,
+  "tmdb_name": "Tijuana",
+  "tmdb_popularity": 2.0844,
+  "tmdb_genres": [
+    "Drama",
+    "Crime"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:06:31+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 11,
+    "disagree": 0,
+    "comparable": 11,
+    "pairs": 11,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 11,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 11,
+    "mapped": 11
+  },
+  "entries": [
+    {
+      "tmdb_tv": 88189,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 80988572,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "The Candidate",
+      "tmdb_name_en": "The Candidate",
+      "tmdb_air_date": "2019-04-05",
+      "ar_name": "المرشّح",
+      "ar_overview": "فيما يتصدّر \"يوجينيو روبلز\" صناديق الاقتراع كمرشّح غير محتمل لمنصب حاكم \"باها كاليفورنيا\"، تعلن صحيفة \"فرينتي تيخوانا\" عن تغيير في المرشحين.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 88189,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81013731,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "The Funeral",
+      "tmdb_name_en": "The Funeral",
+      "tmdb_air_date": "2019-04-05",
+      "ar_name": "الجنازة",
+      "ar_overview": "بعد مقتل \"روبلز\"، تطلب \"غابريلا\" الانضمام لفريق \"فرينتي تيخوانا\"، ويحاول \"أندي\" مصادقة \"دانيل\" ابن \"ميولر\"، فيما يبحث \"لالو\" عن أدلة جنائية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 88189,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81013732,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Sinners & Saints",
+      "tmdb_name_en": "Sinners & Saints",
+      "tmdb_air_date": "2019-04-05",
+      "ar_name": "العُصاة والقدّيسون",
+      "ar_overview": "تسعى \"غابريلا\" و\"لالو\" لتحديد القاتل المشتبه به، ويتحدّث \"أنطونيو\" مع رجل أعمال سبق له أن قابل \"روبلز\"، وتلتقط \"مالو\" صورًا لاحتجاج عنيف.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 88189,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81015048,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Mueller Ribs",
+      "tmdb_name_en": "Mueller Ribs",
+      "tmdb_air_date": "2019-04-05",
+      "ar_name": "أضلاع ميولر",
+      "ar_overview": "يُخبر \"ميولر\" \"أندي\" بصداقته لـ\"أنطونيو\" و\"إيفان\"، ويُعلن حزب العمّال عن مرشّح جديد، وينصح \"لالو\" \"أوسفالدو\"، ويُحاور \"أنطونيو\" \"سابينس\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 88189,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 81015049,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Not Printing is Not Existing",
+      "tmdb_name_en": "Not Printing is Not Existing",
+      "tmdb_air_date": "2019-04-05",
+      "ar_name": "لا طباعة، لا جريدة",
+      "ar_overview": "يهدّد ارتفاع أسعار الطباعة المريب مستقبل \"فرينتي تيخوانا\"، ويمرّ \"لالو\" بمأزق بسبب \"أوسفالدو\"، ويظهر رابط بين \"أورينا\" والميثامفيتامين.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 88189,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 81015050,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "There are some people who you shouldn't mess with",
+      "tmdb_name_en": "There are some people who you shouldn't mess with",
+      "tmdb_air_date": "2019-04-05",
+      "ar_name": "ثمّة أشخاص لا يجدر بك العبث معهم",
+      "ar_overview": "تحقّق \"غابريلا\" و\"مالو\" في عمليّة تجارة مخدّرات محتملة، ويُحاور \"أندي\" \"ميولر\" حول \"تيموتو\" ومقتل عمّه، ويدافع \"لالو\" عن أفعاله.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 88189,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 81015051,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "Aftermath",
+      "tmdb_name_en": "Aftermath",
+      "tmdb_air_date": "2019-04-05",
+      "ar_name": "تداعيات الهجوم",
+      "ar_overview": "يُواجه صحفيّو \"فرينتي تيخوانا\" هجومًا، وتتّخذ \"فيدريكا\" قرارًا صادمًا، فيما يعرض \"ميولر\" توفير الحماية لـ\"أندي\"، وتتشاجر \"مالو\" مع \"أليكس\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 88189,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 81015052,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "We Will Not Be Silenced",
+      "tmdb_name_en": "We Will Not Be Silenced",
+      "tmdb_air_date": "2019-04-05",
+      "ar_name": "لن تُخرس أصواتنا",
+      "ar_overview": "تُخاطر \"غابريلا\" بتعقّب عملية تهريب المخدّرات وحدها، ويزور قائد النقابة \"أوربينا\" \"أنطونيو\"، وتبلغ \"لوسيا\" عن اتّجار جنسيّ محتمل بالأطفال.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 88189,
+      "season": 1,
+      "episode": 9,
+      "netflix_episode_id": 81015053,
+      "nf_season": 1,
+      "nf_episode": 9,
+      "nf_title_en": "The Journalist's Path",
+      "tmdb_name_en": "The Journalist's Path",
+      "tmdb_air_date": "2019-04-05",
+      "ar_name": "مهنة البحث عن المتاعب",
+      "ar_overview": "يتخفّى \"لالو\" ليساعد \"مالو\" و\"لوسيا\" في تغطية جرائم عصابة اتّجار بالجنس، وتعرض \"فيدريكا\" منزلها للبيع، ويجد \"أنطونيو\" مُشتبهًا به جديدًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 88189,
+      "season": 1,
+      "episode": 10,
+      "netflix_episode_id": 81015054,
+      "nf_season": 1,
+      "nf_episode": 10,
+      "nf_title_en": "The Photograph",
+      "tmdb_name_en": "The Photograph",
+      "tmdb_air_date": "2019-04-05",
+      "ar_name": "الصّورة",
+      "ar_overview": "تحاور \"غابريلا\" و\"فيدريكا\" سيّدة تقودهما إلى طفرة في التحقيق، ويتسبّب معرض \"أليكس\" الذي يعرض أعمال \"مالو\" في خلاف، وينصب \"أنطونيو\" فخًّا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 88189,
+      "season": 1,
+      "episode": 11,
+      "netflix_episode_id": 81015055,
+      "nf_season": 1,
+      "nf_episode": 11,
+      "nf_title_en": "Change is the Only Constant",
+      "tmdb_name_en": "Change is the Only Constan",
+      "tmdb_air_date": "2019-04-05",
+      "ar_name": "الثّابت الوحيد هو التّغيير",
+      "ar_overview": "يُصوّت الصحفيّون بشأن نشر نتائج تحقيقهم الصادم بالكامل، وتودّع \"فيدريكا\" الجميع، ويعرض \"ميولر\" وظيفةً على \"أندي\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

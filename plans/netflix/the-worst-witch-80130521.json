@@ -1,0 +1,885 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "the-worst-witch-80130521",
+  "netflix_id": "80130521",
+  "netflix_title_en": "The Worst Witch",
+  "netflix_title_ar": "",
+  "tmdb_tv": 69581,
+  "tmdb_name": "The Worst Witch",
+  "tmdb_popularity": 17.3648,
+  "tmdb_genres": [
+    "Kids",
+    "Mystery",
+    "Sci-Fi & Fantasy"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:05:21+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 47,
+    "disagree": 0,
+    "comparable": 47,
+    "pairs": 47,
+    "method": "english_title"
+  },
+  "stats": {
+    "to_fill": 47,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 51,
+    "mapped": 47
+  },
+  "entries": [
+    {
+      "tmdb_tv": 69581,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 80131268,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Tabby",
+      "tmdb_name_en": "Tabby",
+      "tmdb_air_date": "2017-01-18",
+      "ar_name": "القط \"تابي\"",
+      "ar_overview": "حان وقت اختيار طالبات السنة الأولى لرفقائهن من القطط، لكن الخوف من الطيران يجعل قط \"ميلدريد\"، \"تابي\"، مُساعدًا سيئًا.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 69581,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 80131269,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "New Girl",
+      "tmdb_name_en": "New Girl",
+      "tmdb_air_date": "2017-01-25",
+      "ar_name": "فتاة جديدة",
+      "ar_overview": "عندما تصل طالبة ذات شُهرة بمظهر كنجوم الروك وتروق لها \"ميلدريد\" مباشرة، تستغل \"إيثل\" صداقة الفتيات الناشئة لإثارة غيرة \"مود\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 69581,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 80131270,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Pond Life",
+      "tmdb_name_en": "Pond Life",
+      "tmdb_air_date": "2017-02-01",
+      "ar_name": "حياة المُستنقع",
+      "ar_overview": "عندما تحوّل تعويذة سارت على نحو خاطئ \"إيثل\" إلى خنزيرة، تنتقم بتحويل \"ميلدريد\" إلى ضفدعة، ويتعيّن على \"مود\" و\"إيند\" التعاون للعثور عليها.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 69581,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 80131271,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "The Great Wizard's Visit",
+      "tmdb_name_en": "The Great Wizard's Visit",
+      "tmdb_air_date": "2017-02-08",
+      "ar_name": "زيارة الساحر الأكبر",
+      "ar_overview": "تعجّ المدرسة بالإثارة بسبب زيارة \"الساحر الأكبر\" المفاجئة، وتكلّف المعلّمة \"كاكل\" \"ميلدريد\" بقيادة عرض جوي.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 69581,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 80131272,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "The Best Teacher",
+      "tmdb_name_en": "The Best Teacher",
+      "tmdb_air_date": "2017-02-15",
+      "ar_name": "أفضل معلمة",
+      "ar_overview": "تؤدي خطة \"ميلدريد\" لتحقيق أفضل نتيجة في اختبار التاريخ إلى نتيجة عكسية حين تحولها تعويذة حكمة إلى عجوز وترغمها على انتحال شخصية معلّمة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 69581,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 80131273,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "Maud's Big Mistake",
+      "tmdb_name_en": "Maud's Big Mistake",
+      "tmdb_air_date": "2017-02-22",
+      "ar_name": "غلطة \"مود\" الكبرى",
+      "ar_overview": "تستخدم \"مود\" الخائفة مسحوقًا للنسيان في أمسية الآباء حتى لا يتذكر أحد أخطاءها... ولكن على إثر ذلك، تنسى \"ميلدريد\" صداقتهما.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 69581,
+      "season": 1,
+      "episode": 9,
+      "netflix_episode_id": 80131274,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "The First Witch",
+      "tmdb_name_en": "The First Witch",
+      "tmdb_air_date": "2017-03-01",
+      "ar_name": "الساحرة الأولى",
+      "ar_overview": "عندما تُوزّع دعوات اجتماع الساحرات للسنة الأولى، لا تشعر \"ميلدريد\" بانتمائها للاجتماع إلا بعد حدوث تطور مرعب يجبرها على تغيير رأيها.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 69581,
+      "season": 1,
+      "episode": 10,
+      "netflix_episode_id": 80131275,
+      "nf_season": 1,
+      "nf_episode": 9,
+      "nf_title_en": "Spelling Bee",
+      "tmdb_name_en": "Spelling Bee",
+      "tmdb_air_date": "2017-03-08",
+      "ar_name": "إلقاء التعويذات",
+      "ar_overview": "تتصرف \"هاردبروم\"، المعلّمة القادرة على التنافس، بقسوة عندما تأتي مدرسة منافسة إلى أكاديمية \"كاكل\" للتنافس في \"إلقاء التعاويذ السنوية\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 69581,
+      "season": 1,
+      "episode": 11,
+      "netflix_episode_id": 80131276,
+      "nf_season": 1,
+      "nf_episode": 10,
+      "nf_title_en": "The Mists of Time",
+      "tmdb_name_en": "The Mists of Time",
+      "tmdb_air_date": "2017-03-15",
+      "ar_name": "الأزمان الغابرة",
+      "ar_overview": "يؤدي ضباب كثيف إلى إغلاق المدرسة، وتتسلّل \"ميلدريد\" و\"إيثل\" للعثور على قطة ضائعة لتجدا أن الأكاديمية تغيّرت بشكلٍ كبير بعد عودتهما.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 69581,
+      "season": 1,
+      "episode": 12,
+      "netflix_episode_id": 80131277,
+      "nf_season": 1,
+      "nf_episode": 11,
+      "nf_title_en": "Out of Bounds",
+      "tmdb_name_en": "Out of Bounds",
+      "tmdb_air_date": "2017-03-22",
+      "ar_name": "خارج حدود المسموح",
+      "ar_overview": "بينما تركز طالبات السنة الأولى على اختبارات آخر العام، تستميت \"إيثل\" لمعرفة حقيقة \"ميلدريد\" والمعلّمة \"كاكل\"، وسرّ مدرسيّ خطير.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 69581,
+      "season": 1,
+      "episode": 13,
+      "netflix_episode_id": 80131278,
+      "nf_season": 1,
+      "nf_episode": 12,
+      "nf_title_en": "The Worst Headmistress",
+      "tmdb_name_en": "The Worst Headmistress",
+      "tmdb_air_date": "2017-03-29",
+      "ar_name": "أسوأ مديرة",
+      "ar_overview": "مع تولّي مديرة جديدة مثيرة للخوف القيادة، تخيم أجواء أكثر قتامة على الأكاديمية... فهل تكون \"أسوأ\" ساحرة في المدرسة هي أفضل فرصة للنجاة؟",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 69581,
+      "season": 2,
+      "episode": 1,
+      "netflix_episode_id": 80131361,
+      "nf_season": 2,
+      "nf_episode": 1,
+      "nf_title_en": "Tortoise Trouble",
+      "tmdb_name_en": "Tortoise Trouble",
+      "tmdb_air_date": "2018-01-08",
+      "ar_name": "مشكلة السلحفاة",
+      "ar_overview": "أثناء حفل استقبال الأكاديميّة لطالبات السنة الأولى، تسجل \"ميلدريد\" دخولًا كارثيًّا، ومن ثمّ تُدمّر جزءًا من المدرسة عن طريق الخطأ!",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 69581,
+      "season": 2,
+      "episode": 2,
+      "netflix_episode_id": 80131362,
+      "nf_season": 2,
+      "nf_episode": 2,
+      "nf_title_en": "The Friendship Trap",
+      "tmdb_name_en": "The Friendship Trap",
+      "tmdb_air_date": "2018-01-15",
+      "ar_name": "شَرَك الصداقة",
+      "ar_overview": "تدمج تعويذة سحريّة قويّة بين \"ميلدريد\" و\"إيثل\" إلى أن يحدث بينهما وفاق، وتحثّ معلّمة الفنون الجديدة الجذّابة الفتيات على الإبداع.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 69581,
+      "season": 2,
+      "episode": 3,
+      "netflix_episode_id": 80131363,
+      "nf_season": 2,
+      "nf_episode": 3,
+      "nf_title_en": "Ethel Everywhere",
+      "tmdb_name_en": "Ethel Everywhere",
+      "tmdb_air_date": "2018-01-22",
+      "ar_name": "إيثل في كلّ مكان",
+      "ar_overview": "بينما تبحث \"ميلدريد\" وصديقاتها عن حجر الأساس المفقود، تستعين \"إيثل\" الطموحة بالسحر لأجل استنساخ نفسها... وتحدث نتائج مثيرة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 69581,
+      "season": 2,
+      "episode": 4,
+      "netflix_episode_id": 80131364,
+      "nf_season": 2,
+      "nf_episode": 4,
+      "nf_title_en": "The Extraordinary Esper Vespertilio",
+      "tmdb_name_en": "The Extraordinary Esper Vespertilio",
+      "tmdb_air_date": "2018-01-29",
+      "ar_name": "إيسبر فيسبتيليو الاستثنائية",
+      "ar_overview": "تساعد الآنسة \"مولد\" \"ميلدريد\" بسحرها، وتكشف \"بياتريس\" مصدر عطاسها. بينما يحتفظ أكبر مشجّعي إحدى الساحرات المشهورات بسرّ عظيم.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 69581,
+      "season": 2,
+      "episode": 5,
+      "netflix_episode_id": 80131365,
+      "nf_season": 2,
+      "nf_episode": 5,
+      "nf_title_en": "Mildred's Family Tree",
+      "tmdb_name_en": "Mildred’s Family Tree",
+      "tmdb_air_date": "2018-02-05",
+      "ar_name": "شجرة عائلة ميلدريد",
+      "ar_overview": "تُرسَل \"ميلدريد\" في مهمّة دراسية بحثًا عن والدها الذي لم تقابله قطّ، وتتحرّق الآنسة \"دريل\" شوقًا إلى اليوم الرياضي... ولكنّ \"مود\" تخشاه.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 69581,
+      "season": 2,
+      "episode": 6,
+      "netflix_episode_id": 80131366,
+      "nf_season": 2,
+      "nf_episode": 6,
+      "nf_title_en": "Bat Girl",
+      "tmdb_name_en": "Bat Girl",
+      "tmdb_air_date": "2018-02-12",
+      "ar_name": "الفتاة الخفاش",
+      "ar_overview": "يُفسد أحد المقالب متعة الجميع، حيث تواجه \"إيند\" أمر فصلها... فهل بإمكان \"ميلدريد\" ترويض خيالها الجامح لإنقاذ صديقتها؟",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 69581,
+      "season": 2,
+      "episode": 7,
+      "netflix_episode_id": 80131367,
+      "nf_season": 2,
+      "nf_episode": 7,
+      "nf_title_en": "Hollow Wood",
+      "tmdb_name_en": "Hollow Wood",
+      "tmdb_air_date": "2018-02-19",
+      "ar_name": "غابة هولو",
+      "ar_overview": "تُقدم طالبات الفرقة الثانية بشجاعة على دخول \"غابة هولو\" المخيفة لجمع مكوّنات الجرعة، بينما تعود \"أزميريلدا\" إلى الأكاديميّة لزيارة شقيقاتها.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 69581,
+      "season": 2,
+      "episode": 8,
+      "netflix_episode_id": 80131368,
+      "nf_season": 2,
+      "nf_episode": 8,
+      "nf_title_en": "Miss Cackle's Birthday",
+      "tmdb_name_en": "Miss Cackle's Birthday",
+      "tmdb_air_date": "2018-02-26",
+      "ar_name": "عيد ميلاد الآنسة كاكل",
+      "ar_overview": "لا تزال استعدادات الاحتفال بعيد ميلاد الآنسة \"كاكل\" جارية، ويتوقّف مستقبل المدرسة على نجاحها... وهنا يأتي دور \"مود\" الغاضبة، على نطاق صغير!",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 69581,
+      "season": 2,
+      "episode": 9,
+      "netflix_episode_id": 80131369,
+      "nf_season": 2,
+      "nf_episode": 9,
+      "nf_title_en": "Miss Softbroom",
+      "tmdb_name_en": "Miss Softbroom",
+      "tmdb_air_date": "2018-03-05",
+      "ar_name": "الآنسة ليّنة القلب",
+      "ar_overview": "تستحضر \"بياتريس\" تعويذة لتحويل الآنسة \"هاردبروم\" إلى صاحبة قلب طيّب، وذلك في ظلّ ابتعاد الآنسة \"كاكل\" واقتراب التفتيش المدرسيّ المهمّ.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 69581,
+      "season": 2,
+      "episode": 10,
+      "netflix_episode_id": 80131370,
+      "nf_season": 2,
+      "nf_episode": 10,
+      "nf_title_en": "A New Dawn",
+      "tmdb_name_en": "A New Dawn",
+      "tmdb_air_date": "2018-03-12",
+      "ar_name": "فجر جديد",
+      "ar_overview": "تنقشع سُحب العاصفة لتكشف عن بصيص أمل، إذ يبدو أنّ مجيء الآنسة \"بنتانغل\" هو لتعليم بعض أساليب السحر الحديث... وربّما تتولّى إدارة المدرسة!",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 69581,
+      "season": 2,
+      "episode": 11,
+      "netflix_episode_id": 80131371,
+      "nf_season": 2,
+      "nf_episode": 11,
+      "nf_title_en": "Love at First Sight",
+      "tmdb_name_en": "Love at First Sight",
+      "tmdb_air_date": "2018-03-19",
+      "ar_name": "حُبّ من النظرة الأولى",
+      "ar_overview": "تضع \"ميلدريد\" جرعة حبّ في شراب الآنسة \"بات\" لكنّها تعطيها عن طريق الخطأ لجميع المدرّسين. وفي مكان آخر، تكشف \"إيثل\" عن خطّة مدهشة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 69581,
+      "season": 2,
+      "episode": 13,
+      "netflix_episode_id": 80131373,
+      "nf_season": 2,
+      "nf_episode": 13,
+      "nf_title_en": "The Big Freeze",
+      "tmdb_name_en": "The Big Freeze (2)",
+      "tmdb_air_date": "2018-03-26",
+      "ar_name": "الصّقيع العظيم",
+      "ar_overview": "مع نشوب أزمة في الأكاديميّة، وصديقاتها مُحاصرات في حالة تجمّد تامّ، تفكّر \"ميلدريد\" في التضحية بنفسها لإنقاذ الموقف.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 69581,
+      "season": 3,
+      "episode": 1,
+      "netflix_episode_id": 81014308,
+      "nf_season": 3,
+      "nf_episode": 1,
+      "nf_title_en": "The Wishing Star",
+      "tmdb_name_en": "The Wishing Star",
+      "tmdb_air_date": "2019-01-07",
+      "ar_name": "نجمة التمنّي",
+      "ar_overview": "تبدأ \"ميلدريد\" الفصل الدراسي الجديد وهي تتمتع بقدر عالٍ من المهارة والثقة، بيد أنها تتعثّر عندما تحاول الفوز في مسابقة طيران ذات جائزة خاصة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 69581,
+      "season": 3,
+      "episode": 2,
+      "netflix_episode_id": 81014309,
+      "nf_season": 3,
+      "nf_episode": 2,
+      "nf_title_en": "Double Hubble",
+      "tmdb_name_en": "Double Hubble",
+      "tmdb_air_date": "2019-01-14",
+      "ar_name": "الآنسة هابل في ورطة",
+      "ar_overview": "تُبدي بعض الساحرات ترحيبًا أكثر من غيرهن عندما تُكلّف \"جولي\"، والدة \"ميلدريد\" غير الساحرة، بالعمل كمدرِّسة جديدة للفنون في المدرسة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 69581,
+      "season": 3,
+      "episode": 3,
+      "netflix_episode_id": 81014310,
+      "nf_season": 3,
+      "nf_episode": 3,
+      "nf_title_en": "Magic Mum",
+      "tmdb_name_en": "Magic Mum",
+      "tmdb_air_date": "2019-01-21",
+      "ar_name": "أمّي ساحرة",
+      "ar_overview": "إثر تحويل والدتها إلى ساحرة، تشعر \"ميلدريد\" بالقلق من أن تكون قد ارتكبت خطأً، وتتدرّب \"بياتريس\" مع الآنسة \"تابيوكا\" وتخبز وصفة قول الحقيقة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 69581,
+      "season": 3,
+      "episode": 4,
+      "netflix_episode_id": 81014311,
+      "nf_season": 3,
+      "nf_episode": 4,
+      "nf_title_en": "The Swamp Troll",
+      "tmdb_name_en": "The Swamp Troll",
+      "tmdb_air_date": "2019-01-28",
+      "ar_name": "وحش المستنقع",
+      "ar_overview": "يَخرج سحر \"جولي\" المستحدث قليلًا عن نطاق السيطرة، بينما تستشيط \"إيثل\" غضبًا لدرجة تحويل نفسها إلى \"وحش المستنقع\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 69581,
+      "season": 3,
+      "episode": 5,
+      "netflix_episode_id": 81014312,
+      "nf_season": 3,
+      "nf_episode": 5,
+      "nf_title_en": "The Owl and the Pussycat",
+      "tmdb_name_en": "The Owl and the Pussycat",
+      "tmdb_air_date": "2019-02-04",
+      "ar_name": "البومة والقطّ",
+      "ar_overview": "يمتلك بومٌ حكيم الحل لمشكلتين مختلفتين وهما حاجة \"بياتريس\" للمساعدة في اجتياز اختبار التعويذات السحرية والاختفاء البطيء لقطّة \"مود\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 69581,
+      "season": 3,
+      "episode": 6,
+      "netflix_episode_id": 81014313,
+      "nf_season": 3,
+      "nf_episode": 6,
+      "nf_title_en": "The Game",
+      "tmdb_name_en": "The Game",
+      "tmdb_air_date": "2019-02-11",
+      "ar_name": "اللعبة المروّعة",
+      "ar_overview": "تقع المدرسة بأسرها تحت تأثير تعويذة لعبة جديدة مسببة للإدمان مع آثار جانبية خطيرة، فيما تختفي طالبات ومعلمون ليصبح الجميع في عداد المفقودين.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 69581,
+      "season": 3,
+      "episode": 7,
+      "netflix_episode_id": 81014314,
+      "nf_season": 3,
+      "nf_episode": 7,
+      "nf_title_en": "Bad Magic",
+      "tmdb_name_en": "Bad Magic",
+      "tmdb_air_date": "2019-02-18",
+      "ar_name": "تعويذة محظورة",
+      "ar_overview": "يثير اعتراف المُذنبة \"ميلدريد\" بشأن سرقتها للآنسة \"هاردبروم\" ذكريات صداقةٍ مشؤومة... ويحدث خطأ فادح.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 69581,
+      "season": 3,
+      "episode": 8,
+      "netflix_episode_id": 81014315,
+      "nf_season": 3,
+      "nf_episode": 8,
+      "nf_title_en": "The Cackle Run",
+      "tmdb_name_en": "The Cackle Run",
+      "tmdb_air_date": "2019-02-25",
+      "ar_name": "السباق الثلاثي",
+      "ar_overview": "تعود \"إنديجو مون\" إلى الأكاديمية، غير مدركة بمرور 30 عامًا منذ أن تحوّلت إلى حجر، بينما تستيقظ \"كلاريس\"وهي تعاني من \"بثرة قلق\" مزعجة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 69581,
+      "season": 3,
+      "episode": 9,
+      "netflix_episode_id": 81014316,
+      "nf_season": 3,
+      "nf_episode": 9,
+      "nf_title_en": "Star Struck",
+      "tmdb_name_en": "Star Struck",
+      "tmdb_air_date": "2019-03-04",
+      "ar_name": "نجمة في عالم السحر",
+      "ar_overview": "تُلقي \"إيند\" تعويذة على والدتها المشهورة لكي تتمكن من قضاء مزيد من الوقت معها، وتحاول \"إنديجو\" التأقلم والاندماج ولكنها تفشل، فتلوذ بالفرار.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 69581,
+      "season": 3,
+      "episode": 10,
+      "netflix_episode_id": 81014317,
+      "nf_season": 3,
+      "nf_episode": 10,
+      "nf_title_en": "Finding Joy",
+      "tmdb_name_en": "Finding Joy",
+      "tmdb_air_date": "2019-03-11",
+      "ar_name": "البحث عن جوي",
+      "ar_overview": "تُبدع \"ميلدريد\" في الحيلولة دون شعور \"إنديجو\" بالحزن الشديد، بينما يتعمّق التوتر بين الآنسة \"تابيوكا\" وابنتها في يوم وجبة منتصف الصيف.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 69581,
+      "season": 3,
+      "episode": 11,
+      "netflix_episode_id": 81014318,
+      "nf_season": 3,
+      "nf_episode": 11,
+      "nf_title_en": "The Broomstick Uprising",
+      "tmdb_name_en": "The Broomstick Uprising",
+      "tmdb_air_date": "2019-03-18",
+      "ar_name": "إحياء المكانس",
+      "ar_overview": "في مواجهة فوضى منتشرة قبل اختبار \"إنديجو\"، تسحر \"ميلدريد\" مِكنَسة، وتُحدِث ثورة، بينما تصل ساحرة غامضة للبحث عن كلبها.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 69581,
+      "season": 4,
+      "episode": 1,
+      "netflix_episode_id": 81117011,
+      "nf_season": 4,
+      "nf_episode": 1,
+      "nf_title_en": "The Three Impossibilities",
+      "tmdb_name_en": "The Three Impossibilities",
+      "tmdb_air_date": "2020-01-27",
+      "ar_name": "المستحيلات الثلاثة",
+      "ar_overview": "يؤدّي تطفل \"إيثل\" إلى ظهور \"ميلدريد\" بشكل جديد صادم… ولكي تستعيد شكلها الأصلي، عليها إكمال المستحيلات الثلاثة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 69581,
+      "season": 4,
+      "episode": 2,
+      "netflix_episode_id": 81117012,
+      "nf_season": 4,
+      "nf_episode": 2,
+      "nf_title_en": "Gertrude the Great",
+      "tmdb_name_en": "Gertrude the Great",
+      "tmdb_air_date": "2020-02-03",
+      "ar_name": "غيرترود العظيمة",
+      "ar_overview": "بدأت مسابقة رئيسة الطالبات، وأول تحدٍّ تواجهه المرشّحتان هو استدعاء \"المُساعد المتصاعد\"، وهو الحيوان الذي يسكن داخل كلّ منهما.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 69581,
+      "season": 4,
+      "episode": 3,
+      "netflix_episode_id": 81117013,
+      "nf_season": 4,
+      "nf_episode": 3,
+      "nf_title_en": "Happy Birthday, Indigo Moon",
+      "tmdb_name_en": "Happy Birthday, Indigo Moon",
+      "tmdb_air_date": "2020-02-10",
+      "ar_name": "عيد ميلاد سعيد يا إنديغو مون",
+      "ar_overview": "حان عيد ميلاد \"إنديغو\"، التي تكبر أسرع من المتوقع. وفي مكان آخر من الأكاديمية، تسوء الأمور بسبب تعويذة مساعدة \"إيزي\" للشعور بأنها في منزلها.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 69581,
+      "season": 4,
+      "episode": 4,
+      "netflix_episode_id": 81117014,
+      "nf_season": 4,
+      "nf_episode": 4,
+      "nf_title_en": "Enid Nightshade, Superstar",
+      "tmdb_name_en": "Enid Nightshade, Superstar",
+      "tmdb_air_date": "2020-02-17",
+      "ar_name": "إيند نايتشيد، النجمة اللامعة",
+      "ar_overview": "بينما تفكّر \"إيند\" في أمر الانضمام إلى أمها المشهورة في الجولة الموسيقية، تستعدّ \"ميلدريد\" للمرحلة الثانية من المسابقة، وهي المناظرة الكبرى.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 69581,
+      "season": 4,
+      "episode": 5,
+      "netflix_episode_id": 81117015,
+      "nf_season": 4,
+      "nf_episode": 5,
+      "nf_title_en": "The Forbidden Tree",
+      "tmdb_name_en": "The Forbidden Tree",
+      "tmdb_air_date": "2020-02-24",
+      "ar_name": "الشجرة المحرّمة",
+      "ar_overview": "تقطع \"إيثل\" شجرة مميّزة لتفوز بتحدٍّ تحت عنوان الطبيعة فتتسبّب في غضب الغابة للغاية، فيما تُعِدّ \"مابل\" مخفوقًا صحيًّا جديدًا لذيذًا للغاية.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 69581,
+      "season": 4,
+      "episode": 6,
+      "netflix_episode_id": 81117016,
+      "nf_season": 4,
+      "nf_episode": 6,
+      "nf_title_en": "Maud's Magical Make-over",
+      "tmdb_name_en": "Maud's Magical Make-over",
+      "tmdb_air_date": "2020-03-02",
+      "ar_name": "تحسينات مود السحرية",
+      "ar_overview": "بعدما تختار \"ميلدريد\" \"إيند\" لتكون نائبةً لها، تحوّل \"مود\" الجريحة شخصيتها بمساعدة جرعة سرّية من تعويذة \"الروعة\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 69581,
+      "season": 4,
+      "episode": 7,
+      "netflix_episode_id": 81117017,
+      "nf_season": 4,
+      "nf_episode": 7,
+      "nf_title_en": "The Crystal Lake",
+      "tmdb_name_en": "The Crystal Lake",
+      "tmdb_air_date": "2020-03-09",
+      "ar_name": "بحيرة الكريستال",
+      "ar_overview": "يستدرج عرض مُغرٍ لرؤية المستقبل \"ميلدريد\" إلى البحيرة، لكنها ليست الوحيدة هناك، فيما ترسل الآنسة \"هيمبنيتل\" \"إيند\" في مأمورية مهمّة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 69581,
+      "season": 4,
+      "episode": 8,
+      "netflix_episode_id": 81117018,
+      "nf_season": 4,
+      "nf_episode": 8,
+      "nf_title_en": "Enid's Last Race",
+      "tmdb_name_en": "Enid's Last Race",
+      "tmdb_air_date": "2020-03-16",
+      "ar_name": "سباق إيند الأخير",
+      "ar_overview": "عند حلول يوم تصفيات مسابقة \"ألعاب السحرة العالمية\"، تدلي \"إيند\" المحطّمة باعتراف للآنسة \"دريل\"، ثم تتّخذ قرارًا مصيريًا… تُرى ماذا ستفعل؟",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 69581,
+      "season": 4,
+      "episode": 9,
+      "netflix_episode_id": 81117019,
+      "nf_season": 4,
+      "nf_episode": 9,
+      "nf_title_en": "Mildred the Detective",
+      "tmdb_name_en": "Mildred the Detective",
+      "tmdb_air_date": "2020-03-23",
+      "ar_name": "المحققة ميلدريد",
+      "ar_overview": "تحدث أشياء غريبة في جميع أنحاء المدرسة، ولكن مَن المتسبّب فيها؟ لذا، ستحظى بالشارة القادمة الفتاةُ التي تتمكّن من تحديد هويّة الفاعل.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 69581,
+      "season": 4,
+      "episode": 10,
+      "netflix_episode_id": 81117020,
+      "nf_season": 4,
+      "nf_episode": 10,
+      "nf_title_en": "A Witch in Time",
+      "tmdb_name_en": "A Witch in Time",
+      "tmdb_air_date": "2020-03-30",
+      "ar_name": "ساحرة عبر الزمن",
+      "ar_overview": "بينما تخوض \"ميلدريد\" تحدّيًا ثلاثيًّا وتخشى من أن تصبح \"إيثل\" رئيسة الطالبات، تشعر باليأس وتخرق القواعد كي تعود بالزمن… فهل تنكشف فعلتها؟",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 69581,
+      "season": 4,
+      "episode": 11,
+      "netflix_episode_id": 81117021,
+      "nf_season": 4,
+      "nf_episode": 11,
+      "nf_title_en": "Grounded",
+      "tmdb_name_en": "Grounded",
+      "tmdb_air_date": "2020-04-06",
+      "ar_name": "حجر الأصل",
+      "ar_overview": "تسافر \"ميلدريد\" المتوتّرة إلى مزرعة \"إيزي\" لتهدئة أعصابها، لكنها تكتشف أنّ سحرها توقّف عن العمل، فيما تثير \"إيثل\" المشاكل في المدرسة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 69581,
+      "season": 4,
+      "episode": 12,
+      "netflix_episode_id": 81117022,
+      "nf_season": 4,
+      "nf_episode": 12,
+      "nf_title_en": "The Witching Hour Pt 1",
+      "tmdb_name_en": "The Witching Hour (1)",
+      "tmdb_air_date": "2020-04-13",
+      "ar_name": "الساعة السحرية، جزء 1",
+      "ar_overview": "يتسبّب انضمام \"ميلدريد\" إلى التحدّي الأخير لاختيار أفضل تعويذة جديدة بعواقب وخيمة تنعكس على الآنسة \"كاكل\"، وعلى \"ميلدريد\" أيضًا.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 69581,
+      "season": 4,
+      "episode": 13,
+      "netflix_episode_id": 81117023,
+      "nf_season": 4,
+      "nf_episode": 13,
+      "nf_title_en": "The Witching Hour Pt 2",
+      "tmdb_name_en": "The Witching Hour (2)",
+      "tmdb_air_date": "2020-04-20",
+      "ar_name": "الساعة السحرية، جزء 2",
+      "ar_overview": "بات مصير المدرسة غير واضح المعالم، فتتّحد \"ميلدريد\" مع صديقاتها لإنقاذ الموقف والتصدّي لخصمٍ معروف… فهل يحالفهنّ النصر؟",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

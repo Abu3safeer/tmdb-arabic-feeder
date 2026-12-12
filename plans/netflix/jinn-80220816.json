@@ -1,0 +1,128 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "jinn-80220816",
+  "netflix_id": "80220816",
+  "netflix_title_en": "Jinn",
+  "netflix_title_ar": "",
+  "tmdb_tv": 88589,
+  "tmdb_name": "Jinn",
+  "tmdb_popularity": 1.8777,
+  "tmdb_genres": [
+    "Drama",
+    "Sci-Fi & Fantasy"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:06:13+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 5,
+    "disagree": 0,
+    "comparable": 5,
+    "pairs": 5,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 5,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 5,
+    "mapped": 5
+  },
+  "entries": [
+    {
+      "tmdb_tv": 88589,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 80226636,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Strange Whispers",
+      "tmdb_name_en": "Strange Whispers",
+      "tmdb_air_date": "2019-06-13",
+      "ar_name": "همسات مُريبة",
+      "ar_overview": "حين تنتهي رحلة مدرسيّة إلى مدينة \"البتراء\" بكارثة، يشكّ بعض الطلاب في أنّ قوًى خارقة وراء ذلك. وفي منزل \"ميرا\"، يظهر فتًى غامض أمامها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 88589,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 80234750,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Magic Sand",
+      "tmdb_name_en": "Magic Sand",
+      "tmdb_air_date": "2019-06-13",
+      "ar_name": "الرمال السحريّة",
+      "ar_overview": "يظهر \"كيراس\" أمام \"ميرا\" ثانيةً ويطلب مساعدتها في إيقاف الجنّيّة الشريرة بكلّ سرّيّة وسرعة، قبل أن يعبر المزيد من بني جنسها إلى عالم البشر.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 88589,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 80234751,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "A Dangerous Funny Feeling",
+      "tmdb_name_en": "A Dangerous Funny Feeling",
+      "tmdb_air_date": "2019-06-13",
+      "ar_name": "شعور ممتع وخطير",
+      "ar_overview": "تكثّف \"ميرا\" و\"كيراس\" جهودهما للعثور على الشخص الذي استدعى الجنّيّة الشرّيرة، ويخطّط \"فهد\" لمفاجأة \"ميرا\" في حفل عيد ميلادها لإصلاح الأمور.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 88589,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 80234752,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "#JinnHunter",
+      "tmdb_name_en": "#JinnHunter",
+      "tmdb_air_date": "2019-06-13",
+      "ar_name": "#الباحث_عن_جن",
+      "ar_overview": "في \"البتراء\"، تعرف الأستاذة \"علا\" و\"عمر\" بشأن فتًى مفقود يشبه \"كيراس\" تمامًا. وفي ظروف غامضة، تجد \"ميرا\" نفسها أيضًا في \"المدينة الورديّة\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 88589,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 80234753,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Careful What You Wish For",
+      "tmdb_name_en": "Careful What You Wish For",
+      "tmdb_air_date": "2019-06-13",
+      "ar_name": "احذر مما تتمناه",
+      "ar_overview": "تُحاول \"فيرا\" إقناع \"ياسين\" بترك كلّ شيء والاتّحاد معها، لكنّ \"ميرا\" تفعل ما بوسعها لمنعه وإنقاذ روحه... فهل تتمكّن من ذلك؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

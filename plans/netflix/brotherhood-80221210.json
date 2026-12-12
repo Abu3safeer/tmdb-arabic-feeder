@@ -1,0 +1,290 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "brotherhood-80221210",
+  "netflix_id": "80221210",
+  "netflix_title_en": "Brotherhood",
+  "netflix_title_ar": "",
+  "tmdb_tv": 94696,
+  "tmdb_name": "Brotherhood",
+  "tmdb_popularity": 5.4783,
+  "tmdb_genres": [
+    "Drama",
+    "Action & Adventure"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:06:15+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 14,
+    "disagree": 0,
+    "comparable": 14,
+    "pairs": 14,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 14,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 14,
+    "mapped": 14
+  },
+  "entries": [
+    {
+      "tmdb_tv": 94696,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 80235594,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Right is Right",
+      "tmdb_name_en": "Right is Right",
+      "tmdb_air_date": "2019-10-25",
+      "ar_name": "لا يصحّ إلا الصحيح",
+      "ar_overview": "تعمد محامية إلى خرق القانون من أجل إنقاذ شقيقها الذي لم تره منذ عشرين عامًا، بعد علمها بتعرضه للتعذيب الوحشي في السجن.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 94696,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 80988131,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "I Got You",
+      "tmdb_name_en": "I Got You",
+      "tmdb_air_date": "2019-10-25",
+      "ar_name": "الثقة مفتاح النجاة",
+      "ar_overview": "تكلِّف \"أندرادي\" \"كريستينا\" بأن تصبح محامية \"إدسون\" الجديدة حتى تتمكّن بعد ذلك من التقرّب منه، ومعرفة مكان \"سكافنجر\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 94696,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 80988132,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Rat Trap",
+      "tmdb_name_en": "Rat Trap",
+      "tmdb_air_date": "2019-10-25",
+      "ar_name": "المصيدة",
+      "ar_overview": "تأخذ \"الأخوية\" \"كريستينا\" إلى منزل آمن، حيث يقوم أفرادها بعمل استجواب للتأكد من شكوكهم حول هويّة الواشي الجديد.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 94696,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 80988133,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "One-Way Ticket",
+      "tmdb_name_en": "One-Way Ticket",
+      "tmdb_air_date": "2019-10-25",
+      "ar_name": "طريق اللاعودة",
+      "ar_overview": "تلتقط \"كريستينا\" صورًا من صفحات دفتر ملاحظات تخبئه \"دارلين\" في مكان مُقفل إذ يتضمّن مسوّدة لسرقة مخطّطة، ويبدأ \"مارسيل\" بالعمل مع \"الأخوية\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 94696,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 80988134,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "What Brothers Are For",
+      "tmdb_name_en": "What Brothers Are For",
+      "tmdb_air_date": "2019-10-25",
+      "ar_name": "تضحية الأشقاء",
+      "ar_overview": "تحاول \"الأخوية\" تنفيذ السرقة، أثناء حضور \"أندرادي\" لمؤتمر صحفي، وتُكلَّف \"كريستينا\" بمهمّة التنقيب عن نفق الهروب من السجن.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 94696,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 80988135,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "Decision",
+      "tmdb_name_en": "Decision",
+      "tmdb_air_date": "2019-10-25",
+      "ar_name": "قرار مصيري",
+      "ar_overview": "تجد الشرطة أدلّة في موقع الجريمة، وتُجبَر \"كريستينا\" على عقد اتفاق جديد مع \"أندرادي\"، وتعدّ \"الأخوية\" لانفجار يتزامن مع الفوز بكأس العالم.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 94696,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 80988136,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "Blood on your hands",
+      "tmdb_name_en": "Blood on your Hands",
+      "tmdb_air_date": "2019-10-25",
+      "ar_name": "يدان ملطختان بالدماء",
+      "ar_overview": "تقتحم الشرطة المنزل الآمن، وتتزايد شكوك \"دارلين\" حول \"كريستينا\" و\"مارسيل\"، فيما تضع \"كريستينا\" خطّة جريئة للإبلاغ عن \"الأخوية\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 94696,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 80988137,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "My Word is my Bond",
+      "tmdb_name_en": "My Word is my Bond",
+      "tmdb_air_date": "2019-10-25",
+      "ar_name": "الوفاء بالعهد",
+      "ar_overview": "تنقلب \"دارلين\" ضدّ \"كريستينا\" التي تقدم لها بدورها شيئًا ترغب فيه بشدّة، فيما يُزَج بـ\"إدسون\" في السجن مجدّدًا ويتحدّى \"سكافنجر\" في مبارزة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 94696,
+      "season": 2,
+      "episode": 1,
+      "netflix_episode_id": 81170478,
+      "nf_season": 2,
+      "nf_episode": 1,
+      "nf_title_en": "Ties",
+      "tmdb_name_en": "Ties",
+      "tmdb_air_date": "2022-05-11",
+      "ar_name": "روابط",
+      "ar_overview": "مترنّحًا بعد إراقة الدماء، يلتقي \"إدسون\" بـ\"غوميز\" الذي يضع مطالب صعبة. ولمساعدة الجماعة، تُجبر \"كريستينا\" على تسوية الأمور مع \"دارلين\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 94696,
+      "season": 2,
+      "episode": 2,
+      "netflix_episode_id": 81170479,
+      "nf_season": 2,
+      "nf_episode": 2,
+      "nf_title_en": "Just Dust",
+      "tmdb_name_en": "Just Dust",
+      "tmdb_air_date": "2022-05-11",
+      "ar_name": "مجرّد غبار",
+      "ar_overview": "يضاعف \"غوميز\" تهديده عقب سماعه عن \"ماتوس\"، وتقوم \"كريستينا\" بإقناع \"دارلين\" بتجربة طرق جديدة ثم تواجه ماضيها حين تخططان لسرقة المدّعي العام.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 94696,
+      "season": 2,
+      "episode": 3,
+      "netflix_episode_id": 81170480,
+      "nf_season": 2,
+      "nf_episode": 3,
+      "nf_title_en": "Two Weights, Two Measures",
+      "tmdb_name_en": "Two Weights, Two Measures",
+      "tmdb_air_date": "2022-05-11",
+      "ar_name": "غش في الكيل والميزان",
+      "ar_overview": "بينما تكافح \"دارلين\" لتفريغ حمولة المخدّرات، يقوم \"إيفان\" بدفع \"كريستينا\" لتسوية الأمور مع \"أوسيز\"، إلّا أن أفكارها لا تعجب القيادة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 94696,
+      "season": 2,
+      "episode": 4,
+      "netflix_episode_id": 81170482,
+      "nf_season": 2,
+      "nf_episode": 4,
+      "nf_title_en": "Like Garbage",
+      "tmdb_name_en": "Like Garbage",
+      "tmdb_air_date": "2022-05-11",
+      "ar_name": "كالقمامة",
+      "ar_overview": "تكشف \"كريستينا\" حقيقة أمر \"فايسكا\" لكسب \"زيكا\" إلى صفها، وتنفّذ \"دارلين\" و\"كريستينا\" خطة الهروب بعد مراقبة \"غوميز\"، لكن تلوح مأساة في الأفق.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 94696,
+      "season": 2,
+      "episode": 5,
+      "netflix_episode_id": 81170483,
+      "nf_season": 2,
+      "nf_episode": 5,
+      "nf_title_en": "Sentence",
+      "tmdb_name_en": "Sentence",
+      "tmdb_air_date": "2022-05-11",
+      "ar_name": "محاكمات",
+      "ar_overview": "يعطي \"غوميز\" الغاضب الحرّاس أمرًا مرعبًا، ويقوم \"إدسون\" بوضع \"دارلين\" و\"كريستينا\" في مواجهة بعضهما، فيما يستمر \"مارسيل\" في مساعدة الشرطة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 94696,
+      "season": 2,
+      "episode": 6,
+      "netflix_episode_id": 81170484,
+      "nf_season": 2,
+      "nf_episode": 6,
+      "nf_title_en": "Siblings",
+      "tmdb_name_en": "Siblings",
+      "tmdb_air_date": "2022-05-11",
+      "ar_name": "إخوة وأخوات",
+      "ar_overview": "حين يصبح \"إدسون\" مستهدفًا وحياته معرّضة للخطر، يخطّط لمواجهة عنيفة مع فرقة \"غوميز\"، بينما تثبت \"كريستينا\" نهائيًّا لمَن يكمن ولاؤها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

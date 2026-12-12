@@ -1,0 +1,2792 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "gilmore-girls-70155618",
+  "netflix_id": "70155618",
+  "netflix_title_en": "Gilmore Girls",
+  "netflix_title_ar": "",
+  "tmdb_tv": 4586,
+  "tmdb_name": "Gilmore Girls",
+  "tmdb_popularity": 106.1905,
+  "tmdb_genres": [
+    "Comedy",
+    "Drama"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:04:10+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 153,
+    "disagree": 0,
+    "comparable": 153,
+    "pairs": 153,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 153,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 153,
+    "mapped": 153
+  },
+  "entries": [
+    {
+      "tmdb_tv": 4586,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 80014130,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Pilot",
+      "tmdb_name_en": "Pilot",
+      "tmdb_air_date": "2000-10-05",
+      "ar_name": "الحلقة التجريبية",
+      "ar_overview": "بعد قبول التحاق \"روري\" في مدرسة إعدادية عريقة، يجب على \"لوريلاي\" ابتلاع كبريائها وطلب المساعدة في دفع الرسوم من والديها الثريين.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 80014131,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "The Lorelais' First Day at Chilton",
+      "tmdb_name_en": "The Lorelais' First Day at Chilton",
+      "tmdb_air_date": "2000-10-12",
+      "ar_name": "يوم \"روري\" و \"لوريلاي\" الأول في مدرسة \"تشيلتون\"",
+      "ar_overview": "لا يسير أول يوم لـ \"روري\" في \"تشيلتون\" على ما يرام؛ فملابس \"لوريلاي\" تهين \"إميلي\" ومدير المدرسة، وبعدها تقابل \"روري\" زملاء بغضاء.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 80014132,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Kill Me Now",
+      "tmdb_name_en": "Kill Me Now",
+      "tmdb_air_date": "2000-10-19",
+      "ar_name": "اقتلني الآن",
+      "ar_overview": "تشعر \"لوريلاي\" بالغيرة من توطيد \"روري\" لعلاقتها مع جديها بعد أن ترسّخت علاقة \"روري\" بـ \"ريتشارد\" في مباراة غولف في النادي.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 80014133,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "The Deer Hunters",
+      "tmdb_name_en": "The Deer Hunters",
+      "tmdb_air_date": "2000-10-26",
+      "ar_name": "صائدو الغزلان",
+      "ar_overview": "بعد حصول \"روري\" على درجة سيئة في امتحان اللغة الإنجليزية، تساعدها \"لوريلاي\" في مذاكرة امتحان مادة شكسبير-- لكن تحدث كارثة في يوم الاختبار.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 80014134,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Cinnamon's Wake",
+      "tmdb_name_en": "Cinnamon's Wake",
+      "tmdb_air_date": "2000-11-02",
+      "ar_name": "تأبين \"سينامون\"",
+      "ar_overview": "تقر \"لوريلاي\" بأنها تكنّ بعض المشاعر لشخصٍ ما، بينما تحظى \"روري\" بعلاقة رومانسية يافعة تتطور مع مضيّ الأيام.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 80014135,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "Rory's Birthday Parties",
+      "tmdb_name_en": "Rory's Birthday Parties",
+      "tmdb_air_date": "2000-11-09",
+      "ar_name": "حفلات عيد ميلاد \"روري\"",
+      "ar_overview": "تتشاجر \"روري\" مع \"إميلي\" عندما تخطط \"إميلي\" لإقامة حفل عيد ميلاد رسميّ لها، بينما تنظم \"لوريلاي\" حفلًا عاديًّا للمناسبة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 80014136,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "Kiss and Tell",
+      "tmdb_name_en": "Kiss and Tell",
+      "tmdb_air_date": "2000-11-16",
+      "ar_name": "فلتخبري عن القبلة",
+      "ar_overview": "تعيش \"روري\" لحظة عاطفية مع \"دين\" دون أن تخبر \"لوريلاي\"، وحين تعرف \"لوريلاي\" بذلك من السيدة \"كيم\"، تدعو \"دين\" لقضاء سهرة سينمائية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 80014137,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "Love & War & Snow",
+      "tmdb_name_en": "Love and War and Snow",
+      "tmdb_air_date": "2000-12-14",
+      "ar_name": "الحبّ والحرب والجليد",
+      "ar_overview": "تتسبب الثلوج في احتجاز \"روري\" في منزل جديها، بينما تمضي \"لوريلاي\" اليوم مع عشيقها. في هذه الأثناء، تشتاق \"لين\" لـ \"روري\" فتذهب إلى زيارتها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 1,
+      "episode": 9,
+      "netflix_episode_id": 80014138,
+      "nf_season": 1,
+      "nf_episode": 9,
+      "nf_title_en": "Rory's Dance",
+      "tmdb_name_en": "Rory's Dance",
+      "tmdb_air_date": "2000-12-20",
+      "ar_name": "رقصة \"روري\"",
+      "ar_overview": "ترقص \"روري\" مع \"دين\" لأول مرة لكنهما يتأخران في العودة، فينشب شجار حاد بين \"إميلي\" و \"لوريلاي\" حول مهارات الأمومة لدى \"لوريلاي\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 1,
+      "episode": 10,
+      "netflix_episode_id": 80014139,
+      "nf_season": 1,
+      "nf_episode": 10,
+      "nf_title_en": "Forgiveness and Stuff",
+      "tmdb_name_en": "Forgiveness and Stuff",
+      "tmdb_air_date": "2000-12-21",
+      "ar_name": "المسامحة وأمور أخرى",
+      "ar_overview": "يخيم سوء الحظ على حفل عيد الميلاد لدى آل \"غيلمور\"، ويؤكد \"دين\" لـ \"لوريلاي\" أنه لم يحدث شيء غير لائق في ليلة نومه هو و \"روري\" سويًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 1,
+      "episode": 11,
+      "netflix_episode_id": 80014140,
+      "nf_season": 1,
+      "nf_episode": 11,
+      "nf_title_en": "Paris is Burning",
+      "tmdb_name_en": "Paris is Burning",
+      "tmdb_air_date": "2001-01-11",
+      "ar_name": "معاناة \"باريس\"",
+      "ar_overview": "تتم مواجهة \"باريس\" بعدما أفشت العلاقة التي تجمع بين إحدى أولياء الأمور وأحد المعلّمين، وتسببت في فضيحة مدوية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 1,
+      "episode": 12,
+      "netflix_episode_id": 80014141,
+      "nf_season": 1,
+      "nf_episode": 12,
+      "nf_title_en": "Double Date",
+      "tmdb_name_en": "Double Date",
+      "tmdb_air_date": "2001-01-18",
+      "ar_name": "موعد مزدوج",
+      "ar_overview": "تخرج \"لوريلاي\" في موعد مزدوج جحيمي مع \"سوكي\" و \"جاكسون\" وقريبه غريب الأطوار، بينما تخرج \"روري\" مع \"دين\" و \"لين\" وصديق \"دين\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 1,
+      "episode": 13,
+      "netflix_episode_id": 80014142,
+      "nf_season": 1,
+      "nf_episode": 13,
+      "nf_title_en": "Concert Interruptus",
+      "tmdb_name_en": "Concert Interruptus",
+      "tmdb_air_date": "2001-02-15",
+      "ar_name": "حرمان من حضور حفل موسيقيّ",
+      "ar_overview": "تنشأ المتاعب عندما تصحب \"روري\" أصدقاءها إلى حفل لفرقة \"بانغلز\" في نيويورك، وتعلم \"لوريلاي\" ببعض الأمور عن ماضي \"لوك\" الرومانسي.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 1,
+      "episode": 14,
+      "netflix_episode_id": 80014143,
+      "nf_season": 1,
+      "nf_episode": 14,
+      "nf_title_en": "That Damn Donna Reed",
+      "tmdb_name_en": "That Damn Donna Reed",
+      "tmdb_air_date": "2001-02-22",
+      "ar_name": "\"دونا ريد\" اللعينة",
+      "ar_overview": "تتجادل \"روري\" مع \"دين\" حيال دور المرأة بعد مشاهدة برنامج \"دونا ريد شو\"، بينما تدفع \"إميلي\" \"لوريلاي\" لمواجهة مشاعرها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 1,
+      "episode": 15,
+      "netflix_episode_id": 80014144,
+      "nf_season": 1,
+      "nf_episode": 15,
+      "nf_title_en": "Christopher Returns",
+      "tmdb_name_en": "Christopher Returns",
+      "tmdb_air_date": "2001-03-01",
+      "ar_name": "عودة \"كريستوفر\"",
+      "ar_overview": "تتسبب عودة والد \"روري\" في إثارة التوتر في منزل \"إميلي\" و \"ريتشارد\"، وهو ما يُجبر \"لوريلاي\" على اتخاذ قرار مهم يخص مستقبل عائلتها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 1,
+      "episode": 16,
+      "netflix_episode_id": 80014145,
+      "nf_season": 1,
+      "nf_episode": 16,
+      "nf_title_en": "Star-Crossed Lovers and Other Strangers",
+      "tmdb_name_en": "Star-Crossed Lovers and Other Strangers",
+      "tmdb_air_date": "2001-03-08",
+      "ar_name": "أحباء سيئو الحظ وغرباء آخرون",
+      "ar_overview": "تحتفل \"روري\" مع \"دين\" بمرور ثلاثة أشهر على علاقتهما، لكن لا تسير الأمور كما خُطّط لها، وتصل \"ريتشل\" صديقة \"لوك\" السابقة إلى البلدة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 1,
+      "episode": 17,
+      "netflix_episode_id": 80014146,
+      "nf_season": 1,
+      "nf_episode": 17,
+      "nf_title_en": "The Breakup, Part II",
+      "tmdb_name_en": "The Breakup, Part 2",
+      "tmdb_air_date": "2001-03-15",
+      "ar_name": "الانفصال، الجزء الثاني",
+      "ar_overview": "تشغل \"روري\" نفسها بعد الأحداث الأخيرة كي لا تنغمس في الشفقة على نفسها. وفي الوقت ذاته، يدعمها سكان \"ستارز هولو\" مما يثير استياءها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 1,
+      "episode": 18,
+      "netflix_episode_id": 80014147,
+      "nf_season": 1,
+      "nf_episode": 18,
+      "nf_title_en": "The Third Lorelai",
+      "tmdb_name_en": "The Third Lorelai",
+      "tmdb_air_date": "2001-03-22",
+      "ar_name": "\"لوريلاي\" الثالثة",
+      "ar_overview": "حين تعرض جدة \"لوريلاي\" حسابًا ائتمانيًا لتعليم \"روري\"، تخشى \"إميلي\" أن تنقطع علاقتها مع \"لوريلاي\" و \"روري\" المستقلتين ماديًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 1,
+      "episode": 19,
+      "netflix_episode_id": 80014148,
+      "nf_season": 1,
+      "nf_episode": 19,
+      "nf_title_en": "Emily in Wonderland",
+      "tmdb_name_en": "Emily in Wonderland",
+      "tmdb_air_date": "2001-04-26",
+      "ar_name": "\"إميلي\" في بلاد العجائب",
+      "ar_overview": "ينتاب الفزع \"إميلي\" عندما ترى منزل \"لوريلاي\" و\"روري\" السابق، لذا تعقد العزم على إنشاء غرفة النوم المثالية لـ \"روري\" في منزلها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 1,
+      "episode": 20,
+      "netflix_episode_id": 80014149,
+      "nf_season": 1,
+      "nf_episode": 20,
+      "nf_title_en": "P.S. I Lo...",
+      "tmdb_name_en": "P.S. I Lo...",
+      "tmdb_air_date": "2001-05-03",
+      "ar_name": "ملحوظة، أنا أحبـ...",
+      "ar_overview": "تصب \"روري\" جام غضبها على \"لوريلاي\" مدفوعةً بما تشعر به من استياء جراء الأحداث الأخيرة، وتخفي عنها \"لوريلاي\" أنها تواعد من جديد.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 1,
+      "episode": 21,
+      "netflix_episode_id": 80014150,
+      "nf_season": 1,
+      "nf_episode": 21,
+      "nf_title_en": "Love, Daisies and Troubadours",
+      "tmdb_name_en": "Love, Daisies and Troubadours",
+      "tmdb_air_date": "2001-05-10",
+      "ar_name": "الحبّ والأقحوان وشعراء التروبادور",
+      "ar_overview": "تُفصح \"روري\" أخيرًا لـ \"دين\" عن حقيقة مشاعرها نحوه، وتُقدم \"ريتشل\" على اتخاذ قرار بعدما استشعرت أمرًا ما يجري بين \"لوريلاي\" و \"لوك\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 2,
+      "episode": 1,
+      "netflix_episode_id": 80014151,
+      "nf_season": 2,
+      "nf_episode": 1,
+      "nf_title_en": "Sadie, Sadie...",
+      "tmdb_name_en": "Sadie, Sadie...",
+      "tmdb_air_date": "2001-10-09",
+      "ar_name": "امرأة متزوجة",
+      "ar_overview": "تتخذ \"لوريلاي\" قرارًا مهمًا، لكن حين تعلم \"إميلي\" به من شخص آخر، تُجرح مشاعرها وتشعر بالغضب،لأن \"لوريلاي\" لم تكلف نفسها عناء إخبارها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 2,
+      "episode": 2,
+      "netflix_episode_id": 80014152,
+      "nf_season": 2,
+      "nf_episode": 2,
+      "nf_title_en": "Hammers and Veils",
+      "tmdb_name_en": "Hammers and Veils",
+      "tmdb_air_date": "2001-10-09",
+      "ar_name": "مطارق وأحجبة",
+      "ar_overview": "يتسبب اهتمام \"روري\" المفاجئ في الأنشطة اللامنهجية في توتر علاقتها بـ\"دين\"، وتتصرف \"إميلي\" ببرودة عندما تكشف \"لوريلاي\" خبرها الهام.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 2,
+      "episode": 3,
+      "netflix_episode_id": 80014153,
+      "nf_season": 2,
+      "nf_episode": 3,
+      "nf_title_en": "Red Light on the Wedding Night",
+      "tmdb_name_en": "Red Light on the Wedding Night",
+      "tmdb_air_date": "2001-10-16",
+      "ar_name": "ضوء أحمر في ليلة الزفاف",
+      "ar_overview": "تتصل \"لوريلاي\" بشكلٍ مندفع بشخصٍ ما خلال حفلة جامحة، وتتسبب محادثتهما في زرع الشك بداخلها تجاه خططها المستقبلية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 2,
+      "episode": 4,
+      "netflix_episode_id": 80014154,
+      "nf_season": 2,
+      "nf_episode": 4,
+      "nf_title_en": "The Road Trip to Harvard",
+      "tmdb_name_en": "The Road Trip to Harvard",
+      "tmdb_air_date": "2001-10-23",
+      "ar_name": "رحلة بالسيارة إلى \"هارفارد\"",
+      "ar_overview": "تحرص \"لوريلاي\" على الهروب من ردة فعل كل شخص في \"ستارز هولو\" عندما أُلغيت خططها، لذا تنطلق هي و\"روري\" في رحلة على الطريق.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 2,
+      "episode": 5,
+      "netflix_episode_id": 80014155,
+      "nf_season": 2,
+      "nf_episode": 5,
+      "nf_title_en": "Nick & Nora/Sid & Nancy",
+      "tmdb_name_en": "Nick & Nora/Sid & Nancy",
+      "tmdb_air_date": "2001-10-30",
+      "ar_name": "\"نيك\" و \"نورا\"/\"سيد\" و \"نانسي\"",
+      "ar_overview": "تحاول \"لوريلاي\" ثني \"لوك\" عن قراره السماح لقريبه بالعيش معه، بينما تجد \"روري\" نفسها منجذبة إلى فتًى آخر.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 2,
+      "episode": 6,
+      "netflix_episode_id": 80014156,
+      "nf_season": 2,
+      "nf_episode": 6,
+      "nf_title_en": "Presenting Lorelai Gilmore",
+      "tmdb_name_en": "Presenting Lorelai Gilmore",
+      "tmdb_air_date": "2001-11-06",
+      "ar_name": "خروج \"لوريلاي غيلمور\" إلى المجتمع",
+      "ar_overview": "تفاجئ \"روري\" الجميع بقبولها أن يكون أول ظهور رسمي لها في حفل راقص، بينما تجد \"لوريلاي\" نفسها منجذبة إلى رجل تبدّلت طباعه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 2,
+      "episode": 7,
+      "netflix_episode_id": 80014157,
+      "nf_season": 2,
+      "nf_episode": 7,
+      "nf_title_en": "Like Mother, Like Daughter",
+      "tmdb_name_en": "Like Mother, Like Daughter",
+      "tmdb_air_date": "2001-11-13",
+      "ar_name": "البنت كأمها",
+      "ar_overview": "تنضم\"روري\" لأكثر جماعة مشهورة في المدرسة بعد أن تلقت نصيحة بأن تكون أكثر اجتماعية، وتساعد \"لوريلاي\" في عرض أزياء لجمع التبرعات.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 2,
+      "episode": 8,
+      "netflix_episode_id": 80014158,
+      "nf_season": 2,
+      "nf_episode": 8,
+      "nf_title_en": "The Ins & Outs of Inns",
+      "tmdb_name_en": "The Ins and Outs of Inns",
+      "tmdb_air_date": "2001-11-20",
+      "ar_name": "قصص الحانات",
+      "ar_overview": "ينشب أول شجار بين \"لوريلاي\" و \"سوكي\" منذ بداية صداقتهما الطويلة، وذلك عندما تفزع \"لوريلاي\" وتقرر أن حلمهما في فتح نُزل معًا سيفشل.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 2,
+      "episode": 9,
+      "netflix_episode_id": 80014159,
+      "nf_season": 2,
+      "nf_episode": 9,
+      "nf_title_en": "Run Away Little Boy",
+      "tmdb_name_en": "Run Away, Little Boy",
+      "tmdb_air_date": "2001-11-27",
+      "ar_name": "اُهرب يا فتى",
+      "ar_overview": "عندما تجسّد \"روري\" وزميلها في الصف \"تريستان\" دوري \"روميو\" و\"جوليت\" في مسرحية المدرسة، يصرُّّ \"دين\" الغيور على حضور جميع التدريبات.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 2,
+      "episode": 10,
+      "netflix_episode_id": 80014160,
+      "nf_season": 2,
+      "nf_episode": 10,
+      "nf_title_en": "The Bracebridge Dinner",
+      "tmdb_name_en": "The Bracebridge Dinner",
+      "tmdb_air_date": "2001-12-11",
+      "ar_name": "عشاء \"بريسبريدج\"",
+      "ar_overview": "بينما تكافح \"روري\" للسيطرة على المنافسة المشتعلة بين \"دين\" و\"جيس\" وهي في مهدها، تدعو \"لوريلاي\" معظم أهل \"ستارز هولو\" لمأدبة كبيرة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 2,
+      "episode": 11,
+      "netflix_episode_id": 80014161,
+      "nf_season": 2,
+      "nf_episode": 11,
+      "nf_title_en": "Secrets and Loans",
+      "tmdb_name_en": "Secrets and Loans",
+      "tmdb_air_date": "2002-01-22",
+      "ar_name": "أسرار وقروض",
+      "ar_overview": "لا تستطيع \"لوريلاي\" تحمل تكلفة إصلاح منزلها من أضرار النمل الأبيض، وتشتاط غضبًا عندما تُشرك \"روري\" \"إميلي\" التي تعرض عليها قرضًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 2,
+      "episode": 12,
+      "netflix_episode_id": 80014162,
+      "nf_season": 2,
+      "nf_episode": 12,
+      "nf_title_en": "Richard in Stars Hollow",
+      "tmdb_name_en": "Richard in Stars Hollow",
+      "tmdb_air_date": "2002-01-29",
+      "ar_name": "\"ريتشارد\" في \"ستارز هولو\"",
+      "ar_overview": "يقود \"ريتشارد\" \"إميلي\" للجنون بعد تقاعده، لذا توافق \"لوريلاي\" على اصطحاب والدها في نزهة ليوم راحد في \"ستارز هولو\"، حيث يزعجها هي وابنتها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 2,
+      "episode": 13,
+      "netflix_episode_id": 80014163,
+      "nf_season": 2,
+      "nf_episode": 13,
+      "nf_title_en": "A-Tisket, A-Tasket",
+      "tmdb_name_en": "A-Tisket, A-Tasket",
+      "tmdb_air_date": "2002-02-05",
+      "ar_name": "مزاد سِلال النزهات",
+      "ar_overview": "ينتج عن مزاد سلة النزهة السنوي لـ \"ستارز هولو\" تعقيدات رومانسية عندما يعرض \"جيس\" ثمنًا أعلى من \"دين\" للفوز بموعد غداء مع \"روري\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 2,
+      "episode": 14,
+      "netflix_episode_id": 80014164,
+      "nf_season": 2,
+      "nf_episode": 14,
+      "nf_title_en": "It Should've Been Lorelai",
+      "tmdb_name_en": "It Should've Been Lorelai",
+      "tmdb_air_date": "2002-02-12",
+      "ar_name": "كان ينبغي أن تكون \"لوريلاي\"",
+      "ar_overview": "يُحضر \"كريستوفر\" زائرةً إلى \"ستارز هولو\" ترغب في التعرف إلى \"روري\"، وتستشيط \"إميلي\" غضبًا لعدم محاولة \"لوريلاي\" استعادة \"كريستوفر\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 2,
+      "episode": 15,
+      "netflix_episode_id": 80014165,
+      "nf_season": 2,
+      "nf_episode": 15,
+      "nf_title_en": "Lost & Found",
+      "tmdb_name_en": "Lost & Found",
+      "tmdb_air_date": "2002-02-26",
+      "ar_name": "مفقودات",
+      "ar_overview": "ينتاب \"روري\" الفزع حين تكتشف أنها فقدت السوار الذي صنعه لها \"دين\"، وتوجه \"لوريلاي\" تهمة السرقة بعدما شاهدت أحدهم في غرفة \"روري\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 2,
+      "episode": 16,
+      "netflix_episode_id": 80014166,
+      "nf_season": 2,
+      "nf_episode": 16,
+      "nf_title_en": "There's the Rub",
+      "tmdb_name_en": "There's the Rub",
+      "tmdb_air_date": "2002-04-09",
+      "ar_name": "هنا تكمن المشكلة",
+      "ar_overview": "لا تسير عطلة \"لوريلاي\" و \"إميلي\" في المنتجع كما خُطط لها، بينما يصبح قضاء \"روري\" الليلة بمفردها صعبًا بسبب وصول \"باريس\" و \"جيس \" و \"دين\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 2,
+      "episode": 17,
+      "netflix_episode_id": 80014167,
+      "nf_season": 2,
+      "nf_episode": 17,
+      "nf_title_en": "Dead Uncles & Vegetables",
+      "tmdb_name_en": "Dead Uncles & Vegetables",
+      "tmdb_air_date": "2002-04-16",
+      "ar_name": "أعمام ميّتون وخضار",
+      "ar_overview": "تتساعد \"لوريلاي\" و \"روري\" في إدارة المطعم بينما يتولى \"لوك\" ترتيبات الجنازة، وتبالغ \"إميلي\" في مساعدتها في التخطيط لحفل زفاف.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 2,
+      "episode": 18,
+      "netflix_episode_id": 80014168,
+      "nf_season": 2,
+      "nf_episode": 18,
+      "nf_title_en": "Back in the Saddle Again",
+      "tmdb_name_en": "Back in the Saddle Again",
+      "tmdb_air_date": "2002-04-23",
+      "ar_name": "العودة إلى العمل",
+      "ar_overview": "بعد مساعدته لـ \"روري\" في مشروعها الخاص بمعرض \"تشيلتون\" السنوي للأعمال، يدرك \"ريتشارد\" أنه ضاق ذرعًا بالتقاعد ويريد بدء عمل جديد.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 2,
+      "episode": 19,
+      "netflix_episode_id": 80014169,
+      "nf_season": 2,
+      "nf_episode": 19,
+      "nf_title_en": "Teach Me Tonight",
+      "tmdb_name_en": "Teach Me Tonight",
+      "tmdb_air_date": "2002-04-30",
+      "ar_name": "درس خصوصيّ",
+      "ar_overview": "تتولى \"روري\" تدريس \"جيس\" خدمةً لـ \"لوك\"، لكن يقنعها \"جيس\" بأن تذهب معه في نزهة سريعة في أول حصة لهما.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 2,
+      "episode": 20,
+      "netflix_episode_id": 80014170,
+      "nf_season": 2,
+      "nf_episode": 20,
+      "nf_title_en": "Help Wanted",
+      "tmdb_name_en": "Help Wanted",
+      "tmdb_air_date": "2002-05-07",
+      "ar_name": "احتياج",
+      "ar_overview": "تساعد \"لوريلاي\" \"ريتشارد\" في تأسيس مكتب استشاري، بينما تغضب \"روري\" من الجميع بسبب إلقائهم اللوم على \"جيس\" لِما ألمّ بها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 2,
+      "episode": 21,
+      "netflix_episode_id": 80014171,
+      "nf_season": 2,
+      "nf_episode": 21,
+      "nf_title_en": "Lorelai's Graduation Day",
+      "tmdb_name_en": "Lorelai's Graduation Day",
+      "tmdb_air_date": "2002-05-14",
+      "ar_name": "يوم تخرج \"لوريلاي\"",
+      "ar_overview": "\"لوريلاي\" على وشك التخرّج من كلية التجارة، لذا تقوم \"روري\" بدعوة الضيوف بشكلٍ سري إلى حفل تخرجها. كما تسافر \"روري\" إلى نيويورك.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 2,
+      "episode": 22,
+      "netflix_episode_id": 80014172,
+      "nf_season": 2,
+      "nf_episode": 22,
+      "nf_title_en": "I Can't Get Started",
+      "tmdb_name_en": "I Can't Get Started",
+      "tmdb_air_date": "2002-05-21",
+      "ar_name": "لا يمكنني البدء",
+      "ar_overview": "تستمتع \"لوريلاي\" بأمسية رومانسية في اليوم السابق للزفاف، بينما تشعر \"روري\" بسعادة غامرة لعودة شخص مألوف إلى \"ستارز هولو\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 3,
+      "episode": 1,
+      "netflix_episode_id": 80014032,
+      "nf_season": 3,
+      "nf_episode": 1,
+      "nf_title_en": "Lazy-Hazy-Crazy Days",
+      "tmdb_name_en": "Those Lazy-Hazy-Crazy Days",
+      "tmdb_air_date": "2002-09-24",
+      "ar_name": "أيام القلق والتوتر",
+      "ar_overview": "تجد \"روري\" نفسها حائرة بين \"دين\" و \"جيس\" بعد عودتها من تدريبها الصيفي في العاصمة واشنطن، بينما تشكك \"لوريلاي\" في مستقبلها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 3,
+      "episode": 2,
+      "netflix_episode_id": 80014033,
+      "nf_season": 3,
+      "nf_episode": 2,
+      "nf_title_en": "Haunted Leg",
+      "tmdb_name_en": "Haunted Leg",
+      "tmdb_air_date": "2002-10-01",
+      "ar_name": "شِجار",
+      "ar_overview": "محاولة \"إميلي\" الرامية إلى إعادة لم شمل \"كريستوفر\" مع \"لوريلاي\" و\"روري\" تنتهي بمواجهة عنيفة للغاية بين \"روري\" و\"كريستوفر\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 3,
+      "episode": 3,
+      "netflix_episode_id": 80014034,
+      "nf_season": 3,
+      "nf_episode": 3,
+      "nf_title_en": "Application Anxiety",
+      "tmdb_name_en": "Application Anxiety",
+      "tmdb_air_date": "2002-10-08",
+      "ar_name": "القلق من الالتحاق بالجامعة",
+      "ar_overview": "بعد وصول طلب التقدم لجامعة \"هارفرد\"، تسعى \"روري\" و \"لوريلاي\" إلى طلب المشورة، بينما تضع \"لين\" إعلانًا وتُغرم بالشخص الذي رد عليه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 3,
+      "episode": 4,
+      "netflix_episode_id": 80014035,
+      "nf_season": 3,
+      "nf_episode": 4,
+      "nf_title_en": "One's Got Class and the Other One Dyes",
+      "tmdb_name_en": "One's Got Class and the Other One Dyes",
+      "tmdb_air_date": "2002-10-15",
+      "ar_name": "إحداهما تدخل المدرسة والأخرى تموت",
+      "ar_overview": "تسوء الأمور عندما تتحدث \"لوريلاي\" في يوم المهن في مدرستها الثانوية، وتُقدم \"لين\" على أمر متطرف للتمرد على والدتها المتحفظة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 3,
+      "episode": 5,
+      "netflix_episode_id": 80014036,
+      "nf_season": 3,
+      "nf_episode": 5,
+      "nf_title_en": "Eight O'Clock at the Oasis",
+      "tmdb_name_en": "Eight O'Clock at the Oasis",
+      "tmdb_air_date": "2002-10-22",
+      "ar_name": "موعد غراميّ",
+      "ar_overview": "رغم معارضة والديها، تحاول \"لوريلاي\" إلغاء الموعد الثاني بعد الموعد الأول الكارثي الذي جمعها برجل قابلته في مزاد نظمته \"إميلي\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 3,
+      "episode": 6,
+      "netflix_episode_id": 80014037,
+      "nf_season": 3,
+      "nf_episode": 6,
+      "nf_title_en": "Take the Deviled Eggs...",
+      "tmdb_name_en": "Take the Deviled Eggs...",
+      "tmdb_air_date": "2002-11-05",
+      "ar_name": "ضيفة بالإجبار",
+      "ar_overview": "عندما ينتهي المطاف بـ \"لوريلاي\" إلى حضور حفلٍ اجتماعي مع \"روري\"، تعرف عن حياة \"كريستوفر أكثر مما كانت تريد معرفته.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 3,
+      "episode": 7,
+      "netflix_episode_id": 80014038,
+      "nf_season": 3,
+      "nf_episode": 7,
+      "nf_title_en": "They Shoot Gilmores, Don't They?",
+      "tmdb_name_en": "They Shoot Gilmores, Don't They?",
+      "tmdb_air_date": "2002-11-12",
+      "ar_name": "مسابقة في الرقص",
+      "ar_overview": "تُجبر \"لوريلاي\" \"روري\" على أن تصبح شريكتها في ماراثون الرقص، حيث لا تتوقف \"روري\" عن الجدال مع أحد الفتية، ويلاحظ فتًى آخر ذلك.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 3,
+      "episode": 8,
+      "netflix_episode_id": 80014039,
+      "nf_season": 3,
+      "nf_episode": 8,
+      "nf_title_en": "Let the Games Begin",
+      "tmdb_name_en": "Let the Games Begin",
+      "tmdb_air_date": "2002-11-19",
+      "ar_name": "فليبدأ اللعب",
+      "ar_overview": "تزور \"لوريلاي\" و \"روري\" و \"ريتشارد\" و \"إميلي\" الجامعة، لكن يسبب \"ريتشارد\" المتاعب لقيامه ببعض الترتيبات المسبقة سرًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 3,
+      "episode": 9,
+      "netflix_episode_id": 80014040,
+      "nf_season": 3,
+      "nf_episode": 9,
+      "nf_title_en": "A Deep-Fried Korean Thanksgiving",
+      "tmdb_name_en": "A Deep-Fried Korean Thanksgiving",
+      "tmdb_air_date": "2002-11-26",
+      "ar_name": "عيد شكر مليء بالأحداث",
+      "ar_overview": "تستمتع \"لوريلاي\" و \"روري\" بأربعة أعياد شكر عندما تحتفلان مع \"لين\" و \"سوكي\" و \"لوك\" أثناء ذهابهما لتناول العشاء مع \"ريتشارد\" و \"إميلي\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 3,
+      "episode": 10,
+      "netflix_episode_id": 80014041,
+      "nf_season": 3,
+      "nf_episode": 10,
+      "nf_title_en": "That'll Do, Pig",
+      "tmdb_name_en": "That'll Do, Pig",
+      "tmdb_air_date": "2003-01-14",
+      "ar_name": "أحسنت، يا صديقي",
+      "ar_overview": "لم تستطع \"لوريلاي\" حضور كرنفال المدينة بسبب وصول زائرة، وحبيب \"روري\" لن يرافقها إلى الكرنفال إلى أن يعلم أنها قد تذهب برفقة فتًى آخر.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 3,
+      "episode": 11,
+      "netflix_episode_id": 80014042,
+      "nf_season": 3,
+      "nf_episode": 11,
+      "nf_title_en": "I Solemnly Swear...",
+      "tmdb_name_en": "I Solemnly Swear...",
+      "tmdb_air_date": "2003-01-21",
+      "ar_name": "قَسم",
+      "ar_overview": "تقنع إحدى زميلات الصف \"باريس\" أن \"روري\" تتآمر ضدها، بينما تقاضي خادمة سابقة \"إميلي\"، وتقابل \"لوريلاي\" رجلًا مثيرًا للاهتمام.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 3,
+      "episode": 12,
+      "netflix_episode_id": 80014043,
+      "nf_season": 3,
+      "nf_episode": 12,
+      "nf_title_en": "Lorelai Out of Water",
+      "tmdb_name_en": "Lorelai Out of Water",
+      "tmdb_air_date": "2003-01-28",
+      "ar_name": "\"لوريلاي\" في رحلة صيد",
+      "ar_overview": "تتلقى \"لوريلاي\" درسًا في الصيد من \"لوك\" قبل أن تذهب لتصطاد مع عشيقها الجديد، بينما تحتدم المعركة السياسية بين \"روري\" و \"باريس\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 3,
+      "episode": 13,
+      "netflix_episode_id": 80014044,
+      "nf_season": 3,
+      "nf_episode": 13,
+      "nf_title_en": "Dear Emily and Richard",
+      "tmdb_name_en": "Dear Emily and Richard",
+      "tmdb_air_date": "2003-02-04",
+      "ar_name": "عزيزاي \"إميلي\" و \"ريتشارد\"",
+      "ar_overview": "عندما تدخل \"شيري\" في مرحلة المخاض وتطلب من \"روري\" البقاء معها في المستشفى، تستعيد \"لوريلاي\" ذكريات يوم ولادة \"روري\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 3,
+      "episode": 14,
+      "netflix_episode_id": 80014045,
+      "nf_season": 3,
+      "nf_episode": 14,
+      "nf_title_en": "Swan Song",
+      "tmdb_name_en": "Swan Song",
+      "tmdb_air_date": "2003-02-11",
+      "ar_name": "الرقصة الأخيرة",
+      "ar_overview": "تسافر \"لوريلاي\" برفقة صديقها الحميم لقضاء عطلة نهاية الأسبوع في نيويورك، لكنها تشعر بالقلق من ترك \"روري\" وصديقها الحميم معًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 3,
+      "episode": 15,
+      "netflix_episode_id": 80014046,
+      "nf_season": 3,
+      "nf_episode": 15,
+      "nf_title_en": "Face-Off",
+      "tmdb_name_en": "Face-Off",
+      "tmdb_air_date": "2003-02-18",
+      "ar_name": "مواجهة",
+      "ar_overview": "تذهب \"روري\" إلى مباراة هوكي مع \"لين\"، بعد أن سئمت من انتظار مكالمة صديقها ومعرفة خططه لقضاء عطلة نهاية الأسبوع، وهناك ترى وجهًا مألوفًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 3,
+      "episode": 16,
+      "netflix_episode_id": 80014047,
+      "nf_season": 3,
+      "nf_episode": 16,
+      "nf_title_en": "The Big One",
+      "tmdb_name_en": "The Big One",
+      "tmdb_air_date": "2003-02-25",
+      "ar_name": "مفاجأة مدوية",
+      "ar_overview": "تتنافس \"روري\" و \"باريس\" لإلقاء خطاب في إحدى مناسبات المدرسة، بينما تتشارك \"لوريلاي\" بقبلة مفعمة بالشغف مع شخص غير متوقع.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 3,
+      "episode": 17,
+      "netflix_episode_id": 80014048,
+      "nf_season": 3,
+      "nf_episode": 17,
+      "nf_title_en": "A Tale of Poes and Fire",
+      "tmdb_name_en": "A Tale of Poes and Fire",
+      "tmdb_air_date": "2003-04-15",
+      "ar_name": "حريق في النزل",
+      "ar_overview": "عندما تتسبب كارثة في مقاطعة اجتماع جمعية \"إدغار آلان بو\" في نُزلها، يتعين على \"لوريلاي\" البحث عن غرف للضيوف في جميع أنحاء المدينة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 3,
+      "episode": 18,
+      "netflix_episode_id": 80014049,
+      "nf_season": 3,
+      "nf_episode": 18,
+      "nf_title_en": "Happy Birthday, Baby",
+      "tmdb_name_en": "Happy Birthday, Baby",
+      "tmdb_air_date": "2003-04-22",
+      "ar_name": "عيد ميلاد سعيد",
+      "ar_overview": "بينما تعالج \"لوريلاي\" آثار الحادث الذي وقع في نزلها، تخطط \"روري\" إلى إقامة حفل عيد ميلاد مميز لوالدتها، مصحوبًا بمفاجأة هائلة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 3,
+      "episode": 19,
+      "netflix_episode_id": 80014050,
+      "nf_season": 3,
+      "nf_episode": 19,
+      "nf_title_en": "Keg! Max!",
+      "tmdb_name_en": "Keg! Max!",
+      "tmdb_air_date": "2003-04-29",
+      "ar_name": "جعة!\"ماكس\"!",
+      "ar_overview": "تضع \"روري\" خططًا لحضور احتفال الخريجين. تستهل فرقة \"لين\" الموسيقية أول عرض لها في حفل كبير، حيث تنفجر العداوات التي طال أمدها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 3,
+      "episode": 20,
+      "netflix_episode_id": 80014051,
+      "nf_season": 3,
+      "nf_episode": 20,
+      "nf_title_en": "Say Goodnight, Gracie",
+      "tmdb_name_en": "Say Goodnight, Gracie",
+      "tmdb_air_date": "2003-05-06",
+      "ar_name": "الحفل انتهى، ولكن...",
+      "ar_overview": "تقع \"لين\" في مشاكل كبيرة مع والدتها بعد الشجار الذي نشب في أول حفل لفرقتها. وفي وقت لاحق، يستقبل \"جيس\" زائرًا في المطعم.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 3,
+      "episode": 21,
+      "netflix_episode_id": 80014052,
+      "nf_season": 3,
+      "nf_episode": 21,
+      "nf_title_en": "Here Comes the Son",
+      "tmdb_name_en": "Here Comes the Son",
+      "tmdb_air_date": "2003-05-13",
+      "ar_name": "زيارة من الابن",
+      "ar_overview": "يسافر \"جيس\" عبر البلاد لزيارة ما، بينما تساعد \"روري\" \"إميلي\" في اختيار زي لحفل تخرج \"روري\"، مما يتسبب في نشوب شجار مع \"لوريلاي\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 3,
+      "episode": 22,
+      "netflix_episode_id": 80014053,
+      "nf_season": 3,
+      "nf_episode": 22,
+      "nf_title_en": "Those Are Strings, Pinocchio",
+      "tmdb_name_en": "Those Are Strings, Pinocchio",
+      "tmdb_air_date": "2003-05-20",
+      "ar_name": "مواجهة بالحقيقة",
+      "ar_overview": "تتجهّز \"روري\" و \"لوريلاي\" لحفل تخرج \"روري\" من مدرسة \"تشيلتون\"، لكن عدة تطورات كبيرة تتعلق بالنزل تهدد بإفساد الاحتفالات.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 4,
+      "episode": 1,
+      "netflix_episode_id": 80014213,
+      "nf_season": 4,
+      "nf_episode": 1,
+      "nf_title_en": "Ballrooms & Biscotti",
+      "tmdb_name_en": "Ballrooms and Biscotti",
+      "tmdb_air_date": "2003-09-23",
+      "ar_name": "قاعات الرقص والبسكويت",
+      "ar_overview": "تستعد \"روري\" و \"لوريلاي\" بشكلٍ محموم لانتقال \"روري\" إلى الجامعة بعد عودتهما من رحلتهما عبر أرجاء أوروبا أثناء الصيف.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 4,
+      "episode": 2,
+      "netflix_episode_id": 80014214,
+      "nf_season": 4,
+      "nf_episode": 2,
+      "nf_title_en": "The Lorelais' First Day at Yale",
+      "tmdb_name_en": "The Lorelais' First Day at Yale",
+      "tmdb_air_date": "2003-09-30",
+      "ar_name": "يوم \"روري\" و \"لوريلاي\" الأول في \"ييل\"",
+      "ar_overview": "تساعد \"لوريلاي\" \"روري\" في الانتقال إلى سكن الجامعة، حيث تقابل شريكتها الجديدة الغريبة، كما تعرف أنها ستشارك غرفتها مع فتاة مألوفة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 4,
+      "episode": 3,
+      "netflix_episode_id": 80014215,
+      "nf_season": 4,
+      "nf_episode": 3,
+      "nf_title_en": "The Hobbit, the Sofa and Digger Stiles",
+      "tmdb_name_en": "The Hobbit, the Sofa, and Digger Stiles",
+      "tmdb_air_date": "2003-10-07",
+      "ar_name": "\"الهوبيت\" والأريكة و \"ديغر ستيلز\"",
+      "ar_overview": "تعيد \"إميلي\" تزيين غرفة \"روري\" دون استئذانها، وتتولى \"لوريلاي\" و\"سوكي\" تلبية احتياجات حفل عيد ميلاد للأطفال على أسلوب فيلم شهير.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 4,
+      "episode": 4,
+      "netflix_episode_id": 80014216,
+      "nf_season": 4,
+      "nf_episode": 4,
+      "nf_title_en": "Chicken or Beef?",
+      "tmdb_name_en": "Chicken or Beef?",
+      "tmdb_air_date": "2003-10-14",
+      "ar_name": "دجاج أم لحم بقري؟",
+      "ar_overview": "تصادف \"روري\" \"دين\" عندما كانت تزور \"ستارز هولو\" لقضاء عطلة نهاية الأسبوع. وعلى نحوٍ محرج، يدعوها لاحتفالية ستقام في اليوم التالي.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 4,
+      "episode": 5,
+      "netflix_episode_id": 80014217,
+      "nf_season": 4,
+      "nf_episode": 5,
+      "nf_title_en": "The Fundamental Things Apply",
+      "tmdb_name_en": "The Fundamental Things Apply",
+      "tmdb_air_date": "2003-10-21",
+      "ar_name": "أمور جوهرية",
+      "ar_overview": "تكافح \"لوريلاي\" لإخفاء تفاصيل حياتها عن \"إميلي\"، وتكتشف \"روري\" أن المواعدة في الجامعة ليست سهلة، وتدعو \"لوريلاي\" \"لوك\" لحضور فيلم.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 4,
+      "episode": 6,
+      "netflix_episode_id": 80014218,
+      "nf_season": 4,
+      "nf_episode": 6,
+      "nf_title_en": "An Affair to Remember",
+      "tmdb_name_en": "An Affair to Remember",
+      "tmdb_air_date": "2003-10-28",
+      "ar_name": "علاقة لا تنسى",
+      "ar_overview": "تستأجر \"إميلي\" \"لوريلاي\" و\"سوكي\" لتأمين مستلزمات حفل غداء احتفالًا بشركة \"ريتشارد\" الجديدة، وتصر أن عليهما إثبات جدارتهما بثقتها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 4,
+      "episode": 7,
+      "netflix_episode_id": 80014219,
+      "nf_season": 4,
+      "nf_episode": 7,
+      "nf_title_en": "The Festival of Living Art",
+      "tmdb_name_en": "The Festival of Living Art",
+      "tmdb_air_date": "2003-11-04",
+      "ar_name": "مهرجان الفنون الحية",
+      "ar_overview": "تشارك \"روري\" و\"لوريلاي\" في حفل \"ستارز هولو\"، الذي يرتدي فيه أهل البلدة الملابس ويقدمون لوحات مقلدة للوحات شهيرة ذائعة الصيت.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 4,
+      "episode": 8,
+      "netflix_episode_id": 80014220,
+      "nf_season": 4,
+      "nf_episode": 8,
+      "nf_title_en": "Die, Jerk",
+      "tmdb_name_en": "Die, Jerk",
+      "tmdb_air_date": "2003-11-11",
+      "ar_name": "فلتمت، أيها الأحمق!",
+      "ar_overview": "تحاول \"روري\" زيادة جرعة الإثارة في مقالاتها في جريدة الطلبة، ويعترف \"لوك\" لـ \"لوريلاي\" بأنه يعيد النظر في علاقة سابقة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 4,
+      "episode": 9,
+      "netflix_episode_id": 80014221,
+      "nf_season": 4,
+      "nf_episode": 9,
+      "nf_title_en": "Ted Koppel's Big Night Out",
+      "tmdb_name_en": "Ted Koppel's Big Night Out",
+      "tmdb_air_date": "2003-11-18",
+      "ar_name": "سهرة مع \"تيد كوبيل\"",
+      "ar_overview": "تكتشف \"إميلي\" أن \"ريتشارد\" كان يقابل شخصًا ما سرًا على الغداء لسنوات، بينما تقبل \"لوريلاي\" دعوة على العشاء.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 4,
+      "episode": 10,
+      "netflix_episode_id": 80014222,
+      "nf_season": 4,
+      "nf_episode": 10,
+      "nf_title_en": "The Nanny and the Professor",
+      "tmdb_name_en": "The Nanny and the Professor",
+      "tmdb_air_date": "2004-01-20",
+      "ar_name": "المربية والأستاذ الجامعي",
+      "ar_overview": "تشرع \"لوريلاي\" و\"سوكي\" في تجديد نزلهما، وتستمتع \"لوريلاي\" بأمسية رومانسية، بينما تشعر \"روري\" بالانزعاج من علاقة \"باريس\" الجديدة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 4,
+      "episode": 11,
+      "netflix_episode_id": 80014223,
+      "nf_season": 4,
+      "nf_episode": 11,
+      "nf_title_en": "In the Clamor and the Clangor",
+      "tmdb_name_en": "In the Clamor and the Clangor",
+      "tmdb_air_date": "2004-01-27",
+      "ar_name": "وسط الصخب والضجة",
+      "ar_overview": "تشعر \"لوريلاي\" بالاستياء من حصول \"لوك\" على شقة في مدينة أخرى، وتعرف \"روري\" أن من كانت معجبة به ينشر معلومات كاذبة عنها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 4,
+      "episode": 12,
+      "netflix_episode_id": 80014224,
+      "nf_season": 4,
+      "nf_episode": 12,
+      "nf_title_en": "A Family Matter",
+      "tmdb_name_en": "A Family Matter",
+      "tmdb_air_date": "2004-02-03",
+      "ar_name": "مسألة عائلية",
+      "ar_overview": "يقلق \"لوك\" عندما تأتي أخته إلى البلدة. تتردد \"لوريلاي\" في إخبار والديها بشأن حبيبها الجديد، وتأخذ علاقة \"باريس\" منحى جادًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 4,
+      "episode": 13,
+      "netflix_episode_id": 80014225,
+      "nf_season": 4,
+      "nf_episode": 13,
+      "nf_title_en": "Nag Hammadi Is Where They Found the Gnostic Gospels",
+      "tmdb_name_en": "Nag Hammadi Is Where They Found the Gnostic Gospels",
+      "tmdb_air_date": "2004-02-10",
+      "ar_name": "\"نجع حمادي\" مكان العثور على الأناجيل الغنوصية",
+      "ar_overview": "تقابل \"روري\" \"جيس\" في \"ستارز هولو\"، بينما تزور شقيقة \"لوك\" البلدة وتعرّف أخاها بحبيبها الجديد.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 4,
+      "episode": 14,
+      "netflix_episode_id": 80014226,
+      "nf_season": 4,
+      "nf_episode": 14,
+      "nf_title_en": "The Incredible Sinking Lorelais",
+      "tmdb_name_en": "The Incredible Sinking Lorelais",
+      "tmdb_air_date": "2004-02-17",
+      "ar_name": "\"روري\" و \"لوريلاي\" الغريقتان",
+      "ar_overview": "بعد أن اشتد عليها ضغط الواجبات الدراسية، تُفضي \"روري\" بمخاوفها إلى \"دين\" الذي يعمل ضمن طاقم البناء في نزل \"دراغون فلاي\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 4,
+      "episode": 15,
+      "netflix_episode_id": 80014227,
+      "nf_season": 4,
+      "nf_episode": 15,
+      "nf_title_en": "Scene in a Mall",
+      "tmdb_name_en": "Scene in a Mall",
+      "tmdb_air_date": "2004-02-24",
+      "ar_name": "مشهد في مركز التسوق",
+      "ar_overview": "تشاهد \"روري\" لمحة عن حياة \"دين\" الجديدة، وتقابل \"لوريلاي\" و\"روري\" \"إميلي\" خلال تسوقهما، وتجرهما \"إميلي\" في موجة تسوق مبذرة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 4,
+      "episode": 16,
+      "netflix_episode_id": 80014228,
+      "nf_season": 4,
+      "nf_episode": 16,
+      "nf_title_en": "The Reigning Lorelai",
+      "tmdb_name_en": "The Reigning Lorelai",
+      "tmdb_air_date": "2004-03-02",
+      "ar_name": "\"لوريلاي\" المتحكمة",
+      "ar_overview": "يشعر \"ريتشارد\" بالأسى الشديد بعد فاجعة موت أحد أصدقائه فجأة، وتتلقى \"إميلي\" صدمة عنيفة عندما تكتشف خطابًا كان موجهًا لـ \"ريتشارد\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 4,
+      "episode": 17,
+      "netflix_episode_id": 80014229,
+      "nf_season": 4,
+      "nf_episode": 17,
+      "nf_title_en": "Girls in Bikinis, Boys Doin' the Twist",
+      "tmdb_name_en": "Girls in Bikinis, Boys Doin' the Twist",
+      "tmdb_air_date": "2004-04-13",
+      "ar_name": "عطلة الربيع",
+      "ar_overview": "تسافر \"روري\" و \"باريس\" إلى الجنوب لتمضية أول عطلة ربيع لهما في فلوريدا، وهناك تقابلان زميلتين قديمتين لهما من مدرسة \"تشيلتون\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 4,
+      "episode": 18,
+      "netflix_episode_id": 80014230,
+      "nf_season": 4,
+      "nf_episode": 18,
+      "nf_title_en": "Tick, Tick, Tick Boom",
+      "tmdb_name_en": "Tick, Tick, Tick, Boom!",
+      "tmdb_air_date": "2004-04-20",
+      "ar_name": "قنبلة موقوتة",
+      "ar_overview": "يتم مقاضاة \"جيسون\" و \"ريتشارد\"، وتشعر \"روري\" بالاستياء من قرار اتخذه \"دين\". يُؤمر \"دين\" بالتوقف عن قضاء الوقت مع \"روري\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 4,
+      "episode": 19,
+      "netflix_episode_id": 80014231,
+      "nf_season": 4,
+      "nf_episode": 19,
+      "nf_title_en": "Afterboom",
+      "tmdb_name_en": "Afterboom",
+      "tmdb_air_date": "2004-04-27",
+      "ar_name": "تبعات الانفصال",
+      "ar_overview": "تواجه \"لوريلاي\" والدها بعدما علمت بقطعه علاقات العمل، ويبلغ \"لوك\" \"لوريلاي\" بمستجدات حياته العاطفية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 4,
+      "episode": 20,
+      "netflix_episode_id": 80014232,
+      "nf_season": 4,
+      "nf_episode": 20,
+      "nf_title_en": "Luke Can See Her Face",
+      "tmdb_name_en": "Luke Can See Her Face",
+      "tmdb_air_date": "2004-05-04",
+      "ar_name": "\"لوك\" يمكنه رؤية وجهها",
+      "ar_overview": "يدفع شريط لمساعدة الذات \"لوك\" المحبط إلى إدراك من هي رفيقة روحه، وتشعر \"لوريلاي\" بالتوتر الشديد مع قرب افتتاح نُزل \"دراغون فلاي\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 4,
+      "episode": 21,
+      "netflix_episode_id": 80014233,
+      "nf_season": 4,
+      "nf_episode": 21,
+      "nf_title_en": "Last Week Fights, This Week Tights",
+      "tmdb_name_en": "Last Week Fights, This Week Tights",
+      "tmdb_air_date": "2004-05-11",
+      "ar_name": "شجارات الأسبوع الماضي، احتفالات لهذا الأسبوع",
+      "ar_overview": "يرافق \"جيس\" والدته على الممشى في حفل زفافها المستوحى من عصر النهضة. يسأل \"لوك\" حبيبته الجديدة الخروج في موعد، ويضع دين ثقته في \"روري\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 4,
+      "episode": 22,
+      "netflix_episode_id": 80014234,
+      "nf_season": 4,
+      "nf_episode": 22,
+      "nf_title_en": "Raincoats & Recipes",
+      "tmdb_name_en": "Raincoats and Recipes",
+      "tmdb_air_date": "2004-05-18",
+      "ar_name": "معاطف للمطر ووصفات طعام",
+      "ar_overview": "تدعو \"لوريلاي\" الأصدقاء والأهل لإجراء تجربة لحفل افتتاح نزل \"دراغون فلاي\"، بينما يسعى خاطبان لطلب يد \"لوريلاي\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 5,
+      "episode": 1,
+      "netflix_episode_id": 80014235,
+      "nf_season": 5,
+      "nf_episode": 1,
+      "nf_title_en": "Say Goodbye to Daisy Miller",
+      "tmdb_name_en": "Say Goodbye to Daisy Miller",
+      "tmdb_air_date": "2004-09-21",
+      "ar_name": "وداعًا، \"ديزي ميلر\"",
+      "ar_overview": "تتجادل \"لوريلاي\" مع \"روري\" حول اختيارها، وتسعد \"لوريلاي\" بعلاقتها الجديدة، بينما تخطط \"إميلي\" و\"روري\" للذهاب في رحلة إلى أوروبا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 5,
+      "episode": 2,
+      "netflix_episode_id": 80014236,
+      "nf_season": 5,
+      "nf_episode": 2,
+      "nf_title_en": "A Messenger, Nothing More",
+      "tmdb_name_en": "A Messenger, Nothing More",
+      "tmdb_air_date": "2004-09-28",
+      "ar_name": "ما على الرسول إلا البلاغ",
+      "ar_overview": "بعد أن تعتذر \"روري\" لـ \"لوريلاي\"، ترسل لها خطابًا من أوروبا، لكن ينتج عنه عواقب غير مقصودة. وفي هذه الأثناء يعود \"لوك\" إلى الديار.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 5,
+      "episode": 3,
+      "netflix_episode_id": 80014237,
+      "nf_season": 5,
+      "nf_episode": 3,
+      "nf_title_en": "Written in the Stars",
+      "tmdb_name_en": "Written in the Stars",
+      "tmdb_air_date": "2004-10-05",
+      "ar_name": "قضاء وقدر",
+      "ar_overview": "تشعر \"لوريلاي\" بالإهانة نوعًا ما عندما لا يبدي أحد اهتمامًا بعلاقتها الجديدة... حتى تصبح موضوعًا ساخنًا للنقاش في اجتماعات البلدة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 5,
+      "episode": 4,
+      "netflix_episode_id": 80014238,
+      "nf_season": 5,
+      "nf_episode": 4,
+      "nf_title_en": "Tippecanoe and Taylor, Too",
+      "tmdb_name_en": "Tippecanoe and Taylor, Too",
+      "tmdb_air_date": "2004-10-12",
+      "ar_name": "تيبكانو وتايلور أيضًا",
+      "ar_overview": "يتقابل \"روري\" و \"دين\" على انفراد لمناقشة حقيقة مشاعرهما نحو بعضهما، وتدير \"لوريلاي\" و \"سوكي\" حملة \"جاكسون\" لشغل منصب في مكتب البلدة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 5,
+      "episode": 5,
+      "netflix_episode_id": 80014239,
+      "nf_season": 5,
+      "nf_episode": 5,
+      "nf_title_en": "We Got Us a Pippi Virgin",
+      "tmdb_name_en": "We Got Us a Pippi Virgin!",
+      "tmdb_air_date": "2004-10-19",
+      "ar_name": "بيننا مَن لم يشاهد \"بيبي لونغستوكينغ\"",
+      "ar_overview": "تقترح \"لوريلاي\" إمضاء ليلة في الخارج مع \"لوك\" و\"روري\" بهدف تلطيف علاقتها مع \"دين\"... لكن سرعان ما تتحول الأمسية إلى مأساة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 5,
+      "episode": 6,
+      "netflix_episode_id": 80014240,
+      "nf_season": 5,
+      "nf_episode": 6,
+      "nf_title_en": "Norman Mailer, I'm Pregnant",
+      "tmdb_name_en": "Norman Mailer, I'm Pregnant!",
+      "tmdb_air_date": "2004-10-26",
+      "ar_name": "\"نورمان مايلر\"، أنا حامل",
+      "ar_overview": "تبتهج \"لوريلاي\" و\"سوكي\" عندما يتردد نجم ثقافي شهير على غرفة الطعام في نزل \"دراغون فلاي\"، وتكتشف \"روري\" مجتمعًا سريًا مثيرًا للاهتمام.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 5,
+      "episode": 7,
+      "netflix_episode_id": 80014241,
+      "nf_season": 5,
+      "nf_episode": 7,
+      "nf_title_en": "You Jump, I Jump, Jack",
+      "tmdb_name_en": "You Jump, I Jump, Jack",
+      "tmdb_air_date": "2004-11-02",
+      "ar_name": "سأقفز عندما تقفز، يا \"جاك\"",
+      "ar_overview": "يصحب \"لوغان\" \"روري\" إلى حدث غامض ومعقد. وبعد اكتشافهما أن \"لوريلاي\" لديها حبيب جديد، يمضي \"ريتشارد\" و\"إميلي\" بعض الوقت معه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 5,
+      "episode": 8,
+      "netflix_episode_id": 80014242,
+      "nf_season": 5,
+      "nf_episode": 8,
+      "nf_title_en": "The Party's Over",
+      "tmdb_name_en": "The Party's Over",
+      "tmdb_air_date": "2004-11-09",
+      "ar_name": "لقد انتهى الحفل",
+      "ar_overview": "عندما يقيم \"ريتشارد\" و \"إميلي\" حفلًا لتقديم \"روري\" إلى أصدقائهما الخريجين، فإنها تدرك أمرًا ما بشأن صديقها الحميم.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 5,
+      "episode": 9,
+      "netflix_episode_id": 80014243,
+      "nf_season": 5,
+      "nf_episode": 9,
+      "nf_title_en": "Emily Says 'Hello'",
+      "tmdb_name_en": "Emily Says Hello",
+      "tmdb_air_date": "2004-11-16",
+      "ar_name": "\"إميلي\" تقول \"مرحبًا\"",
+      "ar_overview": "تخطط \"روري\" و \"لوريلاي\" لإقناع \"ريتشارد\" و \"إميلي\" بالتصالح، لكن \"إميلي\" تبدّد آمالهما باتخاذ قرار جريء.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 5,
+      "episode": 10,
+      "netflix_episode_id": 80014244,
+      "nf_season": 5,
+      "nf_episode": 10,
+      "nf_title_en": "But Not As Cute As Pushkin",
+      "tmdb_name_en": "But Not as Cute as Pushkin",
+      "tmdb_air_date": "2004-11-30",
+      "ar_name": "ليس بلطف \"بوشكين\"",
+      "ar_overview": "تستضيف \"روري\" طالبة ثانوية تفكر في ارتياد نفس الجامعة، لكن لا تسير الأمور كما هو مخطط لها. وينشب أول شجار بين \"لوريلاي\" وحبيبها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 5,
+      "episode": 11,
+      "netflix_episode_id": 80014245,
+      "nf_season": 5,
+      "nf_episode": 11,
+      "nf_title_en": "Women of Questionable Morals",
+      "tmdb_name_en": "Women Of Questionable Morals",
+      "tmdb_air_date": "2005-01-25",
+      "ar_name": "نساء موضع شكّ",
+      "ar_overview": "ترفض \"روري\" محاولة \"كريستوفر\" للتصالح عندما قام بزيارتها في الجامعة، وتواسيه \"لوريلاي\" لكنها لا تبلغ صديقها الحميم بمكانها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 5,
+      "episode": 12,
+      "netflix_episode_id": 80014246,
+      "nf_season": 5,
+      "nf_episode": 12,
+      "nf_title_en": "Come Home",
+      "tmdb_name_en": "Come Home",
+      "tmdb_air_date": "2005-02-01",
+      "ar_name": "دعوة إلى المنزل",
+      "ar_overview": "تعرض \"روري\" المساعدة على \"لوغان\" في كتابة مقال، ويظهر رد فعل عنيف من \"ريتشارد\" بعد رؤيته لـ \"إميلي\" تتحدث مع رجل كانت تواعده.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 5,
+      "episode": 13,
+      "netflix_episode_id": 80014247,
+      "nf_season": 5,
+      "nf_episode": 13,
+      "nf_title_en": "Wedding Bell Blues",
+      "tmdb_name_en": "Wedding Bell Blues",
+      "tmdb_air_date": "2005-02-08",
+      "ar_name": "أحزان أجراس الزفاف",
+      "ar_overview": "تقيم \"روري\" و\"لوريلاي\" حفلة لـ \"إميلي\"، فيما تجدد \"إميلي\" و\"ريتشارد\" عهد زواجهما، وتُفصح \"روري\" لـ \"لوغان\" عما تريده منه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 5,
+      "episode": 14,
+      "netflix_episode_id": 80014248,
+      "nf_season": 5,
+      "nf_episode": 14,
+      "nf_title_en": "Say Something",
+      "tmdb_name_en": "Say Something",
+      "tmdb_air_date": "2005-02-15",
+      "ar_name": "قل شيئًا",
+      "ar_overview": "تتوسل \"لوريلاي\" لحبيبها ألا يفقد الأمل في علاقتهما، لا سيما بعد الواقعة الكارثية التي حدثت في آخر مناسبة اجتماعية لوالديها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 5,
+      "episode": 15,
+      "netflix_episode_id": 80014249,
+      "nf_season": 5,
+      "nf_episode": 15,
+      "nf_title_en": "Jews and Chinese Food",
+      "tmdb_name_en": "Jews and Chinese Food",
+      "tmdb_air_date": "2005-02-22",
+      "ar_name": "اليهود والأكل الصينيّ",
+      "ar_overview": "تشعر \"لوريلاي\" بالاستياء من تطور الأحداث الأخيرة. يبني \"لوك\" مواقع التصوير لمسرحية المدرسة الابتدائية أملاً في مقابلة مصممة الأزياء.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 5,
+      "episode": 16,
+      "netflix_episode_id": 80014250,
+      "nf_season": 5,
+      "nf_episode": 16,
+      "nf_title_en": "So...Good Talk",
+      "tmdb_name_en": "So... Good Talk",
+      "tmdb_air_date": "2005-03-01",
+      "ar_name": "أُسعدت بالحديث معك",
+      "ar_overview": "يعود \"ريتشارد\" و\"إميلي\" من شهر عسلهما الثاني، بينما يحرق \"لوك\" البائس الطعام ويتعامل مع الزبائن المتذمرين بطردهم من المطعم.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 5,
+      "episode": 17,
+      "netflix_episode_id": 80014251,
+      "nf_season": 5,
+      "nf_episode": 17,
+      "nf_title_en": "Pulp Friction",
+      "tmdb_name_en": "Pulp Friction",
+      "tmdb_air_date": "2005-03-08",
+      "ar_name": "حفلة تنكرية",
+      "ar_overview": "تندم \"روري\" على اتفاقها وحبيبها على مواعدة آخرين، ويُعاد لم شمل \"لوريلاي\" مع حبيبها، لكنها تظل على برودها تجاه \"إميلي\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 5,
+      "episode": 18,
+      "netflix_episode_id": 80014252,
+      "nf_season": 5,
+      "nf_episode": 18,
+      "nf_title_en": "To Live and Let Diorama",
+      "tmdb_name_en": "To Live and Let Diorama",
+      "tmdb_air_date": "2005-04-19",
+      "ar_name": "الوصية بإقامة متحف",
+      "ar_overview": "يساعد \"لوك\" في تحويل منزل قديم إلى متحف. تثرثر \"لوريلاي\" كثيرًا أثناء مقابلة عن النزل، وتعاني الفتيات من مشاكل متعلقة بأحبائهن.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 5,
+      "episode": 19,
+      "netflix_episode_id": 80014253,
+      "nf_season": 5,
+      "nf_episode": 19,
+      "nf_title_en": "But I'm a Gilmore",
+      "tmdb_name_en": "But I'm a Gilmore",
+      "tmdb_air_date": "2005-04-26",
+      "ar_name": "لكنني من آل \"غيلمور\"",
+      "ar_overview": "تتلقى \"روري\" ردًا غير متوقع من حبيبها عندما تخبره أنها لا تستطيع الانخراط معه في علاقة عادية، بينما تلازم \"سوكي\" الفراش.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 5,
+      "episode": 20,
+      "netflix_episode_id": 80014254,
+      "nf_season": 5,
+      "nf_episode": 20,
+      "nf_title_en": "How Many Kropogs to Cape Cod?",
+      "tmdb_name_en": "How Many Kropogs to Cape Cod?",
+      "tmdb_air_date": "2005-05-03",
+      "ar_name": "ما المسافة إلى \"كيب كود\"؟",
+      "ar_overview": "تبدأ \"روري\" تدريبها في إحدى الصحف التي يملكها والد \"لوغان\"، ويتودد \"ريتشارد\" و\"إميلي\" لحبيب \"روري\" إلا أن \"لوريلاي\" لا تبدو معجبة جدًا بذلك.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 5,
+      "episode": 21,
+      "netflix_episode_id": 80014255,
+      "nf_season": 5,
+      "nf_episode": 21,
+      "nf_title_en": "Blame Booze and Melville",
+      "tmdb_name_en": "Blame Booze and Melville",
+      "tmdb_air_date": "2005-05-10",
+      "ar_name": "اللوم على الخمر و \"ملفيل\"",
+      "ar_overview": "تفاجأ \"روري\" بتقييم والد \"لوغان\" لأدائها في التدريب، بينما تتعرض خطة \"لوك\" لشراء منزل آل \"تويكهام\" للخطر جراء عرضٍ منافس.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 5,
+      "episode": 22,
+      "netflix_episode_id": 80014256,
+      "nf_season": 5,
+      "nf_episode": 22,
+      "nf_title_en": "A House is Not a Home",
+      "tmdb_name_en": "A House Is Not a Home",
+      "tmdb_air_date": "2005-05-17",
+      "ar_name": "ليس كل منزل بوطن",
+      "ar_overview": "تنقذ \"لوريلاي\" \"روري\" بعد ليلة من التصرفات الطائشة، وتلجأ إلى \"لوك\" لطلب المساعدة بعد أن تصدم بمعرفة خطط ابنتها المستقبلية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 6,
+      "episode": 1,
+      "netflix_episode_id": 80014054,
+      "nf_season": 6,
+      "nf_episode": 1,
+      "nf_title_en": "New and Improved Lorelai",
+      "tmdb_name_en": "New and Improved Lorelai",
+      "tmdb_air_date": "2005-09-13",
+      "ar_name": "\"لوريلاي\" بشخصية جديدة ومحسّنة",
+      "ar_overview": "يردّ \"لوك\" على \"لوريلاي\"، وتواجه \"روري\" عواقب قانونية، بينما تقطع \"لوريلاي\" علاقتها بـ \"روري\" و \"ريتشارد\" و \"إميلي\" لغضبها منهم.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 6,
+      "episode": 2,
+      "netflix_episode_id": 80014055,
+      "nf_season": 6,
+      "nf_episode": 2,
+      "nf_title_en": "Fight Face",
+      "tmdb_name_en": "Fight Face",
+      "tmdb_air_date": "2005-09-20",
+      "ar_name": "وجه العراك",
+      "ar_overview": "تدخل \"روري\" في شجار أثناء أدائها للخدمة المجتمعية. تحصل \"لوريلاي\" على كلب، بينما يقرر كل من \"لوك\" و \"لوريلاي\" تجديد منزلها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 6,
+      "episode": 3,
+      "netflix_episode_id": 80014056,
+      "nf_season": 6,
+      "nf_episode": 3,
+      "nf_title_en": "The Ungraduate",
+      "tmdb_name_en": "The UnGraduate",
+      "tmdb_air_date": "2005-09-27",
+      "ar_name": "غير الخريج",
+      "ar_overview": "تلتحق \"روري\" بالعمل في مكتب \"إميلي\" لبنات الثورة الأمريكية كجاسوسة لجدتها، بينما لا تلتزم \"لوريلاي\" بموعد محدد للزفاف.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 6,
+      "episode": 4,
+      "netflix_episode_id": 80014057,
+      "nf_season": 6,
+      "nf_episode": 4,
+      "nf_title_en": "Always a Godmother, Never a God",
+      "tmdb_name_en": "Always a Godmother, Never a God",
+      "tmdb_air_date": "2005-10-04",
+      "ar_name": "أمّ في العماد",
+      "ar_overview": "تأمل \"سوكي\" في الصلح بين \"لوريلاي\" و\"روري\" وتطلب منهما أن تكونا والدتين روحيتين لأبنائها، لكن تأتي الرياح بما لا تشتهي السفن.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 6,
+      "episode": 5,
+      "netflix_episode_id": 80014058,
+      "nf_season": 6,
+      "nf_episode": 5,
+      "nf_title_en": "We've Got Magic to Do",
+      "tmdb_name_en": "We've Got Magic to Do",
+      "tmdb_air_date": "2005-10-11",
+      "ar_name": "سحر",
+      "ar_overview": "بعد مواجهتين منفصلتين مع آل \"هانتزبرغر\" في حفل \"د. ا. ر.\"، يدرك \"ريتشارد\" و \"إميلي\" أن \"لوريلاي\" كانت محقة بشأن معاملتهم لـ \"روري\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 6,
+      "episode": 6,
+      "netflix_episode_id": 80014059,
+      "nf_season": 6,
+      "nf_episode": 6,
+      "nf_title_en": "Welcome to the Dollhouse",
+      "tmdb_name_en": "Welcome to the Doll House",
+      "tmdb_air_date": "2005-10-18",
+      "ar_name": "مرحبًا في منزل الدمية",
+      "ar_overview": "يعترف \"ريتشارد\" أن السماح لـ \"روري\" باتخاذ قرارات متهورة كان خطأً، خاصة بعد معرفته بخططها المستقبلية من \"لوغان\"، ويناقش الأمر مع \"لوريلاي\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 6,
+      "episode": 7,
+      "netflix_episode_id": 80014060,
+      "nf_season": 6,
+      "nf_episode": 7,
+      "nf_title_en": "Twenty-One is the Loneliest Number",
+      "tmdb_name_en": "Twenty-One is the Loneliest Number",
+      "tmdb_air_date": "2005-10-25",
+      "ar_name": "واحد وعشرون يعني الوحدة",
+      "ar_overview": "تشعر كلٌ من \"لوريلاي\" و \"روري\" بالحزن من كون انفصالهما سيمنعهما من قضاء عيد ميلاد \"روري\" الـ 21 بالطريقة التي خططتا لها دومًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 6,
+      "episode": 8,
+      "netflix_episode_id": 80014061,
+      "nf_season": 6,
+      "nf_episode": 8,
+      "nf_title_en": "Let Me Hear Your Balalaikas Ringing Out",
+      "tmdb_name_en": "Let Me Hear Your Balalaikas Ringing Out",
+      "tmdb_air_date": "2005-11-08",
+      "ar_name": "لتُعزف الموسيقى",
+      "ar_overview": "تبدأ \"روري\" في إعادة التفكير في الخيارات التي اتخذتها في حياتها بعد زيارة صديقها الحميم السابق وإفصاحه عن النجاح الباهر الذي حققه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 6,
+      "episode": 9,
+      "netflix_episode_id": 80014062,
+      "nf_season": 6,
+      "nf_episode": 9,
+      "nf_title_en": "The Prodigal Daughter Returns",
+      "tmdb_name_en": "The Prodigal Daughter Returns",
+      "tmdb_air_date": "2005-11-15",
+      "ar_name": "عودة الابنة الضالة",
+      "ar_overview": "بعد شهور من القطيعة، تتخذ \"لوريلاي\" و \"روري\" أول خطوة تجاه المصالحة، بينما يحصل \"لوك\" على مفاجأة كبيرة لكنه يخفي الأمر عن \"لوريلاي\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 6,
+      "episode": 10,
+      "netflix_episode_id": 80014063,
+      "nf_season": 6,
+      "nf_episode": 10,
+      "nf_title_en": "He's Slippin' 'Em Bread ... Dig?",
+      "tmdb_name_en": "He's Slippin’ ‘Em Bread... Dig?",
+      "tmdb_air_date": "2005-11-22",
+      "ar_name": "إنّه يدفع لهم رشوة... هل فهمت؟",
+      "ar_overview": "يظهر والد \"روري\" الغائب منذ فترة طويلة من جديد في حياتها هي و\"لوريلاي\"، مما يلقي بظلال من الشك على مستقبل علاقة \"لوريلاي\" الحالية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 6,
+      "episode": 11,
+      "netflix_episode_id": 80014064,
+      "nf_season": 6,
+      "nf_episode": 11,
+      "nf_title_en": "The Perfect Dress",
+      "tmdb_name_en": "The Perfect Dress",
+      "tmdb_air_date": "2006-01-10",
+      "ar_name": "الفستان المثاليّ",
+      "ar_overview": "يذهب \"لوك\" في زيارة لأقاربه الذين اكتشف وجودهم مؤخرًا ليعرف المزيد عنهم، وتحدد \"لوريلاي\" موعدًا للزفاف لكنها تشعر بوجود خطب ما.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 6,
+      "episode": 12,
+      "netflix_episode_id": 80014065,
+      "nf_season": 6,
+      "nf_episode": 12,
+      "nf_title_en": "Just Like Gwen and Gavin",
+      "tmdb_name_en": "Just Like Gwen and Gavin",
+      "tmdb_air_date": "2006-01-17",
+      "ar_name": "مثل \"غوين\" و \"غافين\"",
+      "ar_overview": "تكتشف \"لوريلاي\" سر \"لوك\"، لكن ليس منه، وتحاول أن تدعمه، إلا أن ردة فعله تجرحها. بينما يحاول \"لوغان\" استمالة \"روري\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 6,
+      "episode": 13,
+      "netflix_episode_id": 80014066,
+      "nf_season": 6,
+      "nf_episode": 13,
+      "nf_title_en": "Friday Night's Alright for Fighting",
+      "tmdb_name_en": "Friday Night's Alright for Fighting",
+      "tmdb_air_date": "2006-01-31",
+      "ar_name": "يوم الجمعة يوم مناسب للعراك",
+      "ar_overview": "يتعرف \"لوك\" أكثر على \"أبريل\"، وتحاول \"روري\" نشر جريدة الكلية بعد استقالة العاملين، ويعبّر كل أفراد عائلة \"غيلمور\" عن إحباطهم.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 6,
+      "episode": 14,
+      "netflix_episode_id": 80014067,
+      "nf_season": 6,
+      "nf_episode": 14,
+      "nf_title_en": "You've Been Gilmored",
+      "tmdb_name_en": "You've Been Gilmored",
+      "tmdb_air_date": "2006-02-07",
+      "ar_name": "لقد صرت من آل \"غيلمور\"",
+      "ar_overview": "تصحب \"لوريلاي\" \"لوك\" إلى العشاء مع والديها، وتتعرض \"روري\" للطرد من قِبل رفيقتها في الشقة عندما تصبح محررة جريدة الكلية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 6,
+      "episode": 15,
+      "netflix_episode_id": 80014068,
+      "nf_season": 6,
+      "nf_episode": 15,
+      "nf_title_en": "A Vineyard Valentine",
+      "tmdb_name_en": "A Vineyard Valentine",
+      "tmdb_air_date": "2006-02-14",
+      "ar_name": "عيد الحبّ في الكرم",
+      "ar_overview": "تمضي \"روري\" و\"لوريلاي\" وحبيباهما عطلة عيد الحب في\"مارثاز فينيارد\"، وينقذ حبيب \"روري\" الموقف أثناء وجودهم هناك.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 6,
+      "episode": 16,
+      "netflix_episode_id": 80014069,
+      "nf_season": 6,
+      "nf_episode": 16,
+      "nf_title_en": "Bridesmaids Revisited",
+      "tmdb_name_en": "Bridesmaids Revisited",
+      "tmdb_air_date": "2006-02-28",
+      "ar_name": "العودة للإشبينات",
+      "ar_overview": "تُبهر \"روري\" الحشد في اجتماع نقاش الصحافة، لكنها تشعر بالإحباط في اليوم التالي بعد معرفة تصرفات صديقها الحميم أثناء انفصالهما.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 6,
+      "episode": 17,
+      "netflix_episode_id": 80014070,
+      "nf_season": 6,
+      "nf_episode": 17,
+      "nf_title_en": "I'm OK, You're OK",
+      "tmdb_name_en": "I'm OK, You're OK",
+      "tmdb_air_date": "2006-04-04",
+      "ar_name": "أنا بخير، أنت بخير",
+      "ar_overview": "تسامح \"روري\" حبيبها. وتشعر \"لوريلاي\" بالاستياء سرًا من \"لوك\" حين يمضي بعض الأيام مع \"أبريل\"، بينما تتجسس \"روري\" نيابةً عن والدتها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 6,
+      "episode": 18,
+      "netflix_episode_id": 80014071,
+      "nf_season": 6,
+      "nf_episode": 18,
+      "nf_title_en": "The Real Paul Anka",
+      "tmdb_name_en": "The Real Paul Anka",
+      "tmdb_air_date": "2006-04-11",
+      "ar_name": "\"بول أنكا\" الحقيقيّ",
+      "ar_overview": "يذهب \"لوغان\" في رحلة مع أصدقائه بسبب استيائه من عدم مسامحة \"روري\" له فعلًا. تقابل \"روري\" \"لوك\" و \"أبريل\" في متجر كتب في فيلادلفيا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 6,
+      "episode": 19,
+      "netflix_episode_id": 80014072,
+      "nf_season": 6,
+      "nf_episode": 19,
+      "nf_title_en": "I Get a Sidekick out of You",
+      "tmdb_name_en": "I Get A Sidekick Out of You",
+      "tmdb_air_date": "2006-04-18",
+      "ar_name": "أنت رفيقي",
+      "ar_overview": "تأخذ \"لين\" خطوة مهمة في حياتها بعدما سارعت هي ووالدتها إلى إيواء زائر غير متوقع. بينما تنغمس \"لوريلاي\" في مستنقع الشفقة على نفسها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 6,
+      "episode": 20,
+      "netflix_episode_id": 80014073,
+      "nf_season": 6,
+      "nf_episode": 20,
+      "nf_title_en": "Super Cool Party People",
+      "tmdb_name_en": "Super Cool Party People",
+      "tmdb_air_date": "2006-04-25",
+      "ar_name": "أُناس رائعون محبون للاستمتاع",
+      "ar_overview": "تريد \"لوريلاي\" مساعدة \"لوك\" في إقامة حفل عيد ميلاد لـ \"أبريل\" في المطعم، لكن تُجرح مشاعرها لاعتقاده أن من المبكر أن تلتقي مع ابنته.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 6,
+      "episode": 21,
+      "netflix_episode_id": 80014074,
+      "nf_season": 6,
+      "nf_episode": 21,
+      "nf_title_en": "Driving Miss Gilmore",
+      "tmdb_name_en": "Driving Miss Gilmore",
+      "tmdb_air_date": "2006-05-02",
+      "ar_name": "توصيل الآنسة \"غيلمور\"",
+      "ar_overview": "تساعد \"لوريلاي\" \"إميلي\" حين تفقد الرؤية مؤقتًا بعد جراحة طفيفة في العين، وتتولى \"روري\" العناية بـ \"لوغان\" بعد عودته إلى المنزل.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 6,
+      "episode": 22,
+      "netflix_episode_id": 80014075,
+      "nf_season": 6,
+      "nf_episode": 22,
+      "nf_title_en": "Partings",
+      "tmdb_name_en": "Partings",
+      "tmdb_air_date": "2006-05-09",
+      "ar_name": "فراق",
+      "ar_overview": "تقيم \"روري\" حفل تخرج لـ \"لوغان\"، لكن وقتهما معًا حلو ومُرّ لأنه أوشك على النفاد، وتُنذر \"لوريلاي\" \"لوك\" للمرة الأخيرة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 7,
+      "episode": 1,
+      "netflix_episode_id": 80014257,
+      "nf_season": 7,
+      "nf_episode": 1,
+      "nf_title_en": "The Long Morrow",
+      "tmdb_name_en": "The Long Morrow",
+      "tmdb_air_date": "2006-09-26",
+      "ar_name": "الغد الطويل",
+      "ar_overview": "تشعر \"لوريلاي\" بالخجل حين تستيقظ وإلى جانبها ضجيع غير متوقع، وتشعر \"روري\" بالحيرة من هدية \"لوغان\" للوداع.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 7,
+      "episode": 2,
+      "netflix_episode_id": 80014258,
+      "nf_season": 7,
+      "nf_episode": 2,
+      "nf_title_en": "That's What You Get, Folks, For Makin' Whoopie",
+      "tmdb_name_en": "That's What You Get, Folks, For Makin' Whoopee",
+      "tmdb_air_date": "2006-10-03",
+      "ar_name": "ذاك ما تحصلون عليه مقابل العلاقات الغرامية",
+      "ar_overview": "تشعر \"روري\" بالاستياء من إلغاء الرحلة إلى آسيا والمقررة منذ فترة طويلة، لذا تجمّل \"لوريلاي\" منزلها على الطراز الآسيوي الساحر.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 7,
+      "episode": 3,
+      "netflix_episode_id": 80014259,
+      "nf_season": 7,
+      "nf_episode": 3,
+      "nf_title_en": "Lorelai's First Cotillion",
+      "tmdb_name_en": "Lorelai's First Cotillion",
+      "tmdb_air_date": "2006-10-10",
+      "ar_name": "رقصة \"لوريلاي\" الأولى",
+      "ar_overview": "تدرك \"لوريلاي\" أن والديها ليسا سيئين كما كانت تتوقع. ويتبيّن أن علاقة \"روري\" و \"لوغان\" عن بُعد هي معاناة كبيرة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 7,
+      "episode": 4,
+      "netflix_episode_id": 80014260,
+      "nf_season": 7,
+      "nf_episode": 4,
+      "nf_title_en": "'S Wonderful, 'S Marvelous",
+      "tmdb_name_en": "'S Wonderful, 'S Marvelous",
+      "tmdb_air_date": "2006-10-17",
+      "ar_name": "رائع، مذهل",
+      "ar_overview": "تجد \"لوريلاي\" مشقة كبيرة في الالتزام بشكلٍ تام بعلاقتها الحالية، بينما تأتي ضيفة من الأقارب للإقامة مع \"لوك\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 7,
+      "episode": 5,
+      "netflix_episode_id": 80014261,
+      "nf_season": 7,
+      "nf_episode": 5,
+      "nf_title_en": "The Great Stink",
+      "tmdb_name_en": "The Great Stink",
+      "tmdb_air_date": "2006-10-24",
+      "ar_name": "الرائحة الكريهة",
+      "ar_overview": "تشعر \"روري\" بالبهجة عندما يزور حبيبها المدينة في رحلة عمل، لكن تدرك أثناء تناولها العشاء مع زملائه أنها لا تنتمي إلى عالمه الجديد.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 7,
+      "episode": 6,
+      "netflix_episode_id": 80014262,
+      "nf_season": 7,
+      "nf_episode": 6,
+      "nf_title_en": "Go Bulldogs!",
+      "tmdb_name_en": "Go, Bulldogs!",
+      "tmdb_air_date": "2006-11-07",
+      "ar_name": "زيارة إلى جامعة \"ييل\"",
+      "ar_overview": "يدعو \"كريستوفر\" زملاء \"روري\" في جريدة الكلية إلى تناول الغداء، لكن ينتهي الغداء بشكلٍ مفاجئ حين تصر \"روري\" على تغطيتهم لخبر عاجل.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 7,
+      "episode": 7,
+      "netflix_episode_id": 80014263,
+      "nf_season": 7,
+      "nf_episode": 7,
+      "nf_title_en": "French Twist",
+      "tmdb_name_en": "French Twist",
+      "tmdb_air_date": "2006-11-14",
+      "ar_name": "لمسة فرنسية",
+      "ar_overview": "يصحب \"كريستوفر\" و \"لوريلاي\" \"جيجي\" لزيارة \"شيري\"، بينما تشارف فترة \"روري\" كرئيسة تحرير لجريدة الكلية على الانتهاء.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 7,
+      "episode": 8,
+      "netflix_episode_id": 80014264,
+      "nf_season": 7,
+      "nf_episode": 8,
+      "nf_title_en": "Introducing Lorelai Planetarium",
+      "tmdb_name_en": "Introducing Lorelai Planetarium",
+      "tmdb_air_date": "2006-11-21",
+      "ar_name": "التعريف بـ \"لوريلاي بلانتاريوم\"",
+      "ar_overview": "تتظاهر \"روري\" في البداية بسعادتها حيال إعلان \"لوريلاي\"، لكنها تفصح لوالدتها عن مدى استيائها عندما تجلسان معًا على انفراد.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 7,
+      "episode": 9,
+      "netflix_episode_id": 80014265,
+      "nf_season": 7,
+      "nf_episode": 9,
+      "nf_title_en": "Knit, People, Knit",
+      "tmdb_name_en": "Knit, People, Knit!",
+      "tmdb_air_date": "2006-11-28",
+      "ar_name": "تبرع بالأموال",
+      "ar_overview": "تتسبب بادرة \"كريستوفر\" الحسنة النوايا في حفل \"ستارز هولو\" الخيري في إنهائه مبكرًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 7,
+      "episode": 10,
+      "netflix_episode_id": 80014266,
+      "nf_season": 7,
+      "nf_episode": 10,
+      "nf_title_en": "Merry Fisticuffs",
+      "tmdb_name_en": "Merry Fisticuffs",
+      "tmdb_air_date": "2006-12-05",
+      "ar_name": "شجار سعيد",
+      "ar_overview": "عندما يشهد \"كريستوفر\" لحظة رومانسية بين حبيبين، يساوره القلق حيال التزام شريكته نحوه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 7,
+      "episode": 11,
+      "netflix_episode_id": 80014267,
+      "nf_season": 7,
+      "nf_episode": 11,
+      "nf_title_en": "Santa's Secret Stuff",
+      "tmdb_name_en": "Santa's Secret Stuff",
+      "tmdb_air_date": "2007-01-23",
+      "ar_name": "أسرار سانتا كلوز",
+      "ar_overview": "يطلب \"لوك\" من \"لوريلاي\" كتابة خطاب توصية لقضيته أمام القضاء، ويحتفل \"كريستوفر\" و\"لوريلاي\" و\"روري\" بعيد ميلاد مجيد متأخر لكنه باهظ.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 7,
+      "episode": 12,
+      "netflix_episode_id": 80014268,
+      "nf_season": 7,
+      "nf_episode": 12,
+      "nf_title_en": "To Whom It May Concern",
+      "tmdb_name_en": "To Whom It May Concern",
+      "tmdb_air_date": "2007-01-30",
+      "ar_name": "إلى مَن يهمه الأمر",
+      "ar_overview": "تتصرف \"سوكي\" بغرابة، ويحضر \"لوك\" جلسة استماع قضيته في المحكمة، بينما تُواجَه \"لوريلاي\" بشأن خطاب التوصية الذي كتبته لـ \"لوك\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 7,
+      "episode": 13,
+      "netflix_episode_id": 80014269,
+      "nf_season": 7,
+      "nf_episode": 13,
+      "nf_title_en": "I'd Rather Be in Philadelphia",
+      "tmdb_name_en": "I'd Rather Be In Philadelphia",
+      "tmdb_air_date": "2007-02-06",
+      "ar_name": "أُفضل أن أكون في \"فيلادلفيا\"",
+      "ar_overview": "يتعذر على \"لوريلاي\" التواصل مع \"كريستوفر\" خلال أزمة طارئة تمر بها العائلة، بينما يترك \"لوغان\" و\"لوك\" أعمالهما من أجل مساندة العائلة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 7,
+      "episode": 14,
+      "netflix_episode_id": 80014270,
+      "nf_season": 7,
+      "nf_episode": 14,
+      "nf_title_en": "Farewell, My Pet",
+      "tmdb_name_en": "Farewell, My Pet",
+      "tmdb_air_date": "2007-02-13",
+      "ar_name": "وداعًا، حيواني الأليف",
+      "ar_overview": "تنجذب \"روري\" إلى أستاذ جامعي حلّ محل \"ريتشارد\"، وتناقش \"لوريلاي\" مع \"كريستوفر\" وضع علاقتهما الحالية ببعضهما البعض.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 7,
+      "episode": 15,
+      "netflix_episode_id": 80014271,
+      "nf_season": 7,
+      "nf_episode": 15,
+      "nf_title_en": "I'm a Kayak, Hear Me Roar",
+      "tmdb_name_en": "I'm a Kayak, Hear Me Roar",
+      "tmdb_air_date": "2007-02-20",
+      "ar_name": "امرأة مستقلة",
+      "ar_overview": "تساعد \"لوريلاي\" \"إميلي\" في تنظيم الشؤون الداخلية، وتواجه مشكلة في الإفصاح عن وضعها الرومانسي الحالي. تحضر \"روري\" عشاء عيد مولد \"لوغان\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 7,
+      "episode": 16,
+      "netflix_episode_id": 80014272,
+      "nf_season": 7,
+      "nf_episode": 16,
+      "nf_title_en": "Will You Be My Lorelai Gilmore?",
+      "tmdb_name_en": "Will You Be My Lorelai Gilmore?",
+      "tmdb_air_date": "2007-02-27",
+      "ar_name": "هل تقبلين الارتباط بي، \"لوريلاي غيلمور\"؟",
+      "ar_overview": "تُجري \"روري\" مقابلة، ويتعين على \"لوريلاي\" أن تسوّي خلافًا حادًا بين \"لين\" وأمها، بينما يكشف \"لوغان\" عن الخسائر في عمله لـ \"روري\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 7,
+      "episode": 17,
+      "netflix_episode_id": 80014273,
+      "nf_season": 7,
+      "nf_episode": 17,
+      "nf_title_en": "Gilmore Girls Only",
+      "tmdb_name_en": "Gilmore Girls Only",
+      "tmdb_air_date": "2007-03-06",
+      "ar_name": "فتيات \"غيلمور\" فقط",
+      "ar_overview": "تسافر \"لوريلاي\" و \"روري\" و \"إميلي\" في رحلة على الطريق لحضور حفل زفاف صديقة قديمة، بينما يفاجئ أحدهم \"روري\" بظهوره طالبًا أن تسامحه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 7,
+      "episode": 18,
+      "netflix_episode_id": 80014274,
+      "nf_season": 7,
+      "nf_episode": 18,
+      "nf_title_en": "Hay Bale Maze",
+      "tmdb_name_en": "Hay Bale Maze",
+      "tmdb_air_date": "2007-04-17",
+      "ar_name": "متاهة حزم القشّ",
+      "ar_overview": "تصحب \"روري\" حبيبها في جولة في \"ستارز هولو\"، وتقلق \"لوريلاي\" من كونه عديم المسؤولية. يعترف \"لوك\" و \"لوريلاي\" بأنهما قد ارتكبا أخطاء.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 7,
+      "episode": 19,
+      "netflix_episode_id": 80014275,
+      "nf_season": 7,
+      "nf_episode": 19,
+      "nf_title_en": "It's Just Like Riding a Bike",
+      "tmdb_name_en": "It's Just Like Riding a Bike",
+      "tmdb_air_date": "2007-04-24",
+      "ar_name": "الأمر يشبه ركوب الدراجة",
+      "ar_overview": "تبدأ \"لوريلاي\" و \"لوك\" في الشجار بعد لقاء مُحرج، وهو ما تعتبره \"لوريلاي\" علامة جيدة. وتستلم \"روري\" خطابًا يؤثر على خططها المستقبلية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 7,
+      "episode": 20,
+      "netflix_episode_id": 80014276,
+      "nf_season": 7,
+      "nf_episode": 20,
+      "nf_title_en": "Lorelai? Lorelai?",
+      "tmdb_name_en": "Lorelai? Lorelai?",
+      "tmdb_air_date": "2007-05-01",
+      "ar_name": "\"لوريلاي\"؟ \"لوريلاي\"؟",
+      "ar_overview": "يراود \"روري\" كابوس حيال مستقبلها، ويناقش زائر مستقبل \"روري\" مع \"لوريلاي\". وتفصح \"لوريلاي\" عن مكنون قلبها في ليلة كاريوكي.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 7,
+      "episode": 21,
+      "netflix_episode_id": 80014277,
+      "nf_season": 7,
+      "nf_episode": 21,
+      "nf_title_en": "Unto the Breach",
+      "tmdb_name_en": "Unto The Breach",
+      "tmdb_air_date": "2007-05-08",
+      "ar_name": "إعادة المحاولة",
+      "ar_overview": "يستضيف آل \"غيلمور\" حفل تخرج لـ \"روري\". يشعر كل من \"كريستوفر\" و \"لوريلاي\" بالراحة لمعرفة أنه يمكنهما البقاء صديقين. يفاجئ \"لوغان\" \"روري\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4586,
+      "season": 7,
+      "episode": 22,
+      "netflix_episode_id": 80014278,
+      "nf_season": 7,
+      "nf_episode": 22,
+      "nf_title_en": "Bon Voyage",
+      "tmdb_name_en": "Bon Voyage",
+      "tmdb_air_date": "2007-05-15",
+      "ar_name": "رحلة سعيدة",
+      "ar_overview": "في الحلقة الأخيرة لهذا المسلسل، تغير \"روري\" خططها لقضاء الصيف بشكل مفاجئ، ويستعين \"لوك\" بالجميع في \"ستارز هولو\" لإقامة حفل وداع لها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

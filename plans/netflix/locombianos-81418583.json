@@ -1,0 +1,109 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "locombianos-81418583",
+  "netflix_id": "81418583",
+  "netflix_title_en": "Locombianos",
+  "netflix_title_ar": "",
+  "tmdb_tv": 125969,
+  "tmdb_name": "Mad Crazy Colombian Comedians",
+  "tmdb_popularity": 0.4631,
+  "tmdb_genres": [
+    "Comedy"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:08:49+00:00",
+  "show_match": {
+    "how": "search",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 2,
+    "disagree": 0,
+    "comparable": 2,
+    "pairs": 4,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 4,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 4,
+    "mapped": 4
+  },
+  "entries": [
+    {
+      "tmdb_tv": 125969,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81418589,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Freddy Beltrán",
+      "tmdb_name_en": "Freddy Beltrán",
+      "tmdb_air_date": "2021-06-10",
+      "ar_name": "فريدي بيلتران",
+      "ar_overview": "لا يعرف الكوميدي \"فريدي بيلتران\" سبب ابتكار رجال العصابات في \"كولومبيا\" لأسماء مستعارة مرتبطة بالطعام… في حين يُعرف هو باسم \"إمبانادا\"!",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 125969,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81418590,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Pamela Ospina",
+      "tmdb_name_en": "Pamela Ospina",
+      "tmdb_air_date": "2021-06-17",
+      "ar_name": "باميلا أوسبينا",
+      "ar_overview": "لا تملّ \"باميلا أوسبينا\" من الحديث عن الجنس باستمرار… فهي تعتقد أنّنا نحتاج إلى تواصل أعمق وثقافة جنسية أفضل.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 125969,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81418591,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Diego Camargo",
+      "tmdb_name_en": "Episode 3",
+      "tmdb_air_date": "2021-06-24",
+      "ar_name": "دييغو كامارغو",
+      "ar_overview": "لا يستطيع الفنّان الكوميدي \"دييغو كامارغو\" حتّى أن يتذكّر مدّة زواجه… ولكنّ هذه التجربة قد منحته معرفة وثيقة بالمرأة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 125969,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81418592,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Catalina Guzmán",
+      "tmdb_name_en": "Episode 4",
+      "tmdb_air_date": "2021-07-01",
+      "ar_name": "كاتالينا غوزمان",
+      "ar_overview": "لم تكن \"كاتالينا غوزمان\" مولعة بالحجر الصحّي، فقد كانت وحيدة، وازداد وزنها… ويا للمفاجأة! لقد اكتشفت دُمًى للبالغين أيضًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

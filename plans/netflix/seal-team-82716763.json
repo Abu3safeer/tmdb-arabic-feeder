@@ -1,0 +1,2001 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "seal-team-82716763",
+  "netflix_id": "82716763",
+  "netflix_title_en": "Seal Team",
+  "netflix_title_ar": "",
+  "tmdb_tv": 71789,
+  "tmdb_name": "SEAL Team",
+  "tmdb_popularity": 71.1629,
+  "tmdb_genres": [
+    "Action & Adventure",
+    "Drama",
+    "War & Politics"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:11:17+00:00",
+  "show_match": {
+    "how": "search",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 109,
+    "disagree": 0,
+    "comparable": 109,
+    "pairs": 109,
+    "method": "english_title"
+  },
+  "stats": {
+    "to_fill": 109,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 114,
+    "mapped": 109
+  },
+  "entries": [
+    {
+      "tmdb_tv": 71789,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 82716765,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Tip of the Spear",
+      "tmdb_name_en": "Tip of the Spear",
+      "tmdb_air_date": "2017-09-27",
+      "ar_name": "رأس الحربة",
+      "ar_overview": "بينما لا يزال يعاني من صدمة فقدان أحد أفراد فريقه، يقود قائد المجموعة، الرقيب في القوات البحرية الخاصة \"جيسون هايز\"، وحدته للقبض على زعيم مسلّح.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71789,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 82716766,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Other Lives",
+      "tmdb_name_en": "Other Lives",
+      "tmdb_air_date": "2017-10-04",
+      "ar_name": "حيوات أخرى",
+      "ar_overview": "أثناء بحثهم عن أدلة على وجود أسلحة كيميائية في \"سوريا\"، يواجه أعضاء الفريق معضلة حين يعثرون على مدنيين عالقين في دائرة الخطر. وفي الديار، تنتاب \"نعيمة\" آلام المخاض.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71789,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 82716767,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Boarding Party",
+      "tmdb_name_en": "Boarding Party",
+      "tmdb_air_date": "2017-10-11",
+      "ar_name": "فرقة الاقتحام",
+      "ar_overview": "بمساعدة \"راي\"، يتقصى \"جيسون\" أثر امرأة يشك في أن لها علاقة بموت \"نيت\"، بينما ينفذ الفريق مهمة لإنقاذ باحثين أمريكيين.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71789,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 82716768,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Ghosts of Christmas Future",
+      "tmdb_name_en": "Ghosts of Christmas Future",
+      "tmdb_air_date": "2017-10-18",
+      "ar_name": "أشباح الكريسماس المقبل",
+      "ar_overview": "خلال مهمة لاعتقال مجرم حرب في الخارج، ينكشف أمر الفريق، لكن \"جيسون\" يرفض الاستسلام ويصر على الاستمرار في مطاردة الهدف.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71789,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 82716769,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Collapse",
+      "tmdb_name_en": "Collapse",
+      "tmdb_air_date": "2017-10-25",
+      "ar_name": "انهيار",
+      "ar_overview": "يحاول الفريق إخلاء السفارة في جنوب \"السودان\"، لكنهم يواجهون صعوبة بالغة بسبب رفض السفير المغادرة. وفي هذه الأثناء، تتطور العلاقة بين \"كلاي\" و\"ستيلا\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71789,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 82716770,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "The Spinning Wheel",
+      "tmdb_name_en": "The Spinning Wheel",
+      "tmdb_air_date": "2017-11-08",
+      "ar_name": "العجلة الدوّارة",
+      "ar_overview": "يضطر \"جيسون\" والفريق إلى التعاون مع غريمه القديم \"بو\" في عملية إجلاء، بينما يكافح \"كلاي\" لنقل خبر مأساوي إلى أسرة زميله في الفريق.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71789,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 82716771,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "Borderlines",
+      "tmdb_name_en": "Borderlines",
+      "tmdb_air_date": "2017-11-15",
+      "ar_name": "خطوط فاصلة",
+      "ar_overview": "تحطّ فرقة القوات البحرية الخاصة في \"البرازيل\" لإنقاذ ضابطة سرّية تابعة لوكالة الاستخبارات المركزية بعد أن اُختطفت. ويصل \"كلاي\" إلى الخطوة الأخيرة نحو تأهله كضابط من المستوى الأول.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71789,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 82716772,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "The Exchange",
+      "tmdb_name_en": "The Exchange",
+      "tmdb_air_date": "2017-11-22",
+      "ar_name": "المقايضة",
+      "ar_overview": "يواجه الفريق صراعًا عاطفيًا بعد تلقيه أوامر بالتنسيق لعملية تبادل جندي أمريكي أسير بمعتقلين محتجزين في خليج \"غوانتنامو\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71789,
+      "season": 1,
+      "episode": 9,
+      "netflix_episode_id": 82716773,
+      "nf_season": 1,
+      "nf_episode": 9,
+      "nf_title_en": "Rolling Dark",
+      "tmdb_name_en": "Rolling Dark",
+      "tmdb_air_date": "2017-12-06",
+      "ar_name": "التحرك في جنح الظلام",
+      "ar_overview": "ينضم \"كلاي\" إلى وحدة \"جيسون\". وفي مهمته الأولى، يتعين عليهما إنقاذ عالم روسي وزوجته في \"الصين\" بينما تعمل قوًى معادية ضدهما.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71789,
+      "season": 1,
+      "episode": 10,
+      "netflix_episode_id": 82716774,
+      "nf_season": 1,
+      "nf_episode": 10,
+      "nf_title_en": "Pattern of Life",
+      "tmdb_name_en": "Pattern of Life",
+      "tmdb_air_date": "2018-01-03",
+      "ar_name": "نمط حياة",
+      "ar_overview": "خلال عملية سرّية في \"اليمن\"، يصل فريق \"جيسون\" بتتبع هاتف خلوي مرتبط بشبكة مسلحة إلى منزل طبيب، ويستجوب الأسرة التي تعيش فيه.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71789,
+      "season": 1,
+      "episode": 11,
+      "netflix_episode_id": 82716775,
+      "nf_season": 1,
+      "nf_episode": 11,
+      "nf_title_en": "Containment",
+      "tmdb_name_en": "Containment",
+      "tmdb_air_date": "2018-01-10",
+      "ar_name": "احتواء",
+      "ar_overview": "يتمكن الفريق من إحباط عملية بيع نفايات نووية، لكن المهمة تزداد تعقيدًا عندما يتبين أنّ الأمور ليست كما تبدو... ما يضع حياة الجميع في دائرة الخطر.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71789,
+      "season": 1,
+      "episode": 12,
+      "netflix_episode_id": 82716776,
+      "nf_season": 1,
+      "nf_episode": 12,
+      "nf_title_en": "The Upside Down",
+      "tmdb_name_en": "The Upside Down",
+      "tmdb_air_date": "2018-01-17",
+      "ar_name": "رأسًا على عقب",
+      "ar_overview": "لإنقاذ زميل عالق في موقف خطير، تخالف وحدة \"جيسون\" الأوامر بينما تحاول استعادة طائرة دون طيار تمّ إسقاطها، بينما تواجه \"ستيلا\" صعوبة في تقبل إرسال \"كلاي\" في مهمة قادمة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71789,
+      "season": 1,
+      "episode": 13,
+      "netflix_episode_id": 82716777,
+      "nf_season": 1,
+      "nf_episode": 13,
+      "nf_title_en": "Getaway Day",
+      "tmdb_name_en": "Getaway Day",
+      "tmdb_air_date": "2018-01-31",
+      "ar_name": "يوم الرحيل",
+      "ar_overview": "بينما يفرض الانتشار العسكري الوشيك خارج البلاد ضغوطًا على الحياة الشخصية لأفراد فريق \"برافو\"، يتلقّون خبرًا مأساويًا يقلب خطتهم بالكامل رأسًا على عقب.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71789,
+      "season": 1,
+      "episode": 14,
+      "netflix_episode_id": 82716778,
+      "nf_season": 1,
+      "nf_episode": 14,
+      "nf_title_en": "Call Out",
+      "tmdb_name_en": "Call Out",
+      "tmdb_air_date": "2018-02-28",
+      "ar_name": "مواجهة صريحة",
+      "ar_overview": "يستقر فريق \"برافو\" في مقره الجديد ويقترب من القبض على مشتبه به متورط في كمين وقع في وقت سابق، بينما يجد \"جيسون\" صعوبة في تقبّل قرار \"ألانا\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71789,
+      "season": 1,
+      "episode": 15,
+      "netflix_episode_id": 82716779,
+      "nf_season": 1,
+      "nf_episode": 15,
+      "nf_title_en": "No Man's Land",
+      "tmdb_name_en": "No Man's Land",
+      "tmdb_air_date": "2018-03-07",
+      "ar_name": "منطقة حياد",
+      "ar_overview": "تتحرى الوحدة عن مزرعة بعد اكتشاف الحقيقة وراء سقوط أفراد فريق \"إيكو\". وفي القاعدة، يلتقي \"جيسون\" بأخصائية أمن خاصة تدعى \"إيمي\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71789,
+      "season": 1,
+      "episode": 16,
+      "netflix_episode_id": 82716780,
+      "nf_season": 1,
+      "nf_episode": 16,
+      "nf_title_en": "Never Get Out of the Boat",
+      "tmdb_name_en": "Never Get Out of the Boat",
+      "tmdb_air_date": "2018-03-21",
+      "ar_name": "إياك أن تغادر القارب",
+      "ar_overview": "بينما يقترب فريق \"برافو\" من صاحب المزرعة، تحاول \"ماندي\" الاستفادة من علاقتها بأحد الصحفيين لتنفيذ العملية، في حين يلجأ \"جيسون\" إلى \"إيمي\" طلبًا للمواساة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71789,
+      "season": 1,
+      "episode": 17,
+      "netflix_episode_id": 82716781,
+      "nf_season": 1,
+      "nf_episode": 17,
+      "nf_title_en": "In Name Only",
+      "tmdb_name_en": "In Name Only",
+      "tmdb_air_date": "2018-03-28",
+      "ar_name": "بالاسم فقط",
+      "ar_overview": "يتعقب الفريق الشخصية الجديدة المالكة للحقل، ما يقودهم إلى مهمة مشتركة مع القوات الخاصة الأفغانية... لكن جاسوسًا قد يعرّض العملية برمتها للخطر.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71789,
+      "season": 1,
+      "episode": 18,
+      "netflix_episode_id": 82716782,
+      "nf_season": 1,
+      "nf_episode": 18,
+      "nf_title_en": "Credible Threat",
+      "tmdb_name_en": "Credible Threat",
+      "tmdb_air_date": "2018-04-11",
+      "ar_name": "تهديد حقيقي",
+      "ar_overview": "تتضمن المهمة الأخيرة لفريق القوات البحرية الخاصة في مدينة \"جلال آباد\" حماية وفد زائر من المسؤولين الأمريكيين خلال جولة دعائية من تهديد معتمد.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71789,
+      "season": 1,
+      "episode": 19,
+      "netflix_episode_id": 82716783,
+      "nf_season": 1,
+      "nf_episode": 19,
+      "nf_title_en": "Takedown",
+      "tmdb_name_en": "Takedown",
+      "tmdb_air_date": "2018-04-25",
+      "ar_name": "الإخضاع",
+      "ar_overview": "خلال عملية سرّية، يتسلل \"راي\" إلى سوق للتوابل لتنفيذ عملية تبادل أموال محفوفة بالمخاطر. وفي تلك الأثناء، تبحث \"ماندي\" والفريق عن أدلة تقودهم إلى القناص.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71789,
+      "season": 1,
+      "episode": 20,
+      "netflix_episode_id": 82716784,
+      "nf_season": 1,
+      "nf_episode": 20,
+      "nf_title_en": "Enemy of My Enemy",
+      "tmdb_name_en": "Enemy of My Enemy",
+      "tmdb_air_date": "2018-05-02",
+      "ar_name": "عدو عدوي",
+      "ar_overview": "يضطر \"جيسون\" وفريقه إلى البحث عن مسار للهروب عندما تنتهي محاولتهم للقبض على هدف رئيسي بفخّ، بينما يواجه \"راي\" عواقب أفعاله الأخيرة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71789,
+      "season": 1,
+      "episode": 21,
+      "netflix_episode_id": 82716785,
+      "nf_season": 1,
+      "nf_episode": 21,
+      "nf_title_en": "The Graveyard of Empires",
+      "tmdb_name_en": "The Graveyard of Empires",
+      "tmdb_air_date": "2018-05-09",
+      "ar_name": "مقبرة الإمبراطوريات",
+      "ar_overview": "حتى بعد تحطم المروحية التي كانوا على متنها، يواصل أفراد الفريق تحركهم لتفادي هجمات الأعداء. ويقرر \"جيسون\" وهو مصاب المضي بمفرده لمطاردة الهدف.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71789,
+      "season": 1,
+      "episode": 22,
+      "netflix_episode_id": 82716786,
+      "nf_season": 1,
+      "nf_episode": 22,
+      "nf_title_en": "The Cost of Doing Business",
+      "tmdb_name_en": "The Cost of Doing Business",
+      "tmdb_air_date": "2018-05-16",
+      "ar_name": "ثمن باهظ لتحقيق النصر",
+      "ar_overview": "قبل أن يعود أعضاء فريق \"برافو\" إلى ديارهم، يخططون لمهمة أخيرة من أجل الانتقام لمقتل فريق \"إيكو\"... ويخفي \"جيسون\" أمر إصابة رأسه للانضمام إليهم.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71789,
+      "season": 2,
+      "episode": 1,
+      "netflix_episode_id": 82716788,
+      "nf_season": 2,
+      "nf_episode": 1,
+      "nf_title_en": "Fracture",
+      "tmdb_name_en": "Fracture",
+      "tmdb_air_date": "2018-10-03",
+      "ar_name": "شرخ",
+      "ar_overview": "بعد تماثله الكامل للشفاء من حادث تحطّم المروحية المروّع، يقود \"جيسون\" فريق \"برافو\" لتنفيذ مهمة في خليج \"غينيا\". وفي الأثناء، ينضم فرد جديد إلى الفريق.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71789,
+      "season": 2,
+      "episode": 2,
+      "netflix_episode_id": 82716790,
+      "nf_season": 2,
+      "nf_episode": 2,
+      "nf_title_en": "Never Say Die",
+      "tmdb_name_en": "Never Say Die",
+      "tmdb_air_date": "2018-10-10",
+      "ar_name": "لا تستسلم أبدًا",
+      "ar_overview": "على الأراضي \"السعودية\"، يعمل الفريق مع القوات المحلية لمنع جماعة مسلحة من تسميم إمدادات المياه. وفي الديار، يتلقى \"جيسون\" خبرًا صادمًا.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71789,
+      "season": 2,
+      "episode": 3,
+      "netflix_episode_id": 82716789,
+      "nf_season": 2,
+      "nf_episode": 3,
+      "nf_title_en": "The Worst of Conditions",
+      "tmdb_name_en": "The Worst of Conditions",
+      "tmdb_air_date": "2018-10-17",
+      "ar_name": "أسوأ الظروف",
+      "ar_overview": "يتلقى \"جيسون\" ضربة قاصمة تقلب حياته رأسًا على عقب. وفي سياق آخر، يتوجه الفريق إلى \"مومباي\" في مهمة جديدة لإنقاذ موظف في السلك الدبلوماسي.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71789,
+      "season": 2,
+      "episode": 4,
+      "netflix_episode_id": 82716791,
+      "nf_season": 2,
+      "nf_episode": 4,
+      "nf_title_en": "All That Matters",
+      "tmdb_name_en": "All That Matters",
+      "tmdb_air_date": "2018-10-24",
+      "ar_name": "كل ما يهم",
+      "ar_overview": "يواصل الفريق مهمة إنقاذ عالية المخاطر في \"مومباي\"، حيث يتولى كل من \"كلاي\" و\"راي\" و\"آدم\" زمام القيادة. أمّا في الوطن، فيواجه \"جيسون\" صعوبة في التعامل مع ابنه وابنته.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71789,
+      "season": 2,
+      "episode": 5,
+      "netflix_episode_id": 82716792,
+      "nf_season": 2,
+      "nf_episode": 5,
+      "nf_title_en": "Say Again Your Last",
+      "tmdb_name_en": "Say Again Your Last",
+      "tmdb_air_date": "2018-10-31",
+      "ar_name": "كرّر آخر رسالة",
+      "ar_overview": "يقف \"كلاي\" عاجزًا عن التصرف تحت ضغط التوتر عندما تنقلب مهمة الإنقاذ في \"مومباي\" إلى مسار خطير. ويواصل \"جيسون\" دعم الفريق من الوطن، ما يكشف لابنته \"إيما\" طبيعة عمله الحقيقية.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71789,
+      "season": 2,
+      "episode": 6,
+      "netflix_episode_id": 82716793,
+      "nf_season": 2,
+      "nf_episode": 6,
+      "nf_title_en": "Hold What You Got",
+      "tmdb_name_en": "Hold What You Got",
+      "tmdb_air_date": "2018-11-07",
+      "ar_name": "اثبت على موقعك",
+      "ar_overview": "بعد ستة أسابيع من المهمة في \"مومباي\"، يقود \"جيسون\" الوحدة في \"المكسيك\" ضمن عملية لاعتقال زعيم عصابة مخدرات مسؤول عن مقتل مسؤول أمريكي.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71789,
+      "season": 2,
+      "episode": 7,
+      "netflix_episode_id": 82716794,
+      "nf_season": 2,
+      "nf_episode": 7,
+      "nf_title_en": "Outside the Wire",
+      "tmdb_name_en": "Outside the Wire",
+      "tmdb_air_date": "2018-11-14",
+      "ar_name": "في خط النار",
+      "ar_overview": "في المكسيك، يواصل فريق \"برافو\" تتبع خيوط جديدة للإيقاع بزعيم كارتيل المخدرات \"أندريس دوزا\"؛ بينما يتوجه \"كلاي\" و\"سوني\" إلى ملهى ليلي للترويح عن النفس.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71789,
+      "season": 2,
+      "episode": 8,
+      "netflix_episode_id": 82716795,
+      "nf_season": 2,
+      "nf_episode": 8,
+      "nf_title_en": "Parallax",
+      "tmdb_name_en": "Parallax",
+      "tmdb_air_date": "2018-11-21",
+      "ar_name": "من زاوية أخرى",
+      "ar_overview": "يتخفى \"جيسون\" و\"ماندي\" لتعقب \"لويس كاستيلو\"، المساعد الأقرب إلى \"دوزا\"، ويتمكنان من جمع معلومات استخباراتية تقود إلى مواجهة خطيرة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71789,
+      "season": 2,
+      "episode": 9,
+      "netflix_episode_id": 82716796,
+      "nf_season": 2,
+      "nf_episode": 9,
+      "nf_title_en": "Santa Muerte",
+      "tmdb_name_en": "Santa Muerte",
+      "tmdb_air_date": "2018-12-05",
+      "ar_name": "الموت المقدس",
+      "ar_overview": "يجبر كمينُ الكارتيل فريق \"برافو\" والعقيد \"مارتينيز\" و\"كاستيلو\" على الاحتماء معًا؛ وفي هذه الأثناء، تضيق \"ماندي\" الخناقَ على العميل المزروع في العملية.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71789,
+      "season": 2,
+      "episode": 10,
+      "netflix_episode_id": 82716797,
+      "nf_season": 2,
+      "nf_episode": 10,
+      "nf_title_en": "Prisoner’s Dilemma",
+      "tmdb_name_en": "Prisoner's Dilemma",
+      "tmdb_air_date": "2018-12-12",
+      "ar_name": "معضلة السجين",
+      "ar_overview": "بقيادة \"جيسون\" وبمساعدة الملازم \"لوبيز\"، يضطلع فريق \"برافو\" بمحاولة أخيرة يائسة لتعقب \"دوزا\" قبل الموعد النهائي للمهمة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71789,
+      "season": 2,
+      "episode": 11,
+      "netflix_episode_id": 82716798,
+      "nf_season": 2,
+      "nf_episode": 11,
+      "nf_title_en": "Backwards in High Heels",
+      "tmdb_name_en": "Backwards in High Heels",
+      "tmdb_air_date": "2019-01-02",
+      "ar_name": "جهد مضاعف",
+      "ar_overview": "يتعاون الفريق مع القوات الجوية الخاصة البريطانية لإنقاذ ركاب طائرة اُختطفت في مطار \"الدوحة\". وعلى صعيد آخر، يحاول \"كلاي\" تخطي علاقته بـ\"ستيلا\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71789,
+      "season": 2,
+      "episode": 12,
+      "netflix_episode_id": 82716799,
+      "nf_season": 2,
+      "nf_episode": 12,
+      "nf_title_en": "Things Not Seen",
+      "tmdb_name_en": "Things Not Seen",
+      "tmdb_air_date": "2019-01-09",
+      "ar_name": "أشياء غير مرئية",
+      "ar_overview": "يصل فريق \"برافو\" إلى تركيا لإنقاذ امرأة أمريكية كانت متزوجة سابقًا من عضو في جماعة مسلحة؛ بينما يكتشف \"سوني\" الخطوة المهنية المقبلة التي تخطط لها \"ليزا\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71789,
+      "season": 2,
+      "episode": 13,
+      "netflix_episode_id": 82716800,
+      "nf_season": 2,
+      "nf_episode": 13,
+      "nf_title_en": "Time To Shine",
+      "tmdb_name_en": "Time to Shine",
+      "tmdb_air_date": "2019-01-23",
+      "ar_name": "حان وقت التألق",
+      "ar_overview": "أثناء تعقب شحنة مشبوهة بالقرب من \"كوريا الشمالية\"، تصبح مهمة الفريق محفوفة بالمخاطر بعدما يعلق \"سوني\" في أنبوب طوربيد أثناء صعوده إلى الغواصة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71789,
+      "season": 2,
+      "episode": 14,
+      "netflix_episode_id": 82716801,
+      "nf_season": 2,
+      "nf_episode": 14,
+      "nf_title_en": "What Appears To Be",
+      "tmdb_name_en": "What Appears to Be",
+      "tmdb_air_date": "2019-03-20",
+      "ar_name": "ما يبدو عليه الأمر",
+      "ar_overview": "يسافر الفريق إلى جمهورية الكونغو الديمقراطية لإلقاء القبض على زعيم ميليشيا متمردة؛ وفي هذه الأثناء، يدخل \"جيسون\" في جدال حاد مع \"إيما\" حول مستقبلها.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71789,
+      "season": 2,
+      "episode": 15,
+      "netflix_episode_id": 82716802,
+      "nf_season": 2,
+      "nf_episode": 15,
+      "nf_title_en": "You Only Die Once",
+      "tmdb_name_en": "You Only Die Once",
+      "tmdb_air_date": "2019-03-27",
+      "ar_name": "الموت يأتي مرة واحدة",
+      "ar_overview": "عقب زيارة من العضو السابق \"بريت سوان\"، ينطلق فريق \"برافو\" لإلقاء القبض على المسؤول عن عدة هجمات مسلحة؛ بشرط عدم اختراق الحدود الإيرانية.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71789,
+      "season": 2,
+      "episode": 16,
+      "netflix_episode_id": 82716803,
+      "nf_season": 2,
+      "nf_episode": 16,
+      "nf_title_en": "Dirt, Dirt, Gucci",
+      "tmdb_name_en": "Dirt, Dirt, Gucci",
+      "tmdb_air_date": "2019-04-03",
+      "ar_name": "وحل، وحل، ثم غوتشي",
+      "ar_overview": "عقب وداع \"ليزا\"، يتوجه الفريق إلى \"الفلبين\" لتدريب القوات البحرية الخاصة المحلية، بينما يواجه \"جيسون\" صعوبة في تأمين التكاليف الباهظة لرسوم جامعة \"إيما\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71789,
+      "season": 2,
+      "episode": 17,
+      "netflix_episode_id": 82716804,
+      "nf_season": 2,
+      "nf_episode": 17,
+      "nf_title_en": "Paradise Lost",
+      "tmdb_name_en": "Paradise Lost",
+      "tmdb_air_date": "2019-04-10",
+      "ar_name": "النعيم المفقود",
+      "ar_overview": "في الفلبين، يبدأ الفريق تدريب قوات النخبة المحلية ويشعر بالاستقرار؛ لكن هجومًا مباغتًا يقع فجأة ليهدد بقاءهم على قيد الحياة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71789,
+      "season": 2,
+      "episode": 18,
+      "netflix_episode_id": 82716805,
+      "nf_season": 2,
+      "nf_episode": 18,
+      "nf_title_en": "Payback",
+      "tmdb_name_en": "Payback",
+      "tmdb_air_date": "2019-04-17",
+      "ar_name": "الثأر",
+      "ar_overview": "ينتقل فريق \"برافو\" إلى قاعدة جديدة بينما يحاول أعضاؤه تبعات المأساة الأخيرة في \"مانيلا\"، ويشرعون في كشف الجهة المسؤولة عن الهجوم.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71789,
+      "season": 2,
+      "episode": 19,
+      "netflix_episode_id": 82716806,
+      "nf_season": 2,
+      "nf_episode": 19,
+      "nf_title_en": "Medicate and Isolate",
+      "tmdb_name_en": "Medicate and Isolate",
+      "tmdb_air_date": "2019-04-24",
+      "ar_name": "بين المهدئات والعزلة",
+      "ar_overview": "بينما يتوجه الفريق إلى مالي في مهمة إنقاذ، يصطحب \"كلاي\" \"بريت\" إلى المستشفى ويكتشف الخطورة الحقيقية لوضعه الصحي.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71789,
+      "season": 2,
+      "episode": 20,
+      "netflix_episode_id": 82716807,
+      "nf_season": 2,
+      "nf_episode": 20,
+      "nf_title_en": "Rock Bottom",
+      "tmdb_name_en": "Rock Bottom",
+      "tmdb_air_date": "2019-05-01",
+      "ar_name": "الحضيض",
+      "ar_overview": "تتصاعد حدة الخلافات بين \"جيسون\" و\"ري\" لتضع علاقتهما على المحك؛ وفي هذه الأثناء، يسعى \"كلاي\" لتحسين المنظومة الطبية، وتستعد \"ليزا\" لاجتياز اختبارها النهائي لإتمام التدريب.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71789,
+      "season": 2,
+      "episode": 21,
+      "netflix_episode_id": 82716808,
+      "nf_season": 2,
+      "nf_episode": 21,
+      "nf_title_en": "My Life for Yours",
+      "tmdb_name_en": "My Life for Yours",
+      "tmdb_air_date": "2019-05-08",
+      "ar_name": "حياتي من أجلك",
+      "ar_overview": "ينتظر \"راي\" أن يحضر الفريق لإنقاذه بعدما حُوصر في \"باكستان\". وفي الأثناء، يطلب \"كلاي\" من والده دعم أحقية \"بريت\" في نيل وسام \"القلب الأرجواني\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71789,
+      "season": 2,
+      "episode": 22,
+      "netflix_episode_id": 82716809,
+      "nf_season": 2,
+      "nf_episode": 22,
+      "nf_title_en": "Never out of the Fight",
+      "tmdb_name_en": "Never Out of the Fight",
+      "tmdb_air_date": "2019-05-22",
+      "ar_name": "لن نخرج من المعركة أبدًا",
+      "ar_overview": "رغم قرار \"شاو\" الصادم بتفكيك فريق \"برافو\" بعد العملية الأخيرة، ترفض الوحدة الاستسلام وتلاحق عنصرًا خطيرًا يقف وراء هجمات مسلحة في الفلبين وتايلند.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71789,
+      "season": 3,
+      "episode": 1,
+      "netflix_episode_id": 82716811,
+      "nf_season": 3,
+      "nf_episode": 1,
+      "nf_title_en": "Welcome to the Refuge",
+      "tmdb_name_en": "Welcome to the Refuge",
+      "tmdb_air_date": "2019-10-02",
+      "ar_name": "ملاذ غير مألوف",
+      "ar_overview": "وهو يعاني من اضطراب ما بعد الصدمة، يقود \"جيسون\" فريق \"برافو\" إلى \"صربيا\" لتعقب التنظيم المسؤول عن الهجمات التي استهدفت مواقع عسكرية أمريكية.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71789,
+      "season": 3,
+      "episode": 2,
+      "netflix_episode_id": 82716812,
+      "nf_season": 3,
+      "nf_episode": 2,
+      "nf_title_en": "Ignore and Override",
+      "tmdb_name_en": "Ignore and Override",
+      "tmdb_air_date": "2019-10-09",
+      "ar_name": "التجاهل والتخطي",
+      "ar_overview": "تؤدي الأحداث في \"بلغراد\" إلى تكثيف جهود فريق \"برافو\" لملاحقة منفذ التفجير والمجموعة المسؤولة عن الهجمات، ويخضع \"سوني\" للاستجواب من \"راي\" بشأن حياته الشخصية.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71789,
+      "season": 3,
+      "episode": 3,
+      "netflix_episode_id": 82716813,
+      "nf_season": 3,
+      "nf_episode": 3,
+      "nf_title_en": "Theory and Methodology",
+      "tmdb_name_en": "Theory and Methodology",
+      "tmdb_air_date": "2019-10-16",
+      "ar_name": "بين النظرية والمنهجية",
+      "ar_overview": "بينما لا يزال يعاني من تبعات مهمة \"صربيا\"، يصل \"جيسون\" وفريقه إلى \"أذربيجان\" للمساعدة في استعادة محطة توليد طاقة وتحقيق التوازن في المنطقة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71789,
+      "season": 3,
+      "episode": 4,
+      "netflix_episode_id": 82716815,
+      "nf_season": 3,
+      "nf_episode": 4,
+      "nf_title_en": "The Strength of the Wolf",
+      "tmdb_name_en": "The Strength of the Wolf",
+      "tmdb_air_date": "2019-10-23",
+      "ar_name": "قوة الذئب",
+      "ar_overview": "يُجري \"جيسون\" مقابلات مع مرشحي القوات البحرية الخاصة، مما يزيد من توتره حين يعجز فريق \"برافو\" عن تنفيذ تمرينه التدريبي بشكل مثالي قبل تنفيذ مهمة إنقاذ خطيرة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71789,
+      "season": 3,
+      "episode": 5,
+      "netflix_episode_id": 82716816,
+      "nf_season": 3,
+      "nf_episode": 5,
+      "nf_title_en": "All Along the Watchtower: Part 1",
+      "tmdb_name_en": "All Along the Watchtower (1)",
+      "tmdb_air_date": "2019-10-30",
+      "ar_name": "على امتداد برج المراقبة: جزء 1",
+      "ar_overview": "يغادر \"راي\" و\"كلاي\" مبكرًا لحماية سفيرة أمريكية خلال زيارتها إلى \"اليمن الشمالي\"… لكن عندما يتعرض المجمع لهجوم، يندفع \"جيسون\" لمساندتهما.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71789,
+      "season": 3,
+      "episode": 6,
+      "netflix_episode_id": 82716817,
+      "nf_season": 3,
+      "nf_episode": 6,
+      "nf_title_en": "All Along the Watchtower: Part 2",
+      "tmdb_name_en": "All Along the Watchtower (2)",
+      "tmdb_air_date": "2019-11-06",
+      "ar_name": "على امتداد برج المراقبة: جزء 2",
+      "ar_overview": "في ظل تصاعد التهديدات، يواجه الفريق تحديات متزايدة بينما تواصل السفيرة الأمريكية مفاوضاتها رغم محاولة القوات المعادية محاصرة المجمع.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71789,
+      "season": 3,
+      "episode": 7,
+      "netflix_episode_id": 82716814,
+      "nf_season": 3,
+      "nf_episode": 7,
+      "nf_title_en": "The Ones You Can't See",
+      "tmdb_name_en": "The Ones You Can't See",
+      "tmdb_air_date": "2019-11-20",
+      "ar_name": "الأشياء التي لا يمكنك رؤيتها",
+      "ar_overview": "يفكر \"جيسون\" في الخضوع لجراحة في الفخذ، بينما يغادر الفريق بقيادة \"راي\" في مهمة تأمينية إلى \"باريس\"، ويبدأ العضو الجديد \"فيك\" تدريبه الميداني.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71789,
+      "season": 3,
+      "episode": 8,
+      "netflix_episode_id": 82716818,
+      "nf_season": 3,
+      "nf_episode": 8,
+      "nf_title_en": "Danger Crossing",
+      "tmdb_name_en": "Danger Crossing",
+      "tmdb_air_date": "2019-11-27",
+      "ar_name": "خطر العبور",
+      "ar_overview": "يقود \"راي\" الفريق في مهمة أخرى لإنقاذ طيّارة بحريّة عالقة، بينما يتعافى \"جيسون\" من جراحته الناجحة بمساعدة من \"ناتالي\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71789,
+      "season": 3,
+      "episode": 9,
+      "netflix_episode_id": 82716819,
+      "nf_season": 3,
+      "nf_episode": 9,
+      "nf_title_en": "Kill or Cure",
+      "tmdb_name_en": "Kill or Cure",
+      "tmdb_air_date": "2019-12-04",
+      "ar_name": "القتل أو العلاج",
+      "ar_overview": "يسارع فريق \"برافو\" لاستعادة عينات مسروقة من فيروس مميت قبل أن ينجح قائد فصيلة في استخدامها كسلاح، ويواصل \"جيسون\" العلاج النفسي، وتلتقي \"ليزا\" بـ\"روني\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71789,
+      "season": 3,
+      "episode": 10,
+      "netflix_episode_id": 82716820,
+      "nf_season": 3,
+      "nf_episode": 10,
+      "nf_title_en": "Unbecoming an Officer",
+      "tmdb_name_en": "Unbecoming an Officer",
+      "tmdb_air_date": "2019-12-11",
+      "ar_name": "سلوك لا يليق بضابط",
+      "ar_overview": "بعد تعافيه الكامل، يقود \"جيسون\" الفريق في مهمة لاعتقال زعيم مسلح في \"بنغلاديش\". وفي الأثناء، تنخرط \"ليزا\" في شجار خارج أوقات العمل، ما يهدد بتدمير مستقبلها المهني.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71789,
+      "season": 3,
+      "episode": 11,
+      "netflix_episode_id": 82716821,
+      "nf_season": 3,
+      "nf_episode": 11,
+      "nf_title_en": "Siege Protocol: Part 1",
+      "tmdb_name_en": "Siege Protocol",
+      "tmdb_air_date": "2020-02-26",
+      "ar_name": "بروتوكول الحصار: جزء 1",
+      "ar_overview": "يتحرك فريق \"برافو\" لإنقاذ ثلاث رهائن أمريكيين في \"كاراكاس\"، حيث تسعى \"ماندي\" لحماية مخبر سرّي تابع للمخابرات المركزية أيضًا. وفي الأثناء، تذهب \"إيما\" لزيارة \"جيسون\" في المنزل.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71789,
+      "season": 3,
+      "episode": 12,
+      "netflix_episode_id": 82716822,
+      "nf_season": 3,
+      "nf_episode": 13,
+      "nf_title_en": "Fog of War",
+      "tmdb_name_en": "Fog of War",
+      "tmdb_air_date": "2020-03-04",
+      "ar_name": "ضباب الحرب",
+      "ar_overview": "يؤدي تطور غير متوقّع في سير المهمة إلى دفع الفريق لمراجعة تحركات وتكتيكات كل عضو، مُجبرًا \"جيسون\" على اتخاذ قرار صعب بشأن المستقبل.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71789,
+      "season": 3,
+      "episode": 13,
+      "netflix_episode_id": 82716824,
+      "nf_season": 3,
+      "nf_episode": 14,
+      "nf_title_en": "Objects in Mirror",
+      "tmdb_name_en": "Objects in Mirror",
+      "tmdb_air_date": "2020-03-11",
+      "ar_name": "الأشياء في المرآة",
+      "ar_overview": "تحت غطاء المشاركة في تدريبات دفاعية خارجية، ينطلق الفريق في مهمة لإنقاذ هدف رفيع المستوى دون لفت أنظار القوات المعادية.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71789,
+      "season": 3,
+      "episode": 14,
+      "netflix_episode_id": 82716825,
+      "nf_season": 3,
+      "nf_episode": 15,
+      "nf_title_en": "Rules of Engagement",
+      "tmdb_name_en": "Rules of Engagement",
+      "tmdb_air_date": "2020-03-18",
+      "ar_name": "قواعد الاشتباك",
+      "ar_overview": "يصل الفريق إلى \"النيجر\" لتأمين مهندسين أمريكيين وحماية مشروع السدّ الذي يعملون عليه من هجوم محتمل، بينما يفكر \"جيسون\" في استئناف العلاج.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71789,
+      "season": 3,
+      "episode": 15,
+      "netflix_episode_id": 82716826,
+      "nf_season": 3,
+      "nf_episode": 16,
+      "nf_title_en": "Last Known Location",
+      "tmdb_name_en": "Last Known Location",
+      "tmdb_air_date": "2020-03-25",
+      "ar_name": "آخر موقع معروف",
+      "ar_overview": "بعد عودة فريق \"برافو\" من مهمة ناجحة في \"إندونيسيا\"، يستعدّ الأعضاء لعملية نشر القوات القادمة، بينما يواجه كل منهم لحظة تقييم لخياراته المستقبلية.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71789,
+      "season": 3,
+      "episode": 16,
+      "netflix_episode_id": 82716827,
+      "nf_season": 3,
+      "nf_episode": 17,
+      "nf_title_en": "Drawdown",
+      "tmdb_name_en": "Drawdown",
+      "tmdb_air_date": "2020-04-08",
+      "ar_name": "سحب القوات",
+      "ar_overview": "يواجه \"جيسون\" صعوبة في تقبّل قرار \"كلاي\" المهني تزامنًا مع بدء انتشار الفريق في \"أفغانستان\"، بينما يتوجه \"سوني\" إلى تنفيذ تدريبه التأديبي في الوطن.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71789,
+      "season": 3,
+      "episode": 17,
+      "netflix_episode_id": 82716828,
+      "nf_season": 3,
+      "nf_episode": 18,
+      "nf_title_en": "Edge of Nowhere",
+      "tmdb_name_en": "Edge of Nowhere",
+      "tmdb_air_date": "2020-04-22",
+      "ar_name": "حافة المجهول",
+      "ar_overview": "يقود \"كلاي\" مهمة لصدّ هجوم جماعة مسلحة على معسكر القاعدة، بينما يتعقب \"جيسون\" وفريقه الشخص المسؤول عن الاعتداءات الأخيرة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71789,
+      "season": 3,
+      "episode": 18,
+      "netflix_episode_id": 82716829,
+      "nf_season": 3,
+      "nf_episode": 19,
+      "nf_title_en": "In the Blind",
+      "tmdb_name_en": "In the Blind",
+      "tmdb_air_date": "2020-04-29",
+      "ar_name": "في بقعة عمياء",
+      "ar_overview": "بعد عودته إلى \"تكساس\"، يفكر \"سوني\" في مغادرة فريق \"برافو\" نهائيًا، بينما تباغت القوات المعادية وحدة \"جيسون\" بكمين غادِر أثناء مهمة إجلاء في \"أفغانستان\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71789,
+      "season": 3,
+      "episode": 19,
+      "netflix_episode_id": 82716830,
+      "nf_season": 3,
+      "nf_episode": 20,
+      "nf_title_en": "No Choice in Duty",
+      "tmdb_name_en": "No Choice in Duty",
+      "tmdb_air_date": "2020-05-06",
+      "ar_name": "لا خيار في تلبية الواجب",
+      "ar_overview": "بينما ينضم \"جيسون\" إلى \"ماندي\" في زيارتها لتعزية أسرة عميل فقيد، يتولى \"راي\" قيادة الفريق في مهمة عاجلة بعد الحصول على طرف خيط يقود إلى الهدف.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71789,
+      "season": 4,
+      "episode": 1,
+      "netflix_episode_id": 82716832,
+      "nf_season": 4,
+      "nf_episode": 1,
+      "nf_title_en": "God of War",
+      "tmdb_name_en": "God of War / Forever War",
+      "tmdb_air_date": "2020-12-02",
+      "ar_name": "إله الحرب",
+      "ar_overview": "يصل الفريق إلى سلسلة جبال \"سبين غار\" الجليدية للقبض على قائد ميليشيا، ويتسبب هجوم مفاجئ في فصل \"جيسون\" عن مجموعته.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71789,
+      "season": 4,
+      "episode": 3,
+      "netflix_episode_id": 82716834,
+      "nf_season": 4,
+      "nf_episode": 3,
+      "nf_title_en": "The New Normal",
+      "tmdb_name_en": "The New Normal",
+      "tmdb_air_date": "2020-12-09",
+      "ar_name": "الوضع الطبيعي الجديد",
+      "ar_overview": "يواجه أفراد فريق \"برافو\" صعوبة في العمل معًا بينما يمرّ العديد منهم بتغيرات جذرية على صعيد العمل… ما يدفع \"ليندل\" إلى اتخاذ قرار صعب.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71789,
+      "season": 4,
+      "episode": 4,
+      "netflix_episode_id": 82716835,
+      "nf_season": 4,
+      "nf_episode": 4,
+      "nf_title_en": "Shockwave",
+      "tmdb_name_en": "Shockwave",
+      "tmdb_air_date": "2020-12-16",
+      "ar_name": "موجة صادمة",
+      "ar_overview": "عندما يتلقى \"جيسون\" خبرًا عن اختفاء \"راي\" في \"تونس\"، يذهب لمواجهة \"ليندل\" ويجمع الفريق لإنقاذ زميله السابق.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71789,
+      "season": 4,
+      "episode": 5,
+      "netflix_episode_id": 82716836,
+      "nf_season": 4,
+      "nf_episode": 5,
+      "nf_title_en": "The Carrot or the Stick",
+      "tmdb_name_en": "The Carrot or The Stick",
+      "tmdb_air_date": "2021-01-13",
+      "ar_name": "الترغيب أم الترهيب",
+      "ar_overview": "بينما يواصل \"جيسون\" وفريق \"برافو\" طريقهم قدمًا في مهمتهم للعثور على عضو الفريق المفقود، يحاول \"راي\" الفرار من آسريه.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71789,
+      "season": 4,
+      "episode": 6,
+      "netflix_episode_id": 82716837,
+      "nf_season": 4,
+      "nf_episode": 6,
+      "nf_title_en": "Horror Has a Face",
+      "tmdb_name_en": "Horror Has a Face",
+      "tmdb_air_date": "2021-01-27",
+      "ar_name": "للرعب وجه وملامح",
+      "ar_overview": "مع اقتراب وقت عملية الإنقاذ على النفاد، تتبع \"ليزا\" خطى \"كلاي\" لتحديد موقع حاسم، بينما يساوم \"راي\" محتجزيه.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71789,
+      "season": 4,
+      "episode": 7,
+      "netflix_episode_id": 82716838,
+      "nf_season": 4,
+      "nf_episode": 7,
+      "nf_title_en": "All In",
+      "tmdb_name_en": "All In",
+      "tmdb_air_date": "2021-02-17",
+      "ar_name": "المخاطرة بكل شيء",
+      "ar_overview": "ما بين اجتماعات الإحاطة المتعددة ومهمة جديدة، يفتقر \"راي\" إلى الوقت الكافي من أجل التعافي من آثار الأسر، في حين تطرح \"ناتالي\" سؤالًا مهمًا على \"جيسون\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71789,
+      "season": 4,
+      "episode": 8,
+      "netflix_episode_id": 82716839,
+      "nf_season": 4,
+      "nf_episode": 8,
+      "nf_title_en": "Cover for Action",
+      "tmdb_name_en": "Cover for Action",
+      "tmdb_air_date": "2021-03-03",
+      "ar_name": "التخفي لإتمام المهمة",
+      "ar_overview": "عندما يعود \"جيسون\" للانضمام إلى فريق \"برافو\" من أجل مهمة، يشتبك فورًا مع \"راي\" الذي أصبح الآن رئيسه، بينما يتلقى \"سوني\" خبرًا من \"تكساس\" يقلب حياته رأسًا على عقب.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71789,
+      "season": 4,
+      "episode": 9,
+      "netflix_episode_id": 82716840,
+      "nf_season": 4,
+      "nf_episode": 9,
+      "nf_title_en": "Reckoning",
+      "tmdb_name_en": "Reckoning",
+      "tmdb_air_date": "2021-03-10",
+      "ar_name": "تصفية الحساب",
+      "ar_overview": "يواصل فريق \"برافو\" مهمته لإيقاف مسيّرتين من الوصول إلى قوات معادية، رغم الأخطار المحيطة بالعملية وجهل الفريق بعلاقة \"راي\" بالهدف.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71789,
+      "season": 4,
+      "episode": 10,
+      "netflix_episode_id": 82716841,
+      "nf_season": 4,
+      "nf_episode": 10,
+      "nf_title_en": "A Question of Honor",
+      "tmdb_name_en": "A Question of Honor",
+      "tmdb_air_date": "2021-03-24",
+      "ar_name": "مسألة شرف",
+      "ar_overview": "بعد انتهاء المهمة في \"الأردن\"، تصبح مسيرة \"جيسون\" المهنية في خطر إثر فحص القائد \"فلوريس\" لأدائه الميداني الأخير وعزله عن فريق \"برافو\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71789,
+      "season": 4,
+      "episode": 11,
+      "netflix_episode_id": 82716842,
+      "nf_season": 4,
+      "nf_episode": 11,
+      "nf_title_en": "Limits of Loyalty",
+      "tmdb_name_en": "Limits of Loyalty",
+      "tmdb_air_date": "2021-04-07",
+      "ar_name": "حدود الولاء",
+      "ar_overview": "تتراكم الصراعات المهنية التي تواجه \"جيسون\" مع تدخّل \"إيما\" وفريق \"برافو\" للمساعدة، في حين تتقدم \"ستيلا\" و\"كلاي\" خطوة في علاقتهما.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71789,
+      "season": 4,
+      "episode": 12,
+      "netflix_episode_id": 82716843,
+      "nf_season": 4,
+      "nf_episode": 12,
+      "nf_title_en": "Rearview Mirror",
+      "tmdb_name_en": "Rearview Mirror",
+      "tmdb_air_date": "2021-04-21",
+      "ar_name": "مرآة الرؤية الخلفية",
+      "ar_overview": "يتحول لقاء بزميل سابق في الفريق إلى تجربة كاشفة للحقائق بالنسبة إلى \"جيسون\". وبهدف تحسين الأداء، ينضم الملازم \"ويس سوتو\" إلى فريق \"برافو\" في مهمة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71789,
+      "season": 4,
+      "episode": 13,
+      "netflix_episode_id": 82716844,
+      "nf_season": 4,
+      "nf_episode": 13,
+      "nf_title_en": "Do No Harm",
+      "tmdb_name_en": "Do No Harm",
+      "tmdb_air_date": "2021-05-05",
+      "ar_name": "عدم الإضرار",
+      "ar_overview": "أثناء تنفيذ مهمة لإعادة مجرم هارب إلى قبضة \"الولايات المتحدة\"، يواجه الفريق عدة انتكاسات… بما في ذلك هجوم مفاجئ وخطأ فادح يرتكبه أحد أفراد المجموعة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71789,
+      "season": 4,
+      "episode": 14,
+      "netflix_episode_id": 82716845,
+      "nf_season": 4,
+      "nf_episode": 14,
+      "nf_title_en": "Hollow at the Core",
+      "tmdb_name_en": "Hollow at the Core",
+      "tmdb_air_date": "2021-05-12",
+      "ar_name": "فارغ من الداخل",
+      "ar_overview": "في ظل احتجازهم داخل سفينة حربية، يتصاعد التوتر بين أعضاء الفريق بينما يشرعون في مهمة سرّية لاختراق معسكر مسلح وإنقاذ رهينة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71789,
+      "season": 4,
+      "episode": 15,
+      "netflix_episode_id": 82716846,
+      "nf_season": 4,
+      "nf_episode": 15,
+      "nf_title_en": "Nightmare of My Choice",
+      "tmdb_name_en": "Nightmare of My Choice",
+      "tmdb_air_date": "2021-05-19",
+      "ar_name": "كابوس من اختياري",
+      "ar_overview": "ينضم فريق \"ألفا\" إلى فريق \"برافو\" في مهمته لحماية خط أنابيب نفط رئيسي. وبينما ينشغل \"كلاي\" و\"جيسون\" في مساعدة فرد مصاب بالفريق، يتولى \"راي\" قيادة العملية.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71789,
+      "season": 4,
+      "episode": 16,
+      "netflix_episode_id": 82716847,
+      "nf_season": 4,
+      "nf_episode": 16,
+      "nf_title_en": "One Life To Live",
+      "tmdb_name_en": "One Life to Live",
+      "tmdb_air_date": "2021-05-26",
+      "ar_name": "نعيش مرة واحدة",
+      "ar_overview": "يعود \"جيسون\" إلى الميدان لمساعدة فريقه في التصدي لقوات معادية. ولاحقًا، تتلقى الوحدة خبرًا صادمًا يدفع كل فرد إلى التفكير في تغييرات كبيرة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71789,
+      "season": 5,
+      "episode": 3,
+      "netflix_episode_id": 82716851,
+      "nf_season": 5,
+      "nf_episode": 3,
+      "nf_title_en": "Nine Ten",
+      "tmdb_name_en": "Nine Ten",
+      "tmdb_air_date": "2021-10-24",
+      "ar_name": "10 سبتمبر",
+      "ar_overview": "خلال رحلة إلى مدينة \"نيويورك\"، يسترجع أعضاء فريق \"برافو\" شريط الماضي... ويُبدون قلقهم على بعض زملائهم في أعقاب عمليتهم الأخيرة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71789,
+      "season": 5,
+      "episode": 4,
+      "netflix_episode_id": 82716852,
+      "nf_season": 5,
+      "nf_episode": 4,
+      "nf_title_en": "Need To Know",
+      "tmdb_name_en": "Need to Know (1)",
+      "tmdb_air_date": "2021-10-31",
+      "ar_name": "لمن يلزم فقط",
+      "ar_overview": "وسط ضغوطات أزماتهم الشخصية، ينتشر \"فريق برافو\" في \"أفريقيا\" ضمن عملية مشتركة مع عميل وكالة الاستخبارات المركزية \"كارل درايدن\" بهدف إحباط هجوم منسّق.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71789,
+      "season": 5,
+      "episode": 5,
+      "netflix_episode_id": 82716853,
+      "nf_season": 5,
+      "nf_episode": 5,
+      "nf_title_en": "Frog on the Tracks",
+      "tmdb_name_en": "Frog on the Tracks (2)",
+      "tmdb_air_date": "2021-11-01",
+      "ar_name": "زميل على السكة",
+      "ar_overview": "بينما يتسرب الوقت من بين يديه، يكافح \"جيسون\" لقيادة فريقه أثناء محاولة منع الهجوم الوشيك بعد تلقي معلومات عن واحدة من المحتجزين.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71789,
+      "season": 5,
+      "episode": 6,
+      "netflix_episode_id": 82716854,
+      "nf_season": 5,
+      "nf_episode": 6,
+      "nf_title_en": "Man on Fire",
+      "tmdb_name_en": "Man on Fire (3)",
+      "tmdb_air_date": "2021-11-07",
+      "ar_name": "في قلب النيران",
+      "ar_overview": "ينجح الفريق بصعوبة في الإفلات من هجوم مفاجئ على مركبته. ومع تفاقم الخطر، يحتجّ كل من \"كلاي\" و\"راي\" و\"كارل\" على جهود \"جيسون\" لإنقاذ أحد الأسرى.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71789,
+      "season": 5,
+      "episode": 7,
+      "netflix_episode_id": 82716855,
+      "nf_season": 5,
+      "nf_episode": 7,
+      "nf_title_en": "What’s Past Is Prologue",
+      "tmdb_name_en": "What's Past Is Prologue",
+      "tmdb_air_date": "2021-11-14",
+      "ar_name": "الماضي مقدمة للمستقبل",
+      "ar_overview": "بينما يتلمّسون طريقهم وسط تشابكات حياتهم الشخصية المعقدة، يتجه \"جيسون\" و\"كلاي\" وبقية أعضاء الفريق إلى \"أفغانستان\" في مهمة إنقاذ.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71789,
+      "season": 5,
+      "episode": 8,
+      "netflix_episode_id": 82716856,
+      "nf_season": 5,
+      "nf_episode": 8,
+      "nf_title_en": "Conspicuous Gallantry",
+      "tmdb_name_en": "Conspicuous Gallantry",
+      "tmdb_air_date": "2021-11-21",
+      "ar_name": "بسالة استثنائية",
+      "ar_overview": "في أعقاب مهمة لم تسر بالشكل المطلوب، يتعافى فريق \"برافو\" بكامله في أحد المستشفيات. ويحاول \"كلاي\" تقصي أسباب فشل العملية.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71789,
+      "season": 5,
+      "episode": 9,
+      "netflix_episode_id": 82716857,
+      "nf_season": 5,
+      "nf_episode": 9,
+      "nf_title_en": "Close to Home",
+      "tmdb_name_en": "Close to Home",
+      "tmdb_air_date": "2021-11-28",
+      "ar_name": "في الصميم",
+      "ar_overview": "يواجه عزم \"جيسون\" على حماية عائلته اختبارًا حقيقيًا حين يضطر إلى تحمّل والده رغم علاقتهما المتشنجة. وعلى صعيد آخر، يقود \"راي\" الفريق في مهمة مشتركة مع القوات الخاصة البريطانية.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71789,
+      "season": 5,
+      "episode": 10,
+      "netflix_episode_id": 82716858,
+      "nf_season": 5,
+      "nf_episode": 10,
+      "nf_title_en": "Head On",
+      "tmdb_name_en": "Head On",
+      "tmdb_air_date": "2021-12-05",
+      "ar_name": "إقدام مباشر",
+      "ar_overview": "يمنح القائد \"بلاكبيرن\" فريق \"برافو\" فرصة التطوع لمهمة بالغة السرّية في \"كولومبيا\" مع تزايد الشكوك حول قيادة \"جيسون\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71789,
+      "season": 5,
+      "episode": 11,
+      "netflix_episode_id": 82716859,
+      "nf_season": 5,
+      "nf_episode": 11,
+      "nf_title_en": "Violence of Action",
+      "tmdb_name_en": "Violence of Action",
+      "tmdb_air_date": "2022-01-02",
+      "ar_name": "القوة الحاسمة",
+      "ar_overview": "أثناء استكمال المهمة في \"أمريكا الجنوبية\"، تصل إلى الفريق معلومات مزعجة، في حين يصارح \"كلاي\" زميله \"راي\" بتدهور الحالة الصحية لأحد أفراد الفريق.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71789,
+      "season": 5,
+      "episode": 12,
+      "netflix_episode_id": 82716860,
+      "nf_season": 5,
+      "nf_episode": 12,
+      "nf_title_en": "Keys to Heaven",
+      "tmdb_name_en": "Keys to Heaven",
+      "tmdb_air_date": "2022-01-09",
+      "ar_name": "مفاتيح النعيم",
+      "ar_overview": "يظل فريق \"برافو\" في قاعدته المؤقتة خارج البلاد، حيث يكافح \"سوني\" و\"جيسون\" لحل صراعاتهما الفردية بينما يحاول الفريق مساعدتهما.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71789,
+      "season": 5,
+      "episode": 13,
+      "netflix_episode_id": 82716861,
+      "nf_season": 5,
+      "nf_episode": 13,
+      "nf_title_en": "Pillar of Strength",
+      "tmdb_name_en": "Pillar of Strength",
+      "tmdb_air_date": "2022-01-16",
+      "ar_name": "ركيزة القوة",
+      "ar_overview": "بعد إرسال فريق \"برافو\" لتدمير منشأة لتكرير اليورانيوم، يشكّل نقص الذخيرة تهديدًا مباشرًا لنجاح المهمة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71789,
+      "season": 5,
+      "episode": 14,
+      "netflix_episode_id": 82716862,
+      "nf_season": 5,
+      "nf_episode": 14,
+      "nf_title_en": "All Bravo Stations",
+      "tmdb_name_en": "All Bravo Stations",
+      "tmdb_air_date": "2022-01-23",
+      "ar_name": "إلى جميع عناصر برافو",
+      "ar_overview": "يحاول فريق \"برافو\" تنفيذ هروب جريء من \"فنزويلا\" للعودة بسلام إلى ديارهم في \"فرجينيا بيتش\"، بينما يحاول \"سوني\" إصلاح علاقته مع \"كلاي\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71789,
+      "season": 6,
+      "episode": 1,
+      "netflix_episode_id": 82716864,
+      "nf_season": 6,
+      "nf_episode": 1,
+      "nf_title_en": "Low-Impact",
+      "tmdb_name_en": "Low-Impact",
+      "tmdb_air_date": "2022-09-18",
+      "ar_name": "تأثير طفيف",
+      "ar_overview": "سرعان ما تتأزم مهمة فريق \"برافو\" الرامية إلى صدّ هجوم مسلّح عندما تلمّ بأحد أفراده إصابة بليغة تستدعي تدخلًا طبيًا عاجلًا.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71789,
+      "season": 6,
+      "episode": 2,
+      "netflix_episode_id": 82716865,
+      "nf_season": 6,
+      "nf_episode": 2,
+      "nf_title_en": "Crawl, Walk, Run",
+      "tmdb_name_en": "Crawl, Walk, Run",
+      "tmdb_air_date": "2022-09-25",
+      "ar_name": "الزحف والمشي والركض",
+      "ar_overview": "في ظل الشائعات حول تقليص وشيك في عدد الفرق، يدفع \"جيسون\" فريقه نحو النجاح في مهمته الجديدة وتجنب أي أخطاء فادحة. وفي الأثناء، يبدأ أحد أفراد الفريق رحلة تعافيه.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71789,
+      "season": 6,
+      "episode": 3,
+      "netflix_episode_id": 82716866,
+      "nf_season": 6,
+      "nf_episode": 3,
+      "nf_title_en": "Growing Pains",
+      "tmdb_name_en": "Growing Pains",
+      "tmdb_air_date": "2022-10-02",
+      "ar_name": "آلام متزايدة",
+      "ar_overview": "يرحب \"راي\" بالعضو الجديد في فريق \"برافو\"، لكن \"جيسون\" يبدي ترددًا في الاعتماد عليه خلال المهمة. وفي الأثناء، يعتاد \"كلاي\" على نمط حياته الجديد.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71789,
+      "season": 6,
+      "episode": 4,
+      "netflix_episode_id": 82716867,
+      "nf_season": 6,
+      "nf_episode": 4,
+      "nf_title_en": "Phantom Pattern",
+      "tmdb_name_en": "Phantom Pattern",
+      "tmdb_air_date": "2022-10-09",
+      "ar_name": "النمط الشبحي",
+      "ar_overview": "بينما يواصل الفريق مهمته في \"سوريا\"، لا يزال \"جيسون\" يجد صعوبة في تقبل العضو المنضم حديثًا. وفي الديار، يحظى \"كلاي\" بوقت ممتع مع عائلته.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71789,
+      "season": 6,
+      "episode": 5,
+      "netflix_episode_id": 82716868,
+      "nf_season": 6,
+      "nf_episode": 5,
+      "nf_title_en": "Thunderstruck",
+      "tmdb_name_en": "Thunderstruck",
+      "tmdb_air_date": "2022-10-16",
+      "ar_name": "صدمة صاعقة",
+      "ar_overview": "يُقدِم فريق \"برافو\" على خطوة جريئة للحصول على معلومات عن القوات المعارضة... غير أنها ترتد عليه بعواقب غير مقصودة، فيما يتعامل \"كلاي\" مع \"ستيلا\" التي تفرط في الحماية.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71789,
+      "season": 6,
+      "episode": 6,
+      "netflix_episode_id": 82716869,
+      "nf_season": 6,
+      "nf_episode": 6,
+      "nf_title_en": "Watch Your 6",
+      "tmdb_name_en": "Watch Your 6",
+      "tmdb_air_date": "2022-10-23",
+      "ar_name": "احم ظهرك",
+      "ar_overview": "عقب عودتهم من مهمة في \"سوريا\"، يتوجه أعضاء فريق \"برافو\" إلى كابينة \"فول ميتال\" في رحلة صيد للاستجمام بعد أن يكتشفوا أن أحد الأعضاء السابقين بحاجة ماسّة إلى الراحة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71789,
+      "season": 6,
+      "episode": 7,
+      "netflix_episode_id": 82716870,
+      "nf_season": 6,
+      "nf_episode": 7,
+      "nf_title_en": "Strange Bedfellows",
+      "tmdb_name_en": "Strange Bedfellows",
+      "tmdb_air_date": "2022-10-30",
+      "ar_name": "تحالفات غير متوقعة",
+      "ar_overview": "يعود فريق \"برافو\" إلى \"سوريا\" ليقف أخيرًا على ملابسات ما جرى في إحدى مهمّاته السابقة. وفي الأثناء، يكشف \"جيسون\" لـ\"عمر\" حقيقة وضعه الصحي.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71789,
+      "season": 6,
+      "episode": 8,
+      "netflix_episode_id": 82716871,
+      "nf_season": 6,
+      "nf_episode": 8,
+      "nf_title_en": "Aces and Eights",
+      "tmdb_name_en": "Aces and Eights",
+      "tmdb_air_date": "2022-11-06",
+      "ar_name": "نهاية وشيكة",
+      "ar_overview": "بالتزامن مع مغادرة فريق \"برافو\" إلى \"الأردن\" في مهمة، يواجه \"كلاي\" خطرًا مميتًا أثناء محاولته منع أحد معارفه من تخريب منشأة حكومية.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71789,
+      "season": 6,
+      "episode": 9,
+      "netflix_episode_id": 82716872,
+      "nf_season": 6,
+      "nf_episode": 9,
+      "nf_title_en": "Damage Assessment",
+      "tmdb_name_en": "Damage Assessment",
+      "tmdb_air_date": "2022-11-13",
+      "ar_name": "تقييم الأضرار",
+      "ar_overview": "بعد عملية استجواب مثمرة، يتلقى فريق \"برافو\" خبرًا يغيّر مجرى الحياة. ولكن مع تعذّر البديل، يواصل أفراده المضي قدمًا في مهمتهم.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71789,
+      "season": 6,
+      "episode": 10,
+      "netflix_episode_id": 82716873,
+      "nf_season": 6,
+      "nf_episode": 10,
+      "nf_title_en": "Fair Winds and Following Seas",
+      "tmdb_name_en": "Fair Winds and Following Seas",
+      "tmdb_air_date": "2022-11-20",
+      "ar_name": "وداعًا يا رفيق السلاح",
+      "ar_overview": "بينما لا يزالون عالقين في الخارج، يرسم أفراد فريق \"برافو\" مسار هروب محفوف بالمخاطر، بغية الإفلات من قوى معادية والعودة إلى الديار لتوديع زميلهم الراحل بما يليق به.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71789,
+      "season": 7,
+      "episode": 2,
+      "netflix_episode_id": 82716876,
+      "nf_season": 7,
+      "nf_episode": 2,
+      "nf_title_en": "Chaos in the Calm Pt 2",
+      "tmdb_name_en": "Chaos in the Calm (2)",
+      "tmdb_air_date": "2024-08-11",
+      "ar_name": "فوضى في قلب الهدوء: الجزء الثاني",
+      "ar_overview": "في خضم هجوم عنيف يهزّ \"السويد\"، ينجو \"جيسون\" من موت محقق بفضل عضو جديد في الفريق. وعلى صعيد آخر، توجّه \"ليزا\" إنذارًا نهائيًا لوحدتها.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71789,
+      "season": 7,
+      "episode": 3,
+      "netflix_episode_id": 82716877,
+      "nf_season": 7,
+      "nf_episode": 3,
+      "nf_title_en": "Ships in the Night",
+      "tmdb_name_en": "Ships in the Night",
+      "tmdb_air_date": "2024-08-18",
+      "ar_name": "سفن عابرة في جُنح الليل",
+      "ar_overview": "ترسل \"ليزا\" والقائد \"والش\" فريق \"برافو\" إلى \"تايلاند\" في مهمة مشتركة مع إدارة مكافحة المخدرات. وفي الأثناء، تحاصر صحافية \"درو\" بالأسئلة حول عائلته.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71789,
+      "season": 7,
+      "episode": 4,
+      "netflix_episode_id": 82716878,
+      "nf_season": 7,
+      "nf_episode": 4,
+      "nf_title_en": "Heroes and Criminals",
+      "tmdb_name_en": "Heroes and Criminals",
+      "tmdb_air_date": "2024-08-25",
+      "ar_name": "أبطال ومجرمون",
+      "ar_overview": "يتوجّه فريق \"برافو\" إلى \"ميانمار\" استنادًا إلى معلومات إدارة مكافحة المخدرات، لكن تباين الرؤى بين \"جيسون\" و\"ليزا\" حول استراتيجية العمل يدفع ببعض أفراد الفريق للتشكيك في خطة قائدهم.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71789,
+      "season": 7,
+      "episode": 5,
+      "netflix_episode_id": 82716879,
+      "nf_season": 7,
+      "nf_episode": 5,
+      "nf_title_en": "A Perfect Storm",
+      "tmdb_name_en": "A Perfect Storm",
+      "tmdb_air_date": "2024-09-01",
+      "ar_name": "عاصفة هوجاء من المصائب",
+      "ar_overview": "تحتدم التوترات بين أفراد الفريق بعد وصولهم إلى \"ماليزيا\" في مهمة مراقبة. وفي الأثناء، يوضح \"درو\" لزملائه أسباب سلوكه المتحفظ.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71789,
+      "season": 7,
+      "episode": 6,
+      "netflix_episode_id": 82716880,
+      "nf_season": 7,
+      "nf_episode": 6,
+      "nf_title_en": "Hundred-Year Marathon",
+      "tmdb_name_en": "Hundred-Year Marathon",
+      "tmdb_air_date": "2024-09-08",
+      "ar_name": "سباق النفس الطويل",
+      "ar_overview": "بينما يعود \"جيسون\" إلى الديار لرعاية ابنه خلال فترة تعافيه من عملية جراحية، يتوجه فريق \"برافو\" إلى \"كمبوديا\" للقبض على تاجر مخدرات.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71789,
+      "season": 7,
+      "episode": 7,
+      "netflix_episode_id": 82716881,
+      "nf_season": 7,
+      "nf_episode": 7,
+      "nf_title_en": "Mission Creep",
+      "tmdb_name_en": "Mission Creep",
+      "tmdb_air_date": "2024-09-15",
+      "ar_name": "مهمة متشعبة",
+      "ar_overview": "تتسبب حالة \"مايكي\" الصحية مؤخرًا، إلى جانب عرض العمل الجديد، في إثارة توتر \"جيسون\" حين ينضم مرة أخرى إلى فريق \"برافو\" في مهمته للتحقق من معلومات \"ليزا\" عن \"الهندوراس\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71789,
+      "season": 7,
+      "episode": 8,
+      "netflix_episode_id": 82716882,
+      "nf_season": 7,
+      "nf_episode": 8,
+      "nf_title_en": "Appetite for Destruction",
+      "tmdb_name_en": "Appetite for Destruction",
+      "tmdb_air_date": "2024-09-22",
+      "ar_name": "شهية للتدمير",
+      "ar_overview": "عندما يعثر فريق \"برافو\" على أدلة تثبت وجود شبكة تهريب مخدرات، يخالف \"جيسون\" الأوامر سعيًا لإنجاز المهمة... إلا أنّ اكتشافًا صادمًا يقلب الموازين.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71789,
+      "season": 7,
+      "episode": 9,
+      "netflix_episode_id": 82716883,
+      "nf_season": 7,
+      "nf_episode": 9,
+      "nf_title_en": "The Sea and the Hills",
+      "tmdb_name_en": "The Sea and the Hills",
+      "tmdb_air_date": "2024-09-29",
+      "ar_name": "البحر والتلال",
+      "ar_overview": "يتبنّى الفريق استراتيجية جديدة في أعقاب ما تكشّف في معسكر \"نازاريو\". وفي الأثناء، يترافق \"درو\" و\"جيسون\" في مهمة أخرى.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71789,
+      "season": 7,
+      "episode": 10,
+      "netflix_episode_id": 82716884,
+      "nf_season": 7,
+      "nf_episode": 10,
+      "nf_title_en": "The Last Word",
+      "tmdb_name_en": "The Last Word",
+      "tmdb_air_date": "2024-10-06",
+      "ar_name": "الكلمة الأخيرة",
+      "ar_overview": "بعد مهمته في \"هندوراس\"، يتوجّه فريق \"برافو\" إلى \"أفغانستان\"... حيث يواجه \"جيسون\" ماضيه في خضم سعيه لرسم ملامح مستقبله مع قوات النخبة في البحرية الأمريكية.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

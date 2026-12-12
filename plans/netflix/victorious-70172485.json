@@ -1,0 +1,380 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "victorious-70172485",
+  "netflix_id": "70172485",
+  "netflix_title_en": "Victorious",
+  "netflix_title_ar": "",
+  "tmdb_tv": 31251,
+  "tmdb_name": "Victorious",
+  "tmdb_popularity": 38.6467,
+  "tmdb_genres": [
+    "Comedy",
+    "Kids"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:04:11+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 19,
+    "disagree": 0,
+    "comparable": 19,
+    "pairs": 19,
+    "method": "english_title"
+  },
+  "stats": {
+    "to_fill": 19,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 20,
+    "mapped": 19
+  },
+  "entries": [
+    {
+      "tmdb_tv": 31251,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 70278606,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Pilot",
+      "tmdb_name_en": "Pilot",
+      "tmdb_air_date": "2010-03-27",
+      "ar_name": "حلقة تجريبية",
+      "ar_overview": "تحلّ \"توري\" محلّ شقيقتها المريضة في حفل موسيقي كبير، فتتلقّى عرضًا للالتحاق بمدرسة ثانويّة عريقة للفنون التمثيليّة، فهل توافق؟",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 31251,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 70278607,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "The Bird Scene",
+      "tmdb_name_en": "The Bird Scene",
+      "tmdb_air_date": "2010-04-11",
+      "ar_name": "مشهد الطائر",
+      "ar_overview": "تجتهد \"توري\" لإتقان مونولوج فنّي شهير في مدرسة الفنون في هوليوود في فصل \"سايكويتز\"، وينضمّ \"أندريه\" و\"روبي\" إلى حصة باليه للاختلاط بالفتيات.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 31251,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 70278608,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Stage Fighting",
+      "tmdb_name_en": "Stage Fighting",
+      "tmdb_air_date": "2010-04-18",
+      "ar_name": "عراك على المسرح",
+      "ar_overview": "يتعيّن على \"توري\" الدفاع عن نفسها بعد ادّعاء \"جايد\" أنّها أصابتها في مشهد عراك على المسرح، فيما يتعيّن على \"ترينا\" التصدّي لمغازلات \"روبي\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 31251,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 70278609,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "The Birthweek Song",
+      "tmdb_name_en": "The Birthweek Song",
+      "tmdb_air_date": "2010-04-25",
+      "ar_name": "أغنية أسبوع عيد الميلاد",
+      "ar_overview": "تكتب \"توري\" أغنيةً لـ\"ترينا\" لتهديها لها في عيد ميلادها، لكنّ \"ترينا\" الناكرة للجميل تتربّح من الأغنية حين تبيعها، ممّا يُثير غضب \"توري\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 31251,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 70278610,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Jade Dumps Beck",
+      "tmdb_name_en": "Jade Dumps Beck",
+      "tmdb_air_date": "2010-05-02",
+      "ar_name": "جايد تنهي علاقتها ببيك",
+      "ar_overview": "تهجر \"جايد\" الغيورة \"بيك\"، لكنّها سرعان ما تندم على ذلك وتكلّف \"توري\" بمساعدتها في استرجاعه، فيما تؤدّي \"ترينا\" عرضًا منفردًا.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 31251,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 70278611,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "Tori the Zombie",
+      "tmdb_name_en": "Tori the Zombie",
+      "tmdb_air_date": "2010-05-09",
+      "ar_name": "توري الزومبي",
+      "ar_overview": "تحصل \"توري\" على بطولة عرض موسيقي مدرسي، لكنّها تفزع حين يتحوّل مشروع مكياج مسرحي إلى كارثة، وتجد نفسها تبدو مثل الزومبي في ليلة الافتتاح.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 31251,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 70278612,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "Robarazzi",
+      "tmdb_name_en": "Robarazzi",
+      "tmdb_air_date": "2010-06-04",
+      "ar_name": "روباراتسي",
+      "ar_overview": "تقترح \"توري\" أن يلتقط \"روبي\" مقاطع فيديو عن حياة الطلاب اليومية لزيادة عدد مشاهدات مدوّنته، ولكن حين تتّجه الكاميرا نحوها، تطلب منه التوقف.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 31251,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 70278613,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "Survival of the Hottest",
+      "tmdb_name_en": "Survival of the Hottest",
+      "tmdb_air_date": "2010-06-26",
+      "ar_name": "موجة حرّ",
+      "ar_overview": "تضرب موجة حارّة \"لوس أنجلوس\"، فيتّجه الرفاق إلى الشاطئ في سيّارة \"بيك\"، ولكنّهم يعلقون داخل السيارة بمجرد وصولهم بسبب ارتفاع درجة الحرارة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 31251,
+      "season": 1,
+      "episode": 9,
+      "netflix_episode_id": 70278614,
+      "nf_season": 1,
+      "nf_episode": 9,
+      "nf_title_en": "Wi-Fi in the Sky",
+      "tmdb_name_en": "Wi-Fi in the Sky",
+      "tmdb_air_date": "2010-08-27",
+      "ar_name": "واي فاي في السماء",
+      "ar_overview": "يتسبب تأخر رحلة جويّة في نفاد الوقت المتاح لـ\"توري\" لإتمام مشروع مع أصدقائها، فتحاول العمل معهم عبر محادثة فيديو... فهل يزداد الأمر تعقيدًا؟",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 31251,
+      "season": 1,
+      "episode": 10,
+      "netflix_episode_id": 70278615,
+      "nf_season": 1,
+      "nf_episode": 10,
+      "nf_title_en": "Beck's Big Break",
+      "tmdb_name_en": "Beck's Big Break",
+      "tmdb_air_date": "2010-09-24",
+      "ar_name": "فرصة بيك الكبيرة",
+      "ar_overview": "تتسبب \"توري\" بالخطأ في أن يخسر \"بيك\" دورًا صغيرًا في فيلم، فتحاول مساعدته في الحصول عليه مرّة أخرى، فيما يُعاني \"روبي\" من كوابيس.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 31251,
+      "season": 1,
+      "episode": 11,
+      "netflix_episode_id": 70278616,
+      "nf_season": 1,
+      "nf_episode": 11,
+      "nf_title_en": "The Great Ping-Pong Scam",
+      "tmdb_name_en": "The Great Ping Pong Scam",
+      "tmdb_air_date": "2010-10-01",
+      "ar_name": "خدعة تنس الطاولة المتقنة",
+      "ar_overview": "تكتشف \"توري\" أنّ أصدقاءها كانوا يرتادون سرًّا مطعمًا متميّزًا بدلًا من المشاركة في مسابقة تنس الطاولة السنويّة... فما هو ردّ فعلها؟",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 31251,
+      "season": 1,
+      "episode": 12,
+      "netflix_episode_id": 70278617,
+      "nf_season": 1,
+      "nf_episode": 12,
+      "nf_title_en": "Cat's New Boyfriend",
+      "tmdb_name_en": "Cat's New Boyfriend",
+      "tmdb_air_date": "2010-10-08",
+      "ar_name": "حبيب كات الجديد",
+      "ar_overview": "تكتشف \"توري\" أنّ \"كات\" تواعد حبيبها السابق، فتتصاعد غيرتها وتهدّد علاقتهما. وفي الوقت نفسه، تستخدم \"ترينا\" بعض الأسماك لسبب غريب.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 31251,
+      "season": 1,
+      "episode": 13,
+      "netflix_episode_id": 70278618,
+      "nf_season": 1,
+      "nf_episode": 13,
+      "nf_title_en": "Freak the Freak Out: Part 1",
+      "tmdb_name_en": "Freak the Freak Out",
+      "tmdb_air_date": "2010-11-26",
+      "ar_name": "شاكس المشاكس، جزء 1",
+      "ar_overview": "تشارك \"كات\" و\"جايد\" في مسابقة كاريوكي في نادٍ ما، ولكنهما تكتشفان أنّ نتائجها مزورة، ويحاول \"روبي\" إثارة إعجاب فتاتين من مدرسة ثانوية عامّة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 31251,
+      "season": 1,
+      "episode": 14,
+      "netflix_episode_id": 70278620,
+      "nf_season": 1,
+      "nf_episode": 15,
+      "nf_title_en": "Rex Dies",
+      "tmdb_name_en": "Rex Dies",
+      "tmdb_air_date": "2011-01-08",
+      "ar_name": "ريكس يموت",
+      "ar_overview": "تبتلع مروحة ضخمة \"ريكس\" أثناء تحضير الرفاق لمسرحيّة مُهمّة، وتتحمّل \"توري\" المسؤوليّة عن ذلك، فيتعيّن عليها إصلاح الأمر.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 31251,
+      "season": 1,
+      "episode": 15,
+      "netflix_episode_id": 70278621,
+      "nf_season": 1,
+      "nf_episode": 16,
+      "nf_title_en": "The Diddly-Bops",
+      "tmdb_name_en": "The Diddly-Bops",
+      "tmdb_air_date": "2011-01-17",
+      "ar_name": "فرقة ديدلي بوبس",
+      "ar_overview": "يستعين \"سايكويتز\" بالرفاق لتكوين فرقة موسيقية من الأطفال لحفل أحد الأصدقاء، ويتسبّب فيديو مُسرّب يعرض أداء المجموعة في إحراج \"أندريه\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 31251,
+      "season": 1,
+      "episode": 16,
+      "netflix_episode_id": 70278622,
+      "nf_season": 1,
+      "nf_episode": 17,
+      "nf_title_en": "Wok Star",
+      "tmdb_name_en": "Wok Star",
+      "tmdb_air_date": "2011-01-17",
+      "ar_name": "نجوم الووك",
+      "ar_overview": "توافق \"توري\" على مساعدة \"جايد\" في البحث عن مسرح لأداء مسرحيّة من تأليفها، ولكنّ المُنتجة تطلب إجراء تغييرات من شأنها إفساد المسرحيّة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 31251,
+      "season": 1,
+      "episode": 17,
+      "netflix_episode_id": 70278623,
+      "nf_season": 1,
+      "nf_episode": 18,
+      "nf_title_en": "The Wood",
+      "tmdb_name_en": "The Wood",
+      "tmdb_air_date": "2011-02-05",
+      "ar_name": "هوليوود",
+      "ar_overview": "يتحمّس الرفاق عند علمهم أنّهم سيصبحون أبطال برنامج واقعي في مدرسة الفنون في هوليوود، بينما يتعيّن على \"ترينا\" و\"روبي\" العمل في شاحنة الطعام.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 31251,
+      "season": 1,
+      "episode": 18,
+      "netflix_episode_id": 70278624,
+      "nf_season": 1,
+      "nf_episode": 19,
+      "nf_title_en": "A Film By Dale Squires",
+      "tmdb_name_en": "A Film by Dale Squires",
+      "tmdb_air_date": "2011-03-05",
+      "ar_name": "فيلم من إخراج ديل سكوايرز",
+      "ar_overview": "يحضر مُخرج جديد جذّاب إلى المدرسة الثانوية للفنون في هوليوود، فيتحمّس الطلاب للعمل في مشروعه. ولكن حين يصدر الفيلم، لا يُنسب إليهم أيّ فضل!",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 31251,
+      "season": 1,
+      "episode": 19,
+      "netflix_episode_id": 70278625,
+      "nf_season": 1,
+      "nf_episode": 20,
+      "nf_title_en": "Sleepover at Sikowitz's",
+      "tmdb_name_en": "Sleepover at Sikowitz's",
+      "tmdb_air_date": "2011-03-26",
+      "ar_name": "ليلة البيات عند سايكويتز",
+      "ar_overview": "يدعو \"سايكويتز\" الرفاق لقضاء حفل مبيت في منزله كي يعلّمهم درسًا في أسلوب التمثيل المنهجي... فهل ينجحون في هذا الأسلوب؟",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

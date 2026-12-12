@@ -1,0 +1,127 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "honey-trap-82134372",
+  "netflix_id": "82134372",
+  "netflix_title_en": "HONEY TRAP",
+  "netflix_title_ar": "",
+  "tmdb_tv": 344318,
+  "tmdb_name": "HONEY TRAP",
+  "tmdb_popularity": 5.3932,
+  "tmdb_genres": [
+    "Reality"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:11:06+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 5,
+    "disagree": 0,
+    "comparable": 5,
+    "pairs": 5,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 5,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 5,
+    "mapped": 5
+  },
+  "entries": [
+    {
+      "tmdb_tv": 344318,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 82789962,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Sex God",
+      "tmdb_name_en": "Sex God",
+      "tmdb_air_date": "2026-12-01",
+      "ar_name": "إله الجنس",
+      "ar_overview": "ينطلق المهرجان الرياضي، لكن في الكواليس، تتعالى الهمسات عن قصص حب خفية. وبين موعد غرامي حالم وحفل للتعارف وزيارة لأحد نوادي الضيافة، تبدأ خيوط المكيدة بالتشابك.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 344318,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 82789963,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Farewell... Morita",
+      "tmdb_name_en": "Farewell... Morita",
+      "tmdb_air_date": "2026-12-01",
+      "ar_name": "وداعًا... موريتا",
+      "ar_overview": "تضيّق المصائد الخناق على الأهداف، ويباغت خبر خيانة ثنائيًا مخلصًا. وبينما يكنّ \"كورو تشان\" مشاعر إعجاب في الخفاء، تنقلب سهرة \"موريتا\" إلى تجربة غير سارّة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 344318,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 82789964,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "If This Is a Dream, Don't Wake Me",
+      "tmdb_name_en": "If This Is a Dream, Don't Wake Me",
+      "tmdb_air_date": "2026-12-01",
+      "ar_name": "إذا كان هذا حلمًا، فلا توقظني",
+      "ar_overview": "تقلب \"مصيدة حب\" جديدة الموازين. وفي ظل تزايد المصائد، يسابق \"شينيتشي\" الزمن ليثبت صدق نواياه بعد انكشاف تصرفاته الطائشة خلال حفلة تعارف سابقة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 344318,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 82789965,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "It Was Real to Me",
+      "tmdb_name_en": "It Was Real to Me",
+      "tmdb_air_date": "2026-12-01",
+      "ar_name": "كان حقيقيًا بالنسبة إليّ",
+      "ar_overview": "يتجلّى الثمن الحقيقي للرومانسية مع بلوغ كل \"مصيدة\" ذروتها. وحين يجمع برنامج حواري مزيّف \"الأهداف\" الستة تحت سقف واحد، تتضح الحقيقة كاملةً.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 344318,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 82789966,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Yesterday's Enemy, Today's Friend",
+      "tmdb_name_en": "Yesterday's Enemy, Today's Friend",
+      "tmdb_air_date": "2026-12-01",
+      "ar_name": "عدو الأمس، صديق اليوم",
+      "ar_overview": "تكتشف \"الأهداف\" أخيرًا الحقيقة المفجعة، لكن اللعبة الحقيقية ما زالت في بدايتها... فمن سيخرج منتصرًا من المواجهة الأخيرة الحاسمة التي تلوح في الأفق؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

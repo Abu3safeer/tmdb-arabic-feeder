@@ -1,0 +1,145 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "the-spy-80178151",
+  "netflix_id": "80178151",
+  "netflix_title_en": "The Spy",
+  "netflix_title_ar": "",
+  "tmdb_tv": 91725,
+  "tmdb_name": "The Spy",
+  "tmdb_popularity": 9.8285,
+  "tmdb_genres": [
+    "Drama"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:05:34+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 6,
+    "disagree": 0,
+    "comparable": 6,
+    "pairs": 6,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 6,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 6,
+    "mapped": 6
+  },
+  "entries": [
+    {
+      "tmdb_tv": 91725,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 80177955,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "The Immigrant",
+      "tmdb_name_en": "The Immigrant",
+      "tmdb_air_date": "2019-09-06",
+      "ar_name": "المهاجر",
+      "ar_overview": "عندما يستميت الموساد لزرع عميل سرّي لهم داخل سوريا، يلجؤون لتجنيد \"إيلي\" المولود في مصر ويُخضعونه لتدريب مكثّف في فنون الجاسوسية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 91725,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 80177956,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "What's New, Buenos Aires?",
+      "tmdb_name_en": "What's New, Buenos Aires?",
+      "tmdb_air_date": "2019-09-06",
+      "ar_name": "ما جديدك يا بيونيس آيريس؟",
+      "ar_overview": "كي يرسّخ هويّته السرّيّة خلال وجوده في \"بيونيس آيريس\"، يُنشئ \"إيلي\" بالصدفة علاقة عرَضيّة، ولكنَّ حماسته تُعرِّض المهمةَ برمّتها للخطر.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 91725,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 80177957,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Alone in Damascus",
+      "tmdb_name_en": "Alone in Damascus",
+      "tmdb_air_date": "2019-09-06",
+      "ar_name": "وحيد في دمشق",
+      "ar_overview": "يبني \"إيلي\" علاقة مع حليف ذي نفوذ. وبالرغم من أن العمليات المبكرة في دمشق تؤتي أُكُلها، يخشى \"دان\" من أن تتسبب أساليب \"إيلي\" الجريئة بمقتله.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 91725,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 80177958,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "The Odd Couples",
+      "tmdb_name_en": "The Odd Couples",
+      "tmdb_air_date": "2019-09-06",
+      "ar_name": "الثنائي الغريب",
+      "ar_overview": "تأخذ مهمة \"إيلي\" منعطفًا خطيرًا عندما يحاول التبليغ عن منشأة عسكرية سرّية. وفي الوطن، تعاني \"نادية\" في تربية الأطفال بمفردها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 91725,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 80177959,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Fish Gotta Swim",
+      "tmdb_name_en": "Fish Gotta Swim",
+      "tmdb_air_date": "2019-09-06",
+      "ar_name": "للطبيعة أحكامها",
+      "ar_overview": "عقب انقلاب دموي، يتقرّب \"إيلي\" من مركز السلطة السورية بشكل أكبر. ولكن المتطلبات العاطفية للوظيفة لها تبعات خطيرة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 91725,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 80177960,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "Home",
+      "tmdb_name_en": "Home",
+      "tmdb_air_date": "2019-09-06",
+      "ar_name": "الديار",
+      "ar_overview": "بينما تتأهب إسرائيل لضرب هدف سوري كشف عنه \"إيلي\"، تحوم حوله الشبهات أكثر من ذي قبل... والانتقام سيكون سريعًا وقاسيًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

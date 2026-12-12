@@ -1,0 +1,109 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "a-filipino-christmas-82044873",
+  "netflix_id": "82044873",
+  "netflix_title_en": "A Filipino Christmas",
+  "netflix_title_ar": "",
+  "tmdb_tv": 313701,
+  "tmdb_name": "A Filipino Christmas",
+  "tmdb_popularity": 1.3257,
+  "tmdb_genres": [
+    "Drama"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:11:03+00:00",
+  "show_match": {
+    "how": "search",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 4,
+    "disagree": 0,
+    "comparable": 4,
+    "pairs": 4,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 4,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 4,
+    "mapped": 4
+  },
+  "entries": [
+    {
+      "tmdb_tv": 313701,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 82046006,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "A Perfect Christmas",
+      "tmdb_name_en": "A Perfect Christmas",
+      "tmdb_air_date": "2026-11-26",
+      "ar_name": "\"عيد ميلاد مثالي\"",
+      "ar_overview": "عندما تتعقد المنافسة في أحد المكاتب مع حلول موسم الأعياد، يكتشف زميلان أنّ العمل معًا قد يكون أصعب... وأكثر إثارة للدهشة ممّا توقعا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 313701,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 82046008,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "The Sounds Of Christmas",
+      "tmdb_name_en": "Sound of Christmas",
+      "tmdb_air_date": "2026-11-26",
+      "ar_name": "\"أصوات عيد الميلاد\"",
+      "ar_overview": "تتصادم شقيقتان عندما يلتئم شمل عائلتهما في مهرجان فوانيس عيد الميلاد المجيد، حيث تهدد علاقات عاطفية جديدة وضغائن قديمة تقاليد العيد.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 313701,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 82046007,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "My White Christmas",
+      "tmdb_name_en": "My White Christmas",
+      "tmdb_air_date": "2026-11-26",
+      "ar_name": "\"عيد الميلاد وسط الثلوج\"",
+      "ar_overview": "تسافر مدونة سفر إلى \"هوكايدو\" لتعيش أجواء عيد الميلاد المجيد وسط الثلوج لأول مرة، لكن يتضح أنّ رحلتها تحمل لها مفاجآت لم تتوقعها عندما يدخل غريب جذاب إلى حياتها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 313701,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 82046005,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "The Last New Year in Boracay",
+      "tmdb_name_en": "The Last New Year in Boracay",
+      "tmdb_air_date": "2026-11-26",
+      "ar_name": "\"رأس السنة الأخير في (بوراكاي)\"",
+      "ar_overview": "عندما يلتئم شمل الأصدقاء القدامى في \"بوراكاي\" للاحتفال برأس السنة، تتداخل أجواء الشمس والبحر والمشاعر الفياضة لتأخذ العطلة منحًى لم يتوقعه أحد.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

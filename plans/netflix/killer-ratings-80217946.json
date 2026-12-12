@@ -1,0 +1,139 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "killer-ratings-80217946",
+  "netflix_id": "80217946",
+  "netflix_title_en": "Killer Ratings",
+  "netflix_title_ar": "",
+  "tmdb_tv": 89899,
+  "tmdb_name": "Killer Ratings",
+  "tmdb_popularity": 0.8993,
+  "tmdb_genres": [
+    "Documentary"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:06:10+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 7,
+    "disagree": 0,
+    "comparable": 7,
+    "pairs": 7,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 6,
+    "already_on_tmdb": 1,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 7,
+    "mapped": 7
+  },
+  "entries": [
+    {
+      "tmdb_tv": 89899,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 80218010,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "The Investigation",
+      "tmdb_name_en": "The Investigation",
+      "tmdb_air_date": "2019-05-31",
+      "ar_name": "",
+      "ar_overview": "تعيدُ الشرطة النَّظر في الحلقات القديمة لبرنامج \"كنال ليبري\" على أمل اكتشاف كيف عرف \"سوزا\" والشركة الكثير عن الجرائم التي أبلغوا عنها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 89899,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 80218011,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Conspiracy",
+      "tmdb_name_en": "Conspiracy",
+      "tmdb_air_date": "2019-05-31",
+      "ar_name": "",
+      "ar_overview": "بينما يجادلُ \"سوزا\" نظرية أن الأعداء والمنافسين السِّياسيين قد نصبوا كمينًا للإيقاع به، تقوم الشرطة بغارة على منزله.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 89899,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 80218012,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "The Son",
+      "tmdb_name_en": "The Son",
+      "tmdb_air_date": "2019-05-31",
+      "ar_name": "",
+      "ar_overview": "تحتجز الشرطة كلاًّ من \"سوزا\" وابنه \"رافاييل\" ومستشارين آخرين موثوقين، ويكافحُ \"سوزا\" للدفاع عن سمعته ضد سيلٍ من أخبار الصَّحافة المضادة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 89899,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 80218013,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "In God’s Hands",
+      "tmdb_name_en": "In God's Hands",
+      "tmdb_air_date": "2019-05-31",
+      "ar_name": "",
+      "ar_overview": "يبقى مصيرُ \"سوزا\" ومستقبله معلّقًا بين أيدي زملائه النواب الذين يجبُ عليهم التصويت على ما إذا كان يجب عزل زميلهم الموصوم بالعار.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 89899,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 80218014,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "Judgement",
+      "tmdb_name_en": "Judgement",
+      "tmdb_air_date": "2019-05-31",
+      "ar_name": "",
+      "ar_overview": "تستمرُ الملحمة الغريبة باختفاء \"سوزا\" ويُصبح هاربًا من وجه العدالة. ولاحقًا، تصيب قرارات المحكمة الأمّة بالذهول.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 89899,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 80218015,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "The Terror",
+      "tmdb_name_en": "The Terror",
+      "tmdb_air_date": "2019-05-31",
+      "ar_name": "",
+      "ar_overview": "ومع استمرار صحة \"سوزا\" في التَّدهور، يُقدِّمُ شاهدٌ جديد شهادة دامغة. ويواجهُ ابنه \"رافاييل\" حكم هيئة المحلفين.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    }
+  ]
+}

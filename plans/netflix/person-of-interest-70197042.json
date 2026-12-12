@@ -1,0 +1,92 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "person-of-interest-70197042",
+  "netflix_id": "70197042",
+  "netflix_title_en": "Person of Interest",
+  "netflix_title_ar": "",
+  "tmdb_tv": 1411,
+  "tmdb_name": "Person of Interest",
+  "tmdb_popularity": 106.4053,
+  "tmdb_genres": [
+    "Action & Adventure",
+    "Crime",
+    "Sci-Fi & Fantasy",
+    "Drama",
+    "Mystery"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:04:20+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 100,
+    "disagree": 0,
+    "comparable": 101,
+    "pairs": 103,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 3,
+    "already_on_tmdb": 100,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 103,
+    "mapped": 103
+  },
+  "entries": [
+    {
+      "tmdb_tv": 1411,
+      "season": 2,
+      "episode": 11,
+      "netflix_episode_id": 70296256,
+      "nf_season": 2,
+      "nf_episode": 11,
+      "nf_title_en": "2Pi R",
+      "tmdb_name_en": "2πR",
+      "tmdb_air_date": "2013-01-03",
+      "ar_name": "الأنماط الكونية",
+      "ar_overview": "",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name"
+      ]
+    },
+    {
+      "tmdb_tv": 1411,
+      "season": 3,
+      "episode": 13,
+      "netflix_episode_id": 80014540,
+      "nf_season": 3,
+      "nf_episode": 13,
+      "nf_title_en": "4C",
+      "tmdb_name_en": "4C",
+      "tmdb_air_date": "2014-01-14",
+      "ar_name": "المقعد 4C",
+      "ar_overview": "",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name"
+      ]
+    },
+    {
+      "tmdb_tv": 1411,
+      "season": 5,
+      "episode": 12,
+      "netflix_episode_id": 80139327,
+      "nf_season": 5,
+      "nf_episode": 12,
+      "nf_title_en": ".exe",
+      "tmdb_name_en": ".exe",
+      "tmdb_air_date": "2016-06-14",
+      "ar_name": "ملف التثبيت",
+      "ar_overview": "",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name"
+      ]
+    }
+  ]
+}

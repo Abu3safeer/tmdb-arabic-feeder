@@ -1,0 +1,616 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "carmen-sandiego-80167821",
+  "netflix_id": "80167821",
+  "netflix_title_en": "Carmen Sandiego",
+  "netflix_title_ar": "",
+  "tmdb_tv": 74728,
+  "tmdb_name": "Carmen Sandiego",
+  "tmdb_popularity": 16.9343,
+  "tmdb_genres": [
+    "Animation",
+    "Action & Adventure",
+    "Crime",
+    "Kids"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:05:30+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 32,
+    "disagree": 0,
+    "comparable": 32,
+    "pairs": 32,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 32,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 32,
+    "mapped": 32
+  },
+  "entries": [
+    {
+      "tmdb_tv": 74728,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81022977,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Becoming Carmen Sandiego: Part I",
+      "tmdb_name_en": "Becoming Carmen Sandiego (1)",
+      "tmdb_air_date": "2019-01-18",
+      "ar_name": "كارمن ساندييغو: جزء 1",
+      "ar_overview": "تلتحق اليتيمة المشاكسة \"كارمن\" بأكاديمية \"فايل\"، وهي مدرسة لتدريب اللصوص. وقد أكسبها اسمها الرمزي \"النعجة السوداء\" الأصدقاء... والأعداء.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 74728,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81022978,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Becoming Carmen Sandiego: Part II",
+      "tmdb_name_en": "Becoming Carmen Sandiego (2)",
+      "tmdb_air_date": "2019-01-18",
+      "ar_name": "كارمن ساندييغو: جزء 2",
+      "ar_overview": "تقتحم \"كارمن\" عمليّة الخريجين، وتهبط في موقع حفر أثري... ولكن اكتشاف حقيقة \"فايل\" يضعها على درب طريق جديد.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 74728,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 80167447,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "The Sticky Rice Caper",
+      "tmdb_name_en": "The Sticky Rice Caper",
+      "tmdb_air_date": "2019-01-18",
+      "ar_name": "عمليّة الأرزّ الشائك",
+      "ar_overview": "يوجّه \"بلاير\" \"كارمن\" و\"زاك\" و\"آيفي\" إلى مختبر سرّيّ في \"إندونيسيا\"، حيث تطوّر \"فايل\" عفنًا فطريًّا مصمّمًا لتدمير الأرز الذي تنتجه الدولة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 74728,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 80167448,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "The Fishy Doubloon Caper",
+      "tmdb_name_en": "The Fishy Doubloon Caper",
+      "tmdb_air_date": "2019-01-18",
+      "ar_name": "عمليّة العملة الذهبيّة المُريبة",
+      "ar_overview": "تعثر \"كارمن\" على كنز دفين أثناء استكشاف حطام سفينة قبالة سواحل \"الإكوادور\"، وتصطدم بعدوّ قديم. وأثناء ذلك، يختطف عميلان المحقّق \"ديفينو\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 74728,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 80167449,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "The Duke of Vermeer Caper",
+      "tmdb_name_en": "The Duke of Vermeer Caper",
+      "tmdb_air_date": "2019-01-18",
+      "ar_name": "عمليّة دوق الفرمير",
+      "ar_overview": "تذهب \"كارمن\" متخفّيةً إلى \"أمستردام\" لكي تقبض على العقل المدبّر وراء استبدال لوحات لا تقدّر بثمن بنُسخ مزيّفة شديدة الدقّة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 74728,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 80167450,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "The Opera in the Outback Caper",
+      "tmdb_name_en": "The Opera in the Outback Caper",
+      "tmdb_air_date": "2019-01-18",
+      "ar_name": "عمليّة الأوبرا في المناطق النائية",
+      "ar_overview": "تشتبك \"كارمن\" مع \"لو شيفغ\"، عميل منظمة \"فايل\"، في دار أوبرا \"سيدني\". ويصادف وجود \"كراكل\" هناك أيضًا، لكنه لا يتعرّف على \"كارمن\"... أمر غريب!",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 74728,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 80167451,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "The Chasing Paper Caper",
+      "tmdb_name_en": "The Chasing Paper Caper",
+      "tmdb_air_date": "2019-01-18",
+      "ar_name": "عمليّة تعقّب الورقتين",
+      "ar_overview": "عندما تُخطّط منظمة \"فايل\" لسرقة الـ\"ماغنا كارتا\" من متحف في \"مومباي\"، تشتبك \"كارمن\" مع زميلة دراستها السابقة خبيرة الأوريغامي \"نجمة الورق\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 74728,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 80167452,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "The Lucky Cat Caper",
+      "tmdb_name_en": "The Lucky Cat Caper",
+      "tmdb_air_date": "2019-01-18",
+      "ar_name": "عمليّة هرّة الحظّ",
+      "ar_overview": "تحضر \"كارمن\" مزادًا خيريًا راقيًا في \"سان فرانسيسكو\". وحين يسرق \"الحركة الناسفة\" طابعًا بقيمة عشرة ملايين دولار، تتعقبه إلى \"تشايناتاون\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 74728,
+      "season": 1,
+      "episode": 9,
+      "netflix_episode_id": 80167453,
+      "nf_season": 1,
+      "nf_episode": 9,
+      "nf_title_en": "The French Connection Caper",
+      "tmdb_name_en": "The French Connection Caper",
+      "tmdb_air_date": "2019-01-18",
+      "ar_name": "عمليّة العميل الفرنسيّ",
+      "ar_overview": "يشكّ \"شادوسان\" والمدرّبة \"برونت\" أنّ \"كارمن\" لا تعمل بمفردها، فيستجوبان \"ديفينو\"... بينما تكشف \"كارمن\" الحقيقة حول ماضيها الغامض.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 74728,
+      "season": 2,
+      "episode": 1,
+      "netflix_episode_id": 80167611,
+      "nf_season": 2,
+      "nf_episode": 1,
+      "nf_title_en": "The Hot Rocks of Rio Caper, Part 1",
+      "tmdb_name_en": "The Hot Rocks of Rio Caper (1)",
+      "tmdb_air_date": "2019-10-01",
+      "ar_name": "عمليّة التعدين في ريو، جزء 1",
+      "ar_overview": "بعد تحديد موقع عميل سرّي لـ\"فايل\" في \"براغ\"، تسافر \"كارمن\" إلى \"ريو دي جانيرو\" بحثًا عن مصدر أحجار ألكساندريت الكريمة المسروقة. فماذا ستجد؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 74728,
+      "season": 2,
+      "episode": 2,
+      "netflix_episode_id": 80167612,
+      "nf_season": 2,
+      "nf_episode": 2,
+      "nf_title_en": "The Hot Rocks of Rio Caper, Part 2",
+      "tmdb_name_en": "The Hot Rocks of Rio Caper (2)",
+      "tmdb_air_date": "2019-10-01",
+      "ar_name": "عمليّة التعدين في ريو، جزء 2",
+      "ar_overview": "تتعقّب \"كارمن\" و\"آيفي\" و\"زاك\" منظمة \"فايل\" في أرجاء مدينة \"ريو\"، ويكتشفون خطّة خبيثة في غمار كرنفال مُبهِج... فما الخطوة التالية؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 74728,
+      "season": 2,
+      "episode": 3,
+      "netflix_episode_id": 80167613,
+      "nf_season": 2,
+      "nf_episode": 3,
+      "nf_title_en": "The Daisho Caper",
+      "tmdb_name_en": "The Daisho Caper",
+      "tmdb_air_date": "2019-10-01",
+      "ar_name": "عمليّة سرقة الدايشو",
+      "ar_overview": "عندما تسافر \"كارمن\" وفريقها إلى اليابان، تنصب منظمة \"فايل\" فخًا من خلال سرقة سيف ساموراي لا يُقدّر بثمن من إحدى القلاع... لِمن هذا الفخّ؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 74728,
+      "season": 2,
+      "episode": 4,
+      "netflix_episode_id": 80167614,
+      "nf_season": 2,
+      "nf_episode": 4,
+      "nf_title_en": "The Fashionista Caper",
+      "tmdb_name_en": "The Fashionista Caper",
+      "tmdb_air_date": "2019-10-01",
+      "ar_name": "عمليّة عالم الموضة",
+      "ar_overview": "يلعب الفريق دور شرطة الأزياء في \"ميلان\" عندما تصمّم \"فايل\" قبّعات مزوّدة بأجهزة تتحكّم في العقول لتحويل عارضات الأزياء إلى سارقات.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 74728,
+      "season": 2,
+      "episode": 5,
+      "netflix_episode_id": 80167615,
+      "nf_season": 2,
+      "nf_episode": 5,
+      "nf_title_en": "The Boston Tea Party Caper",
+      "tmdb_name_en": "The Boston Tea Party Caper",
+      "tmdb_air_date": "2019-10-01",
+      "ar_name": "عمليّة حفلةِ شاي بوسطن",
+      "ar_overview": "تتذكّر \"كارمن\" و\"آيفي\" و\"زاك\" أوّل عملية جمعتهم معًا، وكان هدفها الإيقاع بعملاء \"فايل\" ومعهم كمّية من النقود المزيّفة... فهل تمكّنوا من ذلك؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 74728,
+      "season": 2,
+      "episode": 6,
+      "netflix_episode_id": 80167616,
+      "nf_season": 2,
+      "nf_episode": 6,
+      "nf_title_en": "The Need for Speed Caper",
+      "tmdb_name_en": "The Need for Speed Caper",
+      "tmdb_air_date": "2019-10-01",
+      "ar_name": "عمليّة الحاجة إلى السرعة",
+      "ar_overview": "تتوجّه \"كارمن\" والفريق مسرعين إلى حفلة فاخرة في \"دبي\" لسرقة سيارة خارقة فائقة السرعة قبل أن يصل إليها عملاء \"فايل\"... تُرى لمن تكون السيارة؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 74728,
+      "season": 2,
+      "episode": 7,
+      "netflix_episode_id": 80167617,
+      "nf_season": 2,
+      "nf_episode": 7,
+      "nf_title_en": "The Crackle Goes Kiwi Caper",
+      "tmdb_name_en": "The Crackle Goes Kiwi Caper",
+      "tmdb_air_date": "2019-10-01",
+      "ar_name": "عمليّة كراكل في أرض الكيوي",
+      "ar_overview": "تستعين \"كارمن\" بصديق قديم للمساعدة في تنفيذ عملية سرقة عالية التقنية، وهي اختراق مختبر الدكتورة \"بيلوم\" في \"نيوزيلندا\" لتعطيل جهاز خطير.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 74728,
+      "season": 2,
+      "episode": 8,
+      "netflix_episode_id": 80167618,
+      "nf_season": 2,
+      "nf_episode": 8,
+      "nf_title_en": "The Stockholm Syndrome Caper",
+      "tmdb_name_en": "The Stockholm Syndrome Caper",
+      "tmdb_air_date": "2019-10-01",
+      "ar_name": "عمليّة اضطراب ستوكهولم",
+      "ar_overview": "تُضيّق \"آكمي\" الخناق على \"كارمن\" في \"السويد\"، فتجد \"كارمن\" نفسها في مأزق خطير، لكنّ \"آيفي\" تأخذ الأمر على عاتقها لإحباط أحدث مخطّطات \"فايل\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 74728,
+      "season": 2,
+      "episode": 9,
+      "netflix_episode_id": 80167619,
+      "nf_season": 2,
+      "nf_episode": 9,
+      "nf_title_en": "The African Ice Caper",
+      "tmdb_name_en": "The African Ice Caper",
+      "tmdb_air_date": "2019-10-01",
+      "ar_name": "عمليّة الماس الأفريقي",
+      "ar_overview": "بعد تعافيها من المحنة الجليديّة التي مرّت بها، تُسافر \"كارمن\" إلى \"بوتسوانا\" لإحباط عملية تعدين ألماس غير شرعية... فهل تنجح؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 74728,
+      "season": 2,
+      "episode": 10,
+      "netflix_episode_id": 80167620,
+      "nf_season": 2,
+      "nf_episode": 10,
+      "nf_title_en": "The Deep Dive Caper",
+      "tmdb_name_en": "The Deep Dive Caper",
+      "tmdb_air_date": "2019-10-01",
+      "ar_name": "عمليّة الغوص في الأعماق",
+      "ar_overview": "تُصعَق \"كارمن\" بسبب ما اكتشفته مؤخرًا عن ماضيها، فتعود إلى جزيرة \"فايل\" لمعرفة الحقيقة... تُرى ما سرّ هذه الحقيقة الصادمة؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 74728,
+      "season": 3,
+      "episode": 1,
+      "netflix_episode_id": 81158240,
+      "nf_season": 3,
+      "nf_episode": 1,
+      "nf_title_en": "The Luchadora Tango Caper",
+      "tmdb_name_en": "The Luchadora Tango Caper",
+      "tmdb_air_date": "2020-10-01",
+      "ar_name": "عملية مصارِعة التانغو",
+      "ar_overview": "تبحث \"كارمن\" عن أدلة تُظهِر هويّة والدتها في مدينة \"فيراكروز\" في \"المكسيك\"، حيث تصادق مقاتلة شرسة، وهي المُصارِعة المقنّعة!ُ",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 74728,
+      "season": 3,
+      "episode": 2,
+      "netflix_episode_id": 81158241,
+      "nf_season": 3,
+      "nf_episode": 2,
+      "nf_title_en": "The Day of the Dead Caper",
+      "tmdb_name_en": "The Day of the Dead Caper",
+      "tmdb_air_date": "2020-10-01",
+      "ar_name": "عملية عيد الرعب",
+      "ar_overview": "بينما تحتفل مدينة \"مكسيكو سيتي\" بعيد الرعب، تتعقّب \"كارمن\" لصّة لوحات فنّية شابّة جنّدتها \"فايل\" للتوّ.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 74728,
+      "season": 3,
+      "episode": 3,
+      "netflix_episode_id": 81158242,
+      "nf_season": 3,
+      "nf_episode": 3,
+      "nf_title_en": "The Haunted Bayou Caper",
+      "tmdb_name_en": "The Haunted Bayou Caper",
+      "tmdb_air_date": "2020-10-01",
+      "ar_name": "عملية مستنقع القصر المسكون",
+      "ar_overview": "في \"نيو أورلينز\"، يستضيف طاهٍ شهير حفلًا تنكّريًّا في قصره المخيف، وتقتحم \"فايل\" الحفل... ولكن علامَ يبحثون؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 74728,
+      "season": 3,
+      "episode": 4,
+      "netflix_episode_id": 81158255,
+      "nf_season": 3,
+      "nf_episode": 4,
+      "nf_title_en": "The Masks of Venice Caper",
+      "tmdb_name_en": "The Masks of Venice Caper",
+      "tmdb_air_date": "2020-10-01",
+      "ar_name": "عملية أقنعة البندقية",
+      "ar_overview": "يلتئم شمل \"كارمن\" و\"آيفي\" و\"زاك\" مجدّدًا بصديق قديم في \"البندقية\"، حيث تخطّط \"فايل\" لسرقة أقنعة لا تُقدر بثمن من أحد المتاحف.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 74728,
+      "season": 3,
+      "episode": 5,
+      "netflix_episode_id": 81158256,
+      "nf_season": 3,
+      "nf_episode": 5,
+      "nf_title_en": "The Jolly Good Show Caper",
+      "tmdb_name_en": "The Jolly Good Show Caper",
+      "tmdb_air_date": "2020-10-01",
+      "ar_name": "عملية العرض الجيد جدًّا",
+      "ar_overview": "تقتحم \"كارمن\" وفريقها برج \"لندن\" لمنع \"فايل\" من سرقة مجوهرات التاج... ولكن هذا كلّه فخ!",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 74728,
+      "season": 4,
+      "episode": 1,
+      "netflix_episode_id": 81177486,
+      "nf_season": 4,
+      "nf_episode": 1,
+      "nf_title_en": "The Beijing Bullion Caper",
+      "tmdb_name_en": "The Beijing Bullion Caper",
+      "tmdb_air_date": "2021-01-15",
+      "ar_name": "عملية سبائك بكين الذهبية",
+      "ar_overview": "تخطّط \"فايل\" لاختطاف شخصيّة مهمّة تدير أكبر احتياطي للذهب في \"الصين\"، ممّا يمهّد الطريق لمعركة جامحة في دار أوبرا في \"بكين\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 74728,
+      "season": 4,
+      "episode": 2,
+      "netflix_episode_id": 81177487,
+      "nf_season": 4,
+      "nf_episode": 2,
+      "nf_title_en": "The Big Bad Ivy Caper",
+      "tmdb_name_en": "The Big Bad Ivy Caper",
+      "tmdb_air_date": "2021-01-15",
+      "ar_name": "عملية آيفي الشرّيرة الكبيرة",
+      "ar_overview": "يمكث \"زاك\" في المنزل مع \"شادوسان\"، بينما تسافر \"كارمن\" و\"آيفي\" إلى \"بافاريا\" لاقتفاء أثر شرّيرة قاسية… والعثور على مخبأ الذهب المسروق.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 74728,
+      "season": 4,
+      "episode": 3,
+      "netflix_episode_id": 81177488,
+      "nf_season": 4,
+      "nf_episode": 3,
+      "nf_title_en": "The Robo Caper",
+      "tmdb_name_en": "The Robo Caper",
+      "tmdb_air_date": "2021-01-15",
+      "ar_name": "عملية الآلي",
+      "ar_overview": "تتصدّى \"كارمن\" و\"آيفي\" لآلي عملاق في أحد متاحف \"سنغافورة\" العلميّة. ولاحقًا، يُطلع \"بلاير\" الرفاق على معلومة تدفعهم للسفر إلى \"آيسلندا\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 74728,
+      "season": 4,
+      "episode": 4,
+      "netflix_episode_id": 81177489,
+      "nf_season": 4,
+      "nf_episode": 4,
+      "nf_title_en": "The Himalayan Rescue Caper",
+      "tmdb_name_en": "The Himalayan Rescue Caper",
+      "tmdb_air_date": "2021-01-15",
+      "ar_name": "عملية إنقاذ في الهيمالايا",
+      "ar_overview": "تتّجه \"كارمن\" إلى مختبر \"فايل\" السرّي في جبال \"الهيمالايا\" في مهمّة إنقاذ، لكنها تحتاج إلى مساعدة \"بلاير\" الذي لا يُمكنه التغيّب عن المدرسة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 74728,
+      "season": 4,
+      "episode": 5,
+      "netflix_episode_id": 81177490,
+      "nf_season": 4,
+      "nf_episode": 5,
+      "nf_title_en": "The V.I.L.E. History Caper",
+      "tmdb_name_en": "The V.I.L.E. History Caper",
+      "tmdb_air_date": "2021-01-15",
+      "ar_name": "عملية إرث الفايل",
+      "ar_overview": "يُسابق الأصدقاء منظّمة \"فايل\" في السعي للحصول على كنز قديم، إذ يبحثون عن ثلاث قطع أثريّة مخبّأة في بقاع مختلفة من العالم.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 74728,
+      "season": 4,
+      "episode": 6,
+      "netflix_episode_id": 81177491,
+      "nf_season": 4,
+      "nf_episode": 6,
+      "nf_title_en": "The Egyptian Decryption Caper",
+      "tmdb_name_en": "The Egyptian Decryption Caper",
+      "tmdb_air_date": "2021-01-15",
+      "ar_name": "عملية فكّ شيفرة مصرية",
+      "ar_overview": "تسعى \"جولز\" لفكّ شيفرة الجزء الأخير من نصّ قديم لترشد \"كارمن\" إلى أهرامات \"الجيزة\"، لكنّ منظّمة \"فايل\" تُعرقل مسار خطّتهما… تُرى ماذا سيحدث؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 74728,
+      "season": 4,
+      "episode": 7,
+      "netflix_episode_id": 81177492,
+      "nf_season": 4,
+      "nf_episode": 7,
+      "nf_title_en": "The Viennese Waltz Caper",
+      "tmdb_name_en": "The Viennese Waltz Caper",
+      "tmdb_air_date": "2021-01-15",
+      "ar_name": "عملية رقصة فيينا للفالس",
+      "ar_overview": "يسافر \"شادوسان\" و\"آيفي\" و\"زاك\" إلى \"فيينا\" للتصدّي لآخر عملية سرقة تقوم بها منظّمة \"فايل\"، آملين في أن تقودهم للعثور على \"كارمن\" المفقودة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 74728,
+      "season": 4,
+      "episode": 8,
+      "netflix_episode_id": 81177493,
+      "nf_season": 4,
+      "nf_episode": 8,
+      "nf_title_en": "The Dark Red Caper",
+      "tmdb_name_en": "The Dark Red Caper",
+      "tmdb_air_date": "2021-01-15",
+      "ar_name": "عملية الحمراء الشرّيرة",
+      "ar_overview": "بينما تهوي \"كارمن\" في قبضة منظّمة \"فايل\"، يتّحد فريقها مع \"آكمي\" لاستعادة \"كارمن\" الحقيقية من الظلام… ولكن هل فات الأوان؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

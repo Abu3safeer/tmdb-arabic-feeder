@@ -1,0 +1,163 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "diagnosis-80201543",
+  "netflix_id": "80201543",
+  "netflix_title_en": "Diagnosis",
+  "netflix_title_ar": "",
+  "tmdb_tv": 91701,
+  "tmdb_name": "Diagnosis",
+  "tmdb_popularity": 1.4636,
+  "tmdb_genres": [
+    "Documentary"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:05:53+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 7,
+    "disagree": 0,
+    "comparable": 7,
+    "pairs": 7,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 7,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 7,
+    "mapped": 7
+  },
+  "entries": [
+    {
+      "tmdb_tv": 91701,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 80201545,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Detective Work",
+      "tmdb_name_en": "Detective Work",
+      "tmdb_air_date": "2019-08-16",
+      "ar_name": "التحرّي",
+      "ar_overview": "تعاني \"أينجل\"، رياضية سابقة تبلغ 23 عامًا، من نوبات ألم عضلي شديد تشلّ حركتها في أحيان كثيرة. وبينما تشقّ طريقها في التمريض، تبحث عن إجابات.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 91701,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 80201552,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Second Opinions",
+      "tmdb_name_en": "Second Opinions",
+      "tmdb_air_date": "2019-08-16",
+      "ar_name": "آراء أخرى",
+      "ar_overview": "في هذه الحلقة، يبحث والدا \"سايدي\" الظريفة الذكية ابنة السبع سنوات عن بدائل لجراحة دماغية مؤذية يقترحها الأطباء لعلاج نوباتها المتكرّرة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 91701,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 80201546,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "The Wisdom of the Crowd",
+      "tmdb_name_en": "The Wisdom of the Crowd",
+      "tmdb_air_date": "2019-08-16",
+      "ar_name": "حكمة الجمهور",
+      "ar_overview": "يستمر \"ويلي\" البالغ 46 عامًا في فقدان هويته، إذ يعاني من فقدان الذاكرة ونوبات وتقلبات مزاجية وتلف دماغي، وحالته غير مُشخّصة، فهل من مُساعد؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 91701,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 80201547,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Looking for a Village",
+      "tmdb_name_en": "Looking for a Village",
+      "tmdb_air_date": "2019-08-16",
+      "ar_name": "البحث عن قرية",
+      "ar_overview": "تفقد \"كامايا\" ابنة الستّ سنوات توازنها فجأةً لمدّة وجيزة عشرات المرّات وأحيانًا تصل للمئات يوميًا... وها هو البحث جارٍ عن حالات أخرى مشابهة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 91701,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 80201548,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "A Question of Trust",
+      "tmdb_name_en": "A Question of Trust",
+      "tmdb_air_date": "2019-08-16",
+      "ar_name": "مسألة ثقة",
+      "ar_overview": "تتقيأ \"لاشاي\" البالغة 17 عامًا كلّ ما تأكله أو تشربه، ولكن تجاربها السلبية مع أطباء سابقين تُصعّب على عائلتها أن تثق في نصائح الجمهور العام.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 91701,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 80201549,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "Déjà Vu",
+      "tmdb_name_en": "Déjà Vu",
+      "tmdb_air_date": "2019-08-16",
+      "ar_name": "الرؤية المسبقة",
+      "ar_overview": "يُعاني \"مات\"، الذي يبلغ العشرين من عمره، من نوبات إغماء تُوقِف نبض قلبه، يسبقها شعور برؤية مُسبقة... فهل تتعلّق المشكلة بقلبه أم بعقله؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 91701,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 80201551,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "Paralyzed",
+      "tmdb_name_en": "Paralyzed",
+      "tmdb_air_date": "2019-08-16",
+      "ar_name": "حالة شلل",
+      "ar_overview": "يبحث شخصان مختلفان تمامًا باستماتة عن تشخيص للشلل الغامض الذي يعانيان منه، وهما \"جو\"، 61 عامًا، المريض \"الملتزم\"، و\"آن\" المتشكّكة، 44 عامًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

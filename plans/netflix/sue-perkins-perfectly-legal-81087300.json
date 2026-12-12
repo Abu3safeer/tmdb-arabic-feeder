@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "sue-perkins-perfectly-legal-81087300",
+  "netflix_id": "81087300",
+  "netflix_title_en": "Sue Perkins: Perfectly Legal",
+  "netflix_title_ar": "",
+  "tmdb_tv": 210818,
+  "tmdb_name": "Sue Perkins: Perfectly Legal",
+  "tmdb_popularity": 1.3244,
+  "tmdb_genres": [
+    "Documentary"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:07:25+00:00",
+  "show_match": {
+    "how": "search",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 0,
+    "disagree": 0,
+    "comparable": 0,
+    "pairs": 3,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 3,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 3,
+    "mapped": 3
+  },
+  "entries": [
+    {
+      "tmdb_tv": 210818,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81217388,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Episode 1",
+      "tmdb_name_en": "Episode 1",
+      "tmdb_air_date": "2022-10-13",
+      "ar_name": "",
+      "ar_overview": "يرشد المحلّيون والكوميديون \"سو\" عبر \"كولومبيا\" و\"المكسيك\"، وتختبر سترة واقية من الرصاص وتتجوّل في الطوف عبر المنحدرات وتشارك بشجاعة في مهرجان الألعاب النارية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 210818,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81217389,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Episode 2",
+      "tmdb_name_en": "Episode 2",
+      "tmdb_air_date": "2022-10-13",
+      "ar_name": "",
+      "ar_overview": "بعد خوض تجربة المصارعة \"لوتشا ليبريه\" ولقاء منظّف العظام في \"المكسيك\"، تحلّق \"سو\" فوق شواطئ \"البرازيل\" وتؤدّي أغنية راب في حفل شعبي داخل أحد الأحياء الفقيرة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 210818,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81217390,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Episode 3",
+      "tmdb_name_en": "Episode 3",
+      "tmdb_air_date": "2022-10-13",
+      "ar_name": "",
+      "ar_overview": "تزور \"سو\" فندق الحبّ في \"ساو باولو\" قبل التوجّه إلى الارتفاعات الشاهقة في مدينة \"لاباز\"، \"بوليفيا\"… وهناك تغمرها مشاعر قويّة بعد خوض رحلة مغيّبة للعقل.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    }
+  ]
+}

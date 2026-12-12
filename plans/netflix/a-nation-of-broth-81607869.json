@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "a-nation-of-broth-81607869",
+  "netflix_id": "81607869",
+  "netflix_title_en": "A Nation of Broth",
+  "netflix_title_ar": "",
+  "tmdb_tv": 203233,
+  "tmdb_name": "A Nation of Broth",
+  "tmdb_popularity": 1.1571,
+  "tmdb_genres": [
+    "Documentary"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:09:37+00:00",
+  "show_match": {
+    "how": "search",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 0,
+    "disagree": 0,
+    "comparable": 0,
+    "pairs": 3,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 3,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 3,
+    "mapped": 3
+  },
+  "entries": [
+    {
+      "tmdb_tv": 203233,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81607873,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Episode 1",
+      "tmdb_name_en": "Episode 1",
+      "tmdb_air_date": "2022-05-30",
+      "ar_name": "",
+      "ar_overview": "يذهب المضيفون الثلاثة إلى \"جيجو\" و\"تونغ يونغ\"، موطني أطباق المأكولات البحرية الرائعة. وفي مركز أبحاث، يجرّبون أحسية شهيرة من حقبة \"جوسون\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 203233,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81607874,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Episode 2",
+      "tmdb_name_en": "Episode 2",
+      "tmdb_air_date": "2022-05-30",
+      "ar_name": "",
+      "ar_overview": "يمثّل الغوكباب طعام \"كوريا\" الذي يبعث على الراحة المطلقة… يزور الثلاثة \"بوسان\" و\"دايغو\" و\"جونجو\" و\"سول\" بحثًا عن أطباق حساء تتناغم مع الأرز.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 203233,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81607875,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Episode 3",
+      "tmdb_name_en": "Episode 3",
+      "tmdb_air_date": "2022-05-30",
+      "ar_name": "",
+      "ar_overview": "يزور الثلاثة مطاعم تسعى إلى إرضاء الأذواق العصريّة من خلال إضفاء لمسة حديثة أو تجريبية على الأطباق الكلاسيكية القديمة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    }
+  ]
+}

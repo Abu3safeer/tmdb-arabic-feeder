@@ -1,0 +1,688 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "the-dragon-prince-80212245",
+  "netflix_id": "80212245",
+  "netflix_title_en": "The Dragon Prince",
+  "netflix_title_ar": "",
+  "tmdb_tv": 81046,
+  "tmdb_name": "The Dragon Prince",
+  "tmdb_popularity": 27.5375,
+  "tmdb_genres": [
+    "Animation",
+    "Action & Adventure",
+    "Sci-Fi & Fantasy",
+    "Family"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:06:06+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 63,
+    "disagree": 0,
+    "comparable": 63,
+    "pairs": 63,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 36,
+    "already_on_tmdb": 27,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 63,
+    "mapped": 63
+  },
+  "entries": [
+    {
+      "tmdb_tv": 81046,
+      "season": 4,
+      "episode": 1,
+      "netflix_episode_id": 81334765,
+      "nf_season": 4,
+      "nf_episode": 1,
+      "nf_title_en": "Rebirthday",
+      "tmdb_name_en": "Rebirthday",
+      "tmdb_air_date": "2022-11-03",
+      "ar_name": "يوم ميلاد جديد",
+      "ar_overview": "بعد مرور سنتين، تكمل \"كلوديا\" أخيرًا تعويذة البعث، ويخطط \"إزرن\" لمفاجأة \"كاتوليس\"، فيما تقوم \"جاناي\" بأخذ \"أمايا\" في مهمة سرّية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 81046,
+      "season": 4,
+      "episode": 2,
+      "netflix_episode_id": 81334766,
+      "nf_season": 4,
+      "nf_episode": 2,
+      "nf_title_en": "Fallen Stars",
+      "tmdb_name_en": "Fallen Stars",
+      "tmdb_air_date": "2022-11-03",
+      "ar_name": "نجوم ساقطة",
+      "ar_overview": "ينتاب \"فيرن\" الفزع أثناء رحلة أخرى إلى قمّة جبل \"رمح العاصفة\" المنحدر، ويعارض شقيق \"جاناي\" خططها... أمّا \"كالوم\"، فيحاول فكّ شيفرة المرآة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 81046,
+      "season": 4,
+      "episode": 3,
+      "netflix_episode_id": 81334767,
+      "nf_season": 4,
+      "nf_episode": 3,
+      "nf_title_en": "Breathtaking",
+      "tmdb_name_en": "Breathtaking",
+      "tmdb_air_date": "2022-11-03",
+      "ar_name": "شيء يسلب الأنفاس",
+      "ar_overview": "تتسبب زيارة غير متوقعة في صدمة لـ\"كالوم\"، ويقدّم \"سورين\" عرضًا كوميديًا للترحيب بالتنانين… بينما تفتّش شقيقته عرينها في \"زيديا\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 81046,
+      "season": 4,
+      "episode": 4,
+      "netflix_episode_id": 81334768,
+      "nf_season": 4,
+      "nf_episode": 4,
+      "nf_title_en": "Through the Looking Glass",
+      "tmdb_name_en": "Through the Looking Glass",
+      "tmdb_air_date": "2022-11-03",
+      "ar_name": "على الجانب الآخر من المرآة",
+      "ar_overview": "يتكشّف ماضي \"آرافوس\" الغامض، في حين تستعدّ \"كلوديا\" لفتح الشرنقة، وتتصاعد التوترات بين البشر وجن \"نار الشمس\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 81046,
+      "season": 4,
+      "episode": 5,
+      "netflix_episode_id": 81334769,
+      "nf_season": 4,
+      "nf_episode": 5,
+      "nf_title_en": "The Great Gates",
+      "tmdb_name_en": "The Great Gates",
+      "tmdb_air_date": "2022-11-03",
+      "ar_name": "البوّابة الكبيرة",
+      "ar_overview": "بينما يشرع \"إزرن\" والفريق في مهمة لزيارة \"تنين آرتش\" الأرض، تحاول \"كلوديا\" و\"فيرن\" التواصل مع مخلوق غامض.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 81046,
+      "season": 4,
+      "episode": 6,
+      "netflix_episode_id": 81334770,
+      "nf_season": 4,
+      "nf_episode": 6,
+      "nf_title_en": "The Drakewood",
+      "tmdb_name_en": "The Drakewood",
+      "tmdb_air_date": "2022-11-03",
+      "ar_name": "غابة التنين",
+      "ar_overview": "يساعد \"زيم\" الأصدقاء في البحث عن \"سورين\" المفقود. وفي مخيم جن \"نار الشمس\"، تدعو الملكة \"جاناي\" لعقد محكمة لتقرير مصير المهندسة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 81046,
+      "season": 4,
+      "episode": 7,
+      "netflix_episode_id": 81334771,
+      "nf_season": 4,
+      "nf_episode": 7,
+      "nf_title_en": "Beneath the Surface",
+      "tmdb_name_en": "Beneath the Surface",
+      "tmdb_air_date": "2022-11-03",
+      "ar_name": "تحت السطح",
+      "ar_overview": "بينما يرشد \"نثان\" الأبطال عبر \"درب اليأس\" المليء بالأخطار، يحاول \"سورين\" إقناع \"كلوديا\" بتغيير أساليبها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 81046,
+      "season": 4,
+      "episode": 8,
+      "netflix_episode_id": 81334772,
+      "nf_season": 4,
+      "nf_episode": 8,
+      "nf_title_en": "Rex Igneous",
+      "tmdb_name_en": "Rex Igneous",
+      "tmdb_air_date": "2022-11-03",
+      "ar_name": "ريكس إغنياس",
+      "ar_overview": "يواجه الأصدقاء التنين العظيم وجهًا لوجه في النهاية، ليكتشفوا أنّه يتوقع هدايا منهم... فيما يحوك \"كريم\" خطة لخلع الملكة عن عرشها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 81046,
+      "season": 4,
+      "episode": 9,
+      "netflix_episode_id": 81334773,
+      "nf_season": 4,
+      "nf_episode": 9,
+      "nf_title_en": "Escape from Umber Tor",
+      "tmdb_name_en": "Escape from Umber Tor",
+      "tmdb_air_date": "2022-11-03",
+      "ar_name": "الهروب من أمبر تور",
+      "ar_overview": "تشعل تعويذات شريرة، وحِيَل خبيثة، وخريطة غير اعتيادية مواجهة نارية في عرين \"ريكس إيغنيوس\"... وتخوض \"جاناي\" مواجهة ضد أخيها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 81046,
+      "season": 5,
+      "episode": 1,
+      "netflix_episode_id": 81334774,
+      "nf_season": 5,
+      "nf_episode": 1,
+      "nf_title_en": "Domina Profundis",
+      "tmdb_name_en": "Domina Profundis",
+      "tmdb_air_date": "2023-07-22",
+      "ar_name": "دومينا بروفانديس",
+      "ar_overview": "يترقب \"إزرن\" مقابلة \"تنينة آرتش المحيط\"، وتتقصّى \"رايلا\" أمر والديها، فيما يواجه \"كالوم\" عائقًا وهو يجري أبحاثه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 81046,
+      "season": 5,
+      "episode": 2,
+      "netflix_episode_id": 81334775,
+      "nf_season": 5,
+      "nf_episode": 2,
+      "nf_title_en": "Old Wounds",
+      "tmdb_name_en": "Old Wounds",
+      "tmdb_air_date": "2023-07-22",
+      "ar_name": "جراح قديمة",
+      "ar_overview": "يشعر \"تيري\" بالقلق على \"كلوديا\" بسبب تعجّلها فيأتي بحل مبتكر، وتنطلق \"رايلا\" و\"كالوم\" قاصدَين \"لاكسوريا\"، فيما يتأهب \"إزرن\" لمخاطبة التنانين.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 81046,
+      "season": 5,
+      "episode": 3,
+      "netflix_episode_id": 81334776,
+      "nf_season": 5,
+      "nf_episode": 3,
+      "nf_title_en": "Nightmares and Revelations",
+      "tmdb_name_en": "Nightmares and Revelations",
+      "tmdb_air_date": "2023-07-22",
+      "ar_name": "كوابيس وتكشّفات",
+      "ar_overview": "يصل \"كالوم\" و\"رايلا\" إلى \"زيديا\" ليجدا أنّ التخطيط للزفاف الملكي يجري على قدم وساق. وتشقّ \"كلوديا\" و\"تيري\" طريقهما عبر النهر بينما يرقد \"فيرن\" في غفوته.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 81046,
+      "season": 5,
+      "episode": 4,
+      "netflix_episode_id": 81334777,
+      "nf_season": 5,
+      "nf_episode": 4,
+      "nf_title_en": "The Great Bookery",
+      "tmdb_name_en": "The Great Bookery",
+      "tmdb_air_date": "2023-07-22",
+      "ar_name": "المكتبة الكبرى",
+      "ar_overview": "في حين يجوب \"كالوم\" مكتبة \"لاكسوريا\" لمعرفة كل شيء عن جن \"ستارتاتش\"، تزيل \"أمايا\" سوء التفاهم بينها وبين \"رايلا\"، ويلتقي \"كريم\" بحليف محتمل قوي.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 81046,
+      "season": 5,
+      "episode": 5,
+      "netflix_episode_id": 81334778,
+      "nf_season": 5,
+      "nf_episode": 5,
+      "nf_title_en": "Archmage Akiyu",
+      "tmdb_name_en": "Archmage Akiyu",
+      "tmdb_air_date": "2023-07-22",
+      "ar_name": "الساحرة العظيمة أكيو",
+      "ar_overview": "يقنع \"إزرن\" المجموعة بالبحث عن ساحرة محيط غريبة لديها معلومات مهمة، ويطالب \"كريم\" بسداد دَين ما، وتحاول \"كلوديا\" أن تتواصل مع \"فيرن\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 81046,
+      "season": 5,
+      "episode": 6,
+      "netflix_episode_id": 81334779,
+      "nf_season": 5,
+      "nf_episode": 6,
+      "nf_title_en": "Bait and Switch",
+      "tmdb_name_en": "Bait and Switch",
+      "tmdb_air_date": "2023-07-22",
+      "ar_name": "عرض زائف",
+      "ar_overview": "بحثًا عن وسيلة نقل صالحة للإبحار، تشقّ \"رايلا\" الطريق نحو بلدة بغيضة مطلّة على مرفأ يديرها جنّي ماكر. أمّا \"كلوديا\"، فتتخذ موقفًا بالمواجهة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 81046,
+      "season": 5,
+      "episode": 7,
+      "netflix_episode_id": 81334780,
+      "nf_season": 5,
+      "nf_episode": 7,
+      "nf_title_en": "Sea Legs",
+      "tmdb_name_en": "Sea Legs",
+      "tmdb_air_date": "2023-07-22",
+      "ar_name": "خبرة في الإبحار",
+      "ar_overview": "تبحر سفينة \"ذات البأس\" عبر المياه الوعرة ويتعقبها \"فينيغرين\" في مطاردة جنونية. وتواجه الملكة \"جاناي\" وحرّاسها إحدى الكائنات المتسللة الفتاكة الساعية وراء \"بذرة الشمس\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 81046,
+      "season": 5,
+      "episode": 8,
+      "netflix_episode_id": 81334781,
+      "nf_season": 5,
+      "nf_episode": 8,
+      "nf_title_en": "Finnegrin's Wake",
+      "tmdb_name_en": "Finnegrin's Wake",
+      "tmdb_air_date": "2023-07-22",
+      "ar_name": "صحوة فينيغرين",
+      "ar_overview": "يتعين على \"كالوم\" وطاقمه، الذين وقعوا أسرًى على متن سفينة \"أوتاد البحر\"، بذل قصارى جهدهم في سبيل كسب حريتهم. وتواجه \"جاناي\" شقيقها مرة أخرى.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 81046,
+      "season": 5,
+      "episode": 9,
+      "netflix_episode_id": 81334782,
+      "nf_season": 5,
+      "nf_episode": 9,
+      "nf_title_en": "Infantis Sanguine",
+      "tmdb_name_en": "Infantis Sanguine",
+      "tmdb_air_date": "2023-07-22",
+      "ar_name": "قربان الدم",
+      "ar_overview": "تصارع \"زوبيا\" لتنجو بحياتها ويصل \"فيرن\" إلى مفترق طرق، وفي الوقت نفسه ينقاد الباحثون عن \"آرافوس\" إلى أعماق البحار وهم يسابقون الزمن للوصول إلى سجنه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 81046,
+      "season": 6,
+      "episode": 1,
+      "netflix_episode_id": 81334783,
+      "nf_season": 6,
+      "nf_episode": 1,
+      "nf_title_en": "Startouched",
+      "tmdb_name_en": "Startouched",
+      "tmdb_air_date": "2024-07-26",
+      "ar_name": "نجمي",
+      "ar_overview": "يحدث تبدّل صادم في الأحوال يصيب \"كلوديا\" بالأسى والحزن. وفي مملكة \"كاتوليس\"، يحتدم النقاش بين \"كالوم\" و\"رايلا\" و\"إزرن\" حول مصير اللؤلؤة التي تحتجز \"آرافوس\" في داخلها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 81046,
+      "season": 6,
+      "episode": 2,
+      "netflix_episode_id": 81334784,
+      "nf_season": 6,
+      "nf_episode": 2,
+      "nf_title_en": "Love, War and Mushrooms",
+      "tmdb_name_en": "Love, War and Mushrooms",
+      "tmdb_air_date": "2024-07-26",
+      "ar_name": "الحب والحرب والفطر",
+      "ar_overview": "ينتقل \"سورين\" إلى أراضي \"زيديا\" حيث يتتبع هو و\"كورفس\" دربًا عجيبًا يقودهما إلى الغابة، وتواجه \"جاناي\" خيباتها… ومع ذلك تتطلع إلى مستقبلها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 81046,
+      "season": 6,
+      "episode": 3,
+      "netflix_episode_id": 81334785,
+      "nf_season": 6,
+      "nf_episode": 3,
+      "nf_title_en": "The Frozen Ship",
+      "tmdb_name_en": "The Frozen Ship",
+      "tmdb_air_date": "2024-07-26",
+      "ar_name": "السفينة المتجمدة",
+      "ar_overview": "تقضي \"رايلا\" و\"كالوم\"، خلال رحلتهما إلى \"ناطحة النجوم\"، ليلة قارصة البرودة في أحد مواقع التخييم الغريبة. ويوفر \"تيري\" لـ\"كلوديا\" بعض سبل الراحة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 81046,
+      "season": 6,
+      "episode": 4,
+      "netflix_episode_id": 81334786,
+      "nf_season": 6,
+      "nf_episode": 4,
+      "nf_title_en": "The Starscraper",
+      "tmdb_name_en": "The Starscraper",
+      "tmdb_air_date": "2024-07-26",
+      "ar_name": "ناطحة النجوم",
+      "ar_overview": "يحتفي \"الجان السماويون\" بـ\"كالوم\" و\"رايلا\" ويذكرون نبوءة محيرة، بينما يقدّم \"كريم\" لـ\"سول ريجم\" هدية، ويعود \"سورين\" إلى الديار ليجد مفاجأة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 81046,
+      "season": 6,
+      "episode": 5,
+      "netflix_episode_id": 81334787,
+      "nf_season": 6,
+      "nf_episode": 5,
+      "nf_title_en": "Moonless Night",
+      "tmdb_name_en": "Moonless Night",
+      "tmdb_air_date": "2024-07-26",
+      "ar_name": "ليلة غير مقمرة",
+      "ar_overview": "تنطلق \"رايلا\" و\"كالوم\" لإنهاء العواصف التي تحوم حول \"ناطحة النجوم\" لإثبات جدارتهما كـ\"مختارَين\"، ويحاول \"فيرن\" تصحيح أخطاء الماضي.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 81046,
+      "season": 6,
+      "episode": 6,
+      "netflix_episode_id": 81334788,
+      "nf_season": 6,
+      "nf_episode": 6,
+      "nf_title_en": "Moment of Truth",
+      "tmdb_name_en": "Moment of Truth",
+      "tmdb_air_date": "2024-07-26",
+      "ar_name": "لحظة الحقيقة",
+      "ar_overview": "تشكّل ذكريات طفولة \"سورين\" عبئًا ثقيلًا على \"فيرن\"، ويلجأ \"كوزمو\" إلى قواه الجديدة ليساعد \"كالوم\" على رؤية حقيقته بوضوح.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 81046,
+      "season": 6,
+      "episode": 7,
+      "netflix_episode_id": 81334789,
+      "nf_season": 6,
+      "nf_episode": 7,
+      "nf_title_en": "The Red Wedding",
+      "tmdb_name_en": "The Red Wedding",
+      "tmdb_air_date": "2024-07-26",
+      "ar_name": "الزفاف الأحمر",
+      "ar_overview": "يخرج \"سول ريغم\"، ملك الشمس، من منفاه الذي دام طويلًا يوم زفاف \"جاناي\" و\"أمايا\". ويتعرض \"إزرن\" للخطر أملًا في تحقيق السلام مع \"كريم\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 81046,
+      "season": 6,
+      "episode": 8,
+      "netflix_episode_id": 81334790,
+      "nf_season": 6,
+      "nf_episode": 8,
+      "nf_title_en": "We All Fall Down",
+      "tmdb_name_en": "We All Fall Down",
+      "tmdb_air_date": "2024-07-26",
+      "ar_name": "سقوط الجميع",
+      "ar_overview": "يتوجه \"كالوم\" و\"رايلا\" إلى \"سحر القمر\". وعندما تتعرض مملكة \"كاتوليس\" إلى هجوم مدمر، يلجأ \"سورين\" إلى مصدر غير متوقع طلبًا للمساعدة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 81046,
+      "season": 6,
+      "episode": 9,
+      "netflix_episode_id": 81334791,
+      "nf_season": 6,
+      "nf_episode": 9,
+      "nf_title_en": "Stardust",
+      "tmdb_name_en": "Stardust",
+      "tmdb_air_date": "2024-07-26",
+      "ar_name": "غبار نجمي",
+      "ar_overview": "تضطر \"رايلا\" إلى اتخاذ قرار موجع بعد زيارة إلى عالم الأرواح، ويروي \"آرافوس\" لـ\"كلوديا\" قصة حادثة وقعت في ماضيه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 81046,
+      "season": 7,
+      "episode": 1,
+      "netflix_episode_id": 81334792,
+      "nf_season": 7,
+      "nf_episode": 1,
+      "nf_title_en": "Death Alive",
+      "tmdb_name_en": "Death Alive",
+      "tmdb_air_date": "2024-12-19",
+      "ar_name": "الموت على قيد الحياة",
+      "ar_overview": "فوق \"ناطحة النجوم\"، يتلقى \"كوزمو\" نبوءة مشؤومة حول مصير \"زيديا\". وبينما يعود \"كالوم\" إلى \"كاتوليس\" المُدمَّرة، يدبّر \"آرافوس\" مكيدة جديدة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 81046,
+      "season": 7,
+      "episode": 2,
+      "netflix_episode_id": 81334793,
+      "nf_season": 7,
+      "nf_episode": 2,
+      "nf_title_en": "True Heart",
+      "tmdb_name_en": "True Heart",
+      "tmdb_air_date": "2024-12-19",
+      "ar_name": "قلب نقي",
+      "ar_overview": "تتصاعد التوترات مع صراع \"إزرن\" لإعادة بناء \"كاتوليس\" وتقرير عقوبة \"رونان\". ومن ناحية أخرى، تبحث \"كلوديا\" و\"آرافوس\" و\"تيري\" عن خريطة مخبأة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 81046,
+      "season": 7,
+      "episode": 3,
+      "netflix_episode_id": 81334794,
+      "nf_season": 7,
+      "nf_episode": 3,
+      "nf_title_en": "The Glittering Bones",
+      "tmdb_name_en": "The Glittering Bones",
+      "tmdb_air_date": "2024-12-19",
+      "ar_name": "العظام المتلألئة",
+      "ar_overview": "يتولى \"تيري\" قيادة المجموعة إلى \"حديقة الأبرياء\" التي يصنع فيها \"آرافوس\" و\"كلوديا\" حجرًا أوليًا. وفي \"لاكسوريا\"، تواجه \"جاناي\" قرارًا عسيرًا بشأن \"كريم\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 81046,
+      "season": 7,
+      "episode": 4,
+      "netflix_episode_id": 81334795,
+      "nf_season": 7,
+      "nf_episode": 4,
+      "nf_title_en": "Unfinished Business",
+      "tmdb_name_en": "Unfinished Business",
+      "tmdb_air_date": "2024-12-19",
+      "ar_name": "أمور عالقة",
+      "ar_overview": "بعد اجتماع شمل عاطفي، تؤدي \"رايلا\" طقسًا لعكس عقوبة نفيها. ويدرك \"تيري\" أمرًا يفطر القلب حول \"كلوديا\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 81046,
+      "season": 7,
+      "episode": 5,
+      "netflix_episode_id": 81334796,
+      "nf_season": 7,
+      "nf_episode": 5,
+      "nf_title_en": "Sticky Fingers",
+      "tmdb_name_en": "Sticky Fingers",
+      "tmdb_air_date": "2024-12-19",
+      "ar_name": "أصابع لزجة",
+      "ar_overview": "وسط سعيه اليائس لردع \"كلوديا\"، يفضح \"تيري\" خطط \"آرافوس\" المروعة. وتتقدم \"أمايا\" بالتماس إلى \"كريم\" للمرة الأخيرة، في حين يتشارك \"كالوم\" و\"رايلا\" لحظة هانئة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 81046,
+      "season": 7,
+      "episode": 6,
+      "netflix_episode_id": 81334797,
+      "nf_season": 7,
+      "nf_episode": 6,
+      "nf_title_en": "Inversion",
+      "tmdb_name_en": "Inversion",
+      "tmdb_air_date": "2024-12-19",
+      "ar_name": "في وضع منقلب",
+      "ar_overview": "في محاولة أخيرة لتغيير رأي \"كلوديا\"، يفاجئها \"سورين\" بشخص مقرّب. وفي \"الغابة الفضيّة\"، يصارع \"كالوم\" ظلامه الداخلي.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 81046,
+      "season": 7,
+      "episode": 7,
+      "netflix_episode_id": 81334798,
+      "nf_season": 7,
+      "nf_episode": 7,
+      "nf_title_en": "The Titan and the King",
+      "tmdb_name_en": "The Titan and the King",
+      "tmdb_air_date": "2024-12-19",
+      "ar_name": "العملاق والملك",
+      "ar_overview": "بينما يسارع \"كالوم\" وأصدقاؤه لمنع \"آرافوس\" من إحلال \"الليل الأبدي\"، يتلقن \"إزرن\" درسًا تاريخيًا كئيبًا من جنّي \"ستار تاتش\" المحبوس.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 81046,
+      "season": 7,
+      "episode": 8,
+      "netflix_episode_id": 81334799,
+      "nf_season": 7,
+      "nf_episode": 8,
+      "nf_title_en": "Dying Light",
+      "tmdb_name_en": "Dying Light",
+      "tmdb_air_date": "2024-12-19",
+      "ar_name": "ظلام يخنق النور",
+      "ar_overview": "تقلب خيانة صادمة مسار الأمور لصالح \"آرافوس\". ومع اقتراب حلول \"الليل الأبدي\"، يحتشد \"كالوم\" وحلفاؤه في خطوة أخيرة يائسة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 81046,
+      "season": 7,
+      "episode": 9,
+      "netflix_episode_id": 81334800,
+      "nf_season": 7,
+      "nf_episode": 9,
+      "nf_title_en": "Nova",
+      "tmdb_name_en": "Nova",
+      "tmdb_air_date": "2024-12-19",
+      "ar_name": "شعلة باقية",
+      "ar_overview": "مع وصول المعركة الأخيرة إلى ذروتها، يختار \"كالوم\" احتضان مصيره، وتضطر \"رايلا\" إلى اتخاذ قرار مؤلم بسبب تدخل \"كلوديا\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

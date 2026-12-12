@@ -1,0 +1,105 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "stand-up-and-away-with-brian-regan-80210736",
+  "netflix_id": "80210736",
+  "netflix_title_en": "Stand Up and Away! with Brian Regan",
+  "netflix_title_ar": "",
+  "tmdb_tv": 110167,
+  "tmdb_name": "Standup and Away! with Brian Regan",
+  "tmdb_popularity": 3.7196,
+  "tmdb_genres": [
+    "Comedy"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:06:00+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 0.99
+  },
+  "episode_match": {
+    "agree": 0,
+    "disagree": 0,
+    "comparable": 0,
+    "pairs": 4,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 4,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 4,
+    "mapped": 4
+  },
+  "entries": [
+    {
+      "tmdb_tv": 110167,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 80210810,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Episode 1",
+      "tmdb_name_en": "Episode 1",
+      "tmdb_air_date": "2018-12-24",
+      "ar_name": "",
+      "ar_overview": "يتعمّق \"بريان\" في مشاهد الأفلام المبالغ فيها، والجلوس قريبًا جدًا من أناس آخرين في المطاعم، وكونه الرجل الذي طار إلى القمر ولكن لم يسر عليه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 110167,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 80210811,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Episode 2",
+      "tmdb_name_en": "Episode 2",
+      "tmdb_air_date": "2018-12-24",
+      "ar_name": "",
+      "ar_overview": "يتبادل \"بريان\" الأفكار حول أسماء لشركة، ويُخضع الاختراعات القديمة للتدقيق الحديث، ويصمّم الـ\"دونات\"، ويعرض عصابة عزف جديدة موحّدة اللون.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 110167,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 80210812,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Episode 3",
+      "tmdb_name_en": "Episode 3",
+      "tmdb_air_date": "2018-12-24",
+      "ar_name": "",
+      "ar_overview": "بعد تذكّر مشاعر القلق بشأن مسابقات التهجئة ومشاريع العلوم، يسخر \"بريان\" من الأكل أثناء الكلام، وشركة الهاتف، ومصطلح حربيّ مُربك.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 110167,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 80210813,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Episode 4",
+      "tmdb_name_en": "Episode 4",
+      "tmdb_air_date": "2018-12-24",
+      "ar_name": "",
+      "ar_overview": "يتحدّث \"بريان\" عن الأمتعة المفقودة وسلوكيات المشي على الرصيف وإحباطات الشحن، ثم تصدمه الإجابات عن أسئلة بسيطة يطرحها على المارّة في الشارع.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    }
+  ]
+}

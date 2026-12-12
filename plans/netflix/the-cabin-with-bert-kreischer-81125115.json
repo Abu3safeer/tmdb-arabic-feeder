@@ -1,0 +1,128 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "the-cabin-with-bert-kreischer-81125115",
+  "netflix_id": "81125115",
+  "netflix_title_en": "The Cabin with Bert Kreischer",
+  "netflix_title_ar": "",
+  "tmdb_tv": 110512,
+  "tmdb_name": "The Cabin with Bert Kreischer",
+  "tmdb_popularity": 4.3444,
+  "tmdb_genres": [
+    "Reality",
+    "Comedy"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:07:35+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 5,
+    "disagree": 0,
+    "comparable": 5,
+    "pairs": 5,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 5,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 5,
+    "mapped": 5
+  },
+  "entries": [
+    {
+      "tmdb_tv": 110512,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81208826,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "MIND, BODY AND SOUL",
+      "tmdb_name_en": "MIND, BODY AND SOUL",
+      "tmdb_air_date": "2020-10-13",
+      "ar_name": "العقل والجسم والروح",
+      "ar_overview": "يساعد \"توم سيغورا\" \"بيرت\" في ذبح طائر إيمو، ثمّ ينضمّ \"جوي دياز\" إليهما في جلسة بلورات علاجية، ويستمتع ثلاثتهم لاحقًا بسيجار ملفوف يدويًّا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 110512,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81208827,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "TOUGH LOVE",
+      "tmdb_name_en": "TOUGH LOVE",
+      "tmdb_air_date": "2020-10-13",
+      "ar_name": "حبّ قاسٍ",
+      "ar_overview": "تنضم \"نيكي غليزر\" و\"كيتلين جينر \" إلى \"بيرت\" في رمي الفؤوس والرماية بالسهام وحوار صريح عن الهويّة، فيما تساعده \"فورتشن فيمستر\" في حلب عنزة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 110512,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81208828,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "RELEASE",
+      "tmdb_name_en": "RELEASE",
+      "tmdb_air_date": "2020-10-13",
+      "ar_name": "الإفصاح",
+      "ar_overview": "يزور \"بوبي لي\" و\"دونيل رولينغز\" \"بيرت\" لقضاء يوم عن \"الإفصاح\"، مع حقن شرجية بالقهوة وعلاج بالصراخ ومنتجع صحّي تطهيري ونقاش عن صدمات قديمة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 110512,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81208829,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "FRESH PERSPECTIVES",
+      "tmdb_name_en": "FRESH PERSPECTIVES",
+      "tmdb_air_date": "2020-10-13",
+      "ar_name": "وجهات نظر مختلفة",
+      "ar_overview": "يأمل \"بيرت\" أن يجمع بين أصدقاء ذوي خلفيات مختلفة، لكنه يتعلّم درسًا حين يصبح الوضع مربكًا مع \"مس بات\" و\"كالي كوكو\" و\"جويل مكهيل\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 110512,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 81208830,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "NO PAIN, NO GAIN",
+      "tmdb_name_en": "NO PAIN, NO GAIN",
+      "tmdb_air_date": "2020-10-13",
+      "ar_name": "لا نجاح بلا كفاح",
+      "ar_overview": "يضمّ يوم \"بيرت\"، \"لا نجاح بلا كفاح\" برفقة \"آنثوني أندرسون\" و\"ديون كول\" و\"بيغ جاي أوكرسون\"، نحلًا وتدليكًا مؤلمًا وفكرته عن \"فن كرات الطلاء\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

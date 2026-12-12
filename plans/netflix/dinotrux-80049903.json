@@ -1,0 +1,975 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "dinotrux-80049903",
+  "netflix_id": "80049903",
+  "netflix_title_en": "Dinotrux",
+  "netflix_title_ar": "",
+  "tmdb_tv": 63350,
+  "tmdb_name": "Dinotrux",
+  "tmdb_popularity": 12.6088,
+  "tmdb_genres": [
+    "Action & Adventure",
+    "Animation",
+    "Kids"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:04:53+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 51,
+    "disagree": 0,
+    "comparable": 52,
+    "pairs": 52,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 52,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 52,
+    "mapped": 52
+  },
+  "entries": [
+    {
+      "tmdb_tv": 63350,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 80052546,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Ty and Revvit",
+      "tmdb_name_en": "Ty and Revvit",
+      "tmdb_air_date": "2015-08-14",
+      "ar_name": "تاي وريفيت",
+      "ar_overview": "قابِل \"تاي راكس\" وصديقه \"ريفيت\" اللذين يتّحدان مع فريق \"داينوتركس\" العملاق والذي يتكون من مزيج من الديناصورات والشاحنات.. والمرح التام!",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63350,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 80052547,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Scrapadactyls",
+      "tmdb_name_en": "Scrapadactyls",
+      "tmdb_air_date": "2015-08-14",
+      "ar_name": "كائنات الـسكرابادكتايل",
+      "ar_overview": "عندما يتجوّل \"ريفيت\" وأصدقاؤه من الـ \"ريبتول\" خارج الوادي، يتعيّن على فريق \"داينوتركس\" إنقاذ المجموعة من سرب طيور \"سكرابادكتايل\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63350,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 80052548,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Garage",
+      "tmdb_name_en": "Garage",
+      "tmdb_air_date": "2015-08-14",
+      "ar_name": "مرأب",
+      "ar_overview": "يبني فريق \"داينوتركس\" مرآبًا للحفاظ على الـ \"ريبتول\"، لكن \"دي ستراكتس\" يحاول إفساد خطط الفريق عبر تأليب الأصدقاء ضدّ بعضهم البعض.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63350,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 80052549,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Scraptors",
+      "tmdb_name_en": "Scraptors",
+      "tmdb_air_date": "2015-08-14",
+      "ar_name": "كائنات السكرابتور",
+      "ar_overview": "يقود \"تاي راكس\" فريق \"داينوتركس\" في مهمة ليلية لإنقاذ \"تون تون\" الذي اختطفته زمرة حيوانات الـ \"سكرابتور\" ثم اقتادته للعيش في واديها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63350,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 80052550,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Pit",
+      "tmdb_name_en": "Pit",
+      "tmdb_air_date": "2015-08-14",
+      "ar_name": "حفرة",
+      "ar_overview": "يوقع \"دي ستراكتس\" فريق \"داينوتركس\" في بالوعة عميقة... لكنه ينسى أمر \"ريفيت\" الصغير الذي يرسم خطة لمساعدة أصدقائه الضخام في الحجم.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63350,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 80052551,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "Garby",
+      "tmdb_name_en": "Garby",
+      "tmdb_air_date": "2015-08-14",
+      "ar_name": "\"غاربي\"",
+      "ar_overview": "بينما يرحب \"تاي راكس\" بـ \"ستيغارباصوراس\" صاخب وكريه الرائحة في الفوّهة، يختفي \"ريفيت\" وينطلق الفريق في مهمة خطيرة لإنقاذه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63350,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 80052552,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "Desert",
+      "tmdb_name_en": "Desert",
+      "tmdb_air_date": "2015-08-14",
+      "ar_name": "صحراء",
+      "ar_overview": "يسرق \"سكراب إت\" أحد أجزاء \"غاربي\" بأوامر من \"دي ستراكتس\"، وهو ما يدفع \"داينوتركس\" في رحلة مضنية عبر الصحراء لجلب المساعدة لصديقهم.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63350,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 80052553,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "Tortools",
+      "tmdb_name_en": "Schildtools",
+      "tmdb_air_date": "2015-08-14",
+      "ar_name": "كائنات التورتول",
+      "ar_overview": "يعثر فريق \"داينوتراكس\" على عش لبيض الـ \"تورتول\" ويظن الأفراخ الصغار أن \"دوزر\" هو والدتها وتبدأ في إشاعة الفوضى وتلوين كل شيء حولها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63350,
+      "season": 1,
+      "episode": 9,
+      "netflix_episode_id": 80052554,
+      "nf_season": 1,
+      "nf_episode": 9,
+      "nf_title_en": "Sandstorm",
+      "tmdb_name_en": "Sandstorm",
+      "tmdb_air_date": "2015-08-14",
+      "ar_name": "عاصفة رملية",
+      "ar_overview": "يواجه فريق \"داينوتركس\" عاصفة رملية قوية تعيق تقدمه، ويتعين على \"تاي راكس\" و الـ \"ريبتول\" العثور على طريقة لإنقاذ الفريق.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63350,
+      "season": 1,
+      "episode": 10,
+      "netflix_episode_id": 80052555,
+      "nf_season": 1,
+      "nf_episode": 10,
+      "nf_title_en": "Fake Ravine",
+      "tmdb_name_en": "Fake Ravine",
+      "tmdb_air_date": "2015-08-14",
+      "ar_name": "الوادي المزيف",
+      "ar_overview": "عندما يستقر أعضاء فريق \"داينوتركس\" سويًا في الفوّهة، يقرر \"دي ستراكتس\" السعي وراء أهم موارد الفريق... وهم الـ \"ريبتول\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63350,
+      "season": 2,
+      "episode": 1,
+      "netflix_episode_id": 80052556,
+      "nf_season": 2,
+      "nf_episode": 1,
+      "nf_title_en": "New Tail",
+      "tmdb_name_en": "New Tail",
+      "tmdb_air_date": "2016-03-11",
+      "ar_name": "ذيل جديد",
+      "ar_overview": "يخسر \"دي ستراكتس\" كرة التدميرخاصته ويريد إثبات أنه ما زال خطيرًا، لكن عندما يعلق، يتعيّن على أفراد الفريق اتخاذ قرار بشأن إنقاذه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63350,
+      "season": 2,
+      "episode": 2,
+      "netflix_episode_id": 80052557,
+      "nf_season": 2,
+      "nf_episode": 2,
+      "nf_title_en": "Ottos",
+      "tmdb_name_en": "Ottos",
+      "tmdb_air_date": "2016-03-11",
+      "ar_name": "كائنات الـ \"أوتو\"",
+      "ar_overview": "أثناء استكشاف موقع سقوط نيزك، يقابل فريق \"داينوتراكس\" مجموعة من الـ \"ريبتول\" الودودة والمفيدة: مفاتيح الربط السداسية باسم \"أوتو\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63350,
+      "season": 2,
+      "episode": 3,
+      "netflix_episode_id": 80052558,
+      "nf_season": 2,
+      "nf_episode": 3,
+      "nf_title_en": "Night",
+      "tmdb_name_en": "Night",
+      "tmdb_air_date": "2016-03-11",
+      "ar_name": "ليل",
+      "ar_overview": "يستخدم الفريق حشرات مضيئة لإنارة المرآب حين يحتاج \"دوزر\" لإصلاح في وقت متأخر، لكن الفريق بحاجة لخطة جديدة بعد هجوم الـ \"سكراباداكتيل\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63350,
+      "season": 2,
+      "episode": 4,
+      "netflix_episode_id": 80052559,
+      "nf_season": 2,
+      "nf_episode": 4,
+      "nf_title_en": "Rollodons",
+      "tmdb_name_en": "Rollodons",
+      "tmdb_air_date": "2016-03-11",
+      "ar_name": "كائنات الـ \"رولدون\"",
+      "ar_overview": "عندما تمتلئ الفوّهة بالقطران المتسرّب، يحتاج الفريق إلى خطة لجمع قطيع الـ \"رولودون\" الهائمة ورصف القطران اللزج.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63350,
+      "season": 2,
+      "episode": 5,
+      "netflix_episode_id": 80052560,
+      "nf_season": 2,
+      "nf_episode": 5,
+      "nf_title_en": "Lair",
+      "tmdb_name_en": "Lair",
+      "tmdb_air_date": "2016-03-11",
+      "ar_name": "مخبأ",
+      "ar_overview": "يسرق \"دي ستراكتس\" لوحات معدنية من الخردة ليبني لنفسه عرينًا جديدًا وهو ما يشعل القتال بشأن المورد الثمين، ويدبّر \"تاي\" إنقاذًا ذكيًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63350,
+      "season": 2,
+      "episode": 6,
+      "netflix_episode_id": 80052561,
+      "nf_season": 2,
+      "nf_episode": 6,
+      "nf_title_en": "Battering Ram",
+      "tmdb_name_en": "Battering Ram",
+      "tmdb_air_date": "2016-03-11",
+      "ar_name": "آلة دكّ",
+      "ar_overview": "تساعد \"سكايا\" \"إيس\" في معرفة مَن سرق قطع غيار من المرآب، لكن عندما يحبسهما \"دي ستراكتس\" في كهف، يجب عليهما العثور على طريق للخروج.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63350,
+      "season": 2,
+      "episode": 7,
+      "netflix_episode_id": 80052562,
+      "nf_season": 2,
+      "nf_episode": 7,
+      "nf_title_en": "Racetrack",
+      "tmdb_name_en": "Racetrack",
+      "tmdb_air_date": "2016-03-11",
+      "ar_name": "مضمار",
+      "ar_overview": "يقدم \"تون تون\" فريقه القديم والذي يتكون من ثلاثة من الـ \"آنكلودامب\"، وهم صاخبون لدرجة تجعل فريق \"داينوتراكس\" يبني لهم مسار سباق.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63350,
+      "season": 2,
+      "episode": 8,
+      "netflix_episode_id": 80052563,
+      "nf_season": 2,
+      "nf_episode": 8,
+      "nf_title_en": "Gluphosaurs",
+      "tmdb_name_en": "Gluphosaurs",
+      "tmdb_air_date": "2016-03-11",
+      "ar_name": "كائنات الـ \"غلوفوسور\"",
+      "ar_overview": "يخدع \"دي ستراكتس\" الـ \"غلوفوصور\" لِتصدّق أن فريق \"داينوتراكس\" هم العدو... وهو ما يؤدي إلى موقفٍ حرج للفريق.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63350,
+      "season": 2,
+      "episode": 9,
+      "netflix_episode_id": 80052564,
+      "nf_season": 2,
+      "nf_episode": 9,
+      "nf_title_en": "Towaconstrictors",
+      "tmdb_name_en": "Towaconstrictors",
+      "tmdb_air_date": "2016-03-11",
+      "ar_name": "كائنات الـ \"تواكونستريكتور\"",
+      "ar_overview": "يفرح فريق \"داينوتراكس\" وأصدقاؤهم عندما يرسم \"ريفيت\" خريطة طريق لغابة مسحورة، إلى أن يكتشف الفريق أنها مسكونة بثعابين \"تواكونستريكتور\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63350,
+      "season": 2,
+      "episode": 10,
+      "netflix_episode_id": 80052565,
+      "nf_season": 2,
+      "nf_episode": 10,
+      "nf_title_en": "Desert Scraptors",
+      "tmdb_name_en": "Desert Scraptors",
+      "tmdb_air_date": "2016-03-11",
+      "ar_name": "كانات الـ \"سكرابتور\" الصحراوية",
+      "ar_overview": "يخطط \"دي ستراكتس\" لدفع أفراد الـ \"سكرابتور\" الصحراوية لمهاجمة \"تاي\" وأصدقاءه، لكن كل شيء يتغير عندما يظن الفريقة أن \"كليك كلاك\" هو القائد.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63350,
+      "season": 2,
+      "episode": 11,
+      "netflix_episode_id": 80052566,
+      "nf_season": 2,
+      "nf_episode": 11,
+      "nf_title_en": "Water",
+      "tmdb_name_en": "Water",
+      "tmdb_air_date": "2016-03-11",
+      "ar_name": "مياه",
+      "ar_overview": "يعاني \"فلات أيرونز\" من الجفاف، لذا يبني فريق \"داينوتراكس\" قناة ليمدّها بالمياه اللازمة، بينما يحاول \"دي ستراكتس\" إفساد خطتها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63350,
+      "season": 2,
+      "episode": 12,
+      "netflix_episode_id": 80052567,
+      "nf_season": 2,
+      "nf_episode": 12,
+      "nf_title_en": "Wind",
+      "tmdb_name_en": "Wind",
+      "tmdb_air_date": "2016-03-11",
+      "ar_name": "رياح",
+      "ar_overview": "تحبس عاصفة قوية الفريق داخل المرآب، ولكنهم يحاولون الاستفادة من وضعهم قدر الاستطاعة، إلى أن ينفد الطعام ويتعين عليهم حينها إيجاد مهرب.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63350,
+      "season": 2,
+      "episode": 13,
+      "netflix_episode_id": 80052568,
+      "nf_season": 2,
+      "nf_episode": 13,
+      "nf_title_en": "Lightning",
+      "tmdb_name_en": "Lightning",
+      "tmdb_air_date": "2016-03-11",
+      "ar_name": "برق",
+      "ar_overview": "عندما يضرب البرق مساعد \"دي ستراكتس\"، \"سكراب إت\"، يُصبح عبقريًا فجأة ويضع خطة لا تشوبها شائبة للتخلص من فريق \"داينوتراكس\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63350,
+      "season": 3,
+      "episode": 1,
+      "netflix_episode_id": 80052569,
+      "nf_season": 3,
+      "nf_episode": 1,
+      "nf_title_en": "Slide",
+      "tmdb_name_en": "Slide",
+      "tmdb_air_date": "2016-10-07",
+      "ar_name": "المنزلق",
+      "ar_overview": "يطلب \"تون تون\" من فريق \"داينوتراكس\" بناء منزلق، فيما يعتقد \"ريفيت\" و\"تاي\" أنّه أمر مستحيل، ولكن بالعمل الجماعيّ والإبداع قد ينجحون في ذلك.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63350,
+      "season": 3,
+      "episode": 2,
+      "netflix_episode_id": 80052570,
+      "nf_season": 3,
+      "nf_episode": 2,
+      "nf_title_en": "Drillasaurs",
+      "tmdb_name_en": "Drillasaurs",
+      "tmdb_air_date": "2016-10-07",
+      "ar_name": "دريلاصورز",
+      "ar_overview": "مع ظهور مجموعة جشعة من الـ\"دريلاصورز\" للتنقيب عن الماس في الفوّهة، يعقد فريق \"داينوتراكس\" اتفاقًا معهم، وتُجهد \"سكايا\" نفسها أكثر مما ينبغي.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63350,
+      "season": 3,
+      "episode": 3,
+      "netflix_episode_id": 80052571,
+      "nf_season": 3,
+      "nf_episode": 3,
+      "nf_title_en": "Volcano",
+      "tmdb_name_en": "Volcano",
+      "tmdb_air_date": "2016-10-07",
+      "ar_name": "البركان",
+      "ar_overview": "حين يهدّد انفجار بركاني فوّهتهم، يتوصّل \"تاي\" و\"ريفيت\" إلى خطّة لإنقاذ ديارهم، بينما يحاول \"دي ستراكتس\" تدمير بنائهم.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63350,
+      "season": 3,
+      "episode": 4,
+      "netflix_episode_id": 80095683,
+      "nf_season": 3,
+      "nf_episode": 4,
+      "nf_title_en": "Sawmetradon",
+      "tmdb_name_en": "Sawmetradon",
+      "tmdb_air_date": "2016-10-07",
+      "ar_name": "سوميترادون",
+      "ar_overview": "يعمل فريق \"داينوتراكس\" على إنقاذ مجموعة من الـ\"ريبتول\" يتعرّضون لهجوم من \"سوميترادون\" شرّير سوف يدمّر ديارهم بأكملها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63350,
+      "season": 3,
+      "episode": 5,
+      "netflix_episode_id": 80095684,
+      "nf_season": 3,
+      "nf_episode": 5,
+      "nf_title_en": "Speed",
+      "tmdb_name_en": "Speed",
+      "tmdb_air_date": "2016-10-07",
+      "ar_name": "السرعة",
+      "ar_overview": "عندما يُرخي \"سكراب إت\" مسامير أسطوانة \"تاي\" الرئيسيّة، لا يستطيع \"تاي\" إيقاف نفسه، ويتعيّن على فريق \"داينوتراكس\" إيجاد سبيل لإبطائه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63350,
+      "season": 3,
+      "episode": 6,
+      "netflix_episode_id": 80095685,
+      "nf_season": 3,
+      "nf_episode": 6,
+      "nf_title_en": "Flynt",
+      "tmdb_name_en": "Flynt",
+      "tmdb_air_date": "2016-10-07",
+      "ar_name": "فلينت",
+      "ar_overview": "يهدّد حريق كبير في الفوّهة حياة فريق \"داينوتراكس\"، فيتعيّن على \"تاي\" طلب المساعدة من \"هايدرودون\" حانق مليء بالمياه يُدعى \"فلينت\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63350,
+      "season": 3,
+      "episode": 7,
+      "netflix_episode_id": 80095686,
+      "nf_season": 3,
+      "nf_episode": 7,
+      "nf_title_en": "Wings",
+      "tmdb_name_en": "Wings",
+      "tmdb_air_date": "2016-10-07",
+      "ar_name": "الأجنحة",
+      "ar_overview": "يصبح فريق \"أوتو\" في خطر، والطريقة الوحيدة للوصول إليهم هي الطيران.... لذا، يبني فريق \"داينوتراكس\" أجنحةً لـ\"تون تون\" كي يُنجز المهمّة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63350,
+      "season": 3,
+      "episode": 8,
+      "netflix_episode_id": 80095687,
+      "nf_season": 3,
+      "nf_episode": 8,
+      "nf_title_en": "Slamtools",
+      "tmdb_name_en": "Slamtools",
+      "tmdb_air_date": "2016-10-07",
+      "ar_name": "سلامتولز",
+      "ar_overview": "يعقد فريق \"سلامتولز\" اتفاقًا مع \"دي ستراكتس\" للإيقاع بفريق \"داينوتراكس\" وسرقة معدنهم الخام، وعلى \"غاربي\" و\"كليك كلاك\" الإسراع لإنقاذهم.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63350,
+      "season": 3,
+      "episode": 9,
+      "netflix_episode_id": 80095688,
+      "nf_season": 3,
+      "nf_episode": 9,
+      "nf_title_en": "Blayde",
+      "tmdb_name_en": "Blayde",
+      "tmdb_air_date": "2016-10-07",
+      "ar_name": "بليد",
+      "ar_overview": "يعمل \"دوزر\" وباقي فريق \"داينوتراكس\" معًا للتغلّب على المتنمّرة \"بليد\"، التي كانت صديقة \"دوزر\" قبل أن تُصبح شرّيرة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63350,
+      "season": 3,
+      "episode": 10,
+      "netflix_episode_id": 80095689,
+      "nf_season": 3,
+      "nf_episode": 10,
+      "nf_title_en": "Battle",
+      "tmdb_name_en": "Battle",
+      "tmdb_air_date": "2016-10-07",
+      "ar_name": "المعركة",
+      "ar_overview": "يحصل \"دي ستراكتس\" على شمعة إشعال تجعله قويًّا للغاية، فيضع فريق \"داينوتراكس\" خطّةً لتعطيلها والعثور على الشاحن القويّ الخاصّ بهم.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63350,
+      "season": 3,
+      "episode": 11,
+      "netflix_episode_id": 80095690,
+      "nf_season": 3,
+      "nf_episode": 11,
+      "nf_title_en": "Cementasaurs",
+      "tmdb_name_en": "Cementasaurs",
+      "tmdb_air_date": "2016-10-07",
+      "ar_name": "سيمنتصورز",
+      "ar_overview": "يَعلق \"تاي\" ويغرق في إسمنت رطب بسبب مجموعة الـ\"سيمنتصورز\"، ويتعيّن على باقي فريق \"داينوتراكس\" ومجموعة الـ\"ريبتول\" إيجاد طريقة لإخراجه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63350,
+      "season": 3,
+      "episode": 12,
+      "netflix_episode_id": 80095691,
+      "nf_season": 3,
+      "nf_episode": 12,
+      "nf_title_en": "Eggs",
+      "tmdb_name_en": "Eggs",
+      "tmdb_air_date": "2016-10-07",
+      "ar_name": "البيض",
+      "ar_overview": "يفصل زلزال قطيعًا من الـ\"آنكلودامب\" عن بيضه، فيحمل \"تون تون\" البيض، ويعمل مع باقي فريق \"داينوتراكس\" للحفاظ على سلامته.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63350,
+      "season": 3,
+      "episode": 13,
+      "netflix_episode_id": 80095692,
+      "nf_season": 3,
+      "nf_episode": 13,
+      "nf_title_en": "Pounder",
+      "tmdb_name_en": "Pounder",
+      "tmdb_air_date": "2016-10-07",
+      "ar_name": "باوندر",
+      "ar_overview": "يصبح \"باوندرسورولفوس\" طليقًا ويسحق كلّ شيء في طريقه... لذا، يتعيّن على فريق \"داينوتراكس\" إيجاد وسيلة لمنعه من تدميرهم أيضًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63350,
+      "season": 3,
+      "episode": 14,
+      "netflix_episode_id": 80095693,
+      "nf_season": 3,
+      "nf_episode": 14,
+      "nf_title_en": "Shockarachnids",
+      "tmdb_name_en": "Shockarachnids",
+      "tmdb_air_date": "2016-10-07",
+      "ar_name": "شوكاراكندس",
+      "ar_overview": "ينفصل \"دوزر\" و\"سكايا\" عن باقي الفريق وتهاجمهما مجموعة من الـ\"شوكاراكندس\"، وهي عناكب كهربائيّة شرّيرة ذات لدغة قويّة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63350,
+      "season": 3,
+      "episode": 15,
+      "netflix_episode_id": 80095694,
+      "nf_season": 3,
+      "nf_episode": 15,
+      "nf_title_en": "Scaretrux",
+      "tmdb_name_en": "Scaretrux",
+      "tmdb_air_date": "2016-10-07",
+      "ar_name": "سكيرتروكس",
+      "ar_overview": "يحاصر الـ\"سكرابتور\" مجموعة الـ\"ريبتول\"، التي تبني \"سكيرتروكس\" لإبعادهم، ولكن \"سكراب إت\" يريد سرقة الـ\"تي-تراكس\" المزيّف لإبهار \"دي ستراكتس\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63350,
+      "season": 3,
+      "episode": 16,
+      "netflix_episode_id": 80095695,
+      "nf_season": 3,
+      "nf_episode": 16,
+      "nf_title_en": "Magnet Mountain",
+      "tmdb_name_en": "Magnet Mountain",
+      "tmdb_air_date": "2016-10-07",
+      "ar_name": "جبل المغناطيس",
+      "ar_overview": "يُحاصِر \"دي ستراكتس\" و\"سبليتر\" و\"بليد\" و\"باوندر\" فريق \"داينوتراكس\" داخل جبل مغناطيسيّ، بينما يساعد \"ريفيت\" \"تاي\" على تحريرهم.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63350,
+      "season": 4,
+      "episode": 1,
+      "netflix_episode_id": 80114104,
+      "nf_season": 4,
+      "nf_episode": 1,
+      "nf_title_en": "Pteracopters",
+      "tmdb_name_en": "Pteracopters",
+      "tmdb_air_date": "2017-03-31",
+      "ar_name": "تيراكوبتر",
+      "ar_overview": "حين تهبط مجموعة من الـ\"تيراكوبترس\" اضطراريًا في الفوهة، يساعدهم فريق \"داينوتراكس\" في إنقاذ صديقهم الذي اختطفته طيور \"سكراباداكتيل\" المتسللة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63350,
+      "season": 4,
+      "episode": 2,
+      "netflix_episode_id": 80113798,
+      "nf_season": 4,
+      "nf_episode": 2,
+      "nf_title_en": "Snowblazer",
+      "tmdb_name_en": "Snowblazer",
+      "tmdb_air_date": "2017-03-31",
+      "ar_name": "سنوبلايزر",
+      "ar_overview": "أثناء عودة الفريق إلى ديارهم من منطقة ثلجيّة تقع شمال فوّهتهم، يقابلون \"سنوبلايزر\"، وهو \"تراكس\" وحيد ولكنّه متعاون يساعدهم في التنقّل.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63350,
+      "season": 4,
+      "episode": 3,
+      "netflix_episode_id": 80113799,
+      "nf_season": 4,
+      "nf_episode": 3,
+      "nf_title_en": "Picktools",
+      "tmdb_name_en": "Picktools",
+      "tmdb_air_date": "2017-03-31",
+      "ar_name": "بيكتولز",
+      "ar_overview": "عندما يَعلق الفريق على طبقة رقيقة من الجليد، يقابلون مجموعة \"بيكتولز\"، ويتّضح بعد ذلك أنّ هذه المجموعة تحاول تكسير الجليد من حولهم.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63350,
+      "season": 4,
+      "episode": 4,
+      "netflix_episode_id": 80114102,
+      "nf_season": 4,
+      "nf_episode": 4,
+      "nf_title_en": "Ton-Ton & Skrap-It",
+      "tmdb_name_en": "Ton-Ton & Skrap-It",
+      "tmdb_air_date": "2017-03-31",
+      "ar_name": "تون تون وسكراب إت",
+      "ar_overview": "بعد أن يَعلق العدوّان \"سكراب إت\" و\"تون تون\" في وضع خطير بسبب شجار بينهما، يتعيّن عليهما التحالف والعمل معًا لإنقاذ نفسيهما.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63350,
+      "season": 4,
+      "episode": 5,
+      "netflix_episode_id": 80113797,
+      "nf_season": 4,
+      "nf_episode": 5,
+      "nf_title_en": "Garby's Gang",
+      "tmdb_name_en": "Garby's Gang",
+      "tmdb_air_date": "2017-03-31",
+      "ar_name": "عصابة غاربي",
+      "ar_overview": "يتعيّن على \"غاربي\" أن يعزّز ثقته بنفسه كقائد حين يتولّى مسؤوليّة \"فلات أيرونز\"، بينما يَعلق \"تاي\" والآخرون في مكان بعيد عن ديارهم.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63350,
+      "season": 4,
+      "episode": 6,
+      "netflix_episode_id": 80114105,
+      "nf_season": 4,
+      "nf_episode": 6,
+      "nf_title_en": "Gearwigs",
+      "tmdb_name_en": "Gearwigs",
+      "tmdb_air_date": "2017-03-31",
+      "ar_name": "غيرويغز",
+      "ar_overview": "يخرج \"كليك كلاك\" عن نمطه المألوف للتأكد من أنّ الآخرين ينصتون لأفكاره حين يُدبّر فريق \"داينوتراكس\" خطّة لإيقاف \"دي ستراكتس\" عن سرقة المواد.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63350,
+      "season": 4,
+      "episode": 7,
+      "netflix_episode_id": 80114100,
+      "nf_season": 4,
+      "nf_episode": 7,
+      "nf_title_en": "Bridge",
+      "tmdb_name_en": "Bridge",
+      "tmdb_air_date": "2017-03-31",
+      "ar_name": "الجسر",
+      "ar_overview": "تلجأ مجموعة من الـ\"تراكس\"، المشرّدين نتيجةً لانفجار بركاني، إلى \"تاي\" لمساعدتهم، ويجب على الفريق العمل معًا لبناء جسر ترحيبًا بضيوفهم الجدد.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63350,
+      "season": 5,
+      "episode": 1,
+      "netflix_episode_id": 80114103,
+      "nf_season": 5,
+      "nf_episode": 1,
+      "nf_title_en": "Imposters",
+      "tmdb_name_en": "Imposter",
+      "tmdb_air_date": "2017-08-18",
+      "ar_name": "المحتالون",
+      "ar_overview": "يواجه \"تاي\" صعوبةً في إبقاء كلّ أفراد فريق \"تراكس\" الجدد منظّمين ومتعاونين، ويتوصّل \"دي ستراكتس\" إلى خطّة تُحدث مزيدًا من الفوضى في الفوّهة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63350,
+      "season": 5,
+      "episode": 2,
+      "netflix_episode_id": 80114106,
+      "nf_season": 5,
+      "nf_episode": 2,
+      "nf_title_en": "Aquadons",
+      "tmdb_name_en": "Aquadon",
+      "tmdb_air_date": "2017-08-18",
+      "ar_name": "الكائن المائي",
+      "ar_overview": "للهروب من مشكلة كبيرة، يبني فريق \"داينوتراكس\" طوّافةً وينطلقون بها في عرض البحر سريعًا... ولكن قد يواجهون خطرًا مُتربّصًا في المياه أيضًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63350,
+      "season": 5,
+      "episode": 3,
+      "netflix_episode_id": 80114107,
+      "nf_season": 5,
+      "nf_episode": 3,
+      "nf_title_en": "The Return",
+      "tmdb_name_en": "The Return",
+      "tmdb_air_date": "2017-08-18",
+      "ar_name": "العودة",
+      "ar_overview": "يعود فريق \"داينوتراكس\" من أسفارهم إلى الفوّهة، ليكتشفوا أنّ \"دي ستراكتس\" قد استحوذ على الفوّهة وبنى جدارًا منيعًا لمنعهم من الدخول.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63350,
+      "season": 5,
+      "episode": 4,
+      "netflix_episode_id": 80114101,
+      "nf_season": 5,
+      "nf_episode": 4,
+      "nf_title_en": "Junktools",
+      "tmdb_name_en": "Junktool",
+      "tmdb_air_date": "2017-08-18",
+      "ar_name": "جنكتولز",
+      "ar_overview": "عندما يضطر الفريق إلى قضاء ليلتهم في الصحراء لتجنّب العاصفة الرمليّة، يستيقظون في اليوم التالي ليكتشفوا أنّهم فقدوا أهمّ أجزائهم.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63350,
+      "season": 5,
+      "episode": 5,
+      "netflix_episode_id": 80114108,
+      "nf_season": 5,
+      "nf_episode": 5,
+      "nf_title_en": "Dreadtrux Part 1",
+      "tmdb_name_en": "Dreadtrux Part 1",
+      "tmdb_air_date": "2017-08-18",
+      "ar_name": "تراكس المرعب، جزء 1",
+      "ar_overview": "يحقّق فريق \"داينوتراكس\" في الأمر، عندما يبدأ باقي أفراد فريق \"تراكس\" في الفوّهة الهروب من جبل غامض يبدو وكأنّ الحياة تدبّ فيه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63350,
+      "season": 5,
+      "episode": 6,
+      "netflix_episode_id": 80114109,
+      "nf_season": 5,
+      "nf_episode": 6,
+      "nf_title_en": "Dreadtrux Part 2",
+      "tmdb_name_en": "Dreadtrux Part 2",
+      "tmdb_air_date": "2017-08-18",
+      "ar_name": "تراكس المرعب، جزء 2",
+      "ar_overview": "بعد تهديد \"دريدتراكس\" العملاق بتدمير الفوّهة، يفكّر \"تاي\" في الاتّحاد مع \"دي ستراكتس\" والتعاون معه لإنقاذ ديار كلّ منهما.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1351 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "heroes-70136130",
+  "netflix_id": "70136130",
+  "netflix_title_en": "Heroes",
+  "netflix_title_ar": "",
+  "tmdb_tv": 1639,
+  "tmdb_name": "Heroes",
+  "tmdb_popularity": 67.0198,
+  "tmdb_genres": [
+    "Sci-Fi & Fantasy",
+    "Drama"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:03:46+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 73,
+    "disagree": 0,
+    "comparable": 73,
+    "pairs": 73,
+    "method": "english_title"
+  },
+  "stats": {
+    "to_fill": 73,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 77,
+    "mapped": 73
+  },
+  "entries": [
+    {
+      "tmdb_tv": 1639,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 70080178,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Genesis",
+      "tmdb_name_en": "Genesis",
+      "tmdb_air_date": "2006-09-25",
+      "ar_name": "التكوين",
+      "ar_overview": "يواصل أستاذ في علم الجينات أبحاث والده السرّية لاكتشاف أشخاص يمتلكون قوى خارقة قد تمثّل الخطوة القادمة في تطور البشرية.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1639,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 70080179,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Don't Look Back",
+      "tmdb_name_en": "Don't Look Back",
+      "tmdb_air_date": "2006-10-02",
+      "ar_name": "لا تنظر إلى الوراء",
+      "ar_overview": "في \"لوس أنجلوس\"، يدرك الشرطي \"مات\" أنّ بمقدوره سماع أفكار الآخرين. أمّا في \"تكساس\"، فتوشك مشجعة الفرق الرياضية \"كلير\" أن تفضح أمر قدرتها الخارقة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1639,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 70080180,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "One Giant Leap",
+      "tmdb_name_en": "One Giant Leap",
+      "tmdb_air_date": "2006-10-09",
+      "ar_name": "قفزة هائلة",
+      "ar_overview": "تُختبر قدرات \"كلير\" عندما يتحول لقاء رومانسي إلى صدام عنيف. وفي حين يطارد \"مات\" قاتلًا متسلسلًا، يتوجب على \"هيرو\" إقناع صديق بمصيرهما المحتوم.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1639,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 70080181,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Collision",
+      "tmdb_name_en": "Collision",
+      "tmdb_air_date": "2006-10-16",
+      "ar_name": "الصدام",
+      "ar_overview": "يتعقّب \"سوريش\" أحد الأبطال، ويستغل \"هيرو\" قدراته للغش في \"لاس فيغاس\"، بينما يزور \"نيثان\" متبرعًا ذا نفوذ لجمع تمويل لحملته.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1639,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 70080182,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Hiros",
+      "tmdb_name_en": "Hiros",
+      "tmdb_air_date": "2006-10-23",
+      "ar_name": "هيروز",
+      "ar_overview": "تبوح \"كلير\" بسرّها لأبيها الذي لا تخلو حياته من الأسرار هو الآخر. وبينما يتلقّى \"بيتر\" رسالة من غريب، يخطط \"سوريش\" للتخلّي عن أبحاث والده.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1639,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 70080183,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "Better Halves",
+      "tmdb_name_en": "Better Halves",
+      "tmdb_air_date": "2006-10-30",
+      "ar_name": "أفضل نصفين",
+      "ar_overview": "يدرك \"هيرو\"، حين يطلعه \"بيتر\" على الرسالة الغامضة، أنّ عليه \"إنقاذ المشجعة\". وعلى صعيد آخر، تتساءل \"نيكي\" كيف استطاع \"دي إل\" الهرب من السجن.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1639,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 70080184,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "Nothing to Hide",
+      "tmdb_name_en": "Nothing to Hide",
+      "tmdb_air_date": "2006-11-06",
+      "ar_name": "لا شي لأخفيه",
+      "ar_overview": "يتعاون \"مات\" مع العميلة الفيدرالية \"أودري\" لتعقّب \"سيلار\" الغامض، لكنهما يكتشفان بدلًا من ذلك بطلًا جديدًا. أمّا \"نيكي\"، فتصاب بالذعر حين يختطف \"دي إل\" ابنهما \"ميكا\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1639,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 70080185,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "Seven Minutes to Midnight",
+      "tmdb_name_en": "Seven Minutes to Midnight",
+      "tmdb_air_date": "2006-11-13",
+      "ar_name": "سبع دقائق قبل منتصف الليل",
+      "ar_overview": "يعود \"سوريش\" إلى الهند ليقضي فترة الحداد على والده، لكنّ أحلامًا مقلقة تراوده هناك تدفعه لإعادة النظر في مسعاه لتتبع الأبطال. وعلى صعيد آخر، تستعد \"كلير\" لحفل لمّ الشمل.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1639,
+      "season": 1,
+      "episode": 9,
+      "netflix_episode_id": 70080186,
+      "nf_season": 1,
+      "nf_episode": 9,
+      "nf_title_en": "Homecoming",
+      "tmdb_name_en": "Homecoming",
+      "tmdb_air_date": "2006-11-20",
+      "ar_name": "حفل العودة إلى المدرسة",
+      "ar_overview": "يخيم الرعب على حفل العودة الراقص فور وصول \"سيلار\"، فيما يسافر \"هيرو\" عبر الزمن لإنقاذ صديقته الجديدة، ويكشف \"ميكا\" و\"دي إل\" عن قدراتهما الخارقة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1639,
+      "season": 1,
+      "episode": 10,
+      "netflix_episode_id": 70080187,
+      "nf_season": 1,
+      "nf_episode": 10,
+      "nf_title_en": "Six Months Ago",
+      "tmdb_name_en": "Six Months Ago",
+      "tmdb_air_date": "2006-11-27",
+      "ar_name": "منذ ستة أشهر",
+      "ar_overview": "في نظرة على الماضي، يذهب والد \"سوريش\" إلى \"نيويورك\" للتأكد من حقيقة وجود الأبطال، بينما تنضم \"كلير\" إلى فرقة المشجعات وتكتشف قدراتها.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1639,
+      "season": 1,
+      "episode": 11,
+      "netflix_episode_id": 70080188,
+      "nf_season": 1,
+      "nf_episode": 11,
+      "nf_title_en": "Fallout",
+      "tmdb_name_en": "Fallout",
+      "tmdb_air_date": "2006-12-04",
+      "ar_name": "التداعيات",
+      "ar_overview": "تلقي مأساة \"تكساس\" بظلالها على العديد من الأبطال، بينما تنكشف تفاصيل جديدة حول التفجير النووي الذي تنبأت به لوحة \"آيزك\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1639,
+      "season": 1,
+      "episode": 12,
+      "netflix_episode_id": 70080189,
+      "nf_season": 1,
+      "nf_episode": 12,
+      "nf_title_en": "Godsend",
+      "tmdb_name_en": "Godsend",
+      "tmdb_air_date": "2007-01-22",
+      "ar_name": "غودسند",
+      "ar_overview": "يطلب \"نيثان\" من \"سيمون\" المساعدة في التعامل مع \"بيتر\" الغارق في غيبوبة. وبينما يبحث \"هيرو\" عن سيف الساموراي المرسوم في لوحة \"إيزاك\"، يظهر بطل جديد.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1639,
+      "season": 1,
+      "episode": 13,
+      "netflix_episode_id": 70080190,
+      "nf_season": 1,
+      "nf_episode": 13,
+      "nf_title_en": "The Fix",
+      "tmdb_name_en": "The Fix",
+      "tmdb_air_date": "2007-01-29",
+      "ar_name": "العلاج",
+      "ar_overview": "يبحث \"نيثان\" و\"سوريش\" عن \"بيتر\" الذي يلتقي برجل قد يساعده على التحكم في قواه. وعلى صعيد آخر، يُختطف \"هيرو\" و\"آندو\" أثناء محاولتهما العثور على السيف.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1639,
+      "season": 1,
+      "episode": 14,
+      "netflix_episode_id": 70080191,
+      "nf_season": 1,
+      "nf_episode": 14,
+      "nf_title_en": "Distractions",
+      "tmdb_name_en": "Distractions",
+      "tmdb_air_date": "2007-02-05",
+      "ar_name": "أمور تشتت الانتباه",
+      "ar_overview": "يحاول \"هيرو\" شرح طبيعة حياته الجديدة لوالده الذي يُعدّ من أباطرة الأعمال وشقيقته واسعة النفوذ، بينما تكافح \"نيكي\" للمّ شملها مع \"دي إل\" و\"ميكا\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1639,
+      "season": 1,
+      "episode": 15,
+      "netflix_episode_id": 70080192,
+      "nf_season": 1,
+      "nf_episode": 15,
+      "nf_title_en": "Run!",
+      "tmdb_name_en": "Run!",
+      "tmdb_air_date": "2007-02-12",
+      "ar_name": "الهروب",
+      "ar_overview": "تتعامل والدة \"كلير\" البيولوجية مع الحقيقة التي اكتشفتها عن والد \"كلير\" البيولوجي، ويجد \"سوريش\" شخصًا على القائمة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1639,
+      "season": 1,
+      "episode": 16,
+      "netflix_episode_id": 70080193,
+      "nf_season": 1,
+      "nf_episode": 16,
+      "nf_title_en": "Unexpected",
+      "tmdb_name_en": "Unexpected",
+      "tmdb_air_date": "2007-02-19",
+      "ar_name": "ما ليس في الحسبان",
+      "ar_overview": "يفضح \"بيتر\" أمر خيانة خفية، ويجد \"هيرو\" نفسه أمام قرار صعب، فيما يتفاقم غضب \"كلير\" على والدها. أمّا \"مات\"، فيواجه \"تيد سبراغ\" وبطلًا جديدًا.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1639,
+      "season": 1,
+      "episode": 17,
+      "netflix_episode_id": 70080194,
+      "nf_season": 1,
+      "nf_episode": 17,
+      "nf_title_en": "Company Man",
+      "tmdb_name_en": "Company Man",
+      "tmdb_air_date": "2007-02-26",
+      "ar_name": "رجل الشركة",
+      "ar_overview": "يصل \"مات\" و\"تيد سبراغ\" إلى تكساس، حيث يختطفان \"إتش آر جيه\" وعائلته، ويجبرانه على مواجهة تكشف أسرارًا دفينة وخبايا ماضيه الغامض.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1639,
+      "season": 1,
+      "episode": 18,
+      "netflix_episode_id": 70080195,
+      "nf_season": 1,
+      "nf_episode": 18,
+      "nf_title_en": "Parasite",
+      "tmdb_name_en": "Parasite",
+      "tmdb_air_date": "2007-03-05",
+      "ar_name": "الطفيلي",
+      "ar_overview": "عشيّة الانتخابات، يلتقي \"نيثان\" أخيرًا \"ليندرمان\" وجهًَا لوجه. أمّا \"هيرو\"، فيحاول سرقة السيف إلا أنه يواجه عواقب وخيمة. وفي الأثناء، يظهر بطل جديد.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1639,
+      "season": 1,
+      "episode": 20,
+      "netflix_episode_id": 70080197,
+      "nf_season": 1,
+      "nf_episode": 20,
+      "nf_title_en": "Five Years Gone",
+      "tmdb_name_en": "Five Years Gone",
+      "tmdb_air_date": "2007-04-30",
+      "ar_name": "بعد خمس سنوات",
+      "ar_overview": "ينتقل \"هيرو\" و\"آندو\" خمس سنوات إلى المستقبل، حيث يعيش أصحاب القدرات الخارقة تحت المراقبة والخوف، بل ويُسجن بعضهم بسبب قدراتهم الاستثنائية.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1639,
+      "season": 1,
+      "episode": 21,
+      "netflix_episode_id": 70080198,
+      "nf_season": 1,
+      "nf_episode": 21,
+      "nf_title_en": "The Hard Part",
+      "tmdb_name_en": "The Hard Part",
+      "tmdb_air_date": "2007-05-07",
+      "ar_name": "الجزء الصعب",
+      "ar_overview": "يواجه \"هيرو\" و\"أندو\" تحدي إنقاذ العالم بعزيمة وإصرار، بينما يبذل \"نيثان\" كل ما في وسعه لضمان فوزه بالانتخابات.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1639,
+      "season": 1,
+      "episode": 22,
+      "netflix_episode_id": 70080199,
+      "nf_season": 1,
+      "nf_episode": 22,
+      "nf_title_en": "Landslide",
+      "tmdb_name_en": "Landslide",
+      "tmdb_air_date": "2007-05-14",
+      "ar_name": "فوز ساحق",
+      "ar_overview": "مع فوزه بمقعد في الكونغرس، يبدأ \"نيثان\" بالتفكير في الثمن الذي قد يدفعه أحباؤه، بينما يتلقى \"هيرو\" خبرًا مصيريًا قبل مواجهته المرتقبة مع \"سيلار\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1639,
+      "season": 1,
+      "episode": 23,
+      "netflix_episode_id": 70080200,
+      "nf_season": 1,
+      "nf_episode": 23,
+      "nf_title_en": "How to Stop an Exploding Man",
+      "tmdb_name_en": "How to Stop an Exploding Man",
+      "tmdb_air_date": "2007-05-21",
+      "ar_name": "كيف تردع رجلًا منفجرًا",
+      "ar_overview": "مع بدء تحقّق تنبؤات \"إيزاك\" المروّعة المرسومة في لوحاته، يجتمع الأبطال في \"كيربي بلازا\" بمدينة \"نيويورك\" ويواجهون أسوأ كوابيسهم.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1639,
+      "season": 2,
+      "episode": 1,
+      "netflix_episode_id": 70080201,
+      "nf_season": 2,
+      "nf_episode": 1,
+      "nf_title_en": "Four Months Later",
+      "tmdb_name_en": "Four Months Later...",
+      "tmdb_air_date": "2007-09-24",
+      "ar_name": "بعد أربعة أشهر",
+      "ar_overview": "بينما تتكشّف نتيجة المواجهة التي جمعت \"نيثان\" و\"بيتر\" و\"مات\" ضد \"سايلار\"، يحاول آل \"بينيت\" العيش بصورة طبيعية في \"كاليفورنيا\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1639,
+      "season": 2,
+      "episode": 2,
+      "netflix_episode_id": 70080202,
+      "nf_season": 2,
+      "nf_episode": 2,
+      "nf_title_en": "Lizards",
+      "tmdb_name_en": "Lizards",
+      "tmdb_air_date": "2007-10-01",
+      "ar_name": "الزواحف",
+      "ar_overview": "خلال تحقيقه في اغتيال \"كايتو ناكامورا\"، يعثر \"مات\" على صلة بين الواقعة وعائلة \"بيترلي\"، بينما يكشف \"نواه\" أنّ إحدى لوحات \"آيزك\" قد تنبأت بجريمة القتل.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1639,
+      "season": 2,
+      "episode": 3,
+      "netflix_episode_id": 70080203,
+      "nf_season": 2,
+      "nf_episode": 3,
+      "nf_title_en": "Kindred",
+      "tmdb_name_en": "Kindred",
+      "tmdb_air_date": "2007-10-08",
+      "ar_name": "ذوو القربى",
+      "ar_overview": "يكشف \"ويست\" أنّ \"كلير\" ليست الوحيدة التي تمتلك قوى خارقة في بلدتها الجديدة، بينما يعود \"سوريش\" من خارج البلاد ليعثر على لوحة مريبة أخرى رسمها \"آيزك\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1639,
+      "season": 2,
+      "episode": 4,
+      "netflix_episode_id": 70080204,
+      "nf_season": 2,
+      "nf_episode": 4,
+      "nf_title_en": "The Kindness of Strangers",
+      "tmdb_name_en": "The Kindness of Strangers",
+      "tmdb_air_date": "2007-10-15",
+      "ar_name": "كرم الغرباء",
+      "ar_overview": "يكشف \"باركمان\" عن خيط صادم يقود إلى هوية الرجل الذي يؤرق كوابيس \"مولي\"، بينما تتقاطع طرق \"مايا\" و\"أليخاندرو\" مع \"سايلار\"، وتوقظ حادثة قوى \"مونيكا\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1639,
+      "season": 2,
+      "episode": 5,
+      "netflix_episode_id": 70080205,
+      "nf_season": 2,
+      "nf_episode": 5,
+      "nf_title_en": "Fight or Flight",
+      "tmdb_name_en": "Fight or Flight",
+      "tmdb_air_date": "2007-10-22",
+      "ar_name": "مواجهة أم هروب",
+      "ar_overview": "عندما تسوء حالة \"مونيكا\"، يضطر \"موهيندر\" إلى اتخاذ قرار عصيب، بينما يتعقب \"باركمان\" و\"نيثان\" الرجل الذي يطاردها في أحلامها.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1639,
+      "season": 2,
+      "episode": 6,
+      "netflix_episode_id": 70080206,
+      "nf_season": 2,
+      "nf_episode": 6,
+      "nf_title_en": "The Line",
+      "tmdb_name_en": "The Line",
+      "tmdb_air_date": "2007-10-29",
+      "ar_name": "الحدّ الفاصل",
+      "ar_overview": "تضع \"كلير\" خطة للانتقام من قائدة فريق المشجعات، بينما يقود بحث \"إتش آر جي\" عن آخر لوحات \"آيزك\" إلى طريق محفوف بالمخاطر.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1639,
+      "season": 2,
+      "episode": 7,
+      "netflix_episode_id": 70080207,
+      "nf_season": 2,
+      "nf_episode": 7,
+      "nf_title_en": "Out of Time",
+      "tmdb_name_en": "Out of Time",
+      "tmdb_air_date": "2007-11-05",
+      "ar_name": "انتهى الوقت",
+      "ar_overview": "تهبّ بعض الوجوه المألوفة لمساعدة \"مات\" في مواجهة \"رجل الكابوس\"، بينما يكتشف \"بيتر\" و\"كايتلن\" حجم الدمار الذي يسببه فيروس \"شانتي\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1639,
+      "season": 2,
+      "episode": 8,
+      "netflix_episode_id": 70080208,
+      "nf_season": 2,
+      "nf_episode": 8,
+      "nf_title_en": "Four Months Ago",
+      "tmdb_name_en": "Four Months Ago...",
+      "tmdb_air_date": "2007-11-12",
+      "ar_name": "منذ أربعة أشهر",
+      "ar_overview": "يعود الزمن أربعة أشهر إلى الوراء، كاشفًا الثمن الباهظ الذي دفعه \"نيثان\" و\"دي إل\" والبقية في أعقاب مواجهتهم الحاسمة مع \"سيلار\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1639,
+      "season": 2,
+      "episode": 9,
+      "netflix_episode_id": 70080209,
+      "nf_season": 2,
+      "nf_episode": 9,
+      "nf_title_en": "Cautionary Tales",
+      "tmdb_name_en": "Cautionary Tales",
+      "tmdb_air_date": "2007-11-19",
+      "ar_name": "حكايات تحذيرية",
+      "ar_overview": "عندما تضيّق \"الشركة\" حصارها، يخطط \"نوح\" لتغيير مسكن عائلته، لكن \"كلير\" تعتزم البقاء مع \"ويست\"، بينما يلتقي \"سوريش\" بشريك جديد ومفاجئ.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1639,
+      "season": 2,
+      "episode": 10,
+      "netflix_episode_id": 70080210,
+      "nf_season": 2,
+      "nf_episode": 10,
+      "nf_title_en": "Truth & Consequences",
+      "tmdb_name_en": "Truth & Consequences",
+      "tmdb_air_date": "2007-11-26",
+      "ar_name": "الحقيقة والعواقب",
+      "ar_overview": "يخرج \"بيتر\" في مهمة لتدمير فيروس \"شانتي\" القاتل، بينما يبحث \"هيرو\" عن قاتل والده، وتواجه \"كلير\" وفاة مأساوية في عائلتها.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1639,
+      "season": 2,
+      "episode": 11,
+      "netflix_episode_id": 70080211,
+      "nf_season": 2,
+      "nf_episode": 11,
+      "nf_title_en": "Powerless",
+      "tmdb_name_en": "Powerless",
+      "tmdb_air_date": "2007-12-03",
+      "ar_name": "بلا قوى",
+      "ar_overview": "يتحوّل الأصدقاء إلى أعداء عندما يسعى \"آدم\" إلى التلاعب بـ\"بيتر\" ودفعه للانقلاب على حلفائه السابقين، في محاولة منه للحصول على فيروس \"شانتي\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1639,
+      "season": 3,
+      "episode": 1,
+      "netflix_episode_id": 70107636,
+      "nf_season": 3,
+      "nf_episode": 1,
+      "nf_title_en": "The Second Coming",
+      "tmdb_name_en": "The Second Coming",
+      "tmdb_air_date": "2008-09-22",
+      "ar_name": "المجيء الثاني",
+      "ar_overview": "بعد دقائق من الهجوم على \"نيثان\"، يُجبَر \"بيتر\" و\"مات\" على تقبل واقع جديد وقاسٍ عندما تنكشف لهما هوية مُطلق النار.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1639,
+      "season": 3,
+      "episode": 2,
+      "netflix_episode_id": 70107637,
+      "nf_season": 3,
+      "nf_episode": 2,
+      "nf_title_en": "The Butterfly Effect",
+      "tmdb_name_en": "The Butterfly Effect",
+      "tmdb_air_date": "2008-09-22",
+      "ar_name": "تأثير الفراشة",
+      "ar_overview": "يشنّ \"سيلار\" هجومًا على مقر الشركة ويكتشف \"المستوى الخامس\"، حيث يُحتجز أشرس المجرمين وأكثرهم عنفًا تحت المراقبة المشددة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1639,
+      "season": 3,
+      "episode": 3,
+      "netflix_episode_id": 70107638,
+      "nf_season": 3,
+      "nf_episode": 3,
+      "nf_title_en": "One of Us, One of Them",
+      "tmdb_name_en": "One of Us, One of Them",
+      "tmdb_air_date": "2008-09-29",
+      "ar_name": "واحد منا، وواحد منهم",
+      "ar_overview": "تُرسل \"أنجيلا\" كلًا من \"إتش آر جي\" وشريكه الجديد والقوي لتهدئة الوضع، بعد احتجاز مجموعة من الأشرار كرهائن في أحد المصارف.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1639,
+      "season": 3,
+      "episode": 4,
+      "netflix_episode_id": 70107639,
+      "nf_season": 3,
+      "nf_episode": 4,
+      "nf_title_en": "I Am Become Death",
+      "tmdb_name_en": "I Am Become Death",
+      "tmdb_air_date": "2008-10-06",
+      "ar_name": "الآن أصبحت الموت",
+      "ar_overview": "يحاول \"بيتر\" منع رؤيته لمستقبل كارثي من أن تتحوّل إلى واقع حقيقي، مستخدمًا قدرة جديدة وخطيرة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1639,
+      "season": 3,
+      "episode": 5,
+      "netflix_episode_id": 70108325,
+      "nf_season": 3,
+      "nf_episode": 5,
+      "nf_title_en": "Angels and Monsters",
+      "tmdb_name_en": "Angels and Monsters",
+      "tmdb_air_date": "2008-10-13",
+      "ar_name": "الملائكة والوحوش",
+      "ar_overview": "تقترب \"كلير\" من هدفها الأول، وهو السجين \"ستيفن كانفيلد\" الفارّ من \"المستوى الخامس\"، الذي يمتلك القدرة على توليد ثقوب سوداء.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1639,
+      "season": 3,
+      "episode": 6,
+      "netflix_episode_id": 70108326,
+      "nf_season": 3,
+      "nf_episode": 6,
+      "nf_title_en": "Dying of the Light",
+      "tmdb_name_en": "Dying of the Light",
+      "tmdb_air_date": "2008-10-20",
+      "ar_name": "زوال النور",
+      "ar_overview": "يحاول \"نوكس\" و\"دافني\" استدراج \"هيرو\" وآخرين غيره إلى \"باينهيرست\"، بينما يُصعَق \"بيتر\" بما يكتشفه عند زيارته الشركة المنافسة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1639,
+      "season": 3,
+      "episode": 7,
+      "netflix_episode_id": 70108327,
+      "nf_season": 3,
+      "nf_episode": 7,
+      "nf_title_en": "Eris Quod Sum",
+      "tmdb_name_en": "Eris Quod Sum",
+      "tmdb_air_date": "2008-10-27",
+      "ar_name": "ستُصبح نسخة مني",
+      "ar_overview": "بعدما يُحاصرهم \"سوريش\" الذي يتفاقم خطره، يكافح \"نيثان\" و\"ترايسي\" لتحرير نفسيهما من القبضة القاتلة للطبيب المتحوّل.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1639,
+      "season": 3,
+      "episode": 8,
+      "netflix_episode_id": 70108328,
+      "nf_season": 3,
+      "nf_episode": 8,
+      "nf_title_en": "Villains",
+      "tmdb_name_en": "Villains",
+      "tmdb_air_date": "2008-11-10",
+      "ar_name": "الأشرار",
+      "ar_overview": "عندما يوشك \"سيلار\" أن يرتكب فعلًا متهورًا، تتدخل \"إيل\" و\"إتش آر جي\" لإيقافه. ويسافر \"هيرو\" عبر الزمن للتحقيق في مصير \"نيثان بترلي\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1639,
+      "season": 3,
+      "episode": 9,
+      "netflix_episode_id": 70108329,
+      "nf_season": 3,
+      "nf_episode": 9,
+      "nf_title_en": "It's Coming",
+      "tmdb_name_en": "It's Coming",
+      "tmdb_air_date": "2008-11-17",
+      "ar_name": "إنه قادم",
+      "ar_overview": "يكتشف \"نيثان\" أنّ والده لا يزال على قيد الحياة، بل ويحاول تدمير العالم. أمّا \"آرثر\"، فيأمر \"نوكس\" و\"فلينت\" بالقبض على \"بيتر\" و\"كلير\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1639,
+      "season": 3,
+      "episode": 12,
+      "netflix_episode_id": 70108332,
+      "nf_season": 3,
+      "nf_episode": 12,
+      "nf_title_en": "Our Father",
+      "tmdb_name_en": "Our Father",
+      "tmdb_air_date": "2008-12-08",
+      "ar_name": "والدنا",
+      "ar_overview": "بينما يتعاون \"بيتر\" و\"رينيه\" معًا لتجريد \"آرثر\" من قواه المتنامية، يظهر \"سيلار\" كورقة لعب خطيرة تهدد بإحباط مهمتهم.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1639,
+      "season": 3,
+      "episode": 13,
+      "netflix_episode_id": 70111773,
+      "nf_season": 3,
+      "nf_episode": 13,
+      "nf_title_en": "Dual",
+      "tmdb_name_en": "Dual",
+      "tmdb_air_date": "2008-12-15",
+      "ar_name": "الازدواجية",
+      "ar_overview": "بعد وقوفهما صفًا واحدًا ضدّ والدهما، يتحوّل التحالف بين \"بيتر\" و\"نيثان\" إلى مواجهة لا تخلو من عواقب وخيمة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1639,
+      "season": 3,
+      "episode": 14,
+      "netflix_episode_id": 70111774,
+      "nf_season": 3,
+      "nf_episode": 14,
+      "nf_title_en": "A Clear and Present Danger",
+      "tmdb_name_en": "A Clear and Present Danger",
+      "tmdb_air_date": "2009-02-02",
+      "ar_name": "خطر واضح ومحدق",
+      "ar_overview": "يعقد الأبطال العزم على بدء صفحة جديدة، لكن سرعان ما تتهاوى مساعي \"كلير\" عندما تكتشف أنّ \"نيثان\" لا يزال يضمر الشرّ.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1639,
+      "season": 3,
+      "episode": 15,
+      "netflix_episode_id": 70111775,
+      "nf_season": 3,
+      "nf_episode": 15,
+      "nf_title_en": "Trust and Blood",
+      "tmdb_name_en": "Trust and Blood",
+      "tmdb_air_date": "2009-02-09",
+      "ar_name": "الثقة والدم",
+      "ar_overview": "يضطرّ الأبطال للاختباء بعد الحملة الصارمة التي شنّها \"نيثان\" لفرض النظام، بينما تكشف اللوحات التي رسمها \"مات\" مؤخرًا عن حدث مستقبلي مدمّر.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1639,
+      "season": 3,
+      "episode": 16,
+      "netflix_episode_id": 70111776,
+      "nf_season": 3,
+      "nf_episode": 16,
+      "nf_title_en": "Building 26",
+      "tmdb_name_en": "Building 26",
+      "tmdb_air_date": "2009-02-16",
+      "ar_name": "المبنى 26",
+      "ar_overview": "ينطلق \"لوك\" و\"سيلار\" في رحلة برّية بحثًا عن والد الأخير، بينما يواصل عملاء \"نيثان\" مطاردتهما عن كثب.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1639,
+      "season": 3,
+      "episode": 17,
+      "netflix_episode_id": 70111777,
+      "nf_season": 3,
+      "nf_episode": 17,
+      "nf_title_en": "Cold Wars",
+      "tmdb_name_en": "Cold Wars",
+      "tmdb_air_date": "2009-02-23",
+      "ar_name": "حروب باردة",
+      "ar_overview": "يعمد \"باركمان\" و\"بيتر\" و\"سوريش\" إلى احتجاز \"نواه\"، لكن تحالفهم الهشّ سرعان ما يتحوّل إلى شجار يهدد بتدمير خطتهم.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1639,
+      "season": 3,
+      "episode": 18,
+      "netflix_episode_id": 70111778,
+      "nf_season": 3,
+      "nf_episode": 18,
+      "nf_title_en": "Exposed",
+      "tmdb_name_en": "Exposed",
+      "tmdb_air_date": "2009-03-02",
+      "ar_name": "كشف المستور",
+      "ar_overview": "بعد تلقيهما معلومة من \"المتمرّد\"، يندفع \"مات\" و\"بيتر\" نحو \"البناية 26\" لإنقاذ \"دافني\" والاستيلاء على وثائق تكشف مخططات الحكومة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1639,
+      "season": 3,
+      "episode": 19,
+      "netflix_episode_id": 70111779,
+      "nf_season": 3,
+      "nf_episode": 19,
+      "nf_title_en": "Shades of Gray",
+      "tmdb_name_en": "Shades of Gray",
+      "tmdb_air_date": "2009-03-09",
+      "ar_name": "وجوه متناقضة",
+      "ar_overview": "بينما يصل سعي \"سيلار\" للعثور على والده إلى نهايته أخيرًا، يضع \"دانكو\" خطة لفضح أسرار عائلة \"بيترلي\" والسيطرة على العمليات التي يقودها \"نيثان\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1639,
+      "season": 3,
+      "episode": 20,
+      "netflix_episode_id": 70111780,
+      "nf_season": 3,
+      "nf_episode": 20,
+      "nf_title_en": "Cold Snap",
+      "tmdb_name_en": "Cold Snap",
+      "tmdb_air_date": "2009-03-23",
+      "ar_name": "موجة صقيع",
+      "ar_overview": "يتناقش \"نواه\" و\"دانكو\" حول إخلاء سبيل \"تريسي\"، ظنًا منهما أنها قد تقودهما مباشرة إلى مكان \"المتمرّد\"، وتلجأ \"أنجيلا\" إلى صديق قديم طلبًا للمساعدة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1639,
+      "season": 3,
+      "episode": 21,
+      "netflix_episode_id": 70111781,
+      "nf_season": 3,
+      "nf_episode": 21,
+      "nf_title_en": "Into Asylum",
+      "tmdb_name_en": "Into Asylum",
+      "tmdb_air_date": "2009-03-30",
+      "ar_name": "نحو الملاذ",
+      "ar_overview": "بعد الكشف عن قدرة \"نيثان\"، يتوجّه هو و\"كلير\" فورًا إلى \"المكسيك\" طلبًا للحماية، ويتعاون \"دانكو\" مع شريك غير متوقع على الإطلاق.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1639,
+      "season": 3,
+      "episode": 22,
+      "netflix_episode_id": 70111782,
+      "nf_season": 3,
+      "nf_episode": 22,
+      "nf_title_en": "Turn and Face the Strange",
+      "tmdb_name_en": "Turn and Face the Strange",
+      "tmdb_air_date": "2009-04-06",
+      "ar_name": "التفت لتواجه الغريب",
+      "ar_overview": "مع تصاعد حرب \"دانكو\" ضد أصحاب القدرات الخارقة، يضع إصراره الشديد شخصًا مقرّبًا منه في دائرة الخطر.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1639,
+      "season": 3,
+      "episode": 23,
+      "netflix_episode_id": 70111783,
+      "nf_season": 3,
+      "nf_episode": 23,
+      "nf_title_en": "1961",
+      "tmdb_name_en": "1961",
+      "tmdb_air_date": "2009-04-13",
+      "ar_name": "",
+      "ar_overview": "تستعيد \"أنجيلا\" فيضًا من الذكريات المكبوتة بمساعدة أبنائها، ويكتشف \"موهيندر\" أسرارًا مدفونة منذ زمن طويل في ماضي والده الراحل.",
+      "match_method": "english_title",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1639,
+      "season": 3,
+      "episode": 24,
+      "netflix_episode_id": 70111784,
+      "nf_season": 3,
+      "nf_episode": 24,
+      "nf_title_en": "I Am Sylar",
+      "tmdb_name_en": "I Am Sylar",
+      "tmdb_air_date": "2009-04-20",
+      "ar_name": "أنا سيلار",
+      "ar_overview": "في الوقت الذي يخطط فيه \"هيرو\" و\"أندو\" للاستيلاء على مبنى 26، يعمل \"نيثان\" على تدارك الأضرار التي سببها مخططه.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1639,
+      "season": 3,
+      "episode": 25,
+      "netflix_episode_id": 70115378,
+      "nf_season": 3,
+      "nf_episode": 25,
+      "nf_title_en": "An Invisible Thread",
+      "tmdb_name_en": "An Invisible Thread",
+      "tmdb_air_date": "2009-04-27",
+      "ar_name": "خيط مخفي",
+      "ar_overview": "يبذل \"نيثان\" أقصى جهده لمنع \"سيلار\" من مقابلة الرئيس والتسبب في إطلاق سلسلة كارثية من الأحداث.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1639,
+      "season": 4,
+      "episode": 3,
+      "netflix_episode_id": 70125813,
+      "nf_season": 4,
+      "nf_episode": 2,
+      "nf_title_en": "Ink",
+      "tmdb_name_en": "Ink",
+      "tmdb_air_date": "2009-09-28",
+      "ar_name": "حِبر",
+      "ar_overview": "بينما تحاول \"كلير\" فهم طبيعة الحياة الجامعية وعبء حدود قدراتها، يلتقي \"بيتر\" ببطل جديد أثناء مواجهة نتائج أفعاله السابقة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1639,
+      "season": 4,
+      "episode": 4,
+      "netflix_episode_id": 70125814,
+      "nf_season": 4,
+      "nf_episode": 3,
+      "nf_title_en": "Acceptance",
+      "tmdb_name_en": "Acceptance",
+      "tmdb_air_date": "2009-10-05",
+      "ar_name": "قبول",
+      "ar_overview": "بينما تستمر حالة \"هيرو\" الصحية في التدهور، تخاطر \"أنجيلا\" بمساعدة \"نيثان\" الجديد على استعادة ذاكرته.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1639,
+      "season": 4,
+      "episode": 5,
+      "netflix_episode_id": 70125815,
+      "nf_season": 4,
+      "nf_episode": 4,
+      "nf_title_en": "Hysterical Blindness",
+      "tmdb_name_en": "Hysterical Blindness",
+      "tmdb_air_date": "2009-10-12",
+      "ar_name": "عمى هستيري",
+      "ar_overview": "بينما ينشغل \"سامويل\" في تكوين عائلته الجديدة، يكتشف \"بيتر\" رابطًا مع \"إيما\" يغيّر طريقة نظرته إلى قدراته.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1639,
+      "season": 4,
+      "episode": 6,
+      "netflix_episode_id": 70125816,
+      "nf_season": 4,
+      "nf_episode": 5,
+      "nf_title_en": "Tabula Rasa",
+      "tmdb_name_en": "Tabula Rasa",
+      "tmdb_air_date": "2009-10-19",
+      "ar_name": "صفحة بيضاء",
+      "ar_overview": "ينطلق \"سيلار\" لإعادة اكتشاف هويته تحت إشراف \"سامويل\"، بينما تصبح زميلة \"كلير\" الجديدة في السكن أكثر خطورة مع مرور الوقت.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1639,
+      "season": 4,
+      "episode": 7,
+      "netflix_episode_id": 70125817,
+      "nf_season": 4,
+      "nf_episode": 6,
+      "nf_title_en": "Strange Attractors",
+      "tmdb_name_en": "Strange Attractors",
+      "tmdb_air_date": "2009-10-26",
+      "ar_name": "جاذبات غريبة",
+      "ar_overview": "يتخذ \"مات\" تدابير صارمة لمنع \"سيلار\" من تعذيبه. وفي الوقت نفسه، تتحمل \"كلير\" و\"غرتشن\" سلسلة من المقالب، ويتدخل \"نواه\" لمساعدة \"جيريمي\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1639,
+      "season": 4,
+      "episode": 8,
+      "netflix_episode_id": 70125818,
+      "nf_season": 4,
+      "nf_episode": 7,
+      "nf_title_en": "Once Upon a Time in Texas",
+      "tmdb_name_en": "Once Upon a Time in Texas",
+      "tmdb_air_date": "2009-11-02",
+      "ar_name": "ذات يوم في تكساس",
+      "ar_overview": "عندما يسافر \"هيرو\" عبر الزمن ثلاثة أعوام إلى الماضي، يحظى بفرصة ثانية لإنقاذ \"تشارلي\" من قبضة \"سيلار\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1639,
+      "season": 4,
+      "episode": 9,
+      "netflix_episode_id": 70125819,
+      "nf_season": 4,
+      "nf_episode": 8,
+      "nf_title_en": "Shadowboxing",
+      "tmdb_name_en": "Shadowboxing",
+      "tmdb_air_date": "2009-11-09",
+      "ar_name": "مواجهة مخاوف وصراعات داخلية",
+      "ar_overview": "تعتزم \"كلير\" كشف حقيقة الهجمات التي استهدفت طالبات نادي الأخوية بمفردها، في حين تبدو قدرات \"بيتر\" الجديدة ملائمة تمامًا لطبيعة عمله.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1639,
+      "season": 4,
+      "episode": 10,
+      "netflix_episode_id": 70125820,
+      "nf_season": 4,
+      "nf_episode": 9,
+      "nf_title_en": "Brother's Keeper",
+      "tmdb_name_en": "Brother's Keeper",
+      "tmdb_air_date": "2009-11-16",
+      "ar_name": "حارس أخيه",
+      "ar_overview": "بينما يدفع \"سامويل\" بقدراته إلى مستويات قصوى جديدة، يواجه \"بيتر\" و\"نيثان\" حقائق مؤلمة عن عائلتهما.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1639,
+      "season": 4,
+      "episode": 11,
+      "netflix_episode_id": 70125821,
+      "nf_season": 4,
+      "nf_episode": 10,
+      "nf_title_en": "Thanksgiving",
+      "tmdb_name_en": "Thanksgiving",
+      "tmdb_air_date": "2009-11-23",
+      "ar_name": "عيد الشكر",
+      "ar_overview": "يجمع عيد الشكر شمل العائلات وتنكشف خلاله حقائق جديدة، فيما يقيم \"إتش آر جي\" حفل عشاء غير تقليدي بمناسبة العيد.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1639,
+      "season": 4,
+      "episode": 12,
+      "netflix_episode_id": 70125822,
+      "nf_season": 4,
+      "nf_episode": 11,
+      "nf_title_en": "The Fifth Stage",
+      "tmdb_name_en": "The Fifth Stage",
+      "tmdb_air_date": "2009-11-30",
+      "ar_name": "المرحلة الخامسة",
+      "ar_overview": "بينما تتشكل خطة \"سامويل\"، يعيش \"بيتر\" و\"أنجيلا\" صراعًا مع رؤى المستقبل. وفي الأثناء، يتلقى \"إتش آر جي\" زيارات لم يكن يتوقعها.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1639,
+      "season": 4,
+      "episode": 13,
+      "netflix_episode_id": 70125823,
+      "nf_season": 4,
+      "nf_episode": 12,
+      "nf_title_en": "Upon This Rock",
+      "tmdb_name_en": "Upon This Rock",
+      "tmdb_air_date": "2010-01-04",
+      "ar_name": "فوق هذه الصخرة",
+      "ar_overview": "في ظل انغماس \"كلير\" في عالم الكرنفال، تتزايد شكوكها وريبتها حيال دوافع \"سامويل\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1639,
+      "season": 4,
+      "episode": 14,
+      "netflix_episode_id": 70125824,
+      "nf_season": 4,
+      "nf_episode": 13,
+      "nf_title_en": "Let It Bleed",
+      "tmdb_name_en": "Let It Bleed",
+      "tmdb_air_date": "2010-01-04",
+      "ar_name": "دعه ينزف",
+      "ar_overview": "يعود \"سيلار\" إلى المهرجان بحثًا عن أجوبة، بينما تستمر معاناة \"بيتر\" في صراعه مع فقدان أخيه.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1639,
+      "season": 4,
+      "episode": 15,
+      "netflix_episode_id": 70125825,
+      "nf_season": 4,
+      "nf_episode": 14,
+      "nf_title_en": "Close to You",
+      "tmdb_name_en": "Close to You",
+      "tmdb_air_date": "2010-01-11",
+      "ar_name": "بالقرب منك",
+      "ar_overview": "يطلب \"إتش آر جي\" من \"مات\" التعاون للإطاحة بـ\"سامويل\"، ويستغلان حبيبته المفقودة \"فانيسا\" كطُعم لاستدراجه.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1639,
+      "season": 4,
+      "episode": 16,
+      "netflix_episode_id": 70125826,
+      "nf_season": 4,
+      "nf_episode": 15,
+      "nf_title_en": "Pass/Fail",
+      "tmdb_name_en": "Pass/Fail",
+      "tmdb_air_date": "2010-01-18",
+      "ar_name": "بين النجاح والفشل",
+      "ar_overview": "تتأرجح حياة \"هيرو\" بين الحياة والموت مع تفاقم ورم الدماغ لديه، فيبدأ لا شعوريًا بمواجهة بعض قراراته الماضية.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1639,
+      "season": 4,
+      "episode": 17,
+      "netflix_episode_id": 70125827,
+      "nf_season": 4,
+      "nf_episode": 16,
+      "nf_title_en": "The Art of Deception",
+      "tmdb_name_en": "The Art of Deception",
+      "tmdb_air_date": "2010-01-25",
+      "ar_name": "فن الخداع",
+      "ar_overview": "يحاول \"بيتر\" العثور على \"سيلار\". وفي محاولة للحدّ من تصاعد نفوذ \"سامويل\"، يعمد \"إتش آر جي\" إلى توظيف \"لورين\" كي تساعده في إغلاق المهرجان.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1639,
+      "season": 4,
+      "episode": 18,
+      "netflix_episode_id": 70125828,
+      "nf_season": 4,
+      "nf_episode": 17,
+      "nf_title_en": "The Wall",
+      "tmdb_name_en": "The Wall",
+      "tmdb_air_date": "2010-02-01",
+      "ar_name": "الجدار",
+      "ar_overview": "بينما تطارده رؤية \"إيما\" وهي في خطر مميت، يجد \"بيتر\" نفسه في سباق لإنقاذ \"سيلار\" من أسوأ كوابيسه.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1639,
+      "season": 4,
+      "episode": 19,
+      "netflix_episode_id": 70125829,
+      "nf_season": 4,
+      "nf_episode": 18,
+      "nf_title_en": "Brave New World",
+      "tmdb_name_en": "Brave New World",
+      "tmdb_air_date": "2010-02-08",
+      "ar_name": "عالم جديد شجاع",
+      "ar_overview": "يتكاتف الجميع في محاولة لمنع \"سامويل\" من إزهاق أرواح الآلاف، بينما يجد \"إتش آر جي\" و\"كلير\" نفسيهما محاصرين تحت الأرض.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

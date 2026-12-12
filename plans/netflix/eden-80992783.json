@@ -1,0 +1,107 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "eden-80992783",
+  "netflix_id": "80992783",
+  "netflix_title_en": "Eden",
+  "netflix_title_ar": "",
+  "tmdb_tv": 92584,
+  "tmdb_name": "Eden",
+  "tmdb_popularity": 5.4682,
+  "tmdb_genres": [
+    "Animation",
+    "Drama",
+    "Sci-Fi & Fantasy"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:06:40+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 0,
+    "disagree": 0,
+    "comparable": 0,
+    "pairs": 4,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 4,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 4,
+    "mapped": 4
+  },
+  "entries": [
+    {
+      "tmdb_tv": 92584,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 80994129,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Episode 1",
+      "tmdb_name_en": "Episode 1",
+      "tmdb_air_date": "2021-05-27",
+      "ar_name": "",
+      "ar_overview": "بعد مرور ألف عام على اختفاء البشر من كوكب الأرض، يعثر روبوتان زراعيان على طفلة صغيرة ويبدآن في رعايتها مخاطرين بنفسيهما.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 92584,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 80994360,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Episode 2",
+      "tmdb_name_en": "Episode 2",
+      "tmdb_air_date": "2021-05-27",
+      "ar_name": "",
+      "ar_overview": "تزداد رغبة \"سارا\" في الذهاب إلى \"إيدن 3\"، لكنّ والديها القلقين يصرّان على الرفض. ولاحقًا، ترصدها فرقة استطلاع من المدينة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 92584,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 80994361,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Episode 3",
+      "tmdb_name_en": "Episode 3",
+      "tmdb_air_date": "2021-05-27",
+      "ar_name": "",
+      "ar_overview": "تهرب \"سارا\" من \"إيدن 3\" ويلتئم شملها مع والديها بعد محادثتها مع \"زيوريخ\"، ومعًا يتبعون روبوتًا يشبه الجرو إلى منزل مهجور.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 92584,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 80994362,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Episode 4",
+      "tmdb_name_en": "Episode 4",
+      "tmdb_air_date": "2021-05-27",
+      "ar_name": "",
+      "ar_overview": "حين يوشك الوقت أن ينفد، تكتشف \"سارا\" المزيد عن ماضيها، والدور الذي لعبه د.\"ويستون فيلدز\" في خلق \"إيدن\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "project-ufo-81634683",
+  "netflix_id": "81634683",
+  "netflix_title_en": "Project UFO",
+  "netflix_title_ar": "",
+  "tmdb_tv": 252591,
+  "tmdb_name": "Project UFO",
+  "tmdb_popularity": 4.2537,
+  "tmdb_genres": [
+    "Comedy",
+    "Drama",
+    "Sci-Fi & Fantasy"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:09:47+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 0,
+    "disagree": 0,
+    "comparable": 0,
+    "pairs": 4,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 4,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 4,
+    "mapped": 4
+  },
+  "entries": [
+    {
+      "tmdb_tv": 252591,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81634709,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Episode 1",
+      "tmdb_name_en": "Episode 1",
+      "tmdb_air_date": "2025-04-16",
+      "ar_name": "",
+      "ar_overview": "يوجّه \"بولغار\" دعوة لـ\"سوكوليك\" للحديث في برنامجه، حيث يكشف عن صورة غامضة لجسم مغمور غير محدد، يعتقد أنه من أصل فضائي.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 252591,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81634710,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Episode 2",
+      "tmdb_name_en": "Episode 2",
+      "tmdb_air_date": "2025-04-16",
+      "ar_name": "",
+      "ar_overview": "تجد \"يوليا\" صعوبة في التعامل مع مخاوف \"سارة\" من المشي أثناء النوم، فيما يلتقي \"بولغار\" بالمزارع البسيط \"جوزيف\" الذي يزعم أنه شاهد كائنات غريبة بالقرب من منزله.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 252591,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81634711,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Episode 3",
+      "tmdb_name_en": "Episode 3",
+      "tmdb_air_date": "2025-04-16",
+      "ar_name": "",
+      "ar_overview": "تسافر \"فيرا\" إلى \"تروسكاسي\" للظفر بسبق صحفي حول قصة عاجلة ينكرها \"بولغار\"، وذلك بمساعدة \"سوكوليك\". في الوقت نفسه، تكتشف \"يوليا\" و\"بولغار\" شاهدًا جديدًا يحمل معلومات صادمة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 252591,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81634712,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Episode 4",
+      "tmdb_name_en": "Episode 4",
+      "tmdb_air_date": "2025-04-16",
+      "ar_name": "",
+      "ar_overview": "تعقد الحكومة مؤتمرًا للكشف عن النتائج التي توصّل إليها \"بولغار\"، غير أن الحقيقة وراء سرّ اختفاء \"أنتيك\" تظهر من جديد حين تزور \"يوليا\" و\"سارة\" البحيرة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    }
+  ]
+}

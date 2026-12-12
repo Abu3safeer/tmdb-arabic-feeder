@@ -1,0 +1,92 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "reality-check-inside-america-s-next-top-model-81928842",
+  "netflix_id": "81928842",
+  "netflix_title_en": "Reality Check: Inside America's Next Top Model",
+  "netflix_title_ar": "",
+  "tmdb_tv": 312423,
+  "tmdb_name": "Reality Check: Inside America's Next Top Model",
+  "tmdb_popularity": 4.5808,
+  "tmdb_genres": [
+    "Reality",
+    "Documentary"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:10:49+00:00",
+  "show_match": {
+    "how": "search",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 3,
+    "disagree": 0,
+    "comparable": 3,
+    "pairs": 3,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 3,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 3,
+    "mapped": 3
+  },
+  "entries": [
+    {
+      "tmdb_tv": 312423,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 82041152,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "On Top",
+      "tmdb_name_en": "On Top",
+      "tmdb_air_date": "2026-02-16",
+      "ar_name": "الطريق إلى القمة",
+      "ar_overview": "تتأمل \"تايرا\" والحكام في الرؤية المبكرة لبرنامج ANTM وطموحاته، حيث نرى تحول البرنامج إلى ظاهرة ثقافية والدراما المتصاعدة خلف الكواليس.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 312423,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 82041153,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Still in the Running",
+      "tmdb_name_en": "Still in the Running",
+      "tmdb_air_date": "2026-02-16",
+      "ar_name": "المنافسة ما تزال قائمة",
+      "ar_overview": "يحقق برنامج ANTM شهرة مدوّية بعد حلقة صادمة في \"ميلانو\"، ليميل إلى أجواء أكثر استعراضية، فيما تثير لحظات شهيرة الجدل مع تصاعد رغبة الجمهور بالمزيد.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 312423,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 82041154,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Rooting for You",
+      "tmdb_name_en": "Rooting for You",
+      "tmdb_air_date": "2026-02-16",
+      "ar_name": "كنا نشجّعك",
+      "ar_overview": "يتّجه البرنامج نحو اتخاذ تغييرات جذرية بعد تراجع نسب المشاهدة، بينما تواجه \"تايرا\" والحكام وعارضات الأزياء ما ينتظرهن لاحقًا مع اقتراب حقبة برنامج ANTM من نهايتها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

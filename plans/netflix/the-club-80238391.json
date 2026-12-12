@@ -1,0 +1,488 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "the-club-80238391",
+  "netflix_id": "80238391",
+  "netflix_title_en": "The Club",
+  "netflix_title_ar": "",
+  "tmdb_tv": 95467,
+  "tmdb_name": "The Club",
+  "tmdb_popularity": 4.419,
+  "tmdb_genres": [
+    "Comedy",
+    "Drama"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:06:26+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 23,
+    "disagree": 0,
+    "comparable": 24,
+    "pairs": 25,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 25,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 25,
+    "mapped": 25
+  },
+  "entries": [
+    {
+      "tmdb_tv": 95467,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 80995174,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "MDMA AND BAD IDEAS",
+      "tmdb_name_en": "MDMA and Bad Ideas",
+      "tmdb_air_date": "2019-11-15",
+      "ar_name": "حبوب الابتهاج",
+      "ar_overview": "يُخاطر \"بابلو\" بكل شيءٍ عندما يُطلق تطبيق المواعدة \"ميت\"، وسط احتفال مميز. ولكن يتّضح أنَّ قنبلة الحفل الضخمة شيء مختلف تمامًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 95467,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 80995175,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "MISSION: COMPLICATED",
+      "tmdb_name_en": "Mission: Complicated",
+      "tmdb_air_date": "2019-11-15",
+      "ar_name": "مهمة معقدة",
+      "ar_overview": "يُدركُ \"بابلو\" أنَّ أسرع وسيلة للحصول على مبتغاه من الحياة هو ببيع حبوب النشوة. ولهذه الغاية، يُوظّف فريقًا من العابثين للترويج لها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 95467,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 80995176,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "MDMBeciles",
+      "tmdb_name_en": "MDMBeciles",
+      "tmdb_air_date": "2019-11-15",
+      "ar_name": "الاحترافية",
+      "ar_overview": "يشكل الفريق مجموعة التسويق لتحديد استراتيجيتهم. ويحظى \"سانتياغو\"، شقيق \"بابلو\"، بليلة مُلهِمة قبل مغادرته إلى \"ستانفورد\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 95467,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 80995177,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "MONKEY BUSINESS",
+      "tmdb_name_en": "Monkey Business",
+      "tmdb_air_date": "2019-11-15",
+      "ar_name": "تجارة مانكي",
+      "ar_overview": "تتعقَّد أمور \"بابلو\" وفريقه عندما يُحضرهم \"مانكي\"، الذي دخلوا مضمار تجارته بدون قصد، للتحدث معهم.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 95467,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 80995178,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "MERE COINCIDENCE",
+      "tmdb_name_en": "Mere Coincidence",
+      "tmdb_air_date": "2019-11-15",
+      "ar_name": "صدفة محضة",
+      "ar_overview": "يخوض \"بابلو\" و\"صوفيا\" فورة بيع جامحة ويختبئ \"جوناس\" الذي أوسعه رجال \"مانكي\" ضربًا مع \"آنا باو\" بشقتها التي اشتراها لها أهل زوجها المرتقب.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 95467,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 80995179,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "MEDITATION AND SCREW YOU",
+      "tmdb_name_en": "Meditation and Screw You",
+      "tmdb_air_date": "2019-11-15",
+      "ar_name": "لا حاجة لنا بِك!",
+      "ar_overview": "يختفي \"بابلو\" ويترك \"صوفيا\" و\"ماتياس\" يُدبّران أمورهما -- إلى أنْ تنفدَ بضاعتُهما ولا يستطيعان جلب المزيد بدون مساعدته.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 95467,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 80995180,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "MF",
+      "tmdb_name_en": "MF",
+      "tmdb_air_date": "2019-11-15",
+      "ar_name": "الحمقى يعودون دائمًا",
+      "ar_overview": "تُقرّر \"صوفيا\" تصفية أمورها مع \"بابلو\" فيما يواعد \"ماتياس\" \"لورينا\" عبر تطبيق \"ميت\". وفي نفس الوقت، يعثر \"سانتياغو\" على الحب في \"ستافورد\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 95467,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 80995181,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "MENDACITY, SHIT AND SECURITY CAMERAS",
+      "tmdb_name_en": "Lies, shit and security cameras",
+      "tmdb_air_date": "2019-11-15",
+      "ar_name": "أكاذيب وهراء",
+      "ar_overview": "عندما تُلاحق \"ماتياس\" تبعات سرقة هاتف \"مانكي\"، يهبُّ الجميع للنجدة بما فيهم \"دييغو\"، صديق \"صوفيا\" المحامي الجديد.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 95467,
+      "season": 1,
+      "episode": 9,
+      "netflix_episode_id": 80995182,
+      "nf_season": 1,
+      "nf_episode": 9,
+      "nf_title_en": "MATIAS, DELICACIES AND FEAR",
+      "tmdb_name_en": "Matias, Delicacies and Fear",
+      "tmdb_air_date": "2019-11-15",
+      "ar_name": "شبح الخوف يترقّب",
+      "ar_overview": "يشعر \"ماتياس\" أنّه تائه ولا هدف لديه بعد المحنة التي مرَّ بها، وكلّ ما يتمناه هو البقاء مع \"لورينا\". ومع نمو حجم العمل، ينال \"دييغو\" ترقية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 95467,
+      "season": 1,
+      "episode": 10,
+      "netflix_episode_id": 80995183,
+      "nf_season": 1,
+      "nf_episode": 10,
+      "nf_title_en": "MARRIAGE AND THE MACABRE",
+      "tmdb_name_en": "Marriage and the Macabre",
+      "tmdb_air_date": "2019-11-15",
+      "ar_name": "انكشاف الأسرار",
+      "ar_overview": "يتحوّل حفل زفاف \"آنا باو\" إلى عربدة بحبوب الانتشاء، إذ يتبارى الفريق لمعرفة من سيبيع أكثر. ويتجادل \"بابلو\" و\"صوفيا\"، وتتشتت ولاءات \"ماتياس\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 95467,
+      "season": 1,
+      "episode": 11,
+      "netflix_episode_id": 80995184,
+      "nf_season": 1,
+      "nf_episode": 11,
+      "nf_title_en": "MOM, IT'S ME, JONAS. NO MORE MISCHIEF FROM ME",
+      "tmdb_name_en": "Mom, It's Me, Jonas. No More Mischief from Me",
+      "tmdb_air_date": "2019-11-15",
+      "ar_name": "عودة الابن الضال",
+      "ar_overview": "تُفتح أبواب الجحيم على مصراعيها عندما يذهب \"جوناس\" لتسلُّم البضاعة، ويتعرّض كيان العمل الرئيسي للتهديد. وتُوسّع \"ماريا\" شبكة معارفها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 95467,
+      "season": 1,
+      "episode": 12,
+      "netflix_episode_id": 80995185,
+      "nf_season": 1,
+      "nf_episode": 12,
+      "nf_title_en": "MERRY CHRISTMAS",
+      "tmdb_name_en": "Merry Christmas",
+      "tmdb_air_date": "2019-11-15",
+      "ar_name": "عيد ميلاد سعيدًا",
+      "ar_overview": "تخرج \"لورينا\" عن السيطرة، ويتعطش الفريق للحصول على مزيد من البضاعة، ويهين \"نيكو\" \"سانتياغو\" على الملأ، مما يدفع \"بابلو\" للسعي إلى الانتقام.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 95467,
+      "season": 1,
+      "episode": 13,
+      "netflix_episode_id": 80995186,
+      "nf_season": 1,
+      "nf_episode": 13,
+      "nf_title_en": "MONEY MAKING MISIRLOU",
+      "tmdb_name_en": "Money Making Misirlou",
+      "tmdb_air_date": "2019-11-15",
+      "ar_name": "إلى الشاطئ",
+      "ar_overview": "خلال ليلة رأس السنة، يرتّب الفريق لعملية استلام من الجمارك محفوفة بالمخاطر، ويرافقهم \"دييغو\" وصديق \"صوفيا\" المناهض للمخدرات دون علمهما بذلك.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 95467,
+      "season": 1,
+      "episode": 14,
+      "netflix_episode_id": 80995187,
+      "nf_season": 1,
+      "nf_episode": 14,
+      "nf_title_en": "MUCH TO MY CHAGRIN",
+      "tmdb_name_en": "Much to My Chagrin",
+      "tmdb_air_date": "2019-11-15",
+      "ar_name": "يا للخيبة!",
+      "ar_overview": "تتأهب المنافسة الجديدة \"بولي\" لتهديد الفريق، وتضطر \"ماريا\" لاتخاذ قرار حاسم، أما \"لورينا\" فهي على شفا الوقوع بمتاعب أكثر في مصحة التأهيل.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 95467,
+      "season": 1,
+      "episode": 15,
+      "netflix_episode_id": 80995188,
+      "nf_season": 1,
+      "nf_episode": 15,
+      "nf_title_en": "MEANWHILE IN NEW YORK",
+      "tmdb_name_en": "While Sofia is not",
+      "tmdb_air_date": "2019-11-15",
+      "ar_name": "في غياب صوفيا",
+      "ar_overview": "بعد رحلة إلى نيويورك زاخرة بالأحداث، تُجبَر \"صوفيا\" على اتخاذ قرار سيؤثر على \"بابلو\". ولكن هذه ليست المفاجأة الوحيدة التي تنتظره.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 95467,
+      "season": 1,
+      "episode": 16,
+      "netflix_episode_id": 81037358,
+      "nf_season": 1,
+      "nf_episode": 16,
+      "nf_title_en": "MISSING MY MILLIONS",
+      "tmdb_name_en": "Missing My Millions",
+      "tmdb_air_date": "2019-11-15",
+      "ar_name": "الشوق لحياة الترف",
+      "ar_overview": "تنقلب حياة \"بابلو\" رأسًا على عقب وعليه أن يبدأ من الصفر... فهل يدعمه أصدقاؤه؟ أما \"لورينا\" فتخرج من مصحة إعادة التأهيل وتبدأ العمل.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 95467,
+      "season": 1,
+      "episode": 17,
+      "netflix_episode_id": 81037359,
+      "nf_season": 1,
+      "nf_episode": 17,
+      "nf_title_en": "MANUFACTURING DEFECTS",
+      "tmdb_name_en": "Manufacturing Defects",
+      "tmdb_air_date": "2019-11-15",
+      "ar_name": "تحدّيات صعبة",
+      "ar_overview": "يحاول \"بابلو\" إعادة تكوين نفسه ولكنه يواجه منافسة شديدة من \"لورينا\" و\"بولي\". وتتجادل \"آنا باو\" مع \"جوناس\"، ويكتشف \"دييغو\" أمرًا ما.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 95467,
+      "season": 1,
+      "episode": 18,
+      "netflix_episode_id": 81037360,
+      "nf_season": 1,
+      "nf_episode": 18,
+      "nf_title_en": "MISS TAKES",
+      "tmdb_name_en": "Miss Takes",
+      "tmdb_air_date": "2019-11-15",
+      "ar_name": "الأخطاء",
+      "ar_overview": "تدخل لورينا بعلاقة غير متوقعة. وتنظم \"بولي\" جميع أمورها -- ومنها حبيب \"ريجينا\". وتتحوّل أوضاع \"آنا باو\"، وتعترف \"صوفيا\" لـ\"دييغو\" بأمرٍ ما.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 95467,
+      "season": 1,
+      "episode": 19,
+      "netflix_episode_id": 81037361,
+      "nf_season": 1,
+      "nf_episode": 19,
+      "nf_title_en": "MYTHMAKING",
+      "tmdb_name_en": "Mythmaking",
+      "tmdb_air_date": "2019-11-15",
+      "ar_name": "الأكاذيب البيضاء",
+      "ar_overview": "يكتشف \"دييغو\" أمرًا عن \"صوفيا\" كما يكتشف \"برناردو\" أمرًا عن \"آنا باو\"، ويصل تهديد إلى \"لورينا\"، وتوسِّع \"بولي\" فريقها لإسقاط \"النادي\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 95467,
+      "season": 1,
+      "episode": 20,
+      "netflix_episode_id": 81037362,
+      "nf_season": 1,
+      "nf_episode": 20,
+      "nf_title_en": "MY HEART ON MY SLEEVE",
+      "tmdb_name_en": "My Heart on My Sleeve",
+      "tmdb_air_date": "2019-11-15",
+      "ar_name": "اعترافات رومانسية",
+      "ar_overview": "يفتتح \"جوناس\" حانته الجديدة ويأمل في بداية جديدة بعد تعرّضه لخسارة فادحة، أما \"ماريا\" فتدرك ما حدث وتخبره بالحقيقة بشأن \"بابلو\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 95467,
+      "season": 1,
+      "episode": 21,
+      "netflix_episode_id": 81037363,
+      "nf_season": 1,
+      "nf_episode": 21,
+      "nf_title_en": "MALICE AFORETHOUGHT",
+      "tmdb_name_en": "Malice Aforethought",
+      "tmdb_air_date": "2019-11-15",
+      "ar_name": "الخبث بين جنباتهم",
+      "ar_overview": "بعد نبذهم كفريق، يستشيط \"دييغو\" غضبًا ويصاب \"جوناس\" بالذهول و\"آنا باو\" بالبؤس، ويغضب \"برناردو\" ويثمل، وتشعر \"لورينا\" بالغربة وتنسحب \"ماريا\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 95467,
+      "season": 1,
+      "episode": 22,
+      "netflix_episode_id": 81037364,
+      "nf_season": 1,
+      "nf_episode": 22,
+      "nf_title_en": "MAMA SAID KNOCK YOU OUT",
+      "tmdb_name_en": "Mama Said Knock You Out",
+      "tmdb_air_date": "2019-11-15",
+      "ar_name": "أهلًا بالمعارك!",
+      "ar_overview": "إنَّها الحرب! إذ تستدرج \"بولي\" فريق \"بابلو\" إلى الجانب المظلم، بينما يحاول \"نيكو\" باستماتة مصالحة \"ريجينا\" ومصالحة \"ماتياس\" مع \"لورينا\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 95467,
+      "season": 1,
+      "episode": 23,
+      "netflix_episode_id": 81037365,
+      "nf_season": 1,
+      "nf_episode": 23,
+      "nf_title_en": "MAKING A MONSTER",
+      "tmdb_name_en": "Making a Monster",
+      "tmdb_air_date": "2019-11-15",
+      "ar_name": "أصبحتُ وحشًا",
+      "ar_overview": "تخون \"صوفيا\" \"آنا باو\" مما يقربها و\"جوناس\" وماريا\" من \"بولي\". ويقرّر \"ماتياس\" التحرّك عندما تصل \"لورينا\" إلى ذروة تحمّلها ويفيض بها الكيل.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 95467,
+      "season": 1,
+      "episode": 24,
+      "netflix_episode_id": 81037366,
+      "nf_season": 1,
+      "nf_episode": 24,
+      "nf_title_en": "MISS U, BUBBLES",
+      "tmdb_name_en": "Miss U, Bubbles",
+      "tmdb_air_date": "2019-11-15",
+      "ar_name": "ذكريات ليتها تعود",
+      "ar_overview": "في محاولة منه للثأر، يقترف \"جوناس\" خطأ فادحًا يمنح \"بولي\" أفضلية تُحسد عليها، ويحاول \"بابلو\" و\"صوفيا\" تنظيف الفوضى التي خلفها \"ماتياس\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 95467,
+      "season": 1,
+      "episode": 25,
+      "netflix_episode_id": 81037367,
+      "nf_season": 1,
+      "nf_episode": 25,
+      "nf_title_en": "MUCHAS GRACIAS, NEXT.",
+      "tmdb_name_en": "Muchas Gracias, Next",
+      "tmdb_air_date": "2019-11-15",
+      "ar_name": "نهاية الرحلة",
+      "ar_overview": "يتواجه \"بابلو\" و\"بولي\" في منافسة أخيرة، مما يورِّط \"ماريا\" و\"جوناس\" و\"سانتياغو\" و\"صوفيا\" و\"ماكس\" و\"آنا باو\". وتفكّر \"ريجينا\" في حياة جديدة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

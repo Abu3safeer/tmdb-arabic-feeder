@@ -1,0 +1,992 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "designated-survivor-80113647",
+  "netflix_id": "80113647",
+  "netflix_title_en": "Designated Survivor",
+  "netflix_title_ar": "",
+  "tmdb_tv": 67026,
+  "tmdb_name": "Designated Survivor",
+  "tmdb_popularity": 37.6468,
+  "tmdb_genres": [
+    "Drama",
+    "War & Politics"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:05:12+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 53,
+    "disagree": 0,
+    "comparable": 53,
+    "pairs": 53,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 53,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 53,
+    "mapped": 53
+  },
+  "entries": [
+    {
+      "tmdb_tv": 67026,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 80133832,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Pilot",
+      "tmdb_name_en": "Pilot",
+      "tmdb_air_date": "2016-09-21",
+      "ar_name": "الحلقة التجريبية",
+      "ar_overview": "حين تودي قنبلة بحياة الرئيس وكبار الساسة، يجد عضو مجلس الوزراء الخلوق \"توم كيركمان\" نفسه على رأس حكومة غارقة في الفوضى.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 67026,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 80133833,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "The First Day",
+      "tmdb_name_en": "The First Day",
+      "tmdb_air_date": "2016-09-28",
+      "ar_name": "اليوم الأول",
+      "ar_overview": "يواجه الرئيس \"كيركمان\" في اليوم التالي للتفجير مُحافظًا مارقًا وبوادر تحركات تآمرية، وتبدأ المباحث الفيدرالية بالبحث عن المفجّرين.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 67026,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 80133834,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "The Confession",
+      "tmdb_name_en": "The Confession",
+      "tmdb_air_date": "2016-10-05",
+      "ar_name": "الاعتراف",
+      "ar_overview": "تعرض \"ويلز\" نظريتها عن التفجير بعد أن أعلنت مجموعة مسلحة مسؤوليتها عن الحادث، ويختبر \"كيركمان\" تجربة القيام بمناورة سياسية قاسية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 67026,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 80133835,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "The Enemy",
+      "tmdb_name_en": "The Enemy",
+      "tmdb_air_date": "2016-10-12",
+      "ar_name": "العدوّ",
+      "ar_overview": "عندما تتكشف أبعاد الهجوم على \"مجيد نصار\"، تتحدّى الممارسات الاستفزازية الخائنة لحاكم ولاية وكبار ضباط الجيش تصميم الرئيس \"كيركمان\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 67026,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 80133836,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "The Mission",
+      "tmdb_name_en": "The Mission",
+      "tmdb_air_date": "2016-10-26",
+      "ar_name": "المهمة",
+      "ar_overview": "يقود دليل سري يخصّ مبنى الكونغرس \"ويلز\" إلى اكتشاف صادم، ويعاني \"كيركمان\" في إصدار أمر للقوات الخاصة بشن هجوم خطير ضد \"مجيد نصار\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 67026,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 80133837,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "The Interrogation",
+      "tmdb_name_en": "The Interrogation",
+      "tmdb_air_date": "2016-11-09",
+      "ar_name": "الاستجواب",
+      "ar_overview": "عندما يحاول \"كيركمان\" استمالة حكام الولايات المشككين في شرعيته، تضيّق \"ويلز\" و \"آتوود\" الخناق على \"مجيد نصار\" لمعرفة حقيقة التفجير.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 67026,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 80133838,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "The Traitor",
+      "tmdb_name_en": "The Traitor",
+      "tmdb_air_date": "2016-11-16",
+      "ar_name": "الخائن",
+      "ar_overview": "تطرق شكوك \"آتوود\" بشأن \"ماكليش\" وترًا حساسًا للغاية، بينما يشعل وقوع بطل أمريكي في الأسر في روسيا شرارة أزمة تجسس دولية عنيفة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 67026,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 80133839,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "The Results",
+      "tmdb_name_en": "The Results",
+      "tmdb_air_date": "2016-11-30",
+      "ar_name": "النتائج",
+      "ar_overview": "يعرّض عمل إرهابي الانتخابات الجديدة في البلاد إلى الخطر، ويواجه \"كيركمان\" لحظة تصفية الحسابات مع \"ليو\"، ويقوم \"آتوود\" باعتراف مؤلم.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 67026,
+      "season": 1,
+      "episode": 9,
+      "netflix_episode_id": 80133840,
+      "nf_season": 1,
+      "nf_episode": 9,
+      "nf_title_en": "The Blueprint",
+      "tmdb_name_en": "The Blueprint",
+      "tmdb_air_date": "2016-12-07",
+      "ar_name": "المخطط",
+      "ar_overview": "تسفر تحقيقات \"ويلز\" عن دليل دامغ ضد مسؤول حكومي رفيع، ويقود كاشف للفساد يعمل في وكالة الأمن القومي \"كيركمان\" إلى اكتشاف يُنذر بالخطر.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 67026,
+      "season": 1,
+      "episode": 10,
+      "netflix_episode_id": 80133841,
+      "nf_season": 1,
+      "nf_episode": 10,
+      "nf_title_en": "The Oath",
+      "tmdb_name_en": "The Oath",
+      "tmdb_air_date": "2016-12-14",
+      "ar_name": "القََسم",
+      "ar_overview": "بعد الاشتباه بوجود خائن بينهم، يُسند \"كيركمان\" إلى \"إيميلي\" مهمة التحقيق، وتضيّق \"ويلز\" الخناق على مخبرها المجهول وتكشف تهديدًا خطرًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 67026,
+      "season": 1,
+      "episode": 11,
+      "netflix_episode_id": 80133842,
+      "nf_season": 1,
+      "nf_episode": 11,
+      "nf_title_en": "Warriors",
+      "tmdb_name_en": "Warriors",
+      "tmdb_air_date": "2017-03-08",
+      "ar_name": "محاربان",
+      "ar_overview": "في أعقاب مذبحة دموية، تتكشف فصول المؤامرة ويجري \"ماكليش\" استعراضًا جريئًا للقوة، بينما تترك \"ويلز\" العديد من الأدلة كي يكتشفها \"ريتر\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 67026,
+      "season": 1,
+      "episode": 12,
+      "netflix_episode_id": 80133843,
+      "nf_season": 1,
+      "nf_episode": 12,
+      "nf_title_en": "The End of the Beginning",
+      "tmdb_name_en": "The End of the Beginning",
+      "tmdb_air_date": "2017-03-15",
+      "ar_name": "نهاية البداية",
+      "ar_overview": "أمام اكتشافه لأبعاد الخيانة، ينصب \"كيركمان\" فخًا بنفسه، بينما تتعقّب \"ويلز\" دليلًا مهمًا وتتسبّب في منعطف مصيري في الأحداث.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 67026,
+      "season": 1,
+      "episode": 13,
+      "netflix_episode_id": 80133844,
+      "nf_season": 1,
+      "nf_episode": 13,
+      "nf_title_en": "Backfire",
+      "tmdb_name_en": "Backfire",
+      "tmdb_air_date": "2017-03-22",
+      "ar_name": "نتيجة عكسية",
+      "ar_overview": "في أعقاب أنباء صادمة هزت الأمة من الأعماق، يكشف مراسل صحفي مولع بالقتال عن معلومات سرية للغاية، وتضيّق \"ويلز\" الخناق على مصدر المؤامرة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 67026,
+      "season": 1,
+      "episode": 14,
+      "netflix_episode_id": 80161011,
+      "nf_season": 1,
+      "nf_episode": 14,
+      "nf_title_en": "Commander-in-Chief",
+      "tmdb_name_en": "Commander-in-Chief",
+      "tmdb_air_date": "2017-03-29",
+      "ar_name": "القائد الأعلى",
+      "ar_overview": "تكشف \"ويلز\" عن شاهد بالغ الأهمية في المؤامرة، بينما يختبر أمير حرب عدائي في أفريقيا عزم وإصرار الرئيس \"كيركمان\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 67026,
+      "season": 1,
+      "episode": 15,
+      "netflix_episode_id": 80161012,
+      "nf_season": 1,
+      "nf_episode": 15,
+      "nf_title_en": "One Hundred Days",
+      "tmdb_name_en": "One Hundred Days",
+      "tmdb_air_date": "2017-04-05",
+      "ar_name": "مائة يوم",
+      "ar_overview": "تُعرّض مشكلة شائكة للغاية جهود \"كيركمان\" لانتشال الحكومة من حالة الأزمة إلى الخطر، بينما تقود بصمة أصابع \"ويلز\" و \"آتوود\" إلى فخّ مميت.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 67026,
+      "season": 1,
+      "episode": 16,
+      "netflix_episode_id": 80161013,
+      "nf_season": 1,
+      "nf_episode": 16,
+      "nf_title_en": "Party Lines",
+      "tmdb_name_en": "Party Lines",
+      "tmdb_air_date": "2017-04-12",
+      "ar_name": "توجهات حزبية",
+      "ar_overview": "تقوّض السياسة والمناصرة الحزبية جهود \"كيركمان\" في سنّ تشريع الأسلحة، بينما تحقّق \"ويلز\" في أمر متعهد عسكري مشبوه في \"داكوتا الشمالية\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 67026,
+      "season": 1,
+      "episode": 17,
+      "netflix_episode_id": 80161014,
+      "nf_season": 1,
+      "nf_episode": 17,
+      "nf_title_en": "The Ninth Seat",
+      "tmdb_name_en": "The Ninth Seat",
+      "tmdb_air_date": "2017-04-19",
+      "ar_name": "المقعد التاسع",
+      "ar_overview": "تتشكل ولاءات الصراع بعد تعيين هيئة جديدة للمحكمة العليا، وتتعمّق \"ويلز\" و \"آتوود\" في التحرّي بشأن الجماعة المارقة في داكوتا الشمالية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 67026,
+      "season": 1,
+      "episode": 18,
+      "netflix_episode_id": 80161015,
+      "nf_season": 1,
+      "nf_episode": 18,
+      "nf_title_en": "Lazarus",
+      "tmdb_name_en": "Lazarus",
+      "tmdb_air_date": "2017-04-26",
+      "ar_name": "لازاروس",
+      "ar_overview": "تهدد فضيحة بتهميش \"هوكستراتن\"، بينما يتتبّع الصحفي \"آيب لينرد\" دليلًا وصله من مُخبر غامض، وتثير \"ويلز\" استفزاز المتآمرين.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 67026,
+      "season": 1,
+      "episode": 19,
+      "netflix_episode_id": 80161016,
+      "nf_season": 1,
+      "nf_episode": 19,
+      "nf_title_en": "Misalliance",
+      "tmdb_name_en": "Misalliance",
+      "tmdb_air_date": "2017-05-03",
+      "ar_name": "اتحاد غير ملائم",
+      "ar_overview": "تتعقب \"آتوود\" قائدًا يمينيًا، ويطارد \"ريتر\" \"ويلز\". وفيما تزداد حدة الرقابة، تنضم \"هوكستراتن\" إلى \"كيركمان\" في نضاله لتعليم الفنون.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 67026,
+      "season": 1,
+      "episode": 20,
+      "netflix_episode_id": 80161017,
+      "nf_season": 1,
+      "nf_episode": 20,
+      "nf_title_en": "Bombshell",
+      "tmdb_name_en": "Bombshell",
+      "tmdb_air_date": "2017-05-10",
+      "ar_name": "قنبلة",
+      "ar_overview": "تهدد قصة شائكة حول حادث تفجير مبنى البرلمان الأمريكي بإفساد جدول \"كيركمان\" الخاص في أول قمة ناتو، وينصب \"ريتر\" و \"روسينك\" فخًا للخائن.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 67026,
+      "season": 1,
+      "episode": 21,
+      "netflix_episode_id": 80161018,
+      "nf_season": 1,
+      "nf_episode": 21,
+      "nf_title_en": "Brace for Impact",
+      "tmdb_name_en": "Brace for Impact",
+      "tmdb_air_date": "2017-05-17",
+      "ar_name": "تحصّنوا من الارتطام",
+      "ar_overview": "فيما يُقدم المتآمرون على خطوة مفاجئة، يكافح مكتب التحقيقات الفيدرالي لاعتقال الزعيم، ويطلب \"كيركمان\" من \"آرون\" كشف خائن البيت الأبيض.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 67026,
+      "season": 2,
+      "episode": 1,
+      "netflix_episode_id": 80199919,
+      "nf_season": 2,
+      "nf_episode": 1,
+      "nf_title_en": "One Year In",
+      "tmdb_name_en": "One Year In",
+      "tmdb_air_date": "2017-09-27",
+      "ar_name": "ومضى عام",
+      "ar_overview": "تتسبّب طائرة مُختطفة في إيقاع \"كيركمان\" في أزمة دولية، ويغيّر مستشار البيت الأبيض بعض الأوضاع، بينما تتعقب \"ويلز\" \"لويد\" عبر حليف جديد.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 67026,
+      "season": 2,
+      "episode": 2,
+      "netflix_episode_id": 80199920,
+      "nf_season": 2,
+      "nf_episode": 2,
+      "nf_title_en": "Sting of the Tail",
+      "tmdb_name_en": "Sting of the Tail",
+      "tmdb_air_date": "2017-10-04",
+      "ar_name": "خيبة أمل",
+      "ar_overview": "يتسبّب مستجد في حملة مطاردة \"لويد\" في إشعال فتيل مواجهة محتدمة، مما يجبر \"كيركمان\" على الاختيار بين الانصياع لسلطة القانون أو مواجهة تهديد وشيك.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 67026,
+      "season": 2,
+      "episode": 3,
+      "netflix_episode_id": 80199921,
+      "nf_season": 2,
+      "nf_episode": 3,
+      "nf_title_en": "Outbreak",
+      "tmdb_name_en": "Outbreak",
+      "tmdb_air_date": "2017-10-11",
+      "ar_name": "تفشي الجائحة",
+      "ar_overview": "يخرج تفشٍّ خطير لوباء الإنفلونزا عن نطاق السيطرة، وتتزايد حدة التوتر عند نُصب تذكاري كونفدرالي، بينما ينبش \"رينيت\" و\"ويلز\" أدلة جديدة مدمرة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 67026,
+      "season": 2,
+      "episode": 4,
+      "netflix_episode_id": 80199922,
+      "nf_season": 2,
+      "nf_episode": 4,
+      "nf_title_en": "Equilibrium",
+      "tmdb_name_en": "Equilibrium",
+      "tmdb_air_date": "2017-10-18",
+      "ar_name": "التوازن",
+      "ar_overview": "يؤدي حادث مميت على الحدود الأمريكية المكسيكية لتعثّر مفاوضات تجارية مُعلّقة، فيما تواجه السيدة الأولى أسئلة بشأن فضيحة تلوح في الأفق.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 67026,
+      "season": 2,
+      "episode": 5,
+      "netflix_episode_id": 80199923,
+      "nf_season": 2,
+      "nf_episode": 5,
+      "nf_title_en": "Suckers",
+      "tmdb_name_en": "Suckers",
+      "tmdb_air_date": "2017-10-25",
+      "ar_name": "مغفلون",
+      "ar_overview": "يواجه \"كيركمان\" شبح تراجع ثقة العامة في إدارته عقب ملاحظة عفوية، بينما تستقصي \"ويلز\" و\"رينيت\" عن جريمة قتل سياسي بريطاني.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 67026,
+      "season": 2,
+      "episode": 6,
+      "netflix_episode_id": 80199924,
+      "nf_season": 2,
+      "nf_episode": 6,
+      "nf_title_en": "Two Ships",
+      "tmdb_name_en": "Two Ships",
+      "tmdb_air_date": "2017-11-01",
+      "ar_name": "سفينتان",
+      "ar_overview": "يعلق طاقم السفينة الحربية الأمريكية في مياه معادية بعد اصطدامها بسفينة مدنية، بينما تواجه \"ويلز\" و\"رينيت\" موقفَ احتجاز رهائن عصيبَا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 67026,
+      "season": 2,
+      "episode": 7,
+      "netflix_episode_id": 80199925,
+      "nf_season": 2,
+      "nf_episode": 7,
+      "nf_title_en": "Family Ties",
+      "tmdb_name_en": "Family Ties",
+      "tmdb_air_date": "2017-11-15",
+      "ar_name": "روابط أسرية",
+      "ar_overview": "يواجه \"كيركمان\" معضلة دبلوماسية ودعاوى قضائية تهدد بتدمير عائلته، بينما يعرقل \"موس\" التحقيق الذي تترأسه \"ويلز\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 67026,
+      "season": 2,
+      "episode": 8,
+      "netflix_episode_id": 80199926,
+      "nf_season": 2,
+      "nf_episode": 8,
+      "nf_title_en": "Home",
+      "tmdb_name_en": "Home",
+      "tmdb_air_date": "2017-11-29",
+      "ar_name": "الديار",
+      "ar_overview": "أثناء رحلة سرية إلى أفغانستان، يتفاوض \"كيركمان\" مع أمراء حرب واسعي النفوذ وتتعرض \"ويلز\" للهجوم. وفي أمريكا، يتورط \"سيث\" في معضلة قانونية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 67026,
+      "season": 2,
+      "episode": 9,
+      "netflix_episode_id": 80199927,
+      "nf_season": 2,
+      "nf_episode": 9,
+      "nf_title_en": "Three Letter Day",
+      "tmdb_name_en": "Three-Letter Day",
+      "tmdb_air_date": "2017-12-06",
+      "ar_name": "يوم الرسائل الثلاثة",
+      "ar_overview": "يرسل \"كيركمان\" طاقم إدارته للتحقيق في إرث بطل حرب ورجل ينتظر تنفيذ حكم الإعدام وانهيار خلية نحل، فيما تُلاحق \"ويلز\" دليلًا عن أموال قذرة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 67026,
+      "season": 2,
+      "episode": 10,
+      "netflix_episode_id": 80199928,
+      "nf_season": 2,
+      "nf_episode": 10,
+      "nf_title_en": "Line of Fire",
+      "tmdb_name_en": "Line of Fire",
+      "tmdb_air_date": "2017-12-13",
+      "ar_name": "خط النيران",
+      "ar_overview": "يتواجه الدينيون المتشدّدون العالقون في مسار حريق غابات هائل مع البيت الأبيض بسبب قناعاتهم الدينية، بينما تبحث \"ويلز\" عن الحقيقة وراء خيانة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 67026,
+      "season": 2,
+      "episode": 11,
+      "netflix_episode_id": 80199929,
+      "nf_season": 2,
+      "nf_episode": 11,
+      "nf_title_en": "Grief",
+      "tmdb_name_en": "Grief",
+      "tmdb_air_date": "2018-02-28",
+      "ar_name": "الحزن",
+      "ar_overview": "بينما يبذل \"كيركمان\" جهدًا كبيرًا ليجابه خسارة فادحة، تصبح \"ويلز\" والوفد التجاري لـ\"هافانا\" ورقة مساومة شديدة الخطورة لدى المتمردين الكوبيين.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 67026,
+      "season": 2,
+      "episode": 12,
+      "netflix_episode_id": 80199930,
+      "nf_season": 2,
+      "nf_episode": 12,
+      "nf_title_en": "The Final Frontier",
+      "tmdb_name_en": "The Final Frontier",
+      "tmdb_air_date": "2018-03-07",
+      "ar_name": "المُنتهى",
+      "ar_overview": "تسعى \"ويلز\" للعثور على مرتكب قرصنة وكالة \"ناسا\"، التي تُهدد حياة رواد المحطة الفضائية... ويواجه \"كيركمان\" مستشارًا محل ثقة ولكنه عنيد.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 67026,
+      "season": 2,
+      "episode": 13,
+      "netflix_episode_id": 80199931,
+      "nf_season": 2,
+      "nf_episode": 13,
+      "nf_title_en": "Original Sin",
+      "tmdb_name_en": "Original Sin",
+      "tmdb_air_date": "2018-03-14",
+      "ar_name": "الخطيئة الأصلية",
+      "ar_overview": "يُجبر اعتصام الأمريكيين الأصليين في البيت الأبيض \"كيركمان\" على تصحيح خطأ قديم، وتعتمد \"ويلز\" على جاسوس روسي في ملاحقتها لقراصنة إلكترونيين.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 67026,
+      "season": 2,
+      "episode": 14,
+      "netflix_episode_id": 80199932,
+      "nf_season": 2,
+      "nf_episode": 14,
+      "nf_title_en": "In the Dark",
+      "tmdb_name_en": "In the Dark",
+      "tmdb_air_date": "2018-03-21",
+      "ar_name": "ظلمة حالكة",
+      "ar_overview": "يتصادم \"كيركمان\" مع عمدة العاصمة حين يُقحم انقطاع الكهرباء المدينة في حالة من الفوضى، ويحلّ \"تشاك\" لغزًا في شفرة قراصنة الكمبيوتر.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 67026,
+      "season": 2,
+      "episode": 15,
+      "netflix_episode_id": 80199933,
+      "nf_season": 2,
+      "nf_episode": 15,
+      "nf_title_en": "Summit",
+      "tmdb_name_en": "Summit",
+      "tmdb_air_date": "2018-03-28",
+      "ar_name": "القمة",
+      "ar_overview": "تُحقق \"إميلي\" في تسريب معلومات من البيت الأبيض يهدد محادثات سلام هامة بين دولة مارقة وجارتها، ويتوسل مُنشَقّ إلى \"ويلز\" طلبًا للمساعدة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 67026,
+      "season": 2,
+      "episode": 16,
+      "netflix_episode_id": 80199934,
+      "nf_season": 2,
+      "nf_episode": 16,
+      "nf_title_en": "Fallout",
+      "tmdb_name_en": "Fallout",
+      "tmdb_air_date": "2018-04-04",
+      "ar_name": "التداعيات",
+      "ar_overview": "في أعقاب اتفاقية سلام تاريخية، تهدد قنبلة قذرة تم تهريبها إلى داخل البلاد بإشعال حرب، وتواجه \"ويلز\" خديعة محيرة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 67026,
+      "season": 2,
+      "episode": 17,
+      "netflix_episode_id": 80199935,
+      "nf_season": 2,
+      "nf_episode": 17,
+      "nf_title_en": "Overkill",
+      "tmdb_name_en": "Overkill",
+      "tmdb_air_date": "2018-04-11",
+      "ar_name": "ردّ فعل مبالغ فيه",
+      "ar_overview": "بينما يسنّ \"كيركمان\" حربًا ثأرية ضدّ الدولة التي كانت تقف خلف القنبلة القذرة، يقوم بإرسال \"ويلز\" إلى منطقة القتال لتتفاوض مع زعيم المتمردين.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 67026,
+      "season": 2,
+      "episode": 18,
+      "netflix_episode_id": 80199936,
+      "nf_season": 2,
+      "nf_episode": 18,
+      "nf_title_en": "Kirkman Agonistes",
+      "tmdb_name_en": "Kirkman Agonistes",
+      "tmdb_air_date": "2018-04-18",
+      "ar_name": "كروب كيركمان",
+      "ar_overview": "يتسبّب تسرّب تسجيلات العلاج النفسي في أزمة دستورية تعصِف بـ\"كيركمان\" والبيت الأبيض، كما توشك \"ويلز\" و\"رينيت\" و\"تشاك\" أن يوقعوا بالمخترقين.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 67026,
+      "season": 2,
+      "episode": 19,
+      "netflix_episode_id": 80199937,
+      "nf_season": 2,
+      "nf_episode": 19,
+      "nf_title_en": "Capacity",
+      "tmdb_name_en": "Capacity",
+      "tmdb_air_date": "2018-04-25",
+      "ar_name": "المهام",
+      "ar_overview": "بوقوع فترة رئاسته في حالة اضطراب، يستعدّ \"كيركمان\" لجلسة استماع تناقش كفاءته للمنصب، وتشارك \"ويلز\" شكوكها حول هويّة المُخترِق.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 67026,
+      "season": 2,
+      "episode": 20,
+      "netflix_episode_id": 80199938,
+      "nf_season": 2,
+      "nf_episode": 20,
+      "nf_title_en": "Bad Reception",
+      "tmdb_name_en": "Bad Reception",
+      "tmdb_air_date": "2018-05-02",
+      "ar_name": "استقبال سيّئ",
+      "ar_overview": "بعد مقتل شخصيّة دبلوماسيّة، يتولّى \"إيثان ويست\" قضيّة مواطن أمريكي مسجون في الخارج، بينما يكتشف \"كيركمان\" حدوث خيانة على المستوى الشخصيّ.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 67026,
+      "season": 2,
+      "episode": 21,
+      "netflix_episode_id": 80199939,
+      "nf_season": 2,
+      "nf_episode": 21,
+      "nf_title_en": "Target",
+      "tmdb_name_en": "Target",
+      "tmdb_air_date": "2018-05-09",
+      "ar_name": "الهدف",
+      "ar_overview": "فيما يتنافس كلا الطرفين على كسب ولاء \"كيركمان\"، تضع قضية قديمة \" كيندرا\" فى دائرة الاهتمام، ويحقّق \"ويست\" مع \"موس\" الذي يتّخذ قرارًا جريئًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 67026,
+      "season": 2,
+      "episode": 22,
+      "netflix_episode_id": 80199940,
+      "nf_season": 2,
+      "nf_episode": 22,
+      "nf_title_en": "Run",
+      "tmdb_name_en": "Run",
+      "tmdb_air_date": "2018-05-16",
+      "ar_name": "الهروب",
+      "ar_overview": "يقاتل \"كيركمان\" لتفادي كارثة إنسانيّة فيما هو يصارع لتقرير مستقبله السياسيّ، وتسارع \"ويلز\" لحماية ابنة \"رينيت\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 67026,
+      "season": 3,
+      "episode": 1,
+      "netflix_episode_id": 81015334,
+      "nf_season": 3,
+      "nf_episode": 1,
+      "nf_title_en": "#thesystemisbroken",
+      "tmdb_name_en": "#thesystemisbroken",
+      "tmdb_air_date": "2019-06-07",
+      "ar_name": "#النظام_فاشل",
+      "ar_overview": "يترشّح \"كيركمان\" للرئاسة لأوّل مرّة وتتعثّر حملته الانتخابية الوليدة في مهدها، بينما تُكلّف \"ويلز\" بدور جديد حرج... فبم كُلّفت؟ ولصالح مَن؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 67026,
+      "season": 3,
+      "episode": 2,
+      "netflix_episode_id": 81015335,
+      "nf_season": 3,
+      "nf_episode": 2,
+      "nf_title_en": "#slipperyslope",
+      "tmdb_name_en": "#slipperyslope",
+      "tmdb_air_date": "2019-06-07",
+      "ar_name": "#عواقب_خطيرة",
+      "ar_overview": "يزلزل جدال حول زواج الأطفال موظفي \"كيركمان\"، ويمسّ إدمان الأفيون وترًا حساسًا لدى \"مارس\"، ويُوجّه قرصان بيولوجي \"ويلز\" نحو تهديد جديد مخيف.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 67026,
+      "season": 3,
+      "episode": 3,
+      "netflix_episode_id": 81015336,
+      "nf_season": 3,
+      "nf_episode": 3,
+      "nf_title_en": "#privacyplease",
+      "tmdb_name_en": "#privacyplease",
+      "tmdb_air_date": "2019-06-07",
+      "ar_name": "#خصوصيّة_شخصيّة",
+      "ar_overview": "يسلط هجوم سياسي على \"كيركمان\" الضوء على الخصوصية وحقوق المتحولين جنسيًا، ويفكر \"آرون\" في قرار مهم، وتتعقب \"ويلز\" و\"إيلي\" إرهابيًا بيولوجيًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 67026,
+      "season": 3,
+      "episode": 4,
+      "netflix_episode_id": 81015337,
+      "nf_season": 3,
+      "nf_episode": 4,
+      "nf_title_en": "#makehistory",
+      "tmdb_name_en": "#makehistory",
+      "tmdb_air_date": "2019-06-07",
+      "ar_name": "#لحظة_تاريخية",
+      "ar_overview": "تصبح خلفية \"آرون\" العرقية وإضراب المعلمين واسع النطاق قضيتين استقطابيتين، وتكتشف \"ويلز\" نمطًا خبيثًا وراء جائحة إنفلونزا. تُرى ما هذا النمط؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 67026,
+      "season": 3,
+      "episode": 5,
+      "netflix_episode_id": 81015338,
+      "nf_season": 3,
+      "nf_episode": 5,
+      "nf_title_en": "#nothingpersonal",
+      "tmdb_name_en": "#nothingpersonal",
+      "tmdb_air_date": "2019-06-07",
+      "ar_name": "#الأمر_ليس_شخصيًا",
+      "ar_overview": "تلتهب المشاعر بعد انتشار أخبار كاذبة وخسيسة انتشارًا واسعًا، ويثير التماس \"إيزابيل\" المثير للجدل بلبلة، وتتوصل \"ويلز\" لدليل على وجود مؤامرة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 67026,
+      "season": 3,
+      "episode": 6,
+      "netflix_episode_id": 81015339,
+      "nf_season": 3,
+      "nf_episode": 6,
+      "nf_title_en": "#whocares",
+      "tmdb_name_en": "#whocares",
+      "tmdb_air_date": "2019-06-07",
+      "ar_name": "#من_يهتم",
+      "ar_overview": "تُثير حالة طفل يحتضر من \"غواتيمالا\" في مستشفى في \"تكساس\" قضيّة الهجرة، فيما تفتح حادثة سطو عيني \"كيركمان\" على وقائع الحياة في العاصمة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 67026,
+      "season": 3,
+      "episode": 7,
+      "netflix_episode_id": 81015340,
+      "nf_season": 3,
+      "nf_episode": 7,
+      "nf_title_en": "#identity/crisis",
+      "tmdb_name_en": "#identity/crisis",
+      "tmdb_air_date": "2019-06-07",
+      "ar_name": "#أزمة_هوية",
+      "ar_overview": "تهدد قاذفة روسية خرقت المجال \"سياتل\"، ويشنّ \"مارس\" حملة ضد شركة أدوية، ويربك أمر من طفولة \"آرون\" حملة \"كيركمان\"... فمتى يكف ماضيه عن مطارته؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 67026,
+      "season": 3,
+      "episode": 8,
+      "netflix_episode_id": 81015341,
+      "nf_season": 3,
+      "nf_episode": 8,
+      "nf_title_en": "#scaredsh*tless",
+      "tmdb_name_en": "#scaredsh*tless",
+      "tmdb_air_date": "2019-06-07",
+      "ar_name": "#حالة ذُعر",
+      "ar_overview": "يأمر \"كيركمان\" ببحث مُستميت عن الإرهابي البيولوجي، فيما تتّبع \"لورين\" أساليب ملتوية وتثير مسألةَ تزايد إدمان الأفيون في المعركة الانتخابية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 67026,
+      "season": 3,
+      "episode": 9,
+      "netflix_episode_id": 81015342,
+      "nf_season": 3,
+      "nf_episode": 9,
+      "nf_title_en": "#undecided",
+      "tmdb_name_en": "#undecided",
+      "tmdb_air_date": "2019-06-07",
+      "ar_name": "#حيرة",
+      "ar_overview": "يتراجع \"كيركمان\" في استطلاعات الرأي، فيفكر في دفع مكتب التحقيقات الفدرالية لكشف مكيدة الإرهاب البيولوجي، وتتألم \"إميلي\" من آخر أمنية لأمّها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 67026,
+      "season": 3,
+      "episode": 10,
+      "netflix_episode_id": 81015343,
+      "nf_season": 3,
+      "nf_episode": 10,
+      "nf_title_en": "#truthorconsequences",
+      "tmdb_name_en": "#truthorconsequences",
+      "tmdb_air_date": "2019-06-07",
+      "ar_name": "#الحقيقة_أو_العواقب",
+      "ar_overview": "في يوم الانتخابات، يلجأ \"كيركمان\" إلى طبيبه النفسي كي يخفّف عنه شعوره بتأنيب الضمير من الأحداث التي جرت، والقرارات التي اتّخذها قبل 36 ساعة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

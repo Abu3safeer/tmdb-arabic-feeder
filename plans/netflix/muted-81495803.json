@@ -1,0 +1,141 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "muted-81495803",
+  "netflix_id": "81495803",
+  "netflix_title_en": "Muted",
+  "netflix_title_ar": "",
+  "tmdb_tv": 221291,
+  "tmdb_name": "Muted",
+  "tmdb_popularity": 4.1277,
+  "tmdb_genres": [
+    "Drama",
+    "Mystery",
+    "Crime"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:09:12+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 0,
+    "disagree": 0,
+    "comparable": 0,
+    "pairs": 6,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 6,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 6,
+    "mapped": 6
+  },
+  "entries": [
+    {
+      "tmdb_tv": 221291,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81520863,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Episode 1",
+      "tmdb_name_en": "Episode 1",
+      "tmdb_air_date": "2023-05-19",
+      "ar_name": "",
+      "ar_overview": "بعد ستّ سنوات على حادثة قتله لوالديه، يُفرج عن \"سيرجيو\" من سجن الأحداث ويصبح موضوع تحقيق \"آنا\" السرّي.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 221291,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81520864,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Episode 2",
+      "tmdb_name_en": "Episode 2",
+      "tmdb_air_date": "2023-05-19",
+      "ar_name": "",
+      "ar_overview": "تُعرّض \"مارتا\" علاقتها بـ\"إينيكو\" للخطر بسبب تقربها من \"سيرجيو\"، الذي يفتح قلبه ويتحدث عن حياته قبل وفاة والديه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 221291,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81520865,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Episode 3",
+      "tmdb_name_en": "Episode 3",
+      "tmdb_air_date": "2023-05-19",
+      "ar_name": "",
+      "ar_overview": "يعود \"سيرجيو\" إلى مركز الاحتجاز، حيث يدخل في مواجهة غير متوقعة هناك. وبفضل \"مارتا\"، تكتشف \"آنا\" معلومات قد تغيّر وضع القضية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 221291,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81520866,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Episode 4",
+      "tmdb_name_en": "Episode 4",
+      "tmdb_air_date": "2023-05-19",
+      "ar_name": "",
+      "ar_overview": "حين يتزعزع التحقيق، تكتشف \"آنا\" وجود قواسم مشتركة بينها وبين \"سيرجيو\" وهي أكثر ممّا كانت تعتقد. ويحاول \"سيرجيو\" بكل إصرار العثور على شقيقته \"نوا\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 221291,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 81520867,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Episode 5",
+      "tmdb_name_en": "Episode 5",
+      "tmdb_air_date": "2023-05-19",
+      "ar_name": "",
+      "ar_overview": "يضطر \"سيرجيو\" و\"غريتا\" إلى اتخاذ خطوة يائسة بعد تعرضهما للضغط من \"كابريرا\"، ويحاول \"إينيكو\" التصالح مع \"مارتا\"، فيما تهدد القضية حياة \"آنا\" الشخصية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 221291,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 81520868,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "Episode 6",
+      "tmdb_name_en": "Episode 6",
+      "tmdb_air_date": "2023-05-19",
+      "ar_name": "",
+      "ar_overview": "تصل \"آنا\" إلى منزل \"سيرجيو\" الذي يصر على مقابلة \"نوا\". وبينما تحاول الشرطة إغلاق القضية إلى الأبد، يكشف تسريب ما عن أساليب \"كابريرا\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    }
+  ]
+}

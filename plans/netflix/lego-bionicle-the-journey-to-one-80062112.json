@@ -1,0 +1,128 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "lego-bionicle-the-journey-to-one-80062112",
+  "netflix_id": "80062112",
+  "netflix_title_en": "Lego Bionicle: The Journey to One",
+  "netflix_title_ar": "",
+  "tmdb_tv": 74153,
+  "tmdb_name": "LEGO Bionicle: The Journey to One",
+  "tmdb_popularity": 2.4723,
+  "tmdb_genres": [
+    "Animation",
+    "Kids"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:04:56+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 5,
+    "disagree": 0,
+    "comparable": 5,
+    "pairs": 5,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 5,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 5,
+    "mapped": 5
+  },
+  "entries": [
+    {
+      "tmdb_tv": 74153,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 80095503,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Prologue: The Legend Begins",
+      "tmdb_name_en": "Prologue: The Legend Begins",
+      "tmdb_air_date": "2016-03-04",
+      "ar_name": "استهلال: وبدأت الأسطورة",
+      "ar_overview": "قابلوا المحاربين الذين يستخدمون قوة العناصر لحماية جزيرة \"أوكوتو\"، واستعدادهم لخوض مهمة جديدة: العثور على قناع من العصور الغابرة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 74153,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 80062060,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Quest for Unity",
+      "tmdb_name_en": "Quest for Unity",
+      "tmdb_air_date": "2016-03-04",
+      "ar_name": "البحث عن الوحدة",
+      "ar_overview": "لردع \"ماكوتا\"، يجب على الـ\"توا\" الانقسام للعثور على أقنعة الوحدة الذهبية الستة، وتكوين صداقة مع مخلوقات العناصر القديمة في الجزيرة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 74153,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 80062061,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Trials of the Toa",
+      "tmdb_name_en": "Trials of the Toa",
+      "tmdb_air_date": "2016-03-04",
+      "ar_name": "إختبارات التوا",
+      "ar_overview": "ينطلق الـ \"توا\" للعثور على المتاهة التي تُخفي قناع \"ماكوتا\"، ويتبعهم الصياد \"أوماراك\"، ويكتشف نقطة ضعف جوهرية في المجموعة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 74153,
+      "season": 2,
+      "episode": 1,
+      "netflix_episode_id": 80062062,
+      "nf_season": 2,
+      "nf_episode": 1,
+      "nf_title_en": "Destroyer’s Game",
+      "tmdb_name_en": "Destroyer’s Game",
+      "tmdb_air_date": "2016-07-29",
+      "ar_name": "لعبة المدمر",
+      "ar_overview": "عبر قوة \"قناع التحكم\"، يحشد \"أوماراك\" جيشًا من الوحوش لإبقاء الـ \"توا\" منشغلين في الوقت الذي يحاول فيه فتح بوابة إلى عالم الظلال.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 74153,
+      "season": 2,
+      "episode": 2,
+      "netflix_episode_id": 80062063,
+      "nf_season": 2,
+      "nf_episode": 2,
+      "nf_title_en": "The Dark Portal",
+      "tmdb_name_en": "The Dark Portal",
+      "tmdb_air_date": "2016-07-29",
+      "ar_name": "بوابة الظلام",
+      "ar_overview": "يكتشف الـ \"تاو\" قدرهم الحقيقي عند الفوهة السوداء أثناء مواجهتهم لـ \"ماكوتا\" والمدمر في جولة الصراع الأخيرة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,362 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "the-five-juanas-81167761",
+  "netflix_id": "81167761",
+  "netflix_title_en": "The Five Juanas",
+  "netflix_title_ar": "",
+  "tmdb_tv": 133086,
+  "tmdb_name": "The Five Juanas",
+  "tmdb_popularity": 6.181,
+  "tmdb_genres": [
+    "Drama",
+    "Mystery",
+    "Crime"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:07:45+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 17,
+    "disagree": 0,
+    "comparable": 17,
+    "pairs": 18,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 18,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 18,
+    "mapped": 18
+  },
+  "entries": [
+    {
+      "tmdb_tv": 133086,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81266802,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Aftershocks",
+      "tmdb_name_en": "Aftershocks",
+      "tmdb_air_date": "2021-10-06",
+      "ar_name": "التوابع",
+      "ar_overview": "داخل فندق في مدينة \"كانكون\"، تكتشف خمس نساء من مناحٍ حياتية مختلفة أنّهنّ يتشاركن الوحمة نفسها ويحملن الاسم نفسه… \"خوانا\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 133086,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81266803,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "98%",
+      "tmdb_name_en": "98%",
+      "tmdb_air_date": "2021-10-06",
+      "ar_name": "",
+      "ar_overview": "تخضع صاحبات اسم \"خوانا\" لاختبار حمض نووي لإثبات وجود صلة قرابة من عدمه، وتستقبل \"ماني\" زائرة غير متوقعة ويتجدّد لقاء \"فيديريكو\" و\"فالنتينا\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 133086,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81266804,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Secrets Never Die",
+      "tmdb_name_en": "Secrets Never Die",
+      "tmdb_air_date": "2021-10-06",
+      "ar_name": "أسرار لا تموت",
+      "ar_overview": "تحقّق \"فالنتينا\" في دليل يربط بين أمّهات الفتيات صاحبات اسم \"خوانا\"، وتعدّ \"ماني\" و\"فيديريكو\" مفاجأة لأمّهما، وتتعمّق \"باوتيستا\" في ماضيها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 133086,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81266805,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Plan B",
+      "tmdb_name_en": "Plan B",
+      "tmdb_air_date": "2021-10-06",
+      "ar_name": "الخطّة البديلة",
+      "ar_overview": "تؤدّي موجة من المشاعر الجديدة إلى تشكّك \"كاريداد\" في مهمّتها كراهبة، وتندفع \"ماتيلدي\" لاتخاذ قرار بشأن \"بوتشو\"، وتخطّط \"ماني\" للقاء \"سيمون\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 133086,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 81266806,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "30 Days",
+      "tmdb_name_en": "30 Days",
+      "tmdb_air_date": "2021-10-06",
+      "ar_name": "ثلاثون يومًا",
+      "ar_overview": "يتمّ الإعلان عن ترشّح \"سيمون\" لمنصب \"وزير العدل\"، وتشكّ \"كاريداد\" في معاملة الأطباء لوالدتها، وتنتقل \"باوتيستا\" للعيش مع \"فالنتينا\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 133086,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 81266807,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "Federico",
+      "tmdb_name_en": "Federico",
+      "tmdb_air_date": "2021-10-06",
+      "ar_name": "فيديريكو",
+      "ar_overview": "تقضي \"كاريداد\" ليلة مليئة بالأحداث خارج الدير، ويتعيّن على \"فالنتينا\" مواجهة حقيقة مؤلمة بعد كشف \"ماني\" للأخوات \"خوانا\" سرًّا عن أصولهنّ.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 133086,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 81266808,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "Nightmares",
+      "tmdb_name_en": "Nightmares",
+      "tmdb_air_date": "2021-10-06",
+      "ar_name": "الكوابيس",
+      "ar_overview": "تبدأ الأخوات \"خوانا\" في التخطيط بكلّ عناية للثأر، ويقرّرن دمج \"سوزانا\" في مخطّطهنّ، بينما يُصاب \"سيمون\" بكوابيس تدور حول ماضيه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 133086,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 81266809,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "The Perfect Man",
+      "tmdb_name_en": "The Perfect Man",
+      "tmdb_air_date": "2021-10-06",
+      "ar_name": "الرجل المثالي",
+      "ar_overview": "يشكّك \"سيمون\" في رواية \"سوزانا\" حول \"ماني\"، ويطلب \"فيديريكو\" تفسيرًا من \"فالنتينا\"، وتصل علاقة \"ماتيلدي\" و\"بوتشو\" إلى مرحلة الانهيار.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 133086,
+      "season": 1,
+      "episode": 9,
+      "netflix_episode_id": 81266810,
+      "nf_season": 1,
+      "nf_episode": 9,
+      "nf_title_en": "Another Daughter",
+      "tmdb_name_en": "Another Daughter",
+      "tmdb_air_date": "2021-10-06",
+      "ar_name": "الابنة الأخرى",
+      "ar_overview": "تُخرِج \"كاريداد\" والدتها من المستشفى، وتتّخذ \"فالنتينا\" خطوة جريئة أثناء خطاب \"سيمون\"، فيما تعذّبه الأخوات \"خوانا\" بتذكيره بجرائم قد ارتكبها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 133086,
+      "season": 1,
+      "episode": 10,
+      "netflix_episode_id": 81266811,
+      "nf_season": 1,
+      "nf_episode": 10,
+      "nf_title_en": "Too Late",
+      "tmdb_name_en": "Too Late",
+      "tmdb_air_date": "2021-10-06",
+      "ar_name": "فات الأوان",
+      "ar_overview": "يصارح \"دانيل\" \"ماتيلدي\". وبينما يكتشف المزيد من الأشخاص حقيقة \"سيمون\"، ينهار عالمه قبل أيّام من موعد تنصيبه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 133086,
+      "season": 1,
+      "episode": 11,
+      "netflix_episode_id": 81266812,
+      "nf_season": 1,
+      "nf_episode": 11,
+      "nf_title_en": "The Gift",
+      "tmdb_name_en": "The Gift",
+      "tmdb_air_date": "2021-10-06",
+      "ar_name": "الهديّة",
+      "ar_overview": "تفشل الأخوات \"خوانا\" في اتّخاذ قرار حول قبول هديّة \"روخيليو\" أو رفضها إلى أن يُجبَرن على الاختيار، وتراود \"إغناسيو\" الشكوك تجاه مقتل شقيقه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 133086,
+      "season": 1,
+      "episode": 12,
+      "netflix_episode_id": 81266813,
+      "nf_season": 1,
+      "nf_episode": 12,
+      "nf_title_en": "Just Siblings",
+      "tmdb_name_en": "Just Siblings",
+      "tmdb_air_date": "2021-10-06",
+      "ar_name": "مجرّد شقيقين",
+      "ar_overview": "تتسبّب مأساة في تحطيم \"كاريداد\"، فيما تركّز \"باوتيستا\" على كشف رؤيتها حول \"أليس\"، وتحضر الأخوات \"خوانا\" افتتاح شركة \"فيديريكو\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 133086,
+      "season": 1,
+      "episode": 13,
+      "netflix_episode_id": 81266814,
+      "nf_season": 1,
+      "nf_episode": 13,
+      "nf_title_en": "Subtleties",
+      "tmdb_name_en": "Subtleties",
+      "tmdb_air_date": "2021-10-06",
+      "ar_name": "روابط ذكيّة",
+      "ar_overview": "يكتشف \"لورينزو\" أمرًا ما عن \"أندرادي\"، فيما يأخذ بحث \"فالنتينا\" عن \"آنا\" منعطفًا غير متوقّع، وتطلب \"ماني\" من \"روخيليو\" المال لبدء مشروع.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 133086,
+      "season": 1,
+      "episode": 14,
+      "netflix_episode_id": 81266815,
+      "nf_season": 1,
+      "nf_episode": 14,
+      "nf_title_en": "A Dangerous Man",
+      "tmdb_name_en": "A Dangerous Man",
+      "tmdb_air_date": "2021-10-06",
+      "ar_name": "رجل خطير",
+      "ar_overview": "بعد تلاعُبه بـ\"فالنتينا\" كي تذهب إلى الشرطة، يتسبّب \"روخيليو\" في حدوث خلاف بين الأخوات \"خوانا\"، وتكتشف \"باوتيستا\" حقيقة خاتم \"روخيليو\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 133086,
+      "season": 1,
+      "episode": 15,
+      "netflix_episode_id": 81266816,
+      "nf_season": 1,
+      "nf_episode": 15,
+      "nf_title_en": "Too Late",
+      "tmdb_name_en": "Too Late",
+      "tmdb_air_date": "2021-10-06",
+      "ar_name": "بعد فوات الأوان",
+      "ar_overview": "يساعد \"لورينزو\" \"جوردي\" على فكّ رسالة مشفّرة تلقّاها من \"آنا\". أمّا \"باوتيستا\"، فتحاول تحذير شقيقاتها بشأن نوايا \"روخيليو\" الحقيقية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 133086,
+      "season": 1,
+      "episode": 16,
+      "netflix_episode_id": 81266817,
+      "nf_season": 1,
+      "nf_episode": 16,
+      "nf_title_en": "The Package",
+      "tmdb_name_en": "The Package",
+      "tmdb_air_date": "2021-10-06",
+      "ar_name": "الطرد",
+      "ar_overview": "تجد \"باوتيستا\" نفسها في موقف حرِج، وتواصل \"ماتيلدي\" العمل مع المُنتج الموسيقي سرًّا، وترتّب \"فالنتينا\" لقاءً مع \"فيديريكو\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 133086,
+      "season": 1,
+      "episode": 17,
+      "netflix_episode_id": 81266818,
+      "nf_season": 1,
+      "nf_episode": 17,
+      "nf_title_en": "The Bonfire",
+      "tmdb_name_en": "The Bonfire",
+      "tmdb_air_date": "2021-10-06",
+      "ar_name": "حول النيران المشتعلة",
+      "ar_overview": "تتعاون \"باوتيستا\" مع \"آنا\" للهرب، ويعلم \"إغناسيو\" بحقيقة صادمة، ويكشف \"روخيليو\" بعض أعمق أسرار الأخوات \"خوانا\" للقضاء عليهنّ.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 133086,
+      "season": 1,
+      "episode": 18,
+      "netflix_episode_id": 81266819,
+      "nf_season": 1,
+      "nf_episode": 18,
+      "nf_title_en": "Las Juanas",
+      "tmdb_name_en": "Las Juanas",
+      "tmdb_air_date": "2021-10-06",
+      "ar_name": "الأخوات خوانا",
+      "ar_overview": "تتّحد الأخوات \"خوانا\" مع أشخاص آخرين من العائلة والأصدقاء لتدمير مخطّط انتقام \"روخيليو\"، ولكن هل يفوت الأوان؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

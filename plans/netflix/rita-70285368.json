@@ -1,0 +1,758 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "rita-70285368",
+  "netflix_id": "70285368",
+  "netflix_title_en": "Rita",
+  "netflix_title_ar": "",
+  "tmdb_tv": 51078,
+  "tmdb_name": "Rita",
+  "tmdb_popularity": 15.5475,
+  "tmdb_genres": [
+    "Drama",
+    "Comedy"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:04:27+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 39,
+    "disagree": 0,
+    "comparable": 40,
+    "pairs": 40,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 40,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 40,
+    "mapped": 40
+  },
+  "entries": [
+    {
+      "tmdb_tv": 51078,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 70284246,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "The Idealist",
+      "tmdb_name_en": "The Idealist",
+      "tmdb_air_date": "2012-02-09",
+      "ar_name": "المثالية",
+      "ar_overview": "يتضح أن والد خطيبة \"ريكو\" كان حبيب \"ريتا\" في المرحلة الثانوية، ولا تمرّ معركة \"ريتا\" في المدرسة مع فتاة متذاكية تبلغ أربعة عشر عامًا على خير.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 51078,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 70284247,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "The Teacher",
+      "tmdb_name_en": "The Teacher",
+      "tmdb_air_date": "2012-02-16",
+      "ar_name": "المعلمة",
+      "ar_overview": "يعاني طالب جديد على الصعيد الاجتماعي حين يطالب والداه بحظر السكر من المدرسة، بينما ترغب والدة \"ريتا\" المُنفصلة عنها في التواصل معها مجددًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 51078,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 70284248,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "The Anarchist",
+      "tmdb_name_en": "The Anarchist",
+      "tmdb_air_date": "2012-02-23",
+      "ar_name": "الفوضوي",
+      "ar_overview": "عندما يجبر عرض مدرسي للمواهب \"ريتا\" على إعادة تقييم علاقتها المتينة بالصدق... تدرك أنها لم تكن صادقة طوال الوقت.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 51078,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 70284249,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "The Whore",
+      "tmdb_name_en": "The Whore",
+      "tmdb_air_date": "2012-03-01",
+      "ar_name": "العاهرة",
+      "ar_overview": "تجد \"ريتا\" أفلامًا إباحية على حاسوب \"أيبي\"، وتخشى أن يكون منخرطًا في الجنس بطريقة مؤذية، وهي مشكلة تعيها \"ريتا\" جيدًا من تجربتها الشخصية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 51078,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 70284250,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "The Protector",
+      "tmdb_name_en": "The Protector",
+      "tmdb_air_date": "2012-03-08",
+      "ar_name": "الحامي",
+      "ar_overview": "تحمي \"ريتا\" صبيًا مضطربًا يعاني من \"قصور الانتباه وفرط الحركة\" من تهم بالتخريب، لكنها تنسى الدفاع عن ابنها عندما يصبح ضحية عنف جريمة كراهية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 51078,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 70284251,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "The Hypocrite",
+      "tmdb_name_en": "The Hypocrite",
+      "tmdb_air_date": "2012-03-15",
+      "ar_name": "المنافق",
+      "ar_overview": "تجد \"ريتا\" مخدرات في المدرسة... لكن الطالب المتهم يقودها إلى ابنها \"أيبي\"، بينما تحصل \"مولي\" على عمل في منزل رعاية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 51078,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 70284252,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "The Princess",
+      "tmdb_name_en": "The Princess",
+      "tmdb_air_date": "2012-03-22",
+      "ar_name": "الأميرة",
+      "ar_overview": "عندما تتولى \"ريتا\" إدارة إنتاج مسرحية للصف الثاني... تمتزج قصة حياتها مع القصة الخيالية التي يؤديها الأطفال.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 51078,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 70284253,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "The Mother",
+      "tmdb_name_en": "The Mother",
+      "tmdb_air_date": "2012-03-29",
+      "ar_name": "الأم",
+      "ar_overview": "تبدأ \"ريتا\" الوحيدة في التسكّع مع \"روزا\"، لكن أبواب الجحيم تنفتح على مصراعيها عندما تدرك \"روزا\" أن \"ريتا\" هي السيدة التي كان يعاشرها والدها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 51078,
+      "season": 2,
+      "episode": 1,
+      "netflix_episode_id": 80022705,
+      "nf_season": 2,
+      "nf_episode": 1,
+      "nf_title_en": "The Grown Up",
+      "tmdb_name_en": "The Grown Up",
+      "tmdb_air_date": "2013-09-11",
+      "ar_name": "الناضج",
+      "ar_overview": "تواجه \"ريتا\" قرارًا عصيبًا إثر حملها: يمكنها الاحتفاظ بالجنين مع عدم الكشف عن هوية الوالد... أو الإجهاض.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 51078,
+      "season": 2,
+      "episode": 2,
+      "netflix_episode_id": 80022706,
+      "nf_season": 2,
+      "nf_episode": 2,
+      "nf_title_en": "The Garden",
+      "tmdb_name_en": "The Garden",
+      "tmdb_air_date": "2013-09-18",
+      "ar_name": "الحديقة",
+      "ar_overview": "تنتقل \"ريتا\" للعيش مع \"راسموس\" وتبذل قصارى جهدها للتعامل كشخص بالغ... إلى أن يضع \"راسموس\" شتلة أزهار في حديقتها البرية العزيزة على قلبها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 51078,
+      "season": 2,
+      "episode": 3,
+      "netflix_episode_id": 80022707,
+      "nf_season": 2,
+      "nf_episode": 3,
+      "nf_title_en": "And Baby Makes Three",
+      "tmdb_name_en": "And Baby Makes Three",
+      "tmdb_air_date": "2013-09-25",
+      "ar_name": "طفل يحولكما إلى ثلاثة أفراد",
+      "ar_overview": "تُقرض \"ريتا\" حفيدها إلى فتاة حبلى في الصف في محاولة منها لإقناعها بالإجهاض... لكن الخطة ترتد عليها بنتائج عكسية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 51078,
+      "season": 2,
+      "episode": 4,
+      "netflix_episode_id": 80022708,
+      "nf_season": 2,
+      "nf_episode": 4,
+      "nf_title_en": "Team Player",
+      "tmdb_name_en": "Team Player",
+      "tmdb_air_date": "2013-10-02",
+      "ar_name": "محب للتعاون",
+      "ar_overview": "إنه يوم الألعاب الرياضية، وترغب \"هيلي\" في حماية الخاسرين من خوض تجربة مزعجة ومحبطة... لكن \"ريتا\" تتحمل المعاناة من أجل الأحق في الفوز.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 51078,
+      "season": 2,
+      "episode": 5,
+      "netflix_episode_id": 80022709,
+      "nf_season": 2,
+      "nf_episode": 5,
+      "nf_title_en": "I Love You",
+      "tmdb_name_en": "I Love You",
+      "tmdb_air_date": "2013-10-09",
+      "ar_name": "أنا أحبك",
+      "ar_overview": "يضايق معلّم آخر تلميذ \"ريتا\" ويقع على كاهل \"ريتا\" تولي مسؤولية المشكلة... لكن الأمر ليس بالسهل عندما يستخدم المعلّم البيروقراطية كسلاح.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 51078,
+      "season": 2,
+      "episode": 6,
+      "netflix_episode_id": 80022710,
+      "nf_season": 2,
+      "nf_episode": 6,
+      "nf_title_en": "First Love",
+      "tmdb_name_en": "First Love",
+      "tmdb_air_date": "2013-10-16",
+      "ar_name": "الحب الأول",
+      "ar_overview": "يقع تلميذ داخل صف \"ريتا\" في حبها بلا هوادة في ذات الوقت الذي يظهر فيه مُجدّدًا حبها الأول، \"توم\"، في حفل تعميد عائلي.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 51078,
+      "season": 2,
+      "episode": 7,
+      "netflix_episode_id": 80022711,
+      "nf_season": 2,
+      "nf_episode": 7,
+      "nf_title_en": "The Role Model",
+      "tmdb_name_en": "The Role Model",
+      "tmdb_air_date": "2013-10-23",
+      "ar_name": "القدوة",
+      "ar_overview": "تكافح \"ريتا\" و\"راسموس\" لإنقاذ علاقتهما... لكن اجتماعًا بريئًا مع أحد الزملاء يتسبب في عواقب غير متوقعة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 51078,
+      "season": 2,
+      "episode": 8,
+      "netflix_episode_id": 80022712,
+      "nf_season": 2,
+      "nf_episode": 8,
+      "nf_title_en": "Weeds",
+      "tmdb_name_en": "Weeds",
+      "tmdb_air_date": "2013-10-30",
+      "ar_name": "أعشاب ضارة",
+      "ar_overview": "تشعر \"ريتا\" بالهزيمة للمرة الأولى في حياتها، ولكن يتعين عليها إعادة اكتشاف روحها المناضلة عندما يصفع \"إريك\" طالبًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 51078,
+      "season": 3,
+      "episode": 1,
+      "netflix_episode_id": 80046988,
+      "nf_season": 3,
+      "nf_episode": 1,
+      "nf_title_en": "The Candidate",
+      "tmdb_name_en": "The Candidate",
+      "tmdb_air_date": "2015-03-16",
+      "ar_name": "المرشح",
+      "ar_overview": "تجري \"ريتا\" الانتخابات داخل الصف بوحي من السياسات المحلية، ويحصل \"أوفي\" على عمل في المدرسة... لكن يتسبب ذلك في نزاع مع \"يوردس\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 51078,
+      "season": 3,
+      "episode": 2,
+      "netflix_episode_id": 80046989,
+      "nf_season": 3,
+      "nf_episode": 2,
+      "nf_title_en": "The Basement",
+      "tmdb_name_en": "The Basement",
+      "tmdb_air_date": "2015-03-23",
+      "ar_name": "القبو",
+      "ar_overview": "تستأجر \"هيلي\" مدربًا تحفيزيًا للطلبة. وفي الوقت نفسه، ينتقل \"أيبي\" للعيش مع حبيبه، وتكافح \"ريتا\" في العيش وحدها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 51078,
+      "season": 3,
+      "episode": 3,
+      "netflix_episode_id": 80046990,
+      "nf_season": 3,
+      "nf_episode": 3,
+      "nf_title_en": "The Sponsor Kid",
+      "tmdb_name_en": "The Sponsor Kid",
+      "tmdb_air_date": "2015-03-30",
+      "ar_name": "طفل الرعاية",
+      "ar_overview": "يمرّ طالب يعاني من مشاكل بنوبة غضب مدمرة، بينما تحرز \"يوردس\" تقدمًا مع طلاب الصف الثاني، ويظهر رجل من ماضي \"ريتا\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 51078,
+      "season": 3,
+      "episode": 4,
+      "netflix_episode_id": 80046991,
+      "nf_season": 3,
+      "nf_episode": 4,
+      "nf_title_en": "Evening Classes",
+      "tmdb_name_en": "Evening Classes",
+      "tmdb_air_date": "2015-04-06",
+      "ar_name": "فصول مسائية",
+      "ar_overview": "لمكافحة الشعور بالوحدة، تدعو \"ريتا\" بعض طلابها إلى منزلها. وفي الوقت نفسه، تحاول \"يوردس\" إنعاش حياتها الجنسية مع \"أوفي\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 51078,
+      "season": 3,
+      "episode": 5,
+      "netflix_episode_id": 80046992,
+      "nf_season": 3,
+      "nf_episode": 5,
+      "nf_title_en": "Lice",
+      "tmdb_name_en": "Lice",
+      "tmdb_air_date": "2015-04-13",
+      "ar_name": "قمل",
+      "ar_overview": "يُصاب طلاب \"ريتا\" في الصف الرابع بقمل الرأس وتقرر إزالة القمل بنفسها، بينما تواجه \"هيلي\" تقييمًا على أيدي زملائها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 51078,
+      "season": 3,
+      "episode": 6,
+      "netflix_episode_id": 80046993,
+      "nf_season": 3,
+      "nf_episode": 6,
+      "nf_title_en": "Free Fall",
+      "tmdb_name_en": "Free Fall",
+      "tmdb_air_date": "2015-04-20",
+      "ar_name": "سقوط حر",
+      "ar_overview": "تحاول \"ريتا\" إبعاد الشرطة عندما تستقر \"يوردس\" على الغرض المثالي كي تدفنه داخل كبسولة زمنية: الماريجوانا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 51078,
+      "season": 3,
+      "episode": 7,
+      "netflix_episode_id": 80046994,
+      "nf_season": 3,
+      "nf_episode": 7,
+      "nf_title_en": "The Leader",
+      "tmdb_name_en": "The Leader",
+      "tmdb_air_date": "2015-04-27",
+      "ar_name": "القائد",
+      "ar_overview": "تطلب \"هيلي\" من \"ريتا\" العمل كمديرة مؤقتة للمدرسة بعدما تغلّب التوتر عليها، بينما يحتفل صف \"يوردس\" بيوم \"القديسة لوسيا\" بأناقة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 51078,
+      "season": 3,
+      "episode": 8,
+      "netflix_episode_id": 80046995,
+      "nf_season": 3,
+      "nf_episode": 8,
+      "nf_title_en": "The Test",
+      "tmdb_name_en": "The Test",
+      "tmdb_air_date": "2015-05-11",
+      "ar_name": "الاختبار",
+      "ar_overview": "توافق \"ريتا\" على العمل كمديرة مؤقتة في غياب \"هيلي\"، بينما يواجه كل من \"يوردس\" و\"أوفي\" قرارًا مصيريًا بشأن علاقتهما.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 51078,
+      "season": 4,
+      "episode": 1,
+      "netflix_episode_id": 80197823,
+      "nf_season": 4,
+      "nf_episode": 1,
+      "nf_title_en": "Past/Present",
+      "tmdb_name_en": "Present/Past",
+      "tmdb_air_date": "2017-08-21",
+      "ar_name": "الماضي/الحاضر",
+      "ar_overview": "توشك \"ريتا\" على شغل وظيفة جديدة في المدرسة التي ارتادتها وهي مراهقة في مسقط رأسها، حيث تقابل زملاء دراسة قدامى لم يكونوا بذات حماسها للقاء.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 51078,
+      "season": 4,
+      "episode": 2,
+      "netflix_episode_id": 80197824,
+      "nf_season": 4,
+      "nf_episode": 2,
+      "nf_title_en": "You Are What You Eat",
+      "tmdb_name_en": "You Are What You Eat",
+      "tmdb_air_date": "2017-08-28",
+      "ar_name": "أنت ما تأكله",
+      "ar_overview": "تعاني \"ريتا\" التي تكره الطهي في شغل دور معلّمة الاقتصاد المنزلي، وتحاول \"يوردس\" مساعدة \"آلين\" في التغلّب على مخاوفه من رحلة ميدانية وشيكة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 51078,
+      "season": 4,
+      "episode": 3,
+      "netflix_episode_id": 80197825,
+      "nf_season": 4,
+      "nf_episode": 3,
+      "nf_title_en": "Sudden Thaw",
+      "tmdb_name_en": "Sudden Thaw",
+      "tmdb_air_date": "2017-09-04",
+      "ar_name": "ذوبان مفاجئ",
+      "ar_overview": "يبثّ تهديد بوقوع تفجير الفزع في المدرسة كلها... سوى \"ريتا\". وتقلق \"يوردس\" من أنّ هوايتها الغريبة هي و\"أوفي\" ستؤذي ابنهما اجتماعيًا حين يكبر.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 51078,
+      "season": 4,
+      "episode": 4,
+      "netflix_episode_id": 80197826,
+      "nf_season": 4,
+      "nf_episode": 4,
+      "nf_title_en": "True Friends",
+      "tmdb_name_en": "True Friends",
+      "tmdb_air_date": "2017-09-18",
+      "ar_name": "أصدقاء حقيقيون",
+      "ar_overview": "تدعو \"ليا\" \"ريتا\" للانضمام إلى عائلتها على العشاء، مسترجعة يومًا من عام 1985 تناولت فيه \"ريتا\" المراهقة عشاءً مع والدي \"ليا\" وذلك لمساعدتها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 51078,
+      "season": 4,
+      "episode": 5,
+      "netflix_episode_id": 80197827,
+      "nf_season": 4,
+      "nf_episode": 5,
+      "nf_title_en": "You and I",
+      "tmdb_name_en": "You and I",
+      "tmdb_air_date": "2017-09-19",
+      "ar_name": "أنت وأنا",
+      "ar_overview": "عندما يرفض أحد تلاميذ \"ريتا\" في الصف الأول التناوب على إعادة دمية دبّ الفصل \"شيربير\" إلى المنزل، تقوم بزيارة منزله لاكتشاف السبب.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 51078,
+      "season": 4,
+      "episode": 6,
+      "netflix_episode_id": 80197828,
+      "nf_season": 4,
+      "nf_episode": 6,
+      "nf_title_en": "Childhood Street",
+      "tmdb_name_en": "Childhood Street",
+      "tmdb_air_date": "2017-09-20",
+      "ar_name": "شارع الطفولة",
+      "ar_overview": "في محاولة لإنقاذ المدرسة من الاغلاق، ينظّم طاقمها حفلًا لجمع تبراعات يتضمّن مسرحية يؤديها طلاب فصل \"يوردس\" حيث تلعب \"آلين\" دور البطولة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 51078,
+      "season": 4,
+      "episode": 7,
+      "netflix_episode_id": 80197829,
+      "nf_season": 4,
+      "nf_episode": 7,
+      "nf_title_en": "Family",
+      "tmdb_name_en": "Family",
+      "tmdb_air_date": "2017-09-21",
+      "ar_name": "العائلة",
+      "ar_overview": "لا يتحمل \"بيارن\" إبلاغ فريقه بالأخبار السيئة فتتحطم نفسيته، ويظهر للنور أخيرًا الحدث الذي أقيم عام 1985 والمتسبب في وقوع شجار \"ليا\" و\"ريتا\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 51078,
+      "season": 4,
+      "episode": 8,
+      "netflix_episode_id": 80197830,
+      "nf_season": 4,
+      "nf_episode": 8,
+      "nf_title_en": "Home",
+      "tmdb_name_en": "Home",
+      "tmdb_air_date": "2017-09-22",
+      "ar_name": "الديار",
+      "ar_overview": "عندما يبدأ التاريخ في تكرار نفسه، تعود \"ريتا\" إلى تأنيب نفسها، حتى يزوّدها صديق وفيّ بالدعم الذي تحتاج إليه لتتبيّن مستقبلها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 51078,
+      "season": 5,
+      "episode": 1,
+      "netflix_episode_id": 81172832,
+      "nf_season": 5,
+      "nf_episode": 1,
+      "nf_title_en": "Fake News",
+      "tmdb_name_en": "Fake News",
+      "tmdb_air_date": "2020-06-01",
+      "ar_name": "أخبار كاذبة",
+      "ar_overview": "يثير صبي ناكر للهولوكوست ضجّة في مدرسة \"يوردس\" و\"ريتا\"، وتطلب \"هيلي\" من \"ريتا\" مساعدة \"راسموس\" في تقبّل حقيقة مرّة، ويقابل \"أوفي\" توأم روحه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 51078,
+      "season": 5,
+      "episode": 2,
+      "netflix_episode_id": 81172833,
+      "nf_season": 5,
+      "nf_episode": 2,
+      "nf_title_en": "Hullabaloo House",
+      "tmdb_name_en": "Hullabaloo House",
+      "tmdb_air_date": "2020-06-08",
+      "ar_name": "منزل صاخب",
+      "ar_overview": "تحاول \"ريتا\" منع والدي تلميذ خجول من نقله إلى \"غرينلاند\"، ويقابل \"راسموس\" امرأة على \"تيندر\"، بينما تساعد \"يوردس\" تلميذة على مواجهة خوفها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 51078,
+      "season": 5,
+      "episode": 3,
+      "netflix_episode_id": 81172834,
+      "nf_season": 5,
+      "nf_episode": 3,
+      "nf_title_en": "The Outing",
+      "tmdb_name_en": "The Outing",
+      "tmdb_air_date": "2020-06-15",
+      "ar_name": "الرحلة",
+      "ar_overview": "في رحلة ميدانية إلى \"السويد\"، تثير \"ريتا\" غضب أهل البلد، ويعيد \"نيلز\" \"أيبي\" إلى \"الدنمارك\" حيث يساعدهما \"راسموس\" و\"أوفي\" في توطيد علاقتهما.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 51078,
+      "season": 5,
+      "episode": 4,
+      "netflix_episode_id": 81172835,
+      "nf_season": 5,
+      "nf_episode": 4,
+      "nf_title_en": "Do You Speak English?",
+      "tmdb_name_en": "Do You Speak English?",
+      "tmdb_air_date": "2020-06-22",
+      "ar_name": "هل تتحدّثين الإنجليزية؟",
+      "ar_overview": "تظهر طالبة جديدة غريبة في الفصل، فتطرأ فكرة مربحة على \"ريتا\"، ويخرج \"أيبي\" في موعد غرامي عبر \"تيندر\"، فيما يحدث انجذاب بين \"راسموس\" و\"ريتا\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 51078,
+      "season": 5,
+      "episode": 5,
+      "netflix_episode_id": 81172836,
+      "nf_season": 5,
+      "nf_episode": 5,
+      "nf_title_en": "Hot Flash",
+      "tmdb_name_en": "Hot Flash",
+      "tmdb_air_date": "2020-06-29",
+      "ar_name": "الهبّات الساخنة",
+      "ar_overview": "يحاول \"أوفي\" تجنّب \"بيل\"، بينما تشكّ \"ريتا\" في تعرّض إحدى طالبات فصلها المسائي للعنف الأسري، ويعرف \"أيبي\" أن \"أول\" لم يُصرّح بمثليّته بعد.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 51078,
+      "season": 5,
+      "episode": 6,
+      "netflix_episode_id": 81172837,
+      "nf_season": 5,
+      "nf_episode": 6,
+      "nf_title_en": "Boundaries",
+      "tmdb_name_en": "Boundaries",
+      "tmdb_air_date": "2020-07-06",
+      "ar_name": "الحدود الفاصلة",
+      "ar_overview": "يعود حبيب \"أيبي\" السابق فجأة، بينما تساعد \"يوردس\" تلميذة يستغلّها والداها لتكون وسيطة بينهما، وتثير صداقة \"ريتا\" و\"غيرد\" مشكلة في الفصل.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 51078,
+      "season": 5,
+      "episode": 7,
+      "netflix_episode_id": 81172838,
+      "nf_season": 5,
+      "nf_episode": 7,
+      "nf_title_en": "The Lake",
+      "tmdb_name_en": "The Lake",
+      "tmdb_air_date": "2020-07-13",
+      "ar_name": "البحيرة",
+      "ar_overview": "تواجه \"ريتا\" صعوبة في التغلّب على مشاعر الذنب التي تغمرها، بينما يعترف \"أول\" لـ\"أيبي\" بمواعدته لشخص آخر يحظى بموافقة جدّته.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 51078,
+      "season": 5,
+      "episode": 8,
+      "netflix_episode_id": 81172839,
+      "nf_season": 5,
+      "nf_episode": 8,
+      "nf_title_en": "Chaos",
+      "tmdb_name_en": "Chaos",
+      "tmdb_air_date": "2020-07-20",
+      "ar_name": "فوضى عارمة",
+      "ar_overview": "يعلم \"أيبي\" أنّ \"أول\" سيطلب يد \"كاميلا\". وعندما تقود تلميذة الطلّاب الآخرين إلى إضراب مدرسيّ، تسترجع \"ريتا\" السبّب الذي دفعها لتكون معلّمة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,361 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "monarca-80211572",
+  "netflix_id": "80211572",
+  "netflix_title_en": "Monarca",
+  "netflix_title_ar": "",
+  "tmdb_tv": 93297,
+  "tmdb_name": "Monarca",
+  "tmdb_popularity": 6.9158,
+  "tmdb_genres": [
+    "Drama"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:06:02+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 18,
+    "disagree": 0,
+    "comparable": 18,
+    "pairs": 18,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 18,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 18,
+    "mapped": 18
+  },
+  "entries": [
+    {
+      "tmdb_tv": 93297,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 80211631,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "The Pruning",
+      "tmdb_name_en": "The Pruning",
+      "tmdb_air_date": "2019-09-13",
+      "ar_name": "التطهير",
+      "ar_overview": "تعود \"آنا ماريا\" من \"لوس أنجلوس\" إلى \"المكسيك\"، فيعرض عليها والدها إدارة إمبراطورية التيكيلا العائلية، الأمر الذي لا يروق لأخويها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 93297,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 80230415,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "The Wake",
+      "tmdb_name_en": "The Wake",
+      "tmdb_air_date": "2019-09-13",
+      "ar_name": "التأبين",
+      "ar_overview": "يرتدي الأشقاء \"كارانزا\" ثوب الحداد حزنًا على فقيدهم، ويحاولون إخفاء حقيقة الوفاة عن بقية أفراد العائلة والأصدقاء والسلطات، وإبقاءها سرًّا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 93297,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 80230416,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "The Coronation",
+      "tmdb_name_en": "The Coronation",
+      "tmdb_air_date": "2019-09-13",
+      "ar_name": "التنصيب",
+      "ar_overview": "تقرر \"سيسيليا\" أيًّا من أولادها الثلاثة سيكون جديرًا بإدارة مؤسّسة \"موناركا\"، فيما تتفاوض \"آنا ماريا\" مع عمّال الشركة المضربين عن العمل.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 93297,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 80230417,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Filthy Rich",
+      "tmdb_name_en": "Filthy Rich",
+      "tmdb_air_date": "2019-09-13",
+      "ar_name": "الثراء الفاحش",
+      "ar_overview": "ينتقم \"خواكين\" من \"آنا ماريا\" عندما تتّخذ قرارًا في العمل يعارضه تمامًا، وتُفاجأ \"كاميلا\" بأصدقاء \"بابلو\" المتسرّعين في إطلاق أحكامهم.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 93297,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 80230418,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Centennial",
+      "tmdb_name_en": "Centennial",
+      "tmdb_air_date": "2019-09-13",
+      "ar_name": "حفل المئوية",
+      "ar_overview": "تشكّ \"آنا ماريا\" في قيام أحدهم بتخريب حفل افتتاح فندق \"موناركا\" الجديد، ويتوتّر \"أندريس\" من وجود \"إيلان\" في احتفال المئويّة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 93297,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 80230419,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "The Other Reality",
+      "tmdb_name_en": "The Other Reality",
+      "tmdb_air_date": "2019-09-13",
+      "ar_name": "الحقيقة الخفيّة",
+      "ar_overview": "يُتَهَم \"بابلو\" علنًا بالتحرّش الجنسي، وتطال ردّة الفعل العنيفة \"كاميلا\"، إذ يتنازع والديهما حول ردّ التهمة، فيما يقابل \"خواكين\" \"إميليو\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 93297,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 80230420,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "Bottom",
+      "tmdb_name_en": "Bottom",
+      "tmdb_air_date": "2019-09-13",
+      "ar_name": "الحضيض",
+      "ar_overview": "تتناقش \"آنا ماريا\" مع \"أندريس\" لحلّ عدد من المشاكل الشخصية والمهنية، ويعمد \"خواكين\" في الوقت نفسه لدعوة المحافِظة إلى العشاء.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 93297,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 80230421,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "The Revenge of Tzitzimitl",
+      "tmdb_name_en": "The Revenge of Tzitzimitl",
+      "tmdb_air_date": "2019-09-13",
+      "ar_name": "انتقام الشرّ",
+      "ar_overview": "تحترق حقول الأغاف، ويتحرّى مُحقّق \"آنا ماريا\" فيما إذا كان شقيقها هو المسؤول عما حدث، ويقترح \"خواكين\" إزاحة شقيقته عن إدارة \"موناركا\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 93297,
+      "season": 1,
+      "episode": 9,
+      "netflix_episode_id": 81040512,
+      "nf_season": 1,
+      "nf_episode": 9,
+      "nf_title_en": "Borges' Judas",
+      "tmdb_name_en": "Borges' Judas",
+      "tmdb_air_date": "2019-09-13",
+      "ar_name": "يهوذا بورخيس",
+      "ar_overview": "يبوح \"أندريس\" بسرّه إلى \"بابلو\" ويقترح عليه تسليم نفسه للسلطات، وتستدل \"آنا ماريا\" على قاتل والدها بمساعدة \"روبن\"، ويضغط المحرر على \"مارتن\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 93297,
+      "season": 1,
+      "episode": 10,
+      "netflix_episode_id": 81040513,
+      "nf_season": 1,
+      "nf_episode": 10,
+      "nf_title_en": "The Harvest",
+      "tmdb_name_en": "The Harvest",
+      "tmdb_air_date": "2019-09-13",
+      "ar_name": "الحصاد",
+      "ar_overview": "تتجادل عائلة \"كارانزا\" حول طريقة ثأرهم من الخائن الذي أقدم على قتل \"فاوستو\"، فيما يستمرّ عدد الضحايا في التزايد.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 93297,
+      "season": 2,
+      "episode": 1,
+      "netflix_episode_id": 81222550,
+      "nf_season": 2,
+      "nf_episode": 1,
+      "nf_title_en": "We All Have Secrets",
+      "tmdb_name_en": "We All Have Secrets",
+      "tmdb_air_date": "2021-01-01",
+      "ar_name": "جميعنا لدينا أسرار",
+      "ar_overview": "تتغيّر حركة القوى حين تختار \"سيسيليا\" مديرًا تنفيذيًا جديدًا لـ\"موناركا\"، وتعود \"صوفيا\" ابنة \"أغوستين\" لأجل جنازته، ويتوغّل \"مارتن\" في الماضي.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 93297,
+      "season": 2,
+      "episode": 2,
+      "netflix_episode_id": 81222551,
+      "nf_season": 2,
+      "nf_episode": 2,
+      "nf_title_en": "Rebranding",
+      "tmdb_name_en": "Rebranding",
+      "tmdb_air_date": "2021-01-01",
+      "ar_name": "تغيير العلامة التجارية",
+      "ar_overview": "يسلّم \"بابلو\" نفسه للسلطات، ويتعرض \"مارتن\" للخطر بسبب بحث كتابه، وتُشرك \"خيمينا\" \"موناركا\" في \"أسبوع الموضة\" كجزء من تغيير للعلامة التجارية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 93297,
+      "season": 2,
+      "episode": 3,
+      "netflix_episode_id": 81222552,
+      "nf_season": 2,
+      "nf_episode": 3,
+      "nf_title_en": "Playing With Fire",
+      "tmdb_name_en": "Playing With Fire",
+      "tmdb_air_date": "2021-01-01",
+      "ar_name": "اللعب بالنار",
+      "ar_overview": "يساور \"صوفيا\" الشكّ بشأن سلوك \"سيسيليا\" الغريب، وتُصدم \"آنا ماريا\" حين تعرف المزيد عن \"ألبيرتو\"، وتجرّب \"خيمينا\" و\"أندريس\" شيئًا جديدًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 93297,
+      "season": 2,
+      "episode": 4,
+      "netflix_episode_id": 81222554,
+      "nf_season": 2,
+      "nf_episode": 4,
+      "nf_title_en": "To Be or Not To Be",
+      "tmdb_name_en": "To Be or Not To Be",
+      "tmdb_air_date": "2021-01-01",
+      "ar_name": "أكون أو لا أكون",
+      "ar_overview": "يحاول الأشقّاء \"كارانزا\" التصرّف لصالح والدتهم في ظلّ ما فعلته مؤخّرًا، فيما يشترك \"خواكين\" في مهمّة محفوفة بالمخاطر.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 93297,
+      "season": 2,
+      "episode": 5,
+      "netflix_episode_id": 81222555,
+      "nf_season": 2,
+      "nf_episode": 5,
+      "nf_title_en": "Two Houses",
+      "tmdb_name_en": "Two Houses",
+      "tmdb_air_date": "2021-01-01",
+      "ar_name": "منزلان",
+      "ar_overview": "تشعر \"لورديس\" بالغربة في حفل \"إتزل\" و\"غونزالو\"، في حين تستمرّ \"صوفيا\" في سعيها وراء إجابات حول موت \"فاوستو\"، متحدّيةً أبناء عمّها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 93297,
+      "season": 2,
+      "episode": 6,
+      "netflix_episode_id": 81222556,
+      "nf_season": 2,
+      "nf_episode": 6,
+      "nf_title_en": "Exposed",
+      "tmdb_name_en": "Exposed",
+      "tmdb_air_date": "2021-01-01",
+      "ar_name": "انكشاف الأسرار",
+      "ar_overview": "يواصل \"أندريس\" خطّته التوسّعية لفنادق \"موناركا\"، فيما توافق \"سارا\" على مقابلة \"بابلو\" و\"كاميلا\". أمّا \"خواكين\"، فيجمع أدلّة ضدّ \"بيلار\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 93297,
+      "season": 2,
+      "episode": 7,
+      "netflix_episode_id": 81228817,
+      "nf_season": 2,
+      "nf_episode": 7,
+      "nf_title_en": "Till Death Do Us Part",
+      "tmdb_name_en": "Till Death Do Us Part",
+      "tmdb_air_date": "2021-01-01",
+      "ar_name": "معًا إلى أن يفرّقنا الموت",
+      "ar_overview": "تتعامل \"آنا ماريا\" و\"بيلار\" مع تبعات فضيحة لحقت بهما، ويجتمع جميع أفراد عائلة \"كارانزا\" في ضيعة \"موناركا\" لحضور حفل زفاف \"غونزالو\" و\"إتزل\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 93297,
+      "season": 2,
+      "episode": 8,
+      "netflix_episode_id": 81228818,
+      "nf_season": 2,
+      "nf_episode": 8,
+      "nf_title_en": "The Executioner",
+      "tmdb_name_en": "The Executioner",
+      "tmdb_air_date": "2021-01-01",
+      "ar_name": "الجلّاد",
+      "ar_overview": "تبوح \"صوفيا\" بنبأ صادم لـ\"مارتن\"، وفيما تنتخب \"المكسيك\" رئيسًا جديدًا، تتغير إدارة \"موناركا\" وتتبدل الولاءات بين الأشقاء \"كارانزا\" مرة أخرى.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

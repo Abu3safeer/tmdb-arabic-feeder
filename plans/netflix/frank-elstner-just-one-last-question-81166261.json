@@ -1,0 +1,127 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "frank-elstner-just-one-last-question-81166261",
+  "netflix_id": "81166261",
+  "netflix_title_en": "Frank Elstner: Just One Last Question",
+  "netflix_title_ar": "",
+  "tmdb_tv": 104705,
+  "tmdb_name": "Frank Elstner: Wetten, das war's..?",
+  "tmdb_popularity": 2.4488,
+  "tmdb_genres": [
+    "Talk"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:07:44+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 0.61
+  },
+  "episode_match": {
+    "agree": 5,
+    "disagree": 0,
+    "comparable": 5,
+    "pairs": 5,
+    "method": "english_title"
+  },
+  "stats": {
+    "to_fill": 5,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 5,
+    "mapped": 5
+  },
+  "entries": [
+    {
+      "tmdb_tv": 104705,
+      "season": 2,
+      "episode": 1,
+      "netflix_episode_id": 81232896,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Klaas Heufer-Umlauf",
+      "tmdb_name_en": "Klaas Heufer-Umlauf",
+      "tmdb_air_date": "2020-06-12",
+      "ar_name": "كلاس هوفر أملوف",
+      "ar_overview": "يتحدّث مقدّم البرامج الجريء \"كلاس هوفر أملوف\" عن بعض أكبر التحديات الخطيرة والإخفاقات التي واجهها، وعن حياته خارج برنامج Joko & Klaas.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 104705,
+      "season": 2,
+      "episode": 2,
+      "netflix_episode_id": 81232897,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Joko Winterscheidt",
+      "tmdb_name_en": "Joko Winterscheidt",
+      "tmdb_air_date": "2020-06-12",
+      "ar_name": "يوكو فينترشايت",
+      "ar_overview": "يفتح مقدّم البرامج التلفزيونية \"يوكو فينترشايت\" قلبه مع \"فرانك\" متحدّثًا عن مواجهته للموت أثناء القفز بالمظلّات، وعثوره على الجمال في موطنه.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 104705,
+      "season": 2,
+      "episode": 3,
+      "netflix_episode_id": 81232898,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Lena Meyer-Landrut",
+      "tmdb_name_en": "Lena Meyer-Landrut",
+      "tmdb_air_date": "2020-06-12",
+      "ar_name": "لينا ماير لاندروت",
+      "ar_overview": "شاهد \"لينا ماير لاندروت\" وهي تعترف بأنّ مُتع الحياة البسيطة هي أكثر ما يُسعدها، بعد أن نجحت في أن تلمع كإحدى أشهر المغنّيات في \"ألمانيا\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 104705,
+      "season": 2,
+      "episode": 4,
+      "netflix_episode_id": 81232899,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Charlotte Roche",
+      "tmdb_name_en": "Charlotte Roche",
+      "tmdb_air_date": "2020-06-12",
+      "ar_name": "شارلوت روش",
+      "ar_overview": "تتحدّث \"شارلوت روش\" الرائعة والرقيقة واللطيفة عن ماضيها المؤلم، ومسارها المهني المثير للجدل كمؤلّفة لرواية Wetlands ومقدّمة بثّ صوتي.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 104705,
+      "season": 2,
+      "episode": 5,
+      "netflix_episode_id": 81232900,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Daniel Brühl",
+      "tmdb_name_en": "Daniel Brühl",
+      "tmdb_air_date": "2020-06-12",
+      "ar_name": "دانيال برول",
+      "ar_overview": "يتحدّث \"دانيال برول\" نجم مسلسل The Alienist مع \"فرانك\" عن مسيرته المهنية كممثّل، وبحثه عن المثالية، ومعاناته من رهاب المسرح.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

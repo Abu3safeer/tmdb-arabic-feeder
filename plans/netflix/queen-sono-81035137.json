@@ -1,0 +1,147 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "queen-sono-81035137",
+  "netflix_id": "81035137",
+  "netflix_title_en": "Queen Sono",
+  "netflix_title_ar": "",
+  "tmdb_tv": 96676,
+  "tmdb_name": "Queen Sono",
+  "tmdb_popularity": 1.839,
+  "tmdb_genres": [
+    "Action & Adventure",
+    "Drama",
+    "Crime"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:07:08+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 6,
+    "disagree": 0,
+    "comparable": 6,
+    "pairs": 6,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 6,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 6,
+    "mapped": 6
+  },
+  "entries": [
+    {
+      "tmdb_tv": 96676,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81068941,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "I Am Queen Sono",
+      "tmdb_name_en": "I Am Queen Sono",
+      "tmdb_air_date": "2020-02-28",
+      "ar_name": "أنا الملكة سونو",
+      "ar_overview": "تنجز الملكة \"سونو\" جاسوسة النخبة مهمّة الحصول على معلومات في \"زنجبار\"، وتكشف عن أمر صادم يتعلق بـ\"هندريكس\"، الرجل المسجون بتهمة قتل والدتها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 96676,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81068942,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Dying Is Sore",
+      "tmdb_name_en": "Dying Is Sore",
+      "tmdb_air_date": "2020-02-28",
+      "ar_name": "الموت مؤلم جدًا",
+      "ar_overview": "يظهر ماضي \"إلتون دافنبورت\" إلى العلن بعد مهمّة استطلاع للملكة في \"هراري\"، وتعقد \"إيكاترينا\" صفقة مع \"شاندو\" في أعقاب وقوع مأساة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 96676,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81068943,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "The Devil's Toys",
+      "tmdb_name_en": "The Devil's Toys",
+      "tmdb_air_date": "2020-02-28",
+      "ar_name": "أدوات الشيطان",
+      "ar_overview": "تتظاهر الملكة بأنها صحفيّة فتجري مقابلات مع \"إيكاترينا\" معرّضة نفسها للخطر، بينما يقع \"شاندو\" في حيرة شديدة وهو يصارع ولاءه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 96676,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81068944,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Rookie",
+      "tmdb_name_en": "Rookie",
+      "tmdb_air_date": "2020-02-28",
+      "ar_name": "المبتدئة",
+      "ar_overview": "في بداياتها مع \"مجموعة العمليات الخاصة\"، تخاطر الملكة بحياتها وحياة \"شاندو\" من أجل حماية نائب رئيس فاسد.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 96676,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 81095113,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Sugar Water",
+      "tmdb_name_en": "Sugar Water",
+      "tmdb_air_date": "2020-02-28",
+      "ar_name": "ماء بالسكّر",
+      "ar_overview": "تتراءى لـ\"إيكاترينا\" فرصة مواتية حين تتعرّض محطة القطار في \"جوهانسبرغ \" لهجوم، فيما تواجه الملكة \"سيد\" حول مقتل والدتها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 96676,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 81095114,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "State of Emergency",
+      "tmdb_name_en": "State of Emergency",
+      "tmdb_air_date": "2020-02-28",
+      "ar_name": "حالة الطوارئ",
+      "ar_overview": "تُقرّر الملكة وزملاؤها تولّي زمام الأمور بأنفسهم لوقف أي هجوم وشيك، وثمّة زائر خطير يقرع باب \"مازيت\"... فمن هو؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

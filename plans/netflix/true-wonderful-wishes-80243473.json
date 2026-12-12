@@ -1,0 +1,127 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "true-wonderful-wishes-80243473",
+  "netflix_id": "80243473",
+  "netflix_title_en": "True: Wonderful Wishes",
+  "netflix_title_ar": "",
+  "tmdb_tv": 80247,
+  "tmdb_name": "True: Wonderful Wishes",
+  "tmdb_popularity": 0.2821,
+  "tmdb_genres": [
+    "Animation"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:06:32+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 5,
+    "disagree": 0,
+    "comparable": 5,
+    "pairs": 5,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 5,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 5,
+    "mapped": 5
+  },
+  "entries": [
+    {
+      "tmdb_tv": 80247,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 80065240,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "The Living Sea",
+      "tmdb_name_en": "The Living Sea",
+      "tmdb_air_date": "2018-06-15",
+      "ar_name": "بحر ليفينغ سي",
+      "ar_overview": "تتعمق \"ترو\" و\"بارتلبي\" في لغز غامض على الشاطئ، حيث أن بحر \"ليفينغ سي\" دافئ للغاية... ونجوم الثلج التي كانت تُبرده تختفي تدريجيًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80247,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 80065241,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Cosmic Sneeze",
+      "tmdb_name_en": "Cosmic Sneeze",
+      "tmdb_air_date": "2018-06-15",
+      "ar_name": "عطاس مجمّل",
+      "ar_overview": "لا يستطيع ملك \"قوس قزح\" التوقف عن العطس... وعلاجه الوحيد يكمن في ريشة طائر يعيش على قمة جبل ثلجي شديد الانحدار.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80247,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 80065242,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Woo-Woo Sky Blubbs",
+      "tmdb_name_en": "Woo-Woo Sky Blubbs",
+      "tmdb_air_date": "2018-06-15",
+      "ar_name": "وو وو سكاي بلاب",
+      "ar_overview": "حين تخيف موسيقى صاخبة صادرة عن \"مهرجان المصابيح\" طيور الـ\"سكاي بلاب\" المهاجرة، ينبغي على \"ترو\" تهدئة روعها وتحويل وجهتها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80247,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 80065243,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Wish Gone Wild",
+      "tmdb_name_en": "Wish Gone Wild",
+      "tmdb_air_date": "2018-06-15",
+      "ar_name": "جنون الأمنية",
+      "ar_overview": "تتعرض المملكة لخطر المحو الشامل حين تهرب أمنية صغيرة تُدعى \"غواي\" قبل أن تتعلّم كيف تتحكم في قواها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80247,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 80065244,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Big Mossy Mess",
+      "tmdb_name_en": "Big Mossy Mess",
+      "tmdb_air_date": "2018-06-15",
+      "ar_name": "فوضى طحلبيّة كبيرة",
+      "ar_overview": "في يوم حفل تذوق الطعام الذي تقيمه \"ترو\"، يجلب \"بارتلبي\" مجموعة طحالب \"زازوني\" معه من المزرعة... والتي سرعان ما تبدأ في النمو بسرعة جنونية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

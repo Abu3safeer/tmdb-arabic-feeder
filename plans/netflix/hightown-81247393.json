@@ -1,0 +1,487 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "hightown-81247393",
+  "netflix_id": "81247393",
+  "netflix_title_en": "Hightown",
+  "netflix_title_ar": "",
+  "tmdb_tv": 86588,
+  "tmdb_name": "Hightown",
+  "tmdb_popularity": 12.6695,
+  "tmdb_genres": [
+    "Drama",
+    "Crime"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:08:05+00:00",
+  "show_match": {
+    "how": "search",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 25,
+    "disagree": 0,
+    "comparable": 25,
+    "pairs": 25,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 25,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 25,
+    "mapped": 25
+  },
+  "entries": [
+    {
+      "tmdb_tv": 86588,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 82074137,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Love You Like a Sister",
+      "tmdb_name_en": "Love You Like a Sister",
+      "tmdb_air_date": "2020-05-17",
+      "ar_name": "أحبك كما أحب شقيقتي",
+      "ar_overview": "تكتشف الضابطة \"جاكي كينيونيس\"، التي تعمل في الإدارة الوطنية لمصائد الأسماك، جثّة امرأة قُتلت خلال صفقة مخدرات، فيؤدي ذلك إلى فتح تحقيق من قبل شرطة الولاية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 86588,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 82074138,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Severely Weatherbeaten",
+      "tmdb_name_en": "Severely Weatherbeaten",
+      "tmdb_air_date": "2020-05-24",
+      "ar_name": "ظروف قاسية",
+      "ar_overview": "تعثر \"جاكي\" على دليل أثناء تواجدها في مركز إعادة التأهيل. ومن جهة أخرى، يعمل \"راي\" على ترتيب لقاء مع شخص يحتمل أن يكون مصدرًا آخر للمعلومات.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 86588,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 82074139,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Rebellion Dogs",
+      "tmdb_name_en": "Rebellion Dogs",
+      "tmdb_air_date": "2020-05-31",
+      "ar_name": "عزيمة ثورية",
+      "ar_overview": "عند عودتها على مضض لعملها، تبحث \"جاكي\" في ماضي \"كريستا\" بمساعدة من حبيبتها السابقة. وفي الأثناء، يعيّن \"راي\" مخبرًا جديدًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 86588,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 82074140,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "B.F.O",
+      "tmdb_name_en": "B.F.O.",
+      "tmdb_air_date": "2020-06-07",
+      "ar_name": "عملية ميدانية كبرى",
+      "ar_overview": "يلجأ \"راي\" إلى العنف مع أحد المشتبه بهم. وعلى صعيد آخر، تستدلّ \"جاكي\" على فندق يقيم فيه الشخص الذي تراه مصدرًا لمعلوماتها، فيما تكتشف حدوث عملية صيد غير شرعية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 86588,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 82074141,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "The Best You'll Feel All Day",
+      "tmdb_name_en": "The Best You'll Feel All Day",
+      "tmdb_air_date": "2020-06-14",
+      "ar_name": "أفضل حال",
+      "ar_overview": "تتسلّل العادات القديمة مجددًا إلى روتين \"جاكي\" اليومي. أمّا \"أوسيتو\" وشريكه في الجريمة، فيجتمعان مع \"فرانكي\"، ويذهبان إلى \"نيو بيدفورد\" من أجل عقد صفقة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 86588,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 82074142,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "The White Whale",
+      "tmdb_name_en": "The White Whale",
+      "tmdb_air_date": "2020-06-21",
+      "ar_name": "الحوت الأبيض",
+      "ar_overview": "عندما يتوصّل \"راي\" إلى خلاصة مثيرة للقلق، تزور \"جاكي\" \"رينيه\" و\"فرانكي\". وفي الأثناء، يتحرك \"أوسيتو\" بمفرده لتنفيذ عملياته الخاصة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 86588,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 82074143,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "Everybody’s Got a Cousin in Miami",
+      "tmdb_name_en": "Everybody's Got a Cousin in Miami",
+      "tmdb_air_date": "2020-06-28",
+      "ar_name": "القريب القاطن في ميامي",
+      "ar_overview": "تواجه \"جاكي\" \"جونيور\" بشأن تناقض في سجل قاربه، لكن بعدما يصل \"أوسيتو\" و\"كيزل\" إلى الموقع، تلجأ إلى \"راي\" طلبًا للمساعدة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 86588,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 82074144,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "#Blessed",
+      "tmdb_name_en": "#Blessed",
+      "tmdb_air_date": "2020-07-12",
+      "ar_name": "#نعمة",
+      "ar_overview": "ترافق \"جاكي\" المصدومة \"راي\" في مداهمة أخيرة لمورّد \"أوسيتو\"، حيث تضع مواجهة مميتة الأمر برمّته على المحك.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 86588,
+      "season": 2,
+      "episode": 1,
+      "netflix_episode_id": 82074145,
+      "nf_season": 2,
+      "nf_episode": 1,
+      "nf_title_en": "Great White",
+      "tmdb_name_en": "Great White",
+      "tmdb_air_date": "2021-10-17",
+      "ar_name": "البياض العظيم",
+      "ar_overview": "تغوص \"جاكي\"، التي تتطلع لإثبات جدارتها، في تفاصيل أول قضية لها مع شريكتها الجديدة \"ليزلي\"، والتي توجب عليهما إيقاف المدّ الهادر لمخدر مميت يُعرف في الشارع باسم \"البياض العظيم\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 86588,
+      "season": 2,
+      "episode": 2,
+      "netflix_episode_id": 82074146,
+      "nf_season": 2,
+      "nf_episode": 2,
+      "nf_title_en": "Girl Power",
+      "tmdb_name_en": "Girl Power",
+      "tmdb_air_date": "2021-10-24",
+      "ar_name": "قوة الفتيات",
+      "ar_overview": "تُتوّج شراكة \"جاكي\" و\"ليزلي\" بالنجاح باعتقال شخص رئيسي في القضية. وفي الأثناء، يعاني \"فرانكي\" في تعامله مع وسيطة متقلبة بعدما أوكل إليها العمل في خط التهريب مع \"نيويورك\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 86588,
+      "season": 2,
+      "episode": 3,
+      "netflix_episode_id": 82074147,
+      "nf_season": 2,
+      "nf_episode": 3,
+      "nf_title_en": "Fresh as a Daisy",
+      "tmdb_name_en": "Fresh as a Daisy",
+      "tmdb_air_date": "2021-10-31",
+      "ar_name": "نظارة الأقحوان",
+      "ar_overview": "بعد تشتت \"راي\" تمامًا إثر تعرّضه لكمين، يتوسّل من أجل منحه فرصة للعودة إلى العمل. من جهتها، تتخلّف \"جاكي\" عن عملية مراقبة من أجل مواجهة \"فرانكي\" و\"خورخي\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 86588,
+      "season": 2,
+      "episode": 4,
+      "netflix_episode_id": 82074148,
+      "nf_season": 2,
+      "nf_episode": 4,
+      "nf_title_en": "Daddy Issues",
+      "tmdb_name_en": "Daddy Issues",
+      "tmdb_air_date": "2021-11-07",
+      "ar_name": "عُقد أبوية",
+      "ar_overview": "بينما تضيّق \"جاكي\" و\"ليزلي\" الخناق على عمليات \"فرانكي\"، يجد \"راي\" فرصة للتكفير عن ذنبه عندما يتعقب مع \"آلان\" في \"بوسطن\" مشتبهًا بها في غاية الأهمية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 86588,
+      "season": 2,
+      "episode": 5,
+      "netflix_episode_id": 82074149,
+      "nf_season": 2,
+      "nf_episode": 5,
+      "nf_title_en": "Dot Dot Dot",
+      "tmdb_name_en": "Dot Dot Dot",
+      "tmdb_air_date": "2021-11-14",
+      "ar_name": "",
+      "ar_overview": "بينما تلتقي \"جاكي\" مع \"إد\" من جديد لتتبّع أحد مهرّبي \"البياض العظيم\"، يفرض \"فرانكي\" قوانينه لتأمين منظمته من المخاطر المحدقة بها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 86588,
+      "season": 2,
+      "episode": 6,
+      "netflix_episode_id": 82074150,
+      "nf_season": 2,
+      "nf_episode": 6,
+      "nf_title_en": "Behind Every Skirt Is a Slip",
+      "tmdb_name_en": "Behind Every Skirt is a Slip",
+      "tmdb_air_date": "2021-11-28",
+      "ar_name": "عيوب مستورة",
+      "ar_overview": "يساور \"جاكي\" القلق في عيد الشكر بعد أن يأخذها عراك إلى مكان كانت تتجنبه لفترة طويلة. ومن جهة أخرى، يتصرّف \"فرانكي\" بسرعة عندما يختفي شخص مهم.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 86588,
+      "season": 2,
+      "episode": 7,
+      "netflix_episode_id": 82074151,
+      "nf_season": 2,
+      "nf_episode": 7,
+      "nf_title_en": "Crack Is Wack",
+      "tmdb_name_en": "Crack Is Wack",
+      "tmdb_air_date": "2021-12-05",
+      "ar_name": "تعاطي المخدرات جنون",
+      "ar_overview": "تلجأ \"جاكي\" إلى عاداتها القديمة عندما تفتقد دعم \"ليزلي\"، ويعمل \"راي\" بتصميم على إحدى القضايا دون أن يحظى بدعم من أحد… أمّا \"فرانكي\"، فيدفع \"رينيه\" إلى حافة الانهيار.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 86588,
+      "season": 2,
+      "episode": 8,
+      "netflix_episode_id": 82074152,
+      "nf_season": 2,
+      "nf_episode": 8,
+      "nf_title_en": "Houston, We Have a Problem",
+      "tmdb_name_en": "Houston, We Have a Problem",
+      "tmdb_air_date": "2021-12-12",
+      "ar_name": "هيوستن، لدينا مشكلة",
+      "ar_overview": "بعد أن تنتهي عملية مراقبة بالفشل، تواجه \"جاكي\" قرارًا صعبًا يتعلق بمهنتها. وفي الأثناء، يوشك مخطط \"راي\" على أن يؤتي أُكله… شرط أن يتمكّن من المناورة بشكل سليم.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 86588,
+      "season": 2,
+      "episode": 9,
+      "netflix_episode_id": 82074153,
+      "nf_season": 2,
+      "nf_episode": 9,
+      "nf_title_en": "Small Craft Warning",
+      "tmdb_name_en": "Small Craft Warning",
+      "tmdb_air_date": "2021-12-19",
+      "ar_name": "تحذير للقوارب الصغيرة",
+      "ar_overview": "تخاطر \"رينيه\" بكل شيء عندما تقدّم لـ\"راي\" معلومة مهمة حول عمليات \"فرانكي\"، الأمر الذي يدفع القسم للتحرك من أجل نصب فخّ محكم.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 86588,
+      "season": 2,
+      "episode": 10,
+      "netflix_episode_id": 82074154,
+      "nf_season": 2,
+      "nf_episode": 10,
+      "nf_title_en": "Fool Me Twice",
+      "tmdb_name_en": "Fool Me Twice",
+      "tmdb_air_date": "2021-12-26",
+      "ar_name": "إن خدعتني مرّتين، فتبًّا لي",
+      "ar_overview": "يهزّ اعتقال عنصر حساس عملية \"البياض العظيم\" برمّتها، لكن تداعيات القضية تهدد بسحق \"جاكي\" و\"راي\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 86588,
+      "season": 3,
+      "episode": 1,
+      "netflix_episode_id": 82074155,
+      "nf_season": 3,
+      "nf_episode": 1,
+      "nf_title_en": "Good Times",
+      "tmdb_name_en": "Good Times",
+      "tmdb_air_date": "2024-01-26",
+      "ar_name": "أوقات طيبة",
+      "ar_overview": "بعد ليلة عسيرة، تقتفي \"جاكي\" أثر خطواتها في محاولة لاستعادة هاتفها وسيارتها. أمّا \"راي\"، فيدفن نفسه في العمل.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 86588,
+      "season": 3,
+      "episode": 2,
+      "netflix_episode_id": 82074156,
+      "nf_season": 3,
+      "nf_episode": 2,
+      "nf_title_en": "I Said No, No, No",
+      "tmdb_name_en": "I Said No, No, No",
+      "tmdb_air_date": "2024-02-02",
+      "ar_name": "قلت لا لا لا!",
+      "ar_overview": "على الرغم من النكسات التي تواجه تحقيقها، تنظر \"جاكي\" في اختفاء امرأة جمعتها بها علاقة عابرة. أمّا \"راي\"، فيمضي قدمًا في تحقيق مهم.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 86588,
+      "season": 3,
+      "episode": 3,
+      "netflix_episode_id": 82074157,
+      "nf_season": 3,
+      "nf_episode": 3,
+      "nf_title_en": "Fall Brook",
+      "tmdb_name_en": "Fall Brook",
+      "tmdb_air_date": "2024-02-09",
+      "ar_name": "فول بروك",
+      "ar_overview": "بينما تبحث \"جاكي\" عن \"فيرونيكا\"، تجنح مواجهتها مع أحد الأشخاص المعنيين بالقضية نحو العنف. وفي الأثناء، يلجأ \"راي\" لمساعدة ضابطة أخرى في جمع معلومات حول \"أوين\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 86588,
+      "season": 3,
+      "episode": 4,
+      "netflix_episode_id": 82074158,
+      "nf_season": 3,
+      "nf_episode": 4,
+      "nf_title_en": "Jackpot",
+      "tmdb_name_en": "Jackpot",
+      "tmdb_air_date": "2024-02-16",
+      "ar_name": "الجائزة الكبرى",
+      "ar_overview": "عندما تبلّغ \"جاكي\" عن وفاة تاجر مخدرات، يرتاب زملاؤها من تواجدها في مسرح الجريمة. وعلى صعيد آخر، يقلق \"راي\" على سلامة \"سارا\" خلال العملية التي يعملان فيها معًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 86588,
+      "season": 3,
+      "episode": 5,
+      "netflix_episode_id": 82074159,
+      "nf_season": 3,
+      "nf_episode": 5,
+      "nf_title_en": "29 Days Later",
+      "tmdb_name_en": "29 Days Later",
+      "tmdb_air_date": "2024-02-23",
+      "ar_name": "بعد 29 يومًا",
+      "ar_overview": "بينما توشك على الخروج من منزل التعافي من الإدمان، تلتقي \"جاكي\" بـ\"راي\" للتأمل في تأثير إدمانها على توتر علاقتهما. وفي مشهد عنيف، يعود إلى الساحة رجل يسعى للانتقام.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 86588,
+      "season": 3,
+      "episode": 6,
+      "netflix_episode_id": 82074160,
+      "nf_season": 3,
+      "nf_episode": 6,
+      "nf_title_en": "Chekhov's Gun",
+      "tmdb_name_en": "Chekhov's Gun",
+      "tmdb_air_date": "2024-03-01",
+      "ar_name": "بندقية تشيكوف",
+      "ar_overview": "يخرج اجتماع \"أوين\" مع \"سارا\" عن مساره عندما تستوقفه الشرطة، بينما يخطط \"أوسيتو\" لتوسيع عملياته، وتتحدث \"جاكي\" مع ضابط آخر.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 86588,
+      "season": 3,
+      "episode": 7,
+      "netflix_episode_id": 82074161,
+      "nf_season": 3,
+      "nf_episode": 7,
+      "nf_title_en": "Big Fish",
+      "tmdb_name_en": "Big Fish",
+      "tmdb_air_date": "2024-03-08",
+      "ar_name": "الصيد الثمين",
+      "ar_overview": "تدرك \"جاكي\" أمرًا مقلقًا يتعلق بقسم شرطة \"فول بروك\" بعد أن يفشل تحقيقها في وفاة \"بيتي\". وعلى صعيد آخر، يصبح \"راي\" في موقف صعب بسبب حادثة عنيفة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

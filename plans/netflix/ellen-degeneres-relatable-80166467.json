@@ -1,0 +1,71 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "ellen-degeneres-relatable-80166467",
+  "netflix_id": "80166467",
+  "netflix_title_en": "Ellen DeGeneres: Relatable",
+  "netflix_title_ar": "",
+  "tmdb_tv": 121973,
+  "tmdb_name": "Ellen DeGeneres: Relatable",
+  "tmdb_popularity": 0.2562,
+  "tmdb_genres": [],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:05:28+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 1,
+    "disagree": 0,
+    "comparable": 1,
+    "pairs": 2,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 2,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 2,
+    "mapped": 2
+  },
+  "entries": [
+    {
+      "tmdb_tv": 121973,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81040620,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Relatable",
+      "tmdb_name_en": "Episode 1",
+      "tmdb_air_date": "2018-12-18",
+      "ar_name": "مفهومة",
+      "ar_overview": "في أوّل عرض خاصّ لها منذ 2003، تتذكر \"إيلين\" دربها نحو النجومية، وتفاصيل الدروس الممتعة، والنابعة من قلوب مُخلصة، التي تعلّمتها طوال الطريق.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 121973,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81040621,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Ask Ellen",
+      "tmdb_name_en": "Ask Ellen",
+      "tmdb_air_date": "2018-12-18",
+      "ar_name": "اسأل إيلين",
+      "ar_overview": "تتلقّى \"إيلين\" الأسئلة من الجمهور، وتقدّم رؤيتها حول الأحلام الغريبة، والنمو الشخصيّ، ومدى تأثير التعاطف.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

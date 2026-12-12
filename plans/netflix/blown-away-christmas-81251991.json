@@ -1,0 +1,109 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "blown-away-christmas-81251991",
+  "netflix_id": "81251991",
+  "netflix_title_en": "Blown Away: Christmas",
+  "netflix_title_ar": "",
+  "tmdb_tv": 136101,
+  "tmdb_name": "Blown Away: Christmas",
+  "tmdb_popularity": 1.0831,
+  "tmdb_genres": [
+    "Reality"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:08:05+00:00",
+  "show_match": {
+    "how": "search",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 4,
+    "disagree": 0,
+    "comparable": 4,
+    "pairs": 4,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 4,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 4,
+    "mapped": 4
+  },
+  "entries": [
+    {
+      "tmdb_tv": 136101,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81259998,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Santa's Elves",
+      "tmdb_name_en": "Santa's Elves",
+      "tmdb_air_date": "2021-11-19",
+      "ar_name": "مساعدو بابا نويل",
+      "ar_overview": "في ورشة الزجاج، يحوّل المتنافسون الذكريات الدافئة لهدايا سابقة إلى منحوتات، من بينها كسّارة بندق لطيفة ونموذج نابض بالحياة للمجموعة الشمسية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 136101,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81259999,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Festive Food",
+      "tmdb_name_en": "Festive Food",
+      "tmdb_air_date": "2021-11-19",
+      "ar_name": "طعام المناسبات",
+      "ar_overview": "يعيد المتنافسون صنع أطعمة الأعياد المفضّلة كفطيرة اليقطين وعلب الأوسيتشي اليابانية في صورة تحف فنية شهية… إنها وليمة تشتهيها العين قبل الفم!",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 136101,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81260000,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Oh Christmas Tree",
+      "tmdb_name_en": "Oh Christmas Tree",
+      "tmdb_air_date": "2021-11-19",
+      "ar_name": "يا إلهي… شجرة عيد الميلاد!",
+      "ar_overview": "حان وقت تزيين الشجرة… فيتسابق الفنّانون لابتكار قطع زينة فريدة وهادفة تتراوح بين التصميم التقليدي، والبسيط، والغريب جدًّا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 136101,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81260001,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Winter Wonderland",
+      "tmdb_name_en": "Winter Wonderland",
+      "tmdb_air_date": "2021-11-19",
+      "ar_name": "أرض الشتاء الساحرة",
+      "ar_overview": "بعد الوصول إلى النهائي، تكسو المعرض تصميمات تعبّر عن أرض الشتاء الساحرة… وتحين لحظة الحقيقة المباركة، فمن سيحظى بلقب الأفضل في أعمال الزجاج؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

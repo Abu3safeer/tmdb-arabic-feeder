@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "middleditch-and-schwartz-81122572",
+  "netflix_id": "81122572",
+  "netflix_title_en": "Middleditch & Schwartz",
+  "netflix_title_ar": "",
+  "tmdb_tv": 102349,
+  "tmdb_name": "Middleditch & Schwartz",
+  "tmdb_popularity": 2.8864,
+  "tmdb_genres": [
+    "Comedy"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:07:34+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 3,
+    "disagree": 0,
+    "comparable": 3,
+    "pairs": 3,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 3,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 3,
+    "mapped": 3
+  },
+  "entries": [
+    {
+      "tmdb_tv": 102349,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81140289,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Parking Lot Wedding",
+      "tmdb_name_en": "Parking Lot Wedding",
+      "tmdb_air_date": "2020-04-21",
+      "ar_name": "زفاف أصدقاء موقف السيارات",
+      "ar_overview": "تمهّد قصّة حبّ من بين الجمهور، ومهرجانات موسيقية، ومواقف سيارات الأجواءَ لـيؤدّي \"توماس\" و\"بين\" حفل زفاف جامحًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 102349,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81140290,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Law School Magic",
+      "tmdb_name_en": "Law School Magic",
+      "tmdb_air_date": "2020-04-21",
+      "ar_name": "سحر كلية الحقوق",
+      "ar_overview": "من خلال طالبة كلّية الحقوق، ومخلوقات فضائية، وطالب من ولاية \"ماريلاند\"، يبتكر \"توماس\" و\"بين\" صفًّا دراسيًّا مليئًا بطلّاب غريبي الطباع.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 102349,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81140291,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Dream Job",
+      "tmdb_name_en": "Dream Job",
+      "tmdb_air_date": "2020-04-21",
+      "ar_name": "وظيفة الأحلام",
+      "ar_overview": "يسرد شابّ من الجمهور قصّة مقابلة عمل غير معتادة، تدفع بـ\"توماس\" و\"بين\" إلى ابتكارهما لسيناريو مضحك عن مواقف غريبة أثناء البحث عن وظيفة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

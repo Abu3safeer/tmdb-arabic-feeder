@@ -1,0 +1,110 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "narcoworld-dope-stories-81169145",
+  "netflix_id": "81169145",
+  "netflix_title_en": "Narcoworld: Dope Stories",
+  "netflix_title_ar": "",
+  "tmdb_tv": 95661,
+  "tmdb_name": "Narcoworld: Dope Stories",
+  "tmdb_popularity": 0.611,
+  "tmdb_genres": [
+    "Documentary",
+    "Crime"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:07:45+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 4,
+    "disagree": 0,
+    "comparable": 4,
+    "pairs": 4,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 4,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 4,
+    "mapped": 4
+  },
+  "entries": [
+    {
+      "tmdb_tv": 95661,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 80990083,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "It's Kill or Be Killed",
+      "tmdb_name_en": "It's Kill or Be Killed",
+      "tmdb_air_date": "2019-11-22",
+      "ar_name": "إما أن تقتل أو تُقتل",
+      "ar_overview": "ينخرط مهربو \"الميثامفيتامين\" ومسؤولو إنفاذ القانون في لعبة القطّ والفأر التي تحيطها المخاطر العالية في \"فينيكس\" وعلى الحدود الأمريكية المكسيكية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 95661,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 80990526,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Greed Is a Deadly Sin",
+      "tmdb_name_en": "Greed Is a Deadly Sin",
+      "tmdb_air_date": "2019-11-22",
+      "ar_name": "الجشع خطيئة مميتة",
+      "ar_overview": "تابعوا تدفّق الحشيش المُهرّب عندما ينقله المجرمون من \"المغرب\" إلى \"فرنسا\" عبر مضيق \"جبل طارق\" مرورًا بساحل \"إسبانيا\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 95661,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 80990524,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Bullet Against Bullet",
+      "tmdb_name_en": "Bullet Against Bullet",
+      "tmdb_air_date": "2019-11-22",
+      "ar_name": "نردّ على الرصاص بالرصاص",
+      "ar_overview": "في أفقر مناطق \"ريو دي جانيرو\"، تخاطر نخبة من فرق ضبّاط الشرطة بأرواحهم، إذ يقاتلون عصابات تجارة مخدّرات وحشيّة ليس لديها ما تخسره.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 95661,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 80990523,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "I'm a Law-Abiding Citizen",
+      "tmdb_name_en": "I'm a Law-Abiding Citizen",
+      "tmdb_air_date": "2019-11-22",
+      "ar_name": "إنني مواطن يلتزم بالقانون",
+      "ar_overview": "يلقى مخدر \"إكستاسي\" رواجًا كبيرًا في المملكة المتحدة، إذ يقوم تجّار المخدّرات بتوزيعه في مهرجانات الموسيقى وحفلات الهذيان للزبائن المتلهفين.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

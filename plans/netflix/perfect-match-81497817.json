@@ -1,0 +1,757 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "perfect-match-81497817",
+  "netflix_id": "81497817",
+  "netflix_title_en": "Perfect Match",
+  "netflix_title_ar": "",
+  "tmdb_tv": 218521,
+  "tmdb_name": "Perfect Match",
+  "tmdb_popularity": 12.1707,
+  "tmdb_genres": [
+    "Reality"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:09:14+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 40,
+    "disagree": 0,
+    "comparable": 40,
+    "pairs": 40,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 40,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 40,
+    "mapped": 40
+  },
+  "entries": [
+    {
+      "tmdb_tv": 218521,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81507032,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Love Is the End Game",
+      "tmdb_name_en": "Love is the End",
+      "tmdb_air_date": "2023-02-14",
+      "ar_name": "الحبّ هو الجائزة الكبرى",
+      "ar_overview": "يجتمع عشرة نجوم عزّاب من مسلسلات واقعية شهيرة على Netflix في فيلا للبحث عن أول شركائهم، ويفضّل صديقان إعطاء الأولوية للاستراتيجية على الرومانسية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 218521,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81507033,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "It's About the Chase",
+      "tmdb_name_en": "It's About the Chase",
+      "tmdb_air_date": "2023-02-14",
+      "ar_name": "خطة تشايس",
+      "ar_overview": "يهدد متسابق جديد واثق من نفسه تركيبة الرومانسية الناشئة. وفي تحدٍّ استثنائي للتقبيل، يتبادل الأحبّاء القبل وتفاجئهم النتائج.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 218521,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81507034,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Strike a Match",
+      "tmdb_name_en": "Strike a Match",
+      "tmdb_air_date": "2023-02-14",
+      "ar_name": "تحقيق التطابق",
+      "ar_overview": "يختار الحبيبان الفائزان في التحدّي الأخير أشخاصًا آخرين للمواعدة محدثَين الجلبة بين الجميع، بينما يحتدم التوتر بين امرأتين ترغبان في الرجل نفسه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 218521,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81507035,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Unfinished Business",
+      "tmdb_name_en": "Unfinished Business",
+      "tmdb_air_date": "2023-02-14",
+      "ar_name": "مسائل معلّقة",
+      "ar_overview": "يوافق أربعة أشخاص على تبديل مفاجئ للأحبّاء، ولكن هل يؤلم ذلك مشاعرهم؟ ويجعل تحدّي المزاد الثنائيات تراهن على الانسجام في ما بينها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 218521,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 81507036,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Blind-Sided",
+      "tmdb_name_en": "Blind-Sided",
+      "tmdb_air_date": "2023-02-21",
+      "ar_name": "مفاجأة قاسية",
+      "ar_overview": "بعد جولة كاشفة للحقائق من المواعدات الجديدة، ينفصل ثنائي يبدو شديد الترابط بينما يقرر آخر إعادة المطابقة للمحاولة مرة ثانية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 218521,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 81507037,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "Love Is Savage",
+      "tmdb_name_en": "Love is Savage",
+      "tmdb_air_date": "2023-02-21",
+      "ar_name": "الحبّ قاسٍ",
+      "ar_overview": "تشتعل شرارات الموعد الغرامي الأول أثناء الاستجمام في منتجع صحّي وتنطفئ خلال جلسة تذوّق للنبيذ، وتتنافس الثنائيات على الفوز بمسابقة تتضمن إسفنجًا ممتلئًا بالماء.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 218521,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 81507038,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "Circling Back",
+      "tmdb_name_en": "Circling Back",
+      "tmdb_air_date": "2023-02-21",
+      "ar_name": "العودة إليك مجددًا!",
+      "ar_overview": "يفسد آخر حبيب لإحدى المتسابقات أجواء النعيم، وتراود الشكوك امرأتين حول مدى توافقهما مع شريكيهما فعليًّا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 218521,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 81507039,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "Mixes and Matches",
+      "tmdb_name_en": "Mixes and Matches",
+      "tmdb_air_date": "2023-02-21",
+      "ar_name": "الانسجام والتوافق",
+      "ar_overview": "للمرة الأولى في المنزل، يتآلف على الفور ثنائي مثلي محتمل خلال لقائهما الأول، بينما يتأمّل شخص تعيس الحظ في الحبّ فكرة القيام بمخاطرة كبيرة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 218521,
+      "season": 1,
+      "episode": 9,
+      "netflix_episode_id": 81597002,
+      "nf_season": 1,
+      "nf_episode": 9,
+      "nf_title_en": "Love It or Leave It",
+      "tmdb_name_en": "Love It or Leave It",
+      "tmdb_air_date": "2023-02-28",
+      "ar_name": "الحبّ أو الانفصال",
+      "ar_overview": "تعم الفوضى أرجاء الفيلا عندما يشعر الشركاء السابقون بالغيرة، وتؤدي لحظات حميمية في وقت متأخر من الليل إلى صدام. من جهة أخرى، يعاود معجبان قديمان الظهور من جديد.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 218521,
+      "season": 1,
+      "episode": 10,
+      "netflix_episode_id": 81597003,
+      "nf_season": 1,
+      "nf_episode": 10,
+      "nf_title_en": "Making Waves",
+      "tmdb_name_en": "Making Waves",
+      "tmdb_air_date": "2023-02-28",
+      "ar_name": "إثارة المشاكل",
+      "ar_overview": "يتعلم كل طرف من أطراف الثنائيات الكثير عن الطرف الآخر بينما يخوضون تحدي التوافق الأخير ويجرون محادثات صريحة في المنزل. على صعيد آخر، يجد متسابق نفسه في مواجهة الشكوك.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 218521,
+      "season": 1,
+      "episode": 11,
+      "netflix_episode_id": 81645600,
+      "nf_season": 1,
+      "nf_episode": 11,
+      "nf_title_en": "Back in the Mix",
+      "tmdb_name_en": "Back in the Mix",
+      "tmdb_air_date": "2023-02-28",
+      "ar_name": "العودة للمشاركة",
+      "ar_overview": "بعد ليلة حافلة، يستعد المنزل لاستقبال وجوه مألوفة تعود للمشاركة في حفلة من شأنها أن تختبر قوة الروابط التي تجمعهم.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 218521,
+      "season": 1,
+      "episode": 12,
+      "netflix_episode_id": 81645601,
+      "nf_season": 1,
+      "nf_episode": 12,
+      "nf_title_en": "Game, Set, Perfect Match",
+      "tmdb_name_en": "Game, Set, Perfect Match",
+      "tmdb_air_date": "2023-02-28",
+      "ar_name": "اللعبة والمجموعة والشريك المثالي",
+      "ar_overview": "تقود المواعيد الأخيرة إلى محادثات مشحونة بالعواطف ومفاجأة كبرى تسبق لحظة اتخاذ القرار النهائي... فمن هو الشريك الأمثل من بين الجميع؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 218521,
+      "season": 2,
+      "episode": 1,
+      "netflix_episode_id": 81692470,
+      "nf_season": 2,
+      "nf_episode": 1,
+      "nf_title_en": "Ready, Set, Match",
+      "tmdb_name_en": "Ready, Set, Match",
+      "tmdb_air_date": "2024-06-07",
+      "ar_name": "الاستعداد للعثور على الشريك",
+      "ar_overview": "يصل عشرة عزاب إلى \"تولوم\"، ويتعرّفون على بعضهم عبر تحديات يستخدمون فيها قطع النرد. ولاحقًا، يضع تحدٍ جسدي علاقات المغازلة الوليدة على المحك.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 218521,
+      "season": 2,
+      "episode": 2,
+      "netflix_episode_id": 81692471,
+      "nf_season": 2,
+      "nf_episode": 2,
+      "nf_title_en": "Kiss and Tell",
+      "tmdb_name_en": "Kiss and Tell",
+      "tmdb_air_date": "2024-06-07",
+      "ar_name": "تحدي التقبيل",
+      "ar_overview": "تتحضر الثنائيات لـ\"تحدي التقبيل\" الأول، ويثير موعد مفاجئ المتاعب بين شريكين، فيما يتفق ثنائيان متطابقان مع آخرين على القيام بتغيير.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 218521,
+      "season": 2,
+      "episode": 3,
+      "netflix_episode_id": 81692472,
+      "nf_season": 2,
+      "nf_episode": 3,
+      "nf_title_en": "Chaos Theory",
+      "tmdb_name_en": "Chaos Theory",
+      "tmdb_air_date": "2024-06-07",
+      "ar_name": "نظرية الفوضى",
+      "ar_overview": "تتحول \"غرفة الاجتماع\" إلى ساحة حرب عندما يُقدِم أحد الثنائيات على ما يثير البلبلة، فيما تعود سمعة أحد المتسابقين لتطارد الشريك المطابق الحالي... ومن يقوم بمواعدته حديثًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 218521,
+      "season": 2,
+      "episode": 4,
+      "netflix_episode_id": 81692473,
+      "nf_season": 2,
+      "nf_episode": 4,
+      "nf_title_en": "Truth Bombs",
+      "tmdb_name_en": "Truth Bombs",
+      "tmdb_air_date": "2024-06-07",
+      "ar_name": "قنابل الحقيقة",
+      "ar_overview": "يُختَتَم تطابق جديد بقبلة. من جهة أخرى، فيما يُختبَر المتسابقون بمدى معرفة أحدهما بالآخر. وفي سياق مختلف، يتعكر صفو أمسية أحد الثنائيات.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 218521,
+      "season": 2,
+      "episode": 5,
+      "netflix_episode_id": 81692474,
+      "nf_season": 2,
+      "nf_episode": 5,
+      "nf_title_en": "Shakeups & Breakups",
+      "tmdb_name_en": "Shakeups & Breakups",
+      "tmdb_air_date": "2024-06-07",
+      "ar_name": "تغييرات جذرية وانفصالات",
+      "ar_overview": "تتحول ليلة صعبة إلى صباح مزعج في \"غرفة الاجتماع\"، ويُقدِم المتطابقون وغير المتطابقين على خطوات جريئة حينما تراودهم الشكوك حول اهتمام مفاجئ يبديه عازب بإحدى المتسابقات.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 218521,
+      "season": 2,
+      "episode": 6,
+      "netflix_episode_id": 81692475,
+      "nf_season": 2,
+      "nf_episode": 6,
+      "nf_title_en": "Seeing Eye to Eye",
+      "tmdb_name_en": "Seeing Eye to Eye",
+      "tmdb_air_date": "2024-06-07",
+      "ar_name": "التوافق في الوجهة",
+      "ar_overview": "تتجه الثنائيات إلى الشاطئ، حيث يتم اختبار مهاراتهم في العمل الجماعي، ويوجّه أحد المتسابقين اهتمامه نحو متسابقة يكنّ لها مشاعر إعجاب قديمة، بينما تلفت قادمة جديدة الأنظار.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 218521,
+      "season": 2,
+      "episode": 7,
+      "netflix_episode_id": 81692476,
+      "nf_season": 2,
+      "nf_episode": 7,
+      "nf_title_en": "Love Is Blindfolded",
+      "tmdb_name_en": "Love Is Blindfolded",
+      "tmdb_air_date": "2024-06-14",
+      "ar_name": "الحب معصوب العينين",
+      "ar_overview": "يصبح التحلّي بالثقة وخفض درجات الحذر أمرًا في غاية الأهمية أثناء محاولة الثنائيات تخليص أنفسهم خلال أحد تحديات التوافق، فيما يثير قرار يُتَّخَذ في \"غرفة الاجتماع\" زوبعة كبيرة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 218521,
+      "season": 2,
+      "episode": 8,
+      "netflix_episode_id": 81692477,
+      "nf_season": 2,
+      "nf_episode": 8,
+      "nf_title_en": "He Said, She Said",
+      "tmdb_name_en": "He Said, She Said",
+      "tmdb_air_date": "2024-06-14",
+      "ar_name": "قيل وقال",
+      "ar_overview": "يستمتع الفتية والفتيات بيوم يقضونه منفصلين عن بعضهم بعضًا، إلا أنهم يجدون أنفسهم عرضة للتطفل والمعاكسات من قبل بعض مفسدي الحفلات... الأمر الذي يحدث مشكلة في \"تولوم\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 218521,
+      "season": 2,
+      "episode": 9,
+      "netflix_episode_id": 81692478,
+      "nf_season": 2,
+      "nf_episode": 9,
+      "nf_title_en": "To Tell the Truth",
+      "tmdb_name_en": "To Tell the Truth",
+      "tmdb_air_date": "2024-06-14",
+      "ar_name": "قول الحقيقة",
+      "ar_overview": "قبيل التصويت النهائي، يصبح مستقبل الثنائيات على المحك حين تشهد حفلة عصيبة لحظات رومانسية وأخرى درامية... فضلًا عن فُرص محتملة للانسجام في علاقات جديدة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 218521,
+      "season": 2,
+      "episode": 10,
+      "netflix_episode_id": 81692479,
+      "nf_season": 2,
+      "nf_episode": 10,
+      "nf_title_en": "Perfectly Ever After",
+      "tmdb_name_en": "Perfectly Ever After",
+      "tmdb_air_date": "2024-06-21",
+      "ar_name": "حب أبدي مثالي",
+      "ar_overview": "فيما تواجه الثنائيات المستقبل معًا، تُفضي مواعيد غرامية ساخنة إلى محادثات صعبة. ولكن من بين الثنائيات غير المتوقعة والعلاقات العابرة المتقدة، من تُراه يتوج بلقب \"الشريك المثالي\"؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 218521,
+      "season": 3,
+      "episode": 1,
+      "netflix_episode_id": 81939458,
+      "nf_season": 3,
+      "nf_episode": 1,
+      "nf_title_en": "Let's Puck",
+      "tmdb_name_en": "Let's Puck",
+      "tmdb_air_date": "2025-08-01",
+      "ar_name": "لنلعب الأقراص",
+      "ar_overview": "تشتعل شرارات الإعجاب مع وصول العزاب إلى الفيلا، إذ سرعان ما تتشكل الثنائيات من فورها. أما التحدي الأول، فيختبر مهاراتهم في العمل الجماعي... وشفاههم أيضًا!",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 218521,
+      "season": 3,
+      "episode": 2,
+      "netflix_episode_id": 81939459,
+      "nf_season": 3,
+      "nf_episode": 2,
+      "nf_title_en": "Good Vibrations",
+      "tmdb_name_en": "Good Vibrations",
+      "tmdb_air_date": "2025-08-01",
+      "ar_name": "أجواء ممتعة",
+      "ar_overview": "ينضم إلى المجموعة مشارك يُعرّف نفسه كحبيب مراوغ،,تحتدم الأجواء خلال لعبة jحدد مدى معرفة كل لاعب بشريكه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 218521,
+      "season": 3,
+      "episode": 3,
+      "netflix_episode_id": 81939460,
+      "nf_season": 3,
+      "nf_episode": 3,
+      "nf_title_en": "Lip Service",
+      "tmdb_name_en": "Lip Service",
+      "tmdb_air_date": "2025-08-01",
+      "ar_name": "الكلام المعسول",
+      "ar_overview": "ثمة لقاء جديد ومفاجئ بين مشاركَيْن عازبين كانا يتواعدان في الماضي يثير مشاعر معقدة، فيما يعود لاحقًا تحدي الانسجام والتوافق الفاضح.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 218521,
+      "season": 3,
+      "episode": 4,
+      "netflix_episode_id": 81939461,
+      "nf_season": 3,
+      "nf_episode": 4,
+      "nf_title_en": "Ultimate Temptation",
+      "tmdb_name_en": "Ultimate Temptation",
+      "tmdb_air_date": "2025-08-01",
+      "ar_name": "غواية في أبهى صورها",
+      "ar_overview": "ينجرف الكبرياء المجروح والإدراكات المزعجة في دوامة بعد تحدي التقبيل، ومع تتأجج مشاعر الحب لدى بعض المشاركين، يتزايد القلق والتوتر.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 218521,
+      "season": 3,
+      "episode": 5,
+      "netflix_episode_id": 81939462,
+      "nf_season": 3,
+      "nf_episode": 5,
+      "nf_title_en": "The Ex-Factor",
+      "tmdb_name_en": "The Ex-Factor",
+      "tmdb_air_date": "2025-08-01",
+      "ar_name": "عودة الحبيب الأول",
+      "ar_overview": "ينضم إلى المنزل مشارك سابق ينوي إنهاء بعض الأمور العالقة، فيما ترجح الكفة لصالح الفتيات أمام احتمال إقصاء رجلين. وربما يبدو حلّ الأمور هو الصواب، لكن أتُراه يستحق الخروج من اللعبة؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 218521,
+      "season": 3,
+      "episode": 6,
+      "netflix_episode_id": 81939463,
+      "nf_season": 3,
+      "nf_episode": 6,
+      "nf_title_en": "Double Trouble",
+      "tmdb_name_en": "Double Trouble",
+      "tmdb_air_date": "2025-08-01",
+      "ar_name": "متاعب لا حصر لها",
+      "ar_overview": "ينقلب الحال في الفيلا رأسًا على عقب بعد تغيّر صادم في غرفة الاجتماعات، وثمة خيارات جديدة تثير الشكوك حول العلاقات الحالية، والإغراءات التي تتجاوز كل الحدود.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 218521,
+      "season": 3,
+      "episode": 7,
+      "netflix_episode_id": 81939464,
+      "nf_season": 3,
+      "nf_episode": 7,
+      "nf_title_en": "Thighs and Lies",
+      "tmdb_name_en": "Thighs and Lies",
+      "tmdb_air_date": "2025-08-08",
+      "ar_name": "أجساد وأكاذيب",
+      "ar_overview": "تتزايد المشاكل في \"تولوم\" حين يفترق الرجال والنساء للاختلاط مع عازبين آخرين، فيما يؤثر الانسجام والانجذاب على الحكم خلال لعبة \"الصراحة أم التحدّي\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 218521,
+      "season": 3,
+      "episode": 8,
+      "netflix_episode_id": 81939465,
+      "nf_season": 3,
+      "nf_episode": 8,
+      "nf_title_en": "Forgive Him or Forget Him",
+      "tmdb_name_en": "Forgive Him or Forget Him",
+      "tmdb_air_date": "2025-08-08",
+      "ar_name": "سامحيه أو انسيه",
+      "ar_overview": "تدفع بعض التصرفات السيئة والحدود غير الواضحة عددًا من الأشخاص لتصحيح الأمور، لكن أيتعلق الأمر بالتعافي حقًا أم أنه مجرد رغبة في العودة إلى المنزل؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 218521,
+      "season": 3,
+      "episode": 9,
+      "netflix_episode_id": 81939466,
+      "nf_season": 3,
+      "nf_episode": 9,
+      "nf_title_en": "Split it or Quit it",
+      "tmdb_name_en": "Split it or Quit it",
+      "tmdb_air_date": "2025-08-08",
+      "ar_name": "انفصال أو انسحاب",
+      "ar_overview": "أيمكن لحب قديم أن يعود إلى اللعبة ولو بعد حين؟ تخيّم الغيرة والمشاحنات على الأجواء أثناء محاولة كل مشارك فهم مشاعره المشوّشة خلال الحفلة الأخيرة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 218521,
+      "season": 3,
+      "episode": 10,
+      "netflix_episode_id": 81939467,
+      "nf_season": 3,
+      "nf_episode": 10,
+      "nf_title_en": "Perfectly Matched",
+      "tmdb_name_en": "Perfectly Matched",
+      "tmdb_air_date": "2025-08-15",
+      "ar_name": "التطابق المثالي",
+      "ar_overview": "تتواصل الثنائيات بشكل عميق خلال المواعيد الرومانسية، فيما تلتقي لاحقًا المجموعة بأكملها لتحديد الشخص المناسب حقًا... مما يكشف بعض الأسرار خلال ذلك.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 218521,
+      "season": 4,
+      "episode": 1,
+      "netflix_episode_id": 82118657,
+      "nf_season": 4,
+      "nf_episode": 1,
+      "nf_title_en": "Bombshells & Love Bombs",
+      "tmdb_name_en": "Bombshells & Love Bombs",
+      "tmdb_air_date": "2026-05-13",
+      "ar_name": "مفاجآت وقنابل الحب",
+      "ar_overview": "أبواب الفيلا مفتوحة! تتوزع البطاقات وتتشكل الثنائيات، إذ يتقارب العزاب وتشتعل الأجواء بالمرح والمياه في تحدٍ يمتلئ بالإثارة والحماس.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 218521,
+      "season": 4,
+      "episode": 2,
+      "netflix_episode_id": 82118658,
+      "nf_season": 4,
+      "nf_episode": 2,
+      "nf_title_en": "A Tale of Two Jimmys",
+      "tmdb_name_en": "A Tale Of Two Jimmys",
+      "tmdb_air_date": "2026-05-13",
+      "ar_name": "قصة رجلين باسم \"جيمي\"",
+      "ar_overview": "تشتعل شرارة الحب والغيرة حين ينضم ثلاثة عزاب إلى المنزل، ليختاروا المواعيد الغرامية ويفككوا الثنائيات. لا أحد هنا في مأمن، والجميع عرضة للرحيل.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 218521,
+      "season": 4,
+      "episode": 3,
+      "netflix_episode_id": 82118659,
+      "nf_season": 4,
+      "nf_episode": 3,
+      "nf_title_en": "Wet and Wild",
+      "tmdb_name_en": "Wet And Wild",
+      "tmdb_air_date": "2026-05-13",
+      "ar_name": "مبلل وجريء",
+      "ar_overview": "بينما يحوّل مراوغ يُفرط في إغداق الحب اهتمامه نحو هدف جديد، تتطور الصداقة بين عازبين إلى مرحلة جديدة. ولاحقًا، يفجر \"نيك\" مفاجأة تصيب المجموعة بحالة ذهول.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 218521,
+      "season": 4,
+      "episode": 4,
+      "netflix_episode_id": 82118660,
+      "nf_season": 4,
+      "nf_episode": 4,
+      "nf_title_en": "Baddies Come In Threes",
+      "tmdb_name_en": "Baddies Come In Threes",
+      "tmdb_air_date": "2026-05-13",
+      "ar_name": "الثلاثي المثير",
+      "ar_overview": "يسيطر الحذر والتملّك على أجواء الفيلا عند انضمام ثلاثي نسائي جديد. ومع اشتعال شرارة علاقات جديدة، هل ستخمد نيران العلاقات القائمة؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 218521,
+      "season": 4,
+      "episode": 5,
+      "netflix_episode_id": 82118661,
+      "nf_season": 4,
+      "nf_episode": 5,
+      "nf_title_en": "Ex's and Woe's",
+      "tmdb_name_en": "Ex’s And Woe’s",
+      "tmdb_air_date": "2026-05-13",
+      "ar_name": "الحب القديم والمصائب",
+      "ar_overview": "هل تتبع صوت عقلك أم نبض قلبك؟ مع سيطرة الشباب على المنزل ووجود ثلاث نساء مهدّدات بالإقصاء، تصبح القرارات الصعبة على المحك.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 218521,
+      "season": 4,
+      "episode": 6,
+      "netflix_episode_id": 82118662,
+      "nf_season": 4,
+      "nf_episode": 6,
+      "nf_title_en": "Loose Lips Sink Relationships",
+      "tmdb_name_en": "Loose Lips Sink Relationships",
+      "tmdb_air_date": "2026-05-20",
+      "ar_name": "القبلات تدمّر العلاقات",
+      "ar_overview": "تضع تداعيات حفلة العزاب بعض العلاقات على المحك، بينما يعود تحدي التقبيل الشهير بمفاجأة مشاكسة وغير متوقعة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 218521,
+      "season": 4,
+      "episode": 7,
+      "netflix_episode_id": 82118663,
+      "nf_season": 4,
+      "nf_episode": 7,
+      "nf_title_en": "Split Decision",
+      "tmdb_name_en": "Split Decision",
+      "tmdb_air_date": "2026-05-20",
+      "ar_name": "قرار صعب",
+      "ar_overview": "الانجذاب أمر هام، لكنه لا يغني عن التفاهم. ومع اختبار التوافق بين الثنائيات في الحفلة الأخيرة، تنفجر المشاعر أخيرًا... فهل فات الأوان؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 218521,
+      "season": 4,
+      "episode": 8,
+      "netflix_episode_id": 82118664,
+      "nf_season": 4,
+      "nf_episode": 8,
+      "nf_title_en": "Rough Patches, Perfect Matches",
+      "tmdb_name_en": "Rough Patches, Perfect Matches",
+      "tmdb_air_date": "2026-05-27",
+      "ar_name": "عقبات وشركاء مثاليون",
+      "ar_overview": "يتعين على الثنائيات النهائية تسوية أمورهم العالقة أمام وجوه مألوفة، قبل أن تحسم لجنة من زملائهم القرار: من سيتوج بالثنائي المثالي؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "ari-shaffir-double-negative-80192842",
+  "netflix_id": "80192842",
+  "netflix_title_en": "Ari Shaffir: Double Negative",
+  "netflix_title_ar": "",
+  "tmdb_tv": 72888,
+  "tmdb_name": "Ari Shaffir: Double Negative",
+  "tmdb_popularity": 1.2523,
+  "tmdb_genres": [
+    "Comedy"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:05:46+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 2,
+    "disagree": 0,
+    "comparable": 2,
+    "pairs": 2,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 2,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 2,
+    "mapped": 2
+  },
+  "entries": [
+    {
+      "tmdb_tv": 72888,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 80192844,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Children",
+      "tmdb_name_en": "Children",
+      "tmdb_air_date": "2017-07-18",
+      "ar_name": "الأطفال",
+      "ar_overview": "محنة رعاية الأطفال هي المحور حين يناقش \"آري\" قضايا التبنّي، والبكاء المزيف، والحمل من علاقات ناشئة عبر موقع Tinder، وتشويه سمعتك كبالغ.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 72888,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 80192845,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Adulthood",
+      "tmdb_name_en": "Adulthood",
+      "tmdb_air_date": "2017-07-18",
+      "ar_name": "سنّ الرشد",
+      "ar_overview": "عدم إنجاب الأطفال أمر له منافعه... يدرك \"آري\" ذلك من رحلته إلى تايلاند، وتناوله لعقار \"نيوسبورين\"، والسعي الجسدي لاختبار نشاطه الجنسي.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

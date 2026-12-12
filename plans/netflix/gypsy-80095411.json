@@ -1,0 +1,216 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "gypsy-80095411",
+  "netflix_id": "80095411",
+  "netflix_title_en": "Gypsy",
+  "netflix_title_ar": "",
+  "tmdb_tv": 66939,
+  "tmdb_name": "Gypsy",
+  "tmdb_popularity": 7.422,
+  "tmdb_genres": [
+    "Drama"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:05:03+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 10,
+    "disagree": 0,
+    "comparable": 10,
+    "pairs": 10,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 10,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 10,
+    "mapped": 10
+  },
+  "entries": [
+    {
+      "tmdb_tv": 66939,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 80124342,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "The Rabbit Hole",
+      "tmdb_name_en": "The Rabbit Hole",
+      "tmdb_air_date": "2017-06-30",
+      "ar_name": "جحر الأرنب",
+      "ar_overview": "يتشكّل في داخل الطبيبة النفسية \"جين هولواي\"، الضجرة من حياتها الزوجية في ضواحي نيويورك، افتتانٌ سريٌ تجاه الحبيبة السابقة لأحد مرضاها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 66939,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 80124343,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Morgan Stop",
+      "tmdb_name_en": "Morgan Stop",
+      "tmdb_air_date": "2017-06-30",
+      "ar_name": "محطة مورغان",
+      "ar_overview": "بينما تبدأ \"ديان\" و\"سيدني\" في التعارف، تثير \"كلير\" المريضة منذ مدة طويلة، حنق \"جين\"، وتدخل المريضة الجديدة \"أليسون\" في دوامة من الكآبة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 66939,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 80124344,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Driftwood Lane",
+      "tmdb_name_en": "Driftwood Lane",
+      "tmdb_air_date": "2017-06-30",
+      "ar_name": "دريفتوود لاين",
+      "ar_overview": "تفاجئ \"جين\" \"مايكل\" بقضاء سهرة خارج المنزل في المدينة. وبالعودة إلى \"كونيتيكت\"، يخلق حفل عيد ميلاد \"دولي\" توترات جديدة مع ربات المنزل.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 66939,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 80124345,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "309",
+      "tmdb_name_en": "309",
+      "tmdb_air_date": "2017-06-30",
+      "ar_name": "",
+      "ar_overview": "تكشف \"جين\" أثناء توطيد علاقتها مع \"سيدني\" السبب الحقيقي وراء انتقال \"ريبيكا\"، بينما تذهب إلى أبعد الحدود لمساعدة \"أليسون\" في محنتها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 66939,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 80124346,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "The Commune",
+      "tmdb_name_en": "The Commune",
+      "tmdb_air_date": "2017-06-30",
+      "ar_name": "الزيارة",
+      "ar_overview": "تزداد ريبة \"مايكل\" في نزعة \"جين\" السرية الجديدة، وتفقد \"سيدني\" أعصابها، بينما تتثير زيارة إلى منزل \"ريبيكا\" الجديد مُفاجأةً مُذهلةً.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 66939,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 80124347,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "Vagabond Hotel",
+      "tmdb_name_en": "Vagabond Hotel",
+      "tmdb_air_date": "2017-06-30",
+      "ar_name": "فندق فاغابوند",
+      "ar_overview": "تجد \"جين\" هويتها السرية في خطر مجددًا بعد قضاء ليلة صاخبة في الخارج مع \"مايكل\"، ويضيف زائرٌ مُفاجئ مزيدًا من الضغوط في العمل.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 66939,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 80124348,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "Euphoria",
+      "tmdb_name_en": "Euphoria",
+      "tmdb_air_date": "2017-06-30",
+      "ar_name": "نشوة الفرح",
+      "ar_overview": "بينما يتجرّع \"مايكل\" و\"أليكسيس\" المشروب بشراهة في حانة أحد فنادق تكساس، تُفرِغ \"جين\" جدول أعمالها استعدادًا لخوض \"تجربة سيدني الغامرة\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 66939,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 80124349,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "Marfa",
+      "tmdb_name_en": "Marfa",
+      "tmdb_air_date": "2017-06-30",
+      "ar_name": "مارفا",
+      "ar_overview": "تثير دائرة الإشاعات في المكتب المتاعب في حياة \"مايكل\"، ويضع طلبٌ من \"كلير\" \"جين\" في موقفٍ مُحرِج، بينما تأخذ \"سيدني\" خطوة جريئة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 66939,
+      "season": 1,
+      "episode": 9,
+      "netflix_episode_id": 80124350,
+      "nf_season": 1,
+      "nf_episode": 9,
+      "nf_title_en": "Neverland",
+      "tmdb_name_en": "Neverland",
+      "tmdb_air_date": "2017-06-30",
+      "ar_name": "أرض الأحلام",
+      "ar_overview": "تدرك \"جين\" أن أحد المرضى يكذب عليها. وبينما تتمرّن \"دولي\" استعدادًا لمسرحيتها، تعاني \"جين\" من أمها المنتقدة و\"سيدني\" ضيقة الصدر.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 66939,
+      "season": 1,
+      "episode": 10,
+      "netflix_episode_id": 80124351,
+      "nf_season": 1,
+      "nf_episode": 10,
+      "nf_title_en": "Black Barn",
+      "tmdb_name_en": "Black Barn",
+      "tmdb_air_date": "2017-06-30",
+      "ar_name": "الحظيرة السوداء",
+      "ar_overview": "يبدأ عالم \"جين\" في التضارب بينما يحتفل \"سام\" بخطوبته، ويكتشف \"مايكل\" أمرًا مُثيرًا للقلق... وتعاود شخصية من الماضي الظهور مجددًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

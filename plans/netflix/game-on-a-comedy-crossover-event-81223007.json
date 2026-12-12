@@ -1,0 +1,110 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "game-on-a-comedy-crossover-event-81223007",
+  "netflix_id": "81223007",
+  "netflix_title_en": "GAME ON: A Comedy Crossover Event",
+  "netflix_title_ar": "",
+  "tmdb_tv": 107304,
+  "tmdb_name": "GAME ON: A Comedy Crossover Event",
+  "tmdb_popularity": 5.1817,
+  "tmdb_genres": [
+    "Comedy",
+    "Family"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:07:58+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 4,
+    "disagree": 0,
+    "comparable": 4,
+    "pairs": 4,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 4,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 4,
+    "mapped": 4
+  },
+  "entries": [
+    {
+      "tmdb_tv": 107304,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81131239,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "The Big Show Show: The Big Games",
+      "tmdb_name_en": "The Big Show Show: The Big Games",
+      "tmdb_air_date": "2020-08-10",
+      "ar_name": "عرض بيغ شو: الألعاب الكبرى",
+      "ar_overview": "يبذل \"بيغ شو\" وبناته قصارى جهدهم لمساعدة \"كاسي\" في الفوز على صديقة لدودة عبر سلسلة مسابقات مرحة للغاية تتنافس فيها العائلات.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 107304,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81187556,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Mr. Iglesias: Olympic Effort",
+      "tmdb_name_en": "Mr. Iglesias: Olympic Effort",
+      "tmdb_air_date": "2020-08-10",
+      "ar_name": "أستاذ أغليسياس: جهد أوليمبي",
+      "ar_overview": "في صفّ الاستعداد لاختبار التأهّل للجامعة، يشرح أستاذ \"أغليسياس\" لطلابه حقّ الامتياز وأهمية الالتزام بالقواعد، مستمدًّا إلهامه من الأولمبياد.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 107304,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81105006,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Ashley Garcia: Pasadena 2020",
+      "tmdb_name_en": "Ashley Garcia: Pasadena 2020",
+      "tmdb_air_date": "2020-08-10",
+      "ar_name": "آشلي غارسيا: باسادينا 2020",
+      "ar_overview": "يزداد التوتر حين يكافح الخال \"فيكتور\" ليستعيد ملكيته لوصفة \"بوريتو\" من مقهًى منافس في المدينة... أيمكن لسلسلة \"مباريات المقاهي\" تسوية الأمر؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 107304,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81193776,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Family Reunion: Remember the Family's Feud?",
+      "tmdb_name_en": "Family Reunion: Remember the Family's Feud?",
+      "tmdb_air_date": "2020-08-10",
+      "ar_name": "لمّ شمل أم عداء عائلي؟",
+      "ar_overview": "تشتدّ المنافسة بين آل \"ماكيلين\" وخصومهم اللدودين، آل \"ماكوي\"، في مسابقة ريف \"كولومبوس\"… إلى أن تختفي الحفيدتان.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

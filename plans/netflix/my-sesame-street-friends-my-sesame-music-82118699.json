@@ -1,0 +1,109 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "my-sesame-street-friends-my-sesame-music-82118699",
+  "netflix_id": "82118699",
+  "netflix_title_en": "My Sesame Street Friends: My Sesame Music",
+  "netflix_title_ar": "",
+  "tmdb_tv": 127305,
+  "tmdb_name": "My Sesame Street Friends",
+  "tmdb_popularity": 1.465,
+  "tmdb_genres": [
+    "Kids"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:11:10+00:00",
+  "show_match": {
+    "how": "search",
+    "name_sim": 0.75
+  },
+  "episode_match": {
+    "agree": 4,
+    "disagree": 0,
+    "comparable": 4,
+    "pairs": 4,
+    "method": "english_title"
+  },
+  "stats": {
+    "to_fill": 4,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 25,
+    "mapped": 4
+  },
+  "entries": [
+    {
+      "tmdb_tv": 127305,
+      "season": 4,
+      "episode": 10,
+      "netflix_episode_id": 82118870,
+      "nf_season": 1,
+      "nf_episode": 10,
+      "nf_title_en": "Cookies",
+      "tmdb_name_en": "Cookies",
+      "tmdb_air_date": "2020-11-12",
+      "ar_name": "البسكويت",
+      "ar_overview": "ما الشيء الذي يمكن أن يكون مقرمشًا وطريًا، لكنه لذيذ الطعم في جميع الأحوال؟ البسكويت! يغني \"وحش البسكويت\" والرفاق ألحانًا جذابة مُهداة لهذه الحلوى اللذيذة!",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 127305,
+      "season": 4,
+      "episode": 11,
+      "netflix_episode_id": 82118871,
+      "nf_season": 1,
+      "nf_episode": 11,
+      "nf_title_en": "Happy to Be Me",
+      "tmdb_name_en": "Happy to Be Me",
+      "tmdb_air_date": "2020-11-12",
+      "ar_name": "الرضا عن النفس",
+      "ar_overview": "هيّا نرقص برفقة \"ويل آي آم\" و\"مايكل بوبليه\" وبقية الرفاق في شارع \"سمسم\" فيما يحتفون بمتعة تفرّد كل إنسان بطريقته الخاصة!",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 127305,
+      "season": 11,
+      "episode": 12,
+      "netflix_episode_id": 82118885,
+      "nf_season": 1,
+      "nf_episode": 24,
+      "nf_title_en": "Birthdays",
+      "tmdb_name_en": "Birthdays",
+      "tmdb_air_date": "2022-11-03",
+      "ar_name": "أعياد الميلاد",
+      "ar_overview": "ابدؤوا الاحتفال! يستعدّ \"إلمو\" و\"كعكي\" والرفاق للاستمتاع بأغاني عيد الميلاد الجماعية بينما تعلّمهم \"روزيتا\" بعض الإسبانية.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 127305,
+      "season": 13,
+      "episode": 7,
+      "netflix_episode_id": 82118878,
+      "nf_season": 1,
+      "nf_episode": 18,
+      "nf_title_en": "Fruits and Vegetables",
+      "tmdb_name_en": "Vegetables",
+      "tmdb_air_date": "2023-11-09",
+      "ar_name": "الفاكهة والخضراوات",
+      "ar_overview": "تهلل \"آبي\" فرحًا للبروكلي، فيما يستمتع \"إلمو\" و\"غروفر\" والحروف الصوتية مع التفاح والموز. ويقضي \"غروفر\" وقتًا ممتعًا مع رفاقه الفواكه والخضروات.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

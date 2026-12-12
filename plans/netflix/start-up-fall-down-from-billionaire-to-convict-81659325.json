@@ -1,0 +1,92 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "start-up-fall-down-from-billionaire-to-convict-81659325",
+  "netflix_id": "81659325",
+  "netflix_title_en": "Start Up, Fall Down: From Billionaire to Convict",
+  "netflix_title_ar": "",
+  "tmdb_tv": 304936,
+  "tmdb_name": "Start Up, Fall Down: From Billionaire to Convict",
+  "tmdb_popularity": 0.4211,
+  "tmdb_genres": [
+    "Documentary",
+    "Crime"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:09:55+00:00",
+  "show_match": {
+    "how": "search",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 3,
+    "disagree": 0,
+    "comparable": 3,
+    "pairs": 3,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 3,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 3,
+    "mapped": 3
+  },
+  "entries": [
+    {
+      "tmdb_tv": 304936,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81702141,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Parties",
+      "tmdb_name_en": "Parties",
+      "tmdb_air_date": "2025-11-05",
+      "ar_name": "حفلات",
+      "ar_overview": "يستحضر رواد حفلات \"ميلان\" فعاليات حصرية باذخة للمدعوين فقط في \"تيرازا سينتيمينتو\"… ولكن في أكتوبر عام 2020، تتسبب حفلة السقيفة في ظهور ادعاءات مزلزلة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 304936,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81702142,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Drugs",
+      "tmdb_name_en": "Drugs",
+      "tmdb_air_date": "2025-11-05",
+      "ar_name": "مخدرات",
+      "ar_overview": "بينما تستعيد الشرطة لقطات محذوفة من كاميرات المراقبة، تُطلِق بلاغات الضحايا في \"ميلان\" و\"إيبيزا\" قضية متسعة النطاق ضد \"ألبرتو جينوفيزي\"… لتشتعل الضجة الإعلامية بعدها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 304936,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81702143,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Guilt",
+      "tmdb_name_en": "Guilt",
+      "tmdb_air_date": "2025-11-05",
+      "ar_name": "شعور بالذنب",
+      "ar_overview": "مع اقتراب المحكمة من إصدار حكم، يفحص المحققون حالة \"جينوفيزي\" النفسية، ويعود زميل سابق في الصف إلى استحضار ماضيه، ويطغى أحد المقربين بحضوره على اللقاءات الصحفية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

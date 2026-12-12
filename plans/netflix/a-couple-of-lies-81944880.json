@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "a-couple-of-lies-81944880",
+  "netflix_id": "81944880",
+  "netflix_title_en": "A Couple of Lies",
+  "netflix_title_ar": "",
+  "tmdb_tv": 336240,
+  "tmdb_name": "A Couple of Lies",
+  "tmdb_popularity": 3.5138,
+  "tmdb_genres": [
+    "Drama",
+    "Mystery"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:10:52+00:00",
+  "show_match": {
+    "how": "search",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 0,
+    "disagree": 0,
+    "comparable": 0,
+    "pairs": 4,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 4,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 4,
+    "mapped": 4
+  },
+  "entries": [
+    {
+      "tmdb_tv": 336240,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 82071349,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Episode 1",
+      "tmdb_name_en": "Episode 1",
+      "tmdb_air_date": "2026-10-30",
+      "ar_name": "",
+      "ar_overview": "يصل ثنائيان إلى \"صقلية\" وأرخبيل \"ستوكهولم\" لتبادل منزلَي عطلتيهما، لكن تفاصيل مقلقة عن مسكنيهما الجديدين تصعّب عليهما الاسترخاء.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 336240,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 82071350,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Episode 2",
+      "tmdb_name_en": "Episode 2",
+      "tmdb_air_date": "2026-10-30",
+      "ar_name": "",
+      "ar_overview": "يضع اكتشاف صادم \"كارل\" و\"هيلين\" في حالة من التوتر، بينما تساور \"سكارليت\" الشكوك بشأن \"آدم\" بعدما تفسد مفاجأة محرجة غداءهما الرومانسي في \"ستوكهولم\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 336240,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 82071351,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Episode 3",
+      "tmdb_name_en": "Episode 3",
+      "tmdb_air_date": "2026-10-30",
+      "ar_name": "",
+      "ar_overview": "مع انكشاف سرّ ظلّ طي الكتمان لمدة طويلة، يضع قرار \"هيلين\" المفاجئ \"كارل\" في موقف خطير. أمّا \"سكارليت\"، فتتلقى خبرًا مفجعًا يهزّ كيانها ويحطمها نفسيًّا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 336240,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 82071352,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Episode 4",
+      "tmdb_name_en": "Episode 4",
+      "tmdb_air_date": "2026-10-30",
+      "ar_name": "",
+      "ar_overview": "في أعقاب سلسلة من الأحداث المتصاعدة التي وقعت في \"صقلية\"، تهدّد شبكة معقدة من الأكاذيب والمكائد بكشف حقيقة مروّعة… وملطّخة بالدماء.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "50-seconds-the-fernando-baez-sosa-case-81699731",
+  "netflix_id": "81699731",
+  "netflix_title_en": "50 Seconds: The Fernando Báez Sosa Case",
+  "netflix_title_ar": "",
+  "tmdb_tv": 304849,
+  "tmdb_name": "50 Seconds: The Fernando Báez Sosa Case",
+  "tmdb_popularity": 2.2711,
+  "tmdb_genres": [
+    "Documentary",
+    "Crime"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:10:11+00:00",
+  "show_match": {
+    "how": "search",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 3,
+    "disagree": 0,
+    "comparable": 3,
+    "pairs": 3,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 3,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 3,
+    "mapped": 3
+  },
+  "entries": [
+    {
+      "tmdb_tv": 304849,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81704039,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "The End of the Summer",
+      "tmdb_name_en": "The End of Summer",
+      "tmdb_air_date": "2025-11-13",
+      "ar_name": "إجازة صيف مأساوية",
+      "ar_overview": "يسافر \"فرناندو بايز سوسا\"، في سن المراهقة، إلى وجهة سياحية أرجنتينية تدعى \"فيلا خيسيل\". لكن ما بدأ كرحلة برفقة أصدقائه المقربين ينقلب إلى حادثة مميتة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 304849,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81704040,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Three Years On Hold",
+      "tmdb_name_en": "Three Years on Hold",
+      "tmdb_air_date": "2025-11-13",
+      "ar_name": "ثلاث سنوات من الانتظار",
+      "ar_overview": "يُلقى القبض على مجموعة غوغائية من لاعبي الرغبي بتهمة ارتكاب جريمة قتل، حيث يدفع الغضب من الاعتداء العنيف على \"فرناندو\" إلى حملة تطالب بتطبيق العدالة في \"الأرجنتين\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 304849,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81704041,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Endless Night",
+      "tmdb_name_en": "Endless Night",
+      "tmdb_air_date": "2025-11-13",
+      "ar_name": "ليلة طويلة",
+      "ar_overview": "مع انعقاد المحاكمة بشأن جريمة القتل، يروي لنا المتهمون ما حدث. وفي ظل الاهتمام الوطني بالقضية، يستحضر والدا \"فرناندو\" وأصدقاؤه البصمة التي تركها في حياتهم.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

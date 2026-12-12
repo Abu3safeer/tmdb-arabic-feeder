@@ -1,0 +1,181 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "sing-on-81024999",
+  "netflix_id": "81024999",
+  "netflix_title_en": "Sing On!",
+  "netflix_title_ar": "",
+  "tmdb_tv": 109293,
+  "tmdb_name": "Sing On!",
+  "tmdb_popularity": 1.578,
+  "tmdb_genres": [
+    "Reality"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:07:01+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 8,
+    "disagree": 0,
+    "comparable": 8,
+    "pairs": 8,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 8,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 8,
+    "mapped": 8
+  },
+  "entries": [
+    {
+      "tmdb_tv": 109293,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81054154,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Party Playlist",
+      "tmdb_name_en": "Party Playlist",
+      "tmdb_air_date": "2020-09-16",
+      "ar_name": "قائمة أغاني الحفلات",
+      "ar_overview": "يفتتح \"تايتس\" الحفل بأغنية Can't Stop the Feeling! الحماسية، وتبدع سائقة تحت الطلب ومستشارة تقنية في أغنية Moves Like Jagger.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 109293,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81054156,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Movie Night",
+      "tmdb_name_en": "Movie Night",
+      "tmdb_air_date": "2020-09-16",
+      "ar_name": "أغاني الأفلام",
+      "ar_overview": "هيّا للمرح! يتألّق بطل أكل النقانق وخبير صناعة الحيوانات من البالونات في أداء أغنية Shallow وMamma Mia أثناء التنافس للفوز بجائزة \"تايتس\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 109293,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81054155,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Chart-Toppers",
+      "tmdb_name_en": "Chart-Toppers",
+      "tmdb_air_date": "2020-09-16",
+      "ar_name": "قائمة أفضل الأغاني",
+      "ar_overview": "هل يبدع المتنافسون في أغانٍ ساحقة النجاح لـ\"ريانا\" و\"أديل\" و\"شير\"؟ قد يتقلّبون في أموال \"الدرجة الموسيقية الذهبية\" إذا قدّموا أفضل ما لديهم.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 109293,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81054153,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Love Songs",
+      "tmdb_name_en": "Love Songs",
+      "tmdb_air_date": "2020-09-16",
+      "ar_name": "أغاني الحبّ",
+      "ar_overview": "اشعروا بالحب! تَحول أنغام \"وان دايريكشين\" و\"جون ليجند\" بين المتنافسين والجائزة النقدية الكبرى… فأي بطل سيصل إلى تلك الدرجات الصوتية العالية؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 109293,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 81234760,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Rock",
+      "tmdb_name_en": "Rock",
+      "tmdb_air_date": "2020-09-16",
+      "ar_name": "أغاني الروك",
+      "ar_overview": "تريد والدة ضابط بحرية ومدربة غولف ونادلة في مطعم إثارة إعجاب \"تايتس\" أثناء تأدية قائمة أغانيه الصعبة لـ\"بون جوفي\" و\"إيروسميث\" و\"بينك\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 109293,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 81054157,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "'80s Mixtape",
+      "tmdb_name_en": "'80s Mixtape",
+      "tmdb_air_date": "2020-09-16",
+      "ar_name": "أغاني الثمانينيّات",
+      "ar_overview": "أغاني روك عاطفية تتطلّب جهدًا وسرعة فائقين، وطبول ملحمية ومشاعر تعم المكان. فما الذي قد يحدث حين تشعل رائعتا \"مادونا\" و\"كلتشر كلاب\" الأجواء؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 109293,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 81054158,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "Summer Anthems",
+      "tmdb_name_en": "Summer Anthems",
+      "tmdb_air_date": "2020-09-16",
+      "ar_name": "أناشيد الصيف",
+      "ar_overview": "يضفي ملك جمال \"كندا\" السابق ومهندس يحب العناق الإثارة على أغنية بوب شهيرة لـ\"كاتي بيري\"، وتلفت حمالتا بنطال الأنظار، فمن ينال جائزة \"تايتس\"؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 109293,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 81234759,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "Country",
+      "tmdb_name_en": "Country",
+      "tmdb_air_date": "2020-09-16",
+      "ar_name": "أغاني الكانتري",
+      "ar_overview": "مرحى! حان وقت أغاني \"الكانتري\" الرائعة… تبدأ المتعة مع \"تايتس\" حين يؤدّي المتسابقون أغاني لأساطير مثل \"ليان رايمز\" على أنغام فرقة \"تايت آس\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

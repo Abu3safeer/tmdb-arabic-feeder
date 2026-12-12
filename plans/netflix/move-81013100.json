@@ -1,0 +1,127 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "move-81013100",
+  "netflix_id": "81013100",
+  "netflix_title_en": "Move",
+  "netflix_title_ar": "",
+  "tmdb_tv": 111726,
+  "tmdb_name": "Move",
+  "tmdb_popularity": 2.4689,
+  "tmdb_genres": [
+    "Documentary"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:06:56+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 5,
+    "disagree": 0,
+    "comparable": 5,
+    "pairs": 5,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 5,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 5,
+    "mapped": 5
+  },
+  "entries": [
+    {
+      "tmdb_tv": 111726,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81075439,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Featuring Jon Boogz and Lil Buck",
+      "tmdb_name_en": "Featuring Jon Boogz and Lil Buck",
+      "tmdb_air_date": "2020-10-23",
+      "ar_name": "مع جون بوغز وليل باك",
+      "ar_overview": "اختار \"جون بوغز\" و\"ليل باك\" رقصتَي \"البوبين\" و\"الجوكين\" ليرويا للعالم قصصًا مؤثّرة ترتقي بمستوى رقص الشوارع بأسلوب فنّي مبتكر.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 111726,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81075440,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Featuring Ohad Naharin",
+      "tmdb_name_en": "Featuring Ohad Naharin",
+      "tmdb_air_date": "2020-10-23",
+      "ar_name": "مع أوهاد نهارين",
+      "ar_overview": "بابتكاره تقنية حركة الـ\"غاغا\"، يدفع مصمّم الرقصات الإسرائيلي \"أوهاد نهارين\" الجسد إلى أقصى حدود ما يمكن فعله… ومهما بلغت الأعمار!",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 111726,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81075441,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Featuring Israel Galván",
+      "tmdb_name_en": "Featuring Israel Galván",
+      "tmdb_air_date": "2020-10-23",
+      "ar_name": "مع إزرائيل غالفان",
+      "ar_overview": "بعيدًا على التقاليد والأفكار الشائعة، يعيد \"إزرائيل غالفان\" تعريف رقصة الفلامنكو ويتحدّى أعرافها فيما يخصّ المعايير الجنسية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 111726,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81075442,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Featuring Kimiko Versatile",
+      "tmdb_name_en": "Featuring Kimiko Versatile",
+      "tmdb_air_date": "2020-10-23",
+      "ar_name": "مع كيميكو من فرقة فيرستايل",
+      "ar_overview": "في نظر أهل \"جامايكا\"، \"دانسهول\" ليست تعبيرًا عن المقاومة فحسب و\"كيميكو\" من فرقة \"فيرستايل\" ليست مجرّد راقصة… وإنما رمز مؤثّر لتمكين المرأة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 111726,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 81075443,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Featuring Akram Khan",
+      "tmdb_name_en": "Featuring Akram Khan",
+      "tmdb_air_date": "2020-10-23",
+      "ar_name": "مع أكرم خان",
+      "ar_overview": "ينسج \"أكرم خان\" خيوطًا من السحر والذاكرة في رقصات \"كاثاك\" القوية الغامرة التي ترتبط بجذوره… لكنّ الحظر العالمي يُفرَض قبل أحد عروضه المهمّة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

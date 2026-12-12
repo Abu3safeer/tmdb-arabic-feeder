@@ -44,9 +44,14 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           python3 build_dashboard_data.py || echo "dashboard refresh failed (ignored)"
           git add state docs/data.json 2>/dev/null || true
+          git reset -q -- 'state/netflix_*' docs/netflix_data.json 2>/dev/null || true   # Netflix files belong to the Netflix runner
           if git diff --cached --quiet; then echo "no state changes"; exit 0; fi
           git commit -q -m "state: ${{ github.workflow }} run ${{ github.run_id }} [skip ci]"
-          for i in 1 2 3; do git push -q origin HEAD:main && exit 0; git pull -q --rebase -X theirs origin main; done
+          for i in 1 2 3 4 5; do
+            git push -q origin HEAD:main && exit 0
+            sleep $((i * 2))
+            git pull -q --rebase --autostash -X theirs origin main || git rebase --abort
+          done
           exit 1
       - name: Start the next run (self-chaining)
         if: always() && inputs.auto_chain && steps.queue.outputs.remaining != '' && steps.queue.outputs.remaining != '0' && steps.queue.outputs.filled != '0' && !contains(fromJSON('["login_failed","login_lost","rate_limited","too_many_errors"]'), steps.queue.outputs.stop)

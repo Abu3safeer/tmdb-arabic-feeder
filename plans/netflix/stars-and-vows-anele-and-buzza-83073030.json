@@ -1,0 +1,109 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "stars-and-vows-anele-and-buzza-83073030",
+  "netflix_id": "83073030",
+  "netflix_title_en": "Stars and Vows: Anele & Buzza",
+  "netflix_title_ar": "",
+  "tmdb_tv": 341603,
+  "tmdb_name": "Stars and Vows: Anele & Buzza",
+  "tmdb_popularity": 1.2821,
+  "tmdb_genres": [
+    "Reality"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:11:19+00:00",
+  "show_match": {
+    "how": "search",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 4,
+    "disagree": 0,
+    "comparable": 4,
+    "pairs": 4,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 4,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 4,
+    "mapped": 4
+  },
+  "entries": [
+    {
+      "tmdb_tv": 341603,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 82084902,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "A Wedding Is Not A Family Reunion",
+      "tmdb_name_en": "A Wedding Is Not A Family Reunion",
+      "tmdb_air_date": "2026-11-13",
+      "ar_name": "حفل الزفاف ليس لمّ شمل للعائلة",
+      "ar_overview": "فيما تدشّن \"أنيل مدودا\" و\"بازا جيمس\" احتفالات ما قبل الزفاف في \"كينيا\"، تنتظرهما خلافات عائلية عند العودة إلى أرض الوطن، وتثير خطط تجهيز موقع الحفل المذهل حالة من القلق.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 341603,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 82084903,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "A Royal, Rebellious Mess",
+      "tmdb_name_en": "A Royal, Rebellious Mess",
+      "tmdb_air_date": "2026-11-20",
+      "ar_name": "فوضى ملكية متمردة",
+      "ar_overview": "حفل هدايا زفاف باذخ للعروس، وحفل توديع عزوبية باهت للعريس، وميزانية ترتفع بسرعة. كل ذلك يزيد الضغوط مع اقتراب زفاف \"أنيل\" و\"بازا\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 341603,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 82084904,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "I Want My Dome",
+      "tmdb_name_en": "I Want My Dome",
+      "tmdb_air_date": "2026-11-27",
+      "ar_name": "أريد قبّتي",
+      "ar_overview": "لم تجهز القبة بعد، وليس ثمة خطة بديلة! ومع تبقّي يومين على الزفاف، تصل \"أنيلي\" و\"بازا\" والمدعوون إلى \"ستيلينبوش\"، فهل يكتمل تجهيز المكان الذي طالما حلم به العريسان في الوقت المحدد؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 341603,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 82084905,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Let Them Eat Cake",
+      "tmdb_name_en": "Let Them Eat Cake",
+      "tmdb_air_date": "2026-12-04",
+      "ar_name": "فليأكلوا الكعك",
+      "ar_overview": "تبلغ احتفالات \"أنيل\" و\"بازا\" ذروتها في منزل أجداده، حيث تستقبل التقاليد العائلية والملكية العروسين المتألقين في بداية فصل جديد ومشرق.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "beyond-stranger-things-80197912",
+  "netflix_id": "80197912",
+  "netflix_title_en": "Beyond Stranger Things",
+  "netflix_title_ar": "",
+  "tmdb_tv": 74851,
+  "tmdb_name": "Beyond Stranger Things",
+  "tmdb_popularity": 6.6343,
+  "tmdb_genres": [
+    "Talk",
+    "Documentary"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:05:50+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 7,
+    "disagree": 0,
+    "comparable": 7,
+    "pairs": 7,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 7,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 7,
+    "mapped": 7
+  },
+  "entries": [
+    {
+      "tmdb_tv": 74851,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 80197831,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Mind Blown",
+      "tmdb_name_en": "Mind Blown",
+      "tmdb_air_date": "2017-10-27",
+      "ar_name": "حالة من الذهول",
+      "ar_overview": "تجتمع \"ميلي بوبي براون\" و\"فين وولفهارد\" و\"شون ليفي\" والأخوان \"دافر\" لمناقشة الشخصيات الجديدة وأهم موضوعات هذا الموسم الشيّق.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 74851,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 80197832,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Mad for Max",
+      "tmdb_name_en": "Mad for Max",
+      "tmdb_air_date": "2017-10-27",
+      "ar_name": "الهوس بماكس",
+      "ar_overview": "يبقى \"شون ليفي\" والأخوان \"دافر\" للحديث عن تقنيات الثمانينيّات وثالوث حبّ المراهقين مع \"كيليب ماكلوفلين\" و\"غيتين ماتارازو\" و\"سيدي سينك\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 74851,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 80197833,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Unlikely Allies",
+      "tmdb_name_en": "Unlikely Allies",
+      "tmdb_air_date": "2017-10-27",
+      "ar_name": "حلفاء غير متوقعين",
+      "ar_overview": "ينضم \"جو كيري\" إلى \"شون ليفي\" و\"غيتين ماتارازو\" والأخوان \"دافر\" لتسليط الضوء على تطور شخصية \"ستيف\".. وشراكة الموسم الأكثر إثارة للدهشة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 74851,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 80197834,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Truth in Hawkins",
+      "tmdb_name_en": "Truth in Hawkins",
+      "tmdb_air_date": "2017-10-27",
+      "ar_name": "الحقيقة في هوكينز",
+      "ar_overview": "تحلل \"ناتاليا داير\" و\"تشارلي هيتين\" و\"جو كيري\" و\"بريت غيلمان\" تطورًا جديدًا كبيرًا في الأحداث مع لمحات من \"ديفيد هاربر\" و\"شانون بيرسر\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 74851,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 80197835,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "The AV Club",
+      "tmdb_name_en": "The AV Club",
+      "tmdb_air_date": "2017-10-27",
+      "ar_name": "نادي إيه في",
+      "ar_overview": "يناقش \"كيليب ماكلوفلين\" و\"غيتين ماتارازو\" و\"نواه شناب\" و\"راندي هيفينز\" تأثير سيد \"كلارك\"، ويشارك \"رجل العلوم\" \"بيل ناي\" و\"شون أستين\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 74851,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 80197836,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "The New Class",
+      "tmdb_name_en": "The New Class",
+      "tmdb_air_date": "2017-10-27",
+      "ar_name": "الفصل الجديد",
+      "ar_overview": "تشارك \"سيدي سينك\" و\"بريت غيلمان\" و\"ديكر مونتغمري\" و\"لينيا بيرثيلسين\" تجاربهم في صنع شخصيات جديدة في مسلسل له قاعدة جماهيرية هائلة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 74851,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 80212500,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "Closing the Gate",
+      "tmdb_name_en": "Closing the Gate",
+      "tmdb_air_date": "2017-10-27",
+      "ar_name": "إغلاق البوابة",
+      "ar_overview": "يوجّه \"جيم راش\" الممثلين وفريق العمل عبر مناقشة عميقة لنهاية الموسم وما تعنيه بالنسبة إلى مستقبل مدينة \"هوكينز\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

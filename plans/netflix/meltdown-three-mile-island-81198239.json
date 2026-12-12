@@ -1,0 +1,109 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "meltdown-three-mile-island-81198239",
+  "netflix_id": "81198239",
+  "netflix_title_en": "Meltdown: Three Mile Island",
+  "netflix_title_ar": "",
+  "tmdb_tv": 198200,
+  "tmdb_name": "Meltdown: Three Mile Island",
+  "tmdb_popularity": 1.6245,
+  "tmdb_genres": [
+    "Documentary"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:07:52+00:00",
+  "show_match": {
+    "how": "search",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 4,
+    "disagree": 0,
+    "comparable": 4,
+    "pairs": 4,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 4,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 4,
+    "mapped": 4
+  },
+  "entries": [
+    {
+      "tmdb_tv": 198200,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81241561,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "The Accident",
+      "tmdb_name_en": "The Accident",
+      "tmdb_air_date": "2022-05-04",
+      "ar_name": "الحادثة",
+      "ar_overview": "يؤدّي تعطّل محطّة عام 1979 إلى حدوث تسرّب إشعاعي وحالة من الحيرة. وبينما ينتشر الخوف، يتفاقم معه الشكّ بأنّ السُّلطات تتعمّد إخفاء الحقيقة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 198200,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81241562,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Women and Children First",
+      "tmdb_name_en": "Women and Children First",
+      "tmdb_air_date": "2022-05-04",
+      "ar_name": "النساء والأطفال أوّلًا",
+      "ar_overview": "يعصف الذعر بالمجتمع المحلّي في وقت تلوح فيه كارثة هائلة في الأفق، ويتحرّك السكّان لمواجهة السُّلطات والتظاهر ضدّ صناعة الطاقة النووية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 198200,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81241563,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "The Whistleblower",
+      "tmdb_name_en": "The Whistleblower",
+      "tmdb_air_date": "2022-05-04",
+      "ar_name": "المبلّغون عن المخالفات",
+      "ar_overview": "أثناء مهمّة تنظيف المحطّة، يزعم مطّلعون أنّ التدابير لخفض التكاليف وأساليب التهديد تحمل في طيّاتها خطرًا أسوأ بكثير من الحادثة نفسها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 198200,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81241564,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Fallout",
+      "tmdb_name_en": "Fallout",
+      "tmdb_air_date": "2022-05-04",
+      "ar_name": "التداعيات",
+      "ar_overview": "على الرغم من الانكشافات المقلقة بشأن المخالفات التي حصلت في جزيرة \"ثري مايل\" قبل وبعد الحادثة، تُصارع شركة الكهرباء لإعادة تشغيل المحطّة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

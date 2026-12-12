@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "if-i-were-luisa-sonza-81645036",
+  "netflix_id": "81645036",
+  "netflix_title_en": "If I Were Luísa Sonza",
+  "netflix_title_ar": "",
+  "tmdb_tv": 234255,
+  "tmdb_name": "If I Were Luísa Sonza",
+  "tmdb_popularity": 0.8075,
+  "tmdb_genres": [
+    "Documentary"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:09:52+00:00",
+  "show_match": {
+    "how": "search",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 3,
+    "disagree": 0,
+    "comparable": 3,
+    "pairs": 3,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 3,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 3,
+    "mapped": 3
+  },
+  "entries": [
+    {
+      "tmdb_tv": 234255,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81675083,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "The World Is a Mill",
+      "tmdb_name_en": "The World Is a Mill",
+      "tmdb_air_date": "2023-12-13",
+      "ar_name": "العالم مطحنة",
+      "ar_overview": "تبوح \"لويزا\" بما يعتمل داخلها حول انطلاقتها في عالم موسيقى البوب، والتأثير الشديد الذي لوسائل التواصل الاجتماعي على علاقتها بـ\"ويندرسون نونيز\"، الممثّل وزوجها السابق.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 234255,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81675084,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "I'm My Own Worst Hater",
+      "tmdb_name_en": "I'm My Own Worst Hater",
+      "tmdb_air_date": "2023-12-13",
+      "ar_name": "أنا عدوة لنفسي",
+      "ar_overview": "كيف يمكن للإنسان أن يتخطى مرحلة السقوط؟ تستغرق \"لويزا\" في ذكريات إصدار ألبوم \"Doce 22\" وتتحدث عن فترة مثيرة للجدل في حياتها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 234255,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81675085,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Intimate Scandal",
+      "tmdb_name_en": "Intimate Scandal",
+      "tmdb_air_date": "2023-12-13",
+      "ar_name": "خزي عاطفي",
+      "ar_overview": "إصابة بالغة تجبر \"لويزا\" على التزام الصمت لمدة عشرين يومًا، ثم تنطلق في رحلة إلى \"لوس أنجلوس\" للعمل على ألبومها وتحقيق حلم قديم لطالما كانت تتمناه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

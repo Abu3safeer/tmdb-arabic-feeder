@@ -1,0 +1,742 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "mako-mermaids-an-h2o-adventure-70281343",
+  "netflix_id": "70281343",
+  "netflix_title_en": "Mako Mermaids: An H2O Adventure",
+  "netflix_title_ar": "",
+  "tmdb_tv": 42025,
+  "tmdb_name": "Mako: Island of Secrets",
+  "tmdb_popularity": 12.9743,
+  "tmdb_genres": [
+    "Comedy",
+    "Sci-Fi & Fantasy",
+    "Drama",
+    "Action & Adventure"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:04:25+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 0.58
+  },
+  "episode_match": {
+    "agree": 39,
+    "disagree": 0,
+    "comparable": 39,
+    "pairs": 39,
+    "method": "season_episode"
+  },
+  "stats": {
+    "to_fill": 39,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 39,
+    "mapped": 39
+  },
+  "entries": [
+    {
+      "tmdb_tv": 42025,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 70275672,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Outcasts",
+      "tmdb_name_en": "Outcasts",
+      "tmdb_air_date": "2013-07-26",
+      "ar_name": "منبوذات",
+      "ar_overview": "خلال اكتمال القمر، يقع صبي أرضي يُدعى \"زاك\" في \"بركة القمر\" حيث تحوّله قوة القمر إلى حوري بحر.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 42025,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 70275673,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Getting Legs",
+      "tmdb_name_en": "Getting Legs",
+      "tmdb_air_date": "2013-08-02",
+      "ar_name": "الحصول على سيقان",
+      "ar_overview": "يجب على \"سيرينا\" و \"ليلى\" و \"نيكسي\" تحويل \"زاك\" إلى صبي أرضي. وباستخدام \"خاتم القمر\"، يحصلن على سيقان للخروج على الشاطئ وبدء مهمتهن.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 42025,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 70275674,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Meeting Rita",
+      "tmdb_name_en": "Meeting Rita",
+      "tmdb_air_date": "2013-08-09",
+      "ar_name": "مقابلة ريتا",
+      "ar_overview": "تتبع \"سيرينا\" و \"ليلى\" و \"نيكسي\" \"زاك\" إلى المدرسة، لكن مديرة المدرسة تواجههن وتأخذ \"خاتم القمر\" الخاص بـ \"سيرينا\".",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 42025,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 70275675,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Lyla Alone",
+      "tmdb_name_en": "Lyla Alone",
+      "tmdb_air_date": "2013-08-16",
+      "ar_name": "ليلا وحدها",
+      "ar_overview": "عندما تسكب النادلة الشراب على \"ليلى\"، تهرع إلى الغرفة الباردة... قبل التحوّل إلى حورية بحر في لحظات!",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 42025,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 70275676,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Blizzard",
+      "tmdb_name_en": "Blizzard",
+      "tmdb_air_date": "2013-08-23",
+      "ar_name": "عاصفة ثلجية",
+      "ar_overview": "يمنع المطر الحوريات من الخروج والبحث عن \"زاك\"، وتحاول \"ليلى\" و \"سيرينا\" استخدام \"خاتم القمر\" لإيقاف المطر، لكنهما تُسببان عاصفة ثلجية.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 42025,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 70275677,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "Dolphin Tale",
+      "tmdb_name_en": "Dolphin Tale",
+      "tmdb_air_date": "2013-08-30",
+      "ar_name": "قصة دولفين",
+      "ar_overview": "يأخذ \"جو\" قاربه الجديد لتجربته في الماء، ويحدّد مستكشفُ السمك الخاص به موقعَ أحد الدلافين، لكنه يختلف عن أي دولفين رآه \"جو\" من قبل.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 42025,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 70275678,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "Zac's Pool Party",
+      "tmdb_name_en": "Zac's Pool Party",
+      "tmdb_air_date": "2013-09-06",
+      "ar_name": "حفل زاك قرب المسبح",
+      "ar_overview": "تشتدّ حدّة صراع \"زاك\" مع سرّه كحوري بحر عندما تقيم له حبيبته \"إيفي\" حفلًا على ضفاف حمام سباحة.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 42025,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 70275679,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "Zac's Return to Mako",
+      "tmdb_name_en": "Zac's Return to Mako",
+      "tmdb_air_date": "2013-09-13",
+      "ar_name": "عودة زاك إلى ماكو",
+      "ar_overview": "القمر مكتمل كالبدر وتظن حوريات البحر أنهن إذا أبعدن \"زاك\" عن ضوء القمر، فإنه سيخسر قواه ويعود إلى طبيعته الأرضية.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 42025,
+      "season": 1,
+      "episode": 9,
+      "netflix_episode_id": 70275680,
+      "nf_season": 1,
+      "nf_episode": 9,
+      "nf_title_en": "The Siren",
+      "tmdb_name_en": "The Siren",
+      "tmdb_air_date": "2013-09-20",
+      "ar_name": "الإغواء",
+      "ar_overview": "تنتاب \"ليلى\" فكرة أثناء استماعها إلى غناء \"سيرينا\": إذا غنت \"سيرينا\" \"أغنية السحر\" لـ \"زاك\"، فسوف يقع تحت تأثير سحرها.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 42025,
+      "season": 1,
+      "episode": 10,
+      "netflix_episode_id": 70275681,
+      "nf_season": 1,
+      "nf_episode": 10,
+      "nf_title_en": "Zac Returns to Mako",
+      "tmdb_name_en": "Zac Returns to Mako",
+      "tmdb_air_date": "2013-09-27",
+      "ar_name": "زاك يعود إلى ماكو",
+      "ar_overview": "تخالف \"ليلى\" نصيحة \"نيكسي\" و \"سيرينا\" وتساعد \"زاك\" في الذهاب إلى \"حمام سباحة القمر\"، لكنهما يعلقان داخله عندما يُغلق المدخل فجأة.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 42025,
+      "season": 1,
+      "episode": 11,
+      "netflix_episode_id": 70275682,
+      "nf_season": 1,
+      "nf_episode": 11,
+      "nf_title_en": "I Don't Believe in Mermaids",
+      "tmdb_name_en": "I Don't Believe in Mermaids",
+      "tmdb_air_date": "2013-10-04",
+      "ar_name": "لا أؤمن بحوريات البحر",
+      "ar_overview": "تخشى حوريات البحر من عدم قدرتهن على إقناع السرب بالعودة إلى \"ماكو\"، بينما تجد \"نيكسي\" المُحبطة نفسها على خلاف مع \"ليلى\" و \"سيرينا\".",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 42025,
+      "season": 1,
+      "episode": 12,
+      "netflix_episode_id": 70275683,
+      "nf_season": 1,
+      "nf_episode": 12,
+      "nf_title_en": "Close Call",
+      "tmdb_name_en": "Close Call",
+      "tmdb_air_date": "2013-10-11",
+      "ar_name": "نجاة بأعجوبة",
+      "ar_overview": "ترى \"سيرينا\" حوري البحر \"زاك\" وهي تجمع الصدفات على الشعاب المرجانية، لكنها لحسن الحظ تفرّ مسرعة قبل أن يتعرّف إليها.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 42025,
+      "season": 1,
+      "episode": 13,
+      "netflix_episode_id": 70275684,
+      "nf_season": 1,
+      "nf_episode": 13,
+      "nf_title_en": "Betrayal",
+      "tmdb_name_en": "Betrayal",
+      "tmdb_air_date": "2013-10-18",
+      "ar_name": "خيانة",
+      "ar_overview": "يكتمل القمر مرة أخرى في \"ماكو\" ويجب على حوريات البحر منع \"زاك\" من الحصول على الرمح ثلاثي الشعب.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 42025,
+      "season": 1,
+      "episode": 14,
+      "netflix_episode_id": 70275685,
+      "nf_season": 1,
+      "nf_episode": 14,
+      "nf_title_en": "Battlelines",
+      "tmdb_name_en": "Battlelines",
+      "tmdb_air_date": "2013-10-25",
+      "ar_name": "خطوط المعركة",
+      "ar_overview": "بعد اكتشافه أن \"سيرينا\" و \"ليلى\" و \"نيكسي\" حوريات بحر، يبدأ \"زاك\" في التساؤل عن مديرة مدرسته \"ريتا\"، وعن سبب مساعتها له.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 42025,
+      "season": 1,
+      "episode": 15,
+      "netflix_episode_id": 70275686,
+      "nf_season": 1,
+      "nf_episode": 15,
+      "nf_title_en": "Sirena's Secret",
+      "tmdb_name_en": "Sirena's Secret",
+      "tmdb_air_date": "2013-11-01",
+      "ar_name": "سر سيرينا",
+      "ar_overview": "عندما يدعو \"ديفيد\" \"سيرينا\" إلى الغناء في المقهى، تتوطد العلاقة بينهما، وتخشى \"ليلى\" و \"نيكسي\" أنها قد لا تريد العودة إلى البحر مجددًا.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 42025,
+      "season": 1,
+      "episode": 16,
+      "netflix_episode_id": 70275687,
+      "nf_season": 1,
+      "nf_episode": 16,
+      "nf_title_en": "Truce",
+      "tmdb_name_en": "Truce",
+      "tmdb_air_date": "2013-11-08",
+      "ar_name": "هدنة",
+      "ar_overview": "أثناء استعراضه لهاتفه الذكي الجديد، يصوّر \"كام\" \"زاك\" في مقطع فيديو وهو يسبح في هيئة حوري بحر.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 42025,
+      "season": 1,
+      "episode": 17,
+      "netflix_episode_id": 70275688,
+      "nf_season": 1,
+      "nf_episode": 17,
+      "nf_title_en": "Moon Ring 2",
+      "tmdb_name_en": "Moon Ring 2",
+      "tmdb_air_date": "2013-11-15",
+      "ar_name": "خاتم القمر 2",
+      "ar_overview": "يعثر \"زاك\" على \"خاتم القمر\" في أرض المحيط، وعندما يعطيه لـ \"إيفي\"، تدرك الحوريات أنه ليس خاتمًا عاديًا... ويجب عليهن استعادته.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 42025,
+      "season": 1,
+      "episode": 18,
+      "netflix_episode_id": 70275689,
+      "nf_season": 1,
+      "nf_episode": 18,
+      "nf_title_en": "The Trident Job",
+      "tmdb_name_en": "The Trident Job",
+      "tmdb_air_date": "2013-11-22",
+      "ar_name": "مهمة الرمح الثلاثي",
+      "ar_overview": "تراقب الحوريات \"زاك\" عن كثب في حفل الهالووين، لكنه يتهرب منهن بمساعدة \"كام\".",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 42025,
+      "season": 1,
+      "episode": 19,
+      "netflix_episode_id": 70275690,
+      "nf_season": 1,
+      "nf_episode": 19,
+      "nf_title_en": "Where's the On Button?",
+      "tmdb_name_en": "Where's the On Button",
+      "tmdb_air_date": "2013-11-29",
+      "ar_name": "أين مفتاح التشغيل؟",
+      "ar_overview": "يُثبت الرمح ثلاثي الشعب قوته كما توقع \"زاك\" بالضبط... لكنه لا يستطيع دفعه إلى العمل، ويتساءل ما إذا كان يحتاج إلى التفعيل بضوء القمر.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 42025,
+      "season": 1,
+      "episode": 20,
+      "netflix_episode_id": 70275691,
+      "nf_season": 1,
+      "nf_episode": 20,
+      "nf_title_en": "Nowhere to Hide",
+      "tmdb_name_en": "Nowhere to Hide",
+      "tmdb_air_date": "2013-12-06",
+      "ar_name": "لا مكان للاختباء",
+      "ar_overview": "الرمح ثلاثي الشعب فعّال وشديد الخطورة، ويجب على الحوريات انتزاعه من حوزة \"زاك\"، وهو ما يدفع \"زاك\" للبحث عن المكان الأمثل لإخفائه.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 42025,
+      "season": 1,
+      "episode": 21,
+      "netflix_episode_id": 70275692,
+      "nf_season": 1,
+      "nf_episode": 21,
+      "nf_title_en": "Aquata Returns",
+      "tmdb_name_en": "Aquata Returns",
+      "tmdb_air_date": "2013-12-13",
+      "ar_name": "أكواتا تعود",
+      "ar_overview": "تعود شقيقة \"سيرينا\"، \"أكواتا\"، إلى \"ماكو\" بأخبار سارة: السماح لـ \"سيرينا\" بالعودة إلى السرب لكن الدعوة غير موجهة إلى \"ليلى\" و \"نيكسي\".",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 42025,
+      "season": 1,
+      "episode": 22,
+      "netflix_episode_id": 70275693,
+      "nf_season": 1,
+      "nf_episode": 22,
+      "nf_title_en": "Evie Times Two",
+      "tmdb_name_en": "Evie Times Two",
+      "tmdb_air_date": "2013-12-15",
+      "ar_name": "إيفي مُكرّرة",
+      "ar_overview": "عندما يخطو قطّ \"ريتا\"، \"بوسايدون\"، في كومة من مسحوق حوريات البحر... يتحول إلى إنسان.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 42025,
+      "season": 1,
+      "episode": 23,
+      "netflix_episode_id": 70275694,
+      "nf_season": 1,
+      "nf_episode": 23,
+      "nf_title_en": "Zac's Choice",
+      "tmdb_name_en": "Zac's Choice",
+      "tmdb_air_date": "2013-12-22",
+      "ar_name": "خيار زاك",
+      "ar_overview": "ينجح \"زاك\" في العثور على الرمح ثلاثي الشعب لكن \"ليلى\" تلاحقه. وبينما هما يتعاركان سويًا للحصول عليه، تُفقد ومضة من الطاقة \"ليلى\" وعيها.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 42025,
+      "season": 1,
+      "episode": 24,
+      "netflix_episode_id": 70275695,
+      "nf_season": 1,
+      "nf_episode": 24,
+      "nf_title_en": "Trust",
+      "tmdb_name_en": "Trust",
+      "tmdb_air_date": "2013-12-29",
+      "ar_name": "ثقة",
+      "ar_overview": "عندما تحاول \"ليلى\" إحاطة \"زاك\" بالمزيد عن المحيط وتاريخ حوريات البحر، ترفض \"نيكسي\" الثقة به.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 42025,
+      "season": 1,
+      "episode": 25,
+      "netflix_episode_id": 70275696,
+      "nf_season": 1,
+      "nf_episode": 25,
+      "nf_title_en": "Betrayed",
+      "tmdb_name_en": "Betrayed",
+      "tmdb_air_date": "2014-01-05",
+      "ar_name": "ضحية الخيانة",
+      "ar_overview": "دون معرفة \"سيرينا\" و \"ليلى\"، تساعد \"نيكسي\" \"كام\" في النزول في \"حمام القمر\" لتحرير الرمح ثلاثي الشعب، لكن \"إيفي\" تصرّ على الذهاب معهما.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 42025,
+      "season": 1,
+      "episode": 26,
+      "netflix_episode_id": 70275697,
+      "nf_season": 1,
+      "nf_episode": 26,
+      "nf_title_en": "Decision Time",
+      "tmdb_name_en": "Decision Time",
+      "tmdb_air_date": "2014-01-12",
+      "ar_name": "وقت اتخاذ القرار",
+      "ar_overview": "عندما يأخذ \"كام\" الرمح ثلاثي الشعب إلى \"ماكو\" دون علم \"نيكسي\"، تدرك حوريات البحر نيّته في تحويل نفسه إلى حوري بحر ليحكم جزيرة \"ماكو\".",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 42025,
+      "season": 2,
+      "episode": 1,
+      "netflix_episode_id": 80009492,
+      "nf_season": 2,
+      "nf_episode": 1,
+      "nf_title_en": "The Seventh Cycle",
+      "tmdb_name_en": "The Seventh Cycle",
+      "tmdb_air_date": "2015-02-15",
+      "ar_name": "الدورة السابعة",
+      "ar_overview": "عندما يقرر السرب أن \"زاك\" يمثل تهديدًا ويجب عليه التخلي عن قواه، يتمّ إرسال حوريتين جديدتين، \"ميمي\" و \"أوندينا\" للتأكد من تنفيذه للأمر.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 42025,
+      "season": 2,
+      "episode": 2,
+      "netflix_episode_id": 80009493,
+      "nf_season": 2,
+      "nf_episode": 2,
+      "nf_title_en": "Sticky Situation",
+      "tmdb_name_en": "Sticky Situation",
+      "tmdb_air_date": "2015-02-22",
+      "ar_name": "موقف حرِج",
+      "ar_overview": "بعدما أصبحت \"إيفي\" حورية بحر، تجرّب \"ميمي\" و \"أوندينا\" تعويذة خطيرة لإعادتها إلى طبيعتها الأرضية مرة أخرى، لكن النتائج أقل من المرجوة.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 42025,
+      "season": 2,
+      "episode": 3,
+      "netflix_episode_id": 80009494,
+      "nf_season": 2,
+      "nf_episode": 3,
+      "nf_title_en": "Discovery",
+      "tmdb_name_en": "Discovery",
+      "tmdb_air_date": "2015-03-01",
+      "ar_name": "اكتشاف",
+      "ar_overview": "عندما يرى \"زاك\" رؤيًا قوية حول صلته بجزيرة \"ماكو\"، يزور هو والحوريات الجزيرة للتحقيق في الأمر.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 42025,
+      "season": 2,
+      "episode": 4,
+      "netflix_episode_id": 80009495,
+      "nf_season": 2,
+      "nf_episode": 4,
+      "nf_title_en": "A New Tail",
+      "tmdb_name_en": "A New Tail",
+      "tmdb_air_date": "2015-03-08",
+      "ar_name": "ذيل جديد",
+      "ar_overview": "يتحول فضول \"إيريك\" حول الفتيات وجزيرة \"ماكو\" إلى مشكلة عندما يقرر التعمّق في التحقيق.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 42025,
+      "season": 2,
+      "episode": 5,
+      "netflix_episode_id": 80009496,
+      "nf_season": 2,
+      "nf_episode": 5,
+      "nf_title_en": "Bad For Business",
+      "tmdb_name_en": "Bad For Business",
+      "tmdb_air_date": "2015-03-15",
+      "ar_name": "ضار بالأعمال",
+      "ar_overview": "عندما يقرر والد \"إيفي\" اصطحاب السياح في رحلة غوص في جزيرة \"ماكو\"، يجب على المجموعة إيجاد طريقة لتغيير رأيه.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 42025,
+      "season": 2,
+      "episode": 6,
+      "netflix_episode_id": 80009497,
+      "nf_season": 2,
+      "nf_episode": 6,
+      "nf_title_en": "Stormy Seas",
+      "tmdb_name_en": "Stormy Seas",
+      "tmdb_air_date": "2015-03-22",
+      "ar_name": "بحار عاصفة",
+      "ar_overview": "تعطي \"سيرينا\" \"إيفي\" دروسًا في حياة حورية البحر مما يثير ضيق \"أوندينا\"، بينما يحاول \"إيريك\" الوصول إلى سبب الخلاف بين \"زاك\" و \"كام\".",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 42025,
+      "season": 2,
+      "episode": 7,
+      "netflix_episode_id": 80009498,
+      "nf_season": 2,
+      "nf_episode": 7,
+      "nf_title_en": "Awakening",
+      "tmdb_name_en": "Awakening",
+      "tmdb_air_date": "2015-03-29",
+      "ar_name": "الصحوة",
+      "ar_overview": "مع اقتراب موعد اكتمال القمر، تتعرض خطة \"زاك\" لتجنب جزيرة \"ماكو\" لمشكلة عندما يصرّ والده على الذهاب في رحلة التخييم السنوية الخاصة بهم.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 42025,
+      "season": 2,
+      "episode": 8,
+      "netflix_episode_id": 80009499,
+      "nf_season": 2,
+      "nf_episode": 8,
+      "nf_title_en": "Land School",
+      "tmdb_name_en": "Land School",
+      "tmdb_air_date": "2015-04-05",
+      "ar_name": "المدرسة البرية",
+      "ar_overview": "عندما تذهب \"ميمي\" إلى المدرسة في أول أيام العام الدراسي الجديد، تخرج الأمور عن السيطرة عندما تكسر قواعد معلّم العلوم.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 42025,
+      "season": 2,
+      "episode": 9,
+      "netflix_episode_id": 80009700,
+      "nf_season": 2,
+      "nf_episode": 9,
+      "nf_title_en": "Stowaway",
+      "tmdb_name_en": "Stowaway",
+      "tmdb_air_date": "2015-04-12",
+      "ar_name": "المسافر خلسة",
+      "ar_overview": "تتبع حورية شابة \"أوندينا\" إلى جزيرة \"ماكو\" بعد اجتماع لمجلس الحوريات، وهو ما قد يتسبّب في مشكلة للسرب.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 42025,
+      "season": 2,
+      "episode": 10,
+      "netflix_episode_id": 80009701,
+      "nf_season": 2,
+      "nf_episode": 10,
+      "nf_title_en": "Keeping The Secret",
+      "tmdb_name_en": "Keeping The Secret",
+      "tmdb_air_date": "2015-04-19",
+      "ar_name": "كتمان السر",
+      "ar_overview": "عندما يرى \"ديفيد\" \"إيفي\" في الماء كحورية بحر، يعرّض هذا سر \"زاك\" والفتيات إلى الخطر... إلا إذا أقنعوا \"ديفيد\" بأنه على خطأ.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 42025,
+      "season": 2,
+      "episode": 11,
+      "netflix_episode_id": 80009702,
+      "nf_season": 2,
+      "nf_episode": 11,
+      "nf_title_en": "Only As Young As You Feel",
+      "tmdb_name_en": "Only As Young As You Feel",
+      "tmdb_air_date": "2015-04-26",
+      "ar_name": "حسب شعورك بالشباب فقط",
+      "ar_overview": "تضيف \"أوندينا\" الكثير من مستخلص قنديل البحر لغسول الجسم الخاص بـ \"ميمي\"، وتعرّض النتائج المدير \"سانتوس\" إلى مشاكل في الحديقة البحرية.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 42025,
+      "season": 2,
+      "episode": 12,
+      "netflix_episode_id": 80009703,
+      "nf_season": 2,
+      "nf_episode": 12,
+      "nf_title_en": "Supersized",
+      "tmdb_name_en": "Supersized",
+      "tmdb_air_date": "2015-05-03",
+      "ar_name": "حجم فائق",
+      "ar_overview": "عندما تفقد \"ميمي\" خاتم القمر الخاص بها في غرفة التبريد في مقهى \"أوشن\"، يثير هذا الفوضى في مشروع \"ديفيد\" وشقيقه.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 42025,
+      "season": 2,
+      "episode": 13,
+      "netflix_episode_id": 80009704,
+      "nf_season": 2,
+      "nf_episode": 13,
+      "nf_title_en": "Reunion",
+      "tmdb_name_en": "Reunion",
+      "tmdb_air_date": "2015-05-10",
+      "ar_name": "لمّ الشمل",
+      "ar_overview": "يسبح \"زاك\" و \"إيريك\" في ليلة اكتمال القمر إلى جزيرة \"ماكو\" لفتح غرفة حوري البحر، وهو ما يكشف سرًا مروعًا.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,506 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "aquarius-80026224",
+  "netflix_id": "80026224",
+  "netflix_title_en": "Aquarius",
+  "netflix_title_ar": "",
+  "tmdb_tv": 61239,
+  "tmdb_name": "Aquarius",
+  "tmdb_popularity": 10.7201,
+  "tmdb_genres": [
+    "Drama",
+    "Crime"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:04:42+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 26,
+    "disagree": 0,
+    "comparable": 26,
+    "pairs": 26,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 26,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 26,
+    "mapped": 26
+  },
+  "entries": [
+    {
+      "tmdb_tv": 61239,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 80107373,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Everybody's Been Burned",
+      "tmdb_name_en": "Everybody's Been Burned",
+      "tmdb_air_date": "2015-05-28",
+      "ar_name": "الكل احترق",
+      "ar_overview": "عندما تقع مراهقة تبلغ من العمر 16 عامًا تحت سِحر \"تشارلز مانسون\" وتختفي ليلًا، تلجأ والدتها إلى المحقق \"سام هودياك\" طلبًا للمساعدة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 61239,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 80107374,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "The Hunter Gets Captured by the Game",
+      "tmdb_name_en": "The Hunter Gets Captured by the Game",
+      "tmdb_air_date": "2015-05-28",
+      "ar_name": "الصياد تأسره اللعبة",
+      "ar_overview": "تثير جريمة قتل بدافع العنصرية تعارضًا بين \"هودياك\" و\"شايف\"، ويضغط \"تشارلي\" على \"كين كارن\" لمساعدته في اقتحام مجال الموسيقى.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 61239,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 80107375,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Never Say Never to Always",
+      "tmdb_name_en": "Never Say Never to Always",
+      "tmdb_air_date": "2015-06-04",
+      "ar_name": "لا تقل أبدًا \"أبدًا\" لدائمًا",
+      "ar_overview": "فيما يحقق \"هودياك\" في جريمة قتل تاجر مخدرات، تتسلل \"شارمين\" و\"شايف\" إلى طاقم \"مانسون\"، ويحصل \"تشارلي\" على فرصة لتسجيل مقطع تجريبي.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 61239,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 80107376,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Home Is Where You're Happy",
+      "tmdb_name_en": "Home Is Where You're Happy",
+      "tmdb_air_date": "2015-06-11",
+      "ar_name": "وطنك حيث تكون سعادتك",
+      "ar_overview": "يصل \"سام\" إلى استنتاج فيما يخص جريمة قتل \"غلادنر\"، وتحاول \"إيما\" و\"سايدي\" العودة إلى \"تشارلي\"، بينما يبدأ \"كين\" بالخروج عن السيطرة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 61239,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 80107377,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "A Change Is Gonna Come",
+      "tmdb_name_en": "A Change Is Gonna Come",
+      "tmdb_air_date": "2015-06-18",
+      "ar_name": "التغيير قادم",
+      "ar_overview": "يثير موت مراهقة سمراء التوتر بين \"النمور السوداء\" والشرطة، بينما يتقرب \"سام\" من \"غرايس\" ويكتشف ما يخطط له \"والت\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 61239,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 80107378,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "A Whiter Shade of Pale",
+      "tmdb_name_en": "A Whiter Shade of Pale",
+      "tmdb_air_date": "2015-06-25",
+      "ar_name": "درجة أفتح من الشحوب",
+      "ar_overview": "تشتبه \"غرايس\" في \"كين\"، بينما يبحث \"سام\" في أمر الهجوم على منزل \"برايان\"، وتحقق \"شارمين\" في قضية شائكة للاعب كرة قدم فاسد.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 61239,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 80107379,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "Cease to Resist",
+      "tmdb_name_en": "Cease to Resist",
+      "tmdb_air_date": "2015-07-02",
+      "ar_name": "التوقف عن المقاومة",
+      "ar_overview": "تختبر جريمة قتلِ نجم سينمائي حدودَ صبر \"برايان\"، بينما تنطلق \"إيما\" و\"سايدي\" لجلب شخصية من ماضي \"تشارلي\" إلى الواجهة مرة أخرى.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 61239,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 80107380,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "Sick City",
+      "tmdb_name_en": "Sick City",
+      "tmdb_air_date": "2015-07-09",
+      "ar_name": "مدينة مضطربة",
+      "ar_overview": "يلجأ \"سام\" لصديقة كانت تعمل في البغاء لمساعدته في التحري عن أيام \"مانسون\" كسمسار للفاحشة، ويطرأ تغيير على علاقة \"إيما\" بـ\"تشارلي\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 61239,
+      "season": 1,
+      "episode": 9,
+      "netflix_episode_id": 80107381,
+      "nf_season": 1,
+      "nf_episode": 9,
+      "nf_title_en": "Why?",
+      "tmdb_name_en": "Why?",
+      "tmdb_air_date": "2015-07-18",
+      "ar_name": "لماذا؟",
+      "ar_overview": "يثير إطلاق النار على شرطيين التوتر الشديد، ويضع \"شارمين\" في موقف عصيب، فيما يتخلص \"كين\" من بعض الأدلة الدامغة المرتبطة بـ\"تشارلي\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 61239,
+      "season": 1,
+      "episode": 10,
+      "netflix_episode_id": 80107382,
+      "nf_season": 1,
+      "nf_episode": 10,
+      "nf_title_en": "It's Alright Ma (I'm Only Bleeding)",
+      "tmdb_name_en": "It's Alright Ma (I'm Only Bleeding)",
+      "tmdb_air_date": "2015-07-25",
+      "ar_name": "لا بأس يا أمي (إنني أنزف فقط)",
+      "ar_overview": "عندما يرسل شراب مختلط \"سام\" في رحلة هلوسة غير عادية، يحاول مساعدة شرطي زميل في أزمة، بينما تجلب \"إيما\" طليقها إلى المجمّع.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 61239,
+      "season": 1,
+      "episode": 11,
+      "netflix_episode_id": 80107383,
+      "nf_season": 1,
+      "nf_episode": 11,
+      "nf_title_en": "Your Mother Should Know",
+      "tmdb_name_en": "Your Mother Should Know",
+      "tmdb_air_date": "2015-08-01",
+      "ar_name": "من المفترض أن أمك تعرف",
+      "ar_overview": "يطلب \"بانشي\" المساعدة من \"سام\"، بينما يحل \"برايان\" مشكلة تخص الأشخاص المقربين لـ \"غابو\"، ويتسبب زائر غير متوقع في إزعاج \"تشارلي\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 61239,
+      "season": 1,
+      "episode": 12,
+      "netflix_episode_id": 80107384,
+      "nf_season": 1,
+      "nf_episode": 12,
+      "nf_title_en": "(Please Let Me Love You and) It Won't Be Wrong",
+      "tmdb_name_en": "(Please Let Me Love You And) It Won't Be Wrong",
+      "tmdb_air_date": "2015-08-08",
+      "ar_name": "(أرجوك اسمح لي أن أحبك) لن يكون ذلك خطأ",
+      "ar_overview": "يعود \"برايان\" لقضية \"نوفو\"، بينما يُبرم \"سام\" اليائس صفقة مع \"كين\"، ويصور فريق تصوير الكثير من الحركة في مجمّع \"تشارلي\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 61239,
+      "season": 1,
+      "episode": 13,
+      "netflix_episode_id": 80107385,
+      "nf_season": 1,
+      "nf_episode": 13,
+      "nf_title_en": "Old Ego Is a Too Much Thing",
+      "tmdb_name_en": "Old Ego Is a Too Much Thing",
+      "tmdb_air_date": "2015-08-22",
+      "ar_name": "الذات القديمة أمر مهم",
+      "ar_overview": "يعود حادث مظلم من الماضي ليؤرّق مضجع \"كين\"، ويكافح \"سام\" لإبعاد \"والت\" عن السجن، وتُقدم \"سايدي\" على حركة يائسة للفوز برضى \"تشارلي\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 61239,
+      "season": 2,
+      "episode": 1,
+      "netflix_episode_id": 80111383,
+      "nf_season": 2,
+      "nf_episode": 1,
+      "nf_title_en": "Helter Skelter",
+      "tmdb_name_en": "Helter Skelter",
+      "tmdb_air_date": "2016-06-16",
+      "ar_name": "المنزلق",
+      "ar_overview": "بينما يحاول \"سام\" تقفّي آثار \"روي\"، يتعين على الرئيسة أن تفكر بسرعة. وتتسبب زيارة لزميل قديم في السجن في إزعاج \"تشارلي\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 61239,
+      "season": 2,
+      "episode": 2,
+      "netflix_episode_id": 80111384,
+      "nf_season": 2,
+      "nf_episode": 2,
+      "nf_title_en": "Happiness Is a Warm Gun",
+      "tmdb_name_en": "Happiness Is a Warm Gun",
+      "tmdb_air_date": "2016-06-16",
+      "ar_name": "السعادة سلاح دافئ",
+      "ar_overview": "فيما يحاول \"تشارلي\" اكتشاف خطوته التالية، يقوم بإحضار فتاة جديدة للعائلة. ويتحدث والد \"غريس\" بكل وضوح وحزم، ويتتبع \"هودياك\" دليلًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 61239,
+      "season": 2,
+      "episode": 3,
+      "netflix_episode_id": 80111385,
+      "nf_season": 2,
+      "nf_episode": 3,
+      "nf_title_en": "Why Don't We Do It in the Road?",
+      "tmdb_name_en": "Why Don't We Do It in the Road",
+      "tmdb_air_date": "2016-06-16",
+      "ar_name": "لماذا لا نفعل ذلك في الطريق؟",
+      "ar_overview": "في قسم الشرطة، يتلقّى \"هودياك\" صورة لفتاة أخرى مفقودة، ويقابل \"تشارلي\" \"تيكس واتسون\" ويكوّن انطباعًا عن \"دينيس ويلسون\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 61239,
+      "season": 2,
+      "episode": 4,
+      "netflix_episode_id": 80111386,
+      "nf_season": 2,
+      "nf_episode": 4,
+      "nf_title_en": "Revolution 1",
+      "tmdb_name_en": "Revolution 1",
+      "tmdb_air_date": "2016-06-23",
+      "ar_name": "الثورة 1",
+      "ar_overview": "في أعقاب مأساة على الصعيد الوطني، يحقق \"هودياك\" في جريمة قتل في \"واتس\" ويصطدم \"شافي\" مع النمور، فيما يحلم \"تشارلي\" بحرب بين الأعراق.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 61239,
+      "season": 2,
+      "episode": 5,
+      "netflix_episode_id": 80111387,
+      "nf_season": 2,
+      "nf_episode": 5,
+      "nf_title_en": "Everybody's Got Something to Hide Except Me and My Monkey",
+      "tmdb_name_en": "Everybody's Got Something to Hide Except Me and My Monkey",
+      "tmdb_air_date": "2016-06-30",
+      "ar_name": "الكل لديه ما يخفيه إلا أنا وقردي",
+      "ar_overview": "يترقى \"شافي\" إلى منصب محقق، بينما يتسلل \"شارمين\" إلى صفوف جماعة طلابية متطرفة، في حين تثير علاقة \"إيما\" بـ \"دينيس\" غضب \"تشارلي\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 61239,
+      "season": 2,
+      "episode": 6,
+      "netflix_episode_id": 80111388,
+      "nf_season": 2,
+      "nf_episode": 6,
+      "nf_title_en": "Revolution 9",
+      "tmdb_name_en": "Revolution 9",
+      "tmdb_air_date": "2016-07-07",
+      "ar_name": "الثورة 9",
+      "ar_overview": "يساعد \"هودياك\" صديقًا يتعرّض للابتزاز، وترغب \"غريس\" بالانغماس أكثر في السياسة، بينما يُخفي \"شافي\" سرًّا خطيرًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 61239,
+      "season": 2,
+      "episode": 7,
+      "netflix_episode_id": 80111389,
+      "nf_season": 2,
+      "nf_episode": 7,
+      "nf_title_en": "Piggies",
+      "tmdb_name_en": "Piggies",
+      "tmdb_air_date": "2016-07-14",
+      "ar_name": "خنازير",
+      "ar_overview": "تحاول \"تشارمين\" أن تمنع وقوع أعمال عنف، بينما ينقل \"تيكس\" و \"سادي\" أخبارًا غير سارة إلى \"تشارلي\"، ويستقبل \"هودياك\" زائرًا غير متوقع.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 61239,
+      "season": 2,
+      "episode": 8,
+      "netflix_episode_id": 80111390,
+      "nf_season": 2,
+      "nf_episode": 8,
+      "nf_title_en": "While My Guitar Gently Weeps",
+      "tmdb_name_en": "While My Guitar Gently Weeps",
+      "tmdb_air_date": "2016-08-27",
+      "ar_name": "بينما يبكي جيتاري برفق",
+      "ar_overview": "بينما يحقق \"هودياك\" في جريمة اصطدام وهروب مريبة، يسأله \"مانسن\" عن \"إيما\"، وتحاول \"كريستين\" مساعدة \"شافي\" ويلجأ \"كين\" لاستخدام نفوذه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 61239,
+      "season": 2,
+      "episode": 9,
+      "netflix_episode_id": 80111391,
+      "nf_season": 2,
+      "nf_episode": 9,
+      "nf_title_en": "Sexy Sadie",
+      "tmdb_name_en": "Sexy Sadie",
+      "tmdb_air_date": "2016-08-27",
+      "ar_name": "\"سادي\" المثيرة",
+      "ar_overview": "يجلب &quot;هودياك&quot; المساعدة لـ &quot;شافي&quot;، ويُعتقل &quot;كارتر&quot; ويتهم الشرطة بدسّ المخدرات وتلفيقها له، ويسقط &quot;تشارلي&quot; من دائرة اهتمامات &quot;دينيس&quot;.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 61239,
+      "season": 2,
+      "episode": 10,
+      "netflix_episode_id": 80111392,
+      "nf_season": 2,
+      "nf_episode": 10,
+      "nf_title_en": "Blackbird",
+      "tmdb_name_en": "Blackbird",
+      "tmdb_air_date": "2016-09-03",
+      "ar_name": "الشحرور",
+      "ar_overview": "يتواصل \"كين\" و \"إيما\" مجددًا، وتسرّب \"شارمين\" لـ \"هودياك\" معلومة عن كمين، وينتاب \"شارلي\" الغضب وهو يبحث عن \"دينيس\" ويصطدم مع الشرطة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 61239,
+      "season": 2,
+      "episode": 11,
+      "netflix_episode_id": 80111393,
+      "nf_season": 2,
+      "nf_episode": 11,
+      "nf_title_en": "Can You Take Me Back?",
+      "tmdb_name_en": "Can You Take Me Back?",
+      "tmdb_air_date": "2016-09-03",
+      "ar_name": "هل يمكنك إعادتي؟",
+      "ar_overview": "بينما يستقر \"كين\" في المزرعة، يأمره \"شارلي\" بأن يبذل قصارى جهده. وتندلع الفوضى العارمة في منزل \"شافي\"، وتوشك \"شارمين\" على الانهيار.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 61239,
+      "season": 2,
+      "episode": 12,
+      "netflix_episode_id": 80111394,
+      "nf_season": 2,
+      "nf_episode": 12,
+      "nf_title_en": "Mother Nature's Son",
+      "tmdb_name_en": "Mother Nature's Son",
+      "tmdb_air_date": "2016-09-10",
+      "ar_name": "ابن الطبيعة الأم",
+      "ar_overview": "يتمكن اليأس من \"تشارلي\" والعائلة عندما تنفد منهم الأموال، ويتلقى \"هودياك\" مكالمة هاتفية مقلقة، بينما يتعامل \"كين\" بقسوة مع \"غريس\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 61239,
+      "season": 2,
+      "episode": 13,
+      "netflix_episode_id": 80111395,
+      "nf_season": 2,
+      "nf_episode": 13,
+      "nf_title_en": "I Will",
+      "tmdb_name_en": "I Will",
+      "tmdb_air_date": "2016-09-10",
+      "ar_name": "سأفعل",
+      "ar_overview": "يحرز \"هودياك\" تقدمًا كبيرًا في قضية القاتل المتسلسل ويلتمس المساعدة من \"شافي\"، بينما تستعد العائلة للفوضى العارمة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

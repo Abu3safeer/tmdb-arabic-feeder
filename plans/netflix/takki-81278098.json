@@ -1,0 +1,685 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "takki-81278098",
+  "netflix_id": "81278098",
+  "netflix_title_en": "Takki",
+  "netflix_title_ar": "",
+  "tmdb_tv": 107485,
+  "tmdb_name": "Takki",
+  "tmdb_popularity": 2.3246,
+  "tmdb_genres": [
+    "Drama"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:08:12+00:00",
+  "show_match": {
+    "how": "search",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 28,
+    "disagree": 0,
+    "comparable": 28,
+    "pairs": 36,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 36,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 36,
+    "mapped": 36
+  },
+  "entries": [
+    {
+      "tmdb_tv": 107485,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81278109,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Malik Begins",
+      "tmdb_name_en": "Malik Begins",
+      "tmdb_air_date": "2012-09-20",
+      "ar_name": "مالك يباشر العمل",
+      "ar_overview": "حين تجد \"بيان\"، المدوّنة المرئية، نفسها عالقة في الشارع دون سائق يوصلها إلى وجهتها، تقبل على مضض أن يقلّها المخرج الطموح \"مالك\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 107485,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81278110,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Filming the Drug Dealers",
+      "tmdb_name_en": "Filming the Drug Dealers",
+      "tmdb_air_date": "2012-09-27",
+      "ar_name": "تصوير العصابة",
+      "ar_overview": "يسقط شيء من حقيبة \"بيان\" يثير الريبة في نفس \"ماجد\"، بينما يصبح ولد صغير يعمل في وظيفة مشبوهة موضوع تصوير فيديو \"مالك\" التالي.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 107485,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81278111,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Dealing with the Drug Dealers",
+      "tmdb_name_en": "Dealing with the Drug Dealers",
+      "tmdb_air_date": "2012-10-04",
+      "ar_name": "مواجهة الزعيم",
+      "ar_overview": "يصبّ \"ماجد\" غضبه تجاه \"بيان\" عبر شبكات التواصل الاجتماعي. وبينما يحاول \"مالك\" إنقاذ صديقيه من العصابة، يُثبت شخص غير متوقّع أنه بطل حقيقي.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 107485,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81278112,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "The Flashback",
+      "tmdb_name_en": "The Flashback",
+      "tmdb_air_date": "2012-10-11",
+      "ar_name": "عودة للماضي",
+      "ar_overview": "بينما يصارع أحد الأصدقاء الموت، يدرك الآخرون جدّيًا أن قراراتهم الأخيرة، ولا سيما قرار \"مالك\"، هي التي تسبّبت في تلك النتيجة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 107485,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 81278113,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Old Friends Return",
+      "tmdb_name_en": "Old Friends Return",
+      "tmdb_air_date": "2012-10-18",
+      "ar_name": "عودة الأصدقاء",
+      "ar_overview": "يجد \"مالك\" نفسه دون كاميرا التصوير أو أي دعم مادي من والده وبلا صديقيه، في حين يواجه \"بدر\" صعوبة في جني المال، وينضمّ صديق جديد للمجموعة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 107485,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 81278114,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "Malik's Apology",
+      "tmdb_name_en": "Malik's Apology",
+      "tmdb_air_date": "2012-10-25",
+      "ar_name": "اعتذار مالك",
+      "ar_overview": "يتلقّى \"مالك\" عرضًا من صديق قديم، ويحظى بمحادثة خاصّة مع \"بدر\" و\"عبد الله\"، فيما تسأل \"بيان\" خطيبها \"ماجد\" عن وضع علاقتهما.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 107485,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 81278115,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "Malik's Father",
+      "tmdb_name_en": "Malik's Father",
+      "tmdb_air_date": "2012-11-01",
+      "ar_name": "أبو مالك",
+      "ar_overview": "يأتي زعيم العصابة في زيارة مفاجئة، وتلقى \"بيان\" اهتمامًا في مكان عام، ويبدأ \"مالك\" العمل على مشروعه الجديد ولكن سرعان ما يعرقل \"أحمد\" خطوته.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 107485,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 81278116,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "Bayan's Bad Day",
+      "tmdb_name_en": "Bayan's Bad Day",
+      "tmdb_air_date": "2012-11-08",
+      "ar_name": "يوم سيّئ لبيان",
+      "ar_overview": "يُجري \"أحمد\" مكالمة هاتفية مُقلقة مع حبيبته، وتعلق \"بيان\" دون أن تجد مَن يوصلها مرّة أخرى، ويطرح \"ماجد\" على خطيبته سؤالًا يبدو افتراضيًّا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 107485,
+      "season": 1,
+      "episode": 9,
+      "netflix_episode_id": 81278117,
+      "nf_season": 1,
+      "nf_episode": 9,
+      "nf_title_en": "The Chill Episode",
+      "tmdb_name_en": "The Chill Episode",
+      "tmdb_air_date": "2012-11-15",
+      "ar_name": "صحبة ممتعة",
+      "ar_overview": "في حفل زفاف، تتحسّر \"بيان\" وصديقاتها على حالهنّ ويحظين ببعض المرح، فيما يناقش \"مالك\" و\"ماجد\" الطموحات المهنية ومدى تأثيرها في العلاقات.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 107485,
+      "season": 1,
+      "episode": 10,
+      "netflix_episode_id": 81278118,
+      "nf_season": 1,
+      "nf_episode": 10,
+      "nf_title_en": "Majid's Permission",
+      "tmdb_name_en": "Majid's Permission",
+      "tmdb_air_date": "2012-11-22",
+      "ar_name": "إذن ماجد",
+      "ar_overview": "يسعى \"بدر\" وراء أحلامه الفنّية، ويأتي النجاح الذي حققه مشروع \"مالك\" الأخير بعرض جديد مثير له، ولكن تشوبه عقبة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 107485,
+      "season": 1,
+      "episode": 11,
+      "netflix_episode_id": 81278119,
+      "nf_season": 1,
+      "nf_episode": 11,
+      "nf_title_en": "Touchdown in Abu Dhabi!",
+      "tmdb_name_en": "Touchdown in Abu Dahabi!",
+      "tmdb_air_date": "2012-11-29",
+      "ar_name": "هنا أبو ظبي!",
+      "ar_overview": "في \"أبو ظبي\"، ترى \"بيان\" أسلوب حياة آخر تعيشه السيّدات هناك، فيما يُعجَب \"عبد الله\" بإحدى مضيفاتهم، وتتصاعد حدّة التوتر بين \"مالك\" و\"ماجد\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 107485,
+      "season": 1,
+      "episode": 12,
+      "netflix_episode_id": 81278120,
+      "nf_season": 1,
+      "nf_episode": 12,
+      "nf_title_en": "Filming in Abu Dhabi",
+      "tmdb_name_en": "Filming in Abu Dhabi",
+      "tmdb_air_date": "2012-12-06",
+      "ar_name": "تصوير الإعلان",
+      "ar_overview": "يوجّه \"ماجد\" إنذارًا أخيرًا لـ\"مالك\". وبعد تصوير الإعلان، تُعلّم \"نائلة\" \"بيان\" قيادة السيّارة، وتصطحب الرفاق إلى أماكن سياحية في \"أبو ظبي\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 107485,
+      "season": 1,
+      "episode": 13,
+      "netflix_episode_id": 81278121,
+      "nf_season": 1,
+      "nf_episode": 13,
+      "nf_title_en": "The Missing Harddisk",
+      "tmdb_name_en": "The Missing Harddisk",
+      "tmdb_air_date": "2012-12-13",
+      "ar_name": "الهارديسك المفقود",
+      "ar_overview": "بينما يحاول \"أحمد\" مساعدة \"لمى\" في وضع عائلي، يجذب مطعمه اهتمامًا غير مرغوب فيه، فيما يبلغ التوتر بين \"مالك\" و\"ماجد\" حدّ الانفجار.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 107485,
+      "season": 1,
+      "episode": 14,
+      "netflix_episode_id": 81278122,
+      "nf_season": 1,
+      "nf_episode": 14,
+      "nf_title_en": "Ahmad's Cafe Opening",
+      "tmdb_name_en": "Ahmad's Cafe Opening",
+      "tmdb_air_date": "2012-12-20",
+      "ar_name": "الافتتاح",
+      "ar_overview": "تشارك \"لمى\" خبرًا سارًّا مع \"بيان\". وقُبيل بدء الافتتاح الكبير لمطعم \"أحمد\"، يتلقّى \"مالك\" من صديقه \"سعيد\" نصيحة تثير القلق.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 107485,
+      "season": 2,
+      "episode": 1,
+      "netflix_episode_id": 81278124,
+      "nf_season": 2,
+      "nf_episode": 1,
+      "nf_title_en": "Harddisk Is Found",
+      "tmdb_name_en": "Harddisk Is Found",
+      "tmdb_air_date": "2014-01-03",
+      "ar_name": "عودة الهارديسك",
+      "ar_overview": "ينصح \"بدر\" \"عبد الله\" بالطريقة المُثلى للتعامل مع اكتشاف ما يبدو أنّه القرص الصلب المفقود، وتشهد \"بيان\" لقاءً مُحرجًا بـ\"لمى\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 107485,
+      "season": 2,
+      "episode": 2,
+      "netflix_episode_id": 81278125,
+      "nf_season": 2,
+      "nf_episode": 2,
+      "nf_title_en": "The Abuse",
+      "tmdb_name_en": "The Abuse",
+      "tmdb_air_date": "2014-01-03",
+      "ar_name": "الإساءة",
+      "ar_overview": "تحاول \"بيان\" أن تتحدّث مع \"لمى\" عن \"أحمد\"، ويُجري \"عبد الله\" و\"بدر\" اختبارًا \"لكشف الكذب\" على \"مالك\" بعد نفي علاقته بـ\"بيان\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 107485,
+      "season": 2,
+      "episode": 3,
+      "netflix_episode_id": 81278126,
+      "nf_season": 2,
+      "nf_episode": 3,
+      "nf_title_en": "The Wrong Party",
+      "tmdb_name_en": "The Wrong Party",
+      "tmdb_air_date": "2014-01-03",
+      "ar_name": "حفلة خارج النصّ",
+      "ar_overview": "يتلقّى \"بدر\" عرضًا بإنجاز نقل أوراق كفالة والدته، فيما تثير فتاة جديدة اهتمام \"ماجد\"، وتجد \"لمى\" نفسها في موقف ضعيف.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 107485,
+      "season": 2,
+      "episode": 4,
+      "netflix_episode_id": 81278127,
+      "nf_season": 2,
+      "nf_episode": 4,
+      "nf_title_en": "Meet Maha",
+      "tmdb_name_en": "Meet Maha",
+      "tmdb_air_date": "2014-02-02",
+      "ar_name": "هذه مها",
+      "ar_overview": "تصطحب \"بيان\" \"لمى\" لزيارة امرأة قد تستطيع مساعدتها في حلّ مشاكل البيت، ويقابل \"ماجد\" \"مها\"، ويطلب \"مالك\" من \"علي\" المزيد من أعمال التصوير.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 107485,
+      "season": 2,
+      "episode": 5,
+      "netflix_episode_id": 81278128,
+      "nf_season": 2,
+      "nf_episode": 5,
+      "nf_title_en": "Bader Joins the Dark Side",
+      "tmdb_name_en": "Bader Joins the Dark Side",
+      "tmdb_air_date": "2014-02-04",
+      "ar_name": "بدر في الجانب المُظلم",
+      "ar_overview": "يتلقّى \"عبد الله\" عرضي وظيفة، ويعرف \"بدر\" ما يجب عليه فعله مقابل مساعدة \"جلال\" له، ويطرح \"ماجد\" سؤالًا حسّاسًا على \"مها\" في لقائهما الثاني.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 107485,
+      "season": 2,
+      "episode": 6,
+      "netflix_episode_id": 81278129,
+      "nf_season": 2,
+      "nf_episode": 6,
+      "nf_title_en": "Bayan's Betrayal",
+      "tmdb_name_en": "Bayan's Betrayal",
+      "tmdb_air_date": "2014-02-04",
+      "ar_name": "خيانة بيان",
+      "ar_overview": "تتسبّب فرصة مهنية في إثارة الفتنة بين \"بيان\" و\"علي\"، ويشارك \"ماجد\" قلقه من أمر يخصّ \"مها\" مع والدته، فيما تضع \"مها\" حبيبها تحت ضغط.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 107485,
+      "season": 2,
+      "episode": 7,
+      "netflix_episode_id": 81278130,
+      "nf_season": 2,
+      "nf_episode": 7,
+      "nf_title_en": "Malik and Bayan's Reunion",
+      "tmdb_name_en": "Malik and Bayan's Reunion",
+      "tmdb_air_date": "2014-03-02",
+      "ar_name": "عودة مالك وبيان",
+      "ar_overview": "تتقدّم \"بيان\" بطلب خاصّ من صاحب العمل الجديد، فيما يعود \"عبد الله\" إلى مسقط رأسه في زيارة، ويقع \"ماجد\" تحت ضغط للزواج سريعًا وبمصاريف باهظة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 107485,
+      "season": 2,
+      "episode": 8,
+      "netflix_episode_id": 81278131,
+      "nf_season": 2,
+      "nf_episode": 8,
+      "nf_title_en": "Meet Firas",
+      "tmdb_name_en": "Meet Firas",
+      "tmdb_air_date": "2014-03-04",
+      "ar_name": "هذا فراس",
+      "ar_overview": "يتقرّب حبيب \"مها\" من \"ماجد\" على غفلة منه، ويدرك \"مالك\" أنه يتعيّن عليه التنافس من أجل وظيفة المخرج، بينما تجذب \"لمى\" اهتمام رجل جديد.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 107485,
+      "season": 2,
+      "episode": 9,
+      "netflix_episode_id": 81278132,
+      "nf_season": 2,
+      "nf_episode": 9,
+      "nf_title_en": "Bader's Art Gallery Night",
+      "tmdb_name_en": "Bader's Art Gallery Night",
+      "tmdb_air_date": "2014-03-07",
+      "ar_name": "ليلة بدر الفنّية",
+      "ar_overview": "يخرج الجميع لدعم \"بدر\" في المعرض الفنّي، حيث يتساءل \"عبد الله\" عما إذا فاتته فرصة عيش قصّة حبّ، فيما يسمع \"مالك\" جدالًا بالصدفة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 107485,
+      "season": 2,
+      "episode": 10,
+      "netflix_episode_id": 81278133,
+      "nf_season": 2,
+      "nf_episode": 10,
+      "nf_title_en": "Maha's Secret",
+      "tmdb_name_en": "Maha's Secret",
+      "tmdb_air_date": "2014-03-08",
+      "ar_name": "سرّ مها",
+      "ar_overview": "تفكّر \"لمى\" في العرض المقدّم لها، ويهدّد \"ماجد\" \"مها\" لإجبارها على ذكر اسم حبيبها، ويحاول \"فراس\" اتباع نهج فنّي أثناء إخراج برنامج \"بيان\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 107485,
+      "season": 2,
+      "episode": 11,
+      "netflix_episode_id": 81278134,
+      "nf_season": 2,
+      "nf_episode": 11,
+      "nf_title_en": "The Proposal",
+      "tmdb_name_en": "The Proposal",
+      "tmdb_air_date": "2014-04-02",
+      "ar_name": "طلب الزواج",
+      "ar_overview": "ينتظر \"مالك\" ردّ \"بيان\"، ويتيح المعرض الفنّي الأخير فرصة أخرى لـ\"بدر\"، فيما يكتشف \"ماجد\" تفاصيل تفشي سرًّا في صورة \"مها\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 107485,
+      "season": 2,
+      "episode": 12,
+      "netflix_episode_id": 81278135,
+      "nf_season": 2,
+      "nf_episode": 12,
+      "nf_title_en": "Majed Meets Bayan",
+      "tmdb_name_en": "Majed Meets Bayan",
+      "tmdb_air_date": "2014-04-03",
+      "ar_name": "ماجد يقابل بيان",
+      "ar_overview": "يدرك \"ماجد\" سبب عدم سعادته، فيرتّب لقاءً خاصًّا مع \"بيان\"، فيما يواجه \"بدر\" خيارًا صعبًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 107485,
+      "season": 2,
+      "episode": 13,
+      "netflix_episode_id": 81278136,
+      "nf_season": 2,
+      "nf_episode": 13,
+      "nf_title_en": "Selfish Reasons",
+      "tmdb_name_en": "Selfish reasons",
+      "tmdb_air_date": "2014-06-04",
+      "ar_name": "أسباب أنانية",
+      "ar_overview": "حين يظهر \"مالك\" في مطعم \"أبل بيز\" ويواجه \"ماجد\"، يفقدان أعصابهما، فيما تُعلن \"تيك ون\" عن الفائز في مسابقة الإخراج، ويمرّ \"بدر\" بلحظة مرعبة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 107485,
+      "season": 2,
+      "episode": 14,
+      "netflix_episode_id": 81278137,
+      "nf_season": 2,
+      "nf_episode": 14,
+      "nf_title_en": "Majed's Evil Plan",
+      "tmdb_name_en": "Majed's Evil Plan",
+      "tmdb_air_date": "2014-06-07",
+      "ar_name": "خطّة ماجد",
+      "ar_overview": "يطلق \"ماجد\" و\"فراس\" و\"معتز\" خطّة للانتقام واسترداد خسائرهم، ممّا يؤدي إلى عواقب وخيمة لشخص واحد على وجه التحديد... تُرى من هذا الشخص؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 107485,
+      "season": 3,
+      "episode": 1,
+      "netflix_episode_id": 81278100,
+      "nf_season": 3,
+      "nf_episode": 1,
+      "nf_title_en": "Unforgivable",
+      "tmdb_name_en": "Episode 1",
+      "tmdb_air_date": "2021-10-28",
+      "ar_name": "لا يُغفر",
+      "ar_overview": "يتأمّل \"مالك\" ماضيه ويوثّقه أثناء وجوده خلف القضبان، ثمّ يُفاجأ بزيارة من رجل غامض يقدّم له فرصةً ضخمةً للانطلاق في مسيرته المهنية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 107485,
+      "season": 3,
+      "episode": 2,
+      "netflix_episode_id": 81278101,
+      "nf_season": 3,
+      "nf_episode": 2,
+      "nf_title_en": "You're Mine",
+      "tmdb_name_en": "Episode 2",
+      "tmdb_air_date": "2021-10-28",
+      "ar_name": "انت ملكي",
+      "ar_overview": "تحمل \"بيان\" خبرًا قد يؤثّر على حياتها المهنية، ويكرّس \"مالك\" طاقته في دورة كتابة نصوص الأفلام، لكنه يكتشف لاحقًا الدافع وراء دعم \"سارية\" له.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 107485,
+      "season": 3,
+      "episode": 3,
+      "netflix_episode_id": 81278102,
+      "nf_season": 3,
+      "nf_episode": 3,
+      "nf_title_en": "This Concerns You",
+      "tmdb_name_en": "Episode 3",
+      "tmdb_air_date": "2021-10-28",
+      "ar_name": "موضوع يهمّك",
+      "ar_overview": "يستمتع \"مالك\" بالتغيير الذي طرأ على مدينة \"جدة\" ويعيد صلته بأصدقائه وأعدائه السابقين، ويبدأ التوتّر حين يصرّ بعناد لينال موافقتهم على نصّه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 107485,
+      "season": 3,
+      "episode": 4,
+      "netflix_episode_id": 81278103,
+      "nf_season": 3,
+      "nf_episode": 4,
+      "nf_title_en": "Ex-con",
+      "tmdb_name_en": "Episode 4",
+      "tmdb_air_date": "2021-10-28",
+      "ar_name": "خريج سجون",
+      "ar_overview": "يعود \"أحمد\" إلى الظهور بعد سنوات نادمًا وعازمًا على استعادة \"لمى\"، ثمّ يبدأ بالتحرّي في فضيحة قديمة دمّرت حياتها وحياة \"بيان\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 107485,
+      "season": 3,
+      "episode": 5,
+      "netflix_episode_id": 81278104,
+      "nf_season": 3,
+      "nf_episode": 5,
+      "nf_title_en": "Biggest Prank of My Life",
+      "tmdb_name_en": "Episode 5",
+      "tmdb_air_date": "2021-10-28",
+      "ar_name": "أكبر مقلب في حياتي",
+      "ar_overview": "يتراجع \"مالك\" عن صنع فيلمه بعد خبر جديد رغم العرض المُغري الذي تلقّاه، وتواجه \"بيان\" \"ماجد\" غاضبةً بعد معرفتها بالحقيقة حول الفضيحة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 107485,
+      "season": 3,
+      "episode": 6,
+      "netflix_episode_id": 81278105,
+      "nf_season": 3,
+      "nf_episode": 6,
+      "nf_title_en": "Do You Want to Build or Burn Bridges?",
+      "tmdb_name_en": "Episode 6",
+      "tmdb_air_date": "2021-10-28",
+      "ar_name": "تبني ولا تهدم جسور؟",
+      "ar_overview": "يتعاون أصدقاء \"مالك\" لإقناعه بإنتاج فيلمه. وحين تبدأ التحضيرات، تتقدّم شخصيّة غير متوقّعة لتجارب الأداء. أمّا \"ماجد\"، فينحدر نحو مكان مُظلم.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 107485,
+      "season": 3,
+      "episode": 7,
+      "netflix_episode_id": 81278106,
+      "nf_season": 3,
+      "nf_episode": 7,
+      "nf_title_en": "I Finally Found You.",
+      "tmdb_name_en": "Episode 7",
+      "tmdb_air_date": "2021-10-28",
+      "ar_name": "أخيراً لقيتك",
+      "ar_overview": "تقوم المجموعة برحلة عبر الذكريات في موقع تصوير، ويتعطّل جدول العمل الضيق حين تطلب أمّ \"ماجد\" مساعدة \"بيان\" بعد فقدان ابنها للسيطرة على نفسه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 107485,
+      "season": 3,
+      "episode": 8,
+      "netflix_episode_id": 81278107,
+      "nf_season": 3,
+      "nf_episode": 8,
+      "nf_title_en": "Because You're Different",
+      "tmdb_name_en": "Episode 8",
+      "tmdb_air_date": "2021-10-28",
+      "ar_name": "لأنك غير",
+      "ar_overview": "يعود \"سارية\" لينتقم بشراسة مهدّدًا سلامة المجموعة ومشروعها بشكل يختبر مدى ولاء أفرادها، فيما تستقبل \"بيان\" مكالمة تغيّر حياتها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

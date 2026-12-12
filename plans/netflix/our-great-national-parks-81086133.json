@@ -1,0 +1,127 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "our-great-national-parks-81086133",
+  "netflix_id": "81086133",
+  "netflix_title_en": "Our Great National Parks",
+  "netflix_title_ar": "",
+  "tmdb_tv": 195258,
+  "tmdb_name": "Our Great National Parks",
+  "tmdb_popularity": 2.7171,
+  "tmdb_genres": [
+    "Documentary"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:07:24+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 5,
+    "disagree": 0,
+    "comparable": 5,
+    "pairs": 5,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 5,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 5,
+    "mapped": 5
+  },
+  "entries": [
+    {
+      "tmdb_tv": 195258,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81193599,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "A World of Wonder",
+      "tmdb_name_en": "A World Of Wonder",
+      "tmdb_air_date": "2022-04-13",
+      "ar_name": "عالم من العجائب",
+      "ar_overview": "من شواطئ أفريقيا إلى جزر اليابان والحيّد المرجاني العظيم في أستراليا... نسلّط ضوءًا خلابًا على جمال العالم الطبيعي والجامح.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 195258,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81193603,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Chilean Patagonia",
+      "tmdb_name_en": "Chilean Patagonia",
+      "tmdb_air_date": "2022-04-13",
+      "ar_name": "باتاغونيا التشيلية",
+      "ar_overview": "تصبح \"باتاغونيا التشيلية\" الرائعة، التي تحتضن 24 محمية وطنية طبيعية مميزة، بوتيرة متسارعة إحدى أكثر المناطق حصولًا على الحماية على الكوكب.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 195258,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81193601,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Tsavo, Kenya",
+      "tmdb_name_en": "Tsavo, Kenya",
+      "tmdb_air_date": "2022-04-13",
+      "ar_name": "سافو، كينيا",
+      "ar_overview": "في \"كينيا\"، تجول آلاف الفيلة في ربوع محمية \"سافو\" الوطنية، الشاسعة والأخاذة، إلى جانب أفراس النهر ووحيدات القرن وطيور أبي قرن.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 195258,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81193600,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Monterey Bay National Marine Sanctuary, USA",
+      "tmdb_name_en": "Monterey Bay National Marine Sanctuary, USA",
+      "tmdb_air_date": "2022-04-13",
+      "ar_name": "محمية خليج مونتيري البحرية الوطنية، الولايات المتحدة",
+      "ar_overview": "يحظى شاطئ \"كاليفورنيا\" النابض بالحياة بنظرة فاحصة تتأمل في توازنه المرهف والدقيق بين الحضارة البشرية والحياة البرية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 195258,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 81193602,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Gunung Leuser, Indonesia",
+      "tmdb_name_en": "Gunung Leuser, Indonesia",
+      "tmdb_air_date": "2022-04-13",
+      "ar_name": "غونونغ لوسر، إندونيسيا",
+      "ar_overview": "المحطة التالية: محمية \"غونونغ لوسر\" الوطنية بإندونيسيا، موطن بعض أكثر الكائنات عرضة للانقراض على كوكب الأرض، بما في ذلك النمر السومطري.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

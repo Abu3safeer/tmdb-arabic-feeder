@@ -1,0 +1,308 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "kota-factory-81249783",
+  "netflix_id": "81249783",
+  "netflix_title_en": "Kota Factory",
+  "netflix_title_ar": "",
+  "tmdb_tv": 89113,
+  "tmdb_name": "Kota Factory",
+  "tmdb_popularity": 8.0245,
+  "tmdb_genres": [
+    "Comedy",
+    "Drama"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:08:05+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 15,
+    "disagree": 0,
+    "comparable": 15,
+    "pairs": 15,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 15,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 15,
+    "mapped": 15
+  },
+  "entries": [
+    {
+      "tmdb_tv": 89113,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81249786,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Inventory",
+      "tmdb_name_en": "Inventory",
+      "tmdb_air_date": "2019-04-16",
+      "ar_name": "المخزون",
+      "ar_overview": "أملًا في اجتياز اختبارات دخول معهد \"آي آي تي\"، يصل الشابّ \"فايبهاف\" إلى \"كوتا\" بهدف واحد، وهو حصوله على مقعد في أفضل مركز تدريب في المدينة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 89113,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81249787,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Assembly Line",
+      "tmdb_name_en": "Assembly Line",
+      "tmdb_air_date": "2019-04-23",
+      "ar_name": "خط الإنتاج",
+      "ar_overview": "يرهق طعام المقصف والأرق وعبء الدراسة \"فايبهاف\". وحين لا تجدي نصائح صديقيه نفعًا، يقدّم الأستاذ \"جيتو\" استراتيجياته للتكيّف مع حياة الجامعة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 89113,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81249788,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Optimization",
+      "tmdb_name_en": "Optimization",
+      "tmdb_air_date": "2019-04-30",
+      "ar_name": "التحسين",
+      "ar_overview": "يواجه \"فايبهاف\" صعوبةً في صفّ الكيمياء اللاعضوية، فيضع مخطّطًا لاستبدال معلّمه… ولكن قد لا تكمن مشكلته مع هذه المادّة في مُدرّسها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 89113,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81249789,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Shutdown",
+      "tmdb_name_en": "Shutdown",
+      "tmdb_air_date": "2019-05-07",
+      "ar_name": "الإغلاق",
+      "ar_overview": "بعد حصولهم على عطلة لعدّة أيّام قبل الامتحانات، يستغلّ \"فايبهاف\" و\"مينا\" و\"أوداي\" فترة المراجعة للسعي وراء فرص عاطفية، مع تحقيق نتائج متفاوتة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 89113,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 81249790,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Overhaul",
+      "tmdb_name_en": "Overhaul",
+      "tmdb_air_date": "2019-05-14",
+      "ar_name": "التحديث",
+      "ar_overview": "يصل \"فايبهاف\" إلى مفترق طرق في رحلته الأكاديمية، ويحتار ما بين قلبه وعقله قبل اتخاذ قرار كبير بشأن خطواته القادمة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 89113,
+      "season": 2,
+      "episode": 1,
+      "netflix_episode_id": 81249792,
+      "nf_season": 2,
+      "nf_episode": 1,
+      "nf_title_en": "Reasoning",
+      "tmdb_name_en": "Reasoning",
+      "tmdb_air_date": "2021-09-24",
+      "ar_name": "تفكير منطقي",
+      "ar_overview": "تطغى الكآبة على فصولهم الدراسية الجديدة، فيشكّك \"فايبهاف\" وأقرانه في قيمة حلم \"المعهد الهندي للتكنولوجيا\" ويلتمسون الإلهام من مصدر موثوق.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 89113,
+      "season": 2,
+      "episode": 2,
+      "netflix_episode_id": 81249793,
+      "nf_season": 2,
+      "nf_episode": 2,
+      "nf_title_en": "Control System",
+      "tmdb_name_en": "Control System",
+      "tmdb_air_date": "2021-09-24",
+      "ar_name": "نظام إشراف متشدّد",
+      "ar_overview": "يجد \"فايبهاف\" صعوبة في دراسة الفيزياء، فيحاول تغيير القواعد لحضور صفوف \"جيتو\"، بينما يقلق \"مينا\" من أن تنتصر عليه هرمونات سنّ المراهقة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 89113,
+      "season": 2,
+      "episode": 3,
+      "netflix_episode_id": 81249794,
+      "nf_season": 2,
+      "nf_episode": 3,
+      "nf_title_en": "Atmospheric Pressure",
+      "tmdb_name_en": "Atmospheric Pressure",
+      "tmdb_air_date": "2021-09-24",
+      "ar_name": "الضغط يعمّ الأجواء",
+      "ar_overview": "أثناء بحث \"جيتو\" عن عاملين لمعهده يتخذ قرارات اضطرارية، وتتهرّب \"فارتيكا\" التي تفتقر للثقة بالنفس من الاختبارات التمهيدية لمعهد \"الهدّافون\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 89113,
+      "season": 2,
+      "episode": 4,
+      "netflix_episode_id": 81249795,
+      "nf_season": 2,
+      "nf_episode": 4,
+      "nf_title_en": "Repair & Maintenance",
+      "tmdb_name_en": "Repair & Maintenance",
+      "tmdb_air_date": "2021-09-24",
+      "ar_name": "معالجة المشاكل الصحّية والوقاية",
+      "ar_overview": "عندما يؤثّر مرض اليرقان على مستوى \"فايبهاف\" الدراسي، يصرّ \"جيتو\" أن يجعله يتّصل بوالدته… فهي أمله الوحيد ليتعافى سريعًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 89113,
+      "season": 2,
+      "episode": 5,
+      "netflix_episode_id": 81249796,
+      "nf_season": 2,
+      "nf_episode": 5,
+      "nf_title_en": "Packaging",
+      "tmdb_name_en": "Packaging",
+      "tmdb_air_date": "2021-09-24",
+      "ar_name": "عرض النتائج",
+      "ar_overview": "تعمّ الاحتفالات \"كوتا\" عند إعلان نتائج امتحان القبول المشترك التي تعطي \"فايبهاف\" و\"مينا\" و\"أوداي\" لمحة عن مستقبلهم، وتكشف أيضًا حقائق محزنة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 89113,
+      "season": 3,
+      "episode": 1,
+      "netflix_episode_id": 81675430,
+      "nf_season": 3,
+      "nf_episode": 1,
+      "nf_title_en": "Mission Statement",
+      "tmdb_name_en": "Mission Statement",
+      "tmdb_air_date": "2024-06-20",
+      "ar_name": "الهدف السامي",
+      "ar_overview": "يواجه \"جيتو\" صعوبة في تخطي مأساة خسارة تلميذة، ويساور \"فيابهاف\" الشك بشأن سبيله نحو النجاح حين يأتي قريبه لاعب الكريكيت لزيارة \"كوتا\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 89113,
+      "season": 3,
+      "episode": 2,
+      "netflix_episode_id": 81675431,
+      "nf_season": 3,
+      "nf_episode": 2,
+      "nf_title_en": "Fault Mitigation",
+      "tmdb_name_en": "Fault Mitigation",
+      "tmdb_air_date": "2024-06-20",
+      "ar_name": "تدارك الأخطاء",
+      "ar_overview": "في مواجهة ضائقة مالية، يبدأ \"مينا\" في إعطاء دروس خصوصية لطالب متحمس من أجل كسب نقود إضافية. وتضطر \"فارتيكا\" إلى العثور على رفيقة جديدة للمذاكرة معها بسبب سلوك \"فيابهاف\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 89113,
+      "season": 3,
+      "episode": 3,
+      "netflix_episode_id": 81675432,
+      "nf_season": 3,
+      "nf_episode": 3,
+      "nf_title_en": "Benchmarking",
+      "tmdb_name_en": "Benchmarking",
+      "tmdb_air_date": "2024-06-20",
+      "ar_name": "مقارنة مرجعية",
+      "ar_overview": "تدخل \"جيتو\" في دوامة إثر خلاف مع \"غاغان\"، ويُثقل التحضير لامتحان القبول الوطني للأهلية كاهل \"شيفانغي\"، بينما يتنافس \"فيابهاف\" و\"مينا\" على تحقيق المراكز العليا في سلسلة اختبارات.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 89113,
+      "season": 3,
+      "episode": 4,
+      "netflix_episode_id": 81675433,
+      "nf_season": 3,
+      "nf_episode": 4,
+      "nf_title_en": "Emergency Response",
+      "tmdb_name_en": "Emergency Response",
+      "tmdb_air_date": "2024-06-20",
+      "ar_name": "الاستجابة لحالة الطوارئ",
+      "ar_overview": "يتلقى \"جيتو\" عرضًا قد يؤثرعلى مستقبل معهد \"الهدافين\"، وخطأ \"أوداي\" في الحكم يؤدي إلى مشاكل عويصة، بينما يأتي ضغط الامتحانات بعواقب وخيمة على \"فيابهاف\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 89113,
+      "season": 3,
+      "episode": 5,
+      "netflix_episode_id": 81675434,
+      "nf_season": 3,
+      "nf_episode": 5,
+      "nf_title_en": "Product Delivery",
+      "tmdb_name_en": "Product Delivery",
+      "tmdb_air_date": "2024-06-20",
+      "ar_name": "الوصول إلى الهدف",
+      "ar_overview": "تكثر التضرعات وتتوالى الاستعدادات مع اقتراب العد التنازلي على الاختبار النهائي. ويعلن \"جيتو\" عن أمر يصيب طلابه بحالة ذهول.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

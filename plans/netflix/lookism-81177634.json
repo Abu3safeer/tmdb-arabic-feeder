@@ -1,0 +1,183 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "lookism-81177634",
+  "netflix_id": "81177634",
+  "netflix_title_en": "Lookism",
+  "netflix_title_ar": "",
+  "tmdb_tv": 210942,
+  "tmdb_name": "Lookism",
+  "tmdb_popularity": 6.3776,
+  "tmdb_genres": [
+    "Comedy",
+    "Drama",
+    "Animation"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:07:47+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 8,
+    "disagree": 0,
+    "comparable": 8,
+    "pairs": 8,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 8,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 8,
+    "mapped": 8
+  },
+  "entries": [
+    {
+      "tmdb_tv": 210942,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81187469,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Change",
+      "tmdb_name_en": "Change",
+      "tmdb_air_date": "2022-12-08",
+      "ar_name": "سأتغيّر",
+      "ar_overview": "بعد تحمّله لسنوات من التنمّر والاستهزاء من زملائه، ينتقل \"هيونغ سيوك بارك\" إلى حيّ آخر كي يبدأ حياة جديدة، حيث تنتظره تغييرات جذرية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 210942,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81187470,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "New Life",
+      "tmdb_name_en": "New Life",
+      "tmdb_air_date": "2022-12-08",
+      "ar_name": "حياة جديدة",
+      "ar_overview": "يحضر \"هيونغ سيوك\" إلى المدرسة بجسده الجديد نهارًا ويعمل بدوام جزئي بشخصيته الحقيقية مساءً… ليكتشف أنّ شيئًا لم يتغيّر في الحقيقة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 210942,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81187471,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Friends",
+      "tmdb_name_en": "Friends",
+      "tmdb_air_date": "2022-12-08",
+      "ar_name": "الأصدقاء",
+      "ar_overview": "يساعد طالب، يلقّب باسم \"باسكو\"، \"هيونغ سيوك\" القديم في مواجهة المتنمّرين، بينما يقضي \"هيونغ سيوك\" الجديد وقته مع أوّل مجموعة أصدقاء ينضمّ إليها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 210942,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81187472,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Mom",
+      "tmdb_name_en": "Mom",
+      "tmdb_air_date": "2022-12-08",
+      "ar_name": "أمّي",
+      "ar_overview": "تصطحب النسخة المتحوّلة من \"هيونغ سيوك\" الوالدة إلى أحد المقاهي، ويغمر \"باسكو\" غضب حادّ لكنّه مبرّر عند رؤيتهما معًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 210942,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 81187473,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Kindness",
+      "tmdb_name_en": "Kindness",
+      "tmdb_air_date": "2022-12-08",
+      "ar_name": "المعاملة الحسنة",
+      "ar_overview": "يمدّ \"هيونغ سيوك\" يد العون لزميلين يعانيان في المدرسة بينما يعرض عليه زميل غامض المساعدة والهدايا في الوقت الذي يشتدّ احتياجه إليها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 210942,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 81187474,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "Recommendation",
+      "tmdb_name_en": "Recommendation",
+      "tmdb_air_date": "2022-12-08",
+      "ar_name": "العرض",
+      "ar_overview": "يفكّر \"ديوك هوا بيون\" في المشاركة في المهرجان المدرسي، بينما يبذل زملاؤه الآخرون كلّ ما لديهم لتحطيم حلمه في أن يصبح فنّانًا في أداء الراب.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 210942,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 81187475,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "Special Training",
+      "tmdb_name_en": "Special Training",
+      "tmdb_air_date": "2022-12-08",
+      "ar_name": "تدريب خاص",
+      "ar_overview": "يُطلق \"هيونغ سيوك\" العنان لموهبته الغنائية تحت إرشاد \"ديوك هوا\" فيما يعزّز تعاونهما الموسيقي صداقتهما المزدهرة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 210942,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 81187476,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "Wall",
+      "tmdb_name_en": "Wall",
+      "tmdb_air_date": "2022-12-08",
+      "ar_name": "الجدار",
+      "ar_overview": "تحتدم أجواء المنافسة خلف الكواليس في يوم المهرجان، ويترك \"هيونغ سيوك\" و\"ديوك هوا\" ماضيهما ومخاوفهما خلفهما ليؤدّيا أغنية نابعة من القلب.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,307 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "the-politician-80241248",
+  "netflix_id": "80241248",
+  "netflix_title_en": "The Politician",
+  "netflix_title_ar": "",
+  "tmdb_tv": 83127,
+  "tmdb_name": "The Politician",
+  "tmdb_popularity": 11.3383,
+  "tmdb_genres": [
+    "Comedy"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:06:30+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 15,
+    "disagree": 0,
+    "comparable": 15,
+    "pairs": 15,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 15,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 15,
+    "mapped": 15
+  },
+  "entries": [
+    {
+      "tmdb_tv": 83127,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 80242983,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Pilot",
+      "tmdb_name_en": "Pilot",
+      "tmdb_air_date": "2019-09-27",
+      "ar_name": "حلقة تجريبية",
+      "ar_overview": "بعدما ينضمّ مرشح يتمتع بجاذبيّة إلى سباق رئاسة اتحاد الطلاب، يبحث \"بايتون\" عن نائب يجعله يبدو أكثر أصالة وإنسانيّة... فهل يجد مبتغاه؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 83127,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81013578,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "The Harrington Commode",
+      "tmdb_name_en": "The Harrington Commode",
+      "tmdb_air_date": "2019-09-27",
+      "ar_name": "صوان هارينغتون",
+      "ar_overview": "وسط تصاعد المخاوف حول اختيار نائبه في انتخابات رئاسة اتحاد الطلاب، يغرق \"بايتون\" في أزمة عائليّة تؤجّج نار الضغائن المشتعلة منذ زمن طويل.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 83127,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81013579,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "October Surprise",
+      "tmdb_name_en": "October Surprise",
+      "tmdb_air_date": "2019-09-27",
+      "ar_name": "مفاجأة أكتوبر",
+      "ar_overview": "بينما يتحدّث \"بايتون\" بقسوة مع مسؤولي القبول في جامعة \"هارفارد\"، تنجرف الانتخابات إلى مستوًى أكثر وحشيّة بسبب خيانات صادمة وشريط فيديو فاضح.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 83127,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81013580,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Gone Girl",
+      "tmdb_name_en": "Gone Girl",
+      "tmdb_air_date": "2019-09-27",
+      "ar_name": "اختفاء الفتاة",
+      "ar_overview": "حين تصبح الانتخابات على بعد أيّام معدودة، يواجه \"بايتون\" أسئلة صعبة حيال ما بوسعه فعله للفوز على خصمته... تُرى بماذا أجاب عن تلك الأسئلة؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 83127,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 81013581,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "The Voter",
+      "tmdb_name_en": "The Voter",
+      "tmdb_air_date": "2019-09-27",
+      "ar_name": "الناخب",
+      "ar_overview": "يقوم \"بايتون\" بمحاولة حاسمة في اللحظة الأخيرة للفوز بأصوات الناخبين المترددين في المدرسة، ومنهم طالب لديه أمور أخرى تشغل باله بخلاف السياسة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 83127,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 81013582,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "The Assassination of Payton Hobart",
+      "tmdb_name_en": "The Assassination of Payton Hobart",
+      "tmdb_air_date": "2019-09-27",
+      "ar_name": "اغتيال بايتون هوبارت",
+      "ar_overview": "بينما يواجه \"بايتون\" حقائق صادمة حول طموحه بعد أن اصطدم بمفاجأة غير متوقعة يوم الانتخابات، يُعيد التواصل مع حليفة سابقة، ثمّ يُصبح هدفًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 83127,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 81013583,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "The Assassination of Payton Hobart: Part 2",
+      "tmdb_name_en": "The Assassination of Payton Hobart: Part 2",
+      "tmdb_air_date": "2019-09-27",
+      "ar_name": "اغتيال بايتون هوبارت: جزء 2",
+      "ar_overview": "يواجه \"بايتون\" أحلك أوقاته وصراع حياته عند كشف تجاوزاته، وتعرّضه للخيانة، واعترافه بجريمته... فكيف يمكنه مواجهة كلّ ذلك؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 83127,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 81013584,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "Vienna",
+      "tmdb_name_en": "Vienna",
+      "tmdb_air_date": "2019-09-27",
+      "ar_name": "فيينا",
+      "ar_overview": "يعيد \"بايتون\" تقييم حياته بعد تصفية حساباته. ولكن عندما تُتاح له الفرصة، يجد صعوبة في اتخاذ قرار مهمّ بشأن طموحاته السياسيّة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 83127,
+      "season": 2,
+      "episode": 1,
+      "netflix_episode_id": 80991497,
+      "nf_season": 2,
+      "nf_episode": 1,
+      "nf_title_en": "New York State of Mind",
+      "tmdb_name_en": "New York State of Mind",
+      "tmdb_air_date": "2020-06-19",
+      "ar_name": "الوضع الراهن في نيويورك",
+      "ar_overview": "يشعر \"بايتون\" بالإحباط بسبب أعداد المصوّتين له، فيطلب من \"جورجينا\" مساعدته لاستغلال حياة منافسته العاطفية السرّية لتحقيق مكاسب سياسية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 83127,
+      "season": 2,
+      "episode": 2,
+      "netflix_episode_id": 81211647,
+      "nf_season": 2,
+      "nf_episode": 2,
+      "nf_title_en": "Conscious Unthroupling",
+      "tmdb_name_en": "Conscious Unthroupling",
+      "tmdb_air_date": "2020-06-19",
+      "ar_name": "إنهاء علاقة ثلاثية",
+      "ar_overview": "تستنطق \"أستريد\" \"بايتون\" بشأن تفاصيل علاقتهما القديمة، في حين تحاول \"هاداسا\" التستّر على \"ديدي\"، وتسعى \"مكافي\" للموازنة بين عملها وحياتها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 83127,
+      "season": 2,
+      "episode": 3,
+      "netflix_episode_id": 81211648,
+      "nf_season": 2,
+      "nf_episode": 3,
+      "nf_title_en": "Cancel Culture",
+      "tmdb_name_en": "Cancel Culture",
+      "tmdb_air_date": "2020-06-19",
+      "ar_name": "التشهير بالخصم",
+      "ar_overview": "يسعى \"بايتون\" جاهدًا لإنقاذ حملته الانتخابية حين يمرّ بأزمة مصداقية تتعلّق بصورة مُخزية له، وبالتزامه بحلّ قضيّة تغيّر المُناخ.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 83127,
+      "season": 2,
+      "episode": 4,
+      "netflix_episode_id": 81211649,
+      "nf_season": 2,
+      "nf_episode": 4,
+      "nf_title_en": "Hail Mary",
+      "tmdb_name_en": "Hail Mary",
+      "tmdb_air_date": "2020-06-19",
+      "ar_name": "فرصة أخيرة",
+      "ar_overview": "يكشف تجسّس شهواني لـ\"مكافي\" عن سرّ خطير، بينما تسفر علاقات \"بايتون\" المتشابكة عن نتيجة مثمرة، وتتسبّب علاقة \"جورجينا\" و\"تينو\" في عدّة مشاكل.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 83127,
+      "season": 2,
+      "episode": 5,
+      "netflix_episode_id": 81211650,
+      "nf_season": 2,
+      "nf_episode": 5,
+      "nf_title_en": "The Voters",
+      "tmdb_name_en": "The Voters",
+      "tmdb_air_date": "2020-06-19",
+      "ar_name": "الناخبون",
+      "ar_overview": "في يوم الانتخابات، تتجادل أمّ وابنتها بشأن ما إن كان \"بايتون\" أفضل أم \"ديدي\"، ما يدفع كلًّا منهما إلى قضاء بعض الوقت مع المرشّح الذي تختاره.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 83127,
+      "season": 2,
+      "episode": 6,
+      "netflix_episode_id": 81211651,
+      "nf_season": 2,
+      "nf_episode": 6,
+      "nf_title_en": "What's in the Box?",
+      "tmdb_name_en": "What's in the Box?",
+      "tmdb_air_date": "2020-06-19",
+      "ar_name": "ماذا في صندوق الاقتراع؟",
+      "ar_overview": "يؤدّي تطوّر صادم بشأن صناديق الاقتراع إلى وضع \"بايتون\" في مأزق أخلاقي يمكن أن يتوقّف عليه مستقبله السياسي... بل وحياته بأكملها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 83127,
+      "season": 2,
+      "episode": 7,
+      "netflix_episode_id": 81211652,
+      "nf_season": 2,
+      "nf_episode": 7,
+      "nf_title_en": "Election Day",
+      "tmdb_name_en": "Election Day",
+      "tmdb_air_date": "2020-06-19",
+      "ar_name": "يوم الانتخابات",
+      "ar_overview": "مع بدء التنافس على مقاعد مجلس الشيوخ، يستعدّ \"بايتون\" و\"ديدي\" لمواجهة غير اعتيادية... لكن قرارًا يُتّخَذ في اللحظة الأخيرة يغيّر كل شيء.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

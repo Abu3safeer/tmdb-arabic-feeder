@@ -1,0 +1,127 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "predators-81319177",
+  "netflix_id": "81319177",
+  "netflix_title_en": "Predators",
+  "netflix_title_ar": "",
+  "tmdb_tv": 215344,
+  "tmdb_name": "Predators",
+  "tmdb_popularity": 2.8042,
+  "tmdb_genres": [
+    "Documentary"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:08:28+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 5,
+    "disagree": 0,
+    "comparable": 5,
+    "pairs": 5,
+    "method": "english_title"
+  },
+  "stats": {
+    "to_fill": 5,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 5,
+    "mapped": 5
+  },
+  "entries": [
+    {
+      "tmdb_tv": 215344,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81368154,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Cheetah",
+      "tmdb_name_en": "Cheetah",
+      "tmdb_air_date": "2022-12-11",
+      "ar_name": "الفهد",
+      "ar_overview": "في محمية \"سيرينغيتي\"، يدافع فهدان من الذكور عن منطقة صيد متميزة ضد خصومهما، إلى أن يتغير عالمهما بين ليلة وضحاها جرّاء حريق هائل في الغابة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 215344,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81368156,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Polar Bear",
+      "tmdb_name_en": "Polar Bear",
+      "tmdb_air_date": "2022-12-18",
+      "ar_name": "الدب القطبي",
+      "ar_overview": "بينما تتعايش الدببة القطبية مع الإيقاعات الموسمية لتجمّد مياه خليج \"هدسون\" في \"كندا\" وذوبانها، يبدع بعضها في الوصول إلى مصادر طعام جديدة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 215344,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81368155,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Lion",
+      "tmdb_name_en": "Lion",
+      "tmdb_air_date": "2022-12-25",
+      "ar_name": "الأسد",
+      "ar_overview": "تقود لبؤة صغيرة شرسة عائلتها أثناء الصيد في دلتا \"أوكافانغو\" بـ\"بوتسوانا\"، وهي عازمة على حماية زمرتها المهددة بعد فقدانها لأشبالها.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 215344,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81368153,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Puma",
+      "tmdb_name_en": "Puma",
+      "tmdb_air_date": "2023-01-01",
+      "ar_name": "أسد الجبال",
+      "ar_overview": "تواجه لبؤة جبل تعيش بين جبال \"باتاغونيا\" جيرانًا خطرين يتعدّون على أرضها، بينما تعلّم أشبالها الفضولية كيفية الدفاع عن نفسها.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 215344,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 81368152,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Wild Dog",
+      "tmdb_name_en": "Wild Dogs",
+      "tmdb_air_date": "2023-01-08",
+      "ar_name": "الكلب البرّي الإفريقي",
+      "ar_overview": "أثناء تجوّل أنثى جرو برّي في السهول الفيضانية لنهر \"زمبيزي\"، تتعلم مجاراة قطيعها في البحث عن الفرائس والابتعاد عن الضباع.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

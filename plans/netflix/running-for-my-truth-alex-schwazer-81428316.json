@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "running-for-my-truth-alex-schwazer-81428316",
+  "netflix_id": "81428316",
+  "netflix_title_en": "Running for my Truth: Alex Schwazer",
+  "netflix_title_ar": "",
+  "tmdb_tv": 223589,
+  "tmdb_name": "Running for my Truth: Alex Schwazer",
+  "tmdb_popularity": 0.5462,
+  "tmdb_genres": [
+    "Crime",
+    "Documentary"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:08:53+00:00",
+  "show_match": {
+    "how": "search",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 0,
+    "disagree": 0,
+    "comparable": 0,
+    "pairs": 4,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 4,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 4,
+    "mapped": 4
+  },
+  "entries": [
+    {
+      "tmdb_tv": 223589,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81498512,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Episode 1",
+      "tmdb_name_en": "Episode 1",
+      "tmdb_air_date": "2023-04-13",
+      "ar_name": "",
+      "ar_overview": "النظرة الخارجية توحي بأنّ \"أليكس ستشفارزر\" لا ينقصه شيء في الحياة بعد فوزه في الأوليمبياد. ولكن خلف الشهرة والمجد، أخفى إرهاقًا قد يقوده نحو طريق خطير.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 223589,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81498513,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Episode 2",
+      "tmdb_name_en": "Episode 2",
+      "tmdb_air_date": "2023-04-13",
+      "ar_name": "",
+      "ar_overview": "يغيّر اعتراف صادم حياة \"ستشفارزر\" بين ليلة وضحاها، ويقود المحقّقين الحذرين إلى الشكّ في مرّات فوزه السابقة وتكوين نظرية بشأن المتواطئين.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 223589,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81498514,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Episode 3",
+      "tmdb_name_en": "Episode 3",
+      "tmdb_air_date": "2023-04-13",
+      "ar_name": "",
+      "ar_overview": "بينما تتحسّن نتائج \"ستشفارزر\" تحت إشراف \"دوناتي\"، يحاول بعض الخصوم إعاقة رجوع الرياضي إلى المنافسة. وتظهر للعامّة قاعدة بيانات تكشف عن ارتكاب مخالفات.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 223589,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81498515,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Episode 4",
+      "tmdb_name_en": "Episode 4",
+      "tmdb_air_date": "2023-04-13",
+      "ar_name": "",
+      "ar_overview": "بينما يكافح \"ستشفارزر\" للحصول على براءة من محاكمة عواقبها مصيرية، تظهر رسائل إلكترونية مسرّبة ونتائج تحاليل غير اعتيادية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    }
+  ]
+}

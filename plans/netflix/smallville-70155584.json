@@ -1,0 +1,3873 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "smallville-70155584",
+  "netflix_id": "70155584",
+  "netflix_title_en": "Smallville",
+  "netflix_title_ar": "",
+  "tmdb_tv": 4604,
+  "tmdb_name": "Smallville",
+  "tmdb_popularity": 155.4519,
+  "tmdb_genres": [
+    "Sci-Fi & Fantasy",
+    "Action & Adventure",
+    "Drama"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:04:04+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 213,
+    "disagree": 0,
+    "comparable": 213,
+    "pairs": 213,
+    "method": "english_title"
+  },
+  "stats": {
+    "to_fill": 213,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 218,
+    "mapped": 213
+  },
+  "entries": [
+    {
+      "tmdb_tv": 4604,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 82171078,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Pilot",
+      "tmdb_name_en": "Pilot",
+      "tmdb_air_date": "2001-10-16",
+      "ar_name": "حلقة تجريبية",
+      "ar_overview": "بعد أن تتحطم مركبة فضائية على كوكب الأرض، يتبنى آل \"كينت\" صبيًا غامضًا ليترعرع في كنفهم ويغدو مراهقًا ذا قدرات استثنائية.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 82171079,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Metamorphosis",
+      "tmdb_name_en": "Metamorphosis",
+      "tmdb_air_date": "2001-10-23",
+      "ar_name": "التغيير الجذري",
+      "ar_overview": "بينما يواجه \"كلارك\" مشاعره المتنامية تجاه \"لانا\"، يستبدّ بزميلهما المولع بالحشرات هوسٌ خطير بها.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 82171080,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Hothead",
+      "tmdb_name_en": "Hothead",
+      "tmdb_air_date": "2001-10-30",
+      "ar_name": "حادّ الطباع",
+      "ar_overview": "يضمّ مدرب حادّ الطباع \"كلارك\" إلى فريق لكرة القدم الأمريكية، فيما تشتعل الأحداث حين تسعى \"كلوي\" لنشر تقرير كاشف للحقائق في صحيفة المدرسة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 82171081,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "X-ray",
+      "tmdb_name_en": "X-Ray",
+      "tmdb_air_date": "2001-11-06",
+      "ar_name": "الأشعة السينية",
+      "ar_overview": "بينما تنشر متحوّلة ماكرة الفوضى في \"سمولفيل\"، يُذعر \"كلارك\" حين يكتشف قدرته على الرؤية بالأشعة السينية.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 82171082,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Cool",
+      "tmdb_name_en": "Cool",
+      "tmdb_air_date": "2001-11-13",
+      "ar_name": "رائع",
+      "ar_overview": "يعود مراهق متجمد إلى الحياة وبداخله رغبة عنيفة تدفعه لسرقة الحرارة من أجساد زملائه الدافئة. وعلى صعيد آخر، يقدم \"كلارك\" على خطوة بتشجيع من \"ليكس\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 82171083,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "Hourglass",
+      "tmdb_name_en": "Hourglass",
+      "tmdb_air_date": "2001-11-20",
+      "ar_name": "الساعة الرملية",
+      "ar_overview": "أثناء تطوّعه في دار للمسنين، يقابل \"كلارك\" امرأة مستبصرة تراودها رؤى عن المستقبل. ومن جهة أخرى، يسعى قاتل مسنّ للانتقام بعد أن يعود إليه شبابه.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 82171084,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "Craving",
+      "tmdb_name_en": "Craving",
+      "tmdb_air_date": "2001-11-27",
+      "ar_name": "رغبة شديدة",
+      "ar_overview": "يتملّك إحدى زميلات \"كلارك\" نهم شديد بعد اتباعها حمية غذائية تعتمد على الخضراوات المزروعة في تربة خالطتها صخور النيازك.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 82171085,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "Jitters",
+      "tmdb_name_en": "Jitters",
+      "tmdb_air_date": "2001-12-11",
+      "ar_name": "رجفة خارج السيطرة",
+      "ar_overview": "يزور \"كلارك\" وزملاؤه مصنع \"لوثر\"، حيث يتقاطع سبيلهم مع موظف سابق يستميت في البحث عن مصدر نوبات التشنج التي يعاني منها.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 1,
+      "episode": 9,
+      "netflix_episode_id": 82171086,
+      "nf_season": 1,
+      "nf_episode": 9,
+      "nf_title_en": "Rogue",
+      "tmdb_name_en": "Rogue",
+      "tmdb_air_date": "2002-01-15",
+      "ar_name": "خارج عن القانون",
+      "ar_overview": "حين تنكشف أمام محقّق متجرد من المبادئ القدرات الخارقة التي يبقيها \"كلارك\" طيّ الكتمان، يعمد إلى ابتزازه محاولًا دفعه لتنفيذ أجندته الفاسدة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 1,
+      "episode": 10,
+      "netflix_episode_id": 82171087,
+      "nf_season": 1,
+      "nf_episode": 10,
+      "nf_title_en": "Shimmer",
+      "tmdb_name_en": "Shimmer",
+      "tmdb_air_date": "2002-01-29",
+      "ar_name": "الوميض",
+      "ar_overview": "يتربص معتد خفي بقصر \"ليكس\" الذي تدفعه أهدافه التجارية لمساجلة \"فيكتوريا\" في معركة من الحيل الذهنية. وعلى صعيد آخر، يفكر \"كلارك\" في أن يبوح لـ\"لانا\" بمشاعره.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 1,
+      "episode": 11,
+      "netflix_episode_id": 82171088,
+      "nf_season": 1,
+      "nf_episode": 11,
+      "nf_title_en": "Hug",
+      "tmdb_name_en": "Hug",
+      "tmdb_air_date": "2002-02-05",
+      "ar_name": "العناق",
+      "ar_overview": "يسعى رجل أعمال، ذو مصافحة ذات تأثير خارق، للاستحواذ على مزرعة آل \"كينت\"... وهو لن يقبل أن يُرفض عرضه. أمّا \"كلارك\"، فيبحث عن إجابات لأسئلته لدى شخص آثر العزلة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 1,
+      "episode": 12,
+      "netflix_episode_id": 82171089,
+      "nf_season": 1,
+      "nf_episode": 12,
+      "nf_title_en": "Leech",
+      "tmdb_name_en": "Leech",
+      "tmdb_air_date": "2002-02-12",
+      "ar_name": "التطفل",
+      "ar_overview": "يرى \"كلارك\" الحياة بمنظور جديد حين تمنح صاعقة قواه الخارقة لأحد زملائه. وعلى صعيد آخر، يحاول \"ليكس\" التفوق على منافسيه في صفقة استحواذ.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 1,
+      "episode": 13,
+      "netflix_episode_id": 82171090,
+      "nf_season": 1,
+      "nf_episode": 13,
+      "nf_title_en": "Kinetic",
+      "tmdb_name_en": "Kinetic",
+      "tmdb_air_date": "2002-02-26",
+      "ar_name": "طاقة خارقة",
+      "ar_overview": "يتورط \"ويتني\" مع ثلاثة لصوص يمتلكون القدرة على النفاذ عبر الجدران. ومن جهة أخرى، تتقدّم \"لانا\" لـ\"ليكس\" بعرض تجاري.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 1,
+      "episode": 14,
+      "netflix_episode_id": 82171091,
+      "nf_season": 1,
+      "nf_episode": 14,
+      "nf_title_en": "Zero",
+      "tmdb_name_en": "Zero",
+      "tmdb_air_date": "2002-03-12",
+      "ar_name": "زيرو",
+      "ar_overview": "يعود الماضي ليطارد \"ليكس\" حين تطفو على السطح أسرار خطيرة. وعلى صعيد آخر، يدفع مشروع مدرسيّ \"كلوي\" للنبش في تاريخ \"كلارك\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 1,
+      "episode": 15,
+      "netflix_episode_id": 82171092,
+      "nf_season": 1,
+      "nf_episode": 15,
+      "nf_title_en": "Nicodemus",
+      "tmdb_name_en": "Nicodemus",
+      "tmdb_air_date": "2002-03-19",
+      "ar_name": "نيقوديموس",
+      "ar_overview": "تصيب زهرة، مُستنبتة مخبريًا وقادرة على تضخيم الرغبات المكبوتة، عائلة \"كلارك\" وأصدقاءه بغبارها السّام، ممّا يثير زوبعة من الاضطرابات العاطفية في \"سمولفيل\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 1,
+      "episode": 16,
+      "netflix_episode_id": 82171093,
+      "nf_season": 1,
+      "nf_episode": 16,
+      "nf_title_en": "Stray",
+      "tmdb_name_en": "Stray",
+      "tmdb_air_date": "2002-04-16",
+      "ar_name": "التائه",
+      "ar_overview": "يلجأ صبيّ يمتلك القدرة على قراءة الأفكار إلى آل \"كينت\"، هربًا من والديه بالتبني اللذين يستغلّانه.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 1,
+      "episode": 17,
+      "netflix_episode_id": 82171094,
+      "nf_season": 1,
+      "nf_episode": 17,
+      "nf_title_en": "Reaper",
+      "tmdb_name_en": "Reaper",
+      "tmdb_air_date": "2002-04-23",
+      "ar_name": "حاصد الأرواح",
+      "ar_overview": "يكتسب رجل القدرة على تحويل البشر إلى رماد بلمسة واحدة، بعد أن تعيده صخرة نيزك من الموت. وفي سياق آخر، يواجه \"كلارك\" صعوبة في التواصل مع والده.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 1,
+      "episode": 18,
+      "netflix_episode_id": 82171095,
+      "nf_season": 1,
+      "nf_episode": 18,
+      "nf_title_en": "Drone",
+      "tmdb_name_en": "Drone",
+      "tmdb_air_date": "2002-04-30",
+      "ar_name": "طائرة آلية",
+      "ar_overview": "تتقد الحماسة في المدرسة حين يترشّح \"كلارك\" لمنصب رئيس اتحاد الطلبة متحديًا منافسة شرسة. وعلى صعيد آخر، تسعى مراسلة طموحة لإعداد تقرير عن \"ليكس\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 1,
+      "episode": 19,
+      "netflix_episode_id": 82171096,
+      "nf_season": 1,
+      "nf_episode": 19,
+      "nf_title_en": "Crush",
+      "tmdb_name_en": "Crush",
+      "tmdb_air_date": "2002-05-07",
+      "ar_name": "حبّ ساحق",
+      "ar_overview": "بعد أن تكتسب ضحية حادث دهس وفرار القدرة على التحريك الذهني، يستعين بـ\"كلوي\" لتعقّب السائق الذي تسبب بإصابته. ومن جهته، يصارع \"كلارك\" مشاعره المعقّدة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 1,
+      "episode": 20,
+      "netflix_episode_id": 82171097,
+      "nf_season": 1,
+      "nf_episode": 20,
+      "nf_title_en": "Obscura",
+      "tmdb_name_en": "Obscura",
+      "tmdb_air_date": "2002-05-14",
+      "ar_name": "الغموض",
+      "ar_overview": "تكتسب \"لانا\" قدرة خارقة للطبيعة، وتتحد مع \"كلارك\" للعثور على صديقة في خطر. وعلى صعيد آخر، يمسّ تحقيق \"ليكس\" حول النيازك آل \"كينت\" في الصميم.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 1,
+      "episode": 21,
+      "netflix_episode_id": 82171098,
+      "nf_season": 1,
+      "nf_episode": 21,
+      "nf_title_en": "Tempest",
+      "tmdb_name_en": "Tempest",
+      "tmdb_air_date": "2002-05-21",
+      "ar_name": "العاصفة",
+      "ar_overview": "بينما يستعد المراهقون في \"سمولفيل\" لحفل الربيع، يتربص جاسوس خطير بـ\"كلارك\". أمّا \"ليكس\"، فيرسم خطّة لإحباط مساعي والده.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 2,
+      "episode": 1,
+      "netflix_episode_id": 82171099,
+      "nf_season": 2,
+      "nf_episode": 1,
+      "nf_title_en": "Vortex",
+      "tmdb_name_en": "Vortex",
+      "tmdb_air_date": "2002-09-24",
+      "ar_name": "الدوامة",
+      "ar_overview": "بينما تشتدّ العاصفة، يخاطر \"كلارك\" بكشف سرّه في سبيل إنقاذ \"لانا\". وفي الأثناء، يجد \"جوناثان\" نفسه عالقًا مع \"روجر نيكسون\" الذي يلوّح بما في جعبته من أدلة خطيرة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 2,
+      "episode": 2,
+      "netflix_episode_id": 82171100,
+      "nf_season": 2,
+      "nf_episode": 2,
+      "nf_title_en": "Heat",
+      "tmdb_name_en": "Heat",
+      "tmdb_air_date": "2002-10-01",
+      "ar_name": "الحرارة",
+      "ar_overview": "بينما يكتسب \"كلارك\" قوة جديدة تتسم بالخطورة وصعوبة السيطرة عليها، يواجه \"ليكس\" مشاكله الخاصة، والتي نجمت عن لقائه بالمعلمة الجديدة في ثانوية \"سمولفيل\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 2,
+      "episode": 3,
+      "netflix_episode_id": 82171101,
+      "nf_season": 2,
+      "nf_episode": 3,
+      "nf_title_en": "Duplicity",
+      "tmdb_name_en": "Duplicity",
+      "tmdb_air_date": "2002-10-08",
+      "ar_name": "الازدواجية",
+      "ar_overview": "بعد أن يعثر \"بيت\" على سفينة فضائية وسط حقل ذرة، يضطر \"كلارك\" لأن يخبر صديقه بالحقيقة... ممّا يؤدي إلى اختفائه، وهو الأمر الذي لم يكن أبدًا في الحسبان.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 2,
+      "episode": 4,
+      "netflix_episode_id": 82171102,
+      "nf_season": 2,
+      "nf_episode": 4,
+      "nf_title_en": "Red",
+      "tmdb_name_en": "Red",
+      "tmdb_air_date": "2002-10-15",
+      "ar_name": "أحمر",
+      "ar_overview": "حين ترصّع ثانوية \"سمولفيل\" خواتم التخرج بالكريبتونايت الأحمر دون قصد، يتمرد \"كلارك\"... ويصبح خطرًا محدقًا يهدد البلدة بأسرها.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 2,
+      "episode": 5,
+      "netflix_episode_id": 82171103,
+      "nf_season": 2,
+      "nf_episode": 5,
+      "nf_title_en": "Nocturne",
+      "tmdb_name_en": "Nocturne",
+      "tmdb_air_date": "2002-10-22",
+      "ar_name": "ليليّ",
+      "ar_overview": "تكتشف \"لانا\" و\"كلارك\" أمر فتى غامض يحتجزه والداه في قبو المنزل، بعد أن تقودهما إليه رسالة غرامية مجهولة المصدر تُركت لـ\"لانا\" فوق قبر والديها.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 2,
+      "episode": 6,
+      "netflix_episode_id": 82187632,
+      "nf_season": 2,
+      "nf_episode": 6,
+      "nf_title_en": "Redux",
+      "tmdb_name_en": "Redux",
+      "tmdb_air_date": "2002-10-29",
+      "ar_name": "عودة للحياة",
+      "ar_overview": "في ظلّ الأزمة المالية التي تعصف بمزرعة آل \"كينت\"، تلجأ \"مارثا\" لوالدها الذي انقطعت صلتها به طلبًا للمساعدة. وفي الأثناء، تكتشف \"لانا\" سرًّا دفينًا يخصّ آل \"لانغ\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 2,
+      "episode": 7,
+      "netflix_episode_id": 82171104,
+      "nf_season": 2,
+      "nf_episode": 7,
+      "nf_title_en": "Lineage",
+      "tmdb_name_en": "Lineage",
+      "tmdb_air_date": "2002-11-05",
+      "ar_name": "السلالة",
+      "ar_overview": "يدرك \"كلارك\" الحقيقة حول وصوله إلى كوكب الأرض والسبب وراء كراهية \"جوناثان\" تجاه آل \"لوثر\"، بعد أن تظهر امرأة تدعي أنّها والدته.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 2,
+      "episode": 8,
+      "netflix_episode_id": 82171105,
+      "nf_season": 2,
+      "nf_episode": 8,
+      "nf_title_en": "Ryan",
+      "tmdb_name_en": "Ryan",
+      "tmdb_air_date": "2002-11-12",
+      "ar_name": "رايان",
+      "ar_overview": "يصارع \"كلارك\" لإنقاذ حياة فتى يافع يمتلك القدرة على التخاطر الذهني من براثن طبيب لا يعرف الرحمة، وتحاول \"لانا\" إثبات استقلاليتها بعد أن تنقل إليها \"نيل\" خبرًا صادمًا.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 2,
+      "episode": 9,
+      "netflix_episode_id": 82171106,
+      "nf_season": 2,
+      "nf_episode": 9,
+      "nf_title_en": "Dichotic",
+      "tmdb_name_en": "Dichotic",
+      "tmdb_air_date": "2002-11-19",
+      "ar_name": "انقسام مزدوج",
+      "ar_overview": "ترفض \"لانا\" و\"كلوي\" تصديق \"كلارك\" حين يخبرهما بأنهما تواعدان الشابّ نفسه. وفي الأثناء، يلتقي \"ليكس\" بامرأة مثيرة للاهتمام أثناء مشاركته في جلسة علاج.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 2,
+      "episode": 10,
+      "netflix_episode_id": 82171107,
+      "nf_season": 2,
+      "nf_episode": 10,
+      "nf_title_en": "Skinwalkers",
+      "tmdb_name_en": "Skinwalker",
+      "tmdb_air_date": "2002-11-26",
+      "ar_name": "المتحوّلون",
+      "ar_overview": "يتمكن \"كلارك\" من رؤية حقيقة إرثه ومصيره بشكل أوضح حين يكتشف رسومًا كهفية قديمة ويلتقي بامرأة تملك القدرة على فكّ رموزها.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 2,
+      "episode": 11,
+      "netflix_episode_id": 82171108,
+      "nf_season": 2,
+      "nf_episode": 11,
+      "nf_title_en": "Visage",
+      "tmdb_name_en": "Visage",
+      "tmdb_air_date": "2003-01-14",
+      "ar_name": "ملامح خادعة",
+      "ar_overview": "تشيع عودة \"ويتني\" المفاجئة من الخدمة العسكرية البهجة في البلدة، لكنّ \"كلارك\" يرتاب من سلوكه لدرجة تدفعه للتساؤل عمّا إذا كان حقًا هو الشخص الذي يدّعيه.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 2,
+      "episode": 12,
+      "netflix_episode_id": 82171109,
+      "nf_season": 2,
+      "nf_episode": 12,
+      "nf_title_en": "Insurgence",
+      "tmdb_name_en": "Insurgence",
+      "tmdb_air_date": "2003-01-21",
+      "ar_name": "التمرُّد",
+      "ar_overview": "تأتي محاولة انتقام \"ليكس\" من والده بنتائج عكسية حين يخطف المجرمون الذين استأجرهم كلًا من \"ليونيل\" و\"مارثا\"، ما يضطر \"كلارك\" للتدخل رغم ما ينطوي عليه ذلك من مخاطرة بانكشاف سرّه.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 2,
+      "episode": 13,
+      "netflix_episode_id": 82171110,
+      "nf_season": 2,
+      "nf_episode": 13,
+      "nf_title_en": "Suspect",
+      "tmdb_name_en": "Suspect",
+      "tmdb_air_date": "2003-01-28",
+      "ar_name": "مشتبه به",
+      "ar_overview": "حين يُتهم \"جوناثان\" بمحاولة قتل \"ليونيل\"، يهبّ \"كلارك\" و\"بيت\" لإثبات براءته، ممّا يقودهما إلى مشتبه به لم يكن في الحسبان.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 2,
+      "episode": 14,
+      "netflix_episode_id": 82171111,
+      "nf_season": 2,
+      "nf_episode": 14,
+      "nf_title_en": "Rush",
+      "tmdb_name_en": "Rush",
+      "tmdb_air_date": "2003-02-04",
+      "ar_name": "الاندفاع",
+      "ar_overview": "يحوّل طفيلي غريب كلًّا من \"كلوي\" و\"بيت\" إلى متهورين يبحثان عن الإثارة فحسب... بل ويصل بهما الأمر لإجبار \"كلارك\" على مشاركتهما في أعمال خطرة باستخدام الكريبتونايت الأحمر.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 2,
+      "episode": 15,
+      "netflix_episode_id": 82171112,
+      "nf_season": 2,
+      "nf_episode": 15,
+      "nf_title_en": "Prodigal",
+      "tmdb_name_en": "Prodigal",
+      "tmdb_air_date": "2003-02-11",
+      "ar_name": "ابن ضالّ",
+      "ar_overview": "يلتمّ شمل \"ليكس\" بأخيه غير الشقيق \"لوكاس\"... لكنّ لقاءهما يتخذ منحى خطيرًا حين ينفذ \"ليونيل\" مخططًا لإحكام قبضته على \"لوثر كورب\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 2,
+      "episode": 16,
+      "netflix_episode_id": 82171113,
+      "nf_season": 2,
+      "nf_episode": 16,
+      "nf_title_en": "Fever",
+      "tmdb_name_en": "Fever",
+      "tmdb_air_date": "2003-02-18",
+      "ar_name": "الحمّى",
+      "ar_overview": "حين يصاب \"كلارك\" و\"مارثا\" بمرض فتاك إثر تعرضهما لفيروس فضائي غامض، يتعين على \"جوناثان\" العثور على علاج لإنقاذ عائلته قبل فوات الأوان.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 2,
+      "episode": 17,
+      "netflix_episode_id": 82171114,
+      "nf_season": 2,
+      "nf_episode": 17,
+      "nf_title_en": "Rosetta",
+      "tmdb_name_en": "Rosetta",
+      "tmdb_air_date": "2003-02-25",
+      "ar_name": "روزيتا",
+      "ar_overview": "مدفوعًا برغبته في التعرف على ماضيه، يسافر \"كلارك\" إلى نيويورك لمقابلة رجل يمتلك رسالة كريبتونية خُصّ بها دون سواه.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 2,
+      "episode": 18,
+      "netflix_episode_id": 82171115,
+      "nf_season": 2,
+      "nf_episode": 18,
+      "nf_title_en": "Visitor",
+      "tmdb_name_en": "Visitor",
+      "tmdb_air_date": "2003-04-15",
+      "ar_name": "الزائر",
+      "ar_overview": "حين يزعم أحد الطلاب أنّه فضائي، يعتقد \"كلارك\" أنّه ناجٍ كريبتوني آخر. وعلى صعيد آخر، تكتشف خطيبة \"ليكس\" سرًّا بين أروقة القصر.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 2,
+      "episode": 19,
+      "netflix_episode_id": 82171116,
+      "nf_season": 2,
+      "nf_episode": 19,
+      "nf_title_en": "Precipice",
+      "tmdb_name_en": "Precipice",
+      "tmdb_air_date": "2003-04-22",
+      "ar_name": "حافة الهاوية",
+      "ar_overview": "يساور الشكّ \"كلارك\" بعد أن يفرط في استخدام قوّته لحماية \"لانا\" من هجوم. وفي الأثناء، يتحول \"ليكس\" إلى حامٍ للعدالة بعد أن تتعرض \"هيلين\" للاعتداء من قبل حبيبها السابق.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 2,
+      "episode": 20,
+      "netflix_episode_id": 82171117,
+      "nf_season": 2,
+      "nf_episode": 20,
+      "nf_title_en": "Witness",
+      "tmdb_name_en": "Witness",
+      "tmdb_air_date": "2003-04-29",
+      "ar_name": "الشاهد",
+      "ar_overview": "بعد أن يسطو لصوص يمتلكون قوى خارقة على شاحنة إمدادات تابعة لـ\"لوثر كورب\"، يتقصى \"كلارك\" أمر المجموعة ودوافعها، فيما يتحرى \"ليكس\" عن الغاية الحقيقية من الشحنة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 2,
+      "episode": 21,
+      "netflix_episode_id": 82171118,
+      "nf_season": 2,
+      "nf_episode": 21,
+      "nf_title_en": "Accelerate",
+      "tmdb_name_en": "Accelerate",
+      "tmdb_air_date": "2003-05-06",
+      "ar_name": "التسارُع",
+      "ar_overview": "يساعد \"كلارك\" \"لانا\" في تقصي الحقيقة بشأن زيارة حديثة من شبح صديقة طفولتها الراحلة... ليكتشف أنّ الحقيقة تحمل طابعًا علميًا أكثر من كونها ظاهرة خارقة للطبيعة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 2,
+      "episode": 22,
+      "netflix_episode_id": 82171119,
+      "nf_season": 2,
+      "nf_episode": 22,
+      "nf_title_en": "Calling",
+      "tmdb_name_en": "Calling",
+      "tmdb_air_date": "2003-05-13",
+      "ar_name": "الاستدعاء",
+      "ar_overview": "يكشف عالم لـ\"ليكس\" و\"ليونيل\" عن نبوءة مرعبة. وفي الأثناء، تواجه علاقة \"كلارك\" و\"لانا\" العاطفية عقبة مفاجئة في الوقت الذي يستعدان فيه للمضي قدمًا.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 2,
+      "episode": 23,
+      "netflix_episode_id": 82171120,
+      "nf_season": 2,
+      "nf_episode": 23,
+      "nf_title_en": "Exodus",
+      "tmdb_name_en": "Exodus",
+      "tmdb_air_date": "2003-05-20",
+      "ar_name": "الخروج",
+      "ar_overview": "بينما يقترب موعد زفاف \"ليكس\"، يجد \"كلارك\" نفسه حائرًا بين علاقاته ومصيره، فيما ينفذ \"ليونيل\" مخططًا شرسًا قد يحيل حياة آل \"كينت\" إلى جحيم.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 3,
+      "episode": 1,
+      "netflix_episode_id": 82171122,
+      "nf_season": 3,
+      "nf_episode": 1,
+      "nf_title_en": "Exile",
+      "tmdb_name_en": "Exile",
+      "tmdb_air_date": "2003-10-01",
+      "ar_name": "الإبعاد",
+      "ar_overview": "تحت تأثير الـ\"كريبتونايت الأحمر\"، يعيش \"كلارك\" حياة جديدة في \"متروبوليس\" تحيط بها الشبهات والشكوك. ويحاول \"ليكس\" تعلّم الصمود والتماسك وسط ظروف الحياة القاسية.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 3,
+      "episode": 2,
+      "netflix_episode_id": 82171123,
+      "nf_season": 3,
+      "nf_episode": 2,
+      "nf_title_en": "Phoenix",
+      "tmdb_name_en": "Phoenix",
+      "tmdb_air_date": "2003-10-08",
+      "ar_name": "طائر الفينيق",
+      "ar_overview": "يتعامل \"ليكس\" مع العواقب التي خلّفها اختفاؤه. وفي هذه الأثناء، يتعرّض \"كلارك\" للمطاردة من قِبل زعيم عصابة، وينتهي به الأمر بإحضاره إلى \"سمولفيل\" عن غير قصد.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 3,
+      "episode": 3,
+      "netflix_episode_id": 82171124,
+      "nf_season": 3,
+      "nf_episode": 3,
+      "nf_title_en": "Extinction",
+      "tmdb_name_en": "Extinction",
+      "tmdb_air_date": "2003-10-15",
+      "ar_name": "الانقراض",
+      "ar_overview": "عندما يُستهدف \"ليكس\" من قِبل رجل قانون متحيّز يطارد غريبي أطوار النيازك، يسارع \"كلارك\" لإنقاذه... ما يضعه على قائمة اغتيالات هذا القاتل الانتقامي.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 3,
+      "episode": 4,
+      "netflix_episode_id": 82171125,
+      "nf_season": 3,
+      "nf_episode": 4,
+      "nf_title_en": "Slumber",
+      "tmdb_name_en": "Slumber",
+      "tmdb_air_date": "2003-10-22",
+      "ar_name": "سُبات عميق",
+      "ar_overview": "يظهر جار جديد باستمرار في أحلام \"كلارك\"، فيصمم هو و\"لانا\" على معرفة سبب ذلك. ويتشاجر \"ليكس\" و\"لايونيل\" على تولي زمام الأمور في \"لوثر كورب\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 3,
+      "episode": 5,
+      "netflix_episode_id": 82171126,
+      "nf_season": 3,
+      "nf_episode": 5,
+      "nf_title_en": "Perry",
+      "tmdb_name_en": "Perry",
+      "tmdb_air_date": "2003-10-29",
+      "ar_name": "بيري",
+      "ar_overview": "مع تسبّب العواصف الشمسية في اختلال قواه وخروجها عن السيطرة، يسارع \"كلارك\" لإبقاء سرّه طيّ الكتمان بعد أن رأى صحفي سيئ السمعة إحدى قدراته تلك بأمّ عينيه.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 3,
+      "episode": 6,
+      "netflix_episode_id": 82171127,
+      "nf_season": 3,
+      "nf_episode": 6,
+      "nf_title_en": "Relic",
+      "tmdb_name_en": "Relic",
+      "tmdb_air_date": "2003-11-05",
+      "ar_name": "أثر من الماضي",
+      "ar_overview": "عندما تلجأ \"لانا\" إلى \"كلارك\" لمساعدتها في كشف ملابسات جريمة قتل تعود إلى عقود مضت، يكتشف أنّ \"جور إل\" زار الأرض خلال ستينيات القرن الماضي، وربما كانت له صلة بالجريمة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 3,
+      "episode": 7,
+      "netflix_episode_id": 82171128,
+      "nf_season": 3,
+      "nf_episode": 7,
+      "nf_title_en": "Magnetic",
+      "tmdb_name_en": "Magnetic",
+      "tmdb_air_date": "2003-11-12",
+      "ar_name": "جاذبية مغناطيسية",
+      "ar_overview": "تواجه \"لانا\" صعوبة في مقاومة شريكها الجديد في المختبر، ما يثير غيرة \"كلارك\" بشدة. وفي الأثناء، يحتدم الخلاف بين \"ليكس\" و\"كلوي\" بسبب تحقيق تخطط لإجرائه.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 3,
+      "episode": 8,
+      "netflix_episode_id": 82171129,
+      "nf_season": 3,
+      "nf_episode": 8,
+      "nf_title_en": "Shattered",
+      "tmdb_name_en": "Shattered",
+      "tmdb_air_date": "2003-11-19",
+      "ar_name": "خسارة مدمرة",
+      "ar_overview": "بعد تآمر \"لايونيل\" مع زعيم العصابة الإجرامي \"مورغان إيدج\" لتدمير حياة \"ليكس\"، يحاول \"كلارك\" و\"كلوي\" و\"لانا\" إخفاءه في مزرعة عائلة \"كينت\" حفاظًا على سلامته.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 3,
+      "episode": 9,
+      "netflix_episode_id": 82171130,
+      "nf_season": 3,
+      "nf_episode": 9,
+      "nf_title_en": "Asylum",
+      "tmdb_name_en": "Asylum",
+      "tmdb_air_date": "2004-01-14",
+      "ar_name": "مصحّة نفسية",
+      "ar_overview": "يخطط \"كلارك\" لإنقاذ \"ليكس\" بعد أن يتقرر للأخير تلقّي علاج بالصدمات الكهربائية في مستشفى \"بيل ريف\"، وتكوّن \"لانا\" صداقة جديدة أثناء خضوعها لعلاج ساقها.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 3,
+      "episode": 10,
+      "netflix_episode_id": 82171131,
+      "nf_season": 3,
+      "nf_episode": 10,
+      "nf_title_en": "Whisper",
+      "tmdb_name_en": "Whisper",
+      "tmdb_air_date": "2004-01-21",
+      "ar_name": "الهمس",
+      "ar_overview": "يُصاب \"كلارك\" بالعمى بعد انعكاس رؤيته الحرارية إلى عينيه، لكنه يكتسب حاسّة خارقة جديدة أثناء تعقبه لأحد الخاطفين. وتُعيد \"كلوي\" النظر في اتفاقها مع \"لايونيل\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 3,
+      "episode": 11,
+      "netflix_episode_id": 82171132,
+      "nf_season": 3,
+      "nf_episode": 11,
+      "nf_title_en": "Delete",
+      "tmdb_name_en": "Delete",
+      "tmdb_air_date": "2004-01-28",
+      "ar_name": "حذف",
+      "ar_overview": "عندما تتلقى \"كلوي\" رسائل بريد إلكتروني غامضة تهددها وتُجبر أصدقاءها على مطاردتها، يلجأ \"كلارك\" إلى \"ليكس\" لمعرفة مرسلها وحمايتها من أي هجمات أخرى.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 3,
+      "episode": 12,
+      "netflix_episode_id": 82171133,
+      "nf_season": 3,
+      "nf_episode": 12,
+      "nf_title_en": "Hereafter",
+      "tmdb_name_en": "Hereafter",
+      "tmdb_air_date": "2004-02-04",
+      "ar_name": "ما بعد الحياة",
+      "ar_overview": "يتولى \"كلارك\" مهمة إرشاد طالب جديد في ثانوية \"سمولفيل\" يتمتع بقدرة على التنبؤ باللحظة التي سيموت فيها الآخرون، بينما تحقق \"كلوي\" و\"ليكس\" في أمر صديق \"لانا\" الجديد، \"آدم\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 3,
+      "episode": 13,
+      "netflix_episode_id": 82171134,
+      "nf_season": 3,
+      "nf_episode": 13,
+      "nf_title_en": "Velocity",
+      "tmdb_name_en": "Velocity",
+      "tmdb_air_date": "2004-02-11",
+      "ar_name": "الاندفاع",
+      "ar_overview": "لإنقاذ حياة \"بيت\" من أحد المجرمين، يوافق \"كلارك\" على مساعدته في الفوز بسباق شوارع غير قانوني. وفي الأثناء، تكتشف كل من \"لانا\" و\"كلوي\" سرًّا من أسرار \"آدم\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 3,
+      "episode": 14,
+      "netflix_episode_id": 82171135,
+      "nf_season": 3,
+      "nf_episode": 14,
+      "nf_title_en": "Obsession",
+      "tmdb_name_en": "Obsession",
+      "tmdb_air_date": "2004-02-18",
+      "ar_name": "هوس",
+      "ar_overview": "تنكشف قوى \"كلارك\" أمام إحدى زميلاته في الفصل إثر وقوع حادث خلال رحلة مدرسية، لتُفاجئه هي الأخرى بالكشف عن قدراتها الخاصة... إلى جانب إعجابها الشديد به.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 3,
+      "episode": 15,
+      "netflix_episode_id": 82171136,
+      "nf_season": 3,
+      "nf_episode": 15,
+      "nf_title_en": "Resurrection",
+      "tmdb_name_en": "Resurrection",
+      "tmdb_air_date": "2004-02-25",
+      "ar_name": "البعث",
+      "ar_overview": "في المستشفى، وقبل خضوع \"جوناثان\" لعملية جراحية، يلتقي \"كلارك\" بزميله في الصف \"غاريت\"، الذي يتخذ خطوات متطرفة لتأمين عملية زرع كبد لأخيه.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 3,
+      "episode": 16,
+      "netflix_episode_id": 82171137,
+      "nf_season": 3,
+      "nf_episode": 16,
+      "nf_title_en": "Crisis",
+      "tmdb_name_en": "Crisis",
+      "tmdb_air_date": "2004-03-03",
+      "ar_name": "الأزمة",
+      "ar_overview": "مع اقتراب نفاد الوقت أمام \"آدم\"، يسارع \"كلارك\" لإنقاذ \"لانا\" من خطر مُحدق. وفي الأثناء، تخضع عائلة \"كينت\" للتحقيق على خلفية الهجوم المميت الذي وقع في مختبرات \"ميترون\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 3,
+      "episode": 17,
+      "netflix_episode_id": 82171138,
+      "nf_season": 3,
+      "nf_episode": 17,
+      "nf_title_en": "Legacy",
+      "tmdb_name_en": "Legacy",
+      "tmdb_air_date": "2004-04-14",
+      "ar_name": "الإرث",
+      "ar_overview": "يكتشف \"كلارك\" أنّ \"جور إل\" بقي على اتصال مع \"جوناثان\" عبر \"المفتاح الكريبتوني\". وفي مكان آخر، يحاول \"لايونيل\" عقد صفقة سرّية مع الدكتور \"سوان\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 3,
+      "episode": 18,
+      "netflix_episode_id": 82171139,
+      "nf_season": 3,
+      "nf_episode": 18,
+      "nf_title_en": "Truth",
+      "tmdb_name_en": "Truth",
+      "tmdb_air_date": "2004-04-21",
+      "ar_name": "الحقيقة",
+      "ar_overview": "بعد تعرّض \"كلوي\" لغاز غامض، تكتشف أنّ كل من تتحدث إليه يُجبَر على قول الحقيقة لها، لكن هذه القدرة الجديدة تترتب عليها عواقب وخيمة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 3,
+      "episode": 19,
+      "netflix_episode_id": 82171140,
+      "nf_season": 3,
+      "nf_episode": 19,
+      "nf_title_en": "Memoria",
+      "tmdb_name_en": "Memoria",
+      "tmdb_air_date": "2004-04-28",
+      "ar_name": "الذاكرة",
+      "ar_overview": "بينما ينبش \"لايونيل\" في ماضي \"كلارك\"، يخضع \"ليكس\" لإجراء تجريبي لاستعادة ذكرياته المفقودة ومواصلة التحقيق في أمر والده.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 3,
+      "episode": 20,
+      "netflix_episode_id": 82171141,
+      "nf_season": 3,
+      "nf_episode": 20,
+      "nf_title_en": "Talisman",
+      "tmdb_name_en": "Talisman",
+      "tmdb_air_date": "2004-05-05",
+      "ar_name": "التميمة",
+      "ar_overview": "ثمة سكين غامضة مسروقة من كهوف \"كواتشي\" تمنح شابًا قوى \"كريبتونية\"... فيتعين على \"كلارك\" منعه من استخدامها لقتل \"لايونيل\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 3,
+      "episode": 21,
+      "netflix_episode_id": 82171142,
+      "nf_season": 3,
+      "nf_episode": 21,
+      "nf_title_en": "Forsaken",
+      "tmdb_name_en": "Forsaken (1)",
+      "tmdb_air_date": "2004-05-12",
+      "ar_name": "التخلّي",
+      "ar_overview": "يخطط \"كلارك\" للكشف عن هويته الحقيقية أمام \"لانا\"، بينما يختطف عميل مارق في مكتب التحقيقات الفيدرالي \"بيت\" للضغط عليه من أجل كشف سرّ ما، ويوجّه المحققون إنذارًا نهائيًا إلى \"ليكس\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 3,
+      "episode": 22,
+      "netflix_episode_id": 82171143,
+      "nf_season": 3,
+      "nf_episode": 22,
+      "nf_title_en": "Covenant",
+      "tmdb_name_en": "Covenant (2)",
+      "tmdb_air_date": "2004-05-19",
+      "ar_name": "العهد",
+      "ar_overview": "بعد وصول فتاة \"كريبتونية\" أخرى ومحاولتها إقناع \"كلارك\" بمغادرة دياره، يكتشف \"كلارك\" السرّ الذي يخفيه \"ليكس\"... وثمن صفقة \"جوناثان\" مع \"جور إل\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 4,
+      "episode": 1,
+      "netflix_episode_id": 82171144,
+      "nf_season": 4,
+      "nf_episode": 1,
+      "nf_title_en": "Crusade",
+      "tmdb_name_en": "Crusade",
+      "tmdb_air_date": "2004-09-22",
+      "ar_name": "المسعى",
+      "ar_overview": "تصل \"لويس لاين\" إلى \"سمولفيل\" للتحقيق في وفاة ابن خالتها، لكن مهمتها تأخذ منعطفًا آخر بعد عثورها على رجل فاقد الذاكرة في أحد حقول الذرة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 4,
+      "episode": 2,
+      "netflix_episode_id": 82171145,
+      "nf_season": 4,
+      "nf_episode": 2,
+      "nf_title_en": "Gone",
+      "tmdb_name_en": "Gone",
+      "tmdb_air_date": "2004-09-29",
+      "ar_name": "الاختفاء",
+      "ar_overview": "يواجه تحقيق \"لويس\" و\"كلارك\" العراقيل بسبب لواء في الجيش تربطه صلة بعائلة \"لوثر\"، بينما يصل حبيب \"لانا\" من \"باريس\" لإصلاح علاقتهما.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 4,
+      "episode": 3,
+      "netflix_episode_id": 82171146,
+      "nf_season": 4,
+      "nf_episode": 3,
+      "nf_title_en": "Facade",
+      "tmdb_name_en": "Facade",
+      "tmdb_air_date": "2004-10-06",
+      "ar_name": "مظهر خدّاع",
+      "ar_overview": "تعود طالبة من ثانوية \"سمولفيل\" إلى المدرسة بمظهر جديد ومختلف كليًا عمّا كانت عليه... إلى جانب امتلاكها لقوى مخيفة. وفي الأثناء، تلتحق \"لويس\" بالمدرسة نفسها.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 4,
+      "episode": 4,
+      "netflix_episode_id": 82171147,
+      "nf_season": 4,
+      "nf_episode": 4,
+      "nf_title_en": "Devoted",
+      "tmdb_name_en": "Devoted",
+      "tmdb_air_date": "2004-10-13",
+      "ar_name": "التفاني",
+      "ar_overview": "ينضمّ \"كلارك\" إلى فريق كرة القدم، لكن الأمور تسوء عندما يهاجم أحد اللاعبين \"جيسون\" بعد أن تقدّم له المشجعات مشروبًا معززًا بجرعات خاصة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 4,
+      "episode": 5,
+      "netflix_episode_id": 82171148,
+      "nf_season": 4,
+      "nf_episode": 5,
+      "nf_title_en": "Run",
+      "tmdb_name_en": "Run",
+      "tmdb_air_date": "2004-10-20",
+      "ar_name": "الهروب",
+      "ar_overview": "يلتقي \"كلارك\" بمراهق يمتلك سرعة خارقة يُقدم على سرقة محفظة \"جوناثان\"، بينما يشتري \"ليكس\" مخطوطة تعود إلى القرن الرابع عشر تحمل رموزًا كريبتونية... إلى جانب خريطة سرّية.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 4,
+      "episode": 6,
+      "netflix_episode_id": 82171149,
+      "nf_season": 4,
+      "nf_episode": 6,
+      "nf_title_en": "Transference",
+      "tmdb_name_en": "Transference",
+      "tmdb_air_date": "2004-10-27",
+      "ar_name": "الانتقال",
+      "ar_overview": "يقع \"كلارك\" في الفخ أثناء محاولته إنقاذ \"ليكس\"، إذ يتبادل جسده مع \"لايونيل\"، ما يجبره على إيجاد طريقة لإخراجه من داخل سجن خطير لاستعادة جسده منه.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 4,
+      "episode": 7,
+      "netflix_episode_id": 82171150,
+      "nf_season": 4,
+      "nf_episode": 7,
+      "nf_title_en": "Jinx",
+      "tmdb_name_en": "Jinx",
+      "tmdb_air_date": "2004-11-03",
+      "ar_name": "وجه النحس",
+      "ar_overview": "يضمّ أحد الطلاب \"كلوي\" إلى حلبة المقامرة التابعة له وتنجح في البداية في تحقيق الفوز، ولكن سرعان ما يتراجع حظها بعد اكتشافها أنه يستخدم قواه للتلاعب بنتائج الأحداث.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 4,
+      "episode": 8,
+      "netflix_episode_id": 82171151,
+      "nf_season": 4,
+      "nf_episode": 8,
+      "nf_title_en": "Spell",
+      "tmdb_name_en": "Spell",
+      "tmdb_air_date": "2004-11-10",
+      "ar_name": "التعويذة",
+      "ar_overview": "تستحوذ أرواح نساء أُعدمن في القرن السابع عشر على \"لانا\" و\"لويس\" و\"كلوي\" أثناء بحثهن عن \"أحجار القوة\"، ما يؤدي إلى إثارة فوضى عارمة في أرجاء \"سمولفيل\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 4,
+      "episode": 9,
+      "netflix_episode_id": 82171152,
+      "nf_season": 4,
+      "nf_episode": 9,
+      "nf_title_en": "Bound",
+      "tmdb_name_en": "Bound",
+      "tmdb_air_date": "2004-11-17",
+      "ar_name": "المُقيّد",
+      "ar_overview": "عندما يجد \"ليكس\" نفسه في مواجهة جريمة قتل، يلجأ \"كلارك\" إلى شخص غير متوقع لتبرئة ساحته، بينما تبدو أحلام \"لانا\" مطابقة للواقع بشكل غريب.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 4,
+      "episode": 10,
+      "netflix_episode_id": 82171153,
+      "nf_season": 4,
+      "nf_episode": 10,
+      "nf_title_en": "Scare",
+      "tmdb_name_en": "Scare",
+      "tmdb_air_date": "2004-12-01",
+      "ar_name": "الرعب",
+      "ar_overview": "يتعاون \"كلارك\" و\"ليكس\" للعمل معًا بعد حادثة في شركة \"لوثر كورب\" تؤدي إلى إطلاق سمّ خطير يتسبب في هلوسات خوف حقيقية لدى سكان \"سمولفيل\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 4,
+      "episode": 11,
+      "netflix_episode_id": 82171154,
+      "nf_season": 4,
+      "nf_episode": 11,
+      "nf_title_en": "Unsafe",
+      "tmdb_name_en": "Unsafe",
+      "tmdb_air_date": "2005-01-26",
+      "ar_name": "غير آمن",
+      "ar_overview": "عندما تعود \"أليشا\" إلى \"سمولفيل\" وتستأنف علاقتها بـ\"كلارك\"، تظهر من جديد ميولها التملّكية تجاهه. وتُقدِم \"لانا\" على اتخاذ خطوة جريئة لاستعادة \"جيسون\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 4,
+      "episode": 12,
+      "netflix_episode_id": 82171155,
+      "nf_season": 4,
+      "nf_episode": 12,
+      "nf_title_en": "Pariah",
+      "tmdb_name_en": "Pariah",
+      "tmdb_air_date": "2005-02-02",
+      "ar_name": "المنبوذة",
+      "ar_overview": "ينحاز \"كلارك\" إلى \"أليشا\" بعد هجومها على \"لانا\" و\"جيسون\"، رغم الشكوك التي تحوم حولها. ولكن مع تزايد ارتيابه فيها، تجد طريقة غير تقليدية لإيذائه.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 4,
+      "episode": 13,
+      "netflix_episode_id": 82171156,
+      "nf_season": 4,
+      "nf_episode": 13,
+      "nf_title_en": "Recruit",
+      "tmdb_name_en": "Recruit",
+      "tmdb_air_date": "2005-02-09",
+      "ar_name": "التجنيد",
+      "ar_overview": "أثناء تجوّله في جامعة \"متروبوليس\"، يلتقي \"كلارك\" بنجم كرة القدم السابق في \"سمولفيل\"، \"جيف جونز\"، ويكتشف سرًّا خطيرًا وراء نجاحه.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 4,
+      "episode": 14,
+      "netflix_episode_id": 82171157,
+      "nf_season": 4,
+      "nf_episode": 14,
+      "nf_title_en": "Krypto",
+      "tmdb_name_en": "Krypto",
+      "tmdb_air_date": "2005-02-16",
+      "ar_name": "كريبتو",
+      "ar_overview": "بعد إنقاذ كلب مصاب، تكتشف \"لويس\" و\"كلارك\" أنّ الكلب يمتلك قوة خارقة وله علاقة بشركة \"لوثر كورب\". في هذه الأثناء، تتعرف \"لانا\" على أسلافها.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 4,
+      "episode": 15,
+      "netflix_episode_id": 82171158,
+      "nf_season": 4,
+      "nf_episode": 15,
+      "nf_title_en": "Sacred",
+      "tmdb_name_en": "Sacred",
+      "tmdb_air_date": "2005-02-23",
+      "ar_name": "المقدّس",
+      "ar_overview": "يعمد \"كلارك\" و\"لانا\" إلى تعقّب \"جيسون\" و\"ليكس\" إلى الصين للعثور على أحد \"أحجار القوة\". ولكن عندما تظهر الكونتيسة \"إيزوبيل\"، تتحول المهمة إلى صراع من أجل البقاء.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 4,
+      "episode": 16,
+      "netflix_episode_id": 82171159,
+      "nf_season": 4,
+      "nf_episode": 16,
+      "nf_title_en": "Lucy",
+      "tmdb_name_en": "Lucy",
+      "tmdb_air_date": "2005-03-02",
+      "ar_name": "لوسي",
+      "ar_overview": "عندما تصل \"لوسي\"، شقيقة \"لويس\"، إلى المدينة، يبدأ \"كلارك\" بالتساؤل عن دوافعها الحقيقية بعد أن يمسك بها متلبسة وهي تسرق. أمّا \"جيسون\"، فيواجه \"لايونيل\" بشأن قطعة أثرية مسروقة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 4,
+      "episode": 17,
+      "netflix_episode_id": 82171160,
+      "nf_season": 4,
+      "nf_episode": 17,
+      "nf_title_en": "Onyx",
+      "tmdb_name_en": "Onyx",
+      "tmdb_air_date": "2005-04-13",
+      "ar_name": "أونيكس",
+      "ar_overview": "يؤدي انفجار الـ\"كريبتونايت\" لانقسام \"ليكس\" إلى شخصين، فيعمد جانبه الشرير إلى أسر جانبه الطيب ثم يحاول إفساد أقرب الناس إليه.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 4,
+      "episode": 18,
+      "netflix_episode_id": 82171161,
+      "nf_season": 4,
+      "nf_episode": 18,
+      "nf_title_en": "Spirit",
+      "tmdb_name_en": "Spirit",
+      "tmdb_air_date": "2005-04-20",
+      "ar_name": "الروح",
+      "ar_overview": "تتحطم سيارة شابة كانت من المفترض أن تكون ملكة حفل التخرج في ثانوية \"سمولفيل\" في وادٍ يحتوي على الـ\"كريبتونايت\"، لكن روحها تعود وتستحوذ على طلاب آخرين للمطالبة بالتاج.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 4,
+      "episode": 19,
+      "netflix_episode_id": 82171162,
+      "nf_season": 4,
+      "nf_episode": 19,
+      "nf_title_en": "Blank",
+      "tmdb_name_en": "Blank",
+      "tmdb_air_date": "2005-04-27",
+      "ar_name": "الفارغ",
+      "ar_overview": "تتولى \"كلوي\" رعاية \"كلارك\" عندما يصاب بفقدان في الذاكرة إثر لقائه بطفل لديه القدرة على محو الذكريات... بينما يحاول \"ليكس\" كشف أسراره.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 4,
+      "episode": 20,
+      "netflix_episode_id": 82171163,
+      "nf_season": 4,
+      "nf_episode": 20,
+      "nf_title_en": "Ageless",
+      "tmdb_name_en": "Ageless",
+      "tmdb_air_date": "2005-05-04",
+      "ar_name": "لا يشيخ",
+      "ar_overview": "يعثر \"كلارك\" و\"لانا\" على رضيع متروك، فيقرران رعايته. لكن عندما يبدأ الطفل بالتقدم في العمر سريعًا، يكتشفان أنه من غريبي أطوار النيازك ويحمل أصولًا مميتة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 4,
+      "episode": 21,
+      "netflix_episode_id": 82171164,
+      "nf_season": 4,
+      "nf_episode": 21,
+      "nf_title_en": "Forever",
+      "tmdb_name_en": "Forever",
+      "tmdb_air_date": "2005-05-11",
+      "ar_name": "إلى الأبد",
+      "ar_overview": "يهبّ \"كلارك\" لإنقاذ أصدقائه من مصوّر لطلبة المدرسة يُحوّل الطلاب إلى تماثيل من الشمع. وفي الأثناء، يختطف أفراد من آل \"تيغ\" فردين من آل \"لوثر\" بحثًا عن أحد \"أحجار القوة\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 4,
+      "episode": 22,
+      "netflix_episode_id": 82171165,
+      "nf_season": 4,
+      "nf_episode": 22,
+      "nf_title_en": "Commencement",
+      "tmdb_name_en": "Commencement",
+      "tmdb_air_date": "2005-05-18",
+      "ar_name": "التخرّج",
+      "ar_overview": "تتجه زخة شهب أخرى نحو \"سمولفيل\"، فيطلب \"جور إل\" من \"كلارك\" تجميع الأحجار لإيقافه. وتنجح \"إيزوبيل\" أخيرًا في الانتقام من أحد خصومها القدامى.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 5,
+      "episode": 1,
+      "netflix_episode_id": 82171166,
+      "nf_season": 5,
+      "nf_episode": 1,
+      "nf_title_en": "Arrival",
+      "tmdb_name_en": "Arrival",
+      "tmdb_air_date": "2005-09-29",
+      "ar_name": "الوصول",
+      "ar_overview": "تنقل \"أحجار القوة\" بعد اكتمال تجميعها \"كلارك\" إلى \"القطب الشمالي\" لبناء \"حصن العزلة\". وفي مكان آخر، يصل أناس غامضون يرتدون ملابس سوداء إلى الأرض.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 5,
+      "episode": 2,
+      "netflix_episode_id": 82171167,
+      "nf_season": 5,
+      "nf_episode": 2,
+      "nf_title_en": "Mortal",
+      "tmdb_name_en": "Mortal",
+      "tmdb_air_date": "2005-10-06",
+      "ar_name": "الفاني",
+      "ar_overview": "بعد هروب ثلاثة من غريبي أطوار النيازك من سجن \"بيل ريف\" واحتجازهم لأحبائه كرهائن، يوافق \"كلارك\"، وقد فقد قواه، على اقتحام شركة \"لوثر كورب\" لاستعادة مصل من هناك.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 5,
+      "episode": 3,
+      "netflix_episode_id": 82171168,
+      "nf_season": 5,
+      "nf_episode": 3,
+      "nf_title_en": "Hidden",
+      "tmdb_name_en": "Hidden",
+      "tmdb_air_date": "2005-10-13",
+      "ar_name": "المخفي",
+      "ar_overview": "عندما يختطف زميل دراسة سابق أحد أنظمة الصواريخ لقتل غريبي أطوار النيازك في \"سمولفيل\"، يتدخل \"كلارك\" متصديًا لذلك... لكنه يواجه عواقب وخيمة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 5,
+      "episode": 4,
+      "netflix_episode_id": 82171169,
+      "nf_season": 5,
+      "nf_episode": 4,
+      "nf_title_en": "Aqua",
+      "tmdb_name_en": "Aqua",
+      "tmdb_air_date": "2005-10-20",
+      "ar_name": "المائي",
+      "ar_overview": "يلتقي \"كلارك\" بالأستاذ \"فاين\"، الذي يدّعي أنّ لديه معرفة مفصّلة حول تصنيع أسلحة \"ليكس\". ويهب رجل غامض لإنقاذ \"لويس\" من الغرق في البحيرة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 5,
+      "episode": 5,
+      "netflix_episode_id": 82171170,
+      "nf_season": 5,
+      "nf_episode": 5,
+      "nf_title_en": "Thirst",
+      "tmdb_name_en": "Thirst",
+      "tmdb_air_date": "2005-10-27",
+      "ar_name": "العطش",
+      "ar_overview": "لا تجد \"لانا\" مكانًا لتقيم فيه بعد التحاقها بجامعة \"متروبوليس\"، فتنضم إلى نادٍ نسائي يُخفي سرًّا مظلمًا. أمّا \"كلوي\"، فتجري مقابلة عمل في صحيفة \"دايلي بلانيت\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 5,
+      "episode": 6,
+      "netflix_episode_id": 82171171,
+      "nf_season": 5,
+      "nf_episode": 6,
+      "nf_title_en": "Exposed",
+      "tmdb_name_en": "Exposed",
+      "tmdb_air_date": "2005-11-03",
+      "ar_name": "المكشوف",
+      "ar_overview": "عندما يعود أحد أصدقاء \"جوناثان\" القدامى إلى \"سمولفيل\" للاختباء بعد اتهامه بالقتل، تخرج \"لويس\" و\"كلوي\" إلى العمل متخفيتين للعثور على القاتل الحقيقي.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 5,
+      "episode": 7,
+      "netflix_episode_id": 82171172,
+      "nf_season": 5,
+      "nf_episode": 7,
+      "nf_title_en": "Splinter",
+      "tmdb_name_en": "Splinter",
+      "tmdb_air_date": "2005-11-10",
+      "ar_name": "الانقسام",
+      "ar_overview": "يتسبب نوع جديد من الـ\"كريبتونايت\" بإدخال \"كلارك\" في دوامة من انعدام الثقة، لكنه يجد علاجًا محتملًا لدى الأستاذ \"فاين\" أثناء ابتعاده عن أحبته.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 5,
+      "episode": 8,
+      "netflix_episode_id": 82171173,
+      "nf_season": 5,
+      "nf_episode": 8,
+      "nf_title_en": "Solitude",
+      "tmdb_name_en": "Solitude",
+      "tmdb_air_date": "2005-11-17",
+      "ar_name": "العزلة",
+      "ar_overview": "بعد إصابة \"مارثا\" بأعراض غريبة، يشك \"كلارك\" في \"جور إل\" ويطلب المشورة من الأستاذ \"فاين\". أمّا \"لويس\" و\"كلوي\"، فتنبشان في ماضي \"ليكس\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 5,
+      "episode": 9,
+      "netflix_episode_id": 82171174,
+      "nf_season": 5,
+      "nf_episode": 9,
+      "nf_title_en": "Lexmas",
+      "tmdb_name_en": "Lexmas",
+      "tmdb_air_date": "2005-12-08",
+      "ar_name": "ليكسماس",
+      "ar_overview": "يُصاب \"ليكس\" بطلق ناري ويدخل على إثره في غيبوبة. وبينما هو في عالم الأحلام، تظهر له روح والدته وتُريه مستقبلًا يرفض فيه تأثير \"لايونيل\" المُفسد.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 5,
+      "episode": 10,
+      "netflix_episode_id": 82171175,
+      "nf_season": 5,
+      "nf_episode": 10,
+      "nf_title_en": "Fanatic",
+      "tmdb_name_en": "Fanatic",
+      "tmdb_air_date": "2006-01-12",
+      "ar_name": "المتعصب",
+      "ar_overview": "بعد تعرّض \"جوناثان\" للضغط من قبل مجرم مجهول للانسحاب من سباق مجلس الشيوخ، يحاول \"كلارك\" و\"كلوي\" العثور على الجاني. أمّا \"ليكس\"، فيتعامل مع معجبة مهووسة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 5,
+      "episode": 11,
+      "netflix_episode_id": 82171176,
+      "nf_season": 5,
+      "nf_episode": 11,
+      "nf_title_en": "Lockdown",
+      "tmdb_name_en": "Lockdown",
+      "tmdb_air_date": "2006-01-19",
+      "ar_name": "حالة حظر",
+      "ar_overview": "تواجه عائلة \"كينت\" صعوبة في تمويل حملة \"جوناثان\" الانتخابية، بينما يحتجز نائب مارق من \"سمولفيل\" كلًا من \"ليكس\" و\"لانا\" كرهائن، مطالبًا إياهما بإرشاده إلى \"السفينة السوداء\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 5,
+      "episode": 12,
+      "netflix_episode_id": 82171177,
+      "nf_season": 5,
+      "nf_episode": 12,
+      "nf_title_en": "Reckoning",
+      "tmdb_name_en": "Reckoning",
+      "tmdb_air_date": "2006-01-26",
+      "ar_name": "تصفبة الحساب",
+      "ar_overview": "يترقب \"جوناثان\" و\"ليكس\" في ليلة الانتخابات النتائج بقلق، ويكشف \"كلارك\" عن سرّه لـ\"لانا\"، بينما تتحقق نبوءة \"جور إل\" المشؤومة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 5,
+      "episode": 13,
+      "netflix_episode_id": 82171178,
+      "nf_season": 5,
+      "nf_episode": 13,
+      "nf_title_en": "Vengeance",
+      "tmdb_name_en": "Vengeance",
+      "tmdb_air_date": "2006-02-02",
+      "ar_name": "الثأر",
+      "ar_overview": "بينما لا يزال يكابد حزنه، يعثر \"كلارك\" على منظور جديد ورفقة في رجل مُقنّع، يُطبّق العدالة بيده، ينقذ \"مارثا\" من اللصوص في \"متروبوليس\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 5,
+      "episode": 14,
+      "netflix_episode_id": 82171179,
+      "nf_season": 5,
+      "nf_episode": 14,
+      "nf_title_en": "Tomb",
+      "tmdb_name_en": "Tomb",
+      "tmdb_air_date": "2006-02-09",
+      "ar_name": "القبر",
+      "ar_overview": "عندما يبدأ شبح فتاة صغيرة بمطاردة \"كلوي\"، تطلب المساعدة من \"كلارك\" كي تتمكن من معرفة مكان جثة الفتاة الصغيرة... فتكتشف سرًّا مروعًا يختبئ بين جدران مقهى \"تالون\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 5,
+      "episode": 15,
+      "netflix_episode_id": 82171180,
+      "nf_season": 5,
+      "nf_episode": 15,
+      "nf_title_en": "Cyborg",
+      "tmdb_name_en": "Cyborg",
+      "tmdb_air_date": "2006-02-16",
+      "ar_name": "الرجل الآلي",
+      "ar_overview": "تحاول \"لانا\" و\"كلارك\" مساعدة أحد الخاضعين للتجارب، نصفه إنسان ونصفه الآخر آليّ، في العثور على صديقته بعد هروبه من مختبر \"لوثر كورب\" الذي يديره \"ليكس\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 5,
+      "episode": 16,
+      "netflix_episode_id": 82171181,
+      "nf_season": 5,
+      "nf_episode": 16,
+      "nf_title_en": "Hypnotic",
+      "tmdb_name_en": "Hypnotic",
+      "tmdb_air_date": "2006-03-30",
+      "ar_name": "تنويم مغناطيسي",
+      "ar_overview": "يقع \"كلارك\" تحت تأثير سحر امرأة بحوزتها جوهرة سحرية تجعل الناس ينفّذون أوامرها، بينما يتعقب \"ليكس\" الأستاذ \"فاين\" في \"هندوراس\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 5,
+      "episode": 17,
+      "netflix_episode_id": 82171182,
+      "nf_season": 5,
+      "nf_episode": 17,
+      "nf_title_en": "Void",
+      "tmdb_name_en": "Void",
+      "tmdb_air_date": "2006-04-06",
+      "ar_name": "الفراغ",
+      "ar_overview": "يسافر \"كلارك\" إلى \"هندوراس\" ويبحث عن أدلة على عودة الأستاذ \"فاين\"، وتتناول \"لانا\" عقارًا تجريبيًا يمكّنها من التحدث مع والديها المتوفيين.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 5,
+      "episode": 18,
+      "netflix_episode_id": 82171183,
+      "nf_season": 5,
+      "nf_episode": 18,
+      "nf_title_en": "Fragile",
+      "tmdb_name_en": "Fragile",
+      "tmdb_air_date": "2006-04-13",
+      "ar_name": "الهشاشة",
+      "ar_overview": "تعتني \"مارثا\" و\"كلارك\" بفتاة صغيرة حزينة على فقد والدتها، لكن يبدو أنّ قدراتها الخارقة تُشير إلى حقيقة مرعبة. وتتدخل \"كلوي\" في علاقة \"لانا\" و\"ليكس\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 5,
+      "episode": 19,
+      "netflix_episode_id": 82171184,
+      "nf_season": 5,
+      "nf_episode": 19,
+      "nf_title_en": "Mercy",
+      "tmdb_name_en": "Mercy",
+      "tmdb_air_date": "2006-04-20",
+      "ar_name": "الرحمة",
+      "ar_overview": "يُوقع موظف حاقد في شركة \"لوثر كورب\" كلًا من \"لايونيل\" و\"مارثا\" في سلسلة من الألاعيب المميتة، ما يضطر \"كلارك\" إلى المخاطرة بكشف قواه لإنقاذهما.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 5,
+      "episode": 20,
+      "netflix_episode_id": 82171185,
+      "nf_season": 5,
+      "nf_episode": 20,
+      "nf_title_en": "Fade",
+      "tmdb_name_en": "Fade",
+      "tmdb_air_date": "2006-04-27",
+      "ar_name": "التلاشي",
+      "ar_overview": "يقرر قاتل لديه القدرة على الاختفاء استهداف \"ليكس\" في خطوة لرد الجميل إلى \"كلارك\" بعد أن أنقذ حياته، وتعمد \"كلوي\" إلى مواجهة \"لانا\" بشأن علاقتها الجديدة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 5,
+      "episode": 21,
+      "netflix_episode_id": 82171186,
+      "nf_season": 5,
+      "nf_episode": 21,
+      "nf_title_en": "Oracle",
+      "tmdb_name_en": "Oracle",
+      "tmdb_air_date": "2006-05-04",
+      "ar_name": "العَرّاف",
+      "ar_overview": "يظهر شبح \"جوناثان\" أمام \"كلارك\" ويخبره بضرورة قتل \"لايونيل\" من أجل إنقاذ العالم، بينما يحاول \"ليكس\" إيقاف فيروس الأستاذ \"فاين\" باستخدام مصل تجريبي.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 5,
+      "episode": 22,
+      "netflix_episode_id": 82171187,
+      "nf_season": 5,
+      "nf_episode": 22,
+      "nf_title_en": "Vessel",
+      "tmdb_name_en": "Vessel",
+      "tmdb_air_date": "2006-05-11",
+      "ar_name": "الوعاء",
+      "ar_overview": "يجد \"كلارك\" نفسه أمام خيار صعب أثناء مسارعته لمنع انتشار فيروس الأستاذ \"فاين\"، ويكشف \"ليكس\" أمام \"لانا\" عن تطور جديد ومذهل.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 6,
+      "episode": 1,
+      "netflix_episode_id": 82171189,
+      "nf_season": 6,
+      "nf_episode": 1,
+      "nf_title_en": "Zod",
+      "tmdb_name_en": "Zod",
+      "tmdb_air_date": "2006-09-28",
+      "ar_name": "زود",
+      "ar_overview": "بعد أن يفقد \"كلارك\" قواه مؤقتًا، يجد نفسه محاصرًا مع مجرمين يسعون للانتقام من عائلة \"إل\". أمّا \"زود\"، فيحتجز \"لانا\" كرهينة بينما ينفّذ خطته الشريرة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 6,
+      "episode": 2,
+      "netflix_episode_id": 82171190,
+      "nf_season": 6,
+      "nf_episode": 2,
+      "nf_title_en": "Sneeze",
+      "tmdb_name_en": "Sneeze",
+      "tmdb_air_date": "2006-10-05",
+      "ar_name": "العطسة",
+      "ar_overview": "بعد عودته إلى المنزل، يظن \"كلارك\" أنّ قدرته الجديدة مجرد نزلة برد عادية، بينما تحصل \"لويس\" على وظيفة في صحيفة \"إنكويزيتور\"، ويشك \"ليكس\" في أنّ شخصًا ما يتتبعه.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 6,
+      "episode": 3,
+      "netflix_episode_id": 82171191,
+      "nf_season": 6,
+      "nf_episode": 3,
+      "nf_title_en": "Wither",
+      "tmdb_name_en": "Wither",
+      "tmdb_air_date": "2006-10-12",
+      "ar_name": "الذبول",
+      "ar_overview": "يقيم \"ليكس\" حفلًا خيريًا في محاولة للتكفير عن الدمار الذي تسبب به \"زود\". وفي هذه الأثناء، تتعقب \"كلوي\" و\"كلارك\" أحد سكان منطقة \"فانتوم\" الذي اختطف \"جيمي\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 6,
+      "episode": 4,
+      "netflix_episode_id": 82171192,
+      "nf_season": 6,
+      "nf_episode": 4,
+      "nf_title_en": "Arrow",
+      "tmdb_name_en": "Arrow",
+      "tmdb_air_date": "2006-10-19",
+      "ar_name": "السهم",
+      "ar_overview": "تتعهد \"لويس\" بمعرفة هوية \"السهم الأخضر\" بعد رؤيته وهو يسرق في حفل خيري، وينضم \"كلارك\" إلى تلك المطاردة ويكتشف أمرًا غير متوقع.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 6,
+      "episode": 5,
+      "netflix_episode_id": 82171193,
+      "nf_season": 6,
+      "nf_episode": 5,
+      "nf_title_en": "Reunion",
+      "tmdb_name_en": "Reunion",
+      "tmdb_air_date": "2006-10-26",
+      "ar_name": "لمّ الشمل",
+      "ar_overview": "عندما يلتقي \"ليكس\" و\"أوليفر\" مجددًا في حدث لخريجي أكاديمية \"إكسيلسيور\"، يعود ماضيهما المرير إلى الظهور... ويبدأ الطلاب السابقون بالموت بشكل غامض.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 6,
+      "episode": 6,
+      "netflix_episode_id": 82171194,
+      "nf_season": 6,
+      "nf_episode": 6,
+      "nf_title_en": "Fallout",
+      "tmdb_name_en": "Fallout",
+      "tmdb_air_date": "2006-11-02",
+      "ar_name": "الانهيار",
+      "ar_overview": "يخوض \"كلارك\" معركة ضد واحد من أهل المنطقة الهاربين، الذي تزداد قوته مع تعرّضه للإشعاع. وفي مكان آخر، تتجادل \"لانا\" و\"ليكس\" حول مصير الصندوق الـ\"كريبتوني\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 6,
+      "episode": 7,
+      "netflix_episode_id": 82171195,
+      "nf_season": 6,
+      "nf_episode": 7,
+      "nf_title_en": "Rage",
+      "tmdb_name_en": "Rage",
+      "tmdb_air_date": "2006-11-09",
+      "ar_name": "الغضب",
+      "ar_overview": "عندما يُخفي \"أوليفر\" الإصابات التي تعرّض لها بعد مساعدته في إحباط عملية سرقة سيارة، تساور \"كلارك\" الشكوك حول صحة \"السهم الأخضر\" وسلوكه.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 6,
+      "episode": 8,
+      "netflix_episode_id": 82171196,
+      "nf_season": 6,
+      "nf_episode": 8,
+      "nf_title_en": "Static",
+      "tmdb_name_en": "Static",
+      "tmdb_air_date": "2006-11-16",
+      "ar_name": "الثبات",
+      "ar_overview": "يسارع \"كلارك\" لإيقاف هارب من منطقة \"فانتوم\" خاضع لنظام غذائي غريب، ويختطف أحد غريبي أطوار النيازك \"ليكس\" انتقامًا من شركة \"لوثر كورب\" لإجرائها تجارب عليه.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 6,
+      "episode": 9,
+      "netflix_episode_id": 82171197,
+      "nf_season": 6,
+      "nf_episode": 9,
+      "nf_title_en": "Subterranean",
+      "tmdb_name_en": "Subterranean",
+      "tmdb_air_date": "2006-12-07",
+      "ar_name": "العالم السفليّ",
+      "ar_overview": "بعد عثور \"كلارك\" على فتى صغير مختبئ في حظيرة مزرعة \"كينت\"، يكتشف أنّ جاره \"جيد\" يُجبر العمال المهاجرين على العمل في مزرعته.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 6,
+      "episode": 10,
+      "netflix_episode_id": 82171198,
+      "nf_season": 6,
+      "nf_episode": 10,
+      "nf_title_en": "Hydro",
+      "tmdb_name_en": "Hydro",
+      "tmdb_air_date": "2007-01-11",
+      "ar_name": "المائي",
+      "ar_overview": "بعد تسرّب شكوك \"لانا\" لما قبل الزواج إلى صحيفة \"دايلي بلانيت\"، تكتشف \"كلوي\" أنّ زميلتها \"ليندا ليك\" تتّبع طريقة مبتكرة للحصول على السبق الصحفي.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 6,
+      "episode": 12,
+      "netflix_episode_id": 82171200,
+      "nf_season": 6,
+      "nf_episode": 12,
+      "nf_title_en": "Labyrinth",
+      "tmdb_name_en": "Labyrinth",
+      "tmdb_air_date": "2007-01-25",
+      "ar_name": "المتاهة",
+      "ar_overview": "يستيقظ \"كلارك\" ليجد نفسه في مستشفى للأمراض النفسية، وهو المكان الذي عاش فيه خلال السنوات الخمس الماضية معتقدًا أنه يتمتع بقوى خارقة غريبة، بحسب ما أخبره طبيبه.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 6,
+      "episode": 13,
+      "netflix_episode_id": 82171201,
+      "nf_season": 6,
+      "nf_episode": 13,
+      "nf_title_en": "Crimson",
+      "tmdb_name_en": "Crimson",
+      "tmdb_air_date": "2007-02-01",
+      "ar_name": "القرمزيون",
+      "ar_overview": "تستخدم \"لويس\" أحمر شفاه ممزوج بالـ\"كريبتونايت الأحمر\" يجعلها تنجذب إلى \"كلارك\"... ويتسبب في تغيّر شخصيته بعد أن تقبّله.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 6,
+      "episode": 14,
+      "netflix_episode_id": 82171202,
+      "nf_season": 6,
+      "nf_episode": 14,
+      "nf_title_en": "Trespass",
+      "tmdb_name_en": "Trespass",
+      "tmdb_air_date": "2007-02-08",
+      "ar_name": "تجاوز الحدود",
+      "ar_overview": "تختبئ \"لانا\" في مزرعة \"كينت\" بعد اكتشافها أنّ هناك شخصًا خطيرًا يترصدها، بينما يتعاون \"كلارك\" مع \"جيمي\" لتعقب الجاني.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 6,
+      "episode": 15,
+      "netflix_episode_id": 82171203,
+      "nf_season": 6,
+      "nf_episode": 15,
+      "nf_title_en": "Freak",
+      "tmdb_name_en": "Freak",
+      "tmdb_air_date": "2007-02-15",
+      "ar_name": "الغريب",
+      "ar_overview": "أثناء التحقيق في حالات الاختفاء الغامضة، تلتقي \"كلوي\" و\"كلارك\" برجل يمتلك قدرة التعرّف على غريبي أطوار النيازك... ويكتشفان أنّ \"ليكس\" يستغلّه.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 6,
+      "episode": 16,
+      "netflix_episode_id": 82171204,
+      "nf_season": 6,
+      "nf_episode": 16,
+      "nf_title_en": "Promise",
+      "tmdb_name_en": "Promise",
+      "tmdb_air_date": "2007-03-15",
+      "ar_name": "الوعد",
+      "ar_overview": "في يوم زفاف \"لوثر\" و\"لانغ\"، يواجه \"ليكس\" تهديدات جديدة من الدكتور \"لانغستون\" بشأن الطفل، ويقرر \"كلارك\" أخيرًا إخبار \"لانا\" بسرّه.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 6,
+      "episode": 17,
+      "netflix_episode_id": 82171205,
+      "nf_season": 6,
+      "nf_episode": 17,
+      "nf_title_en": "Combat",
+      "tmdb_name_en": "Combat",
+      "tmdb_air_date": "2007-03-22",
+      "ar_name": "القتال",
+      "ar_overview": "تعثر \"كلوي\" و\"كلارك\" على نادي ملاكمة خطير يُديره أحد أهل المنطقة الهاربين، وترغب \"لويس\" في تغطية قصته. أمّا \"لانا\"، فتعاني من مضاعفات الحمل.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 6,
+      "episode": 18,
+      "netflix_episode_id": 82171206,
+      "nf_season": 6,
+      "nf_episode": 18,
+      "nf_title_en": "Progeny",
+      "tmdb_name_en": "Progeny",
+      "tmdb_air_date": "2007-04-19",
+      "ar_name": "الذريّة",
+      "ar_overview": "بعد علم \"ليكس\" بأن \"مويرا\"، والدة \"كلوي\"، يمكنها التحكم في غريبي أطوار النيازك الآخرين، يُجبرها على الخروج من حالة الشلل التي تعاني منها. وتواجه \"لانا\" مأساة ألمّت بها مؤخرًا.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 6,
+      "episode": 19,
+      "netflix_episode_id": 82171207,
+      "nf_season": 6,
+      "nf_episode": 19,
+      "nf_title_en": "Nemesis",
+      "tmdb_name_en": "Nemesis",
+      "tmdb_air_date": "2007-04-26",
+      "ar_name": "العدو اللدود",
+      "ar_overview": "عندما يجد \"كلارك\" و\"ليكس\" نفسيهما محاصرَين في متاهة خطيرة تحت الأرض، يُجبران على تجاوز كراهيتهما لبعضهما والعمل معًا على إيجاد مخرج لهما من ذلك المأزق.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 6,
+      "episode": 20,
+      "netflix_episode_id": 82171208,
+      "nf_season": 6,
+      "nf_episode": 20,
+      "nf_title_en": "Noir",
+      "tmdb_name_en": "Noir",
+      "tmdb_air_date": "2007-05-03",
+      "ar_name": "سوداوي",
+      "ar_overview": "تُصاب \"لانا\" برصاصة وهي في مقر صحيفة \"دايلي بلانيت\"، ويحلم \"جيمي\"، بعد أن يُفقده مهاجم وعيه، بنسخة من \"سمولفيل\" تُحاكي الأفلام السوداء من أربعينيات القرن الماضي.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 6,
+      "episode": 21,
+      "netflix_episode_id": 82171209,
+      "nf_season": 6,
+      "nf_episode": 21,
+      "nf_title_en": "Prototype",
+      "tmdb_name_en": "Prototype",
+      "tmdb_air_date": "2007-05-10",
+      "ar_name": "نسخة تجريبية",
+      "ar_overview": "تشهد \"لويس\" هجوم أول جندي خارق من جنود \"ليكس\" على سيناتور، ما يجعلها الهدف التالي. وفي محاولة يائسة لإنقاذها، يلجأ \"كلارك\" إلى \"لانا\" طلبًا للمساعدة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 6,
+      "episode": 22,
+      "netflix_episode_id": 82171210,
+      "nf_season": 6,
+      "nf_episode": 22,
+      "nf_title_en": "Phantom",
+      "tmdb_name_en": "Phantom",
+      "tmdb_air_date": "2007-05-17",
+      "ar_name": "الشبح",
+      "ar_overview": "بعد مواجهة \"لايونيل\" بشأن ما عرفه عنه مؤخرًا، يتعاون \"كلارك\" مع \"قنّاص من المريخ\" لمنع \"ليكس\" من القبض على آخر ساكن في المنطقة وأخطرهم.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 7,
+      "episode": 1,
+      "netflix_episode_id": 82171211,
+      "nf_season": 7,
+      "nf_episode": 1,
+      "nf_title_en": "Bizarro",
+      "tmdb_name_en": "Bizarro",
+      "tmdb_air_date": "2007-09-27",
+      "ar_name": "بيزارو",
+      "ar_overview": "يتصادم \"كلارك\" مع عدو خطير، ويُعيد \"ليكس\" النظر في خياراته بعد أن أنقذت حياته امرأة غامضة، وتُدرك \"كلوي\" أنّ قواها قد تكلفها ثمنًا باهظًا.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 7,
+      "episode": 2,
+      "netflix_episode_id": 82171212,
+      "nf_season": 7,
+      "nf_episode": 2,
+      "nf_title_en": "Kara",
+      "tmdb_name_en": "Kara",
+      "tmdb_air_date": "2007-10-04",
+      "ar_name": "كارا",
+      "ar_overview": "بعد اكتشاف سفينة ثالثة في قاع سدّ \"ريفز\" مع \"لويس\"، يلتقي \"كلارك\" بقريبته \"كارا\" ويجد صعوبة في إقناعها بأنه هو نفسه قريبها الطفل الذي أصبح رجلًا الآن.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 7,
+      "episode": 3,
+      "netflix_episode_id": 82171213,
+      "nf_season": 7,
+      "nf_episode": 3,
+      "nf_title_en": "Fierce",
+      "tmdb_name_en": "Fierce",
+      "tmdb_air_date": "2007-10-11",
+      "ar_name": "الشراسة",
+      "ar_overview": "بعد دخول \"كارا\" مسابقة ملكة جمال، تقنعها ثلاث متسابقات أخريات بمساعدتهن في العثور على كنز مفقود من \"سمولفيل\" يعتقدن أنّ له أصولًا غامضة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 7,
+      "episode": 4,
+      "netflix_episode_id": 82171214,
+      "nf_season": 7,
+      "nf_episode": 4,
+      "nf_title_en": "Cure",
+      "tmdb_name_en": "Cure",
+      "tmdb_air_date": "2007-10-18",
+      "ar_name": "العلاج",
+      "ar_overview": "بعد موافقة \"كلوي\" على إجراء عملية جراحية قد تجرّدها من قدرات غريبي أطوار النيازك، يستقصي \"كلارك\" عن الطبيب الذي سيُجريها، بينما يواجه \"ليكس\" حليفًا قديمًا.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 7,
+      "episode": 5,
+      "netflix_episode_id": 82171215,
+      "nf_season": 7,
+      "nf_episode": 5,
+      "nf_title_en": "Action",
+      "tmdb_name_en": "Action",
+      "tmdb_air_date": "2007-10-25",
+      "ar_name": "الأداء",
+      "ar_overview": "أثناء تصوير فيلم \"الملاك المحارب\" في مزرعة \"كينت\"، يعمل \"كلارك\" على إنقاذ الممثلة الرئيسية في الفيلم مرتين، ما يحوّل \"لانا\" إلى شخص مستهدف عن غير قصد منه.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 7,
+      "episode": 6,
+      "netflix_episode_id": 82171216,
+      "nf_season": 7,
+      "nf_episode": 6,
+      "nf_title_en": "Lara",
+      "tmdb_name_en": "Lara",
+      "tmdb_air_date": "2007-11-01",
+      "ar_name": "لارا",
+      "ar_overview": "يقوم \"كلارك\" بتعقب \"كارا\" عندما تقتحم مختبرًا حكوميًا للعثور على البلورة الزرقاء، وتحقق \"كلوي\" في أمر المؤسسة التي أنشأتها \"لانا\" حديثًا.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 7,
+      "episode": 7,
+      "netflix_episode_id": 82171217,
+      "nf_season": 7,
+      "nf_episode": 7,
+      "nf_title_en": "Wrath",
+      "tmdb_name_en": "Wrath",
+      "tmdb_air_date": "2007-11-08",
+      "ar_name": "الغضب",
+      "ar_overview": "يقع حادث أثناء هبوب عاصفة رعدية يمنح \"لانا\" قوى \"كريبتونية\"... وعندما تستخدمها للانتقام، يتعين على \"كلارك\" العمل على معرفة كيفية إيقافها.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 7,
+      "episode": 8,
+      "netflix_episode_id": 82171218,
+      "nf_season": 7,
+      "nf_episode": 8,
+      "nf_title_en": "Blue",
+      "tmdb_name_en": "Blue",
+      "tmdb_air_date": "2007-11-15",
+      "ar_name": "أزرق",
+      "ar_overview": "بعد سماع توسلات \"لارا إل\" من البلورة الزرقاء، يتجاهل \"كلارك\" تحذير \"جور إل\" ويُطلق سراحها، بينما تضغط \"كلوي\" على \"لويس\" لإنهاء علاقتها مع \"غرانت\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 7,
+      "episode": 9,
+      "netflix_episode_id": 82171219,
+      "nf_season": 7,
+      "nf_episode": 9,
+      "nf_title_en": "Gemini",
+      "tmdb_name_en": "Gemini",
+      "tmdb_air_date": "2007-12-13",
+      "ar_name": "الجوزاء",
+      "ar_overview": "تُجبر \"لويس\" على خداع \"ليكس\" من أجل كشف الحقيقة حول المستوى \"33.1\" لإنقاذ \"كلوي\"، ويعود \"كلارك\" إلى المنزل لمساعدة \"لانا\" في فك شفرة لغة غريبة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 7,
+      "episode": 10,
+      "netflix_episode_id": 82171220,
+      "nf_season": 7,
+      "nf_episode": 10,
+      "nf_title_en": "Persona",
+      "tmdb_name_en": "Persona",
+      "tmdb_air_date": "2008-01-31",
+      "ar_name": "الشخصية",
+      "ar_overview": "تستمتع \"لانا\" بعلاقتها الجديدة مع \"كلارك\"، وهي غير مدركة أنها ضحية مؤامرة شريرة تُحاك حولها. ويشهد \"ليكس\" و\"لايونيل\" لمّ شمل عائلي فريد من نوعه.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 7,
+      "episode": 11,
+      "netflix_episode_id": 82171221,
+      "nf_season": 7,
+      "nf_episode": 11,
+      "nf_title_en": "Siren",
+      "tmdb_name_en": "Siren",
+      "tmdb_air_date": "2008-02-07",
+      "ar_name": "الصرخة",
+      "ar_overview": "يهاجم أحد غريبي أطوار النيازك \"كلوي\" خلال مهمة لسرقة ملفات شركة \"لوثر كورب\". وبينما تتشاجر \"لويس\" مع زميلة جديدة في العمل، يطارد \"ليكس\" كلًا من \"كلارك\" و\"السهم الأخضر\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 7,
+      "episode": 12,
+      "netflix_episode_id": 82171222,
+      "nf_season": 7,
+      "nf_episode": 12,
+      "nf_title_en": "Fracture",
+      "tmdb_name_en": "Fracture",
+      "tmdb_air_date": "2008-02-14",
+      "ar_name": "الانكسار",
+      "ar_overview": "تكتشف \"لويس\" و\"ليكس\" أنّ \"كارا\" محتجزة، لكن محاولتهما لإنقاذها تنتهي بكارثة، ما يُجبر \"كلارك\" على استخدام تقنية سرّية تابعة لشركة \"لوثر كورب\" للعثور عليهما.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 7,
+      "episode": 13,
+      "netflix_episode_id": 82171223,
+      "nf_season": 7,
+      "nf_episode": 13,
+      "nf_title_en": "Hero",
+      "tmdb_name_en": "Hero",
+      "tmdb_air_date": "2008-03-13",
+      "ar_name": "البطل",
+      "ar_overview": "يتخذ لقاء لمّ شمل مع \"بيت\" منعطفًا صادمًا عندما يكشف عن قواه الجديدة، ويثير استخدامه المتهور لها قلق \"كلارك\" و\"كلوي\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 7,
+      "episode": 14,
+      "netflix_episode_id": 82171224,
+      "nf_season": 7,
+      "nf_episode": 14,
+      "nf_title_en": "Traveler",
+      "tmdb_name_en": "Traveler",
+      "tmdb_air_date": "2008-03-20",
+      "ar_name": "المسافر",
+      "ar_overview": "يقرر \"لايونيل\" سجن \"كلارك\" في زنزانة من الـ\"كريبتونايت\" في شركة \"لوثر كورب\". وفي محاولة يائسة من \"كلوي\" لإنقاذه، تأخذ \"كارا\" إلى \"حصن العزلة\" لاستعادة ذاكرتها.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 7,
+      "episode": 15,
+      "netflix_episode_id": 82171225,
+      "nf_season": 7,
+      "nf_episode": 15,
+      "nf_title_en": "Veritas",
+      "tmdb_name_en": "Veritas",
+      "tmdb_air_date": "2008-03-27",
+      "ar_name": "الحقيقة",
+      "ar_overview": "بينما تعمل \"كارا\" على تعليم \"كلارك\" الطيران لمساعدته في معركتهما القادمة، تقع \"لانا\" ضحية استهداف \"برينياك\"، ويكشف \"ليكس\" معلومات مهمة عن \"فيريتاس\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 7,
+      "episode": 16,
+      "netflix_episode_id": 82171226,
+      "nf_season": 7,
+      "nf_episode": 16,
+      "nf_title_en": "Descent",
+      "tmdb_name_en": "Descent",
+      "tmdb_air_date": "2008-04-17",
+      "ar_name": "الهبوط",
+      "ar_overview": "تقود أسرار \"فيريتاس\" إلى مواجهة بين \"ليكس\" و\"لايونيل\" بشأن زخات الشهب عام 1989... ما يُفضي إلى عواقب وخيمة تغير علاقته مع \"كلارك\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 7,
+      "episode": 17,
+      "netflix_episode_id": 82171227,
+      "nf_season": 7,
+      "nf_episode": 17,
+      "nf_title_en": "Sleeper",
+      "tmdb_name_en": "Sleeper",
+      "tmdb_air_date": "2008-04-24",
+      "ar_name": "الكامن",
+      "ar_overview": "يستعين \"كلارك\" بـ\"كلوي\" لمطاردة \"برينياك\" وعلاج \"لانا\"، بينما يضع \"ليكس\" وفريقه ولاء \"جيمي\" تحت الاختبار من أجل تنفيذ أهدافهم القاسية.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 7,
+      "episode": 18,
+      "netflix_episode_id": 82171228,
+      "nf_season": 7,
+      "nf_episode": 18,
+      "nf_title_en": "Apocalypse",
+      "tmdb_name_en": "Apocalypse",
+      "tmdb_air_date": "2008-05-01",
+      "ar_name": "نهاية العالم",
+      "ar_overview": "بعد عودة \"برينياك\" بالزمن للتخلص من \"كلارك\" وهو رضيع، يستيقظ الأخير ليجد نفسه في خط زمني بديل لم يكن موجودًا فيه على الإطلاق.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 7,
+      "episode": 19,
+      "netflix_episode_id": 82171229,
+      "nf_season": 7,
+      "nf_episode": 19,
+      "nf_title_en": "Quest",
+      "tmdb_name_en": "Quest",
+      "tmdb_air_date": "2008-05-08",
+      "ar_name": "المهمة",
+      "ar_overview": "يُسلّم \"ليكس\" عن غير قصد رسالة غامضة إلى \"كلارك\"، ما يؤدي إلى إجراء تحقيق عاجل يكشف أنّ آخر عضو في منظمة \"فيريتاس\" لا يزال حيًّا.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 7,
+      "episode": 20,
+      "netflix_episode_id": 82171230,
+      "nf_season": 7,
+      "nf_episode": 20,
+      "nf_title_en": "Arctic",
+      "tmdb_name_en": "Arctic",
+      "tmdb_air_date": "2008-05-15",
+      "ar_name": "القُطبي",
+      "ar_overview": "بعد معرفة \"ليكس\" لمصيره، يسافر شمالًا متوجهًا إلى \"حصن العزلة\"، حيث يكشف حقيقة \"كلارك\" ويواجهه أخيرًا كعدو لدود.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 8,
+      "episode": 1,
+      "netflix_episode_id": 82171231,
+      "nf_season": 8,
+      "nf_episode": 1,
+      "nf_title_en": "Odyssey",
+      "tmdb_name_en": "Odyssey",
+      "tmdb_air_date": "2008-09-18",
+      "ar_name": "رحلة ملحمية",
+      "ar_overview": "تبحث \"هيئة العدالة\" عن \"كلارك\" وتواجه الرئيسة التنفيذية الجديدة لشركة \"لوثر كورب\"، \"تيس ميرسر\"، للحصول على إجابات، بينما تكتشف \"كلوي\" بعد اعتقالها أنها تمتلك قوى جديدة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 8,
+      "episode": 2,
+      "netflix_episode_id": 82171232,
+      "nf_season": 8,
+      "nf_episode": 2,
+      "nf_title_en": "Plastique",
+      "tmdb_name_en": "Plastique",
+      "tmdb_air_date": "2008-09-25",
+      "ar_name": "بلاستيك",
+      "ar_overview": "في أول يوم عمل لـ\"كلارك\" في صحيفة \"دايلي بلانيت\"، يكتشف مع \"لويس\" قصة صحفية مهمة، ويتعين عليهما التعاون لإنجازها. وفي هذه الأثناء، تكوّن \"كلوي\" صداقتين جديدتين.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 8,
+      "episode": 3,
+      "netflix_episode_id": 82171233,
+      "nf_season": 8,
+      "nf_episode": 3,
+      "nf_title_en": "Toxic",
+      "tmdb_name_en": "Toxic",
+      "tmdb_air_date": "2008-10-02",
+      "ar_name": "خطر سامّ",
+      "ar_overview": "يُصاب \"أوليفر\" بمرض خطير، ويسترجع ذكرياته عن الفترة التي كان فيها عالقًا على جزيرة مع \"تيس\". وفي الوقت نفسه، لا يتبقّى أمام \"كلارك\" و\"كلوي\" سوى 12 ساعة لإنقاذ حياته.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 8,
+      "episode": 4,
+      "netflix_episode_id": 82171234,
+      "nf_season": 8,
+      "nf_episode": 4,
+      "nf_title_en": "Instinct",
+      "tmdb_name_en": "Instinct",
+      "tmdb_air_date": "2008-10-09",
+      "ar_name": "الحدس",
+      "ar_overview": "أثناء إجراء \"تيس\" اختبارات على \"بلورة المعرفة\"، ترسل إشارة تجذب ملكة فضائية مفترسة ومميتة إلى الأرض... تسعى لاصطياد رفيق لروحها.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 8,
+      "episode": 5,
+      "netflix_episode_id": 82171235,
+      "nf_season": 8,
+      "nf_episode": 5,
+      "nf_title_en": "Committed",
+      "tmdb_name_en": "Committed",
+      "tmdb_air_date": "2008-10-16",
+      "ar_name": "الالتزام",
+      "ar_overview": "تتخفّى \"لويس\" و\"كلارك\" كزوجين للإيقاع بأحد المختطفين، لكنهما يُحاصَران ويُربطان بجهاز كشف كذب مصنوع من الـ\"كريبتونايت\"، فلا يجدان مفرًا سوى الاعتراف بالحقيقة لإنقاذ نفسيهما.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 8,
+      "episode": 6,
+      "netflix_episode_id": 82171236,
+      "nf_season": 8,
+      "nf_episode": 6,
+      "nf_title_en": "Prey",
+      "tmdb_name_en": "Prey",
+      "tmdb_air_date": "2008-10-23",
+      "ar_name": "الفريسة",
+      "ar_overview": "يفشل \"كلارك\" في الحصول على مساعدة \"كلوي\" للإيقاع بقاتل متسلسل له صلات بمجموعة \"إيزيس\"، بينما يخشى \"دافيس\" أن يكون هو القاتل نفسه.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 8,
+      "episode": 7,
+      "netflix_episode_id": 82171237,
+      "nf_season": 8,
+      "nf_episode": 7,
+      "nf_title_en": "Identity",
+      "tmdb_name_en": "Identity",
+      "tmdb_air_date": "2008-10-30",
+      "ar_name": "الهوية",
+      "ar_overview": "يلتقط \"جيمي\" بالخطأ صورة لـ\"كلارك\" وهو يستخدم قواه. وعندما تنشرها \"تيس\" على الصفحة الأولى، يتدخل \"أوليفر\" لإخفاء الحقيقة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 8,
+      "episode": 8,
+      "netflix_episode_id": 82171238,
+      "nf_season": 8,
+      "nf_episode": 8,
+      "nf_title_en": "Bloodlines",
+      "tmdb_name_en": "Bloodline",
+      "tmdb_air_date": "2008-11-06",
+      "ar_name": "روابط الدمّ",
+      "ar_overview": "تنقل \"بلورة المعرفة\" كلًا من \"لويس\" و\"كلارك\" إلى منطقة \"فانتوم\" لإنقاذ صديق محتجز هناك، غير أنّ مبعوثًا من \"زود\" يرافقهما عندما يغادران.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 8,
+      "episode": 9,
+      "netflix_episode_id": 82171239,
+      "nf_season": 8,
+      "nf_episode": 9,
+      "nf_title_en": "Abyss",
+      "tmdb_name_en": "Abyss",
+      "tmdb_air_date": "2008-11-13",
+      "ar_name": "الهاوية",
+      "ar_overview": "يمحو \"برينياك\" ذاكرة \"كلوي\" من كل الأشخاص في حياتها عدا \"دافيس\". ولإنقاذها، يلجأ \"كلارك\" إلى \"جور إل\" طلبًا للمساعدة في \"حصن العزلة\" الذي أعيد بناؤه.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 8,
+      "episode": 10,
+      "netflix_episode_id": 82171240,
+      "nf_season": 8,
+      "nf_episode": 10,
+      "nf_title_en": "Bride",
+      "tmdb_name_en": "Bride",
+      "tmdb_air_date": "2008-11-20",
+      "ar_name": "العروس",
+      "ar_overview": "يعود \"أوليفر\" بمعلومات عن مكان \"ليكس\"، وبينما تستعدّ \"كلوي\" و\"جيمي\" لإقامة حفل زفافهما، تظهر شخصية شريرة قوية تُفسد مراسيمه.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 8,
+      "episode": 11,
+      "netflix_episode_id": 82171241,
+      "nf_season": 8,
+      "nf_episode": 11,
+      "nf_title_en": "Legion",
+      "tmdb_name_en": "Legion",
+      "tmdb_air_date": "2009-01-15",
+      "ar_name": "الفيلق",
+      "ar_overview": "يعترض شرير من القرن الحادي والثلاثين طريق \"كلارك\" أثناء بحثه المستميت عن \"كلوي\"، ويصل فريق من الأبطال الخارقين من المستقبل في الوقت المناسب لمساعدته.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 8,
+      "episode": 12,
+      "netflix_episode_id": 82171242,
+      "nf_season": 8,
+      "nf_episode": 12,
+      "nf_title_en": "Bulletproof",
+      "tmdb_name_en": "Bulletproof",
+      "tmdb_air_date": "2009-01-22",
+      "ar_name": "مضاد للرصاص",
+      "ar_overview": "يتخفّى \"كلارك\" كأحد أفراد شرطة \"متروبوليس\" لكشف هوية مطلق النار على \"جون\"، وتتشاجر \"لانا\" و\"تيس\" بسبب \"ليكس\"، بينما يصبح مستقبل شركة \"لوثر كورب\" في مهب الريح.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 8,
+      "episode": 13,
+      "netflix_episode_id": 82171243,
+      "nf_season": 8,
+      "nf_episode": 13,
+      "nf_title_en": "Power",
+      "tmdb_name_en": "Power",
+      "tmdb_air_date": "2009-01-29",
+      "ar_name": "السُلطة",
+      "ar_overview": "يعلم \"كلارك\" بما حدث لـ\"لانا\" بعد الغيبوبة التي أصابتها بسبب \"برينياك\" ويكتشف أنّ \"ليكس\" لا يزال حيًّا... وقد يكون هو السبب وراء اختفائها مؤخرًا.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 8,
+      "episode": 14,
+      "netflix_episode_id": 82171244,
+      "nf_season": 8,
+      "nf_episode": 14,
+      "nf_title_en": "Requiem",
+      "tmdb_name_en": "Requiem",
+      "tmdb_air_date": "2009-02-05",
+      "ar_name": "القداس",
+      "ar_overview": "يقع انفجار في مجلس إدارة شركة \"لوثر كورب\"، معرّضًا حياة \"أوليفر\" للخطر، ويشك \"كلارك\" و\"لانا\" في \"ليكس\" قبل أن يكشفا عن مجرم يُضمر دافعًا شخصيًا.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 8,
+      "episode": 15,
+      "netflix_episode_id": 82171245,
+      "nf_season": 8,
+      "nf_episode": 15,
+      "nf_title_en": "Infamous",
+      "tmdb_name_en": "Infamous",
+      "tmdb_air_date": "2009-03-12",
+      "ar_name": "سيّئ السُّمعة",
+      "ar_overview": "تعود \"ليندا ليك\" وتهدد بكشف حقيقة \"كلارك\" ما لم يُعد لها مسيرتها المهنية، لكن \"كلارك\" يقلب الأمور لصالحه ويمنح \"لويس\" سبقًا صحفيًا يتصدر الصفحة الأولى.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 8,
+      "episode": 16,
+      "netflix_episode_id": 82171246,
+      "nf_season": 8,
+      "nf_episode": 16,
+      "nf_title_en": "Turbulence",
+      "tmdb_name_en": "Turbulence",
+      "tmdb_air_date": "2009-03-19",
+      "ar_name": "الاضطراب",
+      "ar_overview": "أثناء سفره على متن طائرة متجهة إلى \"لوس أنجلوس\"، يحاول \"كلارك\" إيجاد طريقة لإنقاذ الجميع دون الكشف عن قدراته أمام \"تيس\". وفي مكان آخر، يكافح \"دافيس\" بكبح جماح غرائزه القاتلة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 8,
+      "episode": 17,
+      "netflix_episode_id": 82171247,
+      "nf_season": 8,
+      "nf_episode": 17,
+      "nf_title_en": "Hex",
+      "tmdb_name_en": "Hex",
+      "tmdb_air_date": "2009-03-26",
+      "ar_name": "اللعنة",
+      "ar_overview": "تحقق الساحرة \"زاتانا\" أمنية عيد ميلاد لـ\"كلوي\"، التي يبدو أنها غير مستعدة للنتائج. وفي هذه الأثناء، يرحب \"أوليفر\" بعضو جديد في \"هيئة العدالة\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 8,
+      "episode": 18,
+      "netflix_episode_id": 82171248,
+      "nf_season": 8,
+      "nf_episode": 18,
+      "nf_title_en": "Eternal",
+      "tmdb_name_en": "Eternal",
+      "tmdb_air_date": "2009-04-02",
+      "ar_name": "الخالد",
+      "ar_overview": "يكتشف \"كلارك\" و\"كلوي\" أنّ \"دفيس\" هو نفسه \"دومزداي\"، وتحاول \"تيس\" الحازمة تدميره باستخدام \"الكريبتونات الأخضر\"... لكن ذلك لا يزيده إلا قوة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 8,
+      "episode": 19,
+      "netflix_episode_id": 82171249,
+      "nf_season": 8,
+      "nf_episode": 19,
+      "nf_title_en": "Stiletto",
+      "tmdb_name_en": "Stiletto",
+      "tmdb_air_date": "2009-04-23",
+      "ar_name": "ستيليتو",
+      "ar_overview": "تتظاهر \"لويس\" بأنها بطلة خارقة أملًا في اختلاق قصة تساعدها على التقدم في مسيرتها المهنية، ولكنها تضطر بعد ذلك لإنقاذ \"كلارك\" من عصابة من المجرمين الذين يحملون الـ\"كريبتونايت\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 8,
+      "episode": 20,
+      "netflix_episode_id": 82171250,
+      "nf_season": 8,
+      "nf_episode": 20,
+      "nf_title_en": "Beast",
+      "tmdb_name_en": "Beast",
+      "tmdb_air_date": "2009-04-30",
+      "ar_name": "الوحش",
+      "ar_overview": "يغضب \"كلارك\" بشدة بعد علمه بأن \"كلوي\" كانت تُخفي \"دافيس\" طوال هذا الوقت، فيستدرجهما إلى \"حصن العزلة\"... حيث يخطط لنفي الوحش إلى منطقة \"فانتوم\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 8,
+      "episode": 22,
+      "netflix_episode_id": 82171252,
+      "nf_season": 8,
+      "nf_episode": 22,
+      "nf_title_en": "Doomsday",
+      "tmdb_name_en": "Doomsday",
+      "tmdb_air_date": "2009-05-14",
+      "ar_name": "يوم الهلاك",
+      "ar_overview": "تدخل \"هيئة العدالة\" في القتال بينما يجد \"كلارك\" صعوبة في قتل \"دافيس\"، وتقرر \"تيس\" مهاجمة \"لويس\" لمعرفة مكان \"أورب\"، بينما تتصالح \"كلوي\" مع \"جيمي\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 9,
+      "episode": 1,
+      "netflix_episode_id": 82171253,
+      "nf_season": 9,
+      "nf_episode": 1,
+      "nf_title_en": "Savior",
+      "tmdb_name_en": "Savior",
+      "tmdb_air_date": "2009-09-25",
+      "ar_name": "المنقذ",
+      "ar_overview": "يواجه \"كلارك\" عقبة لا يستطيع تجاوزها خلال تدريبه \"الكريبتوني\" مع \"جور إل\"، وتواجه \"تيس\" مجموعة من الضيوف غير المرحّب بهم في قصر \"لوثر\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 9,
+      "episode": 2,
+      "netflix_episode_id": 82171254,
+      "nf_season": 9,
+      "nf_episode": 2,
+      "nf_title_en": "Metallo",
+      "tmdb_name_en": "Metallo",
+      "tmdb_air_date": "2009-10-02",
+      "ar_name": "ميتالو",
+      "ar_overview": "يحوّل الـ\"كاندوريون\" رجلًا إلى آلة لإيقاف \"الطيف الأحمر والأزرق\"... وعندما تحقق \"لويس\" في الأمر، تجد نفسها في قلب الصراع.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 9,
+      "episode": 3,
+      "netflix_episode_id": 82171255,
+      "nf_season": 9,
+      "nf_episode": 3,
+      "nf_title_en": "Rabid",
+      "tmdb_name_en": "Rabid",
+      "tmdb_air_date": "2009-10-09",
+      "ar_name": "المسعور",
+      "ar_overview": "بعد إطلاق أحد جنود \"زود\" لفيروس الزومبي في \"متروبوليس\"، يخاطر \"كلارك\" بكشف سرّه للجيش أثناء عمله على تطوير علاج.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 9,
+      "episode": 4,
+      "netflix_episode_id": 82171256,
+      "nf_season": 9,
+      "nf_episode": 4,
+      "nf_title_en": "Echo",
+      "tmdb_name_en": "Echo",
+      "tmdb_air_date": "2009-10-16",
+      "ar_name": "الصدى",
+      "ar_overview": "بعد إنقاذ المواطنين من انفجار، يطوّر \"كلارك\" قدرة جديدة على التخاطر يتعين عليه إتقانها لإيقاف هجوم آخر في حفل \"كوين إنداستريز\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 9,
+      "episode": 5,
+      "netflix_episode_id": 82171257,
+      "nf_season": 9,
+      "nf_episode": 5,
+      "nf_title_en": "Roulette",
+      "tmdb_name_en": "Roulette",
+      "tmdb_air_date": "2009-10-23",
+      "ar_name": "الروليت",
+      "ar_overview": "يوقع شرير غامض بـ\"أوليفر\" في لعبة تُعرّض حياته إلى الخطر، وتشعر \"لويس\" بالإحباط الشديد من محاولات \"كلارك\" المستمرة لحمايتها.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 9,
+      "episode": 6,
+      "netflix_episode_id": 82171258,
+      "nf_season": 9,
+      "nf_episode": 6,
+      "nf_title_en": "Crossfire",
+      "tmdb_name_en": "Crossfire",
+      "tmdb_air_date": "2009-10-30",
+      "ar_name": "بين نارين",
+      "ar_overview": "يعمل \"كلارك\" على مساعدة \"لويس\" في الاستعداد لاختبار أداء لبرنامج تلفزيوني، وينتهي المطاف بالمنتج بتوظيفهما معًا للعمل كفريق، بينما يتولى \"أوليفر\" رعاية فتاة تكافح للهروب من ماضيها.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 9,
+      "episode": 7,
+      "netflix_episode_id": 82171259,
+      "nf_season": 9,
+      "nf_episode": 7,
+      "nf_title_en": "Kandor",
+      "tmdb_name_en": "Kandor",
+      "tmdb_air_date": "2009-11-06",
+      "ar_name": "كاندور",
+      "ar_overview": "بعد معرفة \"زود\" أنّ \"الطيف الأحمر والأزرق\" يعود إلى عائلة \"إل\"، يرسل جيشه في مهمة للانتقام. ويصل \"جور إل\" جديد إلى مزرعة \"كينت\" ويلتقي بـ\"كلوي\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 9,
+      "episode": 8,
+      "netflix_episode_id": 82171260,
+      "nf_season": 9,
+      "nf_episode": 8,
+      "nf_title_en": "Idol",
+      "tmdb_name_en": "Idol",
+      "tmdb_air_date": "2009-11-13",
+      "ar_name": "القدوة",
+      "ar_overview": "ينتحل بطلان شخصية \"الطيف\"، غير أنّ بطولاتهما تفتقر إلى الخبرة والبراعة. وبينما تتعقبهما \"كلوي\" عبر الإنترنت، تدفع تصرفاتهما \"كلارك\" إلى اتخاذ إجراء حاسم.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 9,
+      "episode": 9,
+      "netflix_episode_id": 82171261,
+      "nf_season": 9,
+      "nf_episode": 9,
+      "nf_title_en": "Pandora",
+      "tmdb_name_en": "Pandora",
+      "tmdb_air_date": "2009-11-20",
+      "ar_name": "باندورا",
+      "ar_overview": "تعمد \"تيس\" إلى اختطاف \"لويس\" للكشف عن ذكريات عقلها الباطن عن القرن الحادي والثلاثين... حيث يكمن مستقبل قاسٍ يهيمن عليه \"زود\" وشمس حمراء مؤذية.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 9,
+      "episode": 10,
+      "netflix_episode_id": 82171262,
+      "nf_season": 9,
+      "nf_episode": 10,
+      "nf_title_en": "Disciple",
+      "tmdb_name_en": "Disciple",
+      "tmdb_air_date": "2010-01-29",
+      "ar_name": "التلميذ",
+      "ar_overview": "يحتجز مرشد \"أوليفر\" كلًا من \"لويس\" و\"كلوي\" و\"ميا\" كرهائن لتصفية حساب قديم، ما يجبر \"كلارك\" على التدخل قبل وقوع ما هو أسوأ.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 9,
+      "episode": 12,
+      "netflix_episode_id": 82171265,
+      "nf_season": 9,
+      "nf_episode": 13,
+      "nf_title_en": "Warrior",
+      "tmdb_name_en": "Warrior",
+      "tmdb_air_date": "2010-02-12",
+      "ar_name": "المحارب",
+      "ar_overview": "تحضر \"زاتانا\" مؤتمرًا للكتب المصوّرة حيث يسرق فتى صغير نسختها المسحورة من فيلم \"الملاك المحارب\"، ما يحوّله إلى أحدث بطل في \"متروبوليس\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 9,
+      "episode": 13,
+      "netflix_episode_id": 82171266,
+      "nf_season": 9,
+      "nf_episode": 14,
+      "nf_title_en": "Persuasion",
+      "tmdb_name_en": "Persuasion",
+      "tmdb_air_date": "2010-02-19",
+      "ar_name": "الإقناع",
+      "ar_overview": "يمنح حجر الـ\"كريبتونات\" الكريم \"كلارك\" في يوم الحب القدرة على التحكم في الآخرين بتنفيذ ما يأمرهم به... ويستخدمها بالخطأ على \"لويس\" و\"كلوي\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 9,
+      "episode": 14,
+      "netflix_episode_id": 82171267,
+      "nf_season": 9,
+      "nf_episode": 15,
+      "nf_title_en": "Conspiracy",
+      "tmdb_name_en": "Conspiracy",
+      "tmdb_air_date": "2010-02-26",
+      "ar_name": "المؤامرة",
+      "ar_overview": "بعد هروبها من الـ\"كاندوريين\"، يروي طبيب لـ\"لويس\" قصة عن وجود كائنات فضائية على الأرض، لكنه يعمد إلى اختطافها بعد رفضها نشر القصة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 9,
+      "episode": 15,
+      "netflix_episode_id": 82171268,
+      "nf_season": 9,
+      "nf_episode": 16,
+      "nf_title_en": "Escape",
+      "tmdb_name_en": "Escape",
+      "tmdb_air_date": "2010-04-02",
+      "ar_name": "الفرار",
+      "ar_overview": "بعد إطلاق روح انتقامية عن طريق الخطأ، يجد كل من \"لويس\" و\"كلارك\" و\"أوليفر\" و\"كلوي\" صعوبة في الاستمتاع بعطلة نهاية الأسبوع معًا في نُزل ريفي ساحر يقدّم المبيت والفطور.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 9,
+      "episode": 16,
+      "netflix_episode_id": 82171269,
+      "nf_season": 9,
+      "nf_episode": 17,
+      "nf_title_en": "Checkmate",
+      "tmdb_name_en": "Checkmate",
+      "tmdb_air_date": "2010-04-09",
+      "ar_name": "كش ملك",
+      "ar_overview": "تساعد \"تيس\" منظمة \"تشيكميت\" في القبض على \"السهم الأخضر\" واستجوابه للحصول على معلومات عن أعضاء \"هيئة العدالة\" الآخرين الذين ترغب الحكومة في السيطرة عليهم.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 9,
+      "episode": 17,
+      "netflix_episode_id": 82171270,
+      "nf_season": 9,
+      "nf_episode": 18,
+      "nf_title_en": "Upgrade",
+      "tmdb_name_en": "Upgrade",
+      "tmdb_air_date": "2010-04-16",
+      "ar_name": "الترقية",
+      "ar_overview": "يتحايل \"زود\" على \"لويس\" لإجراء تحقيق في مختبر سرّي تابع لشركة \"لوثر كورب\"، لكن أحد الأعداء السابقين ينقذ حياتها. وتتعاون \"كلوي\" مع \"تيس\" لإبقاء سرّ \"كلارك\" الخطير طيّ الكتمان.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 9,
+      "episode": 18,
+      "netflix_episode_id": 82171271,
+      "nf_season": 9,
+      "nf_episode": 19,
+      "nf_title_en": "Charade",
+      "tmdb_name_en": "Charade",
+      "tmdb_air_date": "2010-04-23",
+      "ar_name": "الخدعة",
+      "ar_overview": "تُكلَّف \"لويس\" و\"كلارك\" بمهمة تغطية الإفراج المبكر عن \"راي ساكس\"، وهو أمر لا يودّان القيام به. وتزداد الأمور سوءًا بعد شراء \"ساكس\" صورة تكشف عن هوية \"الطيف\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 9,
+      "episode": 19,
+      "netflix_episode_id": 82171272,
+      "nf_season": 9,
+      "nf_episode": 20,
+      "nf_title_en": "Sacrifice",
+      "tmdb_name_en": "Sacrifice",
+      "tmdb_air_date": "2010-04-30",
+      "ar_name": "التضحية",
+      "ar_overview": "يُسفر اقتحام \"تيس\" لبرج المراقبة عن إطلاق جهاز الإنذار الأمني، فتجد نفسها محتجزة في الداخل مع \"كلوي\"... التي تحقق في ملف مخترق.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 9,
+      "episode": 20,
+      "netflix_episode_id": 82171273,
+      "nf_season": 9,
+      "nf_episode": 21,
+      "nf_title_en": "Hostage",
+      "tmdb_name_en": "Hostage",
+      "tmdb_air_date": "2010-05-07",
+      "ar_name": "الرهينة",
+      "ar_overview": "تعود \"مارثا\" إلى \"سمولفيل\" برفقة \"بيري وايت\"، الذي يتعاون مع \"لويس\" في إعداد قصة صحفية. وفي هذه الأثناء، تبحث \"كلوي\" و\"كلارك\" عن نصّ مفقود حول كيفية التغلب على \"زود\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 9,
+      "episode": 21,
+      "netflix_episode_id": 82187633,
+      "nf_season": 9,
+      "nf_episode": 22,
+      "nf_title_en": "Salvation",
+      "tmdb_name_en": "Salvation",
+      "tmdb_air_date": "2010-05-14",
+      "ar_name": "الخلاص",
+      "ar_overview": "تتعاون \"هيئة العدالة\" وفريق \"مجتمع العدالة\" لإيقاف جيش \"الكندوريين\" بعد إطلاق العنان لقواه، وتطالب \"لويس\" بالحقيقة من \"كلارك\"، بينما يخوض هو و\"زود\" معركة تقرر مصير الأرض.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 10,
+      "episode": 1,
+      "netflix_episode_id": 82171274,
+      "nf_season": 10,
+      "nf_episode": 1,
+      "nf_title_en": "Lazarus",
+      "tmdb_name_en": "Lazarus",
+      "tmdb_air_date": "2010-09-24",
+      "ar_name": "العائد إلى الحياة",
+      "ar_overview": "يزور \"كلارك\" عالَمًا آخر أثناء فترة تعافيه من معركته مع \"زود\"، وتستخدم \"كلوي\" قطعة أثرية من \"مجتمع العدالة\" لمعرفة مكان صديقها المفقود. أمّا \"تيس\"، فتكشف سرًّا عن عائلة \"لوثر\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 10,
+      "episode": 2,
+      "netflix_episode_id": 82171275,
+      "nf_season": 10,
+      "nf_episode": 2,
+      "nf_title_en": "Shield",
+      "tmdb_name_en": "Shield",
+      "tmdb_air_date": "2010-10-01",
+      "ar_name": "الدرع",
+      "ar_overview": "أثناء وجود \"لويس\" في مصر، تصبح \"كات غرانت\" شريكة \"كلارك\" الجديدة في العمل، إلى أن يبدأ فجأة قاتل محترف بملاحقة الصحفية المبتدئة لاستدراج \"الطيف\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 10,
+      "episode": 3,
+      "netflix_episode_id": 82171276,
+      "nf_season": 10,
+      "nf_episode": 3,
+      "nf_title_en": "Supergirl",
+      "tmdb_name_en": "Supergirl",
+      "tmdb_air_date": "2010-10-08",
+      "ar_name": "الفتاة الخارقة",
+      "ar_overview": "تعود \"كارا\" إلى الأرض حاملة معها تحذيرًا مشؤومًا لـ\"كلارك\". وفي هذه الأثناء، تواجه \"لويس\" مذيع الراديو الذي يؤجج حركة ضد الأبطال في \"متروبوليس\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 10,
+      "episode": 4,
+      "netflix_episode_id": 82171277,
+      "nf_season": 10,
+      "nf_episode": 4,
+      "nf_title_en": "Homecoming",
+      "tmdb_name_en": "Homecoming",
+      "tmdb_air_date": "2010-10-15",
+      "ar_name": "عودة إلى الديار",
+      "ar_overview": "أثناء حضور \"كلارك\" حفل لقاء خريجي مدرسته الثانوية بعد مضي خمس سنوات، يزوره \"برينياك 5\" ليلقي ضوءًا جديدًا ومذهلًا على ماضي البطل الشاب، وحاضره ومستقبله.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 10,
+      "episode": 5,
+      "netflix_episode_id": 82171278,
+      "nf_season": 10,
+      "nf_episode": 5,
+      "nf_title_en": "Isis",
+      "tmdb_name_en": "Isis",
+      "tmdb_air_date": "2010-10-22",
+      "ar_name": "إيزيس",
+      "ar_overview": "في اللحظة التي تستعدّ فيها \"لويس\" أخيرًا لإخبار \"كلارك\" بأنها تعرف سرّه، تتحوّل بالخطأ إلى وعاء لإلهة مصرية وتكتسب قوى خاصة بها.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 10,
+      "episode": 6,
+      "netflix_episode_id": 82171279,
+      "nf_season": 10,
+      "nf_episode": 6,
+      "nf_title_en": "Harvest",
+      "tmdb_name_en": "Harvest",
+      "tmdb_air_date": "2010-10-29",
+      "ar_name": "الحصاد",
+      "ar_overview": "إثر حدوث ثقب في إطار سيارة \"لويس\" و\"كلارك\" خلال رحلة لهما على طريق هادئ، تتحوّل مساعدة عائلة لطيفة لهما إلى صراع من أجل البقاء عندما تكشف عن سرّها المرعب.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 10,
+      "episode": 7,
+      "netflix_episode_id": 82171280,
+      "nf_season": 10,
+      "nf_episode": 7,
+      "nf_title_en": "Ambush",
+      "tmdb_name_en": "Ambush",
+      "tmdb_air_date": "2010-11-05",
+      "ar_name": "الكمين",
+      "ar_overview": "يذهب \"سام لاين\" و\"لوسي لاين\" لزيارة \"لويس\" و\"كلارك\" في عيد الشكر، لكن خلافاتهم العائلية تصبح مشكلة حقيقية عندما يظهر \"ريك فلاغ\" في مزرعة \"كينت\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 10,
+      "episode": 8,
+      "netflix_episode_id": 82171281,
+      "nf_season": 10,
+      "nf_episode": 8,
+      "nf_title_en": "Abandoned",
+      "tmdb_name_en": "Abandoned",
+      "tmdb_air_date": "2010-11-12",
+      "ar_name": "المهجور",
+      "ar_overview": "يقود حلم \"تيس\" و\"كلارك\" إلى دار أيتام تُجرى فيها تجارب على الأطفال، وثمة رسالة مفقودة منذ زمن طويل من والدة \"لويس\" تعمّق صلتها بعائلة \"إل\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 10,
+      "episode": 9,
+      "netflix_episode_id": 82171282,
+      "nf_season": 10,
+      "nf_episode": 9,
+      "nf_title_en": "Patriot",
+      "tmdb_name_en": "Patriot",
+      "tmdb_air_date": "2010-11-19",
+      "ar_name": "الوطنية",
+      "ar_overview": "يسجل \"أوليفر\" نفسه لدى \"في آر أيه\" لحماية \"هيئة العدالة\"، وبمجرد قيامه بذلك، يضطر \"آرثر\" و\"كلارك\" لإنقاذه من اللواء \"سليد ويلسون\" عديم الرحمة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 10,
+      "episode": 10,
+      "netflix_episode_id": 82171283,
+      "nf_season": 10,
+      "nf_episode": 10,
+      "nf_title_en": "Luthor",
+      "tmdb_name_en": "Luthor",
+      "tmdb_air_date": "2010-12-03",
+      "ar_name": "لوثر",
+      "ar_overview": "بعد أن أرسلته تكنولوجيا \"كريبتونية\" إلى عالم موازٍ يتحوّل فيه إلى \"لوثر\"، يُجبَر \"كلارك\" على إيجاد طريقة للعودة إلى موطنه لإيقاف نظيره الشرير.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 10,
+      "episode": 11,
+      "netflix_episode_id": 82171284,
+      "nf_season": 10,
+      "nf_episode": 11,
+      "nf_title_en": "Icarus",
+      "tmdb_name_en": "Icarus",
+      "tmdb_air_date": "2010-12-10",
+      "ar_name": "إيكاروس",
+      "ar_overview": "يهاجم المدنيون \"أوليفر\" أثناء قيامه بدورية بعد بدء سريان قانون \"في آر أيه\"، ويكتشف \"كلارك\" أنّ هناك قوة خفية تقود هؤلاء الناس لاستخدام العنف.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 10,
+      "episode": 12,
+      "netflix_episode_id": 82171285,
+      "nf_season": 10,
+      "nf_episode": 12,
+      "nf_title_en": "Collateral",
+      "tmdb_name_en": "Collateral",
+      "tmdb_air_date": "2011-02-04",
+      "ar_name": "خسائر جانبية",
+      "ar_overview": "بينما يشكك \"كلارك\" و\"أوليفر\" و\"لويس\" و\"دينا\" في ولاء أحد الحلفاء المفقودين، تحاول \"كلوي\" إنقاذ أصدقائها من سجن افتراضي.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 10,
+      "episode": 13,
+      "netflix_episode_id": 82171286,
+      "nf_season": 10,
+      "nf_episode": 13,
+      "nf_title_en": "Beacon",
+      "tmdb_name_en": "Beacon",
+      "tmdb_air_date": "2011-02-11",
+      "ar_name": "المنارة",
+      "ar_overview": "يكشف \"كلارك\" عن مؤامرة شريرة إثر استهداف \"مارثا\" من قبل أحد المسلحين أثناء إلقائها خطابًا في تجمع مؤيد للأبطال. أمّا \"لايونيل لوثر 2\"، فيسعى للسيطرة على شركة \"لوثر كورب\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 10,
+      "episode": 14,
+      "netflix_episode_id": 82171287,
+      "nf_season": 10,
+      "nf_episode": 14,
+      "nf_title_en": "Masquerade",
+      "tmdb_name_en": "Masquerade",
+      "tmdb_air_date": "2011-02-18",
+      "ar_name": "حفل تنكّري",
+      "ar_overview": "بعد أن قام رجاله باختطاف \"كلوي\" و\"أوليفر\"، يحاول \"ديساد\" الاستحواذ عليها بالظلام ويدفعها للقتل، عازمًا على جعلها أداة في يده.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 10,
+      "episode": 15,
+      "netflix_episode_id": 82171288,
+      "nf_season": 10,
+      "nf_episode": 15,
+      "nf_title_en": "Fortune",
+      "tmdb_name_en": "Fortune",
+      "tmdb_air_date": "2011-02-25",
+      "ar_name": "الحظ",
+      "ar_overview": "يحوّل شراب الشامبانيا السحري من \"زاتانا\" حفلتي توديع العزوبية لكل من \"لويس\" و\"كلارك\" إلى ليلة ضائعة من المغامرات المؤسفة التي لا يتذكر أحد من تفاصيلها شيئًا.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 10,
+      "episode": 16,
+      "netflix_episode_id": 82171289,
+      "nf_season": 10,
+      "nf_episode": 16,
+      "nf_title_en": "Scion",
+      "tmdb_name_en": "Scion",
+      "tmdb_air_date": "2011-03-04",
+      "ar_name": "الوارث",
+      "ar_overview": "تتلقى \"لويس\" و\"كلارك\" صدمة حين تكشف لهما \"تيس\" عن الأصول الجينية الحقيقية لـ\"أليكساندر\"، ويُواصل \"لايونيل 2\" مساعيه للسيطرة على شركة \"لوثر كورب\" من داخل مختبرات \"كادموس\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 10,
+      "episode": 17,
+      "netflix_episode_id": 82171290,
+      "nf_season": 10,
+      "nf_episode": 17,
+      "nf_title_en": "Kent",
+      "tmdb_name_en": "Kent",
+      "tmdb_air_date": "2011-04-15",
+      "ar_name": "كينت",
+      "ar_overview": "يظهر \"كلارك لوثر\" ويرسل \"كلارك كينت\" إلى \"الأرض 2\"، حيث يهبط في نسخة متداعية من \"سمولفيل\"، ويواجه \"جوناثان 2\" الحاقد.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 10,
+      "episode": 18,
+      "netflix_episode_id": 82171291,
+      "nf_season": 10,
+      "nf_episode": 18,
+      "nf_title_en": "Booster",
+      "tmdb_name_en": "Booster",
+      "tmdb_air_date": "2011-04-22",
+      "ar_name": "بوستر",
+      "ar_overview": "بينما تحاول \"لويس\" مساعدة \"كلارك\" كي تقلل من ظهوره المُلفت للأنظار، يجذب بطل من المستقبل الانتباه في \"متروبوليس\"... مطلقًا عن غير قصد تهديدًا جديدًا.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 10,
+      "episode": 19,
+      "netflix_episode_id": 82171292,
+      "nf_season": 10,
+      "nf_episode": 19,
+      "nf_title_en": "Dominion",
+      "tmdb_name_en": "Dominion",
+      "tmdb_air_date": "2011-04-29",
+      "ar_name": "الهيمنة",
+      "ar_overview": "بعد ظهور \"سلايد ويلسون\" مجددًا، يتخوّف \"كلارك\" من هروب أهل المنطقة مرة أخرى، ويكتشف أنّ أحد السجناء قد سيطر عليه بعد زيارته لعالم السجن.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 10,
+      "episode": 20,
+      "netflix_episode_id": 82171293,
+      "nf_season": 10,
+      "nf_episode": 20,
+      "nf_title_en": "Prophecy",
+      "tmdb_name_en": "Prophecy",
+      "tmdb_air_date": "2011-05-06",
+      "ar_name": "النبوءة",
+      "ar_overview": "يقرر \"جور إل\" منح \"لويس\" قوى \"كلارك\" ليوم واحد كهدية زفاف، ما يجبرها على مواجهة \"تويمان\" عندما يعود بمؤامرة لقتل \"الطيف\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4604,
+      "season": 10,
+      "episode": 21,
+      "netflix_episode_id": 82171294,
+      "nf_season": 10,
+      "nf_episode": 21,
+      "nf_title_en": "Finale Part 1",
+      "tmdb_name_en": "Finale",
+      "tmdb_air_date": "2011-05-13",
+      "ar_name": "الحلقة الختامية - جزء 1",
+      "ar_overview": "تراود \"لويس\" و\"كلارك\" الشكوك في اللحظات الأخيرة قبل زفافهما، بينما يُفسد \"داركسايد\" اليوم بتهديده المشؤوم باستعباد البشرية.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

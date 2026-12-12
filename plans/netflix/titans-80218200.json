@@ -1,0 +1,921 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "titans-80218200",
+  "netflix_id": "80218200",
+  "netflix_title_en": "Titans",
+  "netflix_title_ar": "",
+  "tmdb_tv": 75450,
+  "tmdb_name": "Titans",
+  "tmdb_popularity": 44.9414,
+  "tmdb_genres": [
+    "Drama",
+    "Action & Adventure",
+    "Sci-Fi & Fantasy"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:06:12+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 48,
+    "disagree": 0,
+    "comparable": 48,
+    "pairs": 49,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 49,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 49,
+    "mapped": 49
+  },
+  "entries": [
+    {
+      "tmdb_tv": 75450,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 80218201,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Titans",
+      "tmdb_name_en": "Titans",
+      "tmdb_air_date": "2018-10-12",
+      "ar_name": "تايتنز",
+      "ar_overview": "بينما يحارب المحقّق \"ديك غرايسون\" الجريمة كشرطيّ ومقتصّ على حدّ سواء، تصل إلى \"ديترويت\" فتاة غامضة تُخفي سرًّا خطيرًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 75450,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 80241277,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Hawk and Dove",
+      "tmdb_name_en": "Hawk and Dove",
+      "tmdb_air_date": "2018-10-19",
+      "ar_name": "صقر وحمامة",
+      "ar_overview": "برفقة \"رايتشل\"، يزور \"ديك\" اثنين من معارفه القدامى، ولكنّ أحدهما لم يكن سعيدًا برؤيته، فيما تنطلق أسرة صغيرة في رحلة عائليّة لأداء مهمّة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 75450,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 80241278,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Origins",
+      "tmdb_name_en": "Origins",
+      "tmdb_air_date": "2018-10-26",
+      "ar_name": "الجذور",
+      "ar_overview": "لا تستطيع \"كوري\" ترك \"رايتشل\" تغيب عن ناظريها، لكنّ المشكلة أنّها لا تتذكّر السبب. وفي تلك الأثناء، يسترجع \"ديك\" ذكريات شبابه المضطرب.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 75450,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 80241279,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Doom Patrol",
+      "tmdb_name_en": "Doom Patrol",
+      "tmdb_air_date": "2018-11-02",
+      "ar_name": "دوم باترول",
+      "ar_overview": "يصطحب وجه مألوف \"رايتشل\" إلى منزل تسكنه مجموعة تتمتّع بمواهب فريدة من نوعها، بينما يتتبّع \"ديك\" و\"كوري\" دليلًا غامضًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 75450,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 80241280,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Together",
+      "tmdb_name_en": "Together",
+      "tmdb_air_date": "2018-11-09",
+      "ar_name": "معًا",
+      "ar_overview": "فيما يحتمي \"ديك\" ورفاقه في نزل، يقضون وقتهم في التعرّف على قدرات بعضهم... وهذا من حُسن حظّهم، فهم على وشك استقبال بعض الزوّار.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 75450,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 80241281,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "Jason Todd",
+      "tmdb_name_en": "Jason Todd",
+      "tmdb_air_date": "2018-11-16",
+      "ar_name": "جيسون تود",
+      "ar_overview": "يتعرّف \"ديك\" مُكرهًا على بديله، وهو \"روبن\" الجديد. ولاحقًا، تُلقي رحلة إلى \"ميلووكي\" بعض الضوء على فترة مظلمة من ماضي \"ديك\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 75450,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 80241282,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "The Asylum",
+      "tmdb_name_en": "Asylum",
+      "tmdb_air_date": "2018-11-23",
+      "ar_name": "المصحّة",
+      "ar_overview": "تتوق \"رايفن\" إلى تعقّب شخص قريب إليها، فتتوجّه إلى مكان غامض وخطير ضاربة بأوامر \"ديك\" عرض الحائط.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 75450,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 80241283,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "Donna Troy",
+      "tmdb_name_en": "Donna Troy",
+      "tmdb_air_date": "2018-11-30",
+      "ar_name": "دونا تروي",
+      "ar_overview": "تُسدي صديقة قديمة نصيحة إلى \"ديك\" للاستمتاع بحياته، لكنّه يتجاهلها في الحال. وفي هذه الأثناء، تكتشف \"رايتشل\" ماضي والدتها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 75450,
+      "season": 1,
+      "episode": 9,
+      "netflix_episode_id": 80241284,
+      "nf_season": 1,
+      "nf_episode": 9,
+      "nf_title_en": "Hank and\tDawn",
+      "tmdb_name_en": "Hank and Dawn",
+      "tmdb_air_date": "2018-12-07",
+      "ar_name": "هانك وداون",
+      "ar_overview": "بينما يسهر \"هانك\" على رعاية \"داون\" في المستشفى، يفيض سيل من ذكريات طفولتهما، وكذلك المأساة التي جمعتهما معًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 75450,
+      "season": 1,
+      "episode": 10,
+      "netflix_episode_id": 80241285,
+      "nf_season": 1,
+      "nf_episode": 10,
+      "nf_title_en": "Koriand'r",
+      "tmdb_name_en": "Koriand'r",
+      "tmdb_air_date": "2018-12-14",
+      "ar_name": "كورياندر",
+      "ar_overview": "تكتشف \"كوري\" أمرًا صادمًا عن ماضيها، وتنبّؤًا مروّعًا عن المستقبل. وتُصدم \"رايتشل\" صدمة شديدة بسبب مواجهة عنيفة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 75450,
+      "season": 1,
+      "episode": 11,
+      "netflix_episode_id": 80241286,
+      "nf_season": 1,
+      "nf_episode": 11,
+      "nf_title_en": "Dick\tGrayson",
+      "tmdb_name_en": "Dick Grayson",
+      "tmdb_air_date": "2018-12-21",
+      "ar_name": "ديك غرايسون",
+      "ar_overview": "تدفع زيارة غير متوقّعة \"ديك\" إلى المغامرة بالعودة إلى مدينة \"غوثام\"، حيث تنتشر شائعات بأن شيئًا ما قد انكسر في داخل أشهر متقصّيها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 75450,
+      "season": 2,
+      "episode": 1,
+      "netflix_episode_id": 80226687,
+      "nf_season": 2,
+      "nf_episode": 1,
+      "nf_title_en": "Trigon",
+      "tmdb_name_en": "Trigon",
+      "tmdb_air_date": "2019-09-06",
+      "ar_name": "ترايغون",
+      "ar_overview": "مع سيطرة \"ترايغون\" الهمجي على عقل \"ديك\"، تضطرّ \"رايتشل\" و\"غار\" لاتخاذ قرار صعب... فإمّا المحاولة لإنقاذ معلّمهما أو الفرار للنجاة بحياتيهما.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 75450,
+      "season": 2,
+      "episode": 2,
+      "netflix_episode_id": 81075888,
+      "nf_season": 2,
+      "nf_episode": 2,
+      "nf_title_en": "Rose",
+      "tmdb_name_en": "Rose",
+      "tmdb_air_date": "2019-09-13",
+      "ar_name": "روز",
+      "ar_overview": "يُؤسّس \"ديك\" متجرًا في \"سان فرانسيسكو\"، ويظهر عدوّ جديد إلى النور، بينما تُثير حليفة محتملة ذات ماضٍ غامض الشكوكَ.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 75450,
+      "season": 2,
+      "episode": 3,
+      "netflix_episode_id": 81075889,
+      "nf_season": 2,
+      "nf_episode": 3,
+      "nf_title_en": "Ghosts",
+      "tmdb_name_en": "Ghosts",
+      "tmdb_air_date": "2019-09-20",
+      "ar_name": "ذكريات أليمة",
+      "ar_overview": "يتوجّه \"هانك\" و\"داون\" و\"دونا\" إلى مقرّ \"التايتنز\"، بينما تتعرّف \"كوري\" إلى صديق قديم من جديد، ويبحث \"جيسون\" عن طرق لإثبات نفسه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 75450,
+      "season": 2,
+      "episode": 4,
+      "netflix_episode_id": 81075947,
+      "nf_season": 2,
+      "nf_episode": 4,
+      "nf_title_en": "Aqualad",
+      "tmdb_name_en": "Aqualad",
+      "tmdb_air_date": "2019-09-27",
+      "ar_name": "أكوالاد",
+      "ar_overview": "قبل خمس سنوات، يتّحد \"ديك\" و\"التايتنز\" الأصليون لمطاردة \"دكتور لايت\"، فيما تصدّ \"دونا\" محاولات عاشق، ويطفو على السطح جانب مؤلم من الماضي.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 75450,
+      "season": 2,
+      "episode": 5,
+      "netflix_episode_id": 81075948,
+      "nf_season": 2,
+      "nf_episode": 5,
+      "nf_title_en": "Deathstroke",
+      "tmdb_name_en": "Deathstroke",
+      "tmdb_air_date": "2019-10-04",
+      "ar_name": "ديث ستروك",
+      "ar_overview": "حين يتفشّى انعدام الثقة داخل \"برج التايتنز\"، يبذل الفريق ما بوسعه من أجل التكاتف وإيجاد طريقة لإنقاذ \"جيسون\"... فهل يصمد حتى ذلك الوقت؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 75450,
+      "season": 2,
+      "episode": 6,
+      "netflix_episode_id": 81075949,
+      "nf_season": 2,
+      "nf_episode": 6,
+      "nf_title_en": "Conner",
+      "tmdb_name_en": "Conner",
+      "tmdb_air_date": "2019-10-11",
+      "ar_name": "كونر",
+      "ar_overview": "في هذه الحلقة، يهرب كائن يمتلك قوّة تفوق الخيال من مختبر سرّي يملكه \"لكس لوثور\"، فيبحث عن حقيقته وماضيه... فهل يصل إلى مبتغاه؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 75450,
+      "season": 2,
+      "episode": 7,
+      "netflix_episode_id": 81075950,
+      "nf_season": 2,
+      "nf_episode": 7,
+      "nf_title_en": "Bruce Wayne",
+      "tmdb_name_en": "Bruce Wayne",
+      "tmdb_air_date": "2019-10-18",
+      "ar_name": "بروس واين",
+      "ar_overview": "يحاول \"ديك\" التخلّص من شعور ذميم يؤنّب ضميره، فيما يتعرّف \"جيسون\" المنبوذ إلى \"روز\"، وتبحث \"إيف\" عن طريقة لمساعدة \"كونر\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 75450,
+      "season": 2,
+      "episode": 8,
+      "netflix_episode_id": 81075951,
+      "nf_season": 2,
+      "nf_episode": 8,
+      "nf_title_en": "Jericho",
+      "tmdb_name_en": "Jericho",
+      "tmdb_air_date": "2019-10-25",
+      "ar_name": "جيريكو",
+      "ar_overview": "قبل أعوام مضت، يتلاعب \"التايتنز\" الأصليون بـ\"جيريكو\" الغافل عن أنّهم يتّخذون منه وسيلةً للعثور على أبيه \"ديث ستروك\" الذي لا يرحم.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 75450,
+      "season": 2,
+      "episode": 9,
+      "netflix_episode_id": 81075952,
+      "nf_season": 2,
+      "nf_episode": 9,
+      "nf_title_en": "Atonement",
+      "tmdb_name_en": "Atonement",
+      "tmdb_air_date": "2019-11-01",
+      "ar_name": "الغفران",
+      "ar_overview": "يعترف \"ديك\" بأخطاء سابقة لكن لا يمكن للجميع مسامحته، فيما يرعى \"غار\" \"كونر\"، وتتلقى \"كوري\" تحذيرًا جادًا ويحاول \"هانك\" و\"داون\" البدء مجددًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 75450,
+      "season": 2,
+      "episode": 10,
+      "netflix_episode_id": 81075953,
+      "nf_season": 2,
+      "nf_episode": 10,
+      "nf_title_en": "Fallen",
+      "tmdb_name_en": "Fallen",
+      "tmdb_air_date": "2019-11-08",
+      "ar_name": "سقوط البطل",
+      "ar_overview": "بينما يتأقلم \"ديك\" مع ترتيبات معيشته الجديدة بعيدًا عن \"برج التايتنز\"، يُثير \"كونر\" و\"غار\" انتباهًا غير مرغوب فيه، وتكسب \"رايتشل\" صديقة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 75450,
+      "season": 2,
+      "episode": 11,
+      "netflix_episode_id": 81075954,
+      "nf_season": 2,
+      "nf_episode": 11,
+      "nf_title_en": "E.L._.O.",
+      "tmdb_name_en": "E.L._.O.",
+      "tmdb_air_date": "2019-11-15",
+      "ar_name": "إلكو",
+      "ar_overview": "يساعد جمع شمل غير متوقّع بعض فتيات \"التايتنز\" على إعادة التركيز على المهمّة التي هنّ بصددها، ويستضيف \"ديك\"، العالق في السجن، زائرًا عنيفًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 75450,
+      "season": 2,
+      "episode": 12,
+      "netflix_episode_id": 81075955,
+      "nf_season": 2,
+      "nf_episode": 12,
+      "nf_title_en": "Faux-Hawk",
+      "tmdb_name_en": "Faux Hawk",
+      "tmdb_air_date": "2019-11-22",
+      "ar_name": "هوك المزيف",
+      "ar_overview": "يلجأ \"هانك\" لقتال القفص الحديدي دعمًا لعادات سيئة، وتذهب \"دونا\" و\"داون\" للبحث عن \"غار\" وتصارح \"روز\" \"جيسون\" بماضيها، وينال \"ديك\" بذلة جديدة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 75450,
+      "season": 2,
+      "episode": 13,
+      "netflix_episode_id": 81075956,
+      "nf_season": 2,
+      "nf_episode": 13,
+      "nf_title_en": "Nightwing",
+      "tmdb_name_en": "Nightwing",
+      "tmdb_air_date": "2019-11-29",
+      "ar_name": "نايتوينغ",
+      "ar_overview": "يخوض \"ديك\" معركته ضدّ \"ديث ستروك\" أملًا في تحرير \"جيريكو\"، ويتّحد \"التايتنز\" لمنع \"كادموس\" من إطلاق مرحلتها الثانية الشريرة... أحداث مفاجئة!",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 75450,
+      "season": 3,
+      "episode": 1,
+      "netflix_episode_id": 80226689,
+      "nf_season": 3,
+      "nf_episode": 1,
+      "nf_title_en": "Barbara Gordon",
+      "tmdb_name_en": "Barbara Gordon",
+      "tmdb_air_date": "2021-08-12",
+      "ar_name": "باربرا غوردن",
+      "ar_overview": "ينطلق \"جيسون\" نحو الخطر متلهّفًا للإيقاع بـ\"الجوكر\"، فيما يعيد \"ديك\" و\"بروس\" التواصل مع \"باربرا غوردن\"، وتتلقّى \"كوري\" اتصالًا مفاجئًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 75450,
+      "season": 3,
+      "episode": 2,
+      "netflix_episode_id": 81478139,
+      "nf_season": 3,
+      "nf_episode": 2,
+      "nf_title_en": "Red Hood",
+      "tmdb_name_en": "Red Hood",
+      "tmdb_air_date": "2021-08-12",
+      "ar_name": "رد هود",
+      "ar_overview": "يجتمع \"التايتنز\" مرّة أخرى في مدينة \"غوثام\" حيث يتسبّب مجرم جديد شرِس في إثارة قلق الجميع، فيما يسعى \"ديك\" لطلب مساعدة حليف غير متوقّع.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 75450,
+      "season": 3,
+      "episode": 3,
+      "netflix_episode_id": 81478140,
+      "nf_season": 3,
+      "nf_episode": 3,
+      "nf_title_en": "Hank & Dove",
+      "tmdb_name_en": "Hank & Dove",
+      "tmdb_air_date": "2021-08-12",
+      "ar_name": "هانك ودوف",
+      "ar_overview": "بينما يكافح \"التايتنز\" لفهم اكتشاف \"ديك\"، يقرّر \"هانك\" أن يتولّى زمام الأمور بنفسه ويسعى ثائرًا للانتقام.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 75450,
+      "season": 3,
+      "episode": 4,
+      "netflix_episode_id": 81478141,
+      "nf_season": 3,
+      "nf_episode": 4,
+      "nf_title_en": "Blackfire",
+      "tmdb_name_en": "Blackfire",
+      "tmdb_air_date": "2021-08-19",
+      "ar_name": "بلاكفاير",
+      "ar_overview": "تبحث \"كوري\" و\"غار\" عن تفسير لرؤى \"كوري\" الغامضة. وفي الأثناء، يذهب \"ديك\" و\"د. كرين\" في رحلة برّية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 75450,
+      "season": 3,
+      "episode": 5,
+      "netflix_episode_id": 81478142,
+      "nf_season": 3,
+      "nf_episode": 5,
+      "nf_title_en": "Lazarus",
+      "tmdb_name_en": "Lazarus",
+      "tmdb_air_date": "2021-08-26",
+      "ar_name": "لازاروس",
+      "ar_overview": "يتّضح دور \"كرين\" في صنع \"رد هود\" أخيرًا وبشكل مثير للرعب، فيما يحاول \"جيسون\" إجراء هندسة عكسية على سمّ قاتل.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 75450,
+      "season": 3,
+      "episode": 6,
+      "netflix_episode_id": 81478143,
+      "nf_season": 3,
+      "nf_episode": 6,
+      "nf_title_en": "Lady Vic",
+      "tmdb_name_en": "Lady Vic",
+      "tmdb_air_date": "2021-09-02",
+      "ar_name": "لايدي فيك",
+      "ar_overview": "تنكشف قصّة ماضي \"باربرا\" و\"ديك\" المعقّدة وسط صدامهما الحاضر، وتعتبر \"بلاكفاير\" نفسها في بيتها، فيما تترك شخصيّة قاتلة علامتها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 75450,
+      "season": 3,
+      "episode": 7,
+      "netflix_episode_id": 81478144,
+      "nf_season": 3,
+      "nf_episode": 7,
+      "nf_title_en": "51%",
+      "tmdb_name_en": "51%",
+      "tmdb_air_date": "2021-09-09",
+      "ar_name": "51 بالمئة",
+      "ar_overview": "تبدأ ملامح خطّة \"كرين\" لخلق الفوضى عبر الخوف بالتجسّد، وتتعاون \"كوري\" و\"بلاكفاير\" لأداء مهمّة غير اعتيادية، ويتمّ إعادة تشغيل \"أوراكل\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 75450,
+      "season": 3,
+      "episode": 8,
+      "netflix_episode_id": 81478145,
+      "nf_season": 3,
+      "nf_episode": 8,
+      "nf_title_en": "Home",
+      "tmdb_name_en": "Home",
+      "tmdb_air_date": "2021-09-16",
+      "ar_name": "الموطن",
+      "ar_overview": "يذهب \"تيم درايك\" في زيارة مفاجئة إلى \"ديك\"، فيما تتطوّر علاقة \"كونر\" و\"بلاكفاير\" نحو مستوًى جديد، ويبحث \"كرين\" عن مشورة من شخص حنون ومهتمّ.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 75450,
+      "season": 3,
+      "episode": 9,
+      "netflix_episode_id": 81478146,
+      "nf_season": 3,
+      "nf_episode": 9,
+      "nf_title_en": "Souls",
+      "tmdb_name_en": "Souls",
+      "tmdb_air_date": "2021-09-23",
+      "ar_name": "أرواح",
+      "ar_overview": "تبحث \"رايتشل\" عن طريقة تستغلّ فيها قواها لإعادة \"دونا\" إلى الحياة في \"جزيرة الفردوس\". وفي الأثناء، يزور \"تيم\" مكانًا يقع بين الحياة والموت.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 75450,
+      "season": 3,
+      "episode": 10,
+      "netflix_episode_id": 81478147,
+      "nf_season": 3,
+      "nf_episode": 10,
+      "nf_title_en": "Troubled Water",
+      "tmdb_name_en": "Troubled Water",
+      "tmdb_air_date": "2021-09-30",
+      "ar_name": "مياه ملوّثة",
+      "ar_overview": "بينما يشعر سكّان مدينة \"غوثام\" بالتأثيرات الوخيمة لخطّة \"كرين\"، يفكّر \"ديك\" و\"التايتنز\" في تغيير جذري لاستراتيجيتهم.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 75450,
+      "season": 3,
+      "episode": 11,
+      "netflix_episode_id": 81478148,
+      "nf_season": 3,
+      "nf_episode": 11,
+      "nf_title_en": "The Call Is Coming from Inside the House",
+      "tmdb_name_en": "The Call Is Coming from Inside the House",
+      "tmdb_air_date": "2021-10-07",
+      "ar_name": "الاتّصال آتٍ من داخل المنزل",
+      "ar_overview": "بينما يخطو \"كرين\" إلى عالم \"واين\"، يحقّق \"غار\" و\"رايتشل\" في عودة \"رد هوود\"، وتتلاقى مسارات \"دونا\" و\"تيم\"، وتكتشف \"كوري\" سرًّا عائليًّا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 75450,
+      "season": 3,
+      "episode": 12,
+      "netflix_episode_id": 81478149,
+      "nf_season": 3,
+      "nf_episode": 12,
+      "nf_title_en": "Prodigal",
+      "tmdb_name_en": "Prodigal",
+      "tmdb_air_date": "2021-10-14",
+      "ar_name": "الضالّ",
+      "ar_overview": "بينما تعمّ مدينة \"غوثام\" حالة من الفوضى وتنتشر شائعات حول موت أحد \"التايتنز\"، يستكشف \"ديك\" ماضيه المؤلم، وتقرّر \"بلاكفاير\" استعادة حقّها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 75450,
+      "season": 3,
+      "episode": 13,
+      "netflix_episode_id": 81478150,
+      "nf_season": 3,
+      "nf_episode": 13,
+      "nf_title_en": "Purple Rain",
+      "tmdb_name_en": "Purple Rain",
+      "tmdb_air_date": "2021-10-21",
+      "ar_name": "مطر أرجواني",
+      "ar_overview": "يتعيّن على \"التايتنز\" أن يضعوا مآسي الماضي جانبًا لحماية مدينتهم حين يكشف \"كرين\" المعتوه عن خطّته الحاسمة والخارجة عن السيطرة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 75450,
+      "season": 4,
+      "episode": 1,
+      "netflix_episode_id": 81596958,
+      "nf_season": 4,
+      "nf_episode": 1,
+      "nf_title_en": "Lex Luthor",
+      "tmdb_name_en": "Lex Luthor",
+      "tmdb_air_date": "2022-11-03",
+      "ar_name": "لكس لوثور",
+      "ar_overview": "يتّجه الـ\"تايتنز\" إلى \"متروبوليس\" من أجل زيارة حافلة بالأحداث لمختبرات \"ستار\". ويتلقى \"كونر\" دعوة من خصم معهود، ممّا يضع الفريق في حالة تأهب.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 75450,
+      "season": 4,
+      "episode": 2,
+      "netflix_episode_id": 81596959,
+      "nf_season": 4,
+      "nf_episode": 2,
+      "nf_title_en": "Mother Mayhem",
+      "tmdb_name_en": "Mother Mayhem",
+      "tmdb_air_date": "2022-11-03",
+      "ar_name": "الأم مايهم",
+      "ar_overview": "تضع وفاة مفاجئة \"كونر\" في مأزق عصيب، وينتاب \"رايتشل\" هاجس يؤدي إلى اكتشاف مروع، في حين تُباغت قوة شريرة الـ\"تايتنز\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 75450,
+      "season": 4,
+      "episode": 3,
+      "netflix_episode_id": 81596960,
+      "nf_season": 4,
+      "nf_episode": 3,
+      "nf_title_en": "Jinx",
+      "tmdb_name_en": "Jinx",
+      "tmdb_air_date": "2022-11-10",
+      "ar_name": "جينكس",
+      "ar_overview": "مع عجز \"رايتشل\" وظهور شخصية معادية جديدة على الساحة، يحاول \"ديك\" و\"كوري\" تعقب محتالة عابثة لطلب المساعدة، بينما يحقّق \"كونر\" في أمر رمز غامض.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 75450,
+      "season": 4,
+      "episode": 4,
+      "netflix_episode_id": 81596961,
+      "nf_season": 4,
+      "nf_episode": 4,
+      "nf_title_en": "Super Super Mart",
+      "tmdb_name_en": "Super Super Mart",
+      "tmdb_air_date": "2022-11-17",
+      "ar_name": "سوبر سوبر مارت",
+      "ar_overview": "تحت حماية الـ\"تايتنز\"، يكشف \"سيباستيان\" عن حقيقة مرعبة لـ\"رايتشل\". ويعود الفريق إلى ملتقى قديم، حيث تنتظرهم معركة وحشية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 75450,
+      "season": 4,
+      "episode": 5,
+      "netflix_episode_id": 81596962,
+      "nf_season": 4,
+      "nf_episode": 5,
+      "nf_title_en": "Inside Man",
+      "tmdb_name_en": "Inside Man",
+      "tmdb_air_date": "2022-11-24",
+      "ar_name": "رجل من الداخل",
+      "ar_overview": "تُختبر قوة \"غار\" حين يخترق مخلوق فتّاك مختبرات \"ستار\"، وتلتقي \"كوري\" بـ\"زاديرا\" وتتلقى لمحة عن المستقبل… وتحذيرًا أيضًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 75450,
+      "season": 4,
+      "episode": 6,
+      "netflix_episode_id": 81596963,
+      "nf_season": 4,
+      "nf_episode": 6,
+      "nf_title_en": "Brother Blood",
+      "tmdb_name_en": "Brother Blood",
+      "tmdb_air_date": "2022-12-01",
+      "ar_name": "شقيق الدم",
+      "ar_overview": "بينما تقترب طقوس الدم، يعتمد \"كونر\" مظهرًا آخر وشخصية جديدة، وتقترح \"جينكس\" فكرة محفوفة بالمخاطر، ويجاهد \"سيباستيان\" ليتخذ قرارًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 75450,
+      "season": 4,
+      "episode": 7,
+      "netflix_episode_id": 81596964,
+      "nf_season": 4,
+      "nf_episode": 7,
+      "nf_title_en": "Caul's Folly",
+      "tmdb_name_en": "Caul's Folly (1)",
+      "tmdb_air_date": "2023-04-13",
+      "ar_name": "كولز فولي",
+      "ar_overview": "يخضع \"سيباستيان\" لعملية تحوّل، ويحلّ الـ\"تايتنز\" شفرة كتاب، بينما تتجه \"كوري\" و\"ديك\" و\"رايتشل\" إلى قرية مخيفة للعثور على بوق \"ترايغون\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 75450,
+      "season": 4,
+      "episode": 8,
+      "netflix_episode_id": 81596965,
+      "nf_season": 4,
+      "nf_episode": 8,
+      "nf_title_en": "Dick & Carol & Ted & Kory",
+      "tmdb_name_en": "Dick & Carol & Ted & Kory (2)",
+      "tmdb_air_date": "2023-04-13",
+      "ar_name": "ديك وكارول وتيد وكوري",
+      "ar_overview": "في \"كولز فولي\"، يبحث \"كوري\" و\"ديك\" عن إجابات، وتواجه \"رايتشل\" بكل شجاعة \"سيباستيان\"، ويحاول \"تيم\" و\"برنارد\" إرسال رسالة إلى بُعد آخر.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 75450,
+      "season": 4,
+      "episode": 9,
+      "netflix_episode_id": 81596966,
+      "nf_season": 4,
+      "nf_episode": 9,
+      "nf_title_en": "Dude, Where's My Gar?",
+      "tmdb_name_en": "Dude, Where's My Gar",
+      "tmdb_air_date": "2023-04-20",
+      "ar_name": "يا رجل، أين هو غار؟",
+      "ar_overview": "بعد انفصال \"غار\" عن الـ\"تايتنز\"، يستقر في كهف على قمة جبل \"كليمنجارو\"، حين يسعى غريب لنيل مساعدته من أجل مهمة تُسلّط ضوءًا جديدًا على قدراته.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 75450,
+      "season": 4,
+      "episode": 10,
+      "netflix_episode_id": 81596967,
+      "nf_season": 4,
+      "nf_episode": 10,
+      "nf_title_en": "Game Over",
+      "tmdb_name_en": "Game Over",
+      "tmdb_air_date": "2023-04-27",
+      "ar_name": "انتهت اللعبة",
+      "ar_overview": "يستيقظ \"غار\" ليجد أصدقاء قدامى في مكان غير معروف. وبعد أن أصبح في مركز قوة، يعقد \"كونر\" شراكة غير متوقعة ويبدأ في تنفيذ خطة ملتوية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 75450,
+      "season": 4,
+      "episode": 11,
+      "netflix_episode_id": 81596968,
+      "nf_season": 4,
+      "nf_episode": 11,
+      "nf_title_en": "Project Starfire",
+      "tmdb_name_en": "Project Starfire",
+      "tmdb_air_date": "2023-05-04",
+      "ar_name": "مشروع ستارفاير",
+      "ar_overview": "يُرسل أحدهم \"تيم\" إلى \"غوثام\"، وهناك يجبره الخطر على ارتداء زيّ خاص. ويكتشف الـ\"تايتنز\" سلاحًا فتاكًا يمكنه القضاء على العدو، ولكن عليهم التصرف بسرعة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 75450,
+      "season": 4,
+      "episode": 12,
+      "netflix_episode_id": 81596969,
+      "nf_season": 4,
+      "nf_episode": 12,
+      "nf_title_en": "Titans Forever",
+      "tmdb_name_en": "Titans Forever",
+      "tmdb_air_date": "2023-05-11",
+      "ar_name": "تايتنز للأبد",
+      "ar_overview": "بعدما تأخذ الأحداث منعطفًا صادمًا، يتأهب الـ\"تايتنز\" لمواجهة أسطورية مع \"شقيق الدم\" ويسرعون لمنع دمار كوكب الأرض و\"تاماران\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

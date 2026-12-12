@@ -1,0 +1,508 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "alien-tv-81003682",
+  "netflix_id": "81003682",
+  "netflix_title_en": "Alien TV",
+  "netflix_title_ar": "",
+  "tmdb_tv": 107422,
+  "tmdb_name": "Alien TV",
+  "tmdb_popularity": 4.2178,
+  "tmdb_genres": [
+    "Animation",
+    "Comedy",
+    "Family",
+    "Kids"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:06:50+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 25,
+    "disagree": 0,
+    "comparable": 26,
+    "pairs": 26,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 26,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 26,
+    "mapped": 26
+  },
+  "entries": [
+    {
+      "tmdb_tv": 107422,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81094192,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Bicycle/Gymnastics/Camping",
+      "tmdb_name_en": "Bicycle / Gymnastics / Camping",
+      "tmdb_air_date": "2020-08-21",
+      "ar_name": "الدراجة \\ الجمباز \\ التخييم",
+      "ar_overview": "يجرّب \"إيكزبي\" و\"بيكزبي\" و\"سكوي\" ثلاثة أنشطة بشرية خطيرة، وهي ركوب الدرّاجة والجمباز والتخييم... وبالمناسبة، ليس من السهل أن تكون فضائيًّا!",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 107422,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81094197,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Playground/Art/Gum",
+      "tmdb_name_en": "Playground / Art / Gum",
+      "tmdb_air_date": "2020-08-21",
+      "ar_name": "الملعب \\ الفنّ \\ العلكة",
+      "ar_overview": "يبحث الفضائيون الشجعان عن المتعة في ساحة للعب، ويحاولون فهم الفنّ، وتحيرهم تلك المادة القابلة للمضغ والتي تُسمّى \"علكة\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 107422,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81094182,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Gym/Birthday/Restaurant",
+      "tmdb_name_en": "Gym / Birthday / Restaurant",
+      "tmdb_air_date": "2020-08-21",
+      "ar_name": "الصالة الرياضية \\ عيد الميلاد \\ المطعم",
+      "ar_overview": "يُقوي المراسلون \"إيكزبي\" و\"بيكزبي\" و\"سكوي\" عضلات البطن في صالة لياقة بدنية، ويقتحمون حفل عيد ميلاد، ويستمتعون بعشاء شهي في مطعم. هنيئًا لكم!",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 107422,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81094190,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "BBQ/Office/Halloween",
+      "tmdb_name_en": "BBQ / Office / Halloween",
+      "tmdb_air_date": "2020-08-21",
+      "ar_name": "حفل الشواء \\ المكتب \\ الهالووين",
+      "ar_overview": "يتفقّد المراسلون حفل شواء لذيذ، ويستكشفون لاحقًا مبنًى مكتبيًّا ممتعًا بشكل مدهش، ويعيشون السعادة الفوضوية في الهالووين.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 107422,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 81094195,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Pizza/Magic/Cleaning",
+      "tmdb_name_en": "Pizza / Magic / Cleaning",
+      "tmdb_air_date": "2020-08-21",
+      "ar_name": "البيتزا \\ السحر \\ التنظيف",
+      "ar_overview": "ينطلق \"إيكزبي\" و\"بيكزبي\" و\"سكوي\" إلى مغامرة في مطعم بيتزا، ويؤدّون فقرات سحرية مذهلة، ويتعلّمون كيف ينظّف البشر الفوضى التي يُحدثونها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 107422,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 81094198,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "Arcade/Dumplings/Presents",
+      "tmdb_name_en": "Arcade / Dumplings / Presents",
+      "tmdb_air_date": "2020-08-21",
+      "ar_name": "صالة الألعاب \\ الزلابية \\ الهدايا",
+      "ar_overview": "يحرز \"إيكزبي\" و\"بيكزبي\" و\"سكوي\" نتيجة مُرضية في صالة الألعاب. ولاحقًا، يلتهمون وليمة من الزلابية، ويبحثون عن الهدية المثالية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 107422,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 81094191,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "Junkyard/Spa/Love",
+      "tmdb_name_en": "Junkyard / Spa / Love",
+      "tmdb_air_date": "2020-08-21",
+      "ar_name": "ساحة الخردة \\ المنتجع الصحي \\ الحبّ",
+      "ar_overview": "يقضي الفضائيون وقتًا ممتعًا بجنون في ساحة خردة، ويراقبون البشر المستجمّين في منتجع صحّي، ويحاولون فهم ذلك الشيء الذي يُسمّى \"الحبّ\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 107422,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 81094194,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "Movie/Kindergarten/Sick",
+      "tmdb_name_en": "Movie / Kindergarten / Sick",
+      "tmdb_air_date": "2020-08-21",
+      "ar_name": "السينما \\ روضة الأطفال \\ المرض",
+      "ar_overview": "أطفئوا الأنوار وأديروا الكاميرات وابدؤوا التصوير، فالفضائيون ذاهبون للسينما. ولاحقًا يستكشفون عجائب رياض الأطفال ويتعرفون على الشعور بالمرض.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 107422,
+      "season": 1,
+      "episode": 9,
+      "netflix_episode_id": 81094193,
+      "nf_season": 1,
+      "nf_episode": 9,
+      "nf_title_en": "Baby/Supermarket/Tea",
+      "tmdb_name_en": "Baby / Supermarket / Tea",
+      "tmdb_air_date": "2020-08-21",
+      "ar_name": "الأطفال \\ المتجر الكبير \\ الشاي",
+      "ar_overview": "تسبّب دمية ناطقة على شكل طفل ارتباكًا كبيرًا، وتَنتج عن ذهابهم إلى المتجر فوضًى عارمة، ويحظى الثلاثي ببعض الوقت لارتشاف الشاي.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 107422,
+      "season": 1,
+      "episode": 10,
+      "netflix_episode_id": 81094200,
+      "nf_season": 1,
+      "nf_episode": 10,
+      "nf_title_en": "Wedding/Loch Ness/Soccer",
+      "tmdb_name_en": "Wedding / Loch Ness / Football",
+      "tmdb_air_date": "2020-08-21",
+      "ar_name": "الزفاف \\ وحش لوخ نيس \\ كرة القدم",
+      "ar_overview": "مهلًا! مَن دعا هؤلاء الفضائيين؟ يقتحم \"إيكزبي\" و\"بيكزبي\" و\"سكوي\" حفل زفاف بلا دعوة، ويذهب ثلاثتهم أيضًا للصيد، ثم يلهون في ملعب كرة القدم.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 107422,
+      "season": 1,
+      "episode": 11,
+      "netflix_episode_id": 81094201,
+      "nf_season": 1,
+      "nf_episode": 11,
+      "nf_title_en": "Skateboard/Mannequin/Survival",
+      "tmdb_name_en": "Skateboard / Mannequin / Survival",
+      "tmdb_air_date": "2020-08-21",
+      "ar_name": "لوح التزلج \\ دمية العرض \\ البقاء على قيد الحياة",
+      "ar_overview": "يجرّب مستكشفو ما بين الكواكب ركوب لوح التزلج، ويحرّكون دمية عرض لإعادتها إلى مكان عرضها، ويتعلّمون كيفية البقاء على قيد الحياة في البرّية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 107422,
+      "season": 1,
+      "episode": 12,
+      "netflix_episode_id": 81094199,
+      "nf_season": 1,
+      "nf_episode": 12,
+      "nf_title_en": "Toyshop/Laundromat/Yoga",
+      "tmdb_name_en": "Toyshop / Laundromat / Yoga",
+      "tmdb_air_date": "2020-08-21",
+      "ar_name": "متجر الألعاب \\ المغسلة \\ اليوغا",
+      "ar_overview": "تنتظر الفضائيين متعة قد تخرج عن نطاق سيطرتهم أثناء جولتهم في متجر الألعاب، ويتفقّد \"إيكزبي\" و\"بيكزبي\" و\"سكوي\" مغسلة قبل تجريب اليوغا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 107422,
+      "season": 1,
+      "episode": 13,
+      "netflix_episode_id": 81094196,
+      "nf_season": 1,
+      "nf_episode": 13,
+      "nf_title_en": "Santa/Trophy/Makeup",
+      "tmdb_name_en": "Santa / Trophy / Makeup",
+      "tmdb_air_date": "2020-08-21",
+      "ar_name": "بابا نويل \\ الكأس \\ مستحضرات التجميل",
+      "ar_overview": "من ذلك الرجل المبتهج ذو اللحية البيضاء والرنّة؟ سيحاول \"إيكزبي\" و\"بيكزبي\" و\"سكوي\" اكتشاف الأمر وتجربة هوكي الجليد، ثم يعبثون بأدوات المكياج.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 107422,
+      "season": 2,
+      "episode": 1,
+      "netflix_episode_id": 81094202,
+      "nf_season": 2,
+      "nf_episode": 1,
+      "nf_title_en": "Trains/Barbershop/Gnome",
+      "tmdb_name_en": "Trains / Barbershop / Gnome",
+      "tmdb_air_date": "2021-03-19",
+      "ar_name": "القطارات \\ صالون الحلاقة \\ قزم الحديقة",
+      "ar_overview": "لنصعد على متن القطار مع \"إيكزبي\" و\"بيكزبي\" و\"سكوي\" الذين يتعرّفون على ذلك الاختراع، ثم يتفقّدون صالون حلاقة، ويحاولون فهم فكرة قزم الحديقة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 107422,
+      "season": 2,
+      "episode": 2,
+      "netflix_episode_id": 81094205,
+      "nf_season": 2,
+      "nf_episode": 2,
+      "nf_title_en": "Florist/Fashion/Teeth",
+      "tmdb_name_en": "Florist / Fashion / Teeth",
+      "tmdb_air_date": "2021-03-19",
+      "ar_name": "متجر الزهور \\ الأزياء \\ الأسنان",
+      "ar_overview": "يستكشف الفضائيون الثلاثة متجر زهور زكيّة الرائحة، ويتعلّمون بعض الأمور عن الأزياء الراقية، ثم يزورون عيادة طبيب أسنان… فما هو انطباعهم؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 107422,
+      "season": 2,
+      "episode": 3,
+      "netflix_episode_id": 81094211,
+      "nf_season": 2,
+      "nf_episode": 3,
+      "nf_title_en": "Pool/Dinner Party/Skiing",
+      "tmdb_name_en": "Pool / Dinner Party / Skiing",
+      "tmdb_air_date": "2021-03-19",
+      "ar_name": "حوض السباحة \\ حفل العشاء \\ التزلج",
+      "ar_overview": "مُرتدين أزياء القراصنة، يلعب الفضائيون في حوض السباحة. ولاحقًا، يستمتعون بحفل عشاء فاخر، ويستكشفون أحد منتجعات التزلج.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 107422,
+      "season": 2,
+      "episode": 4,
+      "netflix_episode_id": 81094206,
+      "nf_season": 2,
+      "nf_episode": 4,
+      "nf_title_en": "Joke Shop/Outback/Fire Hall",
+      "tmdb_name_en": "Joke Shop / Outback / Fire Hall",
+      "tmdb_air_date": "2021-03-19",
+      "ar_name": "متجر ألعاب المقالب \\ المناطق النائية \\ مركز الإطفاء",
+      "ar_overview": "طق طق، مَن الطارق؟ نحن \"إيكزبي\" و\"بيكزبي\" و\"سكوي\"! يمرح الثلاثي في متجر لألعاب المقالب ثم يزورون المناطق النائية ويرتدون ملابس رجال الإطفاء.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 107422,
+      "season": 2,
+      "episode": 5,
+      "netflix_episode_id": 81094204,
+      "nf_season": 2,
+      "nf_episode": 5,
+      "nf_title_en": "Baby Shower/Yard Sale/Aquarium",
+      "tmdb_name_en": "Baby Shower / Yard Sale / Aquarium",
+      "tmdb_air_date": "2021-03-19",
+      "ar_name": "حفل الطفل المنتظر \\ مبيعات الفناء \\ حديقة الأسماك",
+      "ar_overview": "ما هو بالتحديد حفل الطفل المنتظر؟ هذا ما سيحاول الفضائيون \"إيكزبي\" و\"بيكزبي\" و\"سكوي\" معرفته، ويزورون أيضًا ساحة لمبيعات الفناء وحديقة أسماك.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 107422,
+      "season": 2,
+      "episode": 6,
+      "netflix_episode_id": 81094212,
+      "nf_season": 2,
+      "nf_episode": 6,
+      "nf_title_en": "Dance/International Games/Shopping",
+      "tmdb_name_en": "Dance / International Games / Shopping",
+      "tmdb_air_date": "2021-03-19",
+      "ar_name": "الرقص \\ الألعاب الدولية \\ التسوّق",
+      "ar_overview": "يحرّك الفضائيون أجسامهم بشكل إيقاعي أثناء استماعهم إلى الموسيقى، أي أنّهم يرقصون. ولاحقًا، يتعرّفون على المسابقات الرياضية والتسوّق.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 107422,
+      "season": 2,
+      "episode": 7,
+      "netflix_episode_id": 81094207,
+      "nf_season": 2,
+      "nf_episode": 7,
+      "nf_title_en": "School/Holiday/Lucha Libre",
+      "tmdb_name_en": "School / Holiday / Lucha Libre",
+      "tmdb_air_date": "2021-03-19",
+      "ar_name": "المدرسة \\ العطلة \\ المصارعة الحرّة",
+      "ar_overview": "يعود الفضائيون إلى المدرسة حيث يدركون أنه لا يزال أمامهم الكثير لتعلّمه. ولاحقًا، يزورون مستشفًى، ويجرّبون ممارسة المصارعة الحرّة المكسيكية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 107422,
+      "season": 2,
+      "episode": 8,
+      "netflix_episode_id": 81094208,
+      "nf_season": 2,
+      "nf_episode": 8,
+      "nf_title_en": "Car/Sleep/Golf",
+      "tmdb_name_en": "Car / Sleep / Golf",
+      "tmdb_air_date": "2021-03-19",
+      "ar_name": "السيارة \\ النوم \\ الغولف",
+      "ar_overview": "يحصل \"إيكزبي\" و\"بيكزبي\" و\"سكوي\" على درس مكثف في السيّارات، ويحاولون اكتساب عادات تُساعدهم على النوم، وتسديد الكرات ببراعة في ملعب غولف.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 107422,
+      "season": 2,
+      "episode": 9,
+      "netflix_episode_id": 81094210,
+      "nf_season": 2,
+      "nf_episode": 9,
+      "nf_title_en": "Airplane/Water Park/Mail",
+      "tmdb_name_en": "Airplane / Water Park / Mail",
+      "tmdb_air_date": "2021-03-19",
+      "ar_name": "الطائرة \\ الملاهي المائية \\ البريد",
+      "ar_overview": "بعد تعلّم كل شيء عن الطائرات، يصمّم \"إيكزبي\" و\"بيكزبي\" و\"سكوي\" الملاهي المائية الخاصة بهم، ويحاولون توصيل الخطابات والطرود في أنحاء المدينة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 107422,
+      "season": 2,
+      "episode": 10,
+      "netflix_episode_id": 81094203,
+      "nf_season": 2,
+      "nf_episode": 10,
+      "nf_title_en": "Music/Bowling/Gardening",
+      "tmdb_name_en": "Music / Bowling / Gardening",
+      "tmdb_air_date": "2021-03-19",
+      "ar_name": "الموسيقى \\ البولينغ \\ البستنة",
+      "ar_overview": "يعزف الثلاثي الموسيقى معًا، ويزورون صالة بولينغ عصرية، ويقضون بعض الوقت في تجربة زراعة النباتات.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 107422,
+      "season": 2,
+      "episode": 11,
+      "netflix_episode_id": 81094209,
+      "nf_season": 2,
+      "nf_episode": 11,
+      "nf_title_en": "Museum/Bollywood/Castle",
+      "tmdb_name_en": "Museum / Bollywood / Castle",
+      "tmdb_air_date": "2021-03-19",
+      "ar_name": "المتحف \\ بوليوود \\ القلعة",
+      "ar_overview": "احذروا! فالفضائيون يتعرّفون على المتاحف وما تضمّه من فنّ قديم وعجائب الطبيعة. وفي هذه الحلقة أيضًا، سيكتشفون \"بوليوود\"، وفنّ اقتحام القلاع.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 107422,
+      "season": 2,
+      "episode": 12,
+      "netflix_episode_id": 81094213,
+      "nf_season": 2,
+      "nf_episode": 12,
+      "nf_title_en": "Ballet/Energy/Leprechauns",
+      "tmdb_name_en": "Ballet / Energy / Leprechauns",
+      "tmdb_air_date": "2021-03-19",
+      "ar_name": "الباليه \\ الطاقة \\ الجِنّي",
+      "ar_overview": "يجرّب الفضائيون رقص الباليه، ويتعرّفون على كيفية إنتاج الأنواع المختلفة من الطاقة، ثم يرتدون أزياء الجنّي من التراث الأيرلندي.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 107422,
+      "season": 2,
+      "episode": 13,
+      "netflix_episode_id": 81094214,
+      "nf_season": 2,
+      "nf_episode": 13,
+      "nf_title_en": "Glasses/Trial/Scary",
+      "tmdb_name_en": "Glasses / Trial / Scary",
+      "tmdb_air_date": "2021-03-19",
+      "ar_name": "النظارات \\ المحاكمة \\ الرعب",
+      "ar_overview": "يتعلّم الفضائيون أنّ للنظارات استخدامات عدّة، بدءًا من توضيح الرؤية وحتى أناقة المظهر، ثم يخضعون للمحاكمة ويتساءلون عن سبب وجود أشياء مرعبة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "all-the-truth-in-my-lies-81735486",
+  "netflix_id": "81735486",
+  "netflix_title_en": "All the Truth in My Lies",
+  "netflix_title_ar": "",
+  "tmdb_tv": 292558,
+  "tmdb_name": "All the Truth in My Lies",
+  "tmdb_popularity": 2.9762,
+  "tmdb_genres": [
+    "Drama",
+    "Comedy"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:10:26+00:00",
+  "show_match": {
+    "how": "search",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 5,
+    "disagree": 0,
+    "comparable": 5,
+    "pairs": 5,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 5,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 5,
+    "mapped": 5
+  },
+  "entries": [
+    {
+      "tmdb_tv": 292558,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 82013833,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "The Trip",
+      "tmdb_name_en": "The Trip",
+      "tmdb_air_date": "2026-08-28",
+      "ar_name": "الرحلة",
+      "ar_overview": "مع شاحنة سكنية متنقلة، وامرأة على وشك الزواج، وبعض الأعباء العاطفية، تصبح رحلة توديع العزوبية جاهزة للانطلاق، فيما تراجع \"كوكو\" الترتيبات الأخيرة ويستعد \"مارين\" لرحلته الخاصة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 292558,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 82013834,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "The Next Morning",
+      "tmdb_name_en": "The Next Morning",
+      "tmdb_air_date": "2026-08-28",
+      "ar_name": "صباح اليوم التالي",
+      "ar_overview": "مع انضمام \"مارين\" و\"غوس\" إلى المجموعة، تعجز \"أروى\" عن صرف انتباهها عن حبيبها السابق. ويجبر نقص الأسرّة في الشاحنة السكنية الأصدقاء على الاقتراب إلى درجة غير مريحة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 292558,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 82013835,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "The Choreography",
+      "tmdb_name_en": "The Choreography",
+      "tmdb_air_date": "2026-08-28",
+      "ar_name": "العرض الراقص",
+      "ar_overview": "بينما يتجاهلها \"مارين\"، تلجأ \"كوكو\" إلى أصدقائها طلبًا للنصيحة. وتنقلب مكائد \"أروى\" ضدها. وتبدو \"بلانكا\" مشتتة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 292558,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 82013836,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "The Dance Floor",
+      "tmdb_name_en": "The Dance Floor",
+      "tmdb_air_date": "2026-08-28",
+      "ar_name": "حلبة الرقص",
+      "ar_overview": "تصل المجموعة إلى الشاطئ، ويلمّح \"لورين\" إلى أنه يعرف موضوعًا مثيرًا، لكنه يرفض الإفصاح عنه. ومع غروب الشمس، تزداد الألفة بين زميلي السكن.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 292558,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 82013837,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "The Way Back",
+      "tmdb_name_en": "The Way Back",
+      "tmdb_air_date": "2026-08-28",
+      "ar_name": "طريق العودة",
+      "ar_overview": "مع اقتراب رحلة الطريق من نهايتها، تجرف الأمواج أسرار المجموعة إلى العلن. فهل يستطيعون إصلاح صداقاتهم أم أن الحقيقة أكبر من أن يتحملوها؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

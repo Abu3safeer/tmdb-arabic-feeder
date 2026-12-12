@@ -1,0 +1,883 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "comedians-of-the-world-81008236",
+  "netflix_id": "81008236",
+  "netflix_title_en": "COMEDIANS of the world",
+  "netflix_title_ar": "",
+  "tmdb_tv": 85418,
+  "tmdb_name": "COMEDIANS of the world",
+  "tmdb_popularity": 6.2273,
+  "tmdb_genres": [
+    "Comedy"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:06:52+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 47,
+    "disagree": 0,
+    "comparable": 47,
+    "pairs": 47,
+    "method": "english_title"
+  },
+  "stats": {
+    "to_fill": 47,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 47,
+    "mapped": 47
+  },
+  "entries": [
+    {
+      "tmdb_tv": 85418,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81008346,
+      "nf_season": 11,
+      "nf_episode": 1,
+      "nf_title_en": "Joel Dommett",
+      "tmdb_name_en": "Joel Dommett",
+      "tmdb_air_date": "2019-01-01",
+      "ar_name": "جول دوميت",
+      "ar_overview": "يوضّح \"جول دوميت\" جيدًا لماذا لا يمكن إغلاق الستائر الفينيسية بغضب، وكيفية التسلق على رفيق مقعد نائم في الطائرة، واستخدام الـ\"ننشاكو\" لمرّة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 85418,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81008345,
+      "nf_season": 11,
+      "nf_episode": 2,
+      "nf_title_en": "Mae Martin",
+      "tmdb_name_en": "Mae Martin",
+      "tmdb_air_date": "2019-01-01",
+      "ar_name": "ماي مارتن",
+      "ar_overview": "تتذكّر \"ماي مارتن\"، التي تسيطر على دماغها فكرة \"روبيان فرنسيّ كنديّ مختلّ عقليًا\"، هواجس المخدّرات والنجمة الشهيرة المتألّقة \"بيت ميدلر\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 85418,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81008344,
+      "nf_season": 11,
+      "nf_episode": 3,
+      "nf_title_en": "Nish Kumar",
+      "tmdb_name_en": "Nish Kumar",
+      "tmdb_air_date": "2019-01-01",
+      "ar_name": "نيش كومار",
+      "ar_overview": "يستعرض \"نيش كومار\" \"الممتع بشكل لا يُطاق\" مزايا اليمينيّة في لعبة الطاولة الكلاسيكيّة، وعيوب حضور حفل موسيقيّ فرديّ.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 85418,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81008347,
+      "nf_season": 11,
+      "nf_episode": 4,
+      "nf_title_en": "Ellie Taylor",
+      "tmdb_name_en": "Ellie Taylor",
+      "tmdb_air_date": "2019-01-01",
+      "ar_name": "إيلي تايلور",
+      "ar_overview": "تكشف \"إيلي تايلور\" الحُبلى عن صعوبات الحمل، بما في ذلك الشعور بالإنهاك من تحرّكات الطفل في داخلها، وحبّ الشموع المفاجئ.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 85418,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 81008350,
+      "nf_season": 12,
+      "nf_episode": 1,
+      "nf_title_en": "Neal Brennan",
+      "tmdb_name_en": "Neal Brennan",
+      "tmdb_air_date": "2019-01-01",
+      "ar_name": "نيل برينان",
+      "ar_overview": "كان عامًا صعبًا على الجميع، لذا يستعرض \"نيل برينان\" تأمّلاته في إطار مرِح حول رحلته لألمانيا، والمواعدة في عهد وسم \"وافقت أنا أيضًا\"، وغيره.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 85418,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 81008349,
+      "nf_season": 12,
+      "nf_episode": 2,
+      "nf_title_en": "Chris D'Elia",
+      "tmdb_name_en": "Chris D'Elia",
+      "tmdb_air_date": "2019-01-01",
+      "ar_name": "كريس ديليا",
+      "ar_overview": "يرتبك \"كريس ديليا\" بسبب رحلته لأستراليا. وهو يكره مَن يتظاهرون بمعرفة كلّ شيء، ويعتقد أنّ حوارات \"تيد\" للأغبياء... لكنّه يحبّ كونه كوميديًا.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 85418,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 81008351,
+      "nf_season": 12,
+      "nf_episode": 3,
+      "nf_title_en": "Nicole Byer",
+      "tmdb_name_en": "Nicole Byer",
+      "tmdb_air_date": "2019-01-01",
+      "ar_name": "نيكول باير",
+      "ar_overview": "تلقي نجمة الكوميديا الارتجالية الإباحية \"نيكول باير\" النكات الكثيرة عن السمنة، فعليك التأقلم... ولا ضرورة لإخبارها أنها جميلة، فهي تعلم ذلك.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 85418,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 81008352,
+      "nf_season": 12,
+      "nf_episode": 4,
+      "nf_title_en": "Nick Swardson",
+      "tmdb_name_en": "Nick Swardson",
+      "tmdb_air_date": "2019-01-01",
+      "ar_name": "نيك سواردسون",
+      "ar_overview": "وصل \"نيك سواردسون\" للعقد الرابع من عمره ونسي أن ينجب أطفالًا، ولكن لديه نصيحة مهمّة من تجربة شخصيّة... لا تطلق الريح أبدًا على متن طائرة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 85418,
+      "season": 1,
+      "episode": 9,
+      "netflix_episode_id": 81008246,
+      "nf_season": 7,
+      "nf_episode": 1,
+      "nf_title_en": "Urzila Carlson",
+      "tmdb_name_en": "Urzila Carlson",
+      "tmdb_air_date": "2019-01-01",
+      "ar_name": "أورزيلا كارلسون",
+      "ar_overview": "تحتفي \"أورزيلا كارلسون\" بكلّ ما تقدّمه \"نيوزيلندا\"... اللّكنات المثيرة، ومعدّو القهوة المخيفون، وأزواج مغايرون لا يجيدون المجادلة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 85418,
+      "season": 1,
+      "episode": 10,
+      "netflix_episode_id": 81008245,
+      "nf_season": 7,
+      "nf_episode": 2,
+      "nf_title_en": "Joel Creasey",
+      "tmdb_name_en": "Joel Creasey",
+      "tmdb_air_date": "2019-01-01",
+      "ar_name": "جول كريسي",
+      "ar_overview": "يتباهى \"جول كريسي\"، المنحدر من عاصمة تشتهر عالميًا بهجمات القرش، بمواعدة عارض أزياء لملابس داخلية، ويروي أسوأ محاولاته الفاشلة فى القيادة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 85418,
+      "season": 1,
+      "episode": 11,
+      "netflix_episode_id": 81008247,
+      "nf_season": 7,
+      "nf_episode": 3,
+      "nf_title_en": "Nazeem Hussain",
+      "tmdb_name_en": "Nazeem Hussain",
+      "tmdb_air_date": "2019-01-01",
+      "ar_name": "نظيم حسين",
+      "ar_overview": "يدرك \"نظيم حسين\" وضعه المميز في أستراليا كونه ابنًا لوالدين من المهاجرين السريلانكيين، لكنه تمكّن من محاربة العنصرية وذلك عبر مكالمات هزلية.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 85418,
+      "season": 1,
+      "episode": 12,
+      "netflix_episode_id": 81008248,
+      "nf_season": 7,
+      "nf_episode": 4,
+      "nf_title_en": "Cal Wilson",
+      "tmdb_name_en": "Cal Wilson",
+      "tmdb_air_date": "2019-01-01",
+      "ar_name": "كال ويلسون",
+      "ar_overview": "تتحدّث نجمة الكوميديا المتألّقة \"كال ويلسون\" عن أغرب مخاوفها، وأكثر اللحظات خزيًا لها، ومخاطر الرسائل الجنسيّة في عصر التصحيح التلقائيّ.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 85418,
+      "season": 1,
+      "episode": 13,
+      "netflix_episode_id": 81008242,
+      "nf_season": 3,
+      "nf_episode": 1,
+      "nf_title_en": "Riaad Moosa",
+      "tmdb_name_en": "Riaad Moosa",
+      "tmdb_air_date": "2019-01-01",
+      "ar_name": "رياض موسى",
+      "ar_overview": "يتطرّق \"رياض موسى\"، الطبيب الذي أصبح نجمًا كوميديّا، إلى اللكنات الإقليمية، وكوارث النظافة الشخصية، ومواقف محرجة لا تنتهي خلال السفر الجوي.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 85418,
+      "season": 1,
+      "episode": 14,
+      "netflix_episode_id": 81008243,
+      "nf_season": 3,
+      "nf_episode": 2,
+      "nf_title_en": "Tumi Morake",
+      "tmdb_name_en": "Tumi Morake",
+      "tmdb_air_date": "2019-01-01",
+      "ar_name": "تومي موراكي",
+      "ar_overview": "في أوّل عرض لها في أمريكا الشماليّة، تفصح \"تومي موراكي\" عن أعظم ألغاز الحياة، ومنها الوجبات السريعة وموسيقى الراب وفيزياء الخصوبة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 85418,
+      "season": 1,
+      "episode": 15,
+      "netflix_episode_id": 81008240,
+      "nf_season": 3,
+      "nf_episode": 3,
+      "nf_title_en": "Loyiso Gola",
+      "tmdb_name_en": "Loyiso Gola",
+      "tmdb_air_date": "2019-01-01",
+      "ar_name": "لويسو غولا",
+      "ar_overview": "موجهًا كلامه إلى \"الذواقة\" في كل مكان، ينتقد \"لويسو غولا\" الامتياز الممنوح لذوي البشرة البيضاء والثقافة الشعبية المعقدة عبر سرد نوادر مسلية.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 85418,
+      "season": 1,
+      "episode": 16,
+      "netflix_episode_id": 81008241,
+      "nf_season": 3,
+      "nf_episode": 4,
+      "nf_title_en": "Loyiso Madinga",
+      "tmdb_name_en": "Loyiso Madinga",
+      "tmdb_air_date": "2019-01-01",
+      "ar_name": "لويسو مادينغا",
+      "ar_overview": "متى تتجاوز الموسيقى الاستعراضية الحدود؟ \"لويسو مادينغا\" يمتلك الإجابة... ونظريّات أخرى صريحة حول العِرق والدين، وأسوأ جزء في \"بلاك بانثر\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 85418,
+      "season": 1,
+      "episode": 17,
+      "netflix_episode_id": 81008265,
+      "nf_season": 9,
+      "nf_episode": 1,
+      "nf_title_en": "DeAnne Smith",
+      "tmdb_name_en": "DeAnne Smith",
+      "tmdb_air_date": "2019-01-01",
+      "ar_name": "ديان سميث",
+      "ar_overview": "تتحدّث \"ديان سميث\" صراحةً عن كراهيتها لغرف المتاهة، ورهاب المثلييّن من غسول الشعر، وكيف تُمثّل هي وكلبها كابوسًا للجمهوريّين المحافظين.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 85418,
+      "season": 1,
+      "episode": 18,
+      "netflix_episode_id": 81008264,
+      "nf_season": 9,
+      "nf_episode": 2,
+      "nf_title_en": "Ivan Decker",
+      "tmdb_name_en": "Ivan Decker",
+      "tmdb_air_date": "2019-01-01",
+      "ar_name": "آيفن داكر",
+      "ar_overview": "رحّبوا بـ\"آيفن داكر\"... إنّه هنا لمشاركة أفكاره حول أسنان الزومبي، والكركند المسلّح، والكذبة الشرّيرة وراء النودلز السريعة التحضير.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 85418,
+      "season": 1,
+      "episode": 19,
+      "netflix_episode_id": 81008267,
+      "nf_season": 9,
+      "nf_episode": 3,
+      "nf_title_en": "Dave Merheje",
+      "tmdb_name_en": "Dave Merheje",
+      "tmdb_air_date": "2019-01-01",
+      "ar_name": "ديف مرهاج",
+      "ar_overview": "استعدّوا لقصص \"ديف مرهاج\" المحمومة حول النشأة كطفل لوالدين لبنانيّين من المهاجرين، ربمّا ممّن يتحتّم عليهم الحصول على الطلاق.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 85418,
+      "season": 1,
+      "episode": 20,
+      "netflix_episode_id": 81008266,
+      "nf_season": 9,
+      "nf_episode": 4,
+      "nf_title_en": "K. Trevor Wilson",
+      "tmdb_name_en": "K. Trevor Wilson",
+      "tmdb_air_date": "2019-01-01",
+      "ar_name": "كاي تريفور ويلسون",
+      "ar_overview": "يقدّم \"كاي تريفور ويلسون\" أطروحته حول \"مالكي الحيوان الأليف\"، ومخاطر ورق المرحاض بِطيّة واحدة، وكيف عوّل على إخراج الريح.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 85418,
+      "season": 1,
+      "episode": 21,
+      "netflix_episode_id": 81008314,
+      "nf_season": 10,
+      "nf_episode": 1,
+      "nf_title_en": "Atul Khatri",
+      "tmdb_name_en": "Atul Khatri",
+      "tmdb_air_date": "2019-01-01",
+      "ar_name": "أتول كراتي",
+      "ar_overview": "يتطرّق \"أتول خاطري\" المدير الذي أصبح نجمًا كوميديًا إلى زواج دام 25 عامًا، وموظفي الهجرة في المطار، وخوض رحلات الشباب بعد بلوغه 50 عامًا.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 85418,
+      "season": 1,
+      "episode": 22,
+      "netflix_episode_id": 81008313,
+      "nf_season": 10,
+      "nf_episode": 2,
+      "nf_title_en": "Aditi Mittal",
+      "tmdb_name_en": "Aditi Mittal",
+      "tmdb_air_date": "2019-01-01",
+      "ar_name": "آديتي ميتال",
+      "ar_overview": "تُرسي \"آديتي ميتال\" بعض الحقائق حول القهوة التركيّة، وثقافة الرجل في مكان العمل، والأشخاص الذين يعتبرون المرأة كائنًا غير مرح.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 85418,
+      "season": 1,
+      "episode": 23,
+      "netflix_episode_id": 81008315,
+      "nf_season": 10,
+      "nf_episode": 3,
+      "nf_title_en": "Amit Tandon",
+      "tmdb_name_en": "Amit Tandon",
+      "tmdb_air_date": "2019-01-01",
+      "ar_name": "أميت تاندون",
+      "ar_overview": "يطرح \"أميت تاندون\"، أب هندي من طبقة متوسطة، رؤيته لبعض الأمور بدءًا من النظام المتّبع في أعياد ميلاد الأطفال إلى مأساة تناول الطعام خارجًا.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 85418,
+      "season": 1,
+      "episode": 24,
+      "netflix_episode_id": 81008308,
+      "nf_season": 5,
+      "nf_episode": 1,
+      "nf_title_en": "Enissa Amani",
+      "tmdb_name_en": "Enissa Amani",
+      "tmdb_air_date": "2019-01-01",
+      "ar_name": "أنيسة أماني",
+      "ar_overview": "تتحدّث \"أنيسة أماني\"، وهي تشعر بالتوتر من تقديم عرض كوميدي ألماني، عن معجبيها السجناء، وأخطاء الترجمة، والتصور الخاطئ عن \"العلاقة الناجحة\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 85418,
+      "season": 1,
+      "episode": 25,
+      "netflix_episode_id": 81008309,
+      "nf_season": 5,
+      "nf_episode": 2,
+      "nf_title_en": "Ilka Bessin",
+      "tmdb_name_en": "Ilka Bessin",
+      "tmdb_air_date": "2019-01-01",
+      "ar_name": "إلكا باسين",
+      "ar_overview": "بعدما تخلّت عن بدلتها الرياضية، تستعرض الآن \"إلكا باسين\" بكلّ صراحة أمورًا شخصية عن صديقها، والتعرّق المفرط، وأغاني الأطفال البذيئة وغيرها.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 85418,
+      "season": 1,
+      "episode": 26,
+      "netflix_episode_id": 81008310,
+      "nf_season": 5,
+      "nf_episode": 3,
+      "nf_title_en": "Kaya Yanar",
+      "tmdb_name_en": "Kaya Yanar",
+      "tmdb_air_date": "2019-01-01",
+      "ar_name": "كايا يانار",
+      "ar_overview": "رغم صعوبة اللغة الألمانية، يُتقن \"كايا يانار\" بعض اللهجات، ويعلّق على القيادة في سويسرا، وقوانين ألمانيا المثيرة للضحك، والأوغاد الهولنديين.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 85418,
+      "season": 1,
+      "episode": 27,
+      "netflix_episode_id": 81008294,
+      "nf_season": 8,
+      "nf_episode": 1,
+      "nf_title_en": "Shirley Souagnon",
+      "tmdb_name_en": "Shirley Souagnon",
+      "tmdb_air_date": "2019-01-01",
+      "ar_name": "شارليه سونيو",
+      "ar_overview": "تتحدث \"شارليه سونيو\" بإسهاب وبأسلوب هزلي عن أحد العروض الغريبة في \"هايتي\"، وتحديات تخلّيها عن \"الآي فون\"، وتعاطفها مؤخرًا مع النساء المغايرات.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 85418,
+      "season": 1,
+      "episode": 28,
+      "netflix_episode_id": 81008295,
+      "nf_season": 8,
+      "nf_episode": 2,
+      "nf_title_en": "Jason Brokerss",
+      "tmdb_name_en": "Jason Brokerss",
+      "tmdb_air_date": "2019-01-01",
+      "ar_name": "جيسون بروكرس",
+      "ar_overview": "يمزج \"جيسون بروكرس\"، ضيف برنامج Jamel Comedy Club، الجوانب الشخصية بالسياسية بحديثه عن التنميط العنصري بالمطار وأهداف الحياة ونشأته الفقيرة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 85418,
+      "season": 1,
+      "episode": 29,
+      "netflix_episode_id": 81008296,
+      "nf_season": 8,
+      "nf_episode": 3,
+      "nf_title_en": "Tania Dutel",
+      "tmdb_name_en": "Tania Dutel",
+      "tmdb_air_date": "2019-01-01",
+      "ar_name": "تانيا دوتيل",
+      "ar_overview": "تتناول \"تانيا دوتيل\" شؤونًا حياتية مزعجة، كالأقلام الزهرية وإصابات إزالة الشعر بالشمع وحتّى الجنس المخيب للآمال، في عرض تكشف فيه الكثير.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 85418,
+      "season": 1,
+      "episode": 30,
+      "netflix_episode_id": 81008297,
+      "nf_season": 8,
+      "nf_episode": 4,
+      "nf_title_en": "Donel Jack'sman",
+      "tmdb_name_en": "Donel Jack'sman",
+      "tmdb_air_date": "2019-01-01",
+      "ar_name": "دونيل جاكسمان",
+      "ar_overview": "يبدأ \"دونيل جاكسمان\" بالعدّ التنازلي للفقرات الهزلية الأربع التي تكرهها أمه، حيث يتطرق لأفلام الرعب والصور النمطية السخيفة والعلاقات وغيرها.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 85418,
+      "season": 1,
+      "episode": 31,
+      "netflix_episode_id": 81008336,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Martijn Koning",
+      "tmdb_name_en": "Martijn Koning",
+      "tmdb_air_date": "2019-01-01",
+      "ar_name": "مارتين كونينغ",
+      "ar_overview": "تسريحة شعرغير تقليديّة ورهاب العناكب وفطر \"أمستردام\" ورحلات تزلج عائليّة مروّعة... يكشف \"مارتين كونينغ\" عن عيوبه ومخاوفه ونقاط ضعفه العديدة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 85418,
+      "season": 1,
+      "episode": 32,
+      "netflix_episode_id": 81008335,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Soundos el Ahmadi",
+      "tmdb_name_en": "Soundos el Ahmadi",
+      "tmdb_air_date": "2019-01-01",
+      "ar_name": "سندس الأحمدي",
+      "ar_overview": "ليست \"سندس الأحمدي\" بحاجة إلى مؤثّر تنقية... فهي تكشف صراحة عن الثمن الذي دفعته مقابل الظهور بإطلالة رائعة، وعن إنجابها لطفلة وكتمها لغضبها.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 85418,
+      "season": 1,
+      "episode": 33,
+      "netflix_episode_id": 81008337,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Rayen Panday",
+      "tmdb_name_en": "Rayen Panday",
+      "tmdb_air_date": "2019-01-01",
+      "ar_name": "راين بانداي",
+      "ar_overview": "يتحدّث \"راين بانداي\" عن صعوبات العزوبيّة وهو في الثلاثينيّات من عمره، والوظيفة الوحيدة التي لا يمكنه امتهانها، ونمطين من الشخصيات في العالم.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 85418,
+      "season": 1,
+      "episode": 34,
+      "netflix_episode_id": 81008251,
+      "nf_season": 4,
+      "nf_episode": 1,
+      "nf_title_en": "Thiago Ventura",
+      "tmdb_name_en": "Thiago Ventura",
+      "tmdb_air_date": "2019-01-01",
+      "ar_name": "تشاغو فينتورا",
+      "ar_overview": "يتحدث \"تشاغو فينتورا\" عن بداياته المتواضعة في مسيرته المهنية، والطرق الغريبة التي يستجيب بها طلاب الإعدادية، ومميزات المشي مستندًا على عصا.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 85418,
+      "season": 1,
+      "episode": 35,
+      "netflix_episode_id": 81008252,
+      "nf_season": 4,
+      "nf_episode": 2,
+      "nf_title_en": "Mhel Marrer",
+      "tmdb_name_en": "Mhel Marrer",
+      "tmdb_air_date": "2019-01-01",
+      "ar_name": "ميل ماهير",
+      "ar_overview": "تقدّم \"ميل ماهير\" وجهة نظرها عن كلّ شيء، من التمييز الجنسي إلى وسائل التواصل الاجتماعي، وتقارن خدمات النقل حسب الطلب بأقدم مهنة في العالم.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 85418,
+      "season": 1,
+      "episode": 36,
+      "netflix_episode_id": 81008250,
+      "nf_season": 4,
+      "nf_episode": 3,
+      "nf_title_en": "Afonso Padilha",
+      "tmdb_name_en": "Afonso Padilha",
+      "tmdb_air_date": "2019-01-01",
+      "ar_name": "أفونسو باديلا",
+      "ar_overview": "يستعرض \"أفونسو باديلا\" بدقّة أشياء كثيرة يشتريها الناس من الصيدليّة، ويقدّم بعض اللّمحات المفيدة حول كيفيّة اجتياز المرء صفة كونه جبانًا.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 85418,
+      "season": 1,
+      "episode": 37,
+      "netflix_episode_id": 81008317,
+      "nf_season": 6,
+      "nf_episode": 1,
+      "nf_title_en": "Franco Escamilla",
+      "tmdb_name_en": "Franco Escamilla",
+      "tmdb_air_date": "2019-01-01",
+      "ar_name": "فرانكو اسكاميلا",
+      "ar_overview": "يسرد \"فرانكو اسكاميلا\" مشاكل الخصوبة والاضطرابات الجنسيّة التي يعانيها كلبه \"هانتر\". ولحسن الحظّ، تحظى قصّة الجرو هذه بعدّة نهايات سعيدة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 85418,
+      "season": 1,
+      "episode": 38,
+      "netflix_episode_id": 81008319,
+      "nf_season": 6,
+      "nf_episode": 2,
+      "nf_title_en": "Hugo El Cojo Feliz",
+      "tmdb_name_en": "Hugo El Cojo Feliz",
+      "tmdb_air_date": "2019-01-01",
+      "ar_name": "هوغو إلكوخو فاليز",
+      "ar_overview": "بعد هزيمته السرطان، سيسخر \"هوغو إلكوخو فاليز\" من أيّ شيء... الطرق المثيرة للموت، وتطبيق \"تيندر\" للجوارب، وفكرة السيطرة على الحدود البرّيّة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 85418,
+      "season": 1,
+      "episode": 39,
+      "netflix_episode_id": 81008318,
+      "nf_season": 6,
+      "nf_episode": 3,
+      "nf_title_en": "Gaby Llanas",
+      "tmdb_name_en": "Gaby Llanas",
+      "tmdb_air_date": "2019-01-01",
+      "ar_name": "غابي ياناس",
+      "ar_overview": "تسلّل سنّ الرشد إلى \"غابي ياناس\" وهي ليست سعيدة... ولكنّها تتمتّع بعلاقة وثيقة مع أواني المطبخ.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 85418,
+      "season": 1,
+      "episode": 40,
+      "netflix_episode_id": 81008327,
+      "nf_season": 13,
+      "nf_episode": 1,
+      "nf_title_en": "Ibraheem Alkhairallah",
+      "tmdb_name_en": "Ibraheem Alkhairallah",
+      "tmdb_air_date": "2019-01-01",
+      "ar_name": "إبراهيم الخير الله",
+      "ar_overview": "من خلال تقليد شخصيات أخرى وقصص تدور حول شخص محدد، يكشف \"إبراهيم الخير الله\" عن أسراره في مجال الإعلان ونعمة الزواج ووسائل التواصل الاجتماعي.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 85418,
+      "season": 1,
+      "episode": 41,
+      "netflix_episode_id": 81008329,
+      "nf_season": 13,
+      "nf_episode": 2,
+      "nf_title_en": "Rawsan Hallak",
+      "tmdb_name_en": "Rawsan Hallak",
+      "tmdb_air_date": "2019-01-01",
+      "ar_name": "روسن حلاق",
+      "ar_overview": "في عرضها الارتجاليّ اللاذع، تتطرق \"روسن حلاق\" إلى مخاطر اللياقة البدنيّة، والضغوط من أجل الزواج، ومكالمات هاتفيّة خارجيّة مع أمّها.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 85418,
+      "season": 1,
+      "episode": 42,
+      "netflix_episode_id": 81008328,
+      "nf_season": 13,
+      "nf_episode": 3,
+      "nf_title_en": "Adi Khalefa",
+      "tmdb_name_en": "Adi Khalefa",
+      "tmdb_air_date": "2019-01-01",
+      "ar_name": "عدي خليفة",
+      "ar_overview": "يشارك \"أقصر ممثل كوميديّ في الشرق الأوسط\"، كما وصف نفسه، أسرار عائلته الرفيعة المستوى، ولقاءه الغريب مع أحد المشاهير.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 85418,
+      "season": 1,
+      "episode": 43,
+      "netflix_episode_id": 81008326,
+      "nf_season": 13,
+      "nf_episode": 4,
+      "nf_title_en": "Moayad Alnefaie",
+      "tmdb_name_en": "Moayad Alnefaie",
+      "tmdb_air_date": "2019-01-01",
+      "ar_name": "مؤيد النفيعي",
+      "ar_overview": "سنمرح ونعلب كثيرًا حتى ينتهي الحال بأحد الأشخاص محتجزًا... يسرد \"مؤيد النفيعي\" قصصًا عن الأذى الذي عانى منه أثناء الطفولة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 85418,
+      "season": 1,
+      "episode": 44,
+      "netflix_episode_id": 81008339,
+      "nf_season": 2,
+      "nf_episode": 1,
+      "nf_title_en": "Louis-José Houde",
+      "tmdb_name_en": "Louis-José Houde",
+      "tmdb_air_date": "2019-01-01",
+      "ar_name": "لوي جوزيه أود",
+      "ar_overview": "يتحدّث نجم الكوميديا الكيبيكي \"لوي جوزيه أود\" عن غموض الإنترنت المظلم، وشجاعة المونترياليين، و\"موتزارت\" كونه نجم الروك المتميّز.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 85418,
+      "season": 1,
+      "episode": 45,
+      "netflix_episode_id": 81008340,
+      "nf_season": 2,
+      "nf_episode": 2,
+      "nf_title_en": "François Bellefeuille",
+      "tmdb_name_en": "François Bellefeuille",
+      "tmdb_air_date": "2019-01-01",
+      "ar_name": "فرانسوا بيلفاي",
+      "ar_overview": "يتناول عرض \"فرانسوا بيلفاي\" المفعم بالحيويّة تحدّيات تقيؤ الأطفال، والسيارات الكهربائية، ولقاء حرج جدًا مع حصان.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 85418,
+      "season": 1,
+      "episode": 46,
+      "netflix_episode_id": 81008341,
+      "nf_season": 2,
+      "nf_episode": 3,
+      "nf_title_en": "Katherine Levac",
+      "tmdb_name_en": "Katherine Levac",
+      "tmdb_air_date": "2019-01-01",
+      "ar_name": "كاترين لافاك",
+      "ar_overview": "تتحدث \"كاترين لافاك\" بعمق وتكشف قصص مطاردتها لأوّل حبيب، والتسكع مع لاعبي الهوكي، واقتحام محاضرة في كلية الطب.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 85418,
+      "season": 1,
+      "episode": 47,
+      "netflix_episode_id": 81008342,
+      "nf_season": 2,
+      "nf_episode": 4,
+      "nf_title_en": "Adib Alkhalidey",
+      "tmdb_name_en": "Adib Alkhalidey",
+      "tmdb_air_date": "2019-01-01",
+      "ar_name": "أديب الخالدي",
+      "ar_overview": "كاشفًا عن التناقضات في الطبيعة البشرية، يسرد \"أديب الخالدي\" حقيقة كونه نباتيًّا وسرّ \"كريستوفر كولومبوس\"، والمزيد.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

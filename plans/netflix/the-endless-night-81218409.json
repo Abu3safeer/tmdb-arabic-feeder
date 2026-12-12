@@ -1,0 +1,127 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "the-endless-night-81218409",
+  "netflix_id": "81218409",
+  "netflix_title_en": "The Endless Night",
+  "netflix_title_ar": "",
+  "tmdb_tv": 139396,
+  "tmdb_name": "The Endless Night",
+  "tmdb_popularity": 3.0394,
+  "tmdb_genres": [
+    "Drama"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:07:56+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 5,
+    "disagree": 0,
+    "comparable": 5,
+    "pairs": 5,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 5,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 5,
+    "mapped": 5
+  },
+  "entries": [
+    {
+      "tmdb_tv": 139396,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81252949,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "That Night",
+      "tmdb_name_en": "That Night",
+      "tmdb_air_date": "2023-01-25",
+      "ar_name": "تلك الليلة",
+      "ar_overview": "يحوّل حريق ملهًى ليليًا إلى جحيم على الأرض، وعندما يتأخر مرتادو الملهى عن الرجوع إلى منازلهم، يخوض أهاليهم رحلة بحث عبر المدينة بلا طائل، وبشكل يفطر القلوب.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 139396,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81252950,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Mourning",
+      "tmdb_name_en": "Mourning",
+      "tmdb_air_date": "2023-01-25",
+      "ar_name": "الحِداد",
+      "ar_overview": "تُطلق السلطات تحقيقًا لكشف أسباب الحريق، بينما تنعى المدينة المئات من القتلى الذين قضوا في الحادثة المأساوية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 139396,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81252951,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Blame",
+      "tmdb_name_en": "Blame",
+      "tmdb_air_date": "2023-01-25",
+      "ar_name": "مَن الفاعل؟",
+      "ar_overview": "تُحقق الشرطة مع عدد من الأشخاص المرتبطين بالحريق، فيما يؤسس أهالي الضحايا جمعيةً للكفاح من أجل العدالة والتحقيق في الحادثة بأنفسهم.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 139396,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81252952,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Process",
+      "tmdb_name_en": "Process",
+      "tmdb_air_date": "2023-01-25",
+      "ar_name": "عملية لا تنتهي",
+      "ar_overview": "يقاسي الناجون للتعافي من حروقهم، ويكشف تحقيق الأهالي بأنّ الحكومة تعلم أكثر مما تُعلن عنه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 139396,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 81252953,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Neverending",
+      "tmdb_name_en": "Neverending",
+      "tmdb_air_date": "2023-01-25",
+      "ar_name": "إلى ما لا نهاية",
+      "ar_overview": "تستمر جلسات الاستماع لسنوات دون أن تتم مقاضاة أحد، ويكافح أهالي الضحايا لعقد محاكمة كبرى أمام هيئة محلفين.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

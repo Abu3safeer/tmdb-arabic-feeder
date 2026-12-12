@@ -1,0 +1,181 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "rotten-legacy-81327488",
+  "netflix_id": "81327488",
+  "netflix_title_en": "Rotten Legacy",
+  "netflix_title_ar": "",
+  "tmdb_tv": 248716,
+  "tmdb_name": "Rotten Legacy",
+  "tmdb_popularity": 4.8506,
+  "tmdb_genres": [
+    "Drama"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:08:29+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 8,
+    "disagree": 0,
+    "comparable": 8,
+    "pairs": 8,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 8,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 8,
+    "mapped": 8
+  },
+  "entries": [
+    {
+      "tmdb_tv": 248716,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81362840,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Return",
+      "tmdb_name_en": "Return",
+      "tmdb_air_date": "2025-05-16",
+      "ar_name": "العودة",
+      "ar_overview": "بعد عودته من رحلة علاج طبية، يكتشف قطب الإعلام \"فيدريكو سيليمان\" أن أبناءه قد ورّطوا صحيفته الرائدة في فضيحة خطيرة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 248716,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81362841,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Punish",
+      "tmdb_name_en": "Punish",
+      "tmdb_air_date": "2025-05-16",
+      "ar_name": "العقاب",
+      "ar_overview": "يحاول الأشقاء الثلاثة التماسك والتغلب على خوفهم أثناء تخطيط \"أندريس\" لاستغلال وضع والدهم الصحي لتشويه سمعته، فيما تلتقي \"لارا\" بصديق جديد وغامض في الجامعة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 248716,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81362842,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Negotiate",
+      "tmdb_name_en": "Negotiate",
+      "tmdb_air_date": "2025-05-16",
+      "ar_name": "مفاوضات",
+      "ar_overview": "يتصدى \"فيدريكو\" لحصول \"أندريس\" على منصب أعلى في صحيفة \"إل بالتيكو\"، بينما تسعى \"غوادالوبي\" للظفر بمنصب سياسي رفيع. أما \"يولاندا\"، فتتورط في مثلث حب خطير.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 248716,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81362843,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Farewell",
+      "tmdb_name_en": "Farewell",
+      "tmdb_air_date": "2025-05-16",
+      "ar_name": "الوداع",
+      "ar_overview": "ثمة اكتشاف صادم يؤدي إلى اعتقال \"مانويل\"، فيما يتعامل \"فيدريكو\" مع عودة مشاعر قديمة ويفكر في التخلي عن صحيفة \"إل بالتيكو\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 248716,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 81362844,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Publish",
+      "tmdb_name_en": "Publish",
+      "tmdb_air_date": "2025-05-16",
+      "ar_name": "النشر",
+      "ar_overview": "بعد تعرّض منزل العائلة لعملية اقتحام خطيرة، يتوجه \"مانويل\" إلى والد زوجته لإبلاغه بالأمر. وتعلم \"لارا\" المزيد عن ماضي \"ليون\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 248716,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 81362845,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "Forgive",
+      "tmdb_name_en": "Forgive",
+      "tmdb_air_date": "2025-05-16",
+      "ar_name": "المسامحة",
+      "ar_overview": "مع تداول المقابلة، يصبح \"أندريس\" و\"فيدريكو\" أقرب إلى بعضهما بعضًا، ويفكر زوج \"يولاندا\" في زواجهما فيما تكتشف \"غوادالوبي\" أمرًا عن حياتها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 248716,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 81719186,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "Fight",
+      "tmdb_name_en": "Fight",
+      "tmdb_air_date": "2025-05-16",
+      "ar_name": "كفاح",
+      "ar_overview": "يخاطب \"أندريس\" المساهمين في \"بروغريسا\" فيما يزور \"فيدريكو\" سجينًا مستاءً. وتحاول \"غوادالوبي\" تدبير أمر الخطأ الذي وقع فيه \"مانويل\"، وتقرر \"لارا\" مساعدة ليون.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 248716,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 81719187,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "Decide",
+      "tmdb_name_en": "Decide",
+      "tmdb_air_date": "2025-05-16",
+      "ar_name": "اتخاذ القرار",
+      "ar_overview": "حين تتلقى الصحيفة عرضًا لا يمكنها رفضه، يُكشف عن حقيقة جريمة سابقة، مما يضع مستقبل إرث \"فيدريكو\" على المحك.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

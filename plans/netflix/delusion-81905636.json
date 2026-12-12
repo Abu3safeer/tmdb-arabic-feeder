@@ -1,0 +1,147 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "delusion-81905636",
+  "netflix_id": "81905636",
+  "netflix_title_en": "Delusion",
+  "netflix_title_ar": "",
+  "tmdb_tv": 331979,
+  "tmdb_name": "Delusion",
+  "tmdb_popularity": 2.3764,
+  "tmdb_genres": [
+    "Crime",
+    "Mystery",
+    "Drama"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:10:44+00:00",
+  "show_match": {
+    "how": "search",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 0,
+    "disagree": 0,
+    "comparable": 0,
+    "pairs": 6,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 6,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 6,
+    "mapped": 6
+  },
+  "entries": [
+    {
+      "tmdb_tv": 331979,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81942273,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "The Ghoul at Nasao",
+      "tmdb_name_en": "Episode 1",
+      "tmdb_air_date": "2026-09-24",
+      "ar_name": "الغول في ناساو",
+      "ar_overview": "تتلقى \"وان\" اتصالًا من والدتها، التي ترجُوها أن تطمئن على والدها. وفي الوقت نفسه، يبحث الشرطي \"بيت\"، الذي نُقل حديثًا إلى البلدة، عن مراهق مفقود قرب الغابة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 331979,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81942274,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "A Murder Suspect",
+      "tmdb_name_en": "Episode 2",
+      "tmdb_air_date": "2026-09-24",
+      "ar_name": "مشتبه به في جريمة قتل",
+      "ar_overview": "يبحث الشقيقان والشرطة بقلق شديد في الغابة عن الفتى المفقود، لكن \"نارونغ\" يعثر عليه أولًا، ويعثر \"بيت\" على ما لم يكن في الحسبان.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 331979,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81942275,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "An Unclosed Case",
+      "tmdb_name_en": "Episode 3",
+      "tmdb_air_date": "2026-09-24",
+      "ar_name": "قضية لم تُغلق",
+      "ar_overview": "بينما يُحتجز \"نارونغ\" للاستجواب، يكشف \"بيت\" قضية تشبه الوفاة الأخيرة بصورة مريبة. ويصل الشامان \"ساك\" لإجراء طقس لطرد الأرواح الشريرة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 331979,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81942276,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "The Second Murderer",
+      "tmdb_name_en": "Episode 4",
+      "tmdb_air_date": "2026-09-24",
+      "ar_name": "القاتل الثاني",
+      "ar_overview": "تعصف محنة \"نارونغ\" بحياة \"وان\" الأسرية ومسيرتها المهنية. وبعد رفض منح \"بيت\" مذكرة تفتيش، يطلب منها فعل ما قد يكلّفهما الكثير.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 331979,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 81942277,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Something Buried",
+      "tmdb_name_en": "Episode 5",
+      "tmdb_air_date": "2026-09-24",
+      "ar_name": "شيء مدفون",
+      "ar_overview": "تتلقى تحقيقات \"بيت\" ضربة جديدة مع وقوع جريمة قتل وحشية في القرية. ويقود \"نارونغ\" ابنته \"وان\" إلى الغابة، حيث يشاهدان الماضي تلتهمه النيران.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 331979,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 82007321,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "The Murderer’s Secret",
+      "tmdb_name_en": "Episode 6",
+      "tmdb_air_date": "2026-09-24",
+      "ar_name": "سر القاتل",
+      "ar_overview": "تكتشف الشرطة بين رماد الكوخ دليلًا يدين القاتل. وتحاول \"وان\" الفرار، لكنها تجد نفسها عالقة في أحلك أسرار عائلتها حتى الآن.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

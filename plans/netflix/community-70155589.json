@@ -1,0 +1,1927 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "community-70155589",
+  "netflix_id": "70155589",
+  "netflix_title_en": "Community",
+  "netflix_title_ar": "",
+  "tmdb_tv": 18347,
+  "tmdb_name": "Community",
+  "tmdb_popularity": 81.2362,
+  "tmdb_genres": [
+    "Comedy"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:04:07+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 105,
+    "disagree": 0,
+    "comparable": 105,
+    "pairs": 105,
+    "method": "english_title"
+  },
+  "stats": {
+    "to_fill": 105,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 109,
+    "mapped": 105
+  },
+  "entries": [
+    {
+      "tmdb_tv": 18347,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 70145807,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Spanish 101",
+      "tmdb_name_en": "Spanish 101",
+      "tmdb_air_date": "2009-09-24",
+      "ar_name": "صف اللغة الإسبانية 101",
+      "ar_overview": "يتطلع \"جيف\" إلى استغلال فرض فصل اللغة الإسبانية للتقرّب من \"بريتا\"، لكن تفكير \"بيرس\" يختلف تمام الاختلاف، فما الذي يسعى إليه؟",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18347,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 70145808,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Introduction to Film",
+      "tmdb_name_en": "Introduction to Film",
+      "tmdb_air_date": "2009-10-01",
+      "ar_name": "صفّ التصوير",
+      "ar_overview": "بينما يعاني \"جيف\" للحصول على درجة جيدة، يكشف عرض \"بريتا\" بدفع رسوم \"عابد\" لصفّ دراسة تصوير الأفلام عن الشقاق بينه وبين والده الغاضب.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18347,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 70145809,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Social Psychology",
+      "tmdb_name_en": "Social Psychology",
+      "tmdb_air_date": "2009-10-08",
+      "ar_name": "علم النفس الاجتماعي",
+      "ar_overview": "بينما تستعين \"آني\" بـ\"عابد\" و\"تروي\" لأداء إحدى تجارب صفّ علم النفس، تتوثّق روابط الصلة بين \"جيف\" و\"شيرلي\" حيال ولعهما المشترك بالنميمة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18347,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 70145810,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Advanced Criminal Law",
+      "tmdb_name_en": "Advanced Criminal Law",
+      "tmdb_air_date": "2009-10-15",
+      "ar_name": "صفّ القانون الجنائي",
+      "ar_overview": "يتطوّع \"بيرس\" لتلحين أنشودة جديدة للجامعة، وتتسبّب واقعة غشّ في صف اللغة الإسبانية في أن يدافع \"جيف\" عن \"بريتا\" أمام محكمة تأديبية.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18347,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 70145811,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "Football, Feminism and You",
+      "tmdb_name_en": "Football, Feminism and You",
+      "tmdb_air_date": "2009-10-22",
+      "ar_name": "كرة القدم والحركة النسائية",
+      "ar_overview": "يصبح حلم \"آني\" في أن تصبح حبيبة نجم كرة قدم سابق على المحكّ حين يتعرّض \"جيف\" للابتزاز كي يُلحق \"تروي\" بفريق \"غرينديل\" لكرة القدم.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18347,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 70145812,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "Introduction to Statistics",
+      "tmdb_name_en": "Introduction to Statistics",
+      "tmdb_air_date": "2009-10-29",
+      "ar_name": "صفّ الإحصائيات",
+      "ar_overview": "يضع \"جيف\" أستاذة جذابة نصب عينيه، في حين تعمل \"آني\" على تعزيز مكانتها الاجتماعية من خلال استضافة حفل \"يوم الموتى\"... فكيف سيسير الحفل؟",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18347,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 70145813,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "Home Economics",
+      "tmdb_name_en": "Home Economics",
+      "tmdb_air_date": "2009-11-05",
+      "ar_name": "الاقتصاد المنزلي",
+      "ar_overview": "يُجبَر \"جيف\" على مغادرة شقّته فينتقل إلى غرفة في سكن \"عابد\" الداخلي، وتسعى \"آني\" إلى جذب انتباه \"تروي\" بمساعدته في التخطيط لنزهة رومانسية.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18347,
+      "season": 1,
+      "episode": 9,
+      "netflix_episode_id": 70145814,
+      "nf_season": 1,
+      "nf_episode": 9,
+      "nf_title_en": "Debate 109",
+      "tmdb_name_en": "Debate 109",
+      "tmdb_air_date": "2009-11-12",
+      "ar_name": "المناظرة 109",
+      "ar_overview": "يُعيَّن \"جيف\" قائدًا لفريق \"غرينديل\" عند مناظرة فريق \"كلية المدينة\" القوي. في حين يبدو أن مشاريع \"عابد\" لصفّ تصوير الأفلام تتنبأ بالمستقبل.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18347,
+      "season": 1,
+      "episode": 10,
+      "netflix_episode_id": 70145815,
+      "nf_season": 1,
+      "nf_episode": 10,
+      "nf_title_en": "Environmental Science",
+      "tmdb_name_en": "Environmental Science",
+      "tmdb_air_date": "2009-11-19",
+      "ar_name": "العلوم البيئية",
+      "ar_overview": "تنجح جهود \"جيف\" في استمالة أستاذ \"تشانغ\" لمساعدته في مواجهة كمّية هائلة من فروض اللغة الإسبانية، لكن الأمر لا ينطبق على باقي زملاء الصفّ.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18347,
+      "season": 1,
+      "episode": 11,
+      "netflix_episode_id": 70145816,
+      "nf_season": 1,
+      "nf_episode": 11,
+      "nf_title_en": "The Politics of Human Sexuality",
+      "tmdb_name_en": "The Politics of Human Sexuality",
+      "tmdb_air_date": "2009-12-03",
+      "ar_name": "مبادئ العلاقات الحميمية",
+      "ar_overview": "يصطحب \"بيرس\" مرافقة بأجر مرتفع، دافعًا \"جيف\" إلى مواعدة مزدوجة مع سكرتيرة العميد \"بيلتون\" في معرض التوعية للأمراض الجنسية.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18347,
+      "season": 1,
+      "episode": 12,
+      "netflix_episode_id": 70145817,
+      "nf_season": 1,
+      "nf_episode": 12,
+      "nf_title_en": "Comparative Religion",
+      "tmdb_name_en": "Comparative Religion",
+      "tmdb_air_date": "2009-12-10",
+      "ar_name": "مقارنة الأديان",
+      "ar_overview": "تتعرّض خطط \"شيرلي\" لإقامة حفل العطلة للفشل عندما ينجرف \"جيف\" في عراك مع متنمّر في الحرم الجامعي... فإلامَ ستسير الأمور؟",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18347,
+      "season": 1,
+      "episode": 13,
+      "netflix_episode_id": 70145818,
+      "nf_season": 1,
+      "nf_episode": 13,
+      "nf_title_en": "Investigative Journalism",
+      "tmdb_name_en": "Investigative Journalism",
+      "tmdb_air_date": "2010-01-14",
+      "ar_name": "الصحافة الاستقصائية",
+      "ar_overview": "يَقبل \"جيف\" دعوة بأن يكون محرّر جريدة الكلية، وفي الوقت نفسه يتصدّى هو وأصدقاؤه لمتطفّل غير مرغوب فيه يريد الانضمام إلى مجموعتهم الدراسية.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18347,
+      "season": 1,
+      "episode": 14,
+      "netflix_episode_id": 70145819,
+      "nf_season": 1,
+      "nf_episode": 14,
+      "nf_title_en": "Interpretive Dance",
+      "tmdb_name_en": "Interpretive Dance",
+      "tmdb_air_date": "2010-01-21",
+      "ar_name": "الرقص التعبيري",
+      "ar_overview": "بينما يحاول \"جيف\" والأستاذة \"سليتر\" إخفاء العلاقة الرومانسية بين الأستاذة والطالب، تخبر \"بريتا\" و\"تروي\" الجميع عن شغفهما المشترك بالرقص.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18347,
+      "season": 1,
+      "episode": 15,
+      "netflix_episode_id": 70145820,
+      "nf_season": 1,
+      "nf_episode": 15,
+      "nf_title_en": "Romantic Expressionism",
+      "tmdb_name_en": "Romantic Expressionism",
+      "tmdb_air_date": "2010-02-04",
+      "ar_name": "التعبير عن المشاعر",
+      "ar_overview": "يتعاون \"جيف\" و\"بريتا\" من أجل إفساد علاقة \"آني\" الرومانسية الوليدة مع \"فون\"، المغنّي وكاتب الأغاني الغريب الأطوار الذي يفترش أرض \"غرينديل\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18347,
+      "season": 1,
+      "episode": 16,
+      "netflix_episode_id": 70145821,
+      "nf_season": 1,
+      "nf_episode": 16,
+      "nf_title_en": "Communication Studies",
+      "tmdb_name_en": "Communication Studies",
+      "tmdb_air_date": "2010-02-11",
+      "ar_name": "دراسات التواصل",
+      "ar_overview": "يحلّ عيد الحبّ، فيجد \"جيف\" نفسه في صراع مع مشاعره ما بين \"بريتا\" والأستاذة \"سليتر\"، ويتلقّى \"بيرس\" و\"تروي\" اللوم خطأً على مقلب لم يرتكباه.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18347,
+      "season": 1,
+      "episode": 17,
+      "netflix_episode_id": 70145822,
+      "nf_season": 1,
+      "nf_episode": 17,
+      "nf_title_en": "Physical Education",
+      "tmdb_name_en": "Physical Education",
+      "tmdb_air_date": "2010-03-04",
+      "ar_name": "التربية البدنية",
+      "ar_overview": "تساعد مجموعة الدراسة \"عابد\" في مواعدة فتاة، ويواجه \"جيف\" مدرّب التربية البدنية الذي يرغمه على ارتداء سروال قصير في صفّ البلياردو.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18347,
+      "season": 1,
+      "episode": 18,
+      "netflix_episode_id": 70145823,
+      "nf_season": 1,
+      "nf_episode": 18,
+      "nf_title_en": "Basic Genealogy",
+      "tmdb_name_en": "Basic Genealogy",
+      "tmdb_air_date": "2010-03-11",
+      "ar_name": "علم الأجناس",
+      "ar_overview": "خلال \"يوم العائلة\"، يجد \"جيف\" نفسه متورطًا في علاقة مع ابنة زوجة \"بيرس\" السابقة، بينما يساعد ابنا \"شيرلي\" الشقيّان قريبة \"عابد\" على الخروج من عزلتها.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18347,
+      "season": 1,
+      "episode": 19,
+      "netflix_episode_id": 70145824,
+      "nf_season": 1,
+      "nf_episode": 19,
+      "nf_title_en": "Beginner Pottery",
+      "tmdb_name_en": "Beginner Pottery",
+      "tmdb_air_date": "2010-03-18",
+      "ar_name": "صناعة الفخار للمبتدئين",
+      "ar_overview": "يلتحق \"جيف\" بصفّ صناعة الفخار لكي يحصل على درجة الامتياز بسهولة، وهو الأمر الذي يكشف عن حاجته المتأصّلة إلى النجاح.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18347,
+      "season": 1,
+      "episode": 20,
+      "netflix_episode_id": 70145825,
+      "nf_season": 1,
+      "nf_episode": 20,
+      "nf_title_en": "The Science of Illusion",
+      "tmdb_name_en": "The Science of Illusion",
+      "tmdb_air_date": "2010-03-25",
+      "ar_name": "علم الوهم",
+      "ar_overview": "يتسبّب مقلب \"بريتا\" ليوم الدعابة في إلقاء جثة بشرية من نافذة معمل التشريح دون قصد، فتبحث عن طريقة لإلقاء اللوم على \"جيف\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18347,
+      "season": 1,
+      "episode": 21,
+      "netflix_episode_id": 70145826,
+      "nf_season": 1,
+      "nf_episode": 21,
+      "nf_title_en": "Contemporary American Poultry",
+      "tmdb_name_en": "Contemporary American Poultry",
+      "tmdb_air_date": "2010-04-22",
+      "ar_name": "الدجاج الأمريكي المعاصر",
+      "ar_overview": "تخطط مجموعة الدراسة لاستبدال موظف المقهى الفاسد، فإذا بها تتحوّل إلى عصابة يقودها \"عابد\" المتعطّش للسلطة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18347,
+      "season": 1,
+      "episode": 22,
+      "netflix_episode_id": 70145827,
+      "nf_season": 1,
+      "nf_episode": 22,
+      "nf_title_en": "The Art of Discourse",
+      "tmdb_name_en": "The Art of Discourse",
+      "tmdb_air_date": "2010-04-29",
+      "ar_name": "فنّ الحوار",
+      "ar_overview": "يتسبّب مقلب سخيف في طرد \"بيرس\" من المجموعة، بينما تضطرّ \"بريتا\" و\"جيف\" للتعاون معًا في مواجهة بعض المراهقين المنضمّين حديثًا إلى الكلية.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18347,
+      "season": 1,
+      "episode": 23,
+      "netflix_episode_id": 70145828,
+      "nf_season": 1,
+      "nf_episode": 23,
+      "nf_title_en": "Modern Warfare",
+      "tmdb_name_en": "Modern Warfare",
+      "tmdb_air_date": "2010-05-06",
+      "ar_name": "الحرب الحديثة",
+      "ar_overview": "تجتاح حرب كرات الطلاء في حفل الربيع كلية المجتمع في \"غرينديل\" فور الإعلان عن الجائزة الأولى، وهي أولوية التسجيل في الفصل الدراسي القادم.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18347,
+      "season": 1,
+      "episode": 24,
+      "netflix_episode_id": 70145829,
+      "nf_season": 1,
+      "nf_episode": 24,
+      "nf_title_en": "English as a Second Language",
+      "tmdb_name_en": "English as a Second Language",
+      "tmdb_air_date": "2010-05-13",
+      "ar_name": "الإنجليزية كلغة ثانية",
+      "ar_overview": "في ليلة امتحان نهائي مهمّ في مادة اللغة الإسبانية، تتعرّض درجات الجميع للخطر عندما ينكشف أن أستاذ \"تشانغ\" لديه سرّ مدمّر.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18347,
+      "season": 1,
+      "episode": 25,
+      "netflix_episode_id": 70145830,
+      "nf_season": 1,
+      "nf_episode": 25,
+      "nf_title_en": "Pascal's Triangle Revisited",
+      "tmdb_name_en": "Pascal's Triangle Revisited",
+      "tmdb_air_date": "2010-05-20",
+      "ar_name": "عودة إلى مثلث باسكال",
+      "ar_overview": "مع نهاية السنة الدراسية، يجد \"جيف\" نفسه طرفًا في مثلث حبّ رومانسي، في حين تفكّر \"آني\" في الانتقال بعيدًا مع حبيبها لاعب الكرة القماشية.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18347,
+      "season": 2,
+      "episode": 1,
+      "netflix_episode_id": 70145832,
+      "nf_season": 2,
+      "nf_episode": 1,
+      "nf_title_en": "Anthropology 101",
+      "tmdb_name_en": "Anthropology 101",
+      "tmdb_air_date": "2010-09-23",
+      "ar_name": "الأنثروبولوجيا 101",
+      "ar_overview": "مع بداية الفصل الدراسي، يُصاب \"جيف\" بالذهول عندما يكتشف أنّ رفضه لـ\"بريتا\" جعل منها نجمة الحرم الجامعي. أمّا \"تشانغ\"، فيسعى إلى أن يتم قبوله في مجموعة الدراسة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18347,
+      "season": 2,
+      "episode": 2,
+      "netflix_episode_id": 70145834,
+      "nf_season": 2,
+      "nf_episode": 2,
+      "nf_title_en": "Accounting for Lawyers",
+      "tmdb_name_en": "Accounting for Lawyers",
+      "tmdb_air_date": "2010-09-30",
+      "ar_name": "المحاسبة للمحامين",
+      "ar_overview": "يظهر صديق قديم من ماضي \"جيف\" بشكل غير متوقّع، فيكتشف أصدقاء \"جيف\" أنه هو المسؤول عن شطب \"جيف\" من نقابة المحامين.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18347,
+      "season": 2,
+      "episode": 3,
+      "netflix_episode_id": 70145833,
+      "nf_season": 2,
+      "nf_episode": 3,
+      "nf_title_en": "The Psychology of Letting Go",
+      "tmdb_name_en": "The Psychology of Letting Go",
+      "tmdb_air_date": "2010-10-07",
+      "ar_name": "نعمة النسيان",
+      "ar_overview": "تثير حالة وفاة نقاشًا حادًّا حول معتقدات \"بيرس\" الدينية، وتختلف \"بريتا\" و\"آني\" بشأن أساليب جمع المال للمساعدة في تسرّب النفط في الخليج.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18347,
+      "season": 2,
+      "episode": 4,
+      "netflix_episode_id": 70145835,
+      "nf_season": 2,
+      "nf_episode": 4,
+      "nf_title_en": "Basic Rocket Science",
+      "tmdb_name_en": "Basic Rocket Science",
+      "tmdb_air_date": "2010-10-14",
+      "ar_name": "مبادئ علم الصواريخ",
+      "ar_overview": "يجب على \"جيف\" والمجموعة إنقاذ قطعة متحف قديمة يرغب العميد \"بيلتون\" في أن يجعلها محور برنامج التدريب المقترح بشأن الفضاء الجوّي في \"غرينديل\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18347,
+      "season": 2,
+      "episode": 5,
+      "netflix_episode_id": 70145836,
+      "nf_season": 2,
+      "nf_episode": 5,
+      "nf_title_en": "Messianic Myths and Ancient Peoples",
+      "tmdb_name_en": "Messianic Myths and Ancient Peoples",
+      "tmdb_air_date": "2010-10-21",
+      "ar_name": "الأساطير الميسانية والشعوب القديمة",
+      "ar_overview": "تختلف \"شيرلي\" مع \"عابد\" بشأن خطته للإخراج والتمثيل في فيلمه الديني الأسطوري الخاص... فما تصوّرات كل منهما؟",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18347,
+      "season": 2,
+      "episode": 6,
+      "netflix_episode_id": 70145837,
+      "nf_season": 2,
+      "nf_episode": 6,
+      "nf_title_en": "Epidemiology",
+      "tmdb_name_en": "Epidemiology",
+      "tmdb_air_date": "2010-10-28",
+      "ar_name": "علم الأوبئة",
+      "ar_overview": "يتسبب طعام الحفلات الذي أحضره العميد \"بيلتون\" من أحد متاجر سلع الجيش بتفشي الموتى الأحياء في \"غرينديل\" خلال حفل عيد القديسين.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18347,
+      "season": 2,
+      "episode": 7,
+      "netflix_episode_id": 70145838,
+      "nf_season": 2,
+      "nf_episode": 7,
+      "nf_title_en": "Aerodynamics of Gender",
+      "tmdb_name_en": "Aerodynamics of Gender",
+      "tmdb_air_date": "2010-11-04",
+      "ar_name": "الاختلافات بين الجنسين",
+      "ar_overview": "يكسب \"عابد\" ودّ الفتيات بعد أن يعرض عليهن النيل من عدوّات لهن في الحرم الجامعي، بينما يعثر \"جيف\" و\"تروي\" بالصدفة على جنّة سرّية لبستاني.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18347,
+      "season": 2,
+      "episode": 8,
+      "netflix_episode_id": 70145839,
+      "nf_season": 2,
+      "nf_episode": 8,
+      "nf_title_en": "Cooperative Calligraphy",
+      "tmdb_name_en": "Cooperative Calligraphy",
+      "tmdb_air_date": "2010-11-11",
+      "ar_name": "الخط التعاوني",
+      "ar_overview": "يتسبّب قلم \"آني\" المفقود في نشوب خلاف بين أفراد المجموعة... لكن القصّة أكبر من مجرّد اختفاء قلم!",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18347,
+      "season": 2,
+      "episode": 9,
+      "netflix_episode_id": 70145841,
+      "nf_season": 2,
+      "nf_episode": 9,
+      "nf_title_en": "Conspiracy Theories and Interior Design",
+      "tmdb_name_en": "Conspiracy Theories and Interior Design",
+      "tmdb_air_date": "2010-11-18",
+      "ar_name": "نظريات المؤامرة والتصميم الداخلي",
+      "ar_overview": "حين يحاول \"جيف\" الحصول على ساعات معتمدة في فصل دراسي وهمي، تزلزل العواقب غير المقصودة \"غرينديل\"، ويبني \"عابد\" و\"تروي\" حصن بطانيات متقنًا.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18347,
+      "season": 2,
+      "episode": 10,
+      "netflix_episode_id": 70145840,
+      "nf_season": 2,
+      "nf_episode": 10,
+      "nf_title_en": "Mixology Certification",
+      "tmdb_name_en": "Mixology Certification",
+      "tmdb_air_date": "2010-12-02",
+      "ar_name": "خبير الشراب",
+      "ar_overview": "إنه عيد ميلاد \"تروي\" الحادي والعشرون، فيساعده أصدقاؤه على الاحتفال به... عيد ميلاد سعيدًا يا تروي!",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18347,
+      "season": 2,
+      "episode": 11,
+      "netflix_episode_id": 70145853,
+      "nf_season": 2,
+      "nf_episode": 11,
+      "nf_title_en": "Abed's Uncontrollable Christmas",
+      "tmdb_name_en": "Abed's Uncontrollable Christmas",
+      "tmdb_air_date": "2010-12-09",
+      "ar_name": "عطلة عيد الميلاد",
+      "ar_overview": "في حلقة الرسوم المتحركة بتقنية التوقيف الحركي هذه، يفقد عيد الميلاد روحه الحقيقية، واهتمام \"عابد\" بهذه المناسبة يثير قلق أفراد المجموعة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18347,
+      "season": 2,
+      "episode": 12,
+      "netflix_episode_id": 70145842,
+      "nf_season": 2,
+      "nf_episode": 12,
+      "nf_title_en": "Asian Population Studies",
+      "tmdb_name_en": "Asian Population Studies",
+      "tmdb_air_date": "2011-01-20",
+      "ar_name": "الدراسات السكانية الآسيوية",
+      "ar_overview": "يواصل \"تشانغ\" سعيه للحصول على عضوية المجموعة الدراسية، ويندهش \"جيف\" من الشخص الجديد الذي تُعجب به \"آني\" حينما تكشف \"شيرلي\" خبرًا مدهشًا.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18347,
+      "season": 2,
+      "episode": 13,
+      "netflix_episode_id": 70145843,
+      "nf_season": 2,
+      "nf_episode": 13,
+      "nf_title_en": "Celebrity Pharmacology",
+      "tmdb_name_en": "Celebrity Pharmacology",
+      "tmdb_air_date": "2011-01-27",
+      "ar_name": "مسرحية التوعية بالمخدّرات",
+      "ar_overview": "قد تهدد جهود \"بيرس\" لرشوة المُخرجة \"آني\" مسرحية المجموعة الهادفة لمكافحة المخدرات. وفي الأثناء، يدبر \"جيف\" مقلب رسائل نصية يضع \"بريتا\" في موقف حرج.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18347,
+      "season": 2,
+      "episode": 15,
+      "netflix_episode_id": 70145844,
+      "nf_season": 2,
+      "nf_episode": 14,
+      "nf_title_en": "Early 21st Century Romanticism",
+      "tmdb_name_en": "Early 21st Century Romanticism",
+      "tmdb_air_date": "2011-02-10",
+      "ar_name": "الرومانسية في أوائل القرن الـ21",
+      "ar_overview": "في عيد الحبّ، يتنافس \"تروي\" و\"عابد\" على جذب انتباه مساعدة أمينة المكتبة، في حين تحاول \"بريتا\" إظهار أنها منفتحة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18347,
+      "season": 2,
+      "episode": 16,
+      "netflix_episode_id": 70145846,
+      "nf_season": 2,
+      "nf_episode": 15,
+      "nf_title_en": "Intermediate Documentary Filmmaking",
+      "tmdb_name_en": "Intermediate Documentary Filmmaking",
+      "tmdb_air_date": "2011-02-17",
+      "ar_name": "صناعة الأفلام الوثائقية المتوسطة",
+      "ar_overview": "حين يدّعي \"بيرس\" أنه على وشك الموت، يستدعي المجموعة الدراسية إلى المستشفى ليورّثهم مقتنياته... ترقّبوا هذه الحلقة المثيرة!",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18347,
+      "season": 2,
+      "episode": 17,
+      "netflix_episode_id": 70145847,
+      "nf_season": 2,
+      "nf_episode": 16,
+      "nf_title_en": "Intro to Political Science",
+      "tmdb_name_en": "Intro to Political Science",
+      "tmdb_air_date": "2011-02-24",
+      "ar_name": "مقدمة في العلوم السياسية",
+      "ar_overview": "من أجل زيارة قادمة لنائب الرئيس، يهرول العميد \"بيلتون\" لتنظيم انتخابات اختيار رئيس هيئة الطلاب، ممّا يضع \"آني\" في مواجهة مع \"جيف\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18347,
+      "season": 2,
+      "episode": 18,
+      "netflix_episode_id": 70145848,
+      "nf_season": 2,
+      "nf_episode": 17,
+      "nf_title_en": "Custody Law and Eastern European Diplomacy",
+      "tmdb_name_en": "Custody Law and Eastern European Diplomacy",
+      "tmdb_air_date": "2011-03-17",
+      "ar_name": "حضانة الطفل ودبلوماسية شرق أوروبا",
+      "ar_overview": "رغم عدم رغبة \"آندريه\" و\"شيرلي\" في أن تربط \"تشانغ\" أي علاقة بطفلها، يصمم الأخير على أن يكون أبًا صالحًا. وعلى صعيد آخر، يُحتمل أن يكون صديق \"عابد\" و\"تروي\" الجديد مجرم حرب.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18347,
+      "season": 2,
+      "episode": 19,
+      "netflix_episode_id": 70145849,
+      "nf_season": 2,
+      "nf_episode": 18,
+      "nf_title_en": "Critical Film Studies",
+      "tmdb_name_en": "Critical Film Studies",
+      "tmdb_air_date": "2011-03-24",
+      "ar_name": "اقتباسات ساخرة من الأفلام",
+      "ar_overview": "ينظّم \"جيف\" والمجموعة حفل عيد ميلاد مستوحى من فيلم Pulb Fiction لأجل \"عابد\" الذي يمتلك خططه الخاصة، بدءًا من عشاء فاخر لنفسه ولـ\"جيف\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18347,
+      "season": 2,
+      "episode": 20,
+      "netflix_episode_id": 70145850,
+      "nf_season": 2,
+      "nf_episode": 19,
+      "nf_title_en": "Competitive Wine Tasting",
+      "tmdb_name_en": "Competitive Wine Tasting",
+      "tmdb_air_date": "2011-04-14",
+      "ar_name": "صفّ تذوق الشراب",
+      "ar_overview": "يشكّ \"جيف\" في ارتباط \"بيرس\" بزميلة دراسة جميلة، ويدّعي \"تروي\" أنه مرّ بصدمة نفسية في مرحلة الطفولة لإبهار \"بريتا\"، ويتحدّى \"عابد\" أستاذًا.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18347,
+      "season": 2,
+      "episode": 21,
+      "netflix_episode_id": 70145851,
+      "nf_season": 2,
+      "nf_episode": 20,
+      "nf_title_en": "Paradigms of Human Memory",
+      "tmdb_name_en": "Paradigms of Human Memory",
+      "tmdb_air_date": "2011-04-21",
+      "ar_name": "نماذج الذاكرة البشرية",
+      "ar_overview": "أثناء العمل على نموذج مقرّر علم الإنسان الأخير، يجد \"تشانغ\" مجموعة أشياء مُخبّأة قد سرقها قرد \"تروي\"، والتي تثير ذكريات حزينة للمجموعة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18347,
+      "season": 2,
+      "episode": 22,
+      "netflix_episode_id": 70145852,
+      "nf_season": 2,
+      "nf_episode": 21,
+      "nf_title_en": "Applied Anthropology and Culinary Arts",
+      "tmdb_name_en": "Applied Anthropology and Culinary Arts",
+      "tmdb_air_date": "2011-04-28",
+      "ar_name": "علم الإنسان التطبيقي ومهرجان الطعام",
+      "ar_overview": "مع انتهاء الفصل الدراسي، يتعطل الاختبار النهائي لعلم الإنسان حين تبدأ \"شيرلي\" مرحلة المخاض، ويُستدعى زوجها \"آندريه\" إلى الكلية لأجل الولادة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18347,
+      "season": 2,
+      "episode": 23,
+      "netflix_episode_id": 70145854,
+      "nf_season": 2,
+      "nf_episode": 22,
+      "nf_title_en": "A Fist Full of Paintballs",
+      "tmdb_name_en": "A Fistful of Paintballs (1)",
+      "tmdb_air_date": "2011-05-05",
+      "ar_name": "حرب كرات الطلاء",
+      "ar_overview": "تدفع جائزة حرب كرات الطلاء المقدّرة بمائة ألف دولار أعضاء مجموعة الدراسة إلى التنافس بعضهم ضدّ بعض، إلى أن يقرّروا التعاون لردع متحدٍّ غامض.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18347,
+      "season": 2,
+      "episode": 24,
+      "netflix_episode_id": 70145855,
+      "nf_season": 2,
+      "nf_episode": 23,
+      "nf_title_en": "For a Few Paintballs More",
+      "tmdb_name_en": "For a Few Paintballs More (2)",
+      "tmdb_air_date": "2011-05-12",
+      "ar_name": "المزيد من كرات الطلاء",
+      "ar_overview": "عند اكتشاف أن حرب كرات الطلاء مؤامرة من \"كلية المدينة\"، يتنافس \"جيف\" و\"تروي\" للسيطرة على جيش \"غرينديل\" غير المنظّم، ويخون \"بيرس\" المجموعة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18347,
+      "season": 3,
+      "episode": 1,
+      "netflix_episode_id": 70251220,
+      "nf_season": 3,
+      "nf_episode": 1,
+      "nf_title_en": "Biology 101",
+      "tmdb_name_en": "Biology 101",
+      "tmdb_air_date": "2011-09-22",
+      "ar_name": "صف علم الأحياء 101",
+      "ar_overview": "بينما يحاول \"جيف\" منع \"بيرس\" من العودة إلى مجموعة الدراسة، يواجه العميد \"بيلتون\" نائب العميد \"ليبورن\" للسيطرة على \"غرينديل\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18347,
+      "season": 3,
+      "episode": 2,
+      "netflix_episode_id": 70251221,
+      "nf_season": 3,
+      "nf_episode": 2,
+      "nf_title_en": "Geography of Global Conflict",
+      "tmdb_name_en": "Geography of Global Conflict",
+      "tmdb_air_date": "2011-09-29",
+      "ar_name": "جغرافيا الصراع العالمي",
+      "ar_overview": "بينما تتنافس \"آني\" في مسابقة نموذج الأمم المتحدة مع خصم ناجح حقق الكثير من الإنجازات، يصارع \"جيف\" مشاعره تجاه صديقته الطموح.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18347,
+      "season": 3,
+      "episode": 3,
+      "netflix_episode_id": 70251222,
+      "nf_season": 3,
+      "nf_episode": 3,
+      "nf_title_en": "Competitive Ecology",
+      "tmdb_name_en": "Competitive Ecology",
+      "tmdb_air_date": "2011-10-06",
+      "ar_name": "البيئة التنافسية",
+      "ar_overview": "تواجه مجموعة الدراسة صعوبة في إشراك أحد زملائهم أثناء العمل على مشروع لمادة الأستاذ \"كاين\"... فما السبب؟",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18347,
+      "season": 3,
+      "episode": 4,
+      "netflix_episode_id": 70251223,
+      "nf_season": 3,
+      "nf_episode": 4,
+      "nf_title_en": "Remedial Chaos Theory",
+      "tmdb_name_en": "Remedial Chaos Theory",
+      "tmdb_air_date": "2011-10-13",
+      "ar_name": "نظرية الفوضى العلاجية",
+      "ar_overview": "حين يضيف \"جيف\" أحد الأحداث العشوائية في حفل انتقال \"تروي\" و\"عابد\" إلى شقّة جديدة، ينقسم الواقع إلى ستّة مسارات زمنية.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18347,
+      "season": 3,
+      "episode": 5,
+      "netflix_episode_id": 70251224,
+      "nf_season": 3,
+      "nf_episode": 5,
+      "nf_title_en": "Horror Fiction in Seven Spooky Steps",
+      "tmdb_name_en": "Horror Fiction in Seven Spooky Steps",
+      "tmdb_air_date": "2011-10-27",
+      "ar_name": "سبع قصص مخيفة",
+      "ar_overview": "عندما يُظهر اختبار شخصية أنّ أحد أفراد المجموعة يملك نزعة للقتل، يلجؤون إلى سلسلة من قصص الهالوين المرعبة لكشف هويته.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18347,
+      "season": 3,
+      "episode": 6,
+      "netflix_episode_id": 70251225,
+      "nf_season": 3,
+      "nf_episode": 6,
+      "nf_title_en": "Advanced Gay",
+      "tmdb_name_en": "Advanced Gay",
+      "tmdb_air_date": "2011-11-03",
+      "ar_name": "ما بين الابن والأب",
+      "ar_overview": "عندما تتسبب أغنية لشخصية من الدراغ في جعل \"مناديل هوثرون المبللة\" منتجًا أيقونيًا لدى مجتمع المثليين، يحتفي \"بيرس\" بالأمر، إلى أن يظهر والده المعادي لهم ويحبط الفكرة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18347,
+      "season": 3,
+      "episode": 7,
+      "netflix_episode_id": 70251226,
+      "nf_season": 3,
+      "nf_episode": 7,
+      "nf_title_en": "Studies in Modern Movement",
+      "tmdb_name_en": "Studies in Modern Movement",
+      "tmdb_air_date": "2011-11-10",
+      "ar_name": "دراسات في الحركة الحديثة",
+      "ar_overview": "تغيّر \"آني\" رأيها بشأن الانتقال إلى شقة \"تروي\" و\"عابد\" بمجرد إدراكها أنهما يتوقّعان منها أن تعيش في حصن البطانيات.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18347,
+      "season": 3,
+      "episode": 8,
+      "netflix_episode_id": 70251227,
+      "nf_season": 3,
+      "nf_episode": 8,
+      "nf_title_en": "Documentary Filmmaking: Redux",
+      "tmdb_name_en": "Documentary Filmmaking: Redux",
+      "tmdb_air_date": "2011-11-17",
+      "ar_name": "صناعة فيلم وثائقي: الإعادة",
+      "ar_overview": "في حين يصوّر العميد \"بيلتون\" إعلانًا جديدًا لـ\"غرينديل\"، يزداد الإنتاج جموحًا بمجرّد اكتشافه أن هناك خريجًا شهيرًا وافق على الظهور فيه.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18347,
+      "season": 3,
+      "episode": 9,
+      "netflix_episode_id": 70251228,
+      "nf_season": 3,
+      "nf_episode": 9,
+      "nf_title_en": "Foosball and Nocturnal Vigilantism",
+      "tmdb_name_en": "Foosball and Nocturnal Vigilantism",
+      "tmdb_air_date": "2011-12-01",
+      "ar_name": "كرة القدم المصغرة والاقتصاص من الأشرار",
+      "ar_overview": "حين توافق \"شيرلي\" على تدريب \"جيف\" على ممارسة لعبة كرة القدم المصغّرة، يدركان أنها تنمّرت عليه بلا رحمة حين كانا طفلين.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18347,
+      "season": 3,
+      "episode": 10,
+      "netflix_episode_id": 70251229,
+      "nf_season": 3,
+      "nf_episode": 10,
+      "nf_title_en": "Regional Holiday Music",
+      "tmdb_name_en": "Regional Holiday Music",
+      "tmdb_air_date": "2011-12-08",
+      "ar_name": "موسيقى عيد الميلاد الإقليمية",
+      "ar_overview": "مع الوقت، تقتنع مجموعة الدراسة بالاشتراك في نادي \"غلي\" في مسابقة \"غرينديل\" لعيد الميلاد المجيد.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18347,
+      "season": 3,
+      "episode": 11,
+      "netflix_episode_id": 70251230,
+      "nf_season": 3,
+      "nf_episode": 11,
+      "nf_title_en": "Urban Matrimony and the Sandwich Arts",
+      "tmdb_name_en": "Urban Matrimony and the Sandwich Arts",
+      "tmdb_air_date": "2012-03-15",
+      "ar_name": "الزواج الحديث وفنّ الشطائر",
+      "ar_overview": "حين تتسبّب إعادة زواج \"شيرلي\" من \"آندريه\" في التهديد بتأجيل حلمها ببدء مشروع تجاري مع \"بيرس\"، تتدخّل \"بريتا\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18347,
+      "season": 3,
+      "episode": 12,
+      "netflix_episode_id": 70251231,
+      "nf_season": 3,
+      "nf_episode": 12,
+      "nf_title_en": "Contemporary Impressionists",
+      "tmdb_name_en": "Contemporary Impressionists",
+      "tmdb_air_date": "2012-03-22",
+      "ar_name": "الانطباعيون المعاصرون",
+      "ar_overview": "يتعيّن على مجموعة الدراسة تقمّص شخصيّات المشاهير في حفل بلوغ لتسديد دين \"عابد\" لمالك وكالة مواهب... فهل تنجح خطّتهم؟",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18347,
+      "season": 3,
+      "episode": 13,
+      "netflix_episode_id": 70251232,
+      "nf_season": 3,
+      "nf_episode": 13,
+      "nf_title_en": "Digital Exploration of Interior Design",
+      "tmdb_name_en": "Digital Exploration of Interior Design (1)",
+      "tmdb_air_date": "2012-03-29",
+      "ar_name": "رومانسية محرّمة",
+      "ar_overview": "يخدع \"بريتا\" التجسيد البشري لسلسلة مطاعم \"سندويتش سابواي\"، في حين تأمل \"شيرلي\" و\"بيرس\" في استغلال الموقف لصالحهما.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18347,
+      "season": 3,
+      "episode": 14,
+      "netflix_episode_id": 70251233,
+      "nf_season": 3,
+      "nf_episode": 14,
+      "nf_title_en": "Pillows and Blankets",
+      "tmdb_name_en": "Pillows and Blankets (2)",
+      "tmdb_air_date": "2012-04-05",
+      "ar_name": "وسائد وبطانيات",
+      "ar_overview": "تنشب معركة أسطورية بالوسادات بين طلبة \"غرينديل\" حينما يبدأ \"تروي\" و\"عابد\" حربًا تهدّد بتدمير صداقتهما المميزة، فأين هي قبعة الصداقة السحرية؟",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18347,
+      "season": 3,
+      "episode": 15,
+      "netflix_episode_id": 70251234,
+      "nf_season": 3,
+      "nf_episode": 15,
+      "nf_title_en": "Origins of Vampire Mythology",
+      "tmdb_name_en": "Origins of Vampire Mythology",
+      "tmdb_air_date": "2012-04-12",
+      "ar_name": "أصول أسطورة مصاصي الدماء",
+      "ar_overview": "يأتي الكرنفال إلى \"غرينديل\" فتبذل \"آني\" قصارى جهدها كي لا تتواصل \"بريتا\" مع حبيبها السابق الذي يرتحل مع الكرنفال كعامل فيه.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18347,
+      "season": 3,
+      "episode": 16,
+      "netflix_episode_id": 70251235,
+      "nf_season": 3,
+      "nf_episode": 16,
+      "nf_title_en": "Virtual Systems Analysis",
+      "tmdb_name_en": "Virtual Systems Analysis",
+      "tmdb_air_date": "2012-04-19",
+      "ar_name": "تحليل النظم الافتراضية",
+      "ar_overview": "بعد تدبير \"آني\" موعدًا غراميًا بين \"تروي\" و\"بريتا\"، تبقى مع \"عابد\" داخل \"قبة الأحلام\"، حيث ينسجان معًا تصورات خيالية تضم أفراد مجموعة الدراسة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18347,
+      "season": 3,
+      "episode": 17,
+      "netflix_episode_id": 70251236,
+      "nf_season": 3,
+      "nf_episode": 17,
+      "nf_title_en": "Basic Lupine Urology",
+      "tmdb_name_en": "Basic Lupine Urology",
+      "tmdb_air_date": "2012-04-26",
+      "ar_name": "جريمة قتل في صفّ الأحياء",
+      "ar_overview": "تموت البطاطا التي تزرعها مجموعة الدراسة لأجل صفّ الأحياء، فيتولّى \"تروي\" و\"عابد\" التحقيق في هذه القضية.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18347,
+      "season": 3,
+      "episode": 18,
+      "netflix_episode_id": 70251237,
+      "nf_season": 3,
+      "nf_episode": 18,
+      "nf_title_en": "Course Listing Unavailable",
+      "tmdb_name_en": "Course Listing Unavailable",
+      "tmdb_air_date": "2012-05-03",
+      "ar_name": "لم يعد ضمن القائمة",
+      "ar_overview": "بعد وفاة أحد الزملاء فجأة، تقرّر مجموعة الدراسة بناء نصب تذكاري من أجله، لكن \"جيف\" يحوّل خطابه إلى تهكّم غاضب ضدّ \"غرينديل\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18347,
+      "season": 3,
+      "episode": 19,
+      "netflix_episode_id": 70251238,
+      "nf_season": 3,
+      "nf_episode": 19,
+      "nf_title_en": "Curriculum Unavailable",
+      "tmdb_name_en": "Curriculum Unavailable",
+      "tmdb_air_date": "2012-05-10",
+      "ar_name": "خارج المنهج الدراسي",
+      "ar_overview": "يتمّ القبض على \"عابد\" في \"غرينديل\" بسبب التعدّي على ممتلكات الغير، فيزور هو وأصدقاؤه طبيبًا نفسيًّا... فهل من خدعة في الأمر؟",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18347,
+      "season": 3,
+      "episode": 20,
+      "netflix_episode_id": 70251239,
+      "nf_season": 3,
+      "nf_episode": 20,
+      "nf_title_en": "Digital Estate Planning",
+      "tmdb_name_en": "Digital Estate Planning",
+      "tmdb_air_date": "2012-05-17",
+      "ar_name": "وصية رقمية",
+      "ar_overview": "يُستدعى \"بيرس\" وأصدقاؤه المقرّبون إلى \"معامل هوثورن\" لممارسة لعبة فيديو من شأنها أن تحدّد من سيرث ثروة والده.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18347,
+      "season": 3,
+      "episode": 21,
+      "netflix_episode_id": 70251240,
+      "nf_season": 3,
+      "nf_episode": 21,
+      "nf_title_en": "The First Chang Dynasty",
+      "tmdb_name_en": "The First Chang Dynasty",
+      "tmdb_air_date": "2012-05-17",
+      "ar_name": "سلالة تشانغ الأول",
+      "ar_overview": "تنظم مجموعة الدراسة خطّة متقنة لاقتحام \"غرينديل\" وتحرير العميد \"بيلتون\" من براثن \"تشانغ\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18347,
+      "season": 4,
+      "episode": 1,
+      "netflix_episode_id": 70279008,
+      "nf_season": 4,
+      "nf_episode": 1,
+      "nf_title_en": "History 101",
+      "tmdb_name_en": "History 101",
+      "tmdb_air_date": "2013-02-07",
+      "ar_name": "صفّ التاريخ 101",
+      "ar_overview": "في اليوم الأوّل من الفصل الدراسي الأخير، يكشف \"جيف\" بعض الأخبار التي قد تفكك أواصر المجموعة الدراسية... ويقيم العميد \"بيلتون\" مسابقة معقدة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18347,
+      "season": 4,
+      "episode": 2,
+      "netflix_episode_id": 70279010,
+      "nf_season": 4,
+      "nf_episode": 2,
+      "nf_title_en": "Paranormal Parentage",
+      "tmdb_name_en": "Paranormal Parentage",
+      "tmdb_air_date": "2013-02-14",
+      "ar_name": "أبوّة خارقة",
+      "ar_overview": "بينما تبذل المجموعة الدراسيّة جهودًا لإخراج \"بيرس\" من الحجرة المُحصَّنة القابعة في قصره، يتسلل الشكّ إلى نفوس أفراد المجموعة بأن المكان كله مسكون.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18347,
+      "season": 4,
+      "episode": 3,
+      "netflix_episode_id": 70279011,
+      "nf_season": 4,
+      "nf_episode": 3,
+      "nf_title_en": "Conventions of Space and Time",
+      "tmdb_name_en": "Conventions of Space and Time",
+      "tmdb_air_date": "2013-02-21",
+      "ar_name": "مؤتمر الفضاء والزمان",
+      "ar_overview": "يخشى \"تروي\" خسارة \"عابد\" لصالح معجب آخر من معجبي Inspector Spacetime خلال حضورهما مؤتمرًا خاصًا بالمسلسل، بينما تتخيّل \"آني\" أنها متزوجة من \"جيف\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18347,
+      "season": 4,
+      "episode": 4,
+      "netflix_episode_id": 70279009,
+      "nf_season": 4,
+      "nf_episode": 4,
+      "nf_title_en": "Alternative History of the German Invasion",
+      "tmdb_name_en": "Alternative History of the German Invasion",
+      "tmdb_air_date": "2013-02-28",
+      "ar_name": "تاريخ المثلجات والغزو الألماني",
+      "ar_overview": "تتنافس المجموعة مع مجموعة طلاب ألمانيين يفرضون سيطرتهم على غرفة الدراسة، ويعود \"تشانغ\" إلى الحرم الجامعيّ.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18347,
+      "season": 4,
+      "episode": 5,
+      "netflix_episode_id": 70279012,
+      "nf_season": 4,
+      "nf_episode": 5,
+      "nf_title_en": "Cooperative Escapism in Familial Relations",
+      "tmdb_name_en": "Cooperative Escapism in Familial Relations",
+      "tmdb_air_date": "2013-03-07",
+      "ar_name": "الهروب من التجمعات العائلية",
+      "ar_overview": "تذهب \"بريتا\" و\"جيف\" لمقابلة أبيه المنفصل عنه في عيد الشكر، وتدعو \"شيرلي\" المجموعة لقضاء العطلة مع عائلة زوجها المحبّة لانتقاد الآخرين.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18347,
+      "season": 4,
+      "episode": 6,
+      "netflix_episode_id": 70279015,
+      "nf_season": 4,
+      "nf_episode": 6,
+      "nf_title_en": "Advanced Documentary Filmmaking",
+      "tmdb_name_en": "Advanced Documentary Filmmaking",
+      "tmdb_air_date": "2013-03-14",
+      "ar_name": "صناعة فيلم وثائقي مطوّر",
+      "ar_overview": "يشرع \"عابد\" في تصوير فيلم وثائقي حول اجتماع \"غرينديل\" لكشف حقيقة فقدان \"تشانغ\" ذاكرته، بينما يشكك \"جيف\" في صحة حالته.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18347,
+      "season": 4,
+      "episode": 7,
+      "netflix_episode_id": 70279013,
+      "nf_season": 4,
+      "nf_episode": 7,
+      "nf_title_en": "Economics of Marine Biology",
+      "tmdb_name_en": "Economics of Marine Biology",
+      "tmdb_air_date": "2013-03-21",
+      "ar_name": "اقتصاديات علم الأحياء البحرية",
+      "ar_overview": "يستعين العميد \"بيلتون\" بالمجموعة لتجميل الجامعة لجذب طالب ثريّ إلى كليّة \"غرينديل\"، وتنافس \"شيرلي\" \"تروي\" في محاضرة لتدريس التربية البدنية.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18347,
+      "season": 4,
+      "episode": 8,
+      "netflix_episode_id": 70279014,
+      "nf_season": 4,
+      "nf_episode": 8,
+      "nf_title_en": "Herstory of Dance",
+      "tmdb_name_en": "Herstory of Dance",
+      "tmdb_air_date": "2013-04-04",
+      "ar_name": "قصّتها مع الرقص",
+      "ar_overview": "يحتدم الخلاف بين \"جيف\" و\"بريتا\" بشأن فعالية رقص لتمكين المرأة، بينما ينغمس \"عابد\" في خياله بتجربة إدارة موعدين في آنٍ واحد.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18347,
+      "season": 4,
+      "episode": 9,
+      "netflix_episode_id": 70279020,
+      "nf_season": 4,
+      "nf_episode": 9,
+      "nf_title_en": "Intro to Felt Surrogacy",
+      "tmdb_name_en": "Intro to Felt Surrogacy",
+      "tmdb_air_date": "2013-04-11",
+      "ar_name": "مقدمة حول تأجير الأرحام",
+      "ar_overview": "يحثّ العميد \"بيلتون\" المجموعة الدراسية على الاستعانة بدمى لعيش الأحداث الصادمة خلال مغامرتها الأخيرة مجددًا... فهل ينجح معها العلاج بالدمى؟",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18347,
+      "season": 4,
+      "episode": 10,
+      "netflix_episode_id": 70279016,
+      "nf_season": 4,
+      "nf_episode": 10,
+      "nf_title_en": "Intro to Knots",
+      "tmdb_name_en": "Intro to Knots",
+      "tmdb_air_date": "2013-04-18",
+      "ar_name": "مقدمة حول العُقد",
+      "ar_overview": "ينظّم \"جيف\" حفلًا رائعًا في شقّته بمناسبة عيد الميلاد المجيد، لكن \"آني\" توجّه سرًّا دعوة إلى الأستاذ \"كورنوليز\" لتنال رضاه.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18347,
+      "season": 4,
+      "episode": 11,
+      "netflix_episode_id": 70279017,
+      "nf_season": 4,
+      "nf_episode": 11,
+      "nf_title_en": "Basic Human Anatomy",
+      "tmdb_name_en": "Basic Human Anatomy",
+      "tmdb_air_date": "2013-04-25",
+      "ar_name": "التشريح البشري الأساسي",
+      "ar_overview": "عندما تعلم \"آني\" و\"شيرلي\" أن \"لينارد\" هو المرشح الأول لنيل لقب الطالب المتفوّق في الصفّ، فإنهما تتحدان معًا للإطاحة به... هل ستنجحان يا تُرى؟",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18347,
+      "season": 4,
+      "episode": 12,
+      "netflix_episode_id": 70279019,
+      "nf_season": 4,
+      "nf_episode": 12,
+      "nf_title_en": "Heroic Origins",
+      "tmdb_name_en": "Heroic Origins",
+      "tmdb_air_date": "2013-05-02",
+      "ar_name": "أصول بطولية",
+      "ar_overview": "في هذه الحلقة، يكشف بحث \"عابد\" بشأن تاريخ المجموعة الدراسية عن سلسلة لقاءات عابرة مغفول عنها قادت كلًا منهم للالتحاق بكليّة \"غرينديل\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18347,
+      "season": 5,
+      "episode": 1,
+      "netflix_episode_id": 80033503,
+      "nf_season": 5,
+      "nf_episode": 1,
+      "nf_title_en": "Repilot",
+      "tmdb_name_en": "Repilot",
+      "tmdb_air_date": "2014-01-02",
+      "ar_name": "إعادة التجربة",
+      "ar_overview": "بعد فشله في مزاولة مهنة المحاماة، يعود \"جيف\" إلى \"غرينديل\" لرفع دعوى جماعيّة ضد كليّته، لكن صورة \"بيرس\" ثلاثية الأبعاد تجعله يعيد التفكير.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18347,
+      "season": 5,
+      "episode": 2,
+      "netflix_episode_id": 80033504,
+      "nf_season": 5,
+      "nf_episode": 2,
+      "nf_title_en": "Introduction to Teaching",
+      "tmdb_name_en": "Introduction to Teaching",
+      "tmdb_air_date": "2014-01-02",
+      "ar_name": "مقدمة حول التدريس",
+      "ar_overview": "يحضر \"عابد\" دورة تدريبية مكثفة ليومين عن \"نيكولاس كيج\"، ويبدأ \"جيف\" قليل المعرفة مسيرته كمعلم... وتحضر \"آني\" صفه، وهي أكثر الطلاب جدالًا.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18347,
+      "season": 5,
+      "episode": 3,
+      "netflix_episode_id": 80033505,
+      "nf_season": 5,
+      "nf_episode": 3,
+      "nf_title_en": "Basic Intergluteal Numismatics",
+      "tmdb_name_en": "Basic Intergluteal Numismatics",
+      "tmdb_air_date": "2014-01-09",
+      "ar_name": "مبادئ علم النقود",
+      "ar_overview": "عقب عودة مُخادع غامض إلى \"غرينديل\"، تعمل \"آني\" و\"جيف\" على القضية. وحين تتزايد الأدلة والشكوك، تُعلن \"شيرلي\" أخبارًا صادمة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18347,
+      "season": 5,
+      "episode": 4,
+      "netflix_episode_id": 80033506,
+      "nf_season": 5,
+      "nf_episode": 4,
+      "nf_title_en": "Cooperative Polygraphy",
+      "tmdb_name_en": "Cooperative Polygraphy",
+      "tmdb_air_date": "2014-01-16",
+      "ar_name": "جهاز كشف الكذب",
+      "ar_overview": "تنتاب المجموعة الدراسية مشاعر مختلطة بعد جنازة \"بيرس\"، وخاصةً بعدما يترك المتوفى الذي يضايقهم اختبارًا أخيرًا كي يكشف أسرار الجميع.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18347,
+      "season": 5,
+      "episode": 5,
+      "netflix_episode_id": 80033507,
+      "nf_season": 5,
+      "nf_episode": 5,
+      "nf_title_en": "Geothermal Escapism",
+      "tmdb_name_en": "Geothermal Escapism",
+      "tmdb_air_date": "2014-01-23",
+      "ar_name": "لعبة هوت لافا",
+      "ar_overview": "تندلع حرب شعواء للفوز بقصة مصورة قيمتها 50 ألف دولار حين ينظم \"عابد\" لعبة \"هوت لافا\" خيالية بالجامعة لتوديع \"تروي\" بآخر يوم له في \"غرينديل\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18347,
+      "season": 5,
+      "episode": 6,
+      "netflix_episode_id": 80033508,
+      "nf_season": 5,
+      "nf_episode": 6,
+      "nf_title_en": "Analysis of Cork-Based Networking",
+      "tmdb_name_en": "Analysis of Cork-Based Networking",
+      "tmdb_air_date": "2014-01-30",
+      "ar_name": "اللوحات الإعلانية وتحليل الشبكات",
+      "ar_overview": "بينما تكافح \"آني\" و\"هيكي\" لإصلاح لوح إعلانات، تخرج الأمور عن السيطرة... فيما يحتدّ الخلاف بين \"عابد\" و\"بريتا\" بسبب حرق أحداث مسلسله المفضل.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18347,
+      "season": 5,
+      "episode": 7,
+      "netflix_episode_id": 80033509,
+      "nf_season": 5,
+      "nf_episode": 7,
+      "nf_title_en": "Bondage and Beta Male Sexuality",
+      "tmdb_name_en": "Bondage and Beta Male Sexuality",
+      "tmdb_air_date": "2014-02-27",
+      "ar_name": "العبودية والرجال الأقل جاذبية",
+      "ar_overview": "يُسدي \"جيف\" نصيحة لـ\"دنكان\" المتيّم لترتيب موعد غراميّ مع \"بريتا\" رغم أنها لا تبادله المشاعر فيما يحاول \"هيكي\" غاضبًا أن يلقّن \"عابد\" درسًا.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18347,
+      "season": 5,
+      "episode": 8,
+      "netflix_episode_id": 80033510,
+      "nf_season": 5,
+      "nf_episode": 8,
+      "nf_title_en": "App Development and Condiments",
+      "tmdb_name_en": "App Development and Condiments",
+      "tmdb_air_date": "2014-03-06",
+      "ar_name": "تطوير التطبيقات والتجارب",
+      "ar_overview": "يتحكم نظام طبقي جديد في \"غرينديل\" بعد إجراء اختبار تطبيق تجريبي يقيّم الجميع... فتُحبّ \"شيرلي\" وضعها الجديد، لكن يريد \"جيف\" و\"بريتا\" إيقافه.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18347,
+      "season": 5,
+      "episode": 9,
+      "netflix_episode_id": 80033511,
+      "nf_season": 5,
+      "nf_episode": 9,
+      "nf_title_en": "VCR Maintenance and Educational Publishing",
+      "tmdb_name_en": "VCR Maintenance and Educational Publishing",
+      "tmdb_air_date": "2014-03-13",
+      "ar_name": "صيانة أجهزة الفيديو ونشر المواد التعليمية",
+      "ar_overview": "يحاول \"عابد\" و\"آني\" حلّ معضلة شريكهما الجديد في السكن عن طريق لعبة فيديو تفاعلية قديمة، فيما يضع \"جيف\" و\"شيرلي\" و\"هيكي\" خطة لبيع كتب مسروقة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18347,
+      "season": 5,
+      "episode": 11,
+      "netflix_episode_id": 80033513,
+      "nf_season": 5,
+      "nf_episode": 11,
+      "nf_title_en": "G.I. Jeff",
+      "tmdb_name_en": "G.I. Jeff",
+      "tmdb_air_date": "2014-04-03",
+      "ar_name": "جي آي جيف",
+      "ar_overview": "يجد \"جيف\" صعوبة في تقبّل بلوغه سنّ الأربعين، وينغمس في أحلام حيّة يتحول فيها هو ورفاقه إلى شخصيات في عالم \"جي آي جو\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18347,
+      "season": 5,
+      "episode": 12,
+      "netflix_episode_id": 80033514,
+      "nf_season": 5,
+      "nf_episode": 12,
+      "nf_title_en": "Basic Story",
+      "tmdb_name_en": "Basic Story",
+      "tmdb_air_date": "2014-04-10",
+      "ar_name": "قصّة بسيطة",
+      "ar_overview": "لا يدوم نجاح لجنة \"الحفاظ على غرينديل\" حين يُصوّت مجلس الإدارة على بيع الكليّة. تُرى هل يجد \"بيلتون\" و\"آني\" و\"عابد\" مخرجًا من هذا المأزق؟",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18347,
+      "season": 5,
+      "episode": 13,
+      "netflix_episode_id": 80033515,
+      "nf_season": 5,
+      "nf_episode": 13,
+      "nf_title_en": "Basic Sandwich",
+      "tmdb_name_en": "Basic Sandwich",
+      "tmdb_air_date": "2014-04-17",
+      "ar_name": "شطيرة عاديّة",
+      "ar_overview": "لإنقاذ \"غرينديل\" من البيع، تبحث المجموعة عن الكنز الأسطوري المُخبّأ تحت المدرسة الذي تعود ملكيّته لأستاذ علوم كمبيوتر غريب الأطوار.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18347,
+      "season": 6,
+      "episode": 1,
+      "netflix_episode_id": 81247511,
+      "nf_season": 6,
+      "nf_episode": 1,
+      "nf_title_en": "Ladders",
+      "tmdb_name_en": "Ladders",
+      "tmdb_air_date": "2015-03-17",
+      "ar_name": "السلالم",
+      "ar_overview": "تتسبّب تغييرات صارمة ومزعجة أدخلتها المستشارة الإدارية الجديدة \"فرانكي\" في انقسام المجموعة، إذ ينشقّ عنهم \"عابد\" لينضمّ إلى معسكر العدوّ.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18347,
+      "season": 6,
+      "episode": 2,
+      "netflix_episode_id": 81247510,
+      "nf_season": 6,
+      "nf_episode": 2,
+      "nf_title_en": "Lawnmower Maintenance & Postnatal Care",
+      "tmdb_name_en": "Lawnmower Maintenance and Postnatal Care",
+      "tmdb_air_date": "2015-03-17",
+      "ar_name": "صيانة جزازة العشب ورعاية ما بعد الولادة",
+      "ar_overview": "حين ينغمس العميد \"بيلتون\" في نظام واقع افتراضي ويُهدِر جزءًا كبيرًا من ميزانية الكلية، يطلب \"جيف\" المساعدة من المخترع الفظّ الذي ابتكره.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18347,
+      "season": 6,
+      "episode": 3,
+      "netflix_episode_id": 81247514,
+      "nf_season": 6,
+      "nf_episode": 3,
+      "nf_title_en": "Basic Crisis Room Decorum",
+      "tmdb_name_en": "Basic Crisis Room Decorum",
+      "tmdb_air_date": "2015-03-24",
+      "ar_name": "أُسس اللباقة في غرفة إدارة الأزمات",
+      "ar_overview": "يضع إعلان هجومي من كلية منافِسة المجموعة في موقف دفاعي ومأزق أخلاقي، فيما تجد \"بريتا\" و\"تشانغ\" طريقة جديدة لإثارة اشمئزاز الجميع.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18347,
+      "season": 6,
+      "episode": 4,
+      "netflix_episode_id": 81247512,
+      "nf_season": 6,
+      "nf_episode": 4,
+      "nf_title_en": "Queer Studies & Advanced Waxing",
+      "tmdb_name_en": "Queer Studies & Advanced Waxing",
+      "tmdb_air_date": "2015-03-31",
+      "ar_name": "دراسات خاصّة والشمع المتقدم",
+      "ar_overview": "تؤرّق العميد \"بيلتون\" ميوله الجنسية عند قبوله منصبًا في مجلس إدارة الكلية، ويحظى \"تشانغ\" بدور مفاجئ في مسرحية مستوحاة من The Karate Kid.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18347,
+      "season": 6,
+      "episode": 5,
+      "netflix_episode_id": 81247513,
+      "nf_season": 6,
+      "nf_episode": 5,
+      "nf_title_en": "Laws of Robotics & Party Rights",
+      "tmdb_name_en": "Laws of Robotics and Party Rights",
+      "tmdb_air_date": "2015-04-07",
+      "ar_name": "قوانين الآليين وحقوق الحفلات",
+      "ar_overview": "حين يلتحق سجناء بكلية \"غرينديل\" عبر شاشة آلية متنقّلة، يجد \"جيف\" غريمه في مُدانٍ داهية، وتأتي خطّة \"بريتا\" لإقامة حفل صاخب بنتائج عكسية.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18347,
+      "season": 6,
+      "episode": 6,
+      "netflix_episode_id": 81247515,
+      "nf_season": 6,
+      "nf_episode": 6,
+      "nf_title_en": "Basic Email Security",
+      "tmdb_name_en": "Basic Email Security",
+      "tmdb_air_date": "2015-04-14",
+      "ar_name": "أُسس أمن البريد الإلكتروني",
+      "ar_overview": "يغضب مُخترق من عرضٍ لكوميدي عنصري من المقرّر إقامته في الحرم الجامعي، فيُهدّد بنشر رسائل بريد إلكتروني شخصية لأعضاء لجنة الأنشطة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18347,
+      "season": 6,
+      "episode": 7,
+      "netflix_episode_id": 81247516,
+      "nf_season": 6,
+      "nf_episode": 7,
+      "nf_title_en": "Advanced Safety Feature",
+      "tmdb_name_en": "Advanced Safety Features",
+      "tmdb_air_date": "2015-04-21",
+      "ar_name": "خاصّية سلامة متقدّمة",
+      "ar_overview": "يعود \"ريك\"، حبيب \"بريتا\" السابق، ليجدد أحلامها بعيدة المنال في إقامة علاقة طبيعية. أمّا \"آني\"، فتبذل قصارى جهدها لتحظى بقبول \"إلروي\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18347,
+      "season": 6,
+      "episode": 8,
+      "netflix_episode_id": 81247517,
+      "nf_season": 6,
+      "nf_episode": 8,
+      "nf_title_en": "Intro to Recycled Cinema",
+      "tmdb_name_en": "Intro to Recycled Cinema",
+      "tmdb_air_date": "2015-04-28",
+      "ar_name": "مقدّمة عن السينما مُعادة التدوير",
+      "ar_overview": "بسبب شعار إعلاني، يصبح \"تشانغ\" من المشاهير فجأة ويتّخذ خطوة تغيّر حياته. أمّا الرفاق، فيتعاونون لابتكار تأثيرات وخدع ساحرة لفيلم \"عابد\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18347,
+      "season": 6,
+      "episode": 9,
+      "netflix_episode_id": 81247518,
+      "nf_season": 6,
+      "nf_episode": 9,
+      "nf_title_en": "Grifting 101",
+      "tmdb_name_en": "Grifting 101",
+      "tmdb_air_date": "2015-05-05",
+      "ar_name": "دورة الاحتيال 101",
+      "ar_overview": "يقدّم الأستاذ الزائر \"ديسالفو\" لكل من \"جيف\" وأصدقائه درسًا متقدّمًا في الاحتيال، ودرسًا آخر في فنّ الانتقام... ولكن هل يستمرّ في تدريس هذه المادة؟",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18347,
+      "season": 6,
+      "episode": 10,
+      "netflix_episode_id": 81247519,
+      "nf_season": 6,
+      "nf_episode": 10,
+      "nf_title_en": "Basic RV Repair & Palmistry",
+      "tmdb_name_en": "Basic RV Repair and Palmistry",
+      "tmdb_air_date": "2015-05-12",
+      "ar_name": "أُسس إصلاح عربة الرحلات وقراءة الكفّ",
+      "ar_overview": "بينما تسافر المجموعة في شاحنة \"إلروي\" عبر الجبال وذكريات الماضي، ترشدهم يد عملاقة من الجبس في رحلة تفيض بالمشاعر.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18347,
+      "season": 6,
+      "episode": 11,
+      "netflix_episode_id": 81247520,
+      "nf_season": 6,
+      "nf_episode": 11,
+      "nf_title_en": "Modern Espionage",
+      "tmdb_name_en": "Modern Espionage",
+      "tmdb_air_date": "2015-05-19",
+      "ar_name": "التجسّس المعاصر",
+      "ar_overview": "يُولَد أبطال وتُخلَف وعود وتزداد المخاطر، حين تعود لعبة كرات الطلاء بقوّة إلى حرم \"غرينديل\" الجامعي... فما النتيجة؟",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18347,
+      "season": 6,
+      "episode": 12,
+      "netflix_episode_id": 81247521,
+      "nf_season": 6,
+      "nf_episode": 12,
+      "nf_title_en": "Wedding Videography",
+      "tmdb_name_en": "Wedding Videography",
+      "tmdb_air_date": "2015-05-26",
+      "ar_name": "تصوير الزفاف",
+      "ar_overview": "حين يتزوّج اثنان من طلاب \"غرينديل\"، يتّخذ حفل الزفاف منعطفًا غير متوقّع بعدما يكشف \"جيف\" حقيقة محرجة دون قصد.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18347,
+      "season": 6,
+      "episode": 13,
+      "netflix_episode_id": 81247522,
+      "nf_season": 6,
+      "nf_episode": 13,
+      "nf_title_en": "Emotional Consequences of Broadcast Television",
+      "tmdb_name_en": "Emotional Consequences of Broadcast Television",
+      "tmdb_air_date": "2015-06-02",
+      "ar_name": "عواقب عاطفية للبثّ التلفزيوني",
+      "ar_overview": "يتعرّض مستقبل أفراد مجموعة الدراسة السابقة وصداقتهم لاختبار حقيقي حين تُطوى صفحة من حياتهم وتبدأ أخرى جديدة... لا تفُتكم هذه الحلقة!",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

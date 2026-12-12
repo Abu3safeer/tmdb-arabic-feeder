@@ -1,0 +1,793 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "southland-70157249",
+  "netflix_id": "70157249",
+  "netflix_title_en": "Southland",
+  "netflix_title_ar": "",
+  "tmdb_tv": 17611,
+  "tmdb_name": "Southland",
+  "tmdb_popularity": 29.2858,
+  "tmdb_genres": [
+    "Drama"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:04:05+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 42,
+    "disagree": 1,
+    "comparable": 43,
+    "pairs": 43,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 42,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 43,
+    "mapped": 42
+  },
+  "entries": [
+    {
+      "tmdb_tv": 17611,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 70257659,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Mozambique",
+      "tmdb_name_en": "Mozambique",
+      "tmdb_air_date": "2009-04-16",
+      "ar_name": "موزمبيق",
+      "ar_overview": "ينطلق الضباط \"كوبر\" و\"شيرمان\" و\"براون\" للبحث عن والدة طفلة رضيعة أنقذوها بعد عثورهم عليها وهي تحبو وحدها وسط تقاطع في شوارع \"لوس أنجلوس\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 17611,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 70257660,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "See the Woman",
+      "tmdb_name_en": "See the Woman",
+      "tmdb_air_date": "2009-04-23",
+      "ar_name": "شاهد المرأة",
+      "ar_overview": "يكتشف الضابطان \"كوبر\" و\"شيرمان\"، بعد الاستجابة لمختلف أنواع البلاغات خلال دورياتهما، أن بينهما الكثير من القواسم المشتركة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 17611,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 70257661,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Sally in the Alley",
+      "tmdb_name_en": "Sally in the Alley",
+      "tmdb_air_date": "2009-04-30",
+      "ar_name": "امرأة في الزقاق",
+      "ar_overview": "يعثر أحدهم على امرأة مجهولة الهوية وهي ميتة في أحد أزقة \"لوس أنجلوس\"… والتي يبدو أنّ عصابة تستخدم جسدها للتدريب على الرماية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 17611,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 70257662,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Two Gangs",
+      "tmdb_name_en": "Two Gangs",
+      "tmdb_air_date": "2009-05-07",
+      "ar_name": "عصابتان",
+      "ar_overview": "في أسوأ كابوس قد يواجهه أي شرطي، يفقد المحقق \"سالينجر\" سلاحه، فينطلق \"نيت\" و\"سامي\" في مهمة للعثور عليه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 17611,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 70257663,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "Westside",
+      "tmdb_name_en": "Westside",
+      "tmdb_air_date": "2009-05-14",
+      "ar_name": "الجانب الغربي من لوس أنجلوس",
+      "ar_overview": "يجد المحققان \"ليديا آدامز\" و\"راسل كلارك\" نفسيهما أمام مهمة صعبة حين يشرع لصوص المجوهرات في سرقة منازل \"بيل إير\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 17611,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 70257664,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "Derailed",
+      "tmdb_name_en": "Derailed",
+      "tmdb_air_date": "2009-05-21",
+      "ar_name": "خارج المسار",
+      "ar_overview": "يعثر الضباط \"كوبر\" و\"شيرمان\" و\"براون\" و\"دوي دوداك\" على جثة أحد أعضاء عصابة \"مارتا أفينيو\" داخل حاوية خارج ملعب \"دودجر\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 17611,
+      "season": 2,
+      "episode": 1,
+      "netflix_episode_id": 70257665,
+      "nf_season": 2,
+      "nf_episode": 1,
+      "nf_title_en": "Phase Three",
+      "tmdb_name_en": "Phase Three",
+      "tmdb_air_date": "2010-03-02",
+      "ar_name": "المرحلة الثالثة",
+      "ar_overview": "تُحقّق \"آدامز\" وشريكها الجديد \"رينيه كورديرو\" في عملية اختطاف محتملة لأحد المتقاعدين على يد رجل مجهول.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 17611,
+      "season": 2,
+      "episode": 2,
+      "netflix_episode_id": 70257666,
+      "nf_season": 2,
+      "nf_episode": 2,
+      "nf_title_en": "Butch & Sundance",
+      "tmdb_name_en": "Butch & Sundance",
+      "tmdb_air_date": "2010-03-09",
+      "ar_name": "بوتش وصندانس",
+      "ar_overview": "يتوجّه \"كوبر\" و\"شيرمان\" إلى موقع جريمة قتل ثلاثية بشعة راحت ضحيتها أمّ وابنتاها. وفي الأثناء، يحاول \"كورديرو\" فهم أسلوب عمل \"آدامز\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 17611,
+      "season": 2,
+      "episode": 3,
+      "netflix_episode_id": 70257667,
+      "nf_season": 2,
+      "nf_episode": 3,
+      "nf_title_en": "U-Boat",
+      "tmdb_name_en": "U-Boat",
+      "tmdb_air_date": "2010-03-16",
+      "ar_name": "وحيدًا في الدورية",
+      "ar_overview": "ينتهي الأمر بـ\"بن\" وهو يتجوّل بمفرده لأول مرة في وحدة دورية، حيث يتعين عليه التعامل مع حالة فتاة مفقودة وحالة اشتباه بالتعقب، من بين الحالات الأخرى التي يواجهها وحده.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 17611,
+      "season": 2,
+      "episode": 4,
+      "netflix_episode_id": 70257668,
+      "nf_season": 2,
+      "nf_episode": 4,
+      "nf_title_en": "The Runner",
+      "tmdb_name_en": "The Runner",
+      "tmdb_air_date": "2010-03-23",
+      "ar_name": "العداءة",
+      "ar_overview": "تصل \"ليديا\" وشريكها الجديد، \"راي سواريز\"، إلى \"كومبتون\"، حيث يحققان في جريمة قتل طالب شاب من جامعة جنوب \"كاليفورنيا\". فيما يحضر \"جون\" و\"بن\" جنازة أحد ضباط الشرطة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 17611,
+      "season": 2,
+      "episode": 5,
+      "netflix_episode_id": 70257669,
+      "nf_season": 2,
+      "nf_episode": 5,
+      "nf_title_en": "What Makes Sammy Run?",
+      "tmdb_name_en": "What Makes Sammy Run?",
+      "tmdb_air_date": "2010-03-30",
+      "ar_name": "ما الذي يدفع سامي للركض؟",
+      "ar_overview": "يطلق رجال عصابة النار في نادٍ ويقتلون اثنين من روّاده، أحدهما على صلة بضابط من شرطة \"لوس أنجلوس\". وتتصاعد التوترات بين \"سال\" والمحقق \"غيل بوينتي\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 17611,
+      "season": 2,
+      "episode": 6,
+      "netflix_episode_id": 70257670,
+      "nf_season": 2,
+      "nf_episode": 6,
+      "nf_title_en": "Maximum Deployment",
+      "tmdb_name_en": "Maximum Deployment",
+      "tmdb_air_date": "2010-04-06",
+      "ar_name": "التعبئة القصوى",
+      "ar_overview": "يتلقى \"جون\" طلبًا غير متوقع من طليقته، فيما يخرج هو و\"بن\" و\"تشيكي\" ضمن عملية انتشار قصوى للقبض على \"مغتصب الوادي\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 17611,
+      "season": 3,
+      "episode": 1,
+      "netflix_episode_id": 70257671,
+      "nf_season": 3,
+      "nf_episode": 1,
+      "nf_title_en": "Let It Snow",
+      "tmdb_name_en": "Let It Snow",
+      "tmdb_air_date": "2011-01-04",
+      "ar_name": "دعها تثلج",
+      "ar_overview": "تعاني المحققة \"آدامز\" خلال فترة تعديل مليئة بالتوتر مع شريكتها الجديدة \"جوزي أوتشوا\" أثناء تحقيقهما في قضية اعتداء تعرضت لها امرأة وحادثة اختفاء تلت ذلك.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 17611,
+      "season": 3,
+      "episode": 2,
+      "netflix_episode_id": 70257672,
+      "nf_season": 3,
+      "nf_episode": 2,
+      "nf_title_en": "Punching Water",
+      "tmdb_name_en": "Punching Water",
+      "tmdb_air_date": "2011-01-11",
+      "ar_name": "محاولة بلا جدوى",
+      "ar_overview": "يشعر \"براينت\" و\"موريتا\" بالتهديد عندما يستدعي \"سال\"، كلًا من \"آدامز\" و\"أوتشوا\" لمساعدتهما في حل سلسلة من جرائم القتل المرتبطة بالعصابات.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 17611,
+      "season": 3,
+      "episode": 3,
+      "netflix_episode_id": 70257673,
+      "nf_season": 3,
+      "nf_episode": 3,
+      "nf_title_en": "Discretion",
+      "tmdb_name_en": "Discretion",
+      "tmdb_air_date": "2011-01-18",
+      "ar_name": "حرية التصرّف",
+      "ar_overview": "يسعى \"شيرمان\" للانتقام من مغتصب والدته بعد الإفراج عنه من السجن، بينما تتصادم \"آدامز\" و\"أوتشوا\" بسبب منشار كهربائي.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 17611,
+      "season": 3,
+      "episode": 4,
+      "netflix_episode_id": 70257674,
+      "nf_season": 3,
+      "nf_episode": 4,
+      "nf_title_en": "Code 4",
+      "tmdb_name_en": "Code 4",
+      "tmdb_air_date": "2011-01-25",
+      "ar_name": "الوضع آمن",
+      "ar_overview": "يراجع \"كوبر\" بعض القواعد الأساسية للعمل كضابط شرطة مع \"شيرمان\"، بما في ذلك الطرق الصحيحة للإبلاغ عن حالة وفاة وتنفيذ الاعتقالات.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 17611,
+      "season": 3,
+      "episode": 5,
+      "netflix_episode_id": 70257675,
+      "nf_season": 3,
+      "nf_episode": 5,
+      "nf_title_en": "The Winds",
+      "tmdb_name_en": "The Winds",
+      "tmdb_air_date": "2011-02-01",
+      "ar_name": "الرياح العاتية",
+      "ar_overview": "تتحرى \"آدامز\" و\"أوتشوا\" بشأن قضية اغتصاب معقدة في \"الجانب الغربي\"، بينما يتواصل \"كوبر\" مع فتًى مراهق تخلّت عنه عائلته.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 17611,
+      "season": 3,
+      "episode": 6,
+      "netflix_episode_id": 70257676,
+      "nf_season": 3,
+      "nf_episode": 6,
+      "nf_title_en": "Cop or Not",
+      "tmdb_name_en": "Cop or Not",
+      "tmdb_air_date": "2011-02-08",
+      "ar_name": "شرطي أم لا",
+      "ar_overview": "أثناء التحقيق في جريمة قتل شخصية مشهورة، تكتشف \"ليديا\" إيجابيات وضعها تحت المجهر وسلبياته، بينما يغادر \"براينت\" المكتب للخروج في دورية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 17611,
+      "season": 3,
+      "episode": 7,
+      "netflix_episode_id": 70257677,
+      "nf_season": 3,
+      "nf_episode": 7,
+      "nf_title_en": "Sideways",
+      "tmdb_name_en": "Sideways",
+      "tmdb_air_date": "2011-02-15",
+      "ar_name": "بعيدًا عن الهدف",
+      "ar_overview": "تتعرّض \"آدامز\" للإيقاف عن العمل وتتوثق علاقتها بشاهد مُصاب، بينما تؤرق \"براون\" مطاردة سريعة، ويتخذ \"كوبر\" إجراءات مباشرة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 17611,
+      "season": 3,
+      "episode": 8,
+      "netflix_episode_id": 70257678,
+      "nf_season": 3,
+      "nf_episode": 8,
+      "nf_title_en": "Fixing a Hole",
+      "tmdb_name_en": "Fixing a Hole",
+      "tmdb_air_date": "2011-02-22",
+      "ar_name": "سدّ ثغرة",
+      "ar_overview": "يبحث \"براينت\" عن إجابات في الصحراء، وتتكفل \"آدامز\" و\"أوتشوا\" برعاية شاهد مهمّ قبل محاكمة في قضية قتل، رغم أنه مزعج.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 17611,
+      "season": 3,
+      "episode": 9,
+      "netflix_episode_id": 70257679,
+      "nf_season": 3,
+      "nf_episode": 9,
+      "nf_title_en": "Failure Drill",
+      "tmdb_name_en": "Failure Drill",
+      "tmdb_air_date": "2011-03-01",
+      "ar_name": "مناورة طوارئ",
+      "ar_overview": "يقترب \"شيرمان\" من نهاية فترة تدريبه ويواجه مشاكل \"كوبر\" المتفاقمة، بينما يستعدّ \"براينت\" لمرحلة الأبوّة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 17611,
+      "season": 3,
+      "episode": 10,
+      "netflix_episode_id": 70257680,
+      "nf_season": 3,
+      "nf_episode": 10,
+      "nf_title_en": "Graduation Day",
+      "tmdb_name_en": "Graduation Day",
+      "tmdb_air_date": "2011-03-08",
+      "ar_name": "يوم التخرج",
+      "ar_overview": "في يومه الأخير كضابط مبتدئ، يواجه \"شيرمان\" العديد من التحديات… لكن أصعبها هو التعامل مع شريكه وتعاطيه المتزايد لمسكّنات الألم.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 17611,
+      "season": 4,
+      "episode": 1,
+      "netflix_episode_id": 82166547,
+      "nf_season": 4,
+      "nf_episode": 1,
+      "nf_title_en": "Wednesday",
+      "tmdb_name_en": "Wednesday",
+      "tmdb_air_date": "2012-01-17",
+      "ar_name": "الأربعاء",
+      "ar_overview": "يعود \"كوبر\" لأداء عمله ويحظى بشريكة جديدة، المحققة \"جيسيكا تانغ\". ويواجه \"شيرمان\" صراعًا داخليًا أثناء الاضطلاع بمهمة، بينما يتعين على \"آدامز\" التعامل مع مخبرة سابقة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 17611,
+      "season": 4,
+      "episode": 2,
+      "netflix_episode_id": 82166548,
+      "nf_season": 4,
+      "nf_episode": 2,
+      "nf_title_en": "Underwater",
+      "tmdb_name_en": "Underwater",
+      "tmdb_air_date": "2012-01-24",
+      "ar_name": "غرق",
+      "ar_overview": "يتصدى الشرطيان \"كوبر\" و\"تانغ\" لمعتدٍ في الشارع، ويحقق \"روبن روبنسون\" و\"آدامز\" في جريمة قتل، ويتولى قائد جديد إدارة القسم.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 17611,
+      "season": 4,
+      "episode": 3,
+      "netflix_episode_id": 82166549,
+      "nf_season": 4,
+      "nf_episode": 3,
+      "nf_title_en": "Community",
+      "tmdb_name_en": "Community",
+      "tmdb_air_date": "2012-01-31",
+      "ar_name": "مجتمع",
+      "ar_overview": "في أحد أيام قسم شرطة \"لوس أنجلوس\" الأكثر انشغالًا، تُشعل ضغائن \"براينت\" حرب عصابات، ويوازن \"روبنسون\" بين قضية ما واستعدادات حفل بلوغ ابنته سنّ الخامسة عشرة، وتفصح \"تانغ\" عن ماضيها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 17611,
+      "season": 4,
+      "episode": 4,
+      "netflix_episode_id": 82166550,
+      "nf_season": 4,
+      "nf_episode": 4,
+      "nf_title_en": "Identity",
+      "tmdb_name_en": "Identity",
+      "tmdb_air_date": "2012-02-07",
+      "ar_name": "هوية",
+      "ar_overview": "بينما تكافح لتنحية حياتها الشخصية جانبًا، تلاحق \"آدامز\" قاتلة مراهقة، ويحاول \"براينت\" مساعدة كلب مصاب، ويقدّم \"كوبر\" و\"تانغ\" العون لجندي قديم.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 17611,
+      "season": 4,
+      "episode": 5,
+      "netflix_episode_id": 82166551,
+      "nf_season": 4,
+      "nf_episode": 5,
+      "nf_title_en": "Legacy",
+      "tmdb_name_en": "Legacy",
+      "tmdb_air_date": "2012-02-14",
+      "ar_name": "إرث",
+      "ar_overview": "ينخرط \"كوبر\" في قضية تمسّ حياته الشخصية، ويحقق \"روبنسون\" و\"آدامز\" في حادثة اقتحام منزل عنيفة، ويواجه \"براينت\" ردود فعل سلبية من المجتمع.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 17611,
+      "season": 4,
+      "episode": 6,
+      "netflix_episode_id": 82166552,
+      "nf_season": 4,
+      "nf_episode": 6,
+      "nf_title_en": "Integrity Check",
+      "tmdb_name_en": "Integrity Check",
+      "tmdb_air_date": "2012-02-21",
+      "ar_name": "اختبار النزاهة",
+      "ar_overview": "ينضم أفراد من فريق عمل برنامج وثائقي إلى \"كوبر\" و\"تانغ\" في مناوبتهما، في حين تتّخذ \"آدامز\" قرارًا محفوفًا بالمخاطر، ويواجه \"براينت\" و\"شيرمان\" مشاكل تتعلق بالثقة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 17611,
+      "season": 4,
+      "episode": 7,
+      "netflix_episode_id": 82166553,
+      "nf_season": 4,
+      "nf_episode": 7,
+      "nf_title_en": "Fallout",
+      "tmdb_name_en": "Fallout",
+      "tmdb_air_date": "2012-02-28",
+      "ar_name": "تداعيات",
+      "ar_overview": "تحاول \"آدامز\" الموازنة بين عملها وحملها، وتواجه \"تانغ\" انتكاسات على الصعيدَين الشخصي والمهني، في حين ينأى \"براينت\" بنفسه عن \"شيرمان\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 17611,
+      "season": 4,
+      "episode": 8,
+      "netflix_episode_id": 82166554,
+      "nf_season": 4,
+      "nf_episode": 8,
+      "nf_title_en": "God's Work",
+      "tmdb_name_en": "God's Work",
+      "tmdb_air_date": "2012-03-06",
+      "ar_name": "عمل مقدس",
+      "ar_overview": "تواجه \"تانغ\" ضغوطًا لكشف الحقيقة بشأن حادثة إطلاق نار، ويحاول \"شيرمان\" مساعدة بائعة هوًى، بينما يحقق \"روبنسون\" و\"آدامز\" في موت مربية أطفال.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 17611,
+      "season": 4,
+      "episode": 9,
+      "netflix_episode_id": 82166555,
+      "nf_season": 4,
+      "nf_episode": 9,
+      "nf_title_en": "Risk",
+      "tmdb_name_en": "Risk",
+      "tmdb_air_date": "2012-03-13",
+      "ar_name": "مخاطرة",
+      "ar_overview": "يواجه \"شيرمان\" عواقب أفعاله، ويحقق \"روبنسون\" و\"آدامز\" في جريمة قتل تتعلق بعصابة، بينما تخضع \"تانغ\" للتدقيق حين تسعى للحصول على ترقية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 17611,
+      "season": 4,
+      "episode": 10,
+      "netflix_episode_id": 82166557,
+      "nf_season": 4,
+      "nf_episode": 10,
+      "nf_title_en": "Thursday",
+      "tmdb_name_en": "Thursday",
+      "tmdb_air_date": "2012-03-20",
+      "ar_name": "الخميس",
+      "ar_overview": "بينما تسعى \"تانغ\" لإنهاء بعض الأمور العالقة، تعيد \"آدامز\" النظر في مسؤولياتها. ويتعاون \"شيرمان\" مع الضابط \"داني فيرغسون\" لتصفية حساب قديم.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 17611,
+      "season": 5,
+      "episode": 1,
+      "netflix_episode_id": 82166558,
+      "nf_season": 5,
+      "nf_episode": 1,
+      "nf_title_en": "Hats and Bats",
+      "tmdb_name_en": "Hats and Bats",
+      "tmdb_air_date": "2013-02-13",
+      "ar_name": "صِدام",
+      "ar_overview": "بينما يشرف \"جون كوبر\" على متدرب جديد، تعود \"ليديا آدامز\" من إجازة الأمومة، ويحاول \"بن شيرمان\" التعامل مع تحديات شخصية ومهنية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 17611,
+      "season": 5,
+      "episode": 2,
+      "netflix_episode_id": 82166559,
+      "nf_season": 5,
+      "nf_episode": 2,
+      "nf_title_en": "Heat",
+      "tmdb_name_en": "Heat",
+      "tmdb_air_date": "2013-02-20",
+      "ar_name": "ضغوط",
+      "ar_overview": "يتصادم \"بن\" مع \"سامي\" بشأن قضية إطلاق نار من سيارة مسرعة. ويرشد \"جون\" متدرّبه خلال يوم عصيب، فيما يتعين على \"ليديا\" الموازنة بين أعباء العمل ومتطلبات الأمومة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 17611,
+      "season": 5,
+      "episode": 3,
+      "netflix_episode_id": 82166560,
+      "nf_season": 5,
+      "nf_episode": 3,
+      "nf_title_en": "Babel",
+      "tmdb_name_en": "Babel",
+      "tmdb_air_date": "2013-02-27",
+      "ar_name": "بابل",
+      "ar_overview": "يعقّد عطل في نظام الإرسال سير العمل اليومي. وبينما تعيد \"ليديا\" التواصل مع حبيب سابق، يعاني \"جون\" في التعامل مع افتقار متدرّبه للخبرة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 17611,
+      "season": 5,
+      "episode": 4,
+      "netflix_episode_id": 82166561,
+      "nf_season": 5,
+      "nf_episode": 4,
+      "nf_title_en": "Under the Big Top",
+      "tmdb_name_en": "Under the Big Top",
+      "tmdb_air_date": "2013-03-06",
+      "ar_name": "خيمة سيرك",
+      "ar_overview": "يستجيب \"جون\" وشريكه إلى موقف عصيب. وعلى صعيد آخر، يتعامل \"بن\" مع تبعات قراراته الخطيرة. أمّا \"ليديا\"، فيتعين عليها إدارة مسؤوليات متعددة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 17611,
+      "season": 5,
+      "episode": 5,
+      "netflix_episode_id": 82166562,
+      "nf_season": 5,
+      "nf_episode": 5,
+      "nf_title_en": "Off-Duty",
+      "tmdb_name_en": "Off Duty",
+      "tmdb_air_date": "2013-03-13",
+      "ar_name": "خارج ساعات العمل",
+      "ar_overview": "بعد انتهاء نوبتهم، يواجه \"جون\" معضلة أخلاقية، وتجد \"ليديا\" أن ضغوط العمل تلقي بظلالها على حياتها الشخصية، وفيما يستمتع \"بن\" بالشهرة التي نالها حديثًا، يحبط \"سامي\" محاولة اختطاف.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 17611,
+      "season": 5,
+      "episode": 6,
+      "netflix_episode_id": 82166563,
+      "nf_season": 5,
+      "nf_episode": 6,
+      "nf_title_en": "Bleed Out",
+      "tmdb_name_en": "Bleed Out",
+      "tmdb_air_date": "2013-03-20",
+      "ar_name": "نزيف",
+      "ar_overview": "يواجه الضباط ضغوطًا هائلة، فبينما تحاول \"ليديا\" التأقلم مع قضية صعبة، تلاحق \"بن\" نتائج أفعاله السابقة، ويضطر \"جون\" للتعامل مع طفل مصاب.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 17611,
+      "season": 5,
+      "episode": 7,
+      "netflix_episode_id": 82166564,
+      "nf_season": 5,
+      "nf_episode": 7,
+      "nf_title_en": "Heroes",
+      "tmdb_name_en": "Heroes",
+      "tmdb_air_date": "2013-03-27",
+      "ar_name": "أبطال",
+      "ar_overview": "يقف \"كوبر\" على مفترق طرق أخلاقي. وبينما تكافح \"ليديا\" للموازنة بين حياتها المهنية والخاصة، يصارع \"سامي\" شعوره بالذنب إثر كذبة وتّرت الشراكة التي تربطه بـ\"بن\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 17611,
+      "season": 5,
+      "episode": 8,
+      "netflix_episode_id": 82166565,
+      "nf_season": 5,
+      "nf_episode": 8,
+      "nf_title_en": "The Felix Paradox",
+      "tmdb_name_en": "The Felix Paradox",
+      "tmdb_air_date": "2013-04-03",
+      "ar_name": "معضلة فيليكس",
+      "ar_overview": "تثير جنازةٌ المتاعب في الشارع، ممّا يضع صبر \"جون\" ومهارات \"ليديا\" في التحرّي وقدرة \"سامي\" على احتواء التوترات المتصاعدة على المحك.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 17611,
+      "season": 5,
+      "episode": 9,
+      "netflix_episode_id": 82166566,
+      "nf_season": 5,
+      "nf_episode": 9,
+      "nf_title_en": "Chaos",
+      "tmdb_name_en": "Chaos",
+      "tmdb_air_date": "2013-04-10",
+      "ar_name": "فوضى",
+      "ar_overview": "تنطلق عملية بحث على مستوى المدينة حين يُختطف \"جون\" و\"هانك\"، ممّا يضع الضباط في سباق مع الزمن للعثور عليهما قبل فوات الأوان.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 17611,
+      "season": 5,
+      "episode": 10,
+      "netflix_episode_id": 82166567,
+      "nf_season": 5,
+      "nf_episode": 10,
+      "nf_title_en": "Reckoning",
+      "tmdb_name_en": "Reckoning",
+      "tmdb_air_date": "2013-04-17",
+      "ar_name": "الحساب",
+      "ar_overview": "يتعامل \"جون\" مع تبعات اختطافه. وبينما تتخذ \"ليديا\" قرارًا مهنيًا مصيريًا، تصل شراكة \"بن\" و\"سامي\" إلى نقطة الانهيار.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

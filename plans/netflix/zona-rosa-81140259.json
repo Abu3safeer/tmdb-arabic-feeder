@@ -1,0 +1,109 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "zona-rosa-81140259",
+  "netflix_id": "81140259",
+  "netflix_title_en": "Zona Rosa",
+  "netflix_title_ar": "",
+  "tmdb_tv": 96642,
+  "tmdb_name": "Zona Rosa",
+  "tmdb_popularity": 0.602,
+  "tmdb_genres": [
+    "Comedy"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:07:38+00:00",
+  "show_match": {
+    "how": "search",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 4,
+    "disagree": 0,
+    "comparable": 4,
+    "pairs": 4,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 4,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 4,
+    "mapped": 4
+  },
+  "entries": [
+    {
+      "tmdb_tv": 96642,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81140597,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Manu NNa",
+      "tmdb_name_en": "Manu NNa",
+      "tmdb_air_date": "2019-11-26",
+      "ar_name": "مانو نا",
+      "ar_overview": "يتألق \"مانو نا\" فنان العروض الارتجالية الأول في \"المكسيك\" على خشبة المسرح وهو يسرد قصص إنكاره لذاته من خلال الأزياء والعائلة ومرحلة الطفولة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 96642,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81140598,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Ana Julia Yeyé",
+      "tmdb_name_en": "Ana Julia Yeyé",
+      "tmdb_air_date": "2019-11-26",
+      "ar_name": "آنا خوليا يي يي",
+      "ar_overview": "\"آنا خوليا\" ليست حارسة أمن، بل هي مجرّد مثلية تسرد بجدّية نكاتًا عن كشفها لهويتها الجنسية، وعن كُتّاب موسيقى \"الريغيه تون\" المثيرين للريبة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 96642,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81140599,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Ray Contreras",
+      "tmdb_name_en": "Ray Contreras",
+      "tmdb_air_date": "2019-11-26",
+      "ar_name": "راي كونتريراس",
+      "ar_overview": "يروي \"راي كونتريراس\" قصة اعترافه بمثليته، وخروجه مع الفتيات وتعاطيه للمخدرات، وعن تلك المرة التي أكلت فيها والدته كعكة بالماريغوانا دون قصد!",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 96642,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81140600,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Pablo Morán",
+      "tmdb_name_en": "Pablo Morán",
+      "tmdb_air_date": "2019-11-26",
+      "ar_name": "بابلو موران",
+      "ar_overview": "يسخر \"بابلو موران\"، الذي تستهويه دراسة الأشخاص المستقيمين جنسيًا، من تمثيل المثليين في وسائل الإعلام، والذكورة السامّة، وطقوس الجنس المغاير.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "betaal-81061789",
+  "netflix_id": "81061789",
+  "netflix_title_en": "Betaal",
+  "netflix_title_ar": "",
+  "tmdb_tv": 103759,
+  "tmdb_name": "Betaal",
+  "tmdb_popularity": 3.2871,
+  "tmdb_genres": [
+    "Action & Adventure",
+    "Drama"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:07:19+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 4,
+    "disagree": 0,
+    "comparable": 4,
+    "pairs": 4,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 4,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 4,
+    "mapped": 4
+  },
+  "entries": [
+    {
+      "tmdb_tv": 103759,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81084831,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "The Tunnel",
+      "tmdb_name_en": "The Tunnel",
+      "tmdb_air_date": "2020-05-24",
+      "ar_name": "النفق",
+      "ar_overview": "بينما تُجلي السلطات القرويين لإعادة فتح نفق عبر جبل يُقال إنّ لعنةً تسكنه، تواجه مقاومة قبَليّة وهجومًا من العالم الآخر.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 103759,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81084832,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "The Barracks",
+      "tmdb_name_en": "The Barracks",
+      "tmdb_air_date": "2020-05-24",
+      "ar_name": "الثكنات",
+      "ar_overview": "تؤمّن المجموعة الثكنات. ولكن مع استمرار حالات الوفاة والاختفاء الغريبة، يضغط \"سيروهي\" على \"بونيا\" لمعرفة حقيقة الضحايا الذين يقعون من بينهم.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 103759,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81084833,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "The Battle",
+      "tmdb_name_en": "The Battle",
+      "tmdb_air_date": "2020-05-24",
+      "ar_name": "المعركة",
+      "ar_overview": "يتبيّن أن روح العقيد الشريرة تستحوذ على إحدى أفراد الفريق. وفيما تتصاعد التهديدات داخل الثكنات التي صارت عاجزة عن الدفاع، يقترب جيش الزومبي.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 103759,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81084834,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "The Colonel",
+      "tmdb_name_en": "The Colonel",
+      "tmdb_air_date": "2020-05-24",
+      "ar_name": "العقيد",
+      "ar_overview": "يجازف \"سيروهي\" العاجز عن حماية نفسه بالرضوخ لأوامر العقيد الدموية، ويتوجّه الناجون إلى جبل \"بيتال\" لخوض مواجهة أخيرة ضدّ هذه اللعنة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

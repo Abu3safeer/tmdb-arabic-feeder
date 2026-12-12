@@ -1,0 +1,148 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "neo-yokio-80152350",
+  "netflix_id": "80152350",
+  "netflix_title_en": "Neo Yokio",
+  "netflix_title_ar": "",
+  "tmdb_tv": 74044,
+  "tmdb_name": "Neo Yokio",
+  "tmdb_popularity": 5.9019,
+  "tmdb_genres": [
+    "Animation",
+    "Action & Adventure",
+    "Sci-Fi & Fantasy",
+    "Comedy"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:05:25+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 6,
+    "disagree": 0,
+    "comparable": 6,
+    "pairs": 6,
+    "method": "season_episode"
+  },
+  "stats": {
+    "to_fill": 6,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 7,
+    "mapped": 6
+  },
+  "entries": [
+    {
+      "tmdb_tv": 74044,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 80152165,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "The Sea Beneath 14th St.",
+      "tmdb_name_en": "The Sea Beneath 14th St.",
+      "tmdb_air_date": "2017-09-22",
+      "ar_name": "البحر تحت الشارع 14",
+      "ar_overview": "لا يتّسع وقت \"كاز كان\" الحزين على فراق حبيبته والمنهمك في جلسة طرد أرواح ولعب الهوكي، حتى يقلق على مكانته بين أفراد مجتمع \"نيو يوكيو\".",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 74044,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 80152166,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "A Pop Star of Infinite Elegance",
+      "tmdb_name_en": "A Pop Star of Infinite Elegance",
+      "tmdb_air_date": "2017-09-22",
+      "ar_name": "نجمة في منتهى الكياسة",
+      "ar_overview": "تقترب حفلة \"الأبيض والأسود\" الراقصة بينما يواجه \"كاز\" مشاكل جمّة، والتي تتضمن فتاة غير مهتمة وخصمًا ماكرًا وبدلة مختلفة اللون.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 74044,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 80152167,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "O, the Helenists...",
+      "tmdb_name_en": "O, the Helenists...",
+      "tmdb_air_date": "2017-09-22",
+      "ar_name": "الهيلينيات",
+      "ar_overview": "يزور \"كاز\" مدرسته القديمة ليلقّن ثلاث طالبات متغطرسات فن الأناقة، بينما يطلب \"غوتليب\" و\"ليكسي\" منه أن يروّج لمشروبهما الجديد.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 74044,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 80152168,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Hamptons Water Magic",
+      "tmdb_name_en": "Hamptons Water Magic",
+      "tmdb_air_date": "2017-09-22",
+      "ar_name": "سحر الماء الريفيّ",
+      "ar_overview": "يذهب \"كاز\" إلى \"هامبتونز\" على إثر أنباء مقلقة لتسوية بعض الأمور العائلية. وفي أثناء مهمته، يكتشف أن هناك ما لا يعرفه عن \"تشارلز\".",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 74044,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 80152169,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "The Russians? Exactly, the Soviets.",
+      "tmdb_name_en": "The Russians? Exactly, the Soviets.",
+      "tmdb_air_date": "2017-09-22",
+      "ar_name": "الروس؟ تمامًا، السوفييت.",
+      "ar_overview": "يكتشف \"كاز\" أن إبعاد سائق الاتحاد السوفييتي في سباق \"الجائزة الكبرى\" عن المشاكل هو أمر صعب للغاية، بينما يقدّم \"أركانجيلو\" عربون سلام.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 74044,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 80152170,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "I'm Starting to Think Neo Yokio's Not the Greatest City in the World",
+      "tmdb_name_en": "I'm Starting to Think Neo Yokio's Not the Greatest City in the World",
+      "tmdb_air_date": "2017-09-22",
+      "ar_name": "بدأت أقتنع بأن نيو يوكيو ليست أروع مدينة في العالم",
+      "ar_overview": "يتعهّد \"كاز\" وأصدقاؤه بمساعدة \"هيلينا\" على الهرب من براثن \"المستشار\"، لكن يعقّد سباق \"الجائزة الكبرى\" هروبهم.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

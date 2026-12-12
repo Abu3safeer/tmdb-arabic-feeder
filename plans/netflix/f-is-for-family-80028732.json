@@ -1,0 +1,830 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "f-is-for-family-80028732",
+  "netflix_id": "80028732",
+  "netflix_title_en": "F is for Family",
+  "netflix_title_ar": "",
+  "tmdb_tv": 63522,
+  "tmdb_name": "F is for Family",
+  "tmdb_popularity": 20.0027,
+  "tmdb_genres": [
+    "Comedy",
+    "Animation"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:04:45+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 44,
+    "disagree": 0,
+    "comparable": 44,
+    "pairs": 44,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 44,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 44,
+    "mapped": 44
+  },
+  "entries": [
+    {
+      "tmdb_tv": 63522,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 80028553,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "The Bleedin’ in Sweden",
+      "tmdb_name_en": "The Bleedin' in Sweden",
+      "tmdb_air_date": "2015-12-18",
+      "ar_name": "التلفاز لا يعمل!",
+      "ar_overview": "في مسعى \"فرانك\" اليائس لمنع الأصدقاء من مشاهده الملاكمة في منزل جيرانه، يعدهم بالتجربة على شاشة أكبر، والآن يجب أن يفي بوعده.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63522,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 80028554,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Saturday Bloody Saturday",
+      "tmdb_name_en": "Saturday Bloody Saturday",
+      "tmdb_air_date": "2015-12-18",
+      "ar_name": "السبت المشؤوم",
+      "ar_overview": "محاولة \"فرانك\" تلقين \"كيفين\" درسًا عن الاحترام تنتهي بعواقب وخيمة، بينما تحوّل \"مورين\" مجالسة الأطفال إلى كابوس بالنسبة لـ \"بيل\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63522,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 80028555,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "The Trough",
+      "tmdb_name_en": "The Trough",
+      "tmdb_air_date": "2015-12-18",
+      "ar_name": "فرانك في ورطة",
+      "ar_overview": "يكوّن \"فرانك\" صداقة قوية في مباراة كرة قدم، بينما يثير انتقاله إلى الإدارة المشاكل مع زملائه القدامى في العمل.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63522,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 80028556,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "'F' is for Halloween",
+      "tmdb_name_en": "'F' is for Halloween",
+      "tmdb_air_date": "2015-12-18",
+      "ar_name": "ع تعني عيد الهالووين",
+      "ar_overview": "حين يحبط \"فرانك\" سرًا فرصة \"سو\" في الحصول على وظيفة حقيقية، فيصبح عيد الهالوين مليء بالخدع دون هدايا، بينما يخشى \"بيل\" من ارتداء زيّه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63522,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 80028557,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Bill Murphy’s Day Off",
+      "tmdb_name_en": "Bill Murphy's Day Off",
+      "tmdb_air_date": "2015-12-18",
+      "ar_name": "يوم إجازة بيل مورفي",
+      "ar_overview": "هجوم \"بيل\" المفاجئ على المتنمّر المقيم في الحي يرتدّ عليه بصورة سيئة، وعلى \"فرانك\" أن يتنازل عن كرامته للوفاء بوعده لـ \"كيفين\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63522,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 80028558,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "O Holy Moly Night",
+      "tmdb_name_en": "O Holy Moly Night",
+      "tmdb_air_date": "2015-12-18",
+      "ar_name": "يا لها من ليلة!",
+      "ar_overview": "تتحول عشية عيد الميلاد إلى فوضًى حين تفشل صفقة \"فرانك\" في منع حدوث إضراب في اللحظة الأخيرة، ومهمة \"بيل\" كخادم المذبح تثير المشاكل.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63522,
+      "season": 2,
+      "episode": 1,
+      "netflix_episode_id": 80124511,
+      "nf_season": 2,
+      "nf_episode": 1,
+      "nf_title_en": "Heavy Sledding",
+      "tmdb_name_en": "Heavy Sledding",
+      "tmdb_air_date": "2017-05-30",
+      "ar_name": "ظروف معاكسة",
+      "ar_overview": "بينما يتملّك الحزن من \"فرانك\" على وظيفته الضائعة، تحاول \"سو\" تحسين مزاجه بالذهاب في رحلة تزلّج عائلية، لكنها تجلب المزيد من المتاعب.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63522,
+      "season": 2,
+      "episode": 2,
+      "netflix_episode_id": 80124512,
+      "nf_season": 2,
+      "nf_episode": 2,
+      "nf_title_en": "A Girl Named Sue",
+      "tmdb_name_en": "A Girl Named Sue",
+      "tmdb_air_date": "2017-05-30",
+      "ar_name": "بنت اسمها سو",
+      "ar_overview": "لا يسير اجتماع \"فرانك\" الكبير حسبما توقع، بينما تُصاب \"سو\" بالضجر بسبب حفلات \"بلاست إيه وير\" وتبدأ في التفكير في التغيير.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63522,
+      "season": 2,
+      "episode": 3,
+      "netflix_episode_id": 80124513,
+      "nf_season": 2,
+      "nf_episode": 3,
+      "nf_title_en": "The Liar's Club",
+      "tmdb_name_en": "The Liar's Club",
+      "tmdb_air_date": "2017-05-30",
+      "ar_name": "نادي الكذاب",
+      "ar_overview": "تكتشف \"سو\" جانبًا سيئًا للوظيفة المكتبية، بينما يقبل \"فرانك\" بالذهاب والوقوف في طابور الباحثين عن العمل، ويحصل \"كيفن\" على مكانٍ خاص.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63522,
+      "season": 2,
+      "episode": 4,
+      "netflix_episode_id": 80124514,
+      "nf_season": 2,
+      "nf_episode": 4,
+      "nf_title_en": "Night Shift",
+      "tmdb_name_en": "Night Shift",
+      "tmdb_air_date": "2017-05-30",
+      "ar_name": "الوردية الليلية",
+      "ar_overview": "يحاول \"فرانك\" إثبات نفسه في وظيفة جديدة، ويخطط \"كيفن\" وفرقته لإذاعة أغنيتهم في الراديو، وتخطر فكرة لـ \"سو\" بشان \"بلاست إيه وير\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63522,
+      "season": 2,
+      "episode": 5,
+      "netflix_episode_id": 80124515,
+      "nf_season": 2,
+      "nf_episode": 5,
+      "nf_title_en": "Breaking Bill",
+      "tmdb_name_en": "Breaking Bill",
+      "tmdb_air_date": "2017-05-30",
+      "ar_name": "قهر بيل",
+      "ar_overview": "تثير أحلام \"كيفن\" بالشهرة المتاعب في المنزل، وتثير عقبة تحدث في اليوم السابق لتجارب الهوكي غضب \"بيل\"، بينما تقدّم \"سو\" عرضًا ضخمًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63522,
+      "season": 2,
+      "episode": 6,
+      "netflix_episode_id": 80124516,
+      "nf_season": 2,
+      "nf_episode": 6,
+      "nf_title_en": "This Is Not Good",
+      "tmdb_name_en": "This Is Not Good",
+      "tmdb_air_date": "2017-05-30",
+      "ar_name": "هذا ليس بجيّدٍ",
+      "ar_overview": "يذهب \"فرانك\" مرة أخرى إلى المطار بسبب وظيفته، ويستعدّ \"كيفن\" لموعد رومانسي مع \"فتاة قصّ الشعر\" ويشكف \"بيل\" عن طرقه الإجرامية الجديدة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63522,
+      "season": 2,
+      "episode": 7,
+      "netflix_episode_id": 80124517,
+      "nf_season": 2,
+      "nf_episode": 7,
+      "nf_title_en": "Fight Night",
+      "tmdb_name_en": "Fight Night",
+      "tmdb_air_date": "2017-05-30",
+      "ar_name": "ليلة القتال",
+      "ar_overview": "تلتقي \"سو\" بملكة \"بلاست إيه وير\" وتخطط لقضاء ليلة رومانسية مع \"فرانك\" في الخارج، لكن مكالمة من مدرسة \"مورين\" تؤدي لانهيار عائلي.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63522,
+      "season": 2,
+      "episode": 8,
+      "netflix_episode_id": 80124518,
+      "nf_season": 2,
+      "nf_episode": 8,
+      "nf_title_en": "F Is for Fixing It",
+      "tmdb_name_en": "F Is for Fixing It",
+      "tmdb_air_date": "2017-05-30",
+      "ar_name": "إصلاح الأمر",
+      "ar_overview": "يحاول \"فرانك\" و \"سو\" مناقشة بعض الأمور، ويدمر الشعور بالذنب \"كيفن\" بسبب الحادث في بيت \"فيك\"، ويقابل \"بيل\" عدوه القديم وجهًا لوجه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63522,
+      "season": 2,
+      "episode": 9,
+      "netflix_episode_id": 80124519,
+      "nf_season": 2,
+      "nf_episode": 9,
+      "nf_title_en": "Pray Away",
+      "tmdb_name_en": "Pray Away",
+      "tmdb_air_date": "2017-05-30",
+      "ar_name": "صلِّ بعيدًا",
+      "ar_overview": "تؤدي خلوة بين الزوجين إلى لحظة مكاشفة بين \"سو\" و \"فرانك\"، ويرسم \"بيل\" و \"فيليب\" خطة للتعامل مع \"جيمي\"، ويزخر حفل \"فيك\" بالمفاجآت.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63522,
+      "season": 2,
+      "episode": 10,
+      "netflix_episode_id": 80124520,
+      "nf_season": 2,
+      "nf_episode": 10,
+      "nf_title_en": "Landing the Plane",
+      "tmdb_name_en": "Landing the Plane",
+      "tmdb_air_date": "2017-05-30",
+      "ar_name": "الهبوط بالطائرة",
+      "ar_overview": "تستعدّ \"سو\" للحظة الكبرى في اجتماع حملة الأسهم، بينما ينصب \"فرانك\" وأصدقاؤه فخًا لـ \"سكوب\"... لكن الأحداث تأخذ منحًى مثيرًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63522,
+      "season": 3,
+      "episode": 1,
+      "netflix_episode_id": 80185155,
+      "nf_season": 3,
+      "nf_episode": 1,
+      "nf_title_en": "Are You Ready for the Summer?",
+      "tmdb_name_en": "Are You Ready for the Summer?",
+      "tmdb_air_date": "2018-11-30",
+      "ar_name": "أمستعدّون للإجازة الصّيفيّة؟",
+      "ar_overview": "تبدأ عائلة \"ميرفي\" العطلة الصيفية برحلة إلى البلدة لحضور موكب \"يوم الذكرى\"، حيث تُخيّم مشاعر الاستياء والخوف الدفين بشأن الطفل الجديد.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63522,
+      "season": 3,
+      "episode": 2,
+      "netflix_episode_id": 80198775,
+      "nf_season": 3,
+      "nf_episode": 2,
+      "nf_title_en": "Paul Lynde to Block",
+      "tmdb_name_en": "Paul Lynde to Block",
+      "tmdb_air_date": "2018-11-30",
+      "ar_name": "توقّف عند الحيّ",
+      "ar_overview": "تتبدد آمال \"سو\" بقضاء ليلة رومانسية مع \"فرانك\" في سينما السيارات حين يُحضر الجيران الجدد، ويكشف أعضاء فرقة \"كيفن\" الموسيقية عن مفاجأة مذهلة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63522,
+      "season": 3,
+      "episode": 3,
+      "netflix_episode_id": 80198776,
+      "nf_season": 3,
+      "nf_episode": 3,
+      "nf_title_en": "The Stinger",
+      "tmdb_name_en": "The Stinger",
+      "tmdb_air_date": "2018-11-30",
+      "ar_name": "الانتصاب",
+      "ar_overview": "بينما تتخيل \"سو\" اختراعها الجديد، يبدأ \"كيفن\" المدرسة الصيفية. وفي ظل معاناة \"بيل\" من حادث مؤسف خطير في المسبح، تثير ترقية التوتر في المطار.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63522,
+      "season": 3,
+      "episode": 4,
+      "netflix_episode_id": 80198777,
+      "nf_season": 3,
+      "nf_episode": 4,
+      "nf_title_en": "Mr. Murphy's Wild Ride",
+      "tmdb_name_en": "Mr. Murphy's Wild Ride",
+      "tmdb_air_date": "2018-11-30",
+      "ar_name": "رحلة السّيّد ميرفي الجامحة",
+      "ar_overview": "فيما يبدأ الأصدقاء ببناء غرفة الرضيع، يصطحب \"تشيت\" \"فرانك\" في نزهة لا تُنسى إلى قاعدة القوّات الجوّيّة، ويصبّ \"فيليب\" الغيور غضبه على \"بيل\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63522,
+      "season": 3,
+      "episode": 5,
+      "netflix_episode_id": 80198778,
+      "nf_season": 3,
+      "nf_episode": 5,
+      "nf_title_en": "Battle of the Sexes",
+      "tmdb_name_en": "Battle of the Sexes",
+      "tmdb_air_date": "2018-11-30",
+      "ar_name": "معركة الجنسين",
+      "ar_overview": "بينما تسضيف \"سو\" مجموعة اختبار ساحقة لتقييم جهاز \"فوركونشلا\"، يحاول \"فرانك\" إبعاد \"فيك\" عن التقرب من \"تشيت\" ويتسلل \"بيل\" ليخرج مع \"بريدجيت\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63522,
+      "season": 3,
+      "episode": 6,
+      "netflix_episode_id": 80198779,
+      "nf_season": 3,
+      "nf_episode": 6,
+      "nf_title_en": "Punch Drunk",
+      "tmdb_name_en": "Punch Drunk",
+      "tmdb_air_date": "2018-11-30",
+      "ar_name": "مشروب بانش",
+      "ar_overview": "لا يسع \"فرانك\" الانتظار حتى 4 يوليو ليحتفل مع صديقه الجديد، لكن التوترات المتصاعدة بين \"تشيت\" و\"سو\" تؤدي لإطلاق نوع خاطئ من الألعاب النارية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63522,
+      "season": 3,
+      "episode": 7,
+      "netflix_episode_id": 80198780,
+      "nf_season": 3,
+      "nf_episode": 7,
+      "nf_title_en": "Summer Vacation",
+      "tmdb_name_en": "Summer Vacation",
+      "tmdb_air_date": "2018-11-30",
+      "ar_name": "العطلة الصّيفيّة",
+      "ar_overview": "تأخذ رحلة العائلة الصيفية إلى أحد الأكواخ المُطلّة على البحيرة مسارًا مُربكًا واحدًا تلو الآخر، ويسترجع \"كيفن\" إحدى لحظات طفولته المأساوية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63522,
+      "season": 3,
+      "episode": 8,
+      "netflix_episode_id": 80198781,
+      "nf_season": 3,
+      "nf_episode": 8,
+      "nf_title_en": "It's In His Blood",
+      "tmdb_name_en": "It's In His Blood",
+      "tmdb_air_date": "2018-11-30",
+      "ar_name": "هذا يجري في دمه",
+      "ar_overview": "تؤدي مفاجأة غير مرغوب فيها إلى انهيار صداقة \"فرانك\" مع \"تشيت\". وتستعدّ \"مورين\" و\"فيليب\" لحدثهما المهمّ، ويزيد انفصال \"بيل\" الأمور سوءًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63522,
+      "season": 3,
+      "episode": 9,
+      "netflix_episode_id": 80198782,
+      "nf_season": 3,
+      "nf_episode": 9,
+      "nf_title_en": "Frank the Father",
+      "tmdb_name_en": "Frank the Father",
+      "tmdb_air_date": "2018-11-30",
+      "ar_name": "الأب فرانك",
+      "ar_overview": "عقب دفع كفالة \"كيفن\"، يحاول \"فرانك\" أن يسلك نهجًا أبويًّا جديدًا، بينما تواجه شهرة \"مورين\" في التلفاز عقبة كبيرة، ويتّخذ \"بيل\" قرارًا مهمًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63522,
+      "season": 3,
+      "episode": 10,
+      "netflix_episode_id": 80198783,
+      "nf_season": 3,
+      "nf_episode": 10,
+      "nf_title_en": "Bill Murphy's Night Off",
+      "tmdb_name_en": "Bill Murphy's Night Off",
+      "tmdb_air_date": "2018-11-30",
+      "ar_name": "ليلة بيل ميرفي",
+      "ar_overview": "بينما تجوب عائلة \"ميرفي\" وجيرانهم المدينة، يخرج \"بيل\" من محنة مُروعة ليدخل في أخرى. وتتحول مناظرة \"روزي\" إلى مُهمّة إنقاذ.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63522,
+      "season": 4,
+      "episode": 1,
+      "netflix_episode_id": 81043905,
+      "nf_season": 4,
+      "nf_episode": 1,
+      "nf_title_en": "Father Confessor",
+      "tmdb_name_en": "Father Confessor",
+      "tmdb_air_date": "2020-06-12",
+      "ar_name": "قسّ الاعتراف",
+      "ar_overview": "يفقد \"فرانك\" صوابه وتنتهي به الحال على كرسي الاعتراف بسبب زيارة مفاجئة من والده المجافي له... ولكن ما الذي أوصله إلى تلك الحالة؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63522,
+      "season": 4,
+      "episode": 2,
+      "netflix_episode_id": 81043906,
+      "nf_season": 4,
+      "nf_episode": 2,
+      "nf_title_en": "Nothing Is Impossible",
+      "tmdb_name_en": "Nothing Is Impossible",
+      "tmdb_air_date": "2020-06-12",
+      "ar_name": "لا شيء مستحيل",
+      "ar_overview": "في ليلة العودة إلى المدرسة، ينفعل \"فرانك\" حين يستحضر ذكريات مسرحية الصف الرابع، وتكافح \"سو\" لإدراج \"كيفن\" في برنامج خاصّ لـ\"غير المميزين\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63522,
+      "season": 4,
+      "episode": 3,
+      "netflix_episode_id": 81043907,
+      "nf_season": 4,
+      "nf_episode": 3,
+      "nf_title_en": "Bring Me a Tooth",
+      "tmdb_name_en": "Bring Me a Tooth",
+      "tmdb_air_date": "2020-06-12",
+      "ar_name": "أحضر لي سنًّا",
+      "ar_overview": "يجد \"فرانك\" صعوبة في الوفاء بوعديه تجاه \"بيل\" و\"مورين\"، فيما يلقى \"فيك\" مفاجأة غير سارّة في يومه الأوّل حين يعود إلى العمل في محطّة الإذاعة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63522,
+      "season": 4,
+      "episode": 4,
+      "netflix_episode_id": 81043908,
+      "nf_season": 4,
+      "nf_episode": 4,
+      "nf_title_en": "The 'B' Word",
+      "tmdb_name_en": "The 'B' Word",
+      "tmdb_air_date": "2020-06-12",
+      "ar_name": "الكلمة التي تبدأ بالطاء",
+      "ar_overview": "تزداد \"سو\" إحباطًا بسبب موعد الغداء، ويكتشف \"بيل\" جانبًا مختلفًا من شخصية جدّه، فيما يعرض \"فيك\" اليائس تسجيل أغنية فرقة \"كيفن\" وإذاعتها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63522,
+      "season": 4,
+      "episode": 5,
+      "netflix_episode_id": 81043909,
+      "nf_season": 4,
+      "nf_episode": 5,
+      "nf_title_en": "Just Breathe",
+      "tmdb_name_en": "Just Breathe",
+      "tmdb_air_date": "2020-06-12",
+      "ar_name": "نفس عميق",
+      "ar_overview": "بينما يتعامل \"فرانك\" وأبوه مع مشكلة طارئة في المطار، تقضي \"سو\" ليلة مزعجة في المستشفى، ويتعرّض \"بيل\" للضرب المبرح في ملعب الهوكي.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63522,
+      "season": 4,
+      "episode": 6,
+      "netflix_episode_id": 81043910,
+      "nf_season": 4,
+      "nf_episode": 6,
+      "nf_title_en": "Come to Papa",
+      "tmdb_name_en": "Come to Papa",
+      "tmdb_air_date": "2020-06-12",
+      "ar_name": "أب وابن على وفاق",
+      "ar_overview": "يواجه عهد \"فرانك\" بأن يكون أبًا وزوجًا أفضل اختبارًا حقيقيًا عبر سلسلة من الكوارث المتوالية، وتنتهي به الحال بانهيارٍ مروّع في صف \"لاماز\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63522,
+      "season": 4,
+      "episode": 7,
+      "netflix_episode_id": 81043911,
+      "nf_season": 4,
+      "nf_episode": 7,
+      "nf_title_en": "R Is For Rosie",
+      "tmdb_name_en": "R Is For Rosie",
+      "tmdb_air_date": "2020-06-12",
+      "ar_name": "روزي والمنصب الجديد",
+      "ar_overview": "يتوق \"روزي\" لترك بصمة كعضو في البلدية، فيتوجّه إلى \"مجلس المدينة\"، ليُفاجأ بأن العمدة الفاسد لديه خططته الخاصّة للحيّ الثاني عشر.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63522,
+      "season": 4,
+      "episode": 8,
+      "netflix_episode_id": 81043912,
+      "nf_season": 4,
+      "nf_episode": 8,
+      "nf_title_en": "Murphy & Son",
+      "tmdb_name_en": "Murphy & Son",
+      "tmdb_air_date": "2020-06-12",
+      "ar_name": "ميرفي وابنه",
+      "ar_overview": "يرفع الحظّ السعيد من معنويّات عائلة \"ميرفي\"، لكن نزهتهم لحضور مسرحية الصف الرابع تأتي بموجة جديدة من الفوضى... فإلى أي حدّ ستصل الأمور؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63522,
+      "season": 4,
+      "episode": 9,
+      "netflix_episode_id": 81043913,
+      "nf_season": 4,
+      "nf_episode": 9,
+      "nf_title_en": "Land Ho!",
+      "tmdb_name_en": "Land Ho!",
+      "tmdb_air_date": "2020-06-12",
+      "ar_name": "ها قد وصلنا!",
+      "ar_overview": "يتوجّه \"فرانك\" وطاقم \"موهيكان\" إلى \"كليفلاند\" لدورة حول الأشعّة السينية، ويغيّر \"فيك\" من \"كيفن\" والفرقة بشكل مُلفت لأجل احتفال \"كوييزتوبر\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63522,
+      "season": 4,
+      "episode": 10,
+      "netflix_episode_id": 81043914,
+      "nf_season": 4,
+      "nf_episode": 10,
+      "nf_title_en": "Baby, Baby, Baby",
+      "tmdb_name_en": "Baby, Baby, Baby",
+      "tmdb_air_date": "2020-06-12",
+      "ar_name": "طفل! طفل! طفل!",
+      "ar_overview": "بينما تنطلق \"سو\" في رحلة مشؤومة إلى المستشفى، يهرع \"فرانك\" ليستقلّ طائرة للعودة إلى الوطن ويتعهّد بتصفية الأمور مع والده نهائيًا وإلى الأبد.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63522,
+      "season": 5,
+      "episode": 1,
+      "netflix_episode_id": 81323630,
+      "nf_season": 5,
+      "nf_episode": 1,
+      "nf_title_en": "The Mahogany Fortress",
+      "tmdb_name_en": "The Mahogany Fortress",
+      "tmdb_air_date": "2021-11-25",
+      "ar_name": "قلعة الماهوغني",
+      "ar_overview": "في جنازة عائلية، يتعامل \"فرانك\" مع مشاعر مكبوتة، وتصادق \"مورين\" محنّط جثث. أمّا \"بيل\"، فيكتشف بأنّ الطقوس الأخيرة يمكنها محو أيّ خطيئة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63522,
+      "season": 5,
+      "episode": 2,
+      "netflix_episode_id": 81323631,
+      "nf_season": 5,
+      "nf_episode": 2,
+      "nf_title_en": "The Rustvale Massacre",
+      "tmdb_name_en": "The Rustvale Massacre",
+      "tmdb_air_date": "2021-11-25",
+      "ar_name": "مذبحة راستفيل",
+      "ar_overview": "بينما تحاول \"سو\" التوسّط لوفاقٍ مع أبيها، يلتقي \"فرانك\" إدارة الخطوط الجوّية الجديدة، و يتورّط \"بيل\" و\"مورين\" في المتاعب أثناء رحلة ميدانية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63522,
+      "season": 5,
+      "episode": 3,
+      "netflix_episode_id": 81323632,
+      "nf_season": 5,
+      "nf_episode": 3,
+      "nf_title_en": "Blind Alley",
+      "tmdb_name_en": "Blind Alley",
+      "tmdb_air_date": "2021-11-25",
+      "ar_name": "مسار خاطئ",
+      "ar_overview": "تجوب \"سو\" الحانات بحثًا عن أخيها، ويُمضي \"بيل\" أيّام السبت في برنامج للشرطة، في حين يزداد تعلّق \"كيفن\" بـ\"أليس\" حين يعلم بأمر حبيبها السابق.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63522,
+      "season": 5,
+      "episode": 4,
+      "netflix_episode_id": 81323633,
+      "nf_season": 5,
+      "nf_episode": 4,
+      "nf_title_en": "Thank You So Much",
+      "tmdb_name_en": "Thank You So Much",
+      "tmdb_air_date": "2021-11-25",
+      "ar_name": "شكرًا جزيلًا لك",
+      "ar_overview": "في عيد الشكر، تشعر \"سو\" بالتوتّر من زيارة عائلتها، ويتوسّل \"فيك\" طالبًا مساعدة جيرانه في تهدئة الطفل، فيما يتعرّض حلم \"بوب\" الكبير إلى نكسة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63522,
+      "season": 5,
+      "episode": 5,
+      "netflix_episode_id": 81323634,
+      "nf_season": 5,
+      "nf_episode": 5,
+      "nf_title_en": "The Searchers",
+      "tmdb_name_en": "The Searchers",
+      "tmdb_air_date": "2021-11-25",
+      "ar_name": "الجميع يبحث عن مبتغاه",
+      "ar_overview": "حين يتملّص \"فرانك\" من يوم عائلي ليجوب المدينة بحثًا عن الصندوق 16، تذهب \"سو\" إلى حفلة في بيت \"فيك\"، ويستمتع \"بيل\" ورفاقه بمزايا حياة الشرطة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63522,
+      "season": 5,
+      "episode": 6,
+      "netflix_episode_id": 81323635,
+      "nf_season": 5,
+      "nf_episode": 6,
+      "nf_title_en": "Screw Ups",
+      "tmdb_name_en": "Screw Ups",
+      "tmdb_air_date": "2021-11-25",
+      "ar_name": "الفاشلون",
+      "ar_overview": "تأخذ \"سو\" \"مورين\" إلى الكنيسة لعلاج هوسها بأمور ما وراء الطبيعة، ويحدّث \"فرانك\" \"بيل\" أخيرًا بشأن الجنس، ويفضي \"كيفن\" بما في قلبه لـ\"سموكي\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63522,
+      "season": 5,
+      "episode": 7,
+      "netflix_episode_id": 81323636,
+      "nf_season": 5,
+      "nf_episode": 7,
+      "nf_title_en": "A Very Merry F***ing Christmas",
+      "tmdb_name_en": "A Very Merry F***ing Christmas",
+      "tmdb_air_date": "2021-11-25",
+      "ar_name": "عيد ميلاد مجيد",
+      "ar_overview": "ينغمس \"فرانك\" في مشروع يخصّ العمل بعد أن ألهمته كلمات والده، وتؤسّس \"سو\" مشروعًا جديدًا، فيما يتخطّى المحافظ حدوده في نزاعه مع \"روزي\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63522,
+      "season": 5,
+      "episode": 8,
+      "netflix_episode_id": 81323637,
+      "nf_season": 5,
+      "nf_episode": 8,
+      "nf_title_en": "Bye Bye, Frankie",
+      "tmdb_name_en": "Bye Bye, Frankie",
+      "tmdb_air_date": "2021-11-25",
+      "ar_name": "وداعًا يا فرانكي",
+      "ar_overview": "بينما تتوافد البلدة إلى المطار لحضور العرض الكبير عشيّة عيد الميلاد، يجاهد \"فرانك\" للحفاظ على مسار الحدث، فيما يخطّط \"روزي\" لكشف المحافظ.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,869 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "the-boss-baby-back-in-business-80178943",
+  "netflix_id": "80178943",
+  "netflix_title_en": "The Boss Baby: Back in Business",
+  "netflix_title_ar": "",
+  "tmdb_tv": 77606,
+  "tmdb_name": "The Boss Baby: Back in Business",
+  "tmdb_popularity": 20.4029,
+  "tmdb_genres": [
+    "Animation",
+    "Action & Adventure",
+    "Comedy",
+    "Kids",
+    "Sci-Fi & Fantasy"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:05:37+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 48,
+    "disagree": 0,
+    "comparable": 49,
+    "pairs": 49,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 46,
+    "already_on_tmdb": 3,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 49,
+    "mapped": 49
+  },
+  "entries": [
+    {
+      "tmdb_tv": 77606,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 80178791,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Formula for Menace:  A Dekker Moonboots Mystery",
+      "tmdb_name_en": "Formula for Menace: A Dekker Moonboots Mystery",
+      "tmdb_air_date": "2018-04-06",
+      "ar_name": "تركيبة خطيرة: لغز لديكر مون بوتس",
+      "ar_overview": "يتدخل مُحقق الفضاء \"ديكر مون بوتس\"، شخصية \"تيم\" البديلة، لحلّ لغز في شركة \"بيبي كورب\"، وتبرهن الدلائل المتزايدة على أنه عمل مدبّر من الداخل.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 77606,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 80178792,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Monster Machine",
+      "tmdb_name_en": "Monster Machine",
+      "tmdb_air_date": "2018-04-06",
+      "ar_name": "المتوحشون",
+      "ar_overview": "يُدخل الفريق الميداني أحد أعضائه في \"مسابقة أجمل بامبينو\" للتأكد من أن الفائز هو شخص تثق به \"بيبي كورب\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 77606,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 80178793,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "The Constipation Situation",
+      "tmdb_name_en": "The Constipation Situation",
+      "tmdb_air_date": "2018-04-06",
+      "ar_name": "مشكلة إمساك",
+      "ar_overview": "يضطر \"الطفل الزعيم\" المصاب بالإمساك إلى أخذ إجازة مرضية عندما تضطرب أمعاؤه ولا يستطيع التغوط، فتؤول مسؤولية الأمور إلى \"تيم\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 77606,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 80178794,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "The Boss Babysitter",
+      "tmdb_name_en": "The Boss Babysitter",
+      "tmdb_air_date": "2018-04-06",
+      "ar_name": "الجليسة الزعيمة",
+      "ar_overview": "يمكث الشقيقان في المنزل مع جليسة الأطفال حين يخرج والداهما ليلًا. أما \"الطفل الزعيم\" فيحاول أن يجعلها تبدو سيئة... ولكنها حقًا بارعة للغاية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 77606,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 80178795,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "Into the Belly of the Den of the House of the Nest of Cats",
+      "tmdb_name_en": "Into the Belly of the Den of the House of the Nest of Cats",
+      "tmdb_air_date": "2018-04-06",
+      "ar_name": "داخل المنزل المظلم المخيف المليء بالقطط",
+      "ar_overview": "بينما يعمل \"تيم\" لوقت إضافي لتقديم المساعدة في الحي، تنطلق \"ستيسي\" و\"الطفل الزعيم\" متخفيين لإنقاذ \"جيمبو\" من منزل يعجّ بالهررة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 77606,
+      "season": 1,
+      "episode": 9,
+      "netflix_episode_id": 80178796,
+      "nf_season": 1,
+      "nf_episode": 9,
+      "nf_title_en": "Spirit Day",
+      "tmdb_name_en": "Spirit Day",
+      "tmdb_air_date": "2018-04-06",
+      "ar_name": "يوم الروح المعنوية",
+      "ar_overview": "يتأهّب الفريق لمنع المدير التنفيذيّ \"الطفل أبو خدود\" من الفوز بمسابقة يوم الرُّوح المعنوية بعد التلاعب بنتائجها... فلا أحد يحبّ المتنمّرين.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 77606,
+      "season": 1,
+      "episode": 10,
+      "netflix_episode_id": 80178797,
+      "nf_season": 1,
+      "nf_episode": 10,
+      "nf_title_en": "Par Avion",
+      "tmdb_name_en": "Par Avion",
+      "tmdb_air_date": "2018-04-06",
+      "ar_name": "في الطائرة",
+      "ar_overview": "تصبح إجازة العائلة المجانية مكلفة عندما يُكلف \"تيم\" بالحفاظ على هدوء طائرة على متنها كثير من الأطفال في رحلة إلى باريس، ومدتها ثماني ساعات.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 77606,
+      "season": 1,
+      "episode": 11,
+      "netflix_episode_id": 80178798,
+      "nf_season": 1,
+      "nf_episode": 11,
+      "nf_title_en": "Cat Cop!",
+      "tmdb_name_en": "Cat Cop!",
+      "tmdb_air_date": "2018-04-06",
+      "ar_name": "شُرْقِط",
+      "ar_overview": "يقابل آل \"تيمبلتون\" القطة \"شُرهرة\" التي تربطها علاقة مع \"بوتسي كاليكو\" الشرير الماكر، كما يبرع \"تيم\" في فنّ التفاوض.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 77606,
+      "season": 1,
+      "episode": 12,
+      "netflix_episode_id": 80178799,
+      "nf_season": 1,
+      "nf_episode": 12,
+      "nf_title_en": "Hang in There, Baby",
+      "tmdb_name_en": "Hang in There, Baby",
+      "tmdb_air_date": "2018-04-06",
+      "ar_name": "تمسّك يا عزيزي",
+      "ar_overview": "بعد قضاء ساعات في الاقتحام لإنقاذ وظيفة \"الطفل الزعيم\" يتحوّل \"تيم\" صاحب أعمال الخير إلى \"تيم تيمبلتون الشجاع: طليق\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 77606,
+      "season": 1,
+      "episode": 13,
+      "netflix_episode_id": 80179000,
+      "nf_season": 1,
+      "nf_episode": 13,
+      "nf_title_en": "Six Well-Placed Kittens",
+      "tmdb_name_en": "Six Well-Placed Kittens",
+      "tmdb_air_date": "2018-04-06",
+      "ar_name": "ستة قطط في أماكنها",
+      "ar_overview": "بينما تكاد خطة \"بوتسي كاليكو\" أن تنجح، يحشد \"الطفل الزعيم\" رفقة العمل ويطلب منهم أن يهزموا \"كاليكو\" وقططه وينقذوا المدينة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 77606,
+      "season": 2,
+      "episode": 1,
+      "netflix_episode_id": 80178946,
+      "nf_season": 2,
+      "nf_episode": 1,
+      "nf_title_en": "As the Diaper Changes",
+      "tmdb_name_en": "As the Diaper Changes",
+      "tmdb_air_date": "2018-10-12",
+      "ar_name": "التغيير محتّم",
+      "ar_overview": "يعطي مدير \"بيبي كورب\" التنفيذي الجديد مهمة كبيرة لـ\"الطفل الزعيم\"، وتنتقل جدّة \"تيم\" إلى منزلهم، لتجعل الإخوة زملاء في غرفة واحدة مؤقتًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 77606,
+      "season": 2,
+      "episode": 2,
+      "netflix_episode_id": 80178947,
+      "nf_season": 2,
+      "nf_episode": 2,
+      "nf_title_en": "Super Cool Big Kids Inc.",
+      "tmdb_name_en": "Super Cool Big Kids Inc.",
+      "tmdb_air_date": "2018-10-12",
+      "ar_name": "شركة الأولاد الرائعين جدًا المتحدة",
+      "ar_overview": "بعد إعلان الحرب على المسنّين، يركّز \"الطفل الزعيم\" جهود الفريق الميداني على \"فريدريك إستيس\"، فيما يطلق \"تيم\" شركته للأولاد الكبار.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 77606,
+      "season": 2,
+      "episode": 3,
+      "netflix_episode_id": 80178948,
+      "nf_season": 2,
+      "nf_episode": 3,
+      "nf_title_en": "P.U.",
+      "tmdb_name_en": "P.U.",
+      "tmdb_air_date": "2018-10-12",
+      "ar_name": "الناقلون",
+      "ar_overview": "حين يحوّل كبير علماء \"بيبي كورب\" خطأً المصل المضاد للرائحة الكريهة إلى معزز رائحة كريهة، يحتاج \"الطفل الزعيم\" إلى مساعدة \"تيم\" لتعطير الجوّ.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 77606,
+      "season": 2,
+      "episode": 4,
+      "netflix_episode_id": 80178949,
+      "nf_season": 2,
+      "nf_episode": 4,
+      "nf_title_en": "Hush, Little Baby",
+      "tmdb_name_en": "Hush, Little Baby",
+      "tmdb_air_date": "2018-10-12",
+      "ar_name": "اسكت يا صغيري",
+      "ar_overview": "تُشعل رحلة بريئة إلى المكتبة لحضور ساعة قراءة القصص للأطفال حربًا لبسط النفوذ بين \"بيبيدوم\" و\"فريدريك إستيس\" وزملائه من \"اتحاد القدماء\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 77606,
+      "season": 2,
+      "episode": 5,
+      "netflix_episode_id": 80178950,
+      "nf_season": 2,
+      "nf_episode": 5,
+      "nf_title_en": "Night of the Frodarg",
+      "tmdb_name_en": "Night of the Frodarg",
+      "tmdb_air_date": "2018-10-12",
+      "ar_name": "ليلة الضفدعور",
+      "ar_overview": "في ليلةٍ عاصفة ظلماء، ينصب \"تيم\" والطفل الزعيم فخاخًا لتهديدين مختلفين تمامًا: وحش أسطوري وعميل لـ\"شركة الجراء\" اسمه الكلب \"باغ\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 77606,
+      "season": 2,
+      "episode": 6,
+      "netflix_episode_id": 80178951,
+      "nf_season": 2,
+      "nf_episode": 6,
+      "nf_title_en": "Fugitive's Day Out",
+      "tmdb_name_en": "Fugitive's Day Out",
+      "tmdb_air_date": "2018-10-12",
+      "ar_name": "طريد العدالة",
+      "ar_overview": "بعد تلفيق تهمة التسريب من \"شركة الجراء\" لـ\"الطفل الزعيم\"، ينطلق هاربًا ويواجه وجهًا لوجه خصمًا قديمًا من الشركة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 77606,
+      "season": 2,
+      "episode": 7,
+      "netflix_episode_id": 80178952,
+      "nf_season": 2,
+      "nf_episode": 7,
+      "nf_title_en": "El Apasionado Negocio de la Niñera",
+      "tmdb_name_en": "The Passionate Nanny Business",
+      "tmdb_air_date": "2018-10-12",
+      "ar_name": "مربية الصغار",
+      "ar_overview": "عندما يحتكر \"فريدريك إستيس\" وأصدقاؤه مواهب \"ماريسول\" لرعاية الكبار، يتّحد \"الطفل الزعيم\" و\"تيم\" لاستعادة جليستهما.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 77606,
+      "season": 2,
+      "episode": 8,
+      "netflix_episode_id": 80178953,
+      "nf_season": 2,
+      "nf_episode": 8,
+      "nf_title_en": "Plushythingy",
+      "tmdb_name_en": "Plushythingy",
+      "tmdb_air_date": "2018-10-12",
+      "ar_name": "اللعبة المخملية",
+      "ar_overview": "يُغرِق \"اتحاد القدماء\" السوق بدمية جديدة مزغّبة بشكلٍ لا يقاوم تجعل الأطفال يُعجبون بها... ربما أكثر من اللازم.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 77606,
+      "season": 2,
+      "episode": 9,
+      "netflix_episode_id": 80178954,
+      "nf_season": 2,
+      "nf_episode": 9,
+      "nf_title_en": "Number One Problem",
+      "tmdb_name_en": "Number One Problem",
+      "tmdb_air_date": "2018-10-12",
+      "ar_name": "المشكلة رقم واحد",
+      "ar_overview": "تجعل إستراتيجية \"جيجي\" للتدرّب على دخول المرحاض \"الطفل الزعيم\" عاريًا، لكنّ \"تيم\" المرعوب يعجز عن التعامل مع عريه طوال الوقت.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 77606,
+      "season": 2,
+      "episode": 10,
+      "netflix_episode_id": 80178955,
+      "nf_season": 2,
+      "nf_episode": 10,
+      "nf_title_en": "Picture Perfect",
+      "tmdb_name_en": "Picture Perfect",
+      "tmdb_air_date": "2018-10-12",
+      "ar_name": "الصورة المثالية",
+      "ar_overview": "مع ابتعاد رجال \"تيمبلتون\" في \"عطلة نهاية أسبوع الأصدقاء\"، تتّحد \"ستيسي\" و\"جيمبو\" لإعادة البطانية إلى مالكها الشرعيّ.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 77606,
+      "season": 2,
+      "episode": 11,
+      "netflix_episode_id": 80178956,
+      "nf_season": 2,
+      "nf_episode": 11,
+      "nf_title_en": "Play It Again, Tim",
+      "tmdb_name_en": "Play It Again, Tim",
+      "tmdb_air_date": "2018-10-12",
+      "ar_name": "اعزفها مجددًا يا تيم!",
+      "ar_overview": "يُلحق والدا \"تيم\" ابنهما بدروس بيانو لبقيّة الصيف، لكنّ \"الطفل الزعيم\" يشكّ في أنّ \"دروس\" \"تيم\" هي جزء من مخطّط أوسع لـ\"فريدريك إستيس\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 77606,
+      "season": 2,
+      "episode": 12,
+      "netflix_episode_id": 80178957,
+      "nf_season": 2,
+      "nf_episode": 12,
+      "nf_title_en": "Research & Development",
+      "tmdb_name_en": "Research & Development",
+      "tmdb_air_date": "2018-10-12",
+      "ar_name": "بحث و تطوير",
+      "ar_overview": "بعد وقوع المصل المضاد للرائحة الكريهة الخاص بـ\"بيبي كورب\" في يد العدو، تُطلق المديرة التنفيذية تحدّيًا لتسليم صيغة جديدة عند الساعة 5 مساءً.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 77606,
+      "season": 2,
+      "episode": 13,
+      "netflix_episode_id": 80178958,
+      "nf_season": 2,
+      "nf_episode": 13,
+      "nf_title_en": "Wrinkles & Stinkles",
+      "tmdb_name_en": "Wrinkles & Stinkles",
+      "tmdb_air_date": "2018-10-12",
+      "ar_name": "تجاعيد وروائح كريهة",
+      "ar_overview": "في أعقاب اكتشاف \"تيم\"، ينتهز \"الطفل الزعيم\" المُنصَّب حديثًا الفرصة ليُظهر لفريقه كيف يبدو القائد الحقيقي.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 77606,
+      "season": 3,
+      "episode": 1,
+      "netflix_episode_id": 81037049,
+      "nf_season": 3,
+      "nf_episode": 1,
+      "nf_title_en": "Bossa Nova",
+      "tmdb_name_en": "Bossa Nova",
+      "tmdb_air_date": "2020-03-16",
+      "ar_name": "زعيم جديد",
+      "ar_overview": "يُطرد \"الطفل الزعيم\" من العمل ويشعر باحتياج شديد إلى التوجيه، فينضمّ إلى مجموعة لعب تحت إشراف عائلي، ولكنه ليس العضو الجديد الوحيد فيها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 77606,
+      "season": 3,
+      "episode": 2,
+      "netflix_episode_id": 81037050,
+      "nf_season": 3,
+      "nf_episode": 2,
+      "nf_title_en": "The Museum Job",
+      "tmdb_name_en": "The Museum Job",
+      "tmdb_air_date": "2020-03-16",
+      "ar_name": "مهمّة المتحف",
+      "ar_overview": "يؤدّي طابور الانتظار الطويل في المتحف أمام حمام العائلات لانخفاض معدّل حبّ الصغار انخفاضًا شديدًا، فهل ينجح الفريق الميداني في حلّ الأزمة؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 77606,
+      "season": 3,
+      "episode": 3,
+      "netflix_episode_id": 81037051,
+      "nf_season": 3,
+      "nf_episode": 3,
+      "nf_title_en": "Ga Ba Goo Ba Ga (The Babblist)",
+      "tmdb_name_en": "Ga Ba Goo Ba Ga (The Babblist)",
+      "tmdb_air_date": "2020-03-16",
+      "ar_name": "غا با غوو با غا (المتواصل)",
+      "ar_overview": "فيما يساعد \"الطفل الزعيم\" \"تيم\" في بيع مجلّاته لأجل جمع التبرّعات للمدرسة، يرغب شخص مريب يدّعي فهم لغة الرضع في تفرقة مجموعة اللعب، لكن لمَ؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 77606,
+      "season": 3,
+      "episode": 4,
+      "netflix_episode_id": 81037052,
+      "nf_season": 3,
+      "nf_episode": 4,
+      "nf_title_en": "The Coo Chi Coup",
+      "tmdb_name_en": "The Coo Chi Coup",
+      "tmdb_air_date": "2020-03-16",
+      "ar_name": "الكو تشي كو",
+      "ar_overview": "تتهيّأ الظروف لتخريب الشركة حين تُرسل \"ستيسي\" \"الطفل الزعيم\" في مهمّة سرّية للإطاحة بمديرة \"بيبي كورب\" الجديدة أثناء عطلة للشركة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 77606,
+      "season": 3,
+      "episode": 5,
+      "netflix_episode_id": 81037054,
+      "nf_season": 3,
+      "nf_episode": 5,
+      "nf_title_en": "Lights, Camera, Org Chart!",
+      "tmdb_name_en": "Lights, Camera, Org Chart!",
+      "tmdb_air_date": "2020-03-16",
+      "ar_name": "أضواء، كاميرات، هيكل تنظيمي",
+      "ar_overview": "يُحدِث الطفل المشاغب \"سكوتر باسكي\" بلبلة في الهيكل التنظيمي لمجموعة اللعب والـ\"بيبيدوم\" بأكملها حين يظهر على غلاف مجلّة شركة \"طفليف\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 77606,
+      "season": 3,
+      "episode": 6,
+      "netflix_episode_id": 81037053,
+      "nf_season": 3,
+      "nf_episode": 6,
+      "nf_title_en": "The Big Break",
+      "tmdb_name_en": "The Big Break",
+      "tmdb_air_date": "2020-03-16",
+      "ar_name": "الكسر المضاعف",
+      "ar_overview": "تنكسر إحدى عظام \"الطفل الزعيم\"، فيذهب إلى عيادة طبيب هزلي يظنّ نفسه كوميديًا. أمّا قلم الحظّ الخاصّ بـ\"تيم\"، فتصيبه لعنة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 77606,
+      "season": 3,
+      "episode": 7,
+      "netflix_episode_id": 81037055,
+      "nf_season": 3,
+      "nf_episode": 7,
+      "nf_title_en": "Escape from Krinkle's",
+      "tmdb_name_en": "Escape from Krinkle's",
+      "tmdb_air_date": "2020-03-16",
+      "ar_name": "الهروب من منزل كرنكل",
+      "ar_overview": "يحظى \"الطفل الزعيم\" بمقابلة عمل في \"بيبي كورب\"، لكن عليه الهرب من غرفة لعب \"طفليف\" المتطوّرة أولًا، فهل يتمكّن الفريق الميداني من مساعدته؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 77606,
+      "season": 3,
+      "episode": 8,
+      "netflix_episode_id": 81037057,
+      "nf_season": 3,
+      "nf_episode": 8,
+      "nf_title_en": "Puppy Party",
+      "tmdb_name_en": "Puppy Party",
+      "tmdb_air_date": "2020-03-16",
+      "ar_name": "حفل جراء",
+      "ar_overview": "في حفل الحديقة، يتورّط \"الطفل الزعيم\" في عراك مع عدوّه القديم \"بغ الباغ\" من \"شركة الجراء\"، ويتعيّن على الخاسر ارتداء \"طوق الخزي\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 77606,
+      "season": 3,
+      "episode": 9,
+      "netflix_episode_id": 81037059,
+      "nf_season": 3,
+      "nf_episode": 9,
+      "nf_title_en": "Mega Fat",
+      "tmdb_name_en": "Mega Fat",
+      "tmdb_air_date": "2020-03-16",
+      "ar_name": "أبو خدود",
+      "ar_overview": "إليكم حلقة استرجاع للذكريات تكشف كلّ ما حدث لـ\"أبي خدود\"، ما بين فصله من \"بيبي كورب\" وتبنّيه من قِبل صحفيّة مشهورة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 77606,
+      "season": 3,
+      "episode": 10,
+      "netflix_episode_id": 81037056,
+      "nf_season": 3,
+      "nf_episode": 10,
+      "nf_title_en": "Halloween",
+      "tmdb_name_en": "Halloween",
+      "tmdb_air_date": "2020-03-16",
+      "ar_name": "الهالوين",
+      "ar_overview": "يمثل عيد \"الهالووين\" فرصة مثالية ليتسلل \"الطفل الزعيم\" وفريقه الميداني المتنكر إلى عرين الوحش، شركة \"طفليف\"، لكن \"ستيسي\" لديها خطط لإيقافهم.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 77606,
+      "season": 3,
+      "episode": 11,
+      "netflix_episode_id": 81037058,
+      "nf_season": 3,
+      "nf_episode": 11,
+      "nf_title_en": "Who's a Good Baby?",
+      "tmdb_name_en": "Who's a Good Baby?",
+      "tmdb_air_date": "2020-03-16",
+      "ar_name": "من الطفل المطيع؟",
+      "ar_overview": "لم يرتفع مستوى \"حبّ الصغار\" هكذا من قبل، لكنّ ثمّة صدامًا قادمًا لا محالة، و\"الطفل الزعيم\" ومجموعته عازمون على الإطاحة بشركة \"طفليف\" للأبد.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 77606,
+      "season": 4,
+      "episode": 1,
+      "netflix_episode_id": 81037060,
+      "nf_season": 4,
+      "nf_episode": 1,
+      "nf_title_en": "Yellow 100",
+      "tmdb_name_en": "Yellow 100",
+      "tmdb_air_date": "2020-11-17",
+      "ar_name": "مائة في المائة أصفر",
+      "ar_overview": "بصفته مديرًا تنفيذيًا مستجدًّا، يضع \"الطفل الزعيم\" هدفًا لحبّ الصغار بتحقيق نسبة 100 بالمائة، ولكن الجميع الآن يعملون وقتًا إضافيًا لإرضائه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 77606,
+      "season": 4,
+      "episode": 2,
+      "netflix_episode_id": 81037061,
+      "nf_season": 4,
+      "nf_episode": 2,
+      "nf_title_en": "Pyg & Tam",
+      "tmdb_name_en": "Pyg & Tam",
+      "tmdb_air_date": "2020-11-17",
+      "ar_name": "بيغ وتام",
+      "ar_overview": "يعلن \"الطفل الزعيم\" الحرب على تهديد جديد، وهو برنامج تلفزيوني شهير من بطولة عنزة وآكل نمل ومدرّبتهما البشريّة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 77606,
+      "season": 4,
+      "episode": 3,
+      "netflix_episode_id": 81037062,
+      "nf_season": 4,
+      "nf_episode": 3,
+      "nf_title_en": "Conference Room B",
+      "tmdb_name_en": "Conference Room B",
+      "tmdb_air_date": "2020-11-17",
+      "ar_name": "قاعة الاجتماعات باء",
+      "ar_overview": "تنخفض الروح المعنوية في الشركة، فيهبّ \"الطفل الزعيم\" لإقامة حفل كعك في آخر لحظة، ثمّ يبعث مديرًا لمساعدة \"تيم\" في بعض الأمور العائلية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 77606,
+      "season": 4,
+      "episode": 4,
+      "netflix_episode_id": 81037063,
+      "nf_season": 4,
+      "nf_episode": 4,
+      "nf_title_en": "Game Plan",
+      "tmdb_name_en": "Game Plan",
+      "tmdb_air_date": "2020-11-17",
+      "ar_name": "خطة المباراة",
+      "ar_overview": "تُرى ما مخطّط \"الطفل الزعيم\" التالي لزيادة \"حبّ الصغار\"؟ حسنًا، إنّه التماس لتغيير اسم فريق كرة القدم المحلّي من \"خلية النحل\" إلى \"الصغار\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 77606,
+      "season": 4,
+      "episode": 5,
+      "netflix_episode_id": 81037064,
+      "nf_season": 4,
+      "nf_episode": 5,
+      "nf_title_en": "Night Owls",
+      "tmdb_name_en": "Night Owls",
+      "tmdb_air_date": "2020-11-17",
+      "ar_name": "بوم الليل",
+      "ar_overview": "بعدما يتسلّل \"تيم\" لمشاهدة فيلم للبالغين، يقرّر أنّه ناضج بما يكفي لعيش حياة الكبار، فيما يذهب \"الطفل الزعيم\" للمبيت في منزل صديقة له.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 77606,
+      "season": 4,
+      "episode": 6,
+      "netflix_episode_id": 81037065,
+      "nf_season": 4,
+      "nf_episode": 6,
+      "nf_title_en": "OCB",
+      "tmdb_name_en": "OCB",
+      "tmdb_air_date": "2020-11-17",
+      "ar_name": "طاء ألف خاء",
+      "ar_overview": "يعيش \"الطفل الزعيم\" أسوأ كوابيسه حين يأتي استشاري إلى \"بيبي كورب\" وفي جعبته أفكار سخيفة، ثم يضع نصب عينيه منصب المدير التنفيذي.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 77606,
+      "season": 4,
+      "episode": 7,
+      "netflix_episode_id": 81037066,
+      "nf_season": 4,
+      "nf_episode": 7,
+      "nf_title_en": "Chicago",
+      "tmdb_name_en": "Chicago",
+      "tmdb_air_date": "2020-11-17",
+      "ar_name": "شيكاغو",
+      "ar_overview": "في رحلة إلى \"مدينة الرياح\" لزيارة \"تيتي\" والجدّ، يقابل \"الطفل الزعيم\"، وجهًا لوجه، طفلًا رضيعًا طموحًا متنكّرًا في هيئة شخص راشد.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 77606,
+      "season": 4,
+      "episode": 8,
+      "netflix_episode_id": 81037068,
+      "nf_season": 4,
+      "nf_episode": 8,
+      "nf_title_en": "Baby Boss",
+      "tmdb_name_en": "Baby Boss",
+      "tmdb_air_date": "2020-11-17",
+      "ar_name": "الزعيم الطفل",
+      "ar_overview": "حين يذهب \"الطفل الزعيم\" لإجراء فحص، تتولّى المديرة المؤقّتة \"ستيسي\" مسؤولية التصدّي لثلاث حروب ضدّ \"بيغ\" و\"تام\"، و\"طاء سين خاء\"، و\"بغ البغ\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 77606,
+      "season": 4,
+      "episode": 9,
+      "netflix_episode_id": 81037067,
+      "nf_season": 4,
+      "nf_episode": 9,
+      "nf_title_en": "Boom Baby",
+      "tmdb_name_en": "Boom Baby",
+      "tmdb_air_date": "2020-11-17",
+      "ar_name": "الطفل بووم",
+      "ar_overview": "يكتشف \"الطفل الزعيم\" مبادرة قديمة لـ\"أبي خدود\" تُسمى مشروع \"بووم\"، والتي تهدّد بانتهاك حقوق الطفل في كلّ مكان… فهل ينجح في إلغائها؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 77606,
+      "season": 4,
+      "episode": 10,
+      "netflix_episode_id": 81037069,
+      "nf_season": 4,
+      "nf_episode": 10,
+      "nf_title_en": "The Fumbling of Football Mike",
+      "tmdb_name_en": "The Fumbling of Football Mike",
+      "tmdb_air_date": "2020-11-17",
+      "ar_name": "البحث عن اللّاعب مايك",
+      "ar_overview": "بعد أن باع لعبة \"تيم\" المفضّلة في ساحة البيع عن طريق الخطأ، يلجأ \"الطفل الزعيم\" لاستخدام موارد الشركة لمحاولة استرداد اللعبة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 77606,
+      "season": 4,
+      "episode": 11,
+      "netflix_episode_id": 81037070,
+      "nf_season": 4,
+      "nf_episode": 11,
+      "nf_title_en": "Teambuilding",
+      "tmdb_name_en": "Teambuilding",
+      "tmdb_air_date": "2020-11-17",
+      "ar_name": "بناء الفريق",
+      "ar_overview": "تتفرّق \"بيبي كورب\" وتنقطع الاتصالات، لكن ذلك لن يمنع \"الطفل الزعيم\" من الحشد ليلتئم شمل موظفيه، في حين يقضي \"تيم\" يومًا أخيرًا برفقة \"داني\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 77606,
+      "season": 4,
+      "episode": 12,
+      "netflix_episode_id": 81037071,
+      "nf_season": 4,
+      "nf_episode": 12,
+      "nf_title_en": "Theo 100",
+      "tmdb_name_en": "Theo 100",
+      "tmdb_air_date": "2020-11-17",
+      "ar_name": "ثيو 100",
+      "ar_overview": "مع تراكم الحفاضات في قبو منزل آل \"تيمبلتون\"، يحوك \"الطفل الزعيم\" خطّة لاقتحام \"بيبي كورب\"، وطرد أعدائه واستعادة عمله من جديد.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

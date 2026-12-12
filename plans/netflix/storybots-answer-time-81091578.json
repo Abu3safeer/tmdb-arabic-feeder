@@ -1,0 +1,434 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "storybots-answer-time-81091578",
+  "netflix_id": "81091578",
+  "netflix_title_en": "StoryBots: Answer Time",
+  "netflix_title_ar": "",
+  "tmdb_tv": 213573,
+  "tmdb_name": "StoryBots: Answer Time",
+  "tmdb_popularity": 12.6625,
+  "tmdb_genres": [
+    "Kids",
+    "Animation"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:07:27+00:00",
+  "show_match": {
+    "how": "search",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 22,
+    "disagree": 0,
+    "comparable": 22,
+    "pairs": 22,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 22,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 22,
+    "mapped": 22
+  },
+  "entries": [
+    {
+      "tmdb_tv": 213573,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81341331,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Multiplication",
+      "tmdb_name_en": "Multiplication",
+      "tmdb_air_date": "2022-11-21",
+      "ar_name": "عملية الضرب",
+      "ar_overview": "هناك أمر غير واضح بالنسبة لصانع البيتزا \"جوسيبي\"، لكنّ \"بيب\" يمكنها المساعدة بالتأكيد وذلك باستخدام عملية الضرب… وضيف الشرف هو \"داني ديفيتو\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 213573,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81387705,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Keys",
+      "tmdb_name_en": "Keys",
+      "tmdb_air_date": "2022-11-21",
+      "ar_name": "المفاتيح",
+      "ar_overview": "حين تسأل اللصة القطة عن المفاتيح، يذهب \"بوب\" إلى المقر الرئيسي لأجهزة الأمن لمعرفة الإجابة… وضيفة الشرف هي \"زوي ديشانيل\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 213573,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81387708,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Glue",
+      "tmdb_name_en": "Glue",
+      "tmdb_air_date": "2022-11-21",
+      "ar_name": "الغراء",
+      "ar_overview": "كيف يعمل الغراء؟ لا يمكن للسيّد \"وندرفول\" أن يبدأ برنامجه قبل أن يتوصّل \"بانغ\" إلى إجابة عن هذا السؤال الصعب… وضيف الشرف هو \"كومن\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 213573,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81387707,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Sand",
+      "tmdb_name_en": "Sand",
+      "tmdb_air_date": "2022-11-21",
+      "ar_name": "الرمال",
+      "ar_overview": "تطلب مهندسة معمارية ملكيّة معرفة مصدر الرمال لبناء قصر من الرمال، وستتولّى \"بو\" مهمّة جمع التفاصيل الدقيقة… وضيفة الشرف هي \"صوفي تيرنر\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 213573,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 81387712,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Budgets",
+      "tmdb_name_en": "Budgets",
+      "tmdb_air_date": "2022-11-21",
+      "ar_name": "الميزانية",
+      "ar_overview": "ينتاب \"الرجل الخارق المدهش المذهل\" الفضول بشأن الميزانيات، ولأجل ذلك يزور \"بينغ\" المصرف… وضيف الشرف هو \"كيفن سميث\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 213573,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 81387704,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "Lasers",
+      "tmdb_name_en": "Lasers",
+      "tmdb_air_date": "2022-11-21",
+      "ar_name": "الليزر",
+      "ar_overview": "عندما تسأل عميلة سرّية \"روبوتات المعرفة\" عن كيفية عمل الليزر، يطلب \"بانغ\" الإجابة من فوتون يُدعى \"فرانز\"… وضيفة الشرف هي \"آن هاثاواي\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 213573,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 81387709,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "Taste",
+      "tmdb_name_en": "Taste",
+      "tmdb_air_date": "2022-11-21",
+      "ar_name": "التذوّق",
+      "ar_overview": "ترغب سيّدة \"عشّ الغراب\" في أن تجعل مذاقها أفضل، فتذهب \"بو\" لرؤية فرقتها المفضّلة \"براعم التذوق\" لمعرفة المزيد… وضيفة الشرف هي \"كريسي تيغان\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 213573,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 81387710,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "Ice",
+      "tmdb_name_en": "Ice",
+      "tmdb_air_date": "2022-11-21",
+      "ar_name": "الثلج",
+      "ar_overview": "يزور \"بوب\" قسم المركبات الكيميائية للإجابة على سؤال مُلحّ يراود \"بائع مخروط الثلج المتجمد الخطير\"، وهو: كيف نصنع الثلج؟ وضيف الشرف هو \"باتون أوزوالت\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 213573,
+      "season": 1,
+      "episode": 9,
+      "netflix_episode_id": 81387706,
+      "nf_season": 1,
+      "nf_episode": 9,
+      "nf_title_en": "Dizzy",
+      "tmdb_name_en": "Dizzy",
+      "tmdb_air_date": "2022-11-21",
+      "ar_name": "الدوار",
+      "ar_overview": "يذهب \"بينغ\" في جولة إلى قسم الوظائف الجسدية لمساعدة السيّد \"كاراتيه\" في فهم سبب شعور البعض بالدوار… وضيف الشرف هو \"غابرييل إغلاسياس\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 213573,
+      "season": 1,
+      "episode": 10,
+      "netflix_episode_id": 81387711,
+      "nf_season": 1,
+      "nf_episode": 10,
+      "nf_title_en": "GPS",
+      "tmdb_name_en": "GPS",
+      "tmdb_air_date": "2022-11-21",
+      "ar_name": "جي بي إس",
+      "ar_overview": "يريد سائح تائه معرفة كيفية عمل نظام تحديد المواقع العالمي، فتسافر \"بيب\" إلى مكان خريطة \"ويلي\" العجوز لمعرفة المزيد… وضيف الشرف هو\"كريغ روبنسون\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 213573,
+      "season": 2,
+      "episode": 1,
+      "netflix_episode_id": 81387720,
+      "nf_season": 2,
+      "nf_episode": 1,
+      "nf_title_en": "Fractions",
+      "tmdb_name_en": "Fractions",
+      "tmdb_air_date": "2023-07-10",
+      "ar_name": "الكسور",
+      "ar_overview": "يظن \"المتصل الكوني\" أنه قد وجد شفرة فضائية، لكن شيئًا ما يبدو غير منطقي، ويتحدث \"بينغ\" إلى \"ألاباما سميث\" لاستيضاح الأمر. ضيف الشرف هو \"رين ويلسون\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 213573,
+      "season": 2,
+      "episode": 2,
+      "netflix_episode_id": 81387715,
+      "nf_season": 2,
+      "nf_episode": 2,
+      "nf_title_en": "Bubbles",
+      "tmdb_name_en": "Bubbles",
+      "tmdb_air_date": "2023-07-10",
+      "ar_name": "الفقاعات",
+      "ar_overview": "قبل عرضه الكبير، يتشوّق \"بابليني\" العظيم لمعرفة كيف تتكون الفقاعات، ولاكتشاف ذلك، يذهب \"بانغ\" إلى مغسلة الملابس. ضيف الشرف هو \"جوش غاد\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 213573,
+      "season": 2,
+      "episode": 3,
+      "netflix_episode_id": 81387718,
+      "nf_season": 2,
+      "nf_episode": 3,
+      "nf_title_en": "Area",
+      "tmdb_name_en": "Area",
+      "tmdb_air_date": "2023-07-10",
+      "ar_name": "المساحة",
+      "ar_overview": "عندما تتساءل \"ديسكو دليلة\" عن عدد قطع البلاط التي ستحتاجها لأرضية حلبة الرقص، يبادر \"بيب\" ليعرف أكثر عن المساحة. ضيفة الشرف هي \"ويندي ماكلندن كوفي\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 213573,
+      "season": 2,
+      "episode": 4,
+      "netflix_episode_id": 81387719,
+      "nf_season": 2,
+      "nf_episode": 4,
+      "nf_title_en": "Moon",
+      "tmdb_name_en": "Moon",
+      "tmdb_air_date": "2023-07-10",
+      "ar_name": "القمر",
+      "ar_overview": "تستكشف \"بو\" السبب وراء تغير شكل القمر لمساعدة \"رائدة الفضاء\" على الهبوط بأمان بسفينتها الفضائية. ضيفة الشرف هي \"سكارليت جوهانسون\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 213573,
+      "season": 2,
+      "episode": 5,
+      "netflix_episode_id": 81387717,
+      "nf_season": 2,
+      "nf_episode": 5,
+      "nf_title_en": "Taxes",
+      "tmdb_name_en": "Taxes",
+      "tmdb_air_date": "2023-07-10",
+      "ar_name": "الضرائب",
+      "ar_overview": "لدى \"سيدة المطافئ\" سؤال مُلِح بشأن الضرائب، لذلك يقوم \"بوب\" بزيارة \"قسم الحكومة والأمور\". ضيفة الشرف هي \"غابرييل يونيون\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 213573,
+      "season": 2,
+      "episode": 6,
+      "netflix_episode_id": 81387716,
+      "nf_season": 2,
+      "nf_episode": 6,
+      "nf_title_en": "Tornados",
+      "tmdb_name_en": "Tornados",
+      "tmdb_air_date": "2023-07-10",
+      "ar_name": "الأعاصير",
+      "ar_overview": "تتجول \"بيب\" مع صانع وثائقي الطقس الشهير \"تشيس ويذرز\" للإجابة على سؤال السيد \"كاو\" عن كيفية تكون الأعاصير. ضيف الشرف هو \"جو لو تروغليو\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 213573,
+      "season": 2,
+      "episode": 7,
+      "netflix_episode_id": 81387713,
+      "nf_season": 2,
+      "nf_episode": 7,
+      "nf_title_en": "Glass",
+      "tmdb_name_en": "Glass",
+      "tmdb_air_date": "2023-07-10",
+      "ar_name": "الزجاج",
+      "ar_overview": "من أين يأتي الزجاج؟ يصعب على السيد \"كاست أواي\" صنع نوافذ لبيته، إلى أن تُلقي \"بو\" هذا السؤال. ضيف الشرف هو \"ستيف بوسيمي\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 213573,
+      "season": 2,
+      "episode": 8,
+      "netflix_episode_id": 81570553,
+      "nf_season": 2,
+      "nf_episode": 8,
+      "nf_title_en": "Refrigerator",
+      "tmdb_name_en": "Refrigerator",
+      "tmdb_air_date": "2023-07-10",
+      "ar_name": "الثلاجة",
+      "ar_overview": "بعد أن تتعطل ثلاجة السيدة عاملة المقصف، يذهب \"بينغ\" إلى زيارة \"قبة التبريد\" لمعرفة المزيد حول التبريد. ضيفة الشرف هي \"كريستين بيل\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 213573,
+      "season": 2,
+      "episode": 9,
+      "netflix_episode_id": 81387723,
+      "nf_season": 2,
+      "nf_episode": 9,
+      "nf_title_en": "Elements",
+      "tmdb_name_en": "Elements",
+      "tmdb_air_date": "2023-07-10",
+      "ar_name": "العناصر",
+      "ar_overview": "يذهب \"بوب\" إلى \"إدارة الأرشيف\" لمساعدة \"سقراداموس\" واسع المعرفة في الإجابة على سؤال جوهري: ممّ تتكون الأشياء؟ ضيف الشرف هو \"سيمو لو\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 213573,
+      "season": 2,
+      "episode": 10,
+      "netflix_episode_id": 81570552,
+      "nf_season": 2,
+      "nf_episode": 10,
+      "nf_title_en": "Stocks",
+      "tmdb_name_en": "Stocks",
+      "tmdb_air_date": "2023-07-10",
+      "ar_name": "الأسهم",
+      "ar_overview": "عندما تتلقى الآنسة \"بهلوانة\" عرضًا للاستثمار في موقع عالم سيرك المهرج الرقمي \"دوت كوم\"، يزور \"بانغ\" برنامجًا تلفزيونيًّا عن الأسهم. ضيفة الشرف هي \"جولي باوين\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 213573,
+      "season": 2,
+      "episode": 11,
+      "netflix_episode_id": 81387721,
+      "nf_season": 2,
+      "nf_episode": 11,
+      "nf_title_en": "Internet",
+      "tmdb_name_en": "Internet",
+      "tmdb_air_date": "2023-07-10",
+      "ar_name": "الإنترنت",
+      "ar_overview": "تبحث \"بو\" عن كيفية عمل الإنترنت بعد أن قام موظف يدعى \"ستايسي\" بإرسال مقطع فيديو مضحك إلى رئيسه عن طريق الخطأ. ضيف الشرف هو \"تريفر نواه\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 213573,
+      "season": 2,
+      "episode": 12,
+      "netflix_episode_id": 81387714,
+      "nf_season": 2,
+      "nf_episode": 12,
+      "nf_title_en": "Time and Distance",
+      "tmdb_name_en": "Time and Distance",
+      "tmdb_air_date": "2023-07-10",
+      "ar_name": "المسافة والزمن",
+      "ar_overview": "يسارع \"بينغ\" لكي يسأل العدّاء \"البرق الخاطف\" سؤالًا حول الطريق الأسرع لـ\"سيدة توصيل البيتزا\". ضيفة الحلقة هي \"جيسيكا ألبا\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

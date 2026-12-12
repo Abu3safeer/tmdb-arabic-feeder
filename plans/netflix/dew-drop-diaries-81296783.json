@@ -1,0 +1,759 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "dew-drop-diaries-81296783",
+  "netflix_id": "81296783",
+  "netflix_title_en": "Dew Drop Diaries",
+  "netflix_title_ar": "",
+  "tmdb_tv": 218577,
+  "tmdb_name": "Dew Drop Diaries",
+  "tmdb_popularity": 14.0369,
+  "tmdb_genres": [
+    "Kids",
+    "Animation",
+    "Sci-Fi & Fantasy"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:08:19+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 40,
+    "disagree": 0,
+    "comparable": 40,
+    "pairs": 40,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 40,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 40,
+    "mapped": 40
+  },
+  "entries": [
+    {
+      "tmdb_tv": 218577,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81689848,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "The Cleat Without Feet",
+      "tmdb_name_en": "The Cleat Without Feet",
+      "tmdb_air_date": "2023-07-24",
+      "ar_name": "حذاء بلا قدم",
+      "ar_overview": "إنه اليوم الأول لـ\"هاربر\" كحارسة مرمى فريق كرة القدم، لكنها لا تستطيع العثور على حذائها… فهل تتمكّن \"جنيات الندى\" من إحضاره لها قبل بداية المباراة؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 218577,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81689849,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Real Magic",
+      "tmdb_name_en": "Real Magic",
+      "tmdb_air_date": "2023-07-24",
+      "ar_name": "سحر حقيقي",
+      "ar_overview": "يحتاج \"الساحر ديلان\" إلى قبّعته لتقديم فقرة \"الختام الضخم\" لعرضه السحري… لكن \"أثينا\" تَعلق في الحجرة السرّية!",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 218577,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81689850,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "The Sleepover Save",
+      "tmdb_name_en": "The Sleepover Save",
+      "tmdb_air_date": "2023-07-24",
+      "ar_name": "إنقاذ المبيت",
+      "ar_overview": "تقلق \"فيبي\" من ألّا يستمتع \"ماركوس\" بوقته في ليلته الأولى للمبيت خارج المنزل… فوالده نسي أن يحزم له لعبته المحشوّة المفضلة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 218577,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81689851,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "The Very Hungry Vacuum",
+      "tmdb_name_en": "The Very Hungry Vacuum",
+      "tmdb_air_date": "2023-07-24",
+      "ar_name": "المكنسة الجائعة",
+      "ar_overview": "حين يأكل وحش الأتربة الجائع كرة \"لولا\" الزجاجية وحبل القفز الخاص بـ\"أثينا\"، يتعين على الجنيات البحث عن طريقة لاستعادة غرضيهما المفضلين.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 218577,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 81689852,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "The Banana Bread Burglar",
+      "tmdb_name_en": "The Banana Bread Burglar",
+      "tmdb_air_date": "2023-07-24",
+      "ar_name": "لص كعك الموز",
+      "ar_overview": "يواصل لص غامض سرقة كعك الموز الذي تقدّمه \"هاربر\" لـ\"إيدن\" في يوم الحلوى… لقد حان الوقت لتنصب الجنيات فخًّا!",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 218577,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 81689853,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "Finding Meow Meow",
+      "tmdb_name_en": "Finding Meow Meow",
+      "tmdb_air_date": "2023-07-24",
+      "ar_name": "البحث عن نَو نَو",
+      "ar_overview": "حين تصيب شظية مخلب \"كابتن نَو نَو\"، يختبئ من \"هاربر\" ووالدتها ليتجنب الذهاب إلى عيادة الطبيب البيطري… تُرى هل يمكن للجنيات مساعدتهما في العثور على القط الخائف؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 218577,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 81689854,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "Catch that Drone",
+      "tmdb_name_en": "Catch That Drone",
+      "tmdb_air_date": "2023-07-24",
+      "ar_name": "أمسكوا تلك الطائرة",
+      "ar_overview": "تخرج طائرة \"هاربر\" عن السيطرة، فيتعين على الجنيات مطاردة اللعبة المحلّقة عبر المتنزّه قبل أن تضيع إلى الأبد.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 218577,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 81689855,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "The Fairy of the Teeth",
+      "tmdb_name_en": "The Fairy of the Teeth",
+      "tmdb_air_date": "2023-07-24",
+      "ar_name": "جنّية الأسنان",
+      "ar_overview": "عندما يفقد \"ديلان\" سنّه الأولى، تخشى \"جنيات الندى\" ألّا تتمكن \"جنية الأسنان\" من العثور عليها تحت وسادته.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 218577,
+      "season": 1,
+      "episode": 9,
+      "netflix_episode_id": 81689856,
+      "nf_season": 1,
+      "nf_episode": 9,
+      "nf_title_en": "Tree Troubles",
+      "tmdb_name_en": "Tree Troubles",
+      "tmdb_air_date": "2023-07-24",
+      "ar_name": "مشاكل شجرة",
+      "ar_overview": "حين يختار الزملاء \"ماركوس\" ليرعى نبتة الفصل خلال عطلة نهاية الأسبوع، يتعين على \"فيبي\" أن تُبقي الشتلة المتدلية آمنة من الأذى.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 218577,
+      "season": 1,
+      "episode": 10,
+      "netflix_episode_id": 81689857,
+      "nf_season": 1,
+      "nf_episode": 10,
+      "nf_title_en": "Missing Pieces",
+      "tmdb_name_en": "Missing Pieces",
+      "tmdb_air_date": "2023-07-24",
+      "ar_name": "أجزاء مفقودة",
+      "ar_overview": "ينفد الوقت من \"لولا\" أثناء إعداد عمل فنّي طبيعي للمدرسة، لكن الجنيات ينطلقن للمساعدة من خلال لعبة جمع الأشياء في الليل… فهل بإمكانهن إكماله لها؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 218577,
+      "season": 1,
+      "episode": 11,
+      "netflix_episode_id": 81689858,
+      "nf_season": 1,
+      "nf_episode": 11,
+      "nf_title_en": "The Ticket Trail",
+      "tmdb_name_en": "The Ticket Trail",
+      "tmdb_air_date": "2023-07-24",
+      "ar_name": "تتبع البطاقة",
+      "ar_overview": "تطلب \"أثينا\" من جنيتَي الندى الأخريين مساعدتها في العثور على بطاقة دخول \"ديلان\" إلى الكرنفال حتى يتمكن من ركوب \"القطار الساحر الطائر\" مع \"كيسي\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 218577,
+      "season": 1,
+      "episode": 12,
+      "netflix_episode_id": 81689859,
+      "nf_season": 1,
+      "nf_episode": 12,
+      "nf_title_en": "Flying Solo",
+      "tmdb_name_en": "Flying Solo",
+      "tmdb_air_date": "2023-07-24",
+      "ar_name": "طيران منفرد",
+      "ar_overview": "يتعين على \"ماركوس\" تعلّم عزف \"توينكل توينكل النجم الصغير\" على البيانو قبل حصة الغد… ولحسن الحظ أنّ \"فيبي\"، جنية الندى الخاصة به، ألحانها سحرية!",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 218577,
+      "season": 1,
+      "episode": 13,
+      "netflix_episode_id": 81689860,
+      "nf_season": 1,
+      "nf_episode": 13,
+      "nf_title_en": "Mailed Away",
+      "tmdb_name_en": "Mailed Away",
+      "tmdb_air_date": "2023-07-24",
+      "ar_name": "الخطاب الطائر",
+      "ar_overview": "حين يطير طلب انضمام \"هاربر\" إلى معسكر الطهي بسبب الرياح، تتعاون الجنيات ليتأكدن من وضعه في صندوق البريد… وفي الوقت المناسب.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 218577,
+      "season": 1,
+      "episode": 14,
+      "netflix_episode_id": 81689861,
+      "nf_season": 1,
+      "nf_episode": 14,
+      "nf_title_en": "The Wandering Wand",
+      "tmdb_name_en": "The Wandering Wand",
+      "tmdb_air_date": "2023-07-24",
+      "ar_name": "البحث عن واندي",
+      "ar_overview": "تنطلق \"جنيات الندى\" في مهمة لإنقاذ لعبة \"لولا\" المفضلة بعد أن ينتهي بها الأمر في صندوق التبرع عن طريق الخطأ.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 218577,
+      "season": 1,
+      "episode": 15,
+      "netflix_episode_id": 81689862,
+      "nf_season": 1,
+      "nf_episode": 15,
+      "nf_title_en": "Lucky Penny",
+      "tmdb_name_en": "Lucky Penny",
+      "tmdb_air_date": "2023-07-24",
+      "ar_name": "قرش الحظ",
+      "ar_overview": "لا يمكن لـ\"ماركوس\" العزف في حفل البيانو من دون قرش الحظ الخاص به… تُرى هل يمكن لـ\"جنيات الندى\" إعادته إليه قبل اعتلائه خشبة المسرح؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 218577,
+      "season": 1,
+      "episode": 16,
+      "netflix_episode_id": 81689863,
+      "nf_season": 1,
+      "nf_episode": 16,
+      "nf_title_en": "Hammy's Day Out",
+      "tmdb_name_en": "Hammy's Day Out",
+      "tmdb_air_date": "2023-07-24",
+      "ar_name": "يوم هامي بالخارج",
+      "ar_overview": "بعدما يخرج \"هامي\" في كرة الهامستر الخاصة به، تصبح عملية إنقاذه وإعادته إلى البيت مسؤولية \"إيدن\" وصديقتيها الجنيتين.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 218577,
+      "season": 1,
+      "episode": 17,
+      "netflix_episode_id": 81689864,
+      "nf_season": 1,
+      "nf_episode": 17,
+      "nf_title_en": "The Yarn Fairy",
+      "tmdb_name_en": "The Yarn Fairy",
+      "tmdb_air_date": "2023-07-24",
+      "ar_name": "جنية الغزل",
+      "ar_overview": "بينما يصبح الطقس قارسًا، تبتكر \"فيبي\" خطة لتُبقي شجرة \"لولا\" المفضلة دافئة خلال الشتاء… لكن الأمر لن يتحقق دون تعاون \"جنيات الندى\" معًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 218577,
+      "season": 1,
+      "episode": 18,
+      "netflix_episode_id": 81689865,
+      "nf_season": 1,
+      "nf_episode": 18,
+      "nf_title_en": "Bake It 'Til You Make It",
+      "tmdb_name_en": "Bake It 'Til You Make It",
+      "tmdb_air_date": "2023-07-24",
+      "ar_name": "اخبزها حتى تصنعها",
+      "ar_overview": "يرغب \"هاربر\" و\"ماركوس\" خَبز الكعك لمشروع معرض العلوم، ولكن يجب على الجنيات أن تسبقهما بخطوة قبل أن يرتكبا كوارث في الخَبز.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 218577,
+      "season": 1,
+      "episode": 19,
+      "netflix_episode_id": 81689866,
+      "nf_season": 1,
+      "nf_episode": 19,
+      "nf_title_en": "Things That Go Bump",
+      "tmdb_name_en": "Things That Go Bump",
+      "tmdb_air_date": "2023-07-24",
+      "ar_name": "سر اختفاء الأشياء",
+      "ar_overview": "تتولى الجنيات مهمة المحافظة على المجهر المفضل لدى \"ماركوس\" بعيدًا عن الكائن الغامض الذي يسبب الحوادث في أرجاء المنزل.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 218577,
+      "season": 1,
+      "episode": 20,
+      "netflix_episode_id": 81689867,
+      "nf_season": 1,
+      "nf_episode": 20,
+      "nf_title_en": "Hide Like a Dew Drop",
+      "tmdb_name_en": "Hide Like a Dew Drop",
+      "tmdb_air_date": "2023-07-24",
+      "ar_name": "اختباء كجنّيات الندى",
+      "ar_overview": "خلال لعبة الاختباء، تحاول \"لولا\" التفكير مثل \"جنيات الندى\"… لكن يبدو أنها تجيد الاختباء أكثر من اللازم قليلًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 218577,
+      "season": 1,
+      "episode": 21,
+      "netflix_episode_id": 81689868,
+      "nf_season": 1,
+      "nf_episode": 21,
+      "nf_title_en": "Chore Score",
+      "tmdb_name_en": "Chore Score",
+      "tmdb_air_date": "2023-07-24",
+      "ar_name": "إكمال المهام",
+      "ar_overview": "تنال \"هاربر\" أول علاوة لها، فتقرر إنفاقها في شراء المثلجات لأخيها الصغير \"نيكولاس\"… لكنها تفقد إحدى القطع النقدية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 218577,
+      "season": 1,
+      "episode": 22,
+      "netflix_episode_id": 81689869,
+      "nf_season": 1,
+      "nf_episode": 22,
+      "nf_title_en": "Dew Drop Swap",
+      "tmdb_name_en": "Dew Drop Swap",
+      "tmdb_air_date": "2023-07-24",
+      "ar_name": "تبادل جنيات الندى",
+      "ar_overview": "تحتاج \"أثينا\" و\"إيدن\" و\"فيبي\" إلى استعارة قدراتهن السحرية من بعضهن لمساعدة الأطفال، ويكمن الحل لذلك في \"تبادل جنيات الندى\"!",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 218577,
+      "season": 1,
+      "episode": 23,
+      "netflix_episode_id": 81689870,
+      "nf_season": 1,
+      "nf_episode": 23,
+      "nf_title_en": "Full House",
+      "tmdb_name_en": "Full House",
+      "tmdb_air_date": "2023-07-24",
+      "ar_name": "بيت مزدحم",
+      "ar_overview": "إخفاء الأشياء هي هواية الطفل \"نيكولاس\" الجديدة. ولكن عندما يخفي مفاتيح سيارة والدته، لن تستطيع \"هاربر\" زيارة جدّتها لتعلّمها طريقة خَبز فطيرة الموز.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 218577,
+      "season": 1,
+      "episode": 24,
+      "netflix_episode_id": 81689871,
+      "nf_season": 1,
+      "nf_episode": 24,
+      "nf_title_en": "Gift Express",
+      "tmdb_name_en": "Gift Express",
+      "tmdb_air_date": "2023-07-24",
+      "ar_name": "توصيل الهدايا",
+      "ar_overview": "حين تمرض \"هاربر\"، يقضي \"ماركوس\" والجنيات يومهم في محاولة إسعادها باستخدام اختراع \"ماركوس\" لتوصيل الهدايا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 218577,
+      "season": 1,
+      "episode": 25,
+      "netflix_episode_id": 81689872,
+      "nf_season": 1,
+      "nf_episode": 25,
+      "nf_title_en": "The Glitter Guide",
+      "tmdb_name_en": "The Glitter Guide",
+      "tmdb_air_date": "2023-07-24",
+      "ar_name": "مُرشدة البريق",
+      "ar_overview": "تتعاون الجنيات معًا لتنظيم ترحيب حارّ بـ\"مُرشدة البريق\"، ولكن لا يمكنهن نسيان أنّ أهم شيء في مهام \"جنيات الندى\" هو مساعدة الأطفال!",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 218577,
+      "season": 1,
+      "episode": 26,
+      "netflix_episode_id": 81689873,
+      "nf_season": 1,
+      "nf_episode": 26,
+      "nf_title_en": "Piano Panic",
+      "tmdb_name_en": "Piano Panic",
+      "tmdb_air_date": "2023-07-24",
+      "ar_name": "أزمة البيانو",
+      "ar_overview": "يتعين على \"ماركوس\" التدرب قبل حفله الموسيقي الكبير، لكن وترًا من أوتار البيانو الخاص به قد انقطع… فهل تتمكن الجنيات من العثور على بيانو جديد ليعزف عليه؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 218577,
+      "season": 1,
+      "episode": 27,
+      "netflix_episode_id": 81689874,
+      "nf_season": 1,
+      "nf_episode": 27,
+      "nf_title_en": "Dew Drops' Day Off",
+      "tmdb_name_en": "Dew Drops' Day Off",
+      "tmdb_air_date": "2023-07-24",
+      "ar_name": "إجازة الجنّيات",
+      "ar_overview": "في يوم إجازتهن، ستتمكن \"جنيات الندى\" من مساعدة الأطفال دون الاضطرار إلى الاختباء… ولكن يبدو أنّ الفوضى لا تزداد إلا سوءًا حتى أثناء غياب الجميع عن المنزل.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 218577,
+      "season": 1,
+      "episode": 28,
+      "netflix_episode_id": 81689875,
+      "nf_season": 1,
+      "nf_episode": 28,
+      "nf_title_en": "Up All Night",
+      "tmdb_name_en": "Up All Night",
+      "tmdb_air_date": "2023-07-24",
+      "ar_name": "سهر الليالي",
+      "ar_overview": "تحاول الجنيات إشغال الطفل \"نيكولاس\" لتتمكن \"هاربر\" من الحصول على قسط من الراحة الضرورية لها قبل يومها الأول في معسكر الطهي.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 218577,
+      "season": 2,
+      "episode": 1,
+      "netflix_episode_id": 81374315,
+      "nf_season": 2,
+      "nf_episode": 1,
+      "nf_title_en": "Gratitude Day / Extra Set of Wings",
+      "tmdb_name_en": "Gratitude Day / Extra Set of Wings",
+      "tmdb_air_date": "2023-12-04",
+      "ar_name": "يوم الامتنان \\ أجنحة إضافية",
+      "ar_overview": "في يوم الامتنان، تطير في مهب الريح بطاقة الموسيقى الخاصة التي أعدتها \"فيبي\" امتنانًا لـ\"ماركوس\". ويسعى \"ريد\"، أحد أقارب \"أثينا\"، إلى مساعدتها في مهام يوميات \"جنيات الندى\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 218577,
+      "season": 2,
+      "episode": 2,
+      "netflix_episode_id": 81374316,
+      "nf_season": 2,
+      "nf_episode": 2,
+      "nf_title_en": "Dew Glue / Dew Believer",
+      "tmdb_name_en": "Dew Glue / Dew Believer",
+      "tmdb_air_date": "2023-12-04",
+      "ar_name": "غراء الجنيات \\ تصديق وجود الجنيات",
+      "ar_overview": "يتحطم تنين \"هاربر\" المصنوع من طمي الفخار، فتحاول \"جنيات الندى\" تركيب جزئياته ولصقها بالغراء. وفي مباراة كرة القدم التي يخوضها \"ديلان\"، هل تتمكن \"أثينا\" من تشجيعه دون أن يراها؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 218577,
+      "season": 2,
+      "episode": 3,
+      "netflix_episode_id": 81374317,
+      "nf_season": 2,
+      "nf_episode": 3,
+      "nf_title_en": "Tea Time's Up / Barks, Bath & Beyond",
+      "tmdb_name_en": "Tea Time's Up / Barks, Bath & Beyond",
+      "tmdb_air_date": "2023-12-04",
+      "ar_name": "انتهى وقت الشاي \\ نباح واستحمام بلا نهاية",
+      "ar_overview": "تحب \"أثينا\" تقليد احتساء الشاي مع \"لولا\" التي تتخلف هذا الأسبوع عن الموعد لمحاولتها افتتاح منصة بيع عصير الليمون، وتغفل \"هاربر\" عن اصطحاب \"ويلفورد\" إلى معرض الحيوانات الأليفة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 218577,
+      "season": 2,
+      "episode": 4,
+      "netflix_episode_id": 81374318,
+      "nf_season": 2,
+      "nf_episode": 4,
+      "nf_title_en": "The Secret Ingredient / Delete That Dew!",
+      "tmdb_name_en": "The Secret Ingredient / Delete That Dew!",
+      "tmdb_air_date": "2023-12-04",
+      "ar_name": "المكوّن السرّي \\ احذف جنّية الندى!",
+      "ar_overview": "تتوق \"هاربر\" إلى خَبز فطيرة بنكهة الليمون لوالدتها بمناسبة عيد الأم، لكن حبات الليمون قد نفدت لديها. وتحتاج \"فيبي\" إلى حذف فيديو لها من على هاتف \"ماركوس\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 218577,
+      "season": 2,
+      "episode": 5,
+      "netflix_episode_id": 81374319,
+      "nf_season": 2,
+      "nf_episode": 5,
+      "nf_title_en": "Missing Marcus / The Baby-Glitter's Club",
+      "tmdb_name_en": "Missing Marcus / The Baby-Glitter's Club",
+      "tmdb_air_date": "2023-12-04",
+      "ar_name": "افتقاد ماركوس \\ بريق فريق رعاية الصغير",
+      "ar_overview": "تحنّ \"فيبي\" كثيرًا إلى الأيام التي كانت تساعد فيها \"ماركوس\" قبل ذهابه إلى التخييم. وتشعر \"إيدن\" بالقلق حيال ترك \"نيكولاس\" الصغير وحده مع \"كيسي\"، جليسة الأطفال الجديدة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 218577,
+      "season": 2,
+      "episode": 6,
+      "netflix_episode_id": 81374320,
+      "nf_season": 2,
+      "nf_episode": 6,
+      "nf_title_en": "Hammy in the House / To Go Lunch",
+      "tmdb_name_en": "Hammy in the House / To Go Lunch",
+      "tmdb_air_date": "2023-12-04",
+      "ar_name": "هامي في المنزل \\ توصيل الغداء",
+      "ar_overview": "يختبئ \"هامي\" المرتعد من كابتن \"نَو نَو\" في بيت \"إيدن\"، وينسى \"ماركوس\" صندوق طعامه في يوم رحلته الميدانية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 218577,
+      "season": 2,
+      "episode": 7,
+      "netflix_episode_id": 81374321,
+      "nf_season": 2,
+      "nf_episode": 7,
+      "nf_title_en": "The Fly-A-Long / Unburied Treasure",
+      "tmdb_name_en": "The Fly-A-Long / Unburied Treasure",
+      "tmdb_air_date": "2023-12-04",
+      "ar_name": "الطيران المصاحب \\ استخراج الكنز",
+      "ar_overview": "تأتي المرشدة السحرية \"ويلو\" في زيارة مفاجئة لتقوم بالطيران المصاحب ولتتفقد مدى تقدّم \"جنيات الندى\"، وتبحث الكلبة \"داتشس\" عن كبسولة زمنية مدفونة في الحديقة… تُرى لمن تكون؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 218577,
+      "season": 2,
+      "episode": 8,
+      "netflix_episode_id": 81374322,
+      "nf_season": 2,
+      "nf_episode": 8,
+      "nf_title_en": "Tooth on the Loose / That Thing You Dew",
+      "tmdb_name_en": "Tooth on the Loose / That Thing You Dew",
+      "tmdb_air_date": "2023-12-04",
+      "ar_name": "سنّ غير ثابتة \\ مواهب قطرات الندى",
+      "ar_overview": "يحاول\"ماركوس\" أن يفقد سنًّا من أسنانه حتى يستطيع أن يشتري لوالده كتابًا عن الفضاء. وتخطط \"جنيات الندى\" لإقامة حفل موسيقي في المتنزه، لكن الوقت لا يسعفهن للتدرب.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 218577,
+      "season": 2,
+      "episode": 9,
+      "netflix_episode_id": 81382646,
+      "nf_season": 2,
+      "nf_episode": 9,
+      "nf_title_en": "Where's the Party? / The Noisiest Night",
+      "tmdb_name_en": "Where's the Party? / The Noisiest Night",
+      "tmdb_air_date": "2023-12-04",
+      "ar_name": "أين الحفل؟ \\ الليلة الأكثر ضجيجًا",
+      "ar_overview": "يستنجد \"ماركوس\" بـ\"فيبي\" حين تضيع منه دعوة حضور حفل \"دييغو\". وثمة أصوات غريبة كالارتطام والدحرجة والطقطقة توقظ \"هاربر\" من نومها… تُرى ما مصدرها؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 218577,
+      "season": 2,
+      "episode": 10,
+      "netflix_episode_id": 81382647,
+      "nf_season": 2,
+      "nf_episode": 10,
+      "nf_title_en": "Escape the Backpack/ Play Date",
+      "tmdb_name_en": "Escape the Backpack/ Play Date",
+      "tmdb_air_date": "2023-12-04",
+      "ar_name": "الهروب من الحقيبة \\ لقاء اللعب",
+      "ar_overview": "تسقط الجنيات عن طريق الخطأ في حقيبة ظهر \"لولا\" التي تحملها معها في رحلة التخييم. وينطلق \"ماركوس\" و\"هاربر\" للعب معًا، لكن كل واحد منهما ينجذب إلى نشاط مختلف.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 218577,
+      "season": 2,
+      "episode": 11,
+      "netflix_episode_id": 81382648,
+      "nf_season": 2,
+      "nf_episode": 11,
+      "nf_title_en": "Flying High / Nest Sweet Nest",
+      "tmdb_name_en": "Flying High / Nest Sweet Nest",
+      "tmdb_air_date": "2023-12-04",
+      "ar_name": "الطيران عاليًا \\ ما أحلى العش!",
+      "ar_overview": "تنطلق الجنيات في جولة بآلة طيران \"ماركوس\" ويساعدن الصغار من أعلى، وتصنع \"فيبي\" نظارة للطائر \"بوب\" حتى يتسنى له تمييز عائلته.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 218577,
+      "season": 2,
+      "episode": 12,
+      "netflix_episode_id": 81382649,
+      "nf_season": 2,
+      "nf_episode": 12,
+      "nf_title_en": "Level Up / Reed and the Beanstalk",
+      "tmdb_name_en": "Level Up / Reed and the Beanstalk",
+      "tmdb_air_date": "2023-12-04",
+      "ar_name": "المستوى الأعلى \\ ريد وشجرة الفاصولياء",
+      "ar_overview": "تكتسب الجنيات قدرة سحرية جديدة، غير أنّ التحليق يجلب لهن تحديات إضافية. وتنقذ الجنيات \"أثينا\" من فقرة \"أرنا وأخبرنا\"، في حين يكلَّف \"ريد\" برعاية أول عائلة له.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

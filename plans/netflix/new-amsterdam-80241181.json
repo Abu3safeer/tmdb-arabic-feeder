@@ -1,0 +1,1405 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "new-amsterdam-80241181",
+  "netflix_id": "80241181",
+  "netflix_title_en": "New Amsterdam",
+  "netflix_title_ar": "",
+  "tmdb_tv": 80350,
+  "tmdb_name": "New Amsterdam",
+  "tmdb_popularity": 55.7844,
+  "tmdb_genres": [
+    "Drama"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:06:31+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 76,
+    "disagree": 0,
+    "comparable": 76,
+    "pairs": 76,
+    "method": "season_episode"
+  },
+  "stats": {
+    "to_fill": 76,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 76,
+    "mapped": 76
+  },
+  "entries": [
+    {
+      "tmdb_tv": 80350,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81340608,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Pilot",
+      "tmdb_name_en": "Pilot",
+      "tmdb_air_date": "2018-09-25",
+      "ar_name": "حلقة تجريبية",
+      "ar_overview": "يستهدف الطبيب المتمرد ذو الشخصية المؤثّرة \"ماكس غودوين\" النظام الفاشل حين يصبح المدير الطبي لأحد أكبر مستشفيات مدينة \"نيويورك\" وأكثرها صخبًا ونشاطًا.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80350,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81340609,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Rituals",
+      "tmdb_name_en": "Rituals",
+      "tmdb_air_date": "2018-10-02",
+      "ar_name": "الطقوس",
+      "ar_overview": "يواجه \"ماكس\" ما يطرأ من أزمات ومستجدات تخص حالته الصحّية، بينما تحاول \"لورين\" أن تستحثّ \"فلويد\" على المجازفة، ويساعد \"فيجاي\" و\"إيغي\" صبيًّا مضطربًا.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80350,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81340610,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Every Last Minute",
+      "tmdb_name_en": "Every Last Minute",
+      "tmdb_air_date": "2018-10-09",
+      "ar_name": "كلّ لحظة أخيرة",
+      "ar_overview": "يقدّم \"ماكس\" يد العون لـ\"لورين\" في حالة صعبة لسجينة حامل، ويؤدي سلوك مريض آخر إلى تعقيدات أثناء زيارة مهمة.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80350,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81340611,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Boundaries",
+      "tmdb_name_en": "Boundaries",
+      "tmdb_air_date": "2018-10-16",
+      "ar_name": "الحدود",
+      "ar_overview": "يزدحم مستشفى \"نيو أمستردام\" بالحالات نظرًا لأزمة قلّة العاملين في مستشفى مجاور، فيما يشعر \"إيغي\" بالحيرة بشأن مموّل الحديقة العامة في مجتمعه.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80350,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 81340612,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Cavitation",
+      "tmdb_name_en": "Cavitation",
+      "tmdb_air_date": "2018-10-23",
+      "ar_name": "تهاوي الثقة",
+      "ar_overview": "يعالج \"ماكس\" مريضين يافعين تعرّضا لحادثة إطلاق نار، بينما يتبعه أحد الصحفيين... وتتلقى \"هيلين\" خبرًا مزعجًا، بينما يتلقى \"فيجاي\" زيارة صعبة من ابنه.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80350,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 81340613,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "Anthropocene",
+      "tmdb_name_en": "Anthropocene",
+      "tmdb_air_date": "2018-10-30",
+      "ar_name": "مؤثّرات خارجية",
+      "ar_overview": "تتزايد الضغوط قبل أولى حفلات جمع التبرعات التي يقوم بها \"ماكس\" من أجل المستشفى، وتحاول \"لورين\" و\"فلويد\" أن يتصالحا، فيما تساعد \"هيلين\" و\"فيجاي\" أبًا وابنه.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80350,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 81340614,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "Domino Effect",
+      "tmdb_name_en": "Domino Effect",
+      "tmdb_air_date": "2018-11-13",
+      "ar_name": "تأثير سلسلة الدومينو",
+      "ar_overview": "يتدارس \"ماكس\" و\"جورجيا\" الخيارات العلاجية المتاحة له. وتتسبّب علاقة \"فلويد\" الجديدة في إثارة التوترات، بينما يتعامل الفريق مع سلسلة معقدة من حالات زراعة الأعضاء.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80350,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 81340615,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "Three Dots",
+      "tmdb_name_en": "Three Dots",
+      "tmdb_air_date": "2018-11-20",
+      "ar_name": "ثلاث نقاط",
+      "ar_overview": "يبحث \"فيجاي\" و\"إيغي\" عن السبب الحقيقي وراء حالة إحدى المريضات، ويرى \"ماكس\" الأمور بمنظور جديد بعد لقائه حاخامًا يواجه الموت.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80350,
+      "season": 1,
+      "episode": 9,
+      "netflix_episode_id": 81340616,
+      "nf_season": 1,
+      "nf_episode": 9,
+      "nf_title_en": "As Long as It Takes",
+      "tmdb_name_en": "As Long as It Takes",
+      "tmdb_air_date": "2018-11-27",
+      "ar_name": "مهما استغرق الأمر",
+      "ar_overview": "يعالج \"ماكس\" مريضة تربطها علاقة فريدة بأخته الراحلة، ويساعد \"إيغي\" مراهقًا متحولًا جندريًا، فيما توافق \"هيلين\" على المخاطرة في علاج \"ماكس\".",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80350,
+      "season": 1,
+      "episode": 10,
+      "netflix_episode_id": 81340617,
+      "nf_season": 1,
+      "nf_episode": 10,
+      "nf_title_en": "Six or Seven Minutes",
+      "tmdb_name_en": "Six or Seven Minutes",
+      "tmdb_air_date": "2019-01-08",
+      "ar_name": "ستّ أو سبع دقائق",
+      "ar_overview": "تُقلق أزمة طارئة الموظفين بشأن حالة \"ماكس\" المتدهورة، وتتحدث \"هيلين\" إلى \"جورجيا\" بشأن عملية صعبة، فيما يخاطر \"فلويد\" ليساعد إحدى المريضات.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80350,
+      "season": 1,
+      "episode": 11,
+      "netflix_episode_id": 81340618,
+      "nf_season": 1,
+      "nf_episode": 11,
+      "nf_title_en": "A Seat at the Table",
+      "tmdb_name_en": "A Seat at the Table",
+      "tmdb_air_date": "2019-01-15",
+      "ar_name": "جلسة ودّية",
+      "ar_overview": "يكافح \"ماكس\" تأثير علاجه على أدائه لعمله، ويساعد \"إيغي\" أبًا يعاني ابنه من الهلاوس، فيما يواجه \"رينولدز\" ماضيه.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80350,
+      "season": 1,
+      "episode": 12,
+      "netflix_episode_id": 81340619,
+      "nf_season": 1,
+      "nf_episode": 12,
+      "nf_title_en": "Anima Sola",
+      "tmdb_name_en": "Anima Sola",
+      "tmdb_air_date": "2019-01-22",
+      "ar_name": "الروح الوحيدة",
+      "ar_overview": "تعترف \"لورين\" بأمر مقلق يهدّد علاقتها بـ\"هيلين\"، ويعبّر \"إيغي\" عن قلقه بشأن قدرات أحد الجراحين.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80350,
+      "season": 1,
+      "episode": 13,
+      "netflix_episode_id": 81340620,
+      "nf_season": 1,
+      "nf_episode": 13,
+      "nf_title_en": "The Blues",
+      "tmdb_name_en": "The Blues",
+      "tmdb_air_date": "2019-02-12",
+      "ar_name": "مآسٍ وأحزان",
+      "ar_overview": "أثناء جلسة تقييم، تفصح \"لورين\" عن المسؤوليات التي باتت تثقل عاتقها، ويُجري \"فلويد\" عملية مُكلفة بغرض تشخيص إحدى الحالات.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80350,
+      "season": 1,
+      "episode": 14,
+      "netflix_episode_id": 81340621,
+      "nf_season": 1,
+      "nf_episode": 14,
+      "nf_title_en": "The Forsaken",
+      "tmdb_name_en": "The Forsaken",
+      "tmdb_air_date": "2019-02-19",
+      "ar_name": "المنبوذة",
+      "ar_overview": "مع كون \"لورين\" في إجازة، تفرض المسؤولة البديلة عن قسم الطوارئ قواعد جديدة... وتثير حالة لأم مدمنة وطفلها مشاعر \"هيلين\".",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80350,
+      "season": 1,
+      "episode": 15,
+      "netflix_episode_id": 81340622,
+      "nf_season": 1,
+      "nf_episode": 15,
+      "nf_title_en": "Croaklahoma",
+      "tmdb_name_en": "Croaklahoma",
+      "tmdb_air_date": "2019-03-05",
+      "ar_name": "نحبكلاهوما",
+      "ar_overview": "يؤدي سوء الفهم إلى المتاعب أثناء زيارة البابا إلى مستشفى \"نيو أمستردام\"، ويدرك \"ماكس\" حقيقة وضعه مع جلسات العلاج الكيميائي.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80350,
+      "season": 1,
+      "episode": 16,
+      "netflix_episode_id": 81340623,
+      "nf_season": 1,
+      "nf_episode": 16,
+      "nf_title_en": "King of Swords",
+      "tmdb_name_en": "King of Swords",
+      "tmdb_air_date": "2019-03-12",
+      "ar_name": "ملك السيوف",
+      "ar_overview": "عندما يصعب وصول سيارات الإسعاف إلى المستشفى بسبب العاصفة، يرسل \"ماكس\" الفريق إلى الشوارع لمساعدة من يحتاج المساعدة، فيما تواجه \"لورين\" معضلة في مركز إعادة التأهيل.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80350,
+      "season": 1,
+      "episode": 17,
+      "netflix_episode_id": 81340624,
+      "nf_season": 1,
+      "nf_episode": 17,
+      "nf_title_en": "Sanctuary",
+      "tmdb_name_en": "Sanctuary",
+      "tmdb_air_date": "2019-04-09",
+      "ar_name": "الملاذ",
+      "ar_overview": "يجبر انقطاع التيار الأطباء على التعامل مع مواقف حساسة في كل أنحاء المستشفى، ويتخذ \"ماكس\" قرارًا تحفّه المخاطر لإصلاح المولد الكهربائي.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80350,
+      "season": 1,
+      "episode": 18,
+      "netflix_episode_id": 81340625,
+      "nf_season": 1,
+      "nf_episode": 18,
+      "nf_title_en": "Five Miles West",
+      "tmdb_name_en": "Five Miles West",
+      "tmdb_air_date": "2019-04-16",
+      "ar_name": "8 كم غربًا",
+      "ar_overview": "تعامل أخصائية أورام جديدة \"ماكس\" بصرامة، ويواجه \"فلويد\" حالة صعبة لمريضة يافعة تعاني من التليّف الكيسي، بينما يتواصل \"فيجاي\" مع \"إيلا\".",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80350,
+      "season": 1,
+      "episode": 19,
+      "netflix_episode_id": 81340626,
+      "nf_season": 1,
+      "nf_episode": 19,
+      "nf_title_en": "Happy Place",
+      "tmdb_name_en": "Happy Place",
+      "tmdb_air_date": "2019-04-23",
+      "ar_name": "مكاني السعيد",
+      "ar_overview": "تعمّ الفوضى في المستشفى إثر محاولة إنقاذ ضابطة شرطة جريحة ومعالجة الرجل المتسبب، فيما يساعد \"إيغي\" و\"فيجاي\" مريضة تعاني من إعاقة سمعية.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80350,
+      "season": 1,
+      "episode": 20,
+      "netflix_episode_id": 81340627,
+      "nf_season": 1,
+      "nf_episode": 20,
+      "nf_title_en": "Preventable",
+      "tmdb_name_en": "Preventable",
+      "tmdb_air_date": "2019-04-30",
+      "ar_name": "الحول دون موت الضابطة",
+      "ar_overview": "تثير تصرفات \"ماكس\" القلق بشأن الآثار الجانبية من العلاج الذي يخضع له، فيما يحاول \"فيجاي\" أن يتأقلم مع مريضة متطلبة، أمّا \"إيغي\" فيتابع حالة صعبة.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80350,
+      "season": 1,
+      "episode": 21,
+      "netflix_episode_id": 81340628,
+      "nf_season": 1,
+      "nf_episode": 21,
+      "nf_title_en": "This Is Not the End",
+      "tmdb_name_en": "This Is Not the End",
+      "tmdb_air_date": "2019-05-07",
+      "ar_name": "هذه ليست النهاية",
+      "ar_overview": "يصارع \"ماكس\" إدارة المستشفى بشأن خيارات المرضى الذين ليس لديهم تأمين صحي، وتجبر الاتهامات \"إيغي\" على إعادة التفكير في أساليبه.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80350,
+      "season": 1,
+      "episode": 22,
+      "netflix_episode_id": 81340629,
+      "nf_season": 1,
+      "nf_episode": 22,
+      "nf_title_en": "Luna",
+      "tmdb_name_en": "Luna",
+      "tmdb_air_date": "2019-05-14",
+      "ar_name": "لونا",
+      "ar_overview": "مع تعرّض حياة الأمّ والجنين للخطر، تتدخل \"لورين\" للمساعدة في عملية ولادة طفلة \"جورجيا\" و\"ماكس\". وتواجه خطة \"فلويد\" للتقدّم للزواج عقبة كبيرة.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80350,
+      "season": 2,
+      "episode": 1,
+      "netflix_episode_id": 81340631,
+      "nf_season": 2,
+      "nf_episode": 1,
+      "nf_title_en": "Your Turn",
+      "tmdb_name_en": "Your Turn",
+      "tmdb_air_date": "2019-09-24",
+      "ar_name": "دورك",
+      "ar_overview": "عند عودته إلى المستشفى بعد ثلاثة أشهر من ولادة \"لونا\"، يواجه \"ماكس\" صعوبة في موازنة حياته... فيما تتكشف تبعات الحادث تدريجيًّا.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80350,
+      "season": 2,
+      "episode": 2,
+      "netflix_episode_id": 81340632,
+      "nf_season": 2,
+      "nf_episode": 2,
+      "nf_title_en": "The Big Picture",
+      "tmdb_name_en": "The Big Picture",
+      "tmdb_air_date": "2019-10-01",
+      "ar_name": "الصورة بأكملها",
+      "ar_overview": "يستخدم \"ماكس\" استمارات الإحصاء السكاني ليكون على تواصل أعمق مع الموظفين، ويحاول \"فلويد\" توجيه أحد المتدربين، بينما تعثر \"لورين\" على طريقة مبتكرة للتعامل مع ألمها.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80350,
+      "season": 2,
+      "episode": 3,
+      "netflix_episode_id": 81340633,
+      "nf_season": 2,
+      "nf_episode": 3,
+      "nf_title_en": "Replacement",
+      "tmdb_name_en": "Replacement",
+      "tmdb_air_date": "2019-10-08",
+      "ar_name": "عملية الاستبدال",
+      "ar_overview": "يتخذ \"ماكس\" قرارًا مفاجئًا بتعيين مساعد جديد، وتواجه \"هيلين\" مشاكل مصدرها مفصل صناعي لأحد المرضى، بينما يتعامل \"إيغي\" مع عدوى غريبة.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80350,
+      "season": 2,
+      "episode": 4,
+      "netflix_episode_id": 81340634,
+      "nf_season": 2,
+      "nf_episode": 4,
+      "nf_title_en": "The Denominator",
+      "tmdb_name_en": "The Denominator",
+      "tmdb_air_date": "2019-10-15",
+      "ar_name": "القاسم المشترك",
+      "ar_overview": "يقوم \"ماكس\" بمحاولة صادقة مرتجلة لمساعدة أحد المرضى، بينما يبحث \"إيغي\" و\"فيجاي\" فيما إذا كان أحد المشاريع في المدينة قد تسبب في تلوث واسع النطاق.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80350,
+      "season": 2,
+      "episode": 5,
+      "netflix_episode_id": 81340635,
+      "nf_season": 2,
+      "nf_episode": 5,
+      "nf_title_en": "The Karman Line",
+      "tmdb_name_en": "The Karman Line",
+      "tmdb_air_date": "2019-10-22",
+      "ar_name": "خطّ كارمان",
+      "ar_overview": "يخوض \"ماكس\" و\"هيلين\" معركة مع شركة تأمين إحدى مريضات السرطان بشأن حمل أم بديلة، ويكتشف \"إيغي\" أمرًا مقلقًا بشأن طفل مصاب.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80350,
+      "season": 2,
+      "episode": 6,
+      "netflix_episode_id": 81340636,
+      "nf_season": 2,
+      "nf_episode": 6,
+      "nf_title_en": "Righteous Right Hand",
+      "tmdb_name_en": "Righteous Right Hand",
+      "tmdb_air_date": "2019-10-29",
+      "ar_name": "يمين برّي",
+      "ar_overview": "تصل مجموعة من الراكبات اللواتي تعرضن للإصابة في حادث اصطدام إلى المستشفى، مما يثير موجة واسعة من التساؤلات لدى الأطباء الذين يعتنون بهنّ.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80350,
+      "season": 2,
+      "episode": 7,
+      "netflix_episode_id": 81340637,
+      "nf_season": 2,
+      "nf_episode": 7,
+      "nf_title_en": "Good Soldiers",
+      "tmdb_name_en": "Good Soldiers",
+      "tmdb_air_date": "2019-11-05",
+      "ar_name": "جنود أشداء",
+      "ar_overview": "يكشف \"ماكس\" و\"هيلين\" سرًا مدمرًا بشأن حالة تعاني من الشلل، بينما يتّبع \"إيغي\" و\"فيجاي\" أسلوبًا غير اعتيادي لعلاج حالة كرب ما بعد الصدمة لدى أحد الجنود السابقين.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80350,
+      "season": 2,
+      "episode": 8,
+      "netflix_episode_id": 81340638,
+      "nf_season": 2,
+      "nf_episode": 8,
+      "nf_title_en": "What the Heart Wants",
+      "tmdb_name_en": "What the Heart Wants",
+      "tmdb_air_date": "2019-11-12",
+      "ar_name": "ما يريده القلب",
+      "ar_overview": "تجرّب \"هيلين\" حلًّا جريئًا لمشكلة إدمان إحدى المريضات، فيما تعصف مشاعر قوية بـ\"ماكس\" عندما يحاول إرشاد امرأة خلال ولادتها لجنين متوفى.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80350,
+      "season": 2,
+      "episode": 9,
+      "netflix_episode_id": 81340639,
+      "nf_season": 2,
+      "nf_episode": 9,
+      "nf_title_en": "The Island",
+      "tmdb_name_en": "The Island",
+      "tmdb_air_date": "2019-11-19",
+      "ar_name": "الجزيرة",
+      "ar_overview": "بداعي القلق حول وضع السجينات في \"رايكرز أيلاند\"، يقود \"ماكس\" زيارة مؤثرة إلى السجن... وتعاني \"لورين\" من الألم بعد الجراحة التي خضعت لها، فيما تقوم \"إيفي\" بمفاجأة \"فلويد\".",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80350,
+      "season": 2,
+      "episode": 10,
+      "netflix_episode_id": 81340640,
+      "nf_season": 2,
+      "nf_episode": 10,
+      "nf_title_en": "Code Silver",
+      "tmdb_name_en": "Code Silver",
+      "tmdb_air_date": "2020-01-14",
+      "ar_name": "الرمز الفضّي",
+      "ar_overview": "بعد هروب مريضات سجن \"رايكرز أيلاند\" من أسرّتهن، يفعّل المستشفى وضع الإغلاق التام، مما يضع \"هيلين\" و\"ماكس\" في موقف حرج.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80350,
+      "season": 2,
+      "episode": 11,
+      "netflix_episode_id": 81340641,
+      "nf_season": 2,
+      "nf_episode": 11,
+      "nf_title_en": "Hiding Behind My Smile",
+      "tmdb_name_en": "Hiding Behind My Smile",
+      "tmdb_air_date": "2020-01-21",
+      "ar_name": "المختبئ وراء ابتسامته",
+      "ar_overview": "تكتشف \"هيلين\" القوة التي لا تزال تتمتع بها على الرغم من خفض رتبتها، ويفكر \"فلويد\" في الانتقال إلى \"كاليفورنيا\"، بينما يبدأ \"ماكس\" علاقة جديدة.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80350,
+      "season": 2,
+      "episode": 12,
+      "netflix_episode_id": 81340642,
+      "nf_season": 2,
+      "nf_episode": 12,
+      "nf_title_en": "14 Years, 2 Months, 8 Days",
+      "tmdb_name_en": "14 Years, 2 Months, 8 Days",
+      "tmdb_air_date": "2020-01-28",
+      "ar_name": "14 عامًا وشهران و8 أيّام",
+      "ar_overview": "يساعد \"فيجاي\" عائلة مريض في غيبوبة على اتخاذ قرار صعب، ويعالج \"ماكس\" و\"فلويد\" فتًى تهدد عادته في التدخين الإلكتروني صحّته. أمّا \"هيلين\"، فتخوض صدامًا مع \"فالنتينا\".",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80350,
+      "season": 2,
+      "episode": 13,
+      "netflix_episode_id": 81340643,
+      "nf_season": 2,
+      "nf_episode": 13,
+      "nf_title_en": "In the Graveyard",
+      "tmdb_name_en": "In the Graveyard",
+      "tmdb_air_date": "2020-02-11",
+      "ar_name": "في المقبرة",
+      "ar_overview": "بعد أن أقام \"ماكس\" جناحًا للرعاية التلطيفية باندفاع في \"نيو أمستردام\"، يقوم الأطباء بمراعاة المرضى الميؤوس من شفائهم أثناء خوض تجربة اقتراب أجلهم.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80350,
+      "season": 2,
+      "episode": 14,
+      "netflix_episode_id": 81340644,
+      "nf_season": 2,
+      "nf_episode": 14,
+      "nf_title_en": "Sabbath",
+      "tmdb_name_en": "Sabbath",
+      "tmdb_air_date": "2020-02-18",
+      "ar_name": "يوم السبت",
+      "ar_overview": "يواجه \"ماكس\" احتمالية عدم استلام الموظفين لرواتبهم عندما يجري تخفيضًا حادًا في الميزانية، ويشعر \"فيجاي\" أنه مهدد من قبل أداة تشخيص جديدة فائقة التقنية.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80350,
+      "season": 2,
+      "episode": 15,
+      "netflix_episode_id": 81340645,
+      "nf_season": 2,
+      "nf_episode": 15,
+      "nf_title_en": "Double Blind",
+      "tmdb_name_en": "Double Blind",
+      "tmdb_air_date": "2020-02-25",
+      "ar_name": "تجربة مزدوجة التعمية",
+      "ar_overview": "يلجأ \"ماكس\" إلى اتخاذ إجراءات متطرفة في سعيه للتعامل مع أزمة الأفيون، وتشكّ \"هيلين\" في تلاعب \"فالنتينا\" بنتائج تجارب السرطان التي تجريها.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80350,
+      "season": 2,
+      "episode": 16,
+      "netflix_episode_id": 81340646,
+      "nf_season": 2,
+      "nf_episode": 16,
+      "nf_title_en": "Perspectives",
+      "tmdb_name_en": "Perspectives",
+      "tmdb_air_date": "2020-03-10",
+      "ar_name": "وجهات نظر",
+      "ar_overview": "تجبر دعوى قضائية محتملة \"ماكس\" و\"لورين\" و\"فلويد\" على تحمّل مسؤولية القرارات المثيرة للجدل، فيما يعالج \"إيغي\" فتاة تعاني من صدمة نتجت عن تدريب مدرسي.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80350,
+      "season": 2,
+      "episode": 17,
+      "netflix_episode_id": 81340647,
+      "nf_season": 2,
+      "nf_episode": 17,
+      "nf_title_en": "Liftoff",
+      "tmdb_name_en": "Liftoff",
+      "tmdb_air_date": "2020-03-17",
+      "ar_name": "الانطلاق",
+      "ar_overview": "تمتزج الساعات الأخيرة لـ\"فلويد\" في \"نيو أمستردام\" بالحالات الطارئة والاحتفالات، ويبحث \"ماكس\" عن حل بديل في مواجهة العراقيل الأخلاقية المتعلقة بجمع التبرعات.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80350,
+      "season": 2,
+      "episode": 18,
+      "netflix_episode_id": 81340648,
+      "nf_season": 2,
+      "nf_episode": 18,
+      "nf_title_en": "A Matter of Seconds",
+      "tmdb_name_en": "Matter of Seconds",
+      "tmdb_air_date": "2020-04-14",
+      "ar_name": "مسألة لحظات",
+      "ar_overview": "يثير \"كاشيان شين\" جرّاح الطوارئ الجديد انزعاج بعض زملائه، ويتعامل \"فيجاي\" مع جرأة غير مرغوبة، أمّا \"ماكس\" فيشخّص طفلًا صغيرًا يعاني من حالة نادرة.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80350,
+      "season": 3,
+      "episode": 1,
+      "netflix_episode_id": 81649045,
+      "nf_season": 3,
+      "nf_episode": 1,
+      "nf_title_en": "The New Normal",
+      "tmdb_name_en": "The New Normal",
+      "tmdb_air_date": "2021-03-02",
+      "ar_name": "الوضع الطبيعي الجديد",
+      "ar_overview": "يواجه المستشفى وضعًا كارثيًا مع تفاقم وباء كوفيد 19 وتحطم طائرة في الجوار، بينما يسعى \"ماكس\" لتوفير دواء لأحد أفراد الطاقم بعد أن ألمّ به المرض.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80350,
+      "season": 3,
+      "episode": 2,
+      "netflix_episode_id": 81649046,
+      "nf_season": 3,
+      "nf_episode": 2,
+      "nf_title_en": "Essential Workers",
+      "tmdb_name_en": "Essential Workers",
+      "tmdb_air_date": "2021-03-09",
+      "ar_name": "الموظفون الرئيسيون",
+      "ar_overview": "يعود \"فلويد\" لإجراء عملية جراحية لأحد أصدقائه، بينما يواجه \"ماكس\" العواقب المؤلمة لنهجه المتشدد حيال المسكنات الأفيونية، وتكتشف \"لورين\" سرّ \"إيغي\" المثير للقلق.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80350,
+      "season": 3,
+      "episode": 3,
+      "netflix_episode_id": 81649047,
+      "nf_season": 3,
+      "nf_episode": 3,
+      "nf_title_en": "Safe Enough",
+      "tmdb_name_en": "Safe Enough",
+      "tmdb_air_date": "2021-03-16",
+      "ar_name": "آمن بما يكفي",
+      "ar_overview": "تُعرض على \"ماكس\" وسيلة لزيادة إيرادات المستشفى، لكنها تثير لديه شعورًا بعدم الارتياح. وفي المقابل، يتخوّف \"إيغي\" من تبعات التحول إلى التطبيب عن بُعد على المرضى.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80350,
+      "season": 3,
+      "episode": 4,
+      "netflix_episode_id": 81649048,
+      "nf_season": 3,
+      "nf_episode": 4,
+      "nf_title_en": "This is All I Need",
+      "tmdb_name_en": "This Is All I Need",
+      "tmdb_air_date": "2021-03-23",
+      "ar_name": "هذا كل ما أحتاج إليه",
+      "ar_overview": "يلتئم شمل \"ماكس\" بابنته، لكنه يتردد في إخراجها من رعاية جدّيها. أمّا \"هيلين\"، فتتلقى خبرًا مفجعًا يدفعها للاتكاء على \"كاشيان\".",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80350,
+      "season": 3,
+      "episode": 5,
+      "netflix_episode_id": 81649049,
+      "nf_season": 3,
+      "nf_episode": 5,
+      "nf_title_en": "Blood, Sweat & Tears",
+      "tmdb_name_en": "Blood, Sweat & Tears",
+      "tmdb_air_date": "2021-03-30",
+      "ar_name": "دماء وعرق ودموع",
+      "ar_overview": "يحاول \"إيغي\" الحصول على علاج لاضطراب نهم الطعام، بينما يصل مخزون الدم في المستشفى إلى مستوى ينذر بالخطر، ما يدفع \"ماكس\" و\"هيلين\" إلى ابتكار خطة لإنقاذ الوضع.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80350,
+      "season": 3,
+      "episode": 6,
+      "netflix_episode_id": 81649050,
+      "nf_season": 3,
+      "nf_episode": 6,
+      "nf_title_en": "Why Not Yesterday",
+      "tmdb_name_en": "Why Not Yesterday",
+      "tmdb_air_date": "2021-04-06",
+      "ar_name": "لماذا ليس البارحة؟",
+      "ar_overview": "يحاول \"ماكس\" التعامل مع العنصرية المنظمة في المستشفى. وبينما يكتظّ قسم الطوارئ بالمصابين إثر حادثة مروّعة، يرفض أحد المرضى مناداته بأي اسم سوى \"سوبرمان\".",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80350,
+      "season": 3,
+      "episode": 7,
+      "netflix_episode_id": 81649051,
+      "nf_season": 3,
+      "nf_episode": 7,
+      "nf_title_en": "The Legend of Howie Cournemeyer",
+      "tmdb_name_en": "The Legend of Howie Cournemeyer",
+      "tmdb_air_date": "2021-04-13",
+      "ar_name": "إرث هاوي كورنيماير",
+      "ar_overview": "خلال حفل تأبين سلفه، يكتشف \"ماكس\" حقيقة مزعجة تتعلق بإرث المدير الطبي السابق، بينما يخطط \"إيغي\" لإقامة حفلة لـ\"فيجاي\".",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80350,
+      "season": 3,
+      "episode": 8,
+      "netflix_episode_id": 81649052,
+      "nf_season": 3,
+      "nf_episode": 8,
+      "nf_title_en": "Catch",
+      "tmdb_name_en": "Catch",
+      "tmdb_air_date": "2021-04-20",
+      "ar_name": "المأزق",
+      "ar_overview": "مع تدفق الحوامل من مستشفى آخر إلى \"نيو أمستردام\"، يجد \"ماكس\" نفسه أمام واقع لا يمكن تجاهله من التفاوت في الرعاية الصحية المقدّمة للأمهات الشابات من ذوات البشرة الملونة.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80350,
+      "season": 3,
+      "episode": 9,
+      "netflix_episode_id": 81649053,
+      "nf_season": 3,
+      "nf_episode": 9,
+      "nf_title_en": "Disconnected",
+      "tmdb_name_en": "Disconnected",
+      "tmdb_air_date": "2021-04-27",
+      "ar_name": "الانعزال",
+      "ar_overview": "يتفكّر \"إيغي\" في مدى تقرّبه من أحد المرضى، بينما يعالج \"فلويد\" فتاة مصابة بطلق ناري، إلا أنه يشكّ في صدق والديها بشأن هوية الجاني.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80350,
+      "season": 3,
+      "episode": 10,
+      "netflix_episode_id": 81649054,
+      "nf_season": 3,
+      "nf_episode": 10,
+      "nf_title_en": "Radical",
+      "tmdb_name_en": "Radical",
+      "tmdb_air_date": "2021-05-04",
+      "ar_name": "تغيير جذري",
+      "ar_overview": "بينما يواجه \"ماكس\" تاريخ المستشفى القاتم، يتفهم \"إيغي\" موقف مريض يصرّ على إجراء جراحة المجازة المعدية. أمّا \"هيلين\"، فتحاول أن تكون أكثر صرامة مع ابنة أخيها.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80350,
+      "season": 3,
+      "episode": 11,
+      "netflix_episode_id": 81649055,
+      "nf_season": 3,
+      "nf_episode": 11,
+      "nf_title_en": "Pressure Drop",
+      "tmdb_name_en": "Pressure Drop",
+      "tmdb_air_date": "2021-05-11",
+      "ar_name": "انخفاض الضغط",
+      "ar_overview": "يتخذ \"ماكس\" خطوات واسعة النطاق لتعزيز الاستدامة في المستشفى، بينما يعالج \"فلويد\" فتًى يعاني من ضربة شمس. أمّا \"إيغي\"، فيشعر بالقلق حيال مريض سابق.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80350,
+      "season": 3,
+      "episode": 12,
+      "netflix_episode_id": 81649056,
+      "nf_season": 3,
+      "nf_episode": 12,
+      "nf_title_en": "Things Fall Apart",
+      "tmdb_name_en": "Things Fall Apart",
+      "tmdb_air_date": "2021-05-18",
+      "ar_name": "أشياء تتداعى",
+      "ar_overview": "تعمّ الفوضى قسم الطوارئ مع انفجار أحد الأنابيب. وبينما يقدّم \"إيغي\" المشورة إلى اثنتين من أولياء الأمور ترفضان تقبّل الواقع، يتلقى \"ماكس\" أخبارًا صادمة تتعلق بحياته الأسرية.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80350,
+      "season": 3,
+      "episode": 13,
+      "netflix_episode_id": 81649057,
+      "nf_season": 3,
+      "nf_episode": 13,
+      "nf_title_en": "Fight Time",
+      "tmdb_name_en": "Fight Time",
+      "tmdb_air_date": "2021-06-01",
+      "ar_name": "وقت المواجهة",
+      "ar_overview": "يتعين على \"ماكس\" اتخاذ قرار يتعلق بمستقبل ابنته، بينما يلجأ \"إيغي\" إلى إخفاء الحقيقة في سبيل حماية أحد المرضى. أمّا \"لورين\" و\"كيسي\"، فيعملان على كشف سرّ غامض.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80350,
+      "season": 3,
+      "episode": 14,
+      "netflix_episode_id": 81649058,
+      "nf_season": 3,
+      "nf_episode": 14,
+      "nf_title_en": "Death Begins in Radiology",
+      "tmdb_name_en": "Death Begins in Radiology",
+      "tmdb_air_date": "2021-06-08",
+      "ar_name": "الموت يبدأ في قسم الأشعة",
+      "ar_overview": "يفكر \"إيغي\" و\"فلويد\" في القيام بتغييرات جذرية في حياتهما. أمّا \"ماكس\"، فيفقد خاتم زواجه في المستشفى، بينما تكتشف \"لورين\" أمرًا صادمًا يتعلق بـ\"ليلى\".",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80350,
+      "season": 4,
+      "episode": 1,
+      "netflix_episode_id": 81658727,
+      "nf_season": 4,
+      "nf_episode": 1,
+      "nf_title_en": "More Joy",
+      "tmdb_name_en": "More Joy",
+      "tmdb_air_date": "2021-09-21",
+      "ar_name": "المزيد من البهجة",
+      "ar_overview": "يعيد \"ماكس\" و\"هيلين\" النظر في علاقتهما بعد ليلة مفاجئة مفعمة بالعاطفة، في الوقت الذي تلتقي فيه \"لورين\" بمجموعة جديدة من الأطباء المقيمين في قسم الطوارئ.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80350,
+      "season": 4,
+      "episode": 2,
+      "netflix_episode_id": 81658729,
+      "nf_season": 4,
+      "nf_episode": 2,
+      "nf_title_en": "We're in This Together",
+      "tmdb_name_en": "We're in This Together",
+      "tmdb_air_date": "2021-09-28",
+      "ar_name": "نحن في مركب واحد",
+      "ar_overview": "يقرر \"ماكس\" و\"هيلين\" الإعلان عن علاقتهما، لكن يبدو أن زملاءهما في العمل منشغلون بوحدة العناية المركزة المزدحمة. أما ملاحظات \"إيغي\" الصريحة، تأتي برد فعل سلبي من الأطباء المقيمين.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80350,
+      "season": 4,
+      "episode": 3,
+      "netflix_episode_id": 81658728,
+      "nf_season": 4,
+      "nf_episode": 3,
+      "nf_title_en": "Same as It Ever Was",
+      "tmdb_name_en": "Same as It Ever Was",
+      "tmdb_air_date": "2021-10-05",
+      "ar_name": "دائرة مفرغة",
+      "ar_overview": "ثمة اختراع مبتكَر لأحد الطلبة يثير إعجاب \"ماكس\" في معرض علمي يقام في المنطقة، غير أن الطبيب يواجه مشاكل غير متوقعة عندما يحاول تنفيذه.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80350,
+      "season": 4,
+      "episode": 4,
+      "netflix_episode_id": 81658730,
+      "nf_season": 4,
+      "nf_episode": 4,
+      "nf_title_en": "Seed Money",
+      "tmdb_name_en": "Seed Money",
+      "tmdb_air_date": "2021-10-12",
+      "ar_name": "بذور التغيير",
+      "ar_overview": "يحاول \"ماكس\" تقبل الوضع المالي الجديد للمستشفى والتأقلم معه، فيما تواصل \"هيلين\" دعم توفير الفحوصات الطبية لمتابعة مرضى السرطان.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80350,
+      "season": 4,
+      "episode": 5,
+      "netflix_episode_id": 81658731,
+      "nf_season": 4,
+      "nf_episode": 5,
+      "nf_title_en": "This Be the Verse",
+      "tmdb_name_en": "This Be the Verse",
+      "tmdb_air_date": "2021-10-19",
+      "ar_name": "ميراث الشقاء",
+      "ar_overview": "ثمة معلومات مزعجة من ماضي \"هيلين\" تُكشف من جديد، فيُفاجأ بها \"ماكس\". وتبدأ \"فيرونيكا\" في تحقيق رؤيتها للمستشفى، ابتداءً من شعاره.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80350,
+      "season": 4,
+      "episode": 6,
+      "netflix_episode_id": 81658732,
+      "nf_season": 4,
+      "nf_episode": 6,
+      "nf_title_en": "Laughter and Hope and a Sock in the Eye",
+      "tmdb_name_en": "Laughter and Hope and A Sock In the Eye",
+      "tmdb_air_date": "2021-10-26",
+      "ar_name": "الضحك والأمل وموقف صادم",
+      "ar_overview": "يجرب \"ماكس\" الموافقة على كل شيء ليوم واحد، ويتبادل \"فلويد\" و\"لين\" بعض الأنباء العصيبة، فيما تشكّل \"هيلين\" فريقًا طبيًا لإجراء عملية جراحية.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80350,
+      "season": 4,
+      "episode": 7,
+      "netflix_episode_id": 81658733,
+      "nf_season": 4,
+      "nf_episode": 7,
+      "nf_title_en": "Harmony",
+      "tmdb_name_en": "Harmony",
+      "tmdb_air_date": "2021-11-02",
+      "ar_name": "الانسجام",
+      "ar_overview": "يغرق المشفى في فوضى عارمة إثر حادث سيارة إسعاف، بينما يبوح \"ماكس\" لـ \"هيلين\" بما يجول في خاطره، وشعر \"إيغي\" بالضغط من العودة لاستقبال المرضى.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80350,
+      "season": 4,
+      "episode": 8,
+      "netflix_episode_id": 81658734,
+      "nf_season": 4,
+      "nf_episode": 8,
+      "nf_title_en": "Paid in Full",
+      "tmdb_name_en": "Paid in Full",
+      "tmdb_air_date": "2021-11-09",
+      "ar_name": "مدفوع بالكامل",
+      "ar_overview": "يتعطل العمل كليًا حين يتعرض المشفى لهجوم إلكتروني. وفي الإثناء، يتوجّب على \"ماكس\" و\"فيرونيكا\" التوقيع على ميزانية جديدة، فما هي الضريبة التي سيدفعانها؟",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80350,
+      "season": 4,
+      "episode": 9,
+      "netflix_episode_id": 81658735,
+      "nf_season": 4,
+      "nf_episode": 9,
+      "nf_title_en": "In a Strange Land",
+      "tmdb_name_en": "In A Strange Land",
+      "tmdb_air_date": "2021-11-16",
+      "ar_name": "في أرض غريبة",
+      "ar_overview": "في ظل تقليص الميزانية، يُضطر طاقم عمل المشفى إلى مواجهة أعباء أكثر بإمكانيات أقل، بينما يسارع \"ماكس\" لمساعدة المهاجرين غير الشرعيين عقب اندلاع حريق في ملجئهم.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80350,
+      "season": 4,
+      "episode": 10,
+      "netflix_episode_id": 81658736,
+      "nf_season": 4,
+      "nf_episode": 10,
+      "nf_title_en": "Death Is the Rule. Life Is the Exception",
+      "tmdb_name_en": "Death Is the Rule. Life Is the Exception",
+      "tmdb_air_date": "2021-11-23",
+      "ar_name": "الموت هو القاعدة والحياة هي الاستثناء",
+      "ar_overview": "تنهار خطط \"ماكس\" و\"هيلين\" للسفر في رحلة إلى \"لندن\" بعدما يجتاح ميكروب شرس مقاوم للمضادات الحيوية أروقة مشفى \"نيو أمستردام\".",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80350,
+      "season": 4,
+      "episode": 11,
+      "netflix_episode_id": 81658737,
+      "nf_season": 4,
+      "nf_episode": 11,
+      "nf_title_en": "Talkin' Bout a Revolution",
+      "tmdb_name_en": "Talkin' Bout a Revolution",
+      "tmdb_air_date": "2022-01-04",
+      "ar_name": "الحديث عن ثورة",
+      "ar_overview": "يستقر \"ماكس\" و\"هيلين\" في حياتهما الجديدة، بينما تؤسس \"فيرونيكا\" قسمًا للطب الشمولي. وفي الأثناء، تعالج \"لورين\" مريضًا موقنًا بأنه مصاب بلعنة.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80350,
+      "season": 4,
+      "episode": 12,
+      "netflix_episode_id": 81658738,
+      "nf_season": 4,
+      "nf_episode": 12,
+      "nf_title_en": "The Crossover",
+      "tmdb_name_en": "The Crossover",
+      "tmdb_air_date": "2022-01-11",
+      "ar_name": "مرحلة انتقالية",
+      "ar_overview": "يكافح \"ماكس\" للتأقلم مع الحياة في \"لندن\"، لكنه يُبدع في مساعدة أحد المرضى. وفي الأثناء، تتولى \"هيلين\" منصبًا جديدًا.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80350,
+      "season": 4,
+      "episode": 13,
+      "netflix_episode_id": 81658739,
+      "nf_season": 4,
+      "nf_episode": 13,
+      "nf_title_en": "Family",
+      "tmdb_name_en": "Family",
+      "tmdb_air_date": "2022-01-18",
+      "ar_name": "العائلة",
+      "ar_overview": "يحاول \"ماكس\" و\"هيلين\" فهم طبيعة حياتهما الجديدة معًا حين تصبح والدة \"هيلين\" تحديًا يتحتم عليهما مواجهته، فيما يتوصل \"إيغي\" و\"تريفور\" إلى اتفاق بشأن عملهما معًا.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80350,
+      "season": 4,
+      "episode": 14,
+      "netflix_episode_id": 81658740,
+      "nf_season": 4,
+      "nf_episode": 14,
+      "nf_title_en": "...Unto the Breach",
+      "tmdb_name_en": "...Unto the Breach",
+      "tmdb_air_date": "2022-01-25",
+      "ar_name": "... إلى الشاطئ",
+      "ar_overview": "يجتمع الفريق لحضور جنازة مفاجئة، ويحظى \"ماكس\" و\"هيلين\" بفرصة للاطّلاع على التغييرات الهائلة التي طرأت على المستشفى تحت إدارة \"فيرونيكا\".",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80350,
+      "season": 4,
+      "episode": 15,
+      "netflix_episode_id": 81658741,
+      "nf_season": 4,
+      "nf_episode": 15,
+      "nf_title_en": "Two Doors",
+      "tmdb_name_en": "Two Doors",
+      "tmdb_air_date": "2022-02-22",
+      "ar_name": "بابان",
+      "ar_overview": "يضع \"ماكس\" خطة جريئة يسعى من خلالها إلى إعادة إحياء \"نيو أمستردام\". وفي هذه الأثناء، تتصارع \"هيلين\" مع \"فيرونيكا\" حول أفضل طريقة للتعامل مع عملية جراحية محفوفة بالمخاطر.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80350,
+      "season": 4,
+      "episode": 16,
+      "netflix_episode_id": 81658742,
+      "nf_season": 4,
+      "nf_episode": 16,
+      "nf_title_en": "All Night Long",
+      "tmdb_name_en": "All Night Long",
+      "tmdb_air_date": "2022-04-19",
+      "ar_name": "طوال الليل",
+      "ar_overview": "يواجه الأطباء عواقب خروجهم لليلة لتناول المشروبات والغناء في اليوم التالي في العمل. وتناقش \"لين\" و\"فلويد\" حال مستقبلهما معًا.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80350,
+      "season": 4,
+      "episode": 17,
+      "netflix_episode_id": 81658743,
+      "nf_season": 4,
+      "nf_episode": 17,
+      "nf_title_en": "Unfinished Business",
+      "tmdb_name_en": "Unfinished Business",
+      "tmdb_air_date": "2022-04-26",
+      "ar_name": "أمور عالقة",
+      "ar_overview": "لا يزال الأطباء يواجهون عواقب الليلة التي قضوها في الغناء بعد إثارتها الفوضى في حياتهم. أما \"ماكس\" و\"هيلين\"، فيناقشان خيارات مستقبلهما معًا، فيما يكتشف صديق سرّ \"إيغي\" الذي يُخفيه.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80350,
+      "season": 4,
+      "episode": 18,
+      "netflix_episode_id": 81658744,
+      "nf_season": 4,
+      "nf_episode": 18,
+      "nf_title_en": "No Ifs, Ands or Buts",
+      "tmdb_name_en": "No Ifs, Ands or Buts",
+      "tmdb_air_date": "2022-05-03",
+      "ar_name": "لا شكوك أو قيود أو أعذار",
+      "ar_overview": "يخطط \"ماكس\" لاتخاذ إجراء ضد \"فيرونيكا\"، ويحاول \"إيغي\" مساعدة زوجين في التعامل مع مرحلة الانفصال التي يمرّان بها، مما يثير الشكوك في نفسه حول زواجه.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80350,
+      "season": 4,
+      "episode": 19,
+      "netflix_episode_id": 81658745,
+      "nf_season": 4,
+      "nf_episode": 19,
+      "nf_title_en": "Truth Be Told",
+      "tmdb_name_en": "Truth Be Told",
+      "tmdb_air_date": "2022-05-09",
+      "ar_name": "والحق يقال",
+      "ar_overview": "يكتشف \"ماكس\" خللًا في خطط \"فيرونيكا\" لشراء إحدى العيادات الطبية، وتكتشف \"هيلين\" أمورًا أكثر عن والدتها. أما \"لورين\"، فتعالج طالبَيْن في المرحلة الابتدائية يُعانيان من أعراض خطيرة.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80350,
+      "season": 4,
+      "episode": 20,
+      "netflix_episode_id": 81658746,
+      "nf_season": 4,
+      "nf_episode": 20,
+      "nf_title_en": "Rise",
+      "tmdb_name_en": "Rise",
+      "tmdb_air_date": "2022-05-10",
+      "ar_name": "التدخل",
+      "ar_overview": "يتقصّى \"ماكس\" مدى تأثير الإجراءات التي اتخذتها \"فيرونيكا\" على المستشفى ويقرر التدخل، فيما يُجري \"فلويد\" و\"إليزابيث\" عملية جراحية خطيرة على توأمين لم يولدا بعد.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80350,
+      "season": 4,
+      "episode": 21,
+      "netflix_episode_id": 81658747,
+      "nf_season": 4,
+      "nf_episode": 21,
+      "nf_title_en": "Castles Made of Sand",
+      "tmdb_name_en": "Castles Made of Sand",
+      "tmdb_air_date": "2022-05-17",
+      "ar_name": "قلاع من رمل",
+      "ar_overview": "بعدما يتم إغلاق مركز لرعاية المسنين، يُضطر المستشفى لاستقبال نزلائه، فيما يُجبَر \"ماكس\" على مواجهة خياراته الصعبة. أما \"إيغي\"، فيبدأ بالتمعّن في زواجه وحياته الشخصية.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80350,
+      "season": 4,
+      "episode": 22,
+      "netflix_episode_id": 81658748,
+      "nf_season": 4,
+      "nf_episode": 22,
+      "nf_title_en": "I'll Be Your Shelter",
+      "tmdb_name_en": "I'll Be Your Shelter",
+      "tmdb_air_date": "2022-05-24",
+      "ar_name": "سأكون ملجأك",
+      "ar_overview": "يبدأ الفريق بإعداد التحضيرات لمواجهة إعصار هائل يتجه نحو \"نيويورك\". وفي هذه الأثناء، يضع \"ماكس\" و\"هيلين\" خططًا كبيرة لعودتها من \"لندن\".",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

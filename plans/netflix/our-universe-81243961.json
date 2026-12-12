@@ -1,0 +1,145 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "our-universe-81243961",
+  "netflix_id": "81243961",
+  "netflix_title_en": "Our Universe",
+  "netflix_title_ar": "",
+  "tmdb_tv": 213608,
+  "tmdb_name": "Our Universe",
+  "tmdb_popularity": 7.1441,
+  "tmdb_genres": [
+    "Documentary"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:08:03+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 6,
+    "disagree": 0,
+    "comparable": 6,
+    "pairs": 6,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 6,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 6,
+    "mapped": 6
+  },
+  "entries": [
+    {
+      "tmdb_tv": 213608,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81320081,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Chasing Starlight",
+      "tmdb_name_en": "Chasing Starlight",
+      "tmdb_air_date": "2022-11-22",
+      "ar_name": "مطاردة ضوء النجوم",
+      "ar_overview": "نظرة متعمّقة على الشمس كمصدر حيوي للطاقة، وتأثيرها على بحث أنثى فهد عن الطعام ضمن السهول الشاسعة في \"سيرينغيتي\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 213608,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81320082,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "The Cosmic Clock",
+      "tmdb_name_en": "The Cosmic Clock",
+      "tmdb_air_date": "2022-11-22",
+      "ar_name": "الساعة الكونية",
+      "ar_overview": "من الرحم وحتّى لحظات السلام الأخيرة، تعرّفوا على الكون الذي يسير وفق ساعة منتظمة من خلال عيني أنثى شمبانزي.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 213608,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81320083,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Turning Seasons",
+      "tmdb_name_en": "Turning Seasons",
+      "tmdb_air_date": "2022-11-22",
+      "ar_name": "الفصول المتعاقبة",
+      "ar_overview": "هيّا ننطلق في رحلة متعمّقة خلال العام الطويل الذي تعيشه الدببة البنّية في \"ألاسكا\" عبر الدورة الموسمية، من أشهر الشتاء القاسية إلى دفء الصيف.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 213608,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81320084,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Elemental",
+      "tmdb_name_en": "Elemental",
+      "tmdb_air_date": "2022-11-22",
+      "ar_name": "عناصري",
+      "ar_overview": "تشكّلت العناصر التي تكوّن كلّ كائن حيّ في أعماق النجوم الأولى… واليوم، تجوب السلحفاة البحرية الخضراء المحيط بحثًا عنها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 213608,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 81320085,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Water World",
+      "tmdb_name_en": "Water World",
+      "tmdb_air_date": "2022-11-22",
+      "ar_name": "أرض الماء",
+      "ar_overview": "إليكم القصّة المذهلة لوصول المياه إلى كوكبنا، ودورها المحوري في نجاة قطيع من الأفيال… وشعوره بالمرح.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 213608,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 81320086,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "Force of Attraction",
+      "tmdb_name_en": "Force of Attraction",
+      "tmdb_air_date": "2022-11-22",
+      "ar_name": "قوّة الجذب",
+      "ar_overview": "لقد مهّدت الجاذبية الطريق للحياة بحفاظها على شكل الكون بأكمله. وبالنسبة لاثنين من طيور البطريق الملك، فقد قادتهما ليعثر كلٌّ منهما على نصفه الآخر.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

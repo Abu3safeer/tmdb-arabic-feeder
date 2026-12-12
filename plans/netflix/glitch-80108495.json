@@ -1,0 +1,362 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "glitch-80108495",
+  "netflix_id": "80108495",
+  "netflix_title_en": "Glitch",
+  "netflix_title_ar": "",
+  "tmdb_tv": 63201,
+  "tmdb_name": "Glitch",
+  "tmdb_popularity": 11.7485,
+  "tmdb_genres": [
+    "Drama",
+    "Sci-Fi & Fantasy"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:05:11+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 18,
+    "disagree": 0,
+    "comparable": 18,
+    "pairs": 18,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 18,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 18,
+    "mapped": 18
+  },
+  "entries": [
+    {
+      "tmdb_tv": 63201,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 80108801,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "The Risen",
+      "tmdb_name_en": "The Risen",
+      "tmdb_air_date": "2015-07-09",
+      "ar_name": "المبعوثون من الموت",
+      "ar_overview": "يخفي \"جيمس\" و \"إليشيا\" العائدين من الموت بينما هما يحاولان فهم ما يجري، ثم يكتشف \"جيمس\" أمرًا إضافيًا مروعًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63201,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 80108802,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Am I in Hell?",
+      "tmdb_name_en": "Am I in Hell?",
+      "tmdb_air_date": "2015-07-16",
+      "ar_name": "هل أنا في الجحيم؟",
+      "ar_overview": "بينما تحاول \"إليشيا\" أن تُبقي \"فيك\" جاهلًا بالأمر، يستنتج \"جيمس\" دليلًا مهمًا لهذه الظاهرة وتواجه \"كيت\" واقعًا جديدًا مفجعًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63201,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 80108803,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Miracle or Punishment",
+      "tmdb_name_en": "Miracle or Punishment",
+      "tmdb_air_date": "2015-07-23",
+      "ar_name": "معجزة أم عقاب",
+      "ar_overview": "تبحث \"إليشيا\" عن ممر آمن لتخرج العائدين من الموت من المدينة، بينما يطرأ على \"فيك\" تغيير عجيب، وتخاطر \"ماريا\" بتعقب شخص عزيز ناجٍ.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63201,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 80108804,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "There Is No Justice",
+      "tmdb_name_en": "There Is No Justice",
+      "tmdb_air_date": "2015-07-30",
+      "ar_name": "لا توجد عدالة",
+      "ar_overview": "يكتشف \"جون\" و \"كيرستي\" أدلة مقلقة حول قدرهما، بينما يحاول \"فيك\" المهووس أن يتلاعب بـ \"ماريا\" كي تكشف عن أماكن تواجد المجموعة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63201,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 80108805,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "The Impossible Triangle",
+      "tmdb_name_en": "The Impossible Triangle",
+      "tmdb_air_date": "2015-08-06",
+      "ar_name": "المثلث المستحيل",
+      "ar_overview": "يعلم \"تشارلي\" سرًا عن حياته ظل طي الكتمان طويلًا، ويقرر \"بادي\" استعادة إرثه، وتصبح أمور الثلاثي شائكة عند معرفة \"سارة\" بشأن \"كيت\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63201,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 80108806,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "There Must Be Rules",
+      "tmdb_name_en": "There Must Be Rules",
+      "tmdb_air_date": "2015-08-13",
+      "ar_name": "لا بد من وجود قواعد",
+      "ar_overview": "يعلم \"بادي\" حقيقة موته بينما تفشي \"إليشيا\" سرًا وتوجه \"سارة\" لـ \"جيمس\" إنذارًا نهائيًا، ويحاول \"فيك\" أن يقنع \"جون\" لمساعدته في حملته.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63201,
+      "season": 2,
+      "episode": 1,
+      "netflix_episode_id": 80134486,
+      "nf_season": 2,
+      "nf_episode": 1,
+      "nf_title_en": "The Rare Bird",
+      "tmdb_name_en": "The Rare Bird",
+      "tmdb_air_date": "2017-09-14",
+      "ar_name": "شخصية نادرة",
+      "ar_overview": "يعلم \"جون\" بشأن ماضيه الإجرامي، وتتوطّد علاقة \"كيت\" مع شخص غامض، بينما ينقّب \"جيمس\" عن الحقيقة بشأن \"إليشيا\" وبحثها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63201,
+      "season": 2,
+      "episode": 2,
+      "netflix_episode_id": 80134487,
+      "nf_season": 2,
+      "nf_episode": 2,
+      "nf_title_en": "Two Truths",
+      "tmdb_name_en": "Two Truths",
+      "tmdb_air_date": "2017-09-21",
+      "ar_name": "حقيقتان",
+      "ar_overview": "بينما يكتشف العائدون من الموت أمرًا مزعجًا بخصوص الحدود، يعاني \"تشارلي\" من رؤى مزعجة، وتجري \"هويزن\" التجارب على \"جون\"، ويستهدف \"فيل\" \"بو\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63201,
+      "season": 2,
+      "episode": 3,
+      "netflix_episode_id": 80134488,
+      "nf_season": 2,
+      "nf_episode": 3,
+      "nf_title_en": "All Too Human",
+      "tmdb_name_en": "All Too Human",
+      "tmdb_air_date": "2017-09-28",
+      "ar_name": "من صنع البشر",
+      "ar_overview": "يضع \"جيمس\" ثقته في \"كريس\"، وينفذ \"فيل\" جدول أعماله الشرير، وتعقد \"إليشيا\" صفقة يائسة مع \"هويزن\"، ثم تكشف أمرًا خفيًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63201,
+      "season": 2,
+      "episode": 4,
+      "netflix_episode_id": 80134489,
+      "nf_season": 2,
+      "nf_episode": 4,
+      "nf_title_en": "A Duty of Care",
+      "tmdb_name_en": "A Duty of Care",
+      "tmdb_air_date": "2017-10-05",
+      "ar_name": "واجب رعاية أسرتي",
+      "ar_overview": "بينما تنحسر الحدود بسرعة، يبحث \"جيمس\" و\"ويليام\" عن أحد القتلة، وتتعقب \"كيرستي\" قاتلها، فيما تعرض \"هويزن\" دليلًا محيرًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63201,
+      "season": 2,
+      "episode": 5,
+      "netflix_episode_id": 80134490,
+      "nf_season": 2,
+      "nf_episode": 5,
+      "nf_title_en": "The Walking Wounded",
+      "tmdb_name_en": "The Walking Wounded",
+      "tmdb_air_date": "2017-10-12",
+      "ar_name": "الجرحى الأحياء",
+      "ar_overview": "بينما تعمل \"هويزن\" على حلّ سرّ الذكريات، يحارب \"بادي\" من أجل أرضه ويهرع \"جيمس\" للإمساك بالقاتل الذي يضيّق الخناق على العائدين من الموت.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63201,
+      "season": 2,
+      "episode": 6,
+      "netflix_episode_id": 80134491,
+      "nf_season": 2,
+      "nf_episode": 6,
+      "nf_title_en": "The Letter",
+      "tmdb_name_en": "The Letter",
+      "tmdb_air_date": "2017-10-19",
+      "ar_name": "الخطاب",
+      "ar_overview": "يعرف \"جيمس\" حقيقة \"سارة\"، ويلجأ العائدون من الموت إلى مأوًى أخير غير متوقع بعد مواجهتهم تضييق الحدود بشكل مميت والتهديد بالقتل.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63201,
+      "season": 3,
+      "episode": 1,
+      "netflix_episode_id": 80245345,
+      "nf_season": 3,
+      "nf_episode": 1,
+      "nf_title_en": "Mum",
+      "tmdb_name_en": "Mum",
+      "tmdb_air_date": "2019-08-25",
+      "ar_name": "أمّي",
+      "ar_overview": "يعود شخصان آخران من الموت في \"يورانا\" ويساعدان بعضهما، فيما يكتشف الموتى العائدون اكتشافًا مُحرِّرًا، ويتّخذ \"فيل\" إجراءً حاسمًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63201,
+      "season": 3,
+      "episode": 2,
+      "netflix_episode_id": 80245346,
+      "nf_season": 3,
+      "nf_episode": 2,
+      "nf_title_en": "Quintessence",
+      "tmdb_name_en": "Quintessence",
+      "tmdb_air_date": "2019-09-01",
+      "ar_name": "الجوهر",
+      "ar_overview": "بعد استنباط الأدلة من الرؤى الخفيّة، يسافر \"ويليام\" إلى \"ملبورن\" بحثًا عن إجابات، وتكتشف \"كيت\" أنّها قد زجّت بنفسها في موقف حرِج.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63201,
+      "season": 3,
+      "episode": 3,
+      "netflix_episode_id": 80245347,
+      "nf_season": 3,
+      "nf_episode": 3,
+      "nf_title_en": "First Times",
+      "tmdb_name_en": "First Times",
+      "tmdb_air_date": "2019-09-08",
+      "ar_name": "المرّات الأولى",
+      "ar_overview": "بعد اختفاء الحدود، يكتشف \"تشارلي\" و\"كريستي\" عالمًا جديدًا كليًّا وأشياءً مثيرةً للقلق في \"ملبورن\"، ويتبنّى \"فيل\" مسعًى جديدًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63201,
+      "season": 3,
+      "episode": 4,
+      "netflix_episode_id": 80245348,
+      "nf_season": 3,
+      "nf_episode": 4,
+      "nf_title_en": "Perfectly Safe",
+      "tmdb_name_en": "Perfectly Safe",
+      "tmdb_air_date": "2019-09-15",
+      "ar_name": "في أمانٍ تام",
+      "ar_overview": "يسارع \"كريس\" لحماية الموتى العائدين من خطر جديد، ويساعد \"بيل\" \"تشي\" لتحريره من نظرية \"الشبح الجائع\"، وتتلقى \"كريستي\" و\"تشارلي\" خبرًا مروعًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63201,
+      "season": 3,
+      "episode": 5,
+      "netflix_episode_id": 80245349,
+      "nf_season": 3,
+      "nf_episode": 5,
+      "nf_title_en": "The Enemy",
+      "tmdb_name_en": "The Enemy",
+      "tmdb_air_date": "2019-09-22",
+      "ar_name": "العدو",
+      "ar_overview": "فيما يختبئ الموتى العائدون لحماية أنفسهم، يتهدّدهم خطر جديد ينبع من مخاوفهم، فيما تنشقّ \"كريستي\" عن رفاقها، ويتّخذ \"كريس\" قرارًا صعبًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63201,
+      "season": 3,
+      "episode": 6,
+      "netflix_episode_id": 80245350,
+      "nf_season": 3,
+      "nf_episode": 6,
+      "nf_title_en": "Little Gidding",
+      "tmdb_name_en": "Little Gidding",
+      "tmdb_air_date": "2019-09-29",
+      "ar_name": "مرثاة جيمس",
+      "ar_overview": "يواجه \"كريس\" \"جيمس\" بشأن خطّته، ولكن مع اقتراب حلول الكارثة، يكتشف الموتى العائدون طبيعتهم الحقيقية ومصيرهم.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

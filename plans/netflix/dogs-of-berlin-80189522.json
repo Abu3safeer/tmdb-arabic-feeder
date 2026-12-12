@@ -1,0 +1,218 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "dogs-of-berlin-80189522",
+  "netflix_id": "80189522",
+  "netflix_title_en": "Dogs of Berlin",
+  "netflix_title_ar": "",
+  "tmdb_tv": 76652,
+  "tmdb_name": "Dogs of Berlin",
+  "tmdb_popularity": 6.5638,
+  "tmdb_genres": [
+    "Crime",
+    "Drama"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:05:43+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 10,
+    "disagree": 0,
+    "comparable": 10,
+    "pairs": 10,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 10,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 10,
+    "mapped": 10
+  },
+  "entries": [
+    {
+      "tmdb_tv": 76652,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 80189278,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "V.I.P.",
+      "tmdb_name_en": "V.I.P.",
+      "tmdb_air_date": "2018-12-07",
+      "ar_name": "اللاعب الأكثر شهرة",
+      "ar_overview": "عشية مباراة ألمانيا في تصفيات كأس العالم، يرى الشرطي \"غريمر\" وهو خارج ساعات عمله الشرطة قريبة من مسرح جريمة حديثة، وتصدمه معرفة الضحيّة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 76652,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 80189279,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Team",
+      "tmdb_name_en": "Team",
+      "tmdb_air_date": "2018-12-07",
+      "ar_name": "الفريق",
+      "ar_overview": "تحرّك صلات \"غريمر\" بالنازيين الجدد بحثًا عن شريك له في القضيّة من أصل تركي، فيما تعاني زوجة \"غريمر\" من صدمة تضع أطفالها في رعاية مشكوك فيها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 76652,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 80189280,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Clash",
+      "tmdb_name_en": "Clash",
+      "tmdb_air_date": "2018-12-07",
+      "ar_name": "الخلاف",
+      "ar_overview": "يضع أحد أفراد عشيرة \"طارق أمير\" المصمّمين على سرقة عرشها رهانًا ضخمًا على المباراة لكسب حليف، ويحرص \"إيرول\" على رؤية العشيرة له مع \"مراد\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 76652,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 80189281,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Home Game",
+      "tmdb_name_en": "Home Game",
+      "tmdb_air_date": "2018-12-07",
+      "ar_name": "مباراة الإياب",
+      "ar_overview": "تُجبر جريمة قتل ثانية \"غريمر\" على الإسراع في تغطية آثاره، بينما يختبئ \"بوبينغا\" من العالم ويزور مخبأً اصطحبه زميله السابق إليه ذات مرّة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 76652,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 80189282,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Foul Play",
+      "tmdb_name_en": "Foul Play",
+      "tmdb_air_date": "2018-12-07",
+      "ar_name": "التلاعُب",
+      "ar_overview": "يضغط صحفي على \"إيرول\" لمعرفة أسرار قذرة عن \"غريمر\"، ويبتزّ \"كريم\" \"بوبينغا\"، ويقنع \"غريمر\" من حوله بقيادة مداهمة على متاجر مراهنات \"كوفاتش\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 76652,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 80189283,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "Offside",
+      "tmdb_name_en": "Offside",
+      "tmdb_air_date": "2018-12-07",
+      "ar_name": "التسلّل",
+      "ar_overview": "يحظى \"مراد\" بفرصته على المسرح، ويلعب \"بوبينغا\" تحت الابتزاز ضدّ \"لايبزيغ\"، ويؤلّب \"كريم\" \"حكيم\" على \"كوفاتش\"، وتتسلّل \"بيني\" لمنزل \"غريمر\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 76652,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 80189284,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "Derby",
+      "tmdb_name_en": "Derby",
+      "tmdb_air_date": "2018-12-07",
+      "ar_name": "السباق",
+      "ar_overview": "تبحث الشرطة عن سيّارة \"إرديم\"، ويقدّم \"بوبينغا\" عرضًا لـ\"كريم\"، ويغامر \"إيرول\" في المنطقة المحظورة، وتتعقّب \"ترينيتي\" \"شماوس\" في \"تشيلي\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 76652,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 80189285,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "National",
+      "tmdb_name_en": "National",
+      "tmdb_air_date": "2018-12-07",
+      "ar_name": "مباراة وطنيّة",
+      "ar_overview": "تظهر العشائر المُتصارعة في جنازة \"إرديم\"، وكذلك ضبّاط الشرطة الذين يبحثون عن دليل جديد، ويستلم \"إيرول\" رسالة مرعبة، وتجد \"بيني\" عملًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 76652,
+      "season": 1,
+      "episode": 9,
+      "netflix_episode_id": 80189286,
+      "nf_season": 1,
+      "nf_episode": 9,
+      "nf_title_en": "Overtime",
+      "tmdb_name_en": "Overtime",
+      "tmdb_air_date": "2018-12-07",
+      "ar_name": "عمل إضافي",
+      "ar_overview": "ينكشف قاتل \"إرديم\"، وتقتحم \"ترينيتي\" منزل \"لاوباخ\" بحثًا عن دليل يؤكّد مزاعم \"شماوس\"، ويعترف \"مراد\" بكذبه على شقيقته.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 76652,
+      "season": 1,
+      "episode": 10,
+      "netflix_episode_id": 80189287,
+      "nf_season": 1,
+      "nf_episode": 10,
+      "nf_title_en": "Victory Ceremony",
+      "tmdb_name_en": "Victory Ceremony",
+      "tmdb_air_date": "2018-12-07",
+      "ar_name": "احتفال النّصر",
+      "ar_overview": "تدفع معلومة عن مكان مخزون \"حكيم\" من السلع المُهرّبة \"غريمر\" و\"إيرول\" إلى استخدام أساليب مشبوهة للحصول على تصريح بمداهمة المنطقة المحظورة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

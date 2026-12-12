@@ -1,0 +1,109 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "salish-s-12-games-of-christmas-82723081",
+  "netflix_id": "82723081",
+  "netflix_title_en": "Salish's 12 Games of Christmas",
+  "netflix_title_ar": "",
+  "tmdb_tv": 341600,
+  "tmdb_name": "Salish's 12 Games of Christmas",
+  "tmdb_popularity": 2.6715,
+  "tmdb_genres": [
+    "Reality"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:11:14+00:00",
+  "show_match": {
+    "how": "search",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 4,
+    "disagree": 0,
+    "comparable": 4,
+    "pairs": 4,
+    "method": "season_episode"
+  },
+  "stats": {
+    "to_fill": 4,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 4,
+    "mapped": 4
+  },
+  "entries": [
+    {
+      "tmdb_tv": 341600,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 82853828,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "It’s Giving Christmas Imposter",
+      "tmdb_name_en": "It’s Giving Christmas Imposter",
+      "tmdb_air_date": "2026-11-28",
+      "ar_name": "هذا يوحي بأنه محتال عيد الميلاد",
+      "ar_overview": "فلتبدأ ألعاب العيد! تخوض \"سيلش\" وأصدقاؤها أول ثلاثة تحديات في عيد الميلاد المجيد… لكن بمن يمكنهم الوثوق حقًا؟",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 341600,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 82853829,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "That's So Sus",
+      "tmdb_name_en": "That's So Sus",
+      "tmdb_air_date": "2026-11-28",
+      "ar_name": "هذا مريب جدًا",
+      "ar_overview": "تشتعل المنافسة مع تحدي مشروب الكاكاو الساخن وثلاث ألعاب احتفالية مصغرة ونسخة جديدة من \"كعكة أم لا؟\". فمَن هو المتسابق التالي الذي سيغادر كوخ بسكويت الزنجبيل؟",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 341600,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 82853830,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Eliminate or Be Eliminated",
+      "tmdb_name_en": "Eliminate or Be Eliminated",
+      "tmdb_air_date": "2026-11-28",
+      "ar_name": "أقصي غيرك وإلا فستُقصين أنت",
+      "ar_overview": "لم يعد يفصل اللاعبين عن الجائزة الكبرى سوى أربعة انتصارات، لكن مهمّة سرية ترفع سقف التحدي وتدفعهم إلى التساؤل عمّن لا يزال اسمه ضمن قائمة المهذبين.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 341600,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 82853831,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "The Final Christmas Wish",
+      "tmdb_name_en": "The Final Christmas Wish",
+      "tmdb_air_date": "2026-11-28",
+      "ar_name": "أمنية عيد الميلاد الأخيرة",
+      "ar_overview": "مع كومة من الهدايا على المحك، تدخل المنافسة منزلقًا خطيرًا ويكشف \"جوردن\" عن أمر صادم.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

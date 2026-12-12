@@ -1,0 +1,145 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "fearless-80078197",
+  "netflix_id": "80078197",
+  "netflix_title_en": "Fearless",
+  "netflix_title_ar": "",
+  "tmdb_tv": 67351,
+  "tmdb_name": "Fearless",
+  "tmdb_popularity": 2.6413,
+  "tmdb_genres": [
+    "Documentary"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:05:00+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 6,
+    "disagree": 0,
+    "comparable": 6,
+    "pairs": 6,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 6,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 6,
+    "mapped": 6
+  },
+  "entries": [
+    {
+      "tmdb_tv": 67351,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 80078199,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Shining Knows No Borders",
+      "tmdb_name_en": "Shining Knows No Borders",
+      "tmdb_air_date": "2016-08-19",
+      "ar_name": "لا حدود للتألق",
+      "ar_overview": "يجتاح راكبو الثيران البرازيليون المُلهمين من بطل العالم السابق \"أدريانو مورايس\" دائرة المحترفين في أمريكا من أجل نيل فرصتهم في المجد.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 67351,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 80078400,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "A Harvest In August",
+      "tmdb_name_en": "A Harvest In August",
+      "tmdb_air_date": "2016-08-19",
+      "ar_name": "حصاد في أغسطس",
+      "ar_overview": "يستمتع البرازيليون بأجواء المودة والراحة كونهم في حلبتهم وسط جماهيرهم في كل أغسطس من أجل مسابقة روديو باهيتوس الدولية الأسطورية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 67351,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 80078401,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "The Thrill Is Gone",
+      "tmdb_name_en": "The Thrill Is Gone",
+      "tmdb_air_date": "2016-08-19",
+      "ar_name": "زوال التشويق",
+      "ar_overview": "يبزغ نجم الظاهرة الصاعد \"باتشيكو\" ليهدد النجم المفضل لدى أمريكا \"جى بي. موني\"، بينما يناضل \"ألفيز\" و\"فييرا\" و\"نونس\" لإعجاب الجمهور.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 67351,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 80078402,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "The Outsiders",
+      "tmdb_name_en": "The Outsiders",
+      "tmdb_air_date": "2016-08-19",
+      "ar_name": "الغرباء",
+      "ar_overview": "تناقش العائلات البرازيلية مشقة التكيف على الحياة في أمريكا، ويُبرَح \"روبسون باليرمو\" ضربًا لكنه يثابر، ويدّعي \"نونس\" تحيّز التحكيم.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 67351,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 80078403,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Glory And The Price Paid",
+      "tmdb_name_en": "Glory And The Price Paid",
+      "tmdb_air_date": "2016-08-19",
+      "ar_name": "المجد والثمن المدفوع",
+      "ar_overview": "يصل أفضل الراكبين والثيران إلى \"لاس فيغاس\" لنهائيات بطولة العالم، وينافس \"مارتشي\" رغم إصابته المؤلمة، بينما ينهار أحد المتسابقين.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 67351,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 80078404,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "Being Mortal",
+      "tmdb_name_en": "Being Mortal",
+      "tmdb_air_date": "2016-08-19",
+      "ar_name": "مجرد بشر",
+      "ar_overview": "مع تزايد الإصابات، ينافس البرازيليون \"ماوني\" حتى الرمق الأخير في نهائيات بطولة العالم ويترك متسابق الرياضة، بينما يمضى الآخرون قدمًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

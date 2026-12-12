@@ -1,0 +1,93 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "mighty-little-bheem-festival-of-colors-81193947",
+  "netflix_id": "81193947",
+  "netflix_title_en": "Mighty Little Bheem: Festival of Colors",
+  "netflix_title_ar": "",
+  "tmdb_tv": 127575,
+  "tmdb_name": "Mighty Little Bheem: Festival of Colors",
+  "tmdb_popularity": 0.4809,
+  "tmdb_genres": [
+    "Comedy",
+    "Animation",
+    "Kids"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:07:51+00:00",
+  "show_match": {
+    "how": "search",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 3,
+    "disagree": 0,
+    "comparable": 3,
+    "pairs": 3,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 3,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 3,
+    "mapped": 3
+  },
+  "entries": [
+    {
+      "tmdb_tv": 127575,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81193951,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "The Night Before Festival of Colors",
+      "tmdb_name_en": "The Night Before Festival of Colors",
+      "tmdb_air_date": "2020-03-07",
+      "ar_name": "ليلة ما قبل مهرجان هولي",
+      "ar_overview": "يُبالغ \"فهيم\" و\"فيجاي\" قليلًا في عرضهما المسرحي لسكّان البلدة عشيّة العيد، إذ يضفيان عليه شيئًا من التشويق حين يتشاجران على المزمار.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 127575,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81193952,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Bheem’s White Shirt",
+      "tmdb_name_en": "Bheem’s White Shirt",
+      "tmdb_air_date": "2020-03-07",
+      "ar_name": "ثوب فهيم الأبيض",
+      "ar_overview": "يسعد \"فهيم\" كثيرًا ويزهو بزيّه الأبيض الناصع، ولكن هل يتمكّن من الحفاظ عليه نظيفًا ناصعًا حين يصل أصدقاؤه لرشقه بالألوان؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 127575,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81193953,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "A Royal Festival of Colors",
+      "tmdb_name_en": "A Royal Festival of Colors",
+      "tmdb_air_date": "2020-03-07",
+      "ar_name": "مهرجان هولي بلمسة ملكية",
+      "ar_overview": "لقد حلّ العيد! وفيما تنعم القرية باحتفالاتها، يتعيّن على \"فهيم\" و\"فيجاي\" مواجهة التوأم المشاغب والمسلّح بألوان رشق ممزوجة برائحة كريهة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

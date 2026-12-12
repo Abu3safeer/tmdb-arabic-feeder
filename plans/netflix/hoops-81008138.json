@@ -1,0 +1,218 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "hoops-81008138",
+  "netflix_id": "81008138",
+  "netflix_title_en": "Hoops",
+  "netflix_title_ar": "",
+  "tmdb_tv": 106238,
+  "tmdb_name": "Hoops",
+  "tmdb_popularity": 4.6354,
+  "tmdb_genres": [
+    "Comedy",
+    "Animation"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:06:52+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 10,
+    "disagree": 0,
+    "comparable": 10,
+    "pairs": 10,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 10,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 10,
+    "mapped": 10
+  },
+  "entries": [
+    {
+      "tmdb_tv": 106238,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81032557,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "The Pilot",
+      "tmdb_name_en": "The Pilot",
+      "tmdb_air_date": "2020-08-21",
+      "ar_name": "الانطلاقة",
+      "ar_overview": "يُنحّي المدرّب \"هوبكنز\" كرامته والمنطق السليم جانبًا على أمل أن يقنع أطول طالب في المدرسة الثانوية بالانضمام إلى فريق كرة السلّة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 106238,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81032558,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "My Two Dads",
+      "tmdb_name_en": "My Two Dads",
+      "tmdb_air_date": "2020-08-21",
+      "ar_name": "أبواي",
+      "ar_overview": "يغضب المدرّب من أن \"شانون\" لا تزال تتسكّع مع والده، فيتحيّن الفرصة ليقوم بانتقام دنيء، ويجد \"ماتي\" صعوبة في الانسجام مع الفريق.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 106238,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81032559,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Ethics",
+      "tmdb_name_en": "Ethics",
+      "tmdb_air_date": "2020-08-21",
+      "ar_name": "الأخلاقيات",
+      "ar_overview": "يخشى \"ماتي\" أن يتسبّب أداؤه المنخفض أكاديميًا في استبعاده قريبًا، فيطلب عون المدرّب لاجتياز صف الأخلاقيات... ولكن إلى أي مدى قد تسوء الأمور؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 106238,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81032560,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "The Sponsor",
+      "tmdb_name_en": "The Sponsor",
+      "tmdb_air_date": "2020-08-21",
+      "ar_name": "الراعي",
+      "ar_overview": "يحظى فريق مدرسة \"لينوود\" القوي \"كولتس\" براعٍ جديد ممّا يثير استياء المدرّب \"هوبكنز\"، فيما تحاول \"شانون\" و\"رون\" و\"كيرك\" إثبات كذب المدرّب.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 106238,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 81032561,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Matty Gets a Girlfriend",
+      "tmdb_name_en": "Matty Gets a Girlfriend",
+      "tmdb_air_date": "2020-08-21",
+      "ar_name": "ماتي لديه حبيبة",
+      "ar_overview": "يظنّ المدرّب أن تركيز \"ماتي\" نجم فريقه قد يتشتّت بسبب حبيبته الجديدة فيسعى لإفساد علاقتهما، ولكن سرعان ما يشعر بالندم لتدخّله في الأمر.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 106238,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 81032562,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "Zen",
+      "tmdb_name_en": "Zen",
+      "tmdb_air_date": "2020-08-21",
+      "ar_name": "زن",
+      "ar_overview": "يجد المدرّب التنوّر مع معالج السيطرة على الغضب بأساليبه غير التقليدية، بينما يتعرّض \"سكوت\" للتنمّر بسبب علاقاته السابقة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 106238,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 81032563,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "The Strike",
+      "tmdb_name_en": "The Strike",
+      "tmdb_air_date": "2020-08-21",
+      "ar_name": "الإضراب",
+      "ar_overview": "يُوقع المدرّب \"هوبكنز\" نفسه في مأزق حين يراهن بقوّة ضدّ منافسه، بينما يقلق \"أوبال\" من أنّ المدرسة قد تكون مسكونة… ويبدو أن قلقه في محلّه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 106238,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 81032564,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "Death",
+      "tmdb_name_en": "Death",
+      "tmdb_air_date": "2020-08-21",
+      "ar_name": "الموت",
+      "ar_overview": "تلقى مستشارة الحزن في المدرسة ما لم تتوقّعه مطلقًا حين يشاركها المدرّب و\"أوبال\" و\"رون\" و\"باري\" و\"شانون\" صدماتهم المكبوتة منذ زمن.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 106238,
+      "season": 1,
+      "episode": 9,
+      "netflix_episode_id": 81032565,
+      "nf_season": 1,
+      "nf_episode": 9,
+      "nf_title_en": "The Road Game",
+      "tmdb_name_en": "The Road Game",
+      "tmdb_air_date": "2020-08-21",
+      "ar_name": "لهو على الطريق",
+      "ar_overview": "يتلقّى الفريق دعوة للمشاركة في بطولة متميزة في \"سينسيناتي\". وحين يفوّت المدرّب الحافلة، يجد نفسه مضطرًّا للتوسل إلى \"شانون\" لتوصله بسيارتها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 106238,
+      "season": 1,
+      "episode": 10,
+      "netflix_episode_id": 81032566,
+      "nf_season": 1,
+      "nf_episode": 10,
+      "nf_title_en": "The Scout",
+      "tmdb_name_en": "The Scout",
+      "tmdb_air_date": "2020-08-21",
+      "ar_name": "مكتشف المواهب",
+      "ar_overview": "يأتي مكتشف مواهب من مدرسة تحضيرية مرموقة إلى \"لينوود\" أملًا في ضمّ \"ماتي\" لفريق المدرسة، ولكن المدرّب لم يكن ليفرّط في نجم فريقه بسهولة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

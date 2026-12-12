@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "hot-ones-extra-heat-81922505",
+  "netflix_id": "81922505",
+  "netflix_title_en": "Hot Ones: Extra Heat",
+  "netflix_title_ar": "",
+  "tmdb_tv": 326194,
+  "tmdb_name": "Hot Ones: Extra Heat",
+  "tmdb_popularity": 2.6237,
+  "tmdb_genres": [
+    "Talk"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:10:47+00:00",
+  "show_match": {
+    "how": "search",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 3,
+    "disagree": 0,
+    "comparable": 3,
+    "pairs": 3,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 3,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 3,
+    "mapped": 3
+  },
+  "entries": [
+    {
+      "tmdb_tv": 326194,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 82984575,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Will Ferrell, Fortune Feimster & Jimmy Tatro",
+      "tmdb_name_en": "Will Ferrell, Fortune Feimster & Jimmy Tatro",
+      "tmdb_air_date": "2026-07-13",
+      "ar_name": "\"ويل فيريل\" و\"فورتشن فايمستر\" و\"جيمي تاترو\"",
+      "ar_overview": "يواجه نجوم مسلسل \"الصقر\" \"ويل فيرل\" و\"جيمي تاترو\" و\"فورتشن فيمستر\" أسئلة نارية، حيث يتحدثون عن الغولف وكرة السلة وأثر لهيب الفلفل الحار في مناطق غير متوقعة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 326194,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 82984576,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "WWE Superstar CM Punk",
+      "tmdb_name_en": "WWE Superstar CM Punk",
+      "tmdb_air_date": "2026-09-14",
+      "ar_name": "نجم \"دبليو دبليو إي\" \"سي إم بانك\"",
+      "ar_overview": "يضع \"سي إم بانك\"، أحد أبرز نجوم WWE، شعاره \"الأفضل في العالم\" على المحك خلال مواجهة مع التشكيلة الأشد حرارة في تاريخ برنامج Hot Ones، ولحسن الحظ ثمة مثلجات في متناوله.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 326194,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 82984577,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Rob Lowe",
+      "tmdb_name_en": "Rob Lowe",
+      "tmdb_air_date": "2026-12-02",
+      "ar_name": "\"روب لوو\"",
+      "ar_overview": "هل يتحمّل \"روب لوو\" حرارة الموقف؟ في حلقة احتفالية مشتعلة، يتحدث أسطورة \"هوليوود\" عن التمثيل والرياضة وفيلمه الجديد \"موسم أعياد مربك\". ناولوني كوب الحليب!",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

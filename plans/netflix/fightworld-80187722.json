@@ -1,0 +1,127 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "fightworld-80187722",
+  "netflix_id": "80187722",
+  "netflix_title_en": "FIGHTWORLD",
+  "netflix_title_ar": "",
+  "tmdb_tv": 83061,
+  "tmdb_name": "Fightworld",
+  "tmdb_popularity": 2.3751,
+  "tmdb_genres": [
+    "Documentary"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:05:41+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 5,
+    "disagree": 0,
+    "comparable": 5,
+    "pairs": 5,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 5,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 5,
+    "mapped": 5
+  },
+  "entries": [
+    {
+      "tmdb_tv": 83061,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 80187688,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Mexico: La Pistola y El Corazon",
+      "tmdb_name_en": "Mexico: La Pistola y El Corazon",
+      "tmdb_air_date": "2018-10-12",
+      "ar_name": "المكسيك: البندقية والقلب",
+      "ar_overview": "يزور الممثل \"فرانك غريلو\" \"مكسيكو سيتي\"، حيث يقابل \"خوليو سيزار تشافيز\" ويحاور ملاكمين طموحين ويتعرّف على قاعدة الأساس للملاكمة المكسيكيّة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 83061,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 80187685,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Thailand: Fortunate Son",
+      "tmdb_name_en": "Thailand: Fortunate Son",
+      "tmdb_air_date": "2018-10-12",
+      "ar_name": "تايلاند: ابن محظوظ",
+      "ar_overview": "في \"تايلاند\"، يتعرّف \"غريلو\" عن كثب على سبب تسمية رياضة \"مواي تاي\" بـ\"فن الأطراف الثمانية \"، ويزور لاحقًا أحد عمالقة هذه الرياضة الحقيقيين.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 83061,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 80187686,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Myanmar: Crossroads",
+      "tmdb_name_en": "Myanmar: Crossroads",
+      "tmdb_air_date": "2018-10-12",
+      "ar_name": "ميانمار: مفارق طرق",
+      "ar_overview": "يسافر الملاكمون من جميع أنحاء العالم إلى \"ميانمار\" لحضور \"بطولة العالم في الليتواي\"، كما يتدرّب \"غريلو\" مع واحد من أفضل الملاكمين.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 83061,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 80187687,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Senegal: If I Should Fall from Grace with God",
+      "tmdb_name_en": "Senegal: If I Should Fall From Grace with God",
+      "tmdb_air_date": "2018-10-12",
+      "ar_name": "السنغال: ماذا لو فقدت بركة الرب",
+      "ar_overview": "يُحاصر \"غريلو\" بعدد لا يُحصى من المشجعين المتحمسين في الموكب الاحتفالي، بينما يستعدّ مصارعان سنغاليان يحظيان باحترام كبير للمنافسة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 83061,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 80187690,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Israel: Masters of War",
+      "tmdb_name_en": "Israel: Masters of War",
+      "tmdb_air_date": "2018-10-12",
+      "ar_name": "إسرائيل: أسياد الحرب",
+      "ar_overview": "في \"إسرائيل\"، يتلقى \"غريلو\" درسًا في \"كراف مغا\"، وهو نمط فريد من أنماط القتال اليدوي الذي يمارسه المواطنون والقوات العسكرية على حدّ سواء.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "the-american-experiment-81930567",
+  "netflix_id": "81930567",
+  "netflix_title_en": "The American Experiment",
+  "netflix_title_ar": "",
+  "tmdb_tv": 322427,
+  "tmdb_name": "The American Experiment",
+  "tmdb_popularity": 3.9085,
+  "tmdb_genres": [
+    "Documentary"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:10:50+00:00",
+  "show_match": {
+    "how": "search",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 5,
+    "disagree": 0,
+    "comparable": 5,
+    "pairs": 5,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 5,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 5,
+    "mapped": 5
+  },
+  "entries": [
+    {
+      "tmdb_tv": 322427,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81944109,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Freedom",
+      "tmdb_name_en": "Freedom",
+      "tmdb_air_date": "2026-06-24",
+      "ar_name": "الحرّية",
+      "ar_overview": "بينما يعمل الشابّ \"جورج واشنطن\" على ترسيخ مكانته العسكرية، تبدأ المستعمرات الأمريكية في التململ من ضرائب جديدة فرضها التاج البريطاني.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 322427,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81944110,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Tyranny, Like Hell, Is Not Easily Conquered",
+      "tmdb_name_en": "Tyranny, Like Hell, Is Not Easily Conquered",
+      "tmdb_air_date": "2026-06-24",
+      "ar_name": "الطغيان، كالجحيم، لا يُقهر بسهولة",
+      "ar_overview": "يُكلّف \"توماس جيفرسون\" بصياغة وثيقة إعلان الاستقلال. وفي الأثناء، يتكبّد الجيش القاري الذي يقاتل تحت لواء \"واشنطن\" سلسلة من الهزائم الكارثية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 322427,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81944111,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "The United States Are Not United",
+      "tmdb_name_en": "The United States Are Not United",
+      "tmdb_air_date": "2026-06-24",
+      "ar_name": "\"الولايات المتحدة\" ليست متحدة",
+      "ar_overview": "ومع وقوف مصير الحرب على المحك، يوظّف الأمريكيون شخصية \"بنجامين فرانكلين\" ذات التأثير الدبلوماسي لكسب الدعم من خصم بريطانيا التقليدي.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 322427,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81944112,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "We the People",
+      "tmdb_name_en": "We the People",
+      "tmdb_air_date": "2026-06-24",
+      "ar_name": "نحن الشعب...",
+      "ar_overview": "رغم الانتصار في الحرب، يقف \"الاتحاد الدائم\" على حافة الانهيار، ما يدفع مندوبي الولايات للاجتماع من أجل التوصل إلى نظام حكم مبتكر.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 322427,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 81944113,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Washington’s Warning",
+      "tmdb_name_en": "Washington's Warning",
+      "tmdb_air_date": "2026-06-24",
+      "ar_name": "تحذير (واشنطن)",
+      "ar_overview": "يخطو \"جورج واشنطن\" نحو المجهول بوصفه أوّل رئيس للبلاد. وفي الأثناء، تلوح بوادر التحزب في الأفق مع نشوب تصدّع أيديولوجي بين \"جيفرسون\" و\"هاميلتون\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

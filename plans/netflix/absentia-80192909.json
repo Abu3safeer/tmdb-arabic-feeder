@@ -1,0 +1,574 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "absentia-80192909",
+  "netflix_id": "80192909",
+  "netflix_title_en": "Absentia",
+  "netflix_title_ar": "",
+  "tmdb_tv": 72755,
+  "tmdb_name": "Absentia",
+  "tmdb_popularity": 22.3855,
+  "tmdb_genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:05:47+00:00",
+  "show_match": {
+    "how": "search",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 30,
+    "disagree": 0,
+    "comparable": 30,
+    "pairs": 30,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 30,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 30,
+    "mapped": 30
+  },
+  "entries": [
+    {
+      "tmdb_tv": 72755,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 80192828,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Comeback",
+      "tmdb_name_en": "Comeback",
+      "tmdb_air_date": "2017-09-25",
+      "ar_name": "العودة",
+      "ar_overview": "عندما يشير دليل غامض إلى زوجته المفقودة، يجد \"نيك\" عميل مكتب التحقيقات الفيدرالي \"إيملي\" على قيد الحياة، الأمر الذي يشعل شرارة لمّ شمل مثير للقلق بعدما تكتشف أمر زوجته الجديدة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 72755,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 82178753,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Reset",
+      "tmdb_name_en": "Reset",
+      "tmdb_air_date": "2017-09-25",
+      "ar_name": "عودة إلى نقطة البداية",
+      "ar_overview": "لا تنفك رؤى الاختطاف تطارد \"إميلي\" التي تجد صعوبة في التأقلم مع حياتها الطبيعية، ويأتي بيان من شاهد ليثير الشكوك حول براءتها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 72755,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 82178754,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "The Emily Show",
+      "tmdb_name_en": "The Emily Show",
+      "tmdb_air_date": "2017-10-02",
+      "ar_name": "إيملي المستعرضة",
+      "ar_overview": "تعود \"إميلي\" إلى الواجهة كالمشتبه بها الرئيسية لدى مكتب التحقيقات الفيدرالي، ويتبع \"نيك\" معلومات سرية خطيرة تدفعه نحو استجواب زملائه في العمل.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 72755,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 82178755,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Me You Him Me",
+      "tmdb_name_en": "Me You Him Me",
+      "tmdb_air_date": "2017-10-09",
+      "ar_name": "أنا وأنت وهو وأنا",
+      "ar_overview": "تلوذ \"إميلي\" بالفرار لإثبات براءتها بعد تزايد الأدلة ضدها، ويلقي \"غيبس\" باللوم على \"نيك\" لأنه سمح لها بالهروب.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 72755,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 82178756,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Dig",
+      "tmdb_name_en": "Dig",
+      "tmdb_air_date": "2017-10-16",
+      "ar_name": "الحفر",
+      "ar_overview": "بعد تكشّف معلومات جديدة، تبحث \"إميلي\" عن المعنى الكامن وراء رمز العين الدامية، ولكنّ الوقت بدأ ينفذ مع تعرّضها لملاحقة السلطات.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 72755,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 82178757,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "Nobody's Innocent",
+      "tmdb_name_en": "Nobody's Innocent",
+      "tmdb_air_date": "2017-10-23",
+      "ar_name": "لا أحد بريء",
+      "ar_overview": "يتعرّف مكتب التحقيقات الفيدرالي على توقيع \"هارلو\" على هيكل عظمي تم اكتشافه في \"حديقة نوتنغهام\"، وتجد \"إميلي\" مقاطع فيديو مزعجة على الكمبيوتر المحمول الخاص بـ\"جاك\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 72755,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 82178758,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "A & B",
+      "tmdb_name_en": "A & B",
+      "tmdb_air_date": "2017-10-30",
+      "ar_name": "ألف وباء",
+      "ar_overview": "تقوم \"إميلي\" بمواجهة \"جاك\" بمقاطع الفيديو التي وجدتها، ولكنه هو الآخر لديه أسئلة يودّ طرحها عليها. ويدخل \"فلين\" في قتال مع متنمّر، ويحاول \"نيك\" الحفاظ على تماسك عائلته.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 72755,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 82178759,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "Brave Boy",
+      "tmdb_name_en": "Brave Boy",
+      "tmdb_air_date": "2017-11-06",
+      "ar_name": "فتى شجاع",
+      "ar_overview": "يتزعزع إيمان \"نيك\" ببراءة \"إميلي\" بعد أن شملت التحقيقات أحباءه، وذلك على الرغم من اقترابه من حقيقة اختطافها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 72755,
+      "season": 1,
+      "episode": 9,
+      "netflix_episode_id": 82178760,
+      "nf_season": 1,
+      "nf_episode": 9,
+      "nf_title_en": "Child's Play",
+      "tmdb_name_en": "Child's Play",
+      "tmdb_air_date": "2017-11-13",
+      "ar_name": "لعبة أطفال",
+      "ar_overview": "يحاول \"نيك\" و\"غيبس\" استجواب مقيم سابق في دار \"باريت\" وهو في حالة غضب، وتكتشف \"إميلي\" رابطًا بينه وبين الدكتور \"شين\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 72755,
+      "season": 1,
+      "episode": 10,
+      "netflix_episode_id": 82178761,
+      "nf_season": 1,
+      "nf_episode": 10,
+      "nf_title_en": "Original Sin",
+      "tmdb_name_en": "Original Sin",
+      "tmdb_air_date": "2017-11-20",
+      "ar_name": "الخطيئة الأصلية",
+      "ar_overview": "يسابق \"نيك\" الوقت لإنقاذ عائلته، فيما تعود قرارات \"إميلي\" السابقة إلى مطاردتها مع معرفتها للحقيقة، مما يضطرّها إلى اتخاذ خيار مستحيل.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 72755,
+      "season": 2,
+      "episode": 1,
+      "netflix_episode_id": 82182263,
+      "nf_season": 2,
+      "nf_episode": 1,
+      "nf_title_en": "Casualties",
+      "tmdb_name_en": "Casualties",
+      "tmdb_air_date": "2019-03-26",
+      "ar_name": "الخسائر",
+      "ar_overview": "تلجأ \"إيميلي\" إلى \"تومي\" طلبًا للمساعدة في تتبع مقيمين آخرين في دار \"باريت\"، بينما يتعامل \"نيك\" ومكتب التحقيقات الفيدرالي مع هجوم إرهابي مميت وسط مدينة \"بوسطن\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 72755,
+      "season": 2,
+      "episode": 2,
+      "netflix_episode_id": 82182264,
+      "nf_season": 2,
+      "nf_episode": 2,
+      "nf_title_en": "Madness",
+      "tmdb_name_en": "Madness",
+      "tmdb_air_date": "2019-04-02",
+      "ar_name": "الجنون",
+      "ar_overview": "يبحث \"نيك\" وفريقه عن أحد المشتبه بهم في الهجوم الذي تعرّض له مبنى الملحق الاتحادي، بينما توفّر \"إيميلي\" مأوًى لشخص من ماضيها كانت تعتقد أنه فارق الحياة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 72755,
+      "season": 2,
+      "episode": 3,
+      "netflix_episode_id": 82182265,
+      "nf_season": 2,
+      "nf_episode": 3,
+      "nf_title_en": "Guilty",
+      "tmdb_name_en": "Guilty",
+      "tmdb_air_date": "2019-04-09",
+      "ar_name": "المذنب",
+      "ar_overview": "يتجاهل \"تومي\" القوانين لمساعدة \"إيميلي\" على التحرّي في وفاة أحد أفراد عائلتها المنفصل عنها، بينما يفتعل \"فلين\" شجارًا مع فتًى خلال جلسة العلاج الجماعي التي يحضرها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 72755,
+      "season": 2,
+      "episode": 4,
+      "netflix_episode_id": 82182266,
+      "nf_season": 2,
+      "nf_episode": 4,
+      "nf_title_en": "Offenders",
+      "tmdb_name_en": "Offenders",
+      "tmdb_air_date": "2019-04-16",
+      "ar_name": "المجرمون",
+      "ar_overview": "بعد إعادة تعيينها مؤخّرًا في مكتب التحقيقات الفيدرالي، تتعقب \"إيميلي\" دليلًا في قضية القتل المتعلقة بالـ\"فنتانيل\"، ويعدّ \"نيك\" ملفًا شخصيًا لمُنفذ الهجوم على مبنى الملحق الفيدرالي.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 72755,
+      "season": 2,
+      "episode": 5,
+      "netflix_episode_id": 82182267,
+      "nf_season": 2,
+      "nf_episode": 5,
+      "nf_title_en": "Bolo",
+      "tmdb_name_en": "Bolo",
+      "tmdb_air_date": "2019-04-23",
+      "ar_name": "بولو",
+      "ar_overview": "بينما تحقق \"إيميلي\" وشريكها \"كال\" في قضية أحدث ضحايا قاتل الـ\"فنتانيل\"، يستجوب \"نيك\" مشتبهًا به معروفًا في أكبر قضية تعامل معها خلال مسيرته المهنية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 72755,
+      "season": 2,
+      "episode": 6,
+      "netflix_episode_id": 82182268,
+      "nf_season": 2,
+      "nf_episode": 6,
+      "nf_title_en": "Cover",
+      "tmdb_name_en": "Cover",
+      "tmdb_air_date": "2019-05-07",
+      "ar_name": "الغطاء",
+      "ar_overview": "بينما يواجه \"نيك\" أمرًا مباشرًا يتعارض مع أخلاقياته، يذهب \"كال\" و\"إيميلي\" وهما متخفيَين إلى \"مولدوفا\" لتعقّب مشتبه به رئيسي.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 72755,
+      "season": 2,
+      "episode": 7,
+      "netflix_episode_id": 82182269,
+      "nf_season": 2,
+      "nf_episode": 7,
+      "nf_title_en": "Boom",
+      "tmdb_name_en": "Boom",
+      "tmdb_air_date": "2019-05-14",
+      "ar_name": "صدمة",
+      "ar_overview": "تنتهي مهمة \"إيميلي\" و\"كال\" في \"مولدوفا\" بتورّطهما مع منظمة إجرامية دولية تُدعى \"نايت واتش\"... التي وضعت مكافأة مقابل القبض عليهما.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 72755,
+      "season": 2,
+      "episode": 8,
+      "netflix_episode_id": 82182270,
+      "nf_season": 2,
+      "nf_episode": 8,
+      "nf_title_en": "Aggression",
+      "tmdb_name_en": "Aggression",
+      "tmdb_air_date": "2019-05-21",
+      "ar_name": "العدوان",
+      "ar_overview": "عند عودتها إلى الأراضي الأمريكية، تواجه \"إيميلي\" ألم خسارتها، لكنها تضطر لكبح حزنها عندما يكشف خيط جديد في قضية قاتل الـ\"فنتانيل\" عن صلة مباشرة بماضيها المضطرب.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 72755,
+      "season": 2,
+      "episode": 9,
+      "netflix_episode_id": 82182271,
+      "nf_season": 2,
+      "nf_episode": 9,
+      "nf_title_en": "Committed",
+      "tmdb_name_en": "Committed",
+      "tmdb_air_date": "2019-05-28",
+      "ar_name": "الالتزام",
+      "ar_overview": "بعد إجراء دراسة فاحصة على شركة أدوية، تتسلل إلى ذهن \"إيميلي\" ذكريات مؤلمة من فترة احتجازها وتسترجع لحظة حرجة تثبت لها أنّ عائلتها ليست في مأمن.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 72755,
+      "season": 2,
+      "episode": 10,
+      "netflix_episode_id": 82182272,
+      "nf_season": 2,
+      "nf_episode": 10,
+      "nf_title_en": "Accomplice",
+      "tmdb_name_en": "Accomplice",
+      "tmdb_air_date": "2019-06-04",
+      "ar_name": "شريك في الجريمة",
+      "ar_overview": "تتخلّص عصابة \"نايت واتش\" من مشتبه به رئيسي في القضية، وتسارع \"إيميلي\" و\"كال\" للعثور على دليل جديد... بينما يضيّق الأعداء الخناق من كل جانب.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 72755,
+      "season": 3,
+      "episode": 1,
+      "netflix_episode_id": 82182274,
+      "nf_season": 3,
+      "nf_episode": 1,
+      "nf_title_en": "Tabula Rasa",
+      "tmdb_name_en": "Tabula Rasa",
+      "tmdb_air_date": "2020-07-17",
+      "ar_name": "صفحة بيضاء",
+      "ar_overview": "بينما تتأقلم مع الحياة في منزل آل \"دوراند\"، تتحرّى \"إيملي\"، المرتابة دائمًا، حول مدرب السباحة الخاص بابنها. من جهته، يتولّى \"نيك\" التحقيق في قضية جديدة تدور حول جريمة قتل مروعة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 72755,
+      "season": 3,
+      "episode": 2,
+      "netflix_episode_id": 82182275,
+      "nf_season": 3,
+      "nf_episode": 2,
+      "nf_title_en": "Capta Est",
+      "tmdb_name_en": "Capta Est",
+      "tmdb_air_date": "2020-07-17",
+      "ar_name": "اختطاف",
+      "ar_overview": "بينما يُجري مكتب التحقيقات الفيدرالي عملية بحث على مستوى المدينة عن عميل فيدرالي مفقود، تتعقّب \"إيملي\" مخبرة تُدعى \"كاي\"، قد تملك مفتاح الحل للغز اختفائه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 72755,
+      "season": 3,
+      "episode": 3,
+      "netflix_episode_id": 82182276,
+      "nf_season": 3,
+      "nf_episode": 3,
+      "nf_title_en": "Nosce Inimicum",
+      "tmdb_name_en": "Nosce Inimicum",
+      "tmdb_air_date": "2020-07-17",
+      "ar_name": "اعرفي عدوك",
+      "ar_overview": "حين تستبعدها \"غونارسن\" من العمل على قضية شخص مفقود، تتولّى \"إيملي\" عملية البحث بنفسها... مستفيدة من معلومات \"كاي\" كورقة ضغط.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 72755,
+      "season": 3,
+      "episode": 4,
+      "netflix_episode_id": 82182277,
+      "nf_season": 3,
+      "nf_episode": 4,
+      "nf_title_en": "Alea Iacta Est",
+      "tmdb_name_en": "Alea Iacta Est",
+      "tmdb_air_date": "2020-07-17",
+      "ar_name": "القرعة",
+      "ar_overview": "تتخذ \"إيملي\" قرارًا متسرّعًا، وتأتمن \"كال\" على شكوكها. وفي الأثناء، يتعرّض \"نيك\" إلى شكل وحشي جديد من أشكال الاستجواب.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 72755,
+      "season": 3,
+      "episode": 5,
+      "netflix_episode_id": 82182278,
+      "nf_season": 3,
+      "nf_episode": 5,
+      "nf_title_en": "Quid Pro Quo",
+      "tmdb_name_en": "Quid Pro Quo",
+      "tmdb_air_date": "2020-07-17",
+      "ar_name": "المقايضة",
+      "ar_overview": "تضع عملية إنقاذ ارتجالية في \"برلين\" \"إيملي\" أمام \"ميريديان\"، وهي منظّمة إجرامية مدججة بالسلاح. من جهته، يبدأ \"كراون\" في مطاردة الجاسوس المتواري خلف جدران مكتب التحقيقات الفيدرالي.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 72755,
+      "season": 3,
+      "episode": 6,
+      "netflix_episode_id": 82182279,
+      "nf_season": 3,
+      "nf_episode": 6,
+      "nf_title_en": "In Quo Ego Vado Vos",
+      "tmdb_name_en": "In Quo Ego Vado Vos",
+      "tmdb_air_date": "2020-07-17",
+      "ar_name": "",
+      "ar_overview": "يتوارى \"فلين\" وجده عن الأنظار حين ينسحبان إلى كوخ يقع في منطقة نائية. وعلى صعيد آخر، تلفت \"إيملي\" و\"كال\" انتباه \"ميريديان\" أثناء توجههما إلى آخر مكان معروف لـ\"نيك\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 72755,
+      "season": 3,
+      "episode": 7,
+      "netflix_episode_id": 82182280,
+      "nf_season": 3,
+      "nf_episode": 7,
+      "nf_title_en": "Liberavit",
+      "tmdb_name_en": "Liberavit",
+      "tmdb_air_date": "2020-07-17",
+      "ar_name": "",
+      "ar_overview": "تخترق \"إيملي\" و\"كال\" مقرّ \"ميريديان\"، حيث يكتشفان الحجم الحقيقي لعملياتها الشريرة. ومن جهته، يحاول \"نيك\" جاهدًا الهروب من خاطفيه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 72755,
+      "season": 3,
+      "episode": 8,
+      "netflix_episode_id": 82182281,
+      "nf_season": 3,
+      "nf_episode": 8,
+      "nf_title_en": "Veritas Aequitas",
+      "tmdb_name_en": "Veritas Aequitas",
+      "tmdb_air_date": "2020-07-17",
+      "ar_name": "",
+      "ar_overview": "يتسلّل \"كال\" إلى معسكر اعتقال يعجّ باللاجئين المُختطفين. وفي الأثناء، تستنجد \"إيملي\" و\"نيك\" بـ\"كراون\" بعد أن يشهدا على وقوع مجزرة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 72755,
+      "season": 3,
+      "episode": 9,
+      "netflix_episode_id": 82182282,
+      "nf_season": 3,
+      "nf_episode": 9,
+      "nf_title_en": "Tenebris",
+      "tmdb_name_en": "Tenebris",
+      "tmdb_air_date": "2020-07-17",
+      "ar_name": "",
+      "ar_overview": "يواجه \"فلين\" تهديدًا خطيرًا، ويجد \"كال\" صعوبة في الاستمرار بتخفّيه حين يقوم الحراس باستجواب \"إيملي\". أمّا \"نيك\"، فيعمل على تحرير اللاجئين.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 72755,
+      "season": 3,
+      "episode": 10,
+      "netflix_episode_id": 82182283,
+      "nf_season": 3,
+      "nf_episode": 10,
+      "nf_title_en": "Iterum Nata",
+      "tmdb_name_en": "Iterum Nata",
+      "tmdb_air_date": "2020-07-17",
+      "ar_name": "",
+      "ar_overview": "بعد عودته إلى \"بوسطن\"، يدقّق \"نيك\" ومكتب التحقيقات الفيدرالي في بيانات \"كاي\" بحثًا عن سلاح بيولوجي فتّاك… ويخشى \"كراون\" أنّ فريقه قد فشل في القبض على الجاسوس الحقيقي.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    }
+  ]
+}

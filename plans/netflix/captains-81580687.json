@@ -1,0 +1,163 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "captains-81580687",
+  "netflix_id": "81580687",
+  "netflix_title_en": "Captains",
+  "netflix_title_ar": "",
+  "tmdb_tv": 213180,
+  "tmdb_name": "Captains",
+  "tmdb_popularity": 1.509,
+  "tmdb_genres": [
+    "Documentary"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:09:31+00:00",
+  "show_match": {
+    "how": "search",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 7,
+    "disagree": 1,
+    "comparable": 8,
+    "pairs": 8,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 7,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 8,
+    "mapped": 7
+  },
+  "entries": [
+    {
+      "tmdb_tv": 213180,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81592858,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "A Leader and Not a Follower",
+      "tmdb_name_en": "A Leader and not a Follower",
+      "tmdb_air_date": "2022-10-24",
+      "ar_name": "قائد وليس تابعًا",
+      "ar_overview": "بينما تواجه \"البرازيل\" بقيادة \"سيلفا\" منتخب \"كولومبيا\"، يقود \"كالتاك\" فريق \"فانواتو\" نحو بداية واعدة في \"قطر\"، ويأمل \"معتوق\" أن يوحّد بلاده \"لبنان\" من خلال النصر.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 213180,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81592859,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Homecoming",
+      "tmdb_name_en": "Homecoming",
+      "tmdb_air_date": "2022-10-24",
+      "ar_name": "العودة إلى الديار",
+      "ar_overview": "بعد هزيمة \"سوريا\"، يتعيّن على \"لبنان\" التغلّب على \"إيران\". ويواجه \"سيلفا\" موقفًا عصيبًا حين توضع طريقة لعب \"البرازيل\" تحت المجهر، ويسترجع \"مودريتش\" ذكريات من عام 2018.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 213180,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81592860,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Tell The Man To Put On His Shirt",
+      "tmdb_name_en": "Tell the Man to put on his Shirt",
+      "tmdb_air_date": "2022-10-24",
+      "ar_name": "أخبره أن يرتدي قميصه",
+      "ar_overview": "تواجه \"الغابون\" معضلة أخلاقية، فيتعيّن عليها هزيمة \"أنغولا\" للمحافظة على مكانها في اللعبة. ويُحدث احتجاج شعبي بلبلة بين فتيان \"الريغي\"، ويصل فيروس كوفيد إلى صفوف لاعبي \"فانواتو\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 213180,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 81592861,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Everyone Wants Me To Be a Superhero!",
+      "tmdb_name_en": "Everyone wants me to be a Superhero",
+      "tmdb_air_date": "2022-10-24",
+      "ar_name": "الجميع يأمل أن أكون بطلًا خارقًا!",
+      "ar_overview": "يتحدّث \"مودريتش\" عن الجيل الجديد من اللاعبين الكرواتيين، ويفكّر \"سيلفا\" في إرثه قبل المباراة ضدّ \"كولومبيا\"، ويتواجه منتخبي \"كوريا\" و\"لبنان\" على أرض الملعب.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 213180,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 81592862,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "What If We Don’t Qualify?",
+      "tmdb_name_en": "What if we don’t Qualify?",
+      "tmdb_air_date": "2022-10-24",
+      "ar_name": "ماذا لو لم نتأهل؟",
+      "ar_overview": "تقضي جائحة \"كوفيد\" على أحلام \"فانواتو\" في كأس العالم، وتخاطر \"كرواتيا\" للحاق بـ\"روسيا\"، وتعرقل تغييرات الجهاز الفنّي والبطاقات الحمراء فوز \"جامايكا\" في مباراتها ضدّ \"المكسيك\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 213180,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 81592863,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "Destiny In Your Own Hands",
+      "tmdb_name_en": "Destiny in your own Hands",
+      "tmdb_air_date": "2022-10-24",
+      "ar_name": "القدر في أيديكم",
+      "ar_overview": "تتصاعد حدّة التوتّرات وتزداد الإثارة والدراما مع مخاطرة منتخبات \"كرواتيا\" و\"جامايكا\" و\"الغابون\" و\"لبنان\" بكلّ شيء لاقتناص فرص التأهّل إلى بطولة كأس العالم لكرة القدم.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 213180,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 81592864,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "Not Everyone is Chosen",
+      "tmdb_name_en": "Not Everyone is Chosen",
+      "tmdb_air_date": "2022-10-24",
+      "ar_name": "هل سيتأهل الجميع؟",
+      "ar_overview": "منتخب الغابون يتغلّب على ليبيا لكنّ تأهّله يتطلّب خسارة منتخب مصر، ويتحدّد مصير كرواتيا عن طريق الصدفة... فيما يتفكّر \"بلايك\" في الدروس المستفادة ومستقبل فريقه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

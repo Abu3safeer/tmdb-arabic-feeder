@@ -1,0 +1,147 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "hard-broken-81665937",
+  "netflix_id": "81665937",
+  "netflix_title_en": "Hard Broken",
+  "netflix_title_ar": "",
+  "tmdb_tv": 233402,
+  "tmdb_name": "Hard Broken",
+  "tmdb_popularity": 0.7518,
+  "tmdb_genres": [
+    "Drama",
+    "Crime",
+    "Mystery"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:09:57+00:00",
+  "show_match": {
+    "how": "search",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 6,
+    "disagree": 0,
+    "comparable": 6,
+    "pairs": 6,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 6,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 6,
+    "mapped": 6
+  },
+  "entries": [
+    {
+      "tmdb_tv": 233402,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81666683,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Bloody Night",
+      "tmdb_name_en": "Bloody Night",
+      "tmdb_air_date": "2023-09-20",
+      "ar_name": "ليلة دامية",
+      "ar_overview": "تعيش مجموعة من الأصدقاء في دوامة بعد مقتل امرأة شابة في حادثة ماسأوية، وعلى الرغم من تمشيط الشرطة لمسرح الجريمة إلا أنها لم تعثر على دليل واحد.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 233402,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81666684,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Once upon a time",
+      "tmdb_name_en": "Once upon a time",
+      "tmdb_air_date": "2023-09-20",
+      "ar_name": "كان يا ما كان…",
+      "ar_overview": "يُستدعى شاهد جريء للاستجواب من جانب الشرطة، فيكشف أسرارًا كانت محجوبة وراء الواجهة المزيفة لزواج \"ياسمين\" و\"آدم\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 233402,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81666685,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Unfaithful",
+      "tmdb_name_en": "Unfaithful",
+      "tmdb_air_date": "2023-09-20",
+      "ar_name": "خيانة",
+      "ar_overview": "يتولى \"سعد\" التحقيقات بنفسه، الأمر الذي يُفضي به إلى كشف نتائج صادمة تغيّر رأيه حول جريمة قتل \"ياسمين\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 233402,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81666686,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Passcode",
+      "tmdb_name_en": "Passcode",
+      "tmdb_air_date": "2023-09-20",
+      "ar_name": "الرقم السري",
+      "ar_overview": "تواصل الشرطة جمع الأدلة، فيما يستقبل \"يوسف\" ضيفًا في عيادة الأسنان ويحاول بشدة الحصول على هاتف \"ياسمين\" السري.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 233402,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 81666687,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Love on the 6th floor",
+      "tmdb_name_en": "Love on the 6th floor",
+      "tmdb_air_date": "2023-09-20",
+      "ar_name": "حب في الطابق السادس",
+      "ar_overview": "يُضحي \"سعد\" من أجل \"آدم\"، فيما تكشف ومضات من الماضي عن علاقة سرّية في خضم الغموض الذي يلف جريمة القتل.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 233402,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 81666688,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "Better served cold",
+      "tmdb_name_en": "Better served cold",
+      "tmdb_air_date": "2023-09-20",
+      "ar_name": "طبق بارد",
+      "ar_overview": "تصل الشرطة في الوقت المناسب لتحول دون وقوع جريمة قتل أخرى، وتتضح أخيرًا الحقيقة المعقدة التي تكمن وراء وفاة \"ياسمين\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

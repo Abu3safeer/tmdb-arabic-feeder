@@ -1,0 +1,92 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "beauty-and-the-bester-81713096",
+  "netflix_id": "81713096",
+  "netflix_title_en": "Beauty and the Bester",
+  "netflix_title_ar": "",
+  "tmdb_tv": 298867,
+  "tmdb_name": "Beauty and the Bester",
+  "tmdb_popularity": 0.2667,
+  "tmdb_genres": [
+    "Documentary",
+    "Crime"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:10:18+00:00",
+  "show_match": {
+    "how": "search",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 0,
+    "disagree": 0,
+    "comparable": 0,
+    "pairs": 3,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 3,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 3,
+    "mapped": 3
+  },
+  "entries": [
+    {
+      "tmdb_tv": 298867,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81750929,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "A Monster is Dead",
+      "tmdb_name_en": "Episode 1",
+      "tmdb_air_date": "2025-09-12",
+      "ar_name": "مات الوحش",
+      "ar_overview": "يتسبب حريق مفاجئ داخل سجن في مصرع مجرم سيئ السمعة، الأمر الذي يصدم الأمة، لكن تحقيقًا متعمقًا يبدأ عند الاشتباه في وقوع جريمة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 298867,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81750930,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Ride or Die",
+      "tmdb_name_en": "Episode 2",
+      "tmdb_air_date": "2025-09-12",
+      "ar_name": "معًا أيًا كانت النتيجة",
+      "ar_overview": "يكشف تشريح الجثة حقيقة صادمة عن تعطش \"بيستر\" للحرية، ويخشى أصدقاء الطبيبة \"نانديبا\" وعائلتها أن يكون الحب قد أعماها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 298867,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81750931,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Everything to Lose",
+      "tmdb_name_en": "Episode 3",
+      "tmdb_air_date": "2025-09-12",
+      "ar_name": "خسارة كلّ شيء",
+      "ar_overview": "حين تُعبر الحدود، تتزايد حدة المطاردة وتتسع حتى تصبح على نطاق دولي… هل تورّط الطبيبة \"نانديبا\" أعمق مما توحي به القصة؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

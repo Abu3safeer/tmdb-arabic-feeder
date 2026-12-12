@@ -1,0 +1,397 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "follow-this-80217889",
+  "netflix_id": "80217889",
+  "netflix_title_en": "Follow This",
+  "netflix_title_ar": "",
+  "tmdb_tv": 81852,
+  "tmdb_name": "Follow This",
+  "tmdb_popularity": 1.6008,
+  "tmdb_genres": [
+    "Documentary"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:06:10+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 20,
+    "disagree": 0,
+    "comparable": 20,
+    "pairs": 20,
+    "method": "english_title"
+  },
+  "stats": {
+    "to_fill": 20,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 20,
+    "mapped": 20
+  },
+  "entries": [
+    {
+      "tmdb_tv": 81852,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 80218020,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "The Internet Whisperers",
+      "tmdb_name_en": "The Internet Whisperers",
+      "tmdb_air_date": "2018-08-23",
+      "ar_name": "هامسو الإنترنت",
+      "ar_overview": "يرى كثيرون فيديوهات \"إيه إس إم أر\" عبر الإنترنت، ذات المؤثرات الصوتية اللافتة، مريحة ومحفّزة. وتدرس \"ساتشي كول\" هذا الاتجاه غير التقليدي.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 81852,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 80241726,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Black Survivalists",
+      "tmdb_name_en": "Black Survivalists",
+      "tmdb_air_date": "2018-08-23",
+      "ar_name": "المكافحون ذوو البشرة السمراء",
+      "ar_overview": "تتخطّى \"بيم أديونمي\" التصوّرات النمطيّة ليوم القيامة بمقابلة المستعدّين للكوارث من السود الذين يدرّبون غير البيض تحضيرًا لذلك.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 81852,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 80241730,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Intersex",
+      "tmdb_name_en": "Intersex",
+      "tmdb_air_date": "2018-08-23",
+      "ar_name": "المخنثون",
+      "ar_overview": "تتحدّث \"جوليان لوفلر\" مع مجتمع ثنائيي الجنس في ألمانيا حول الاعتراف القانوني الجديد بهم، وحظر مُحتمل لجراحات التعديل الجنسي على الأطفال.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 81852,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 80241729,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Men's Rights",
+      "tmdb_name_en": "Men's Rights",
+      "tmdb_air_date": "2018-08-23",
+      "ar_name": "حقوق الرجال",
+      "ar_overview": "تُحلّل \"ساتشي كول\" عالَم \"ناشطي حقوق الرجال\" المسموم، فضلًا عن مبادرات تدعم الرجال، دون إلقاء اللوم على النساء.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 81852,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 80241723,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Life Support",
+      "tmdb_name_en": "Life Support",
+      "tmdb_air_date": "2018-08-23",
+      "ar_name": "دعم الحياة",
+      "ar_overview": "بينما تستفحل أزمة تعاطي الأفيون، يستكشف \"آزين غورايشي\" أماكن حقن آمن ووجهات نظر متعاطي الهيروين حولها وجهود مدينة \"سياتل\" لإنشاء واحدة منها.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 81852,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 80241732,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "Whores Day",
+      "tmdb_name_en": "Whores Day",
+      "tmdb_air_date": "2018-08-23",
+      "ar_name": "يوم المومسات",
+      "ar_overview": "يستكشف \"جون ستانتن\" كيف أثّر تشريع قد تمّ سَنّه لحماية الناجين من الاتّجار بالجنس في سلامة فئة أخرى مُستضعفة... هي العاملون في الدعارة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 81852,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 80241725,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "The Future of Fakes",
+      "tmdb_name_en": "The Future of Fakes",
+      "tmdb_air_date": "2018-08-23",
+      "ar_name": "مستقبل المحتوى المزيّف",
+      "ar_overview": "يكشف \"تشارلي وارزيل\" مدى التطور التكنولوجي الباهر الذي يطمس الخط الفاصل بين الحقيقة والخيال تدريجيًا، وإمكانية تأجيجه أزمة التضليل الإعلامي.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 81852,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 80241733,
+      "nf_season": 2,
+      "nf_episode": 1,
+      "nf_title_en": "Tech Addict",
+      "tmdb_name_en": "Tech Addict",
+      "tmdb_air_date": "2018-09-27",
+      "ar_name": "إدمان التكنولوجيا",
+      "ar_overview": "متى يكون الإفراط في استخدام التكنولوجيا خطيرًا؟ يزور \"تشارلي وارزيل\" مركز إعادة تأهيل لمعالجة إدمان التكنولوجيا، وينتقد طرق قضائنا لأوقاتنا.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 81852,
+      "season": 1,
+      "episode": 9,
+      "netflix_episode_id": 80241724,
+      "nf_season": 2,
+      "nf_episode": 2,
+      "nf_title_en": "Teen Boss",
+      "tmdb_name_en": "Teen Boss",
+      "tmdb_air_date": "2018-09-27",
+      "ar_name": "زعيم المراهقين",
+      "ar_overview": "تنمو صناعة المؤثرين المراهقين المقدّرة بالمليارات سريعًا... فما الثمن الذي يدفعه النجوم المراهقون؟ تتحدث \"ساتشي كول\" معهم ومع آبائهم وآخرين.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 81852,
+      "season": 1,
+      "episode": 10,
+      "netflix_episode_id": 80241736,
+      "nf_season": 2,
+      "nf_episode": 3,
+      "nf_title_en": "Bollywood Beauty",
+      "tmdb_name_en": "Bollywood Beauty",
+      "tmdb_air_date": "2018-09-27",
+      "ar_name": "الجمال في بوليوود",
+      "ar_overview": "تقدّم \"ريغا جا\" تقريرًا عن معايير الجمال التي تتزايد صرامتها في \"الهند\"، وتأثير عالم بوليوود، بالإضافة إلى الوصمة المقترنة بجراحات التجميل.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 81852,
+      "season": 1,
+      "episode": 11,
+      "netflix_episode_id": 80241734,
+      "nf_season": 2,
+      "nf_episode": 4,
+      "nf_title_en": "Amish Romance",
+      "tmdb_name_en": "Amish Romance",
+      "tmdb_air_date": "2018-09-27",
+      "ar_name": "روايات آميش الرومانسيّة",
+      "ar_overview": "تزداد شعبيّة روايات \"آميش\" الرومانسيّة بين النساء المسيحيّات، ولكن ما مدى صدقها، يا تُرى؟ ها هي\"بيم أديونمي\" تُحقّق في هذا الأمر.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 81852,
+      "season": 1,
+      "episode": 12,
+      "netflix_episode_id": 80241731,
+      "nf_season": 2,
+      "nf_episode": 5,
+      "nf_title_en": "Whose Embryos?",
+      "tmdb_name_en": "Whose Embryos?",
+      "tmdb_air_date": "2018-09-27",
+      "ar_name": "الأجنّة المجمّدة",
+      "ar_overview": "تتناول \"آزين غورايشي\" القضايا القانونيّة والأخلاقيّة المعقّدة المتعلّقة بالتلقيح الصناعي خارج الجسم، والأجنّة المجمّدة في \"الولايات المتحدة\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 81852,
+      "season": 1,
+      "episode": 13,
+      "netflix_episode_id": 80241728,
+      "nf_season": 2,
+      "nf_episode": 6,
+      "nf_title_en": "A Deadly Prank",
+      "tmdb_name_en": "A Deadly Prank",
+      "tmdb_air_date": "2018-09-27",
+      "ar_name": "مزحة قاتلة",
+      "ar_overview": "قد يؤدي بلاغ كاذب للشرطة، وهو مقلب يحثّها على القيام بحملة مسلحة، لنتائج مميتة. يتحدث \"أحمد\" مع مرسل بلاغات كاذبة وعائلة أحد الضحايا وآخرين.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 81852,
+      "season": 1,
+      "episode": 14,
+      "netflix_episode_id": 80241727,
+      "nf_season": 2,
+      "nf_episode": 7,
+      "nf_title_en": "Rehab Tourism",
+      "tmdb_name_en": "Rehab Tourism",
+      "tmdb_air_date": "2018-09-27",
+      "ar_name": "سياحة إعادة التأهيل",
+      "ar_overview": "يسعى الأمريكيون الذين يعانون من إدمان الأفيون إلى التعافي عبر الحدود... ويُلقي \"جون ستانتن\" نظرةً على مركزي علاج مثيرين للجدل في \"المكسيك\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 81852,
+      "season": 1,
+      "episode": 15,
+      "netflix_episode_id": 80241741,
+      "nf_season": 3,
+      "nf_episode": 1,
+      "nf_title_en": "Scooter Wars",
+      "tmdb_name_en": "Scooter Wars",
+      "tmdb_air_date": "2018-11-01",
+      "ar_name": "حروب دراجة السكوتر",
+      "ar_overview": "هل دراجات السكوتر إزعاج خطير، أم وسيلة نقل صديقة للبيئة؟ أم كلاهما؟ في هذه الحلقة، يستعرض \"تشارلي وارزيل\" مميّزات وعيوب هذا النقاش.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 81852,
+      "season": 1,
+      "episode": 16,
+      "netflix_episode_id": 80241740,
+      "nf_season": 3,
+      "nf_episode": 2,
+      "nf_title_en": "Cover-up Couture",
+      "tmdb_name_en": "Cover-up Couture",
+      "tmdb_air_date": "2018-11-01",
+      "ar_name": "الأزياء المُحتشمة",
+      "ar_overview": "هل ارتداء ملابس مُحتشمة نوع من القمع أم مانح للقوة؟ تتحدّث \"بيم آديوونمي\" مع المصمّمين والشخصيّات المؤثّرة عن حركة الموضة سريعة النموّ هذه.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 81852,
+      "season": 1,
+      "episode": 17,
+      "netflix_episode_id": 80241738,
+      "nf_season": 3,
+      "nf_episode": 3,
+      "nf_title_en": "Sexbots",
+      "tmdb_name_en": "Sexbots",
+      "tmdb_air_date": "2018-11-01",
+      "ar_name": "الروبوتات الجنسيّة",
+      "ar_overview": "لرؤية كيف ستؤثر الروبوتات الجنسية في النساء، تنظر \"ساتشي كول\" في محاكيات الرفقة، وتتحدّث مع رئيسة تنفيذية لشركة تقنية جنسية وعميلة ومعالجين.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 81852,
+      "season": 1,
+      "episode": 18,
+      "netflix_episode_id": 80241735,
+      "nf_season": 3,
+      "nf_episode": 4,
+      "nf_title_en": "Superbug Snipers",
+      "tmdb_name_en": "Superbug Snipers",
+      "tmdb_air_date": "2018-11-01",
+      "ar_name": "البكتريا القنّاصة",
+      "ar_overview": "مع زيادة البكتيريا المقاوِمة وفشل المضادات الحيويّة، تنظر \"آزين غورايشي\" في العلاج بالعاثيات، وهو خيار غامض يمكنه مكافحة العدوى البكتيريّة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 81852,
+      "season": 1,
+      "episode": 19,
+      "netflix_episode_id": 80241737,
+      "nf_season": 3,
+      "nf_episode": 5,
+      "nf_title_en": "India's Utopia",
+      "tmdb_name_en": "India's Utopia",
+      "tmdb_air_date": "2018-11-01",
+      "ar_name": "البلدة الهنديّة الفاضلة",
+      "ar_overview": "تستكشف \"ريغا جا\" \"أوروفيل\"، المدينة الهنديّة الروحيّة المناصرة للبيئة، وتحاور سكّانها حول طريقة تأسيسهم لنسختهم الخاصّة من المدينة الفاضلة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 81852,
+      "season": 1,
+      "episode": 20,
+      "netflix_episode_id": 80241739,
+      "nf_season": 3,
+      "nf_episode": 6,
+      "nf_title_en": "Gánster Rap",
+      "tmdb_name_en": "Gánster Rap",
+      "tmdb_air_date": "2018-11-01",
+      "ar_name": "راب العصابات",
+      "ar_overview": "يستخدم أعضاء \"إم إس 13\" موسيقى الهيب هوب للتخويف والتجنيد والتواصل... ولمعرفة المزيد، يُقابل \"جون ستانتن\" أعضاء العصابة السابقين والحاليّين.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

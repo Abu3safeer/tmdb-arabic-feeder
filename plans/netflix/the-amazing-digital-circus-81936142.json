@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "the-amazing-digital-circus-81936142",
+  "netflix_id": "81936142",
+  "netflix_title_en": "The Amazing Digital Circus",
+  "netflix_title_ar": "",
+  "tmdb_tv": 261145,
+  "tmdb_name": "The Amazing Digital Circus",
+  "tmdb_popularity": 20.8043,
+  "tmdb_genres": [
+    "Sci-Fi & Fantasy",
+    "Animation",
+    "Drama",
+    "Comedy",
+    "Mystery"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:10:50+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 9,
+    "disagree": 0,
+    "comparable": 9,
+    "pairs": 9,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 2,
+    "already_on_tmdb": 7,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 9,
+    "mapped": 9
+  },
+  "entries": [
+    {
+      "tmdb_tv": 261145,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 81936152,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "hjsakldfhl",
+      "tmdb_name_en": "hjsakldfhl",
+      "tmdb_air_date": "2026-03-20",
+      "ar_name": "",
+      "ar_overview": "يقرر \"كاين\" التمادي في عبثه، فتخرج الأمور عن السيطرة بصورة كارثية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 261145,
+      "season": 1,
+      "episode": 9,
+      "netflix_episode_id": 81936153,
+      "nf_season": 1,
+      "nf_episode": 9,
+      "nf_title_en": "Remember",
+      "tmdb_name_en": "Remember",
+      "tmdb_air_date": "2026-06-19",
+      "ar_name": "التذكّر",
+      "ar_overview": "بينما يتداعى واقعهم، يكتشف أفراد الطاقم الحقيقة الكامنة وراء السيرك الرقمي وتاريخه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

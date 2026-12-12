@@ -1,0 +1,105 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "the-houseboat-81311793",
+  "netflix_id": "81311793",
+  "netflix_title_en": "The Houseboat",
+  "netflix_title_ar": "",
+  "tmdb_tv": 112860,
+  "tmdb_name": "The Houseboat",
+  "tmdb_popularity": 3.554,
+  "tmdb_genres": [
+    "Documentary"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:08:24+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 0,
+    "disagree": 0,
+    "comparable": 0,
+    "pairs": 4,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 4,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 4,
+    "mapped": 4
+  },
+  "entries": [
+    {
+      "tmdb_tv": 112860,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81312754,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Episode 1",
+      "tmdb_name_en": "Episode 1",
+      "tmdb_air_date": "2021-03-09",
+      "ar_name": "",
+      "ar_overview": "يشتري \"أولي شولز\" و\"فين كليمان\" المنزل العائم للمغنّي الراحل \"غونتر غابرييل\"… وسرعان ما يدركان أنّ تحويله لساحة عروض موسيقية هو تحدٍّ شاقّ.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 112860,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81312755,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Episode 2",
+      "tmdb_name_en": "Episode 2",
+      "tmdb_air_date": "2021-03-09",
+      "ar_name": "",
+      "ar_overview": "ينضمّ مدير البناء \"ماكس لوث\" إلى الفريق. وبعد مواجهة مشاكل كبيرة، يفكّر \"أولي\" و\"فين\" مليًّا فيما إذا كان الأمر يستحقّ استمرار إعادة البناء.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 112860,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81312756,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Episode 3",
+      "tmdb_name_en": "Episode 3",
+      "tmdb_air_date": "2021-03-09",
+      "ar_name": "",
+      "ar_overview": "تؤدّي تحدّيات المشروع المتواصلة وشخصيتا \"أولي\" و\"فين\" المتصادمتان إلى حدوث صراعات بينهما… ويُسدي مُنتِج موسيقي نصيحة لهما.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 112860,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81312757,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Episode 4",
+      "tmdb_name_en": "Episode 4",
+      "tmdb_air_date": "2021-03-09",
+      "ar_name": "",
+      "ar_overview": "مع اتّضاح هيئة المنزل العائم أخيرًا، يواصل الفريق جهوده في التصميم الداخلي، ويبحث عن المكان الأمثل لإرسائه فور اكتمال أعمال الترميم.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    }
+  ]
+}

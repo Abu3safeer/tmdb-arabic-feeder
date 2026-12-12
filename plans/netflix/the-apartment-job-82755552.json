@@ -1,0 +1,107 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "the-apartment-job-82755552",
+  "netflix_id": "82755552",
+  "netflix_title_en": "The Apartment Job",
+  "netflix_title_ar": "",
+  "tmdb_tv": 300727,
+  "tmdb_name": "The Apartment Job",
+  "tmdb_popularity": 10.7643,
+  "tmdb_genres": [
+    "Drama",
+    "Comedy",
+    "Crime"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:11:15+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 0,
+    "disagree": 0,
+    "comparable": 0,
+    "pairs": 12,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 4,
+    "already_on_tmdb": 8,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 12,
+    "mapped": 12
+  },
+  "entries": [
+    {
+      "tmdb_tv": 300727,
+      "season": 1,
+      "episode": 9,
+      "netflix_episode_id": 82755610,
+      "nf_season": 1,
+      "nf_episode": 9,
+      "nf_title_en": "Episode 9",
+      "tmdb_name_en": "Episode 9",
+      "tmdb_air_date": "2026-08-08",
+      "ar_name": "",
+      "ar_overview": "يأمر \"تشونغ وون\" \"هاي كانغ\" بتسليم دفتر الحسابات، ممّا يضع شقيقة \"ها ري\" في خطر محدق. وحين يكشف \"هاي كانغ\" الحقيقة للأخيرة، تترنح من وقع الخيانة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 300727,
+      "season": 1,
+      "episode": 10,
+      "netflix_episode_id": 82755611,
+      "nf_season": 1,
+      "nf_episode": 10,
+      "nf_title_en": "Episode 10",
+      "tmdb_name_en": "Episode 10",
+      "tmdb_air_date": "2026-08-09",
+      "ar_name": "",
+      "ar_overview": "تعتقل الشرطة \"هاي كانغ\" بعد اتهامه بسرقة صندوق احتياطي الإصلاحات، لكنّه يعود بهجوم استراتيجي مضادّ للانتقام من \"تشونغ وون\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 300727,
+      "season": 1,
+      "episode": 11,
+      "netflix_episode_id": 82755612,
+      "nf_season": 1,
+      "nf_episode": 11,
+      "nf_title_en": "Episode 11",
+      "tmdb_name_en": "Episode 11",
+      "tmdb_air_date": "2026-08-15",
+      "ar_name": "",
+      "ar_overview": "بعد المأساة التي ألمّت به، يعمد \"هاي كانغ\" إلى الإطاحة بـ\"تشونغ وون\" الذي يمضي قدمًا في مشروعه الجديد، وينضم إلى \"سوك جين\" لكشف الأموال المختلسة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 300727,
+      "season": 1,
+      "episode": 12,
+      "netflix_episode_id": 82755613,
+      "nf_season": 1,
+      "nf_episode": 12,
+      "nf_title_en": "Episode 12",
+      "tmdb_name_en": "Episode 12",
+      "tmdb_air_date": "2026-08-16",
+      "ar_name": "",
+      "ar_overview": "على الرغم من الانتكاسات، يشرع \"هاي كانغ\" في تنفيذ مهمته الأخيرة للإطاحة بـ\"تشونغ وون\" بشكل نهائي. فهل ستتحقق العدالة أخيرًا في المجمع السكني؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    }
+  ]
+}

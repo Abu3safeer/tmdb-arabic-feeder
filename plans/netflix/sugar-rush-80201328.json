@@ -1,0 +1,397 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "sugar-rush-80201328",
+  "netflix_id": "80201328",
+  "netflix_title_en": "Sugar Rush",
+  "netflix_title_ar": "",
+  "tmdb_tv": 80341,
+  "tmdb_name": "Sugar Rush",
+  "tmdb_popularity": 6.4573,
+  "tmdb_genres": [
+    "Reality"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:05:54+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 20,
+    "disagree": 0,
+    "comparable": 20,
+    "pairs": 20,
+    "method": "english_title"
+  },
+  "stats": {
+    "to_fill": 20,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 20,
+    "mapped": 20
+  },
+  "entries": [
+    {
+      "tmdb_tv": 80341,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 80201330,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Surprise!",
+      "tmdb_name_en": "Surprise!",
+      "tmdb_air_date": "2018-07-13",
+      "ar_name": "مفاجأة!",
+      "ar_overview": "تعمل الفِرق على إبهار الحكّام بالحلويات التي تحقّق عنصر المفاجأة، والحكم الضيف هي الطاهية والخبّازة \"نانسي سيلفرتون\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80341,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 80201333,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Kids in a Candy Store",
+      "tmdb_name_en": "Kids in a Candy Store",
+      "tmdb_air_date": "2018-07-13",
+      "ar_name": "أطفال في متجر حلوى",
+      "ar_overview": "يحنّ أفراد الفِرق للحلوى اللذيذة المستوحاة من الحلوى الشعبيّة، والحكم الضيف هو صانع الشوكولاتة الذوّاقة \"جوناثان غرام\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80341,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 80201335,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Holiday Celebrations",
+      "tmdb_name_en": "Holiday Celebrations",
+      "tmdb_air_date": "2018-07-13",
+      "ar_name": "احتفالات الأعياد",
+      "ar_overview": "يتسارع الخبّازون لجعل الحلوى الفائزة مستوحاة من عطلات الحكاّم المفضّلة، والحكم الضيف هو مصمّم الكعكات والخبّاز \"ثياجو سيلفا\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80341,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 80201332,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Cake by the Ocean",
+      "tmdb_name_en": "Cake by the Ocean",
+      "tmdb_air_date": "2018-07-13",
+      "ar_name": "كعك مستوحًى من المحيط",
+      "ar_overview": "يغوص الخبّازون في أجواء أعماق المحيط لصنع أشكال ومخلوقات بحريّة ونكهات حلوة ومالحة، والحكم الضيف هو الطاهي وصاحب مطعم شهير \"ريتشارد بلايز\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80341,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 80201337,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Sweet Geeks",
+      "tmdb_name_en": "Sweet Geeks",
+      "tmdb_air_date": "2018-07-13",
+      "ar_name": "مهوسو الخيال العلمي والحلوى",
+      "ar_overview": "تثير تحدّيات الخيال العلمي الغريب تدفّق العصائر الإبداعيّة بإضافة دماء الزومبي، والحكم الضيف هو الممثّل ومحبّ الخيال العلمي \"كولن هانكس\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80341,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 80201334,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "Camp Sugar Rush",
+      "tmdb_name_en": "Camp Sugar Rush",
+      "tmdb_air_date": "2018-07-13",
+      "ar_name": "مخيّم شوغار راش",
+      "ar_overview": "يُعدّ المتسابقون حلوى بنكهات الصيف تستحضر أجواء الأماكن المفتوحة الرائعة، والحكم الضيف هو \"مايكل شوالتر\" مُبدع فيلم Wet Hot American Summer.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80341,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 80201336,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "Frosted Fashion",
+      "tmdb_name_en": "Frosted Fashion",
+      "tmdb_air_date": "2018-07-13",
+      "ar_name": "حلوى أنيقة وشهيّة",
+      "ar_overview": "تُجبر تحدّيات محاكاة أحدث وصفات رائجة المتسابقين المتوتّرين على التفكير خارج حدود المألوف، والحكم الضيف هي مُصمّمة الأزياء \"بيتسي جونسون\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80341,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 80201331,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "Get Buzzed",
+      "tmdb_name_en": "Get Buzzed",
+      "tmdb_air_date": "2018-07-13",
+      "ar_name": "اِبتكِر وأذهِلنا",
+      "ar_overview": "تضفي فِرق الخبز مكوّنات رائعة مثل القهوة والعسل والكحول لإعداد مأكولات مبتكرة ومذهلة، والحكم الضيف هي طاهية المعجنات \"ميندي سيغال\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80341,
+      "season": 2,
+      "episode": 1,
+      "netflix_episode_id": 81028325,
+      "nf_season": 2,
+      "nf_episode": 1,
+      "nf_title_en": "Trending Treats",
+      "tmdb_name_en": "Trending Treats",
+      "tmdb_air_date": "2019-07-26",
+      "ar_name": "ابتكار الحلويات السائدة",
+      "ar_overview": "يحاول خبّازون، قد التقوا أولًا عبر الإنترنت، إعادة ابتكار حلويات شهيرة سائدة، وتقديم ما سيكون الصيحة القادمة، والحكم الضيف هي \"جاكي سوركين\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80341,
+      "season": 2,
+      "episode": 2,
+      "netflix_episode_id": 81028329,
+      "nf_season": 2,
+      "nf_episode": 2,
+      "nf_title_en": "Light My Fire",
+      "tmdb_name_en": "Light My Fire",
+      "tmdb_air_date": "2019-07-26",
+      "ar_name": "الكعكات المضاءة",
+      "ar_overview": "يُشعل تحدٍّ ذو طابع مُضيء شرارة إبداع الخبّازين في المطبخ، بصحبة الحكم الضيف الممثّلة \"أيرين شوي\" (Insatiable).",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80341,
+      "season": 2,
+      "episode": 3,
+      "netflix_episode_id": 81028326,
+      "nf_season": 2,
+      "nf_episode": 3,
+      "nf_title_en": "Family That Bakes Together",
+      "tmdb_name_en": "Family That Bakes Together",
+      "tmdb_air_date": "2019-07-26",
+      "ar_name": "حلويات عائليّة",
+      "ar_overview": "يثير تحدٍّ ذو طابع عائلي ذكريات عزيزة لدى خبازين تربطهم روابط عائلية من شقيق وشقيقته وأمّين وأبنائهما وغيرهم، والحكم الضيف هي \"كارلا هول\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80341,
+      "season": 2,
+      "episode": 4,
+      "netflix_episode_id": 81028328,
+      "nf_season": 2,
+      "nf_episode": 4,
+      "nf_title_en": "All Things Chocolate",
+      "tmdb_name_en": "All Things Chocolate",
+      "tmdb_air_date": "2019-07-26",
+      "ar_name": "كلّ شيء من الشوكولاتة",
+      "ar_overview": "يتنافس خبازون ضدّ الوقت في جولات تحدي الشوكولاتة الثلاث ولا مجال لفقد التماسك، وينضم لطاقم التحكيم سيد الشوكولاتة \"جاك توريس\" (Nailed It!).",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80341,
+      "season": 2,
+      "episode": 5,
+      "netflix_episode_id": 81028327,
+      "nf_season": 2,
+      "nf_episode": 5,
+      "nf_title_en": "Made with Love",
+      "tmdb_name_en": "Made with Love",
+      "tmdb_air_date": "2019-07-26",
+      "ar_name": "حلويات شعارها الحبّ",
+      "ar_overview": "يقدِم خبازون متزوجون يعيشون ويعملون معًا على خوض تحدي حلويات لذيذة مع الحكمين الضيفين مقدمَي برامج التلفزيون، الزوجين \"نيك\" و\"فينيسا ليشيه\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80341,
+      "season": 2,
+      "episode": 6,
+      "netflix_episode_id": 81028324,
+      "nf_season": 2,
+      "nf_episode": 6,
+      "nf_title_en": "Science of Sweets",
+      "tmdb_name_en": "Science of Sweets",
+      "tmdb_air_date": "2019-07-26",
+      "ar_name": "حلويات ذات طابع علمي",
+      "ar_overview": "يُخرج الخبّازون أفضل ما لديهم في ثلاث جولات ابتكارية مستوحاة من العلوم، بصحبة الحكم الضيف الممثّلة \"باريس بيرلس\" (Alexa & Katie).",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80341,
+      "season": 3,
+      "episode": 1,
+      "netflix_episode_id": 81205744,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Junk Foodie",
+      "tmdb_name_en": "Junk Foodie",
+      "tmdb_air_date": "2020-07-31",
+      "ar_name": "عشّاق الوجبات السريعة",
+      "ar_overview": "يتبارى المتسابقون لإعداد وجبات خفيفة شهية حلوة ومالحة في ثلاث جولات مستوحاة من الأطعمة السريعة، والضيف الحكم هي الكوميدية \"فورتشن فيمستر\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80341,
+      "season": 3,
+      "episode": 2,
+      "netflix_episode_id": 81205745,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Birds of a Feather",
+      "tmdb_name_en": "Birds of a Feather",
+      "tmdb_air_date": "2020-07-31",
+      "ar_name": "كعكات وطيور",
+      "ar_overview": "ما بين إعداد الأعشاش والخَبز بالحشرات، يخوض المتسابقون تحدّيات موضوعها الطيور، والضيف الحكم هي الممثلة والمغنّية \"نايا ريفيرا\" (Glee).",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80341,
+      "season": 3,
+      "episode": 3,
+      "netflix_episode_id": 81205747,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Perfect Illusion",
+      "tmdb_name_en": "Perfect Illusion",
+      "tmdb_air_date": "2020-07-31",
+      "ar_name": "خداع مثالي",
+      "ar_overview": "كعك مكوّب سحري، وخُدع قابلة للأكل، وكعكات طافية في الهواء؟ أيّ سحر هذا؟! والضيف الحكم هو الساحر \"جاستين ويلمان\" (Magic for Humans).",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80341,
+      "season": 3,
+      "episode": 4,
+      "netflix_episode_id": 81205746,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Blackout",
+      "tmdb_name_en": "Blackout",
+      "tmdb_air_date": "2020-07-31",
+      "ar_name": "التعتيم",
+      "ar_overview": "يخضع الخبّازون لاختبار موضوعه اللون الأسود الأنيق الشهي... والنتائج مفاجئة! والضيف الحكم هو الممثل والموسيقي \"تايلر بوزي\" (Teen Wolf).",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80341,
+      "season": 3,
+      "episode": 5,
+      "netflix_episode_id": 81205748,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Tropical Vacation",
+      "tmdb_name_en": "Tropical Vacation",
+      "tmdb_air_date": "2020-07-31",
+      "ar_name": "روح الإجازة الاستوائية",
+      "ar_overview": "تخوض الفرق تحدّيًا عن نكهات العطلات الاستوائية الشهيّة، والضيف الحكم هي الممثلة \"غارسيل بوفيه\" (ربات البيوت الحقيقيات في بيفرلي هيلز).",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80341,
+      "season": 3,
+      "episode": 6,
+      "netflix_episode_id": 81205743,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "Breakfast, Lunch & Dinner",
+      "tmdb_name_en": "Breakfast, Lunch & Dinner",
+      "tmdb_air_date": "2020-07-31",
+      "ar_name": "إفطار وغداء وعشاء",
+      "ar_overview": "تحدّيات مستوحاة من أطباق الفطور والغداء والعشاء تحدّد أي فريق هو الأكثر تعطّشًا للفوز والضيف الحكم هو مصمّم الكعكات الشهير \"رون بن إسرائيل\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

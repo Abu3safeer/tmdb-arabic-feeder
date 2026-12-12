@@ -1,0 +1,92 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "the-prosecutor-81767230",
+  "netflix_id": "81767230",
+  "netflix_title_en": "The Prosecutor",
+  "netflix_title_ar": "",
+  "tmdb_tv": 316790,
+  "tmdb_name": "The Prosecutor",
+  "tmdb_popularity": 0.8533,
+  "tmdb_genres": [
+    "Documentary",
+    "Crime"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:10:37+00:00",
+  "show_match": {
+    "how": "search",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 3,
+    "disagree": 0,
+    "comparable": 3,
+    "pairs": 3,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 3,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 3,
+    "mapped": 3
+  },
+  "entries": [
+    {
+      "tmdb_tv": 316790,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81776715,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Entering the System",
+      "tmdb_name_en": "Entering the System",
+      "tmdb_air_date": "2026-03-26",
+      "ar_name": "داخل منظومة السلطة",
+      "ar_overview": "من خلال دورها كمدعية عامة متخصصة في قضايا قتل النساء، تبذل الناشطة والمحامية \"سايوري هيريرا رومان\" أقصى جهدها لاستعادة رفات \"يوانا إزميرالدا\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 316790,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81776716,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "The Best Therapy",
+      "tmdb_name_en": "The Best Therapy",
+      "tmdb_air_date": "2026-03-26",
+      "ar_name": "أفضل علاج",
+      "ar_overview": "تستنزف الأيام والليالي الطويلة \"سايوري\" وفريقها. وفي هذه الأثناء، يقتل أحد المحامين زوجته داخل مطعم بينما تصبح طالبة طب أسنان في عداد المفقودين.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 316790,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81776717,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "The Limits",
+      "tmdb_name_en": "The Limit",
+      "tmdb_air_date": "2026-03-26",
+      "ar_name": "حدود العدالة",
+      "ar_overview": "تعيق الضغوط السياسية والفساد التحقيق في قضية \"أريادنا فيرناندا\"، فيما تتغير أولويات \"سايوري\" حيث تخوض تحديًا جديدًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

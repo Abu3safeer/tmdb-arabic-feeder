@@ -1,0 +1,122 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "part-time-idol-80225526",
+  "netflix_id": "80225526",
+  "netflix_title_en": "Part-Time Idol",
+  "netflix_title_ar": "",
+  "tmdb_tv": 75552,
+  "tmdb_name": "Part-Time Idol",
+  "tmdb_popularity": 3.6185,
+  "tmdb_genres": [
+    "Drama"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:06:18+00:00",
+  "show_match": {
+    "how": "search",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 0,
+    "disagree": 0,
+    "comparable": 0,
+    "pairs": 5,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 5,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 5,
+    "mapped": 5
+  },
+  "entries": [
+    {
+      "tmdb_tv": 75552,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 80225602,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Episode 1",
+      "tmdb_name_en": "Episode 1",
+      "tmdb_air_date": "2017-11-27",
+      "ar_name": "",
+      "ar_overview": "بعد ثماني سنوات عن إعلان تقاعده، يعود منتج الموسيقى الأسطوري \"جونغ تاى كيونغ\" إلى المجال لإطلاق فريق بوب كوري جديد.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 75552,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 80225603,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Episode 2",
+      "tmdb_name_en": "Episode 2",
+      "tmdb_air_date": "2017-11-27",
+      "ar_name": "",
+      "ar_overview": "كخطوة أولى في تشكيل فريق النجوم الخاص به، يُعدّ \"تاي كيونغ\" خططًا فرديّة لمساعدة الأعضاء في التغلّب على نقاط ضعفهم.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 75552,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 80225604,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Episode 3",
+      "tmdb_name_en": "Episode 3",
+      "tmdb_air_date": "2017-11-27",
+      "ar_name": "",
+      "ar_overview": "يجلب \"تاي كيونغ\" مدرّب رقص موهوب كان منذ سنوات عديدة نجمًا متدرّبًا، ويقترح شقيق \"سو هيون\" كتابة أغنية الظهور الأوّل للمجموعة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 75552,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 80225605,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Episode 4",
+      "tmdb_name_en": "Episode 4",
+      "tmdb_air_date": "2017-11-27",
+      "ar_name": "",
+      "ar_overview": "بما أنّ \"تاي كيونغ\" غائب اليوم، يقرّر الأعضاء أن يتسكّعوا فقط، ولكنه يغضب عندما يعلم أنّهم لم يستغلّوا الوقت في التدريب.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 75552,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 80225606,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Episode 5",
+      "tmdb_name_en": "Episode 5",
+      "tmdb_air_date": "2017-11-27",
+      "ar_name": "",
+      "ar_overview": "يقترح \"سو هيون\" في اليوم الذي يسبق أول ظهور كبير لهم قراءة أوراق التاروت من باب المرح فحسب، ولكنّ النتائج تصدم الجميع ويساورهم القلق.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    }
+  ]
+}

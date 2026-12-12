@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "take-that-81901625",
+  "netflix_id": "81901625",
+  "netflix_title_en": "Take That",
+  "netflix_title_ar": "",
+  "tmdb_tv": 262275,
+  "tmdb_name": "Take That",
+  "tmdb_popularity": 1.68,
+  "tmdb_genres": [
+    "Documentary"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:10:42+00:00",
+  "show_match": {
+    "how": "search",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 3,
+    "disagree": 0,
+    "comparable": 3,
+    "pairs": 3,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 3,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 3,
+    "mapped": 3
+  },
+  "entries": [
+    {
+      "tmdb_tv": 262275,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81943536,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Take That Part 1",
+      "tmdb_name_en": "Take That (1)",
+      "tmdb_air_date": "2026-01-27",
+      "ar_name": "فرقة \"تيك ذات\" - الجزء الأول",
+      "ar_overview": "يتم اختيار خمسة شبان من الشمال لتأسيس فرقة موسيقية تتصدر لاحقًا قوائم موسيقى البوب البريطانية، حيث تصل فرقة \"تيك ذات\" إلى أوجّ نجاحها بحلول عام 1995.. إذ يُنذِر تألقها بأفول نجمها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 262275,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81943537,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Take That Part 2",
+      "tmdb_name_en": "Take That (2)",
+      "tmdb_air_date": "2026-01-27",
+      "ar_name": "فرقة \"تيك ذات\" - الجزء الثاني",
+      "ar_overview": "يهزّ قرار صادم الفرقة الموسيقية، مُشعلًا منافسة تتصدر عناوين الصحف. ومن دون فرقة \"تيك ذات\"، تصبح تجربة الغناء المنفرد محفوفة بتحدياتها الخاصة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 262275,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 82056908,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Take That Part 3",
+      "tmdb_name_en": "Take That (3)",
+      "tmdb_air_date": "2026-01-27",
+      "ar_name": "فرقة \"تيك ذات\" - الجزء الثالث",
+      "ar_overview": "تنطلق الفرقة الموسيقية في جولة للقاء من جديد من دون أحد أعضائها الأساسيين. فهل يستطيع أفرادها طيّ صفحة الماضي؟ وماذا يخبئ لهم المستقبل؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

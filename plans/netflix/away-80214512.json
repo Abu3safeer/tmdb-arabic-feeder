@@ -1,0 +1,218 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "away-80214512",
+  "netflix_id": "80214512",
+  "netflix_title_en": "Away",
+  "netflix_title_ar": "",
+  "tmdb_tv": 89233,
+  "tmdb_name": "Away",
+  "tmdb_popularity": 8.6688,
+  "tmdb_genres": [
+    "Sci-Fi & Fantasy",
+    "Drama"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:06:06+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 9,
+    "disagree": 0,
+    "comparable": 9,
+    "pairs": 10,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 10,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 10,
+    "mapped": 10
+  },
+  "entries": [
+    {
+      "tmdb_tv": 89233,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 80223867,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Go",
+      "tmdb_name_en": "Go",
+      "tmdb_air_date": "2020-09-04",
+      "ar_name": "الانطلاق",
+      "ar_overview": "مع انطلاق المهمّة، تُختبَر شجاعة \"إما\" كقائدة أمام حادث على متن السفينة، وطاقم منقسم، وأزمة عائلية طارئة على الأرض... فهل تتماسك وسط الصعاب؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 89233,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 80243604,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Negative Return",
+      "tmdb_name_en": "Negative Return",
+      "tmdb_air_date": "2020-09-04",
+      "ar_name": "لا سبيل للعودة",
+      "ar_overview": "حين يهدّد عُطل في السفينة الرحلة بعد انطلاقها بقليل، تتعاون \"إما\" مع \"ميشا\" الحذِر في عملية إصلاح عالية الخطورة... فهل يحالفهما النجاح؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 89233,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 80243605,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Half the Sky",
+      "tmdb_name_en": "Half the Sky",
+      "tmdb_air_date": "2020-09-04",
+      "ar_name": "نصف السماء",
+      "ar_overview": "يُزعج تغيير في مركز المراقبة \"لو\" الهادئة بطبيعها، وتوابع الحدث تقوّض قيادة \"إما\"، فيما يشجّع \"مات\" \"ليكس\" على العودة إلى المدرسة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 89233,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 80243606,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Excellent Chariots",
+      "tmdb_name_en": "Excellent Chariots",
+      "tmdb_air_date": "2020-09-04",
+      "ar_name": "مركبات مذهلة",
+      "ar_overview": "تُعرِّض \"إما\" نفسها للخطر حين يخاطر \"رام\" بحياة الجميع على متن \"أطلس\". ومن ناحية أخرى، يتعيّن على \"مات\" اتخاذ قرار عسير بشأن مستقبله.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 89233,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 80243607,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Space Dogs",
+      "tmdb_name_en": "Space Dogs",
+      "tmdb_air_date": "2020-09-04",
+      "ar_name": "كلاب الفضاء",
+      "ar_overview": "يستعدّ الطاقم مع اقتراب عيد الميلاد لإجراء آخر مكالماتهم مع أهلهم قبل انقطاع الاتصال، بينما يتأقلم \"مات\" و\"ليكس\" مع طبيعة حياتهما الجديدة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 89233,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 80243608,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "A Little Faith",
+      "tmdb_name_en": "A Little Faith",
+      "tmdb_air_date": "2020-09-04",
+      "ar_name": "القليل من الإيمان",
+      "ar_overview": "تتصاعد حدّة التوتر على متن \"أطلس\" حول خطأ في نظام المياه وخيانة ما. وفيما يعمل \"مات\" على مشكلة السفينة، يقابل مصادفةً صديق \"ليكس\" الجديد.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 89233,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 80243609,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "Goodnight Mars",
+      "tmdb_name_en": "Goodnight Mars",
+      "tmdb_air_date": "2020-09-04",
+      "ar_name": "طبت مساءً يا كوكب المريخ",
+      "ar_overview": "يثير سلوك \"إما\" القلق، فيما يتّحد \"كويسي\" و\"لو\" لحلّ لغز النبات، وتتّخذ \"ليكس\" قرارًا مندفعًا له تبعات بعيدة المدى.. وقد تصل إلى الفضاء.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 89233,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 80243610,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "Vital Signs",
+      "tmdb_name_en": "Vital Signs",
+      "tmdb_air_date": "2020-09-04",
+      "ar_name": "علامات النجاة",
+      "ar_overview": "تُعرِّض مشكلة في سفينة مؤن \"أطلس\" مهمّة الطاقم للخطر، وتشعل شرارةٌ التساؤلات حول التزام \"إما\" بالهبوط على المريخ... فهل من إجابات؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 89233,
+      "season": 1,
+      "episode": 9,
+      "netflix_episode_id": 80243611,
+      "nf_season": 1,
+      "nf_episode": 9,
+      "nf_title_en": "Spektr",
+      "tmdb_name_en": "Spektr",
+      "tmdb_air_date": "2020-09-04",
+      "ar_name": "سبيكتر",
+      "ar_overview": "تلتهب مشاعر الجميع مع التناقص السريع لحصص الماء على متن \"أطلس\"، فيندفع الطاقم ومركز المراقبة على عجل لإيجاد حلّ قبل نفاد الوقت.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 89233,
+      "season": 1,
+      "episode": 10,
+      "netflix_episode_id": 80243612,
+      "nf_season": 1,
+      "nf_episode": 10,
+      "nf_title_en": "Home",
+      "tmdb_name_en": "Home",
+      "tmdb_air_date": "2020-09-04",
+      "ar_name": "الوطن",
+      "ar_overview": "مع تبقّي ساعات قليلة على هبوط \"أطلس\" المُخطّط له على المريخ، تواجه \"إما\" كلّ المتاعب التي قد تتخيّلها، فيما تتلقّى \"لو\" أوامر جديدة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

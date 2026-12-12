@@ -1,0 +1,110 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "blood-sisters-81521086",
+  "netflix_id": "81521086",
+  "netflix_title_en": "Blood Sisters",
+  "netflix_title_ar": "",
+  "tmdb_tv": 197428,
+  "tmdb_name": "Blood Sisters",
+  "tmdb_popularity": 2.7642,
+  "tmdb_genres": [
+    "Crime",
+    "Drama"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:09:20+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 4,
+    "disagree": 0,
+    "comparable": 4,
+    "pairs": 4,
+    "method": "season_episode"
+  },
+  "stats": {
+    "to_fill": 4,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 4,
+    "mapped": 4
+  },
+  "entries": [
+    {
+      "tmdb_tv": 197428,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81521089,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "It's a Bloody Affair",
+      "tmdb_name_en": "It's a Bloody Affair",
+      "tmdb_air_date": "2022-05-05",
+      "ar_name": "علاقة دموية",
+      "ar_overview": "تصبح علاقة \"سارة\" و\"كولا\" على المحك في أثناء حفلة خطبتهما الباذخة. وبعد ذلك، تجد \"سارة\" و\"كيمي\" نفسيهما في موقف خطير.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 197428,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81521090,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Run Sisters Run",
+      "tmdb_name_en": "Run Sisters Run",
+      "tmdb_air_date": "2022-05-05",
+      "ar_name": "الهاربتان",
+      "ar_overview": "تتصادم عائلة \"كولا\" بعد غيابه حول كيفية المضي قدمًا. وفي الأثناء، تحاول \"سارة\" و\"كيمي\" عبثًا العثور على حل لمشكلتهما التي تكبر شيئًا فشيئًا.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 197428,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81521091,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "The Hunt",
+      "tmdb_name_en": "The Hunt",
+      "tmdb_air_date": "2022-05-05",
+      "ar_name": "المطاردة",
+      "ar_overview": "فيما يدبّ الحزن في عائلة \"كولا\"، تختبئ \"سارة\" و\"كيمي\" إلى أن تعثر عليهما المشاكل. وبمعية دليل جديد، يأخذ المحقق \"جو\" التحقيق لمنحًى مختلف.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 197428,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81521092,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "The Catch",
+      "tmdb_name_en": "The Catch",
+      "tmdb_air_date": "2022-05-05",
+      "ar_name": "في المصيدة",
+      "ar_overview": "تتكشف الأهداف الشخصية والحقائق المؤلمة عندما تمر \"سارة\" و\"كيمي\" بموقف عصيب آخر، يجعلهما في مرمى نار نزاع عائلي.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

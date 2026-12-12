@@ -1,0 +1,181 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "animal-81145024",
+  "netflix_id": "81145024",
+  "netflix_title_en": "Animal",
+  "netflix_title_ar": "",
+  "tmdb_tv": 137646,
+  "tmdb_name": "Animal",
+  "tmdb_popularity": 5.47,
+  "tmdb_genres": [
+    "Documentary"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:07:39+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 8,
+    "disagree": 0,
+    "comparable": 8,
+    "pairs": 8,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 8,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 8,
+    "mapped": 8
+  },
+  "entries": [
+    {
+      "tmdb_tv": 137646,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81153182,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Big Cats",
+      "tmdb_name_en": "Big Cats",
+      "tmdb_air_date": "2021-11-10",
+      "ar_name": "القطط الكبيرة",
+      "ar_overview": "كان يُعتقد في وقت مضى أنّ القطط الكبيرة المهيبة والقويّة والمميتة هي في الواقع كائنات انعزالية، لكنّنا بدأنا ندرك الآن مدى تعاونها معًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 137646,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81153181,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Dogs",
+      "tmdb_name_en": "Dogs",
+      "tmdb_air_date": "2021-11-10",
+      "ar_name": "الكلاب",
+      "ar_overview": "تعتمد الكلبيات، سواء الثعالب التي تجوب المدن أو ذئاب إقليم \"تندرا\"، على الحواس الحادّة والرشاقة والإصرار الشديد على بذل جهد أكبر من المتوقع.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 137646,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81153183,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Marsupials",
+      "tmdb_name_en": "Marsupials",
+      "tmdb_air_date": "2021-11-10",
+      "ar_name": "الجرابيّات",
+      "ar_overview": "ليس الجراب هو الشيء الوحيد المميّز فيها، فهذه الثدييات الغريبة مليئة بالمفاجآت، بدءًا من مواجهات الكنغر الجذّابة وحتى خوار الكوالا للتزاوج.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 137646,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81153185,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Octopus",
+      "tmdb_name_en": "Octopus",
+      "tmdb_air_date": "2021-11-10",
+      "ar_name": "الأخطبوط",
+      "ar_overview": "في البحار والمحيطات المتغيّرة، يتعيّن على رأسيات الأرجل مثل الحبّار وأخطبوط المحيط الهادئ العملاق الاعتماد على ذكائها المذهل من أجل النجاة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 137646,
+      "season": 2,
+      "episode": 1,
+      "netflix_episode_id": 81187198,
+      "nf_season": 2,
+      "nf_episode": 1,
+      "nf_title_en": "Apes",
+      "tmdb_name_en": "Apes",
+      "tmdb_air_date": "2022-03-18",
+      "ar_name": "القرود",
+      "ar_overview": "ذكية، وحساسة، وتعيش ضمن نظام عائلي… تعتمد القرود التي تعدّ من أقرب الكائنات البرّية للبشر على بعضها لتتعلّم، وتعيد تعريف أسرار فن البقاء.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 137646,
+      "season": 2,
+      "episode": 2,
+      "netflix_episode_id": 81153184,
+      "nf_season": 2,
+      "nf_episode": 2,
+      "nf_title_en": "Birds of Prey",
+      "tmdb_name_en": "Birds of Prey",
+      "tmdb_air_date": "2022-03-18",
+      "ar_name": "الطيور الجارحة",
+      "ar_overview": "مخالب منحنية، ومناقير معقوفة، وبصر حاد: تمتلك هذه الكائنات الفتّاكة الطائرة أكثر الأدوات تطورًا لصيد الفريسة المتاحة لها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 137646,
+      "season": 2,
+      "episode": 3,
+      "netflix_episode_id": 81187197,
+      "nf_season": 2,
+      "nf_episode": 3,
+      "nf_title_en": "Bears",
+      "tmdb_name_en": "Bears",
+      "tmdb_air_date": "2022-03-18",
+      "ar_name": "الدببة",
+      "ar_overview": "لا يمكن للدببة أن تعتمد على القوة الغاشمة وحدها لحكم بعض أكثر أراضي الكوكب عدائية… فهي تحتاج إلى قدرات عقلية وبدنية للوصول إلى القمة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 137646,
+      "season": 2,
+      "episode": 4,
+      "netflix_episode_id": 81153180,
+      "nf_season": 2,
+      "nf_episode": 4,
+      "nf_title_en": "Dolphins",
+      "tmdb_name_en": "Dolphins",
+      "tmdb_air_date": "2022-03-18",
+      "ar_name": "الدلافين",
+      "ar_overview": "تستخدم الدلافين ذكاءها لتشكيل مجتمعات معقّدة تحت سطح البحر، وتبتكر أساليب صيد حاذقة وواسعة الحيلة… وتنغمس أيضًا في جانبها المظلم.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

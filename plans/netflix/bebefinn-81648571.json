@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "bebefinn-81648571",
+  "netflix_id": "81648571",
+  "netflix_title_en": "Bebefinn",
+  "netflix_title_ar": "",
+  "tmdb_tv": 241948,
+  "tmdb_name": "Bebefinn",
+  "tmdb_popularity": 2.7423,
+  "tmdb_genres": [
+    "Animation",
+    "Kids"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:09:54+00:00",
+  "show_match": {
+    "how": "search",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 3,
+    "disagree": 0,
+    "comparable": 3,
+    "pairs": 14,
+    "method": "season_episode"
+  },
+  "stats": {
+    "to_fill": 3,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 11,
+    "netflix_episodes": 14,
+    "mapped": 14
+  },
+  "entries": [
+    {
+      "tmdb_tv": 241948,
+      "season": 3,
+      "episode": 1,
+      "netflix_episode_id": 82153667,
+      "nf_season": 3,
+      "nf_episode": 1,
+      "nf_title_en": "Bebefinn Learn Everyday!",
+      "tmdb_name_en": "Episode 1",
+      "tmdb_air_date": "2024-06-14",
+      "ar_name": "",
+      "ar_overview": "يعيش \"فين\" الصغير وأسرته تجارب مشوّقة مليئة بالأغاني والمرح، يتعلّمون خلالها دروسًا مهمة عن الصدق ومساعدة الآخرين والتعبير عن المشاعر.",
+      "match_method": "season_episode",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 241948,
+      "season": 3,
+      "episode": 2,
+      "netflix_episode_id": 82153668,
+      "nf_season": 3,
+      "nf_episode": 2,
+      "nf_title_en": "Bebefinn Dinosaur & Animal Songs",
+      "tmdb_name_en": "Episode 2",
+      "tmdb_air_date": "2024-06-14",
+      "ar_name": "",
+      "ar_overview": "انضموا إلى \"فين\" الصغير وهو يتعرّف على عائلة أسماك القرش من خلال دمى الأصابع، ويلعب الغميّضة، ويشاهد المواقف الطريفة التي تسببها قطته المشاغبة!",
+      "match_method": "season_episode",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 241948,
+      "season": 3,
+      "episode": 3,
+      "netflix_episode_id": 82153669,
+      "nf_season": 3,
+      "nf_episode": 3,
+      "nf_title_en": "Bebefinn Sing & Play Safe!",
+      "tmdb_name_en": "Episode 3",
+      "tmdb_air_date": "2024-06-14",
+      "ar_name": "",
+      "ar_overview": "تعلّموا كيف تعالجون الجروح الصغيرة، وجرّبوا رقصة \"الفالس\" مع \"فين\" الصغير وأسرته، ثم اكتشفوا متعة الترتيب من خلال أغنية مرحة.",
+      "match_method": "season_episode",
+      "fill": [
+        "overview"
+      ]
+    }
+  ]
+}

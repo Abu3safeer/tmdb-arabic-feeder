@@ -1,0 +1,128 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "true-magical-friends-80243582",
+  "netflix_id": "80243582",
+  "netflix_title_en": "True: Magical Friends",
+  "netflix_title_ar": "",
+  "tmdb_tv": 80246,
+  "tmdb_name": "True: Magical Friends",
+  "tmdb_popularity": 1.3531,
+  "tmdb_genres": [
+    "Animation",
+    "Comedy"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:06:32+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 5,
+    "disagree": 0,
+    "comparable": 5,
+    "pairs": 5,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 5,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 5,
+    "mapped": 5
+  },
+  "entries": [
+    {
+      "tmdb_tv": 80246,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 80065235,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Princess Grizbot",
+      "tmdb_name_en": "Princess Grizbot",
+      "tmdb_air_date": "2018-06-15",
+      "ar_name": "الأميرة غريزبوت",
+      "ar_overview": "يبني الـ\"غريزمو\" روبوتًا عملاقًا لـ\"غريزيلدا\" حتى تحمي به الرعية في مملكة \"قوس قزح\"... لكنها ترغب في حمايتهم لدوافع خاطئة تمامًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80246,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 80065236,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Hino Tari Hullabaloo",
+      "tmdb_name_en": "Hino Tari Hullabaloo",
+      "tmdb_air_date": "2018-06-15",
+      "ar_name": "فرخة هينو تاري",
+      "ar_overview": "تنشب المشاكل حين تعرض \"ترو\" الغارقة في المشاغل حتى أذنيها رعاية بيضة قيّمة لملك \"قوس قزح\"، ثم توكّل \"بارتلبي\" برعايتها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80246,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 80065237,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Queens of the Day and Night",
+      "tmdb_name_en": "Queens of the Day and Night",
+      "tmdb_air_date": "2018-06-15",
+      "ar_name": "ملكتا النهار والليل",
+      "ar_overview": "تتعرض مملكة \"قوس قزح\" إلى موقف حرج حين تقرر ملكتا النهار والليل إلصاق الشمس والقمر ببعضهما.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80246,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 80065238,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "True Switcheroo",
+      "tmdb_name_en": "True Switcheroo",
+      "tmdb_air_date": "2018-06-15",
+      "ar_name": "كريستال سويتشيرو",
+      "ar_overview": "بعد استخراج قطعة من الكريستال لها قوًى خاصة ورائحتها كالنعناع من باطن الأرض، تتبادل أرواح \"ترو\" و\"بارتلبي\" وينحبس كل منهما في جسد الآخر!",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80246,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 80065239,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Fee Fi Fo Frookie",
+      "tmdb_name_en": "Fee Fi Fo Frookie",
+      "tmdb_air_date": "2018-06-15",
+      "ar_name": "في فاي فو فروكي",
+      "ar_overview": "حين يعلق \"فروكي\" و\"بارتلبي\" في متاهة ملتوية لأحد الغيلان، يتعيّن على \"ترو\" و\"غريزيلدا\" العمل معًا لإنقاذهما.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

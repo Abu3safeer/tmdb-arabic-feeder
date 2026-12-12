@@ -1,0 +1,905 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "danger-mouse-80045820",
+  "netflix_id": "80045820",
+  "netflix_title_en": "Danger Mouse",
+  "netflix_title_ar": "",
+  "tmdb_tv": 64092,
+  "tmdb_name": "Danger Mouse",
+  "tmdb_popularity": 23.7359,
+  "tmdb_genres": [
+    "Comedy",
+    "Animation",
+    "Family",
+    "Action & Adventure",
+    "Sci-Fi & Fantasy"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:04:49+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 48,
+    "disagree": 0,
+    "comparable": 48,
+    "pairs": 48,
+    "method": "english_title"
+  },
+  "stats": {
+    "to_fill": 48,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 50,
+    "mapped": 48
+  },
+  "entries": [
+    {
+      "tmdb_tv": 64092,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 80062066,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Danger Mouse Begins…Again!",
+      "tmdb_name_en": "Danger Mouse Begins... Again!",
+      "tmdb_air_date": "2015-09-28",
+      "ar_name": "فأر الخطر يبدأ... مجدّدًا!",
+      "ar_overview": "يعود الفأر البائس إلى \"لندن\" وسرعان ما يتحوّل لتدمير المدينة، لكن البارون التائب يدرك أن العالم بحاجة لحيله الفاشلة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 64092,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 80062067,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Danger At C Level",
+      "tmdb_name_en": "Danger at C Level",
+      "tmdb_air_date": "2015-09-29",
+      "ar_name": "خطرٌعلى المستوى الثالث",
+      "ar_overview": "يصطحب \"دينجر ماوس\" \"بينفولد\" في رحلة بحرية للاسترخاء والاستمتاع بألعاب الفيديو، لكن هجوم وحوش بحرية غريبة يفسد عليهما الرحلة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 64092,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 80062068,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Greenfinger",
+      "tmdb_name_en": "Greenfinger",
+      "tmdb_air_date": "2015-09-30",
+      "ar_name": "أصبع أخضر",
+      "ar_overview": "عندما يقتحم \"دينجر ماوس\" معمل الأستاذة \"سكواكينكلاك\"، يطلق سراح نبتة فضائية ضارة تجذب سرب نحل فضائي قاتل.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 64092,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 80062069,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Planet Of The Toilets",
+      "tmdb_name_en": "Planet of the Toilets",
+      "tmdb_air_date": "2015-10-01",
+      "ar_name": "كوكب المراحيض",
+      "ar_overview": "يذهب \"بينفولد\" إلى دورة المياه ممسكًا باختراع \"سكواكينكلاك\" الأخير، الأمر الذي يؤدي إلى ثورة مراحيض عالمية بقيادة الدكتور \"لوسيفر\" الشرير.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 64092,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 80062070,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Pink Dawn",
+      "tmdb_name_en": "Pink Dawn",
+      "tmdb_air_date": "2015-10-02",
+      "ar_name": "الشفق الوردي",
+      "ar_overview": "تزور طفلة مدللة المعمل وتتحول إلى شريرة على شكل دمية \"باربي\"، ويجب على \"دينجر ماوس\" إفساد محاولتها لإثارة الرعب الوردي بتنكرها في زي أميرة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 64092,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 80062071,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "Big Head Awakens",
+      "tmdb_name_en": "Big Head Awakens",
+      "tmdb_air_date": "2015-10-05",
+      "ar_name": "يقظة الرأس الكبير",
+      "ar_overview": "يحطّم \"دينجر ماوس\" اختراع الأستاذة \"سكواكينكلاك\" ويستولي على المقر، وبذلك يصبح بإمكان \"دينجر ماوس\" و\"بينفولد\" فقط إنقاذ الموقف.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 64092,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 80062072,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "The World Wide Spider",
+      "tmdb_name_en": "The World Wide Spider",
+      "tmdb_air_date": "2015-10-06",
+      "ar_name": "العنكبوت العريض",
+      "ar_overview": "عندما يتسبب تنظيف \"بينفولد\" بحماس في تدمير شبكة الإنترنت العالمية، على \"دينجر ماوس\" التغلّب على رهاب العناكب قبل أن يلتهم عنكبوت ضخم الأرض.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 64092,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 80062073,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "The Other Day The Earth Stood Still",
+      "tmdb_name_en": "The Other Day The Earth Stood Still",
+      "tmdb_air_date": "2015-10-07",
+      "ar_name": "الأرض ثابتة",
+      "ar_overview": "يطلق البارون إشارة ضوئية عملاقة في الفضاء لإيقاف دوران الأرض، لذا يتوجب على \"دينجر ماوس\" و\"بينفولد\" إنقاذ الأرض من هذا المأزق.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 64092,
+      "season": 1,
+      "episode": 9,
+      "netflix_episode_id": 80062074,
+      "nf_season": 1,
+      "nf_episode": 9,
+      "nf_title_en": "Welcome To Danger World!",
+      "tmdb_name_en": "Welcome To Danger World!",
+      "tmdb_air_date": "2015-10-08",
+      "ar_name": "أهلًا بكم في عالم الخطر!",
+      "ar_overview": "يتحوّل غرور \"دينجر ماوس\" الزائد لتهديد بين المجرات عندما تصبح الأرض أكثر الأماكن جذبًا للسياحة في الكون.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 64092,
+      "season": 1,
+      "episode": 10,
+      "netflix_episode_id": 80062075,
+      "nf_season": 1,
+      "nf_episode": 10,
+      "nf_title_en": "Jeopardy Mouse",
+      "tmdb_name_en": "Jeopardy Mouse",
+      "tmdb_air_date": "2015-10-09",
+      "ar_name": "الفأرة جيوبردي",
+      "ar_overview": "عندما يهرب بارون محاصر عن طريق خلط بلاد العالم، يضطر \"دينجر ماوس\" للتعامل مع نظيرته الأمريكية الجادة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 64092,
+      "season": 1,
+      "episode": 11,
+      "netflix_episode_id": 80062076,
+      "nf_season": 1,
+      "nf_episode": 11,
+      "nf_title_en": "The Return Of Danger K",
+      "tmdb_name_en": "The Return of Danger K",
+      "tmdb_air_date": "2015-10-12",
+      "ar_name": "عودة الخطر كيه",
+      "ar_overview": "يعود الكولونيل \"كيه\" للخدمة عندما يعاود خصمه القديم نشر السلوك العنيف والفوضى.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 64092,
+      "season": 1,
+      "episode": 12,
+      "netflix_episode_id": 80062077,
+      "nf_season": 1,
+      "nf_episode": 12,
+      "nf_title_en": "Big Penfold",
+      "tmdb_name_en": "Big Penfold",
+      "tmdb_air_date": "2015-10-13",
+      "ar_name": "بنفولد الكبير",
+      "ar_overview": "بينما ينحرف كويكب عن مساره متجهًا نحو الأرض، يصعق جهاز تغيير الحجم \"بينفولد\" ليصبح مصير الأرض مرهونًا بهامستر في حجم وحش.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 64092,
+      "season": 1,
+      "episode": 13,
+      "netflix_episode_id": 80062078,
+      "nf_season": 1,
+      "nf_episode": 13,
+      "nf_title_en": "The Unusual Suspects",
+      "tmdb_name_en": "The Unusual Suspects",
+      "tmdb_air_date": "2015-10-14",
+      "ar_name": "مشتبهٌ به غير عاديٍّ",
+      "ar_overview": "بينما ينقل \"دينجر ماوس\" و\"بينفولد\" تركيبة سرية مهمّة إلى المقر، يكشتفان أن البارون تمكّن من زراعة جاسوس بينهم.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 64092,
+      "season": 1,
+      "episode": 14,
+      "netflix_episode_id": 80062079,
+      "nf_season": 1,
+      "nf_episode": 14,
+      "nf_title_en": "Danger Fan",
+      "tmdb_name_en": "Danger Fan",
+      "tmdb_air_date": "2015-10-15",
+      "ar_name": "المعجب",
+      "ar_overview": "يفوز أشد المعجبين بـ \"دينجر ماوس\" على مستوى العالم بمنافسة تتيح له قضاء بعض الوقت مع بطله، لكن يبدو أن إعجابه سيمثل تهديدًا لاحقًا.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 64092,
+      "season": 1,
+      "episode": 15,
+      "netflix_episode_id": 80062080,
+      "nf_season": 1,
+      "nf_episode": 15,
+      "nf_title_en": "Quark Games",
+      "tmdb_name_en": "Quark Games",
+      "tmdb_air_date": "2015-10-16",
+      "ar_name": "مسابقات كوارك",
+      "ar_overview": "يختطف \"كوارك\" \"دينجر ماوس\" و\"بينفولد\" و\"جيبوردي ماوس\" ويجبرهم على قتال محاربين آخرين في معركة بنظام \"دفع مقابل المشاهدة\" على كوكب فضائي.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 64092,
+      "season": 1,
+      "episode": 16,
+      "netflix_episode_id": 80062081,
+      "nf_season": 1,
+      "nf_episode": 16,
+      "nf_title_en": "The Snowman Cometh",
+      "tmdb_name_en": "The Snowman Cometh",
+      "tmdb_air_date": "2015-12-16",
+      "ar_name": "مجيء رجل الثلج",
+      "ar_overview": "عندما يسرق \"رجل الثلج\" الشرير الأحمق قبعة \"سانتا\" السحرية، يتعهّد بإفساد عيد الميلاد المجيد، فيقع على عاتق \"دينجر ماوس\" استعادة جوّ المرح.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 64092,
+      "season": 1,
+      "episode": 17,
+      "netflix_episode_id": 80062082,
+      "nf_season": 1,
+      "nf_episode": 17,
+      "nf_title_en": "The Inventor Preventer",
+      "tmdb_name_en": "The Inventor Preventer",
+      "tmdb_air_date": "2016-02-15",
+      "ar_name": "مانع الابتكار",
+      "ar_overview": "يستبدل قرد شرير مسافر عبر الزمن اختراعات تاريخية عظيمة، ويكتشف \"دينجر ماوس\" أن الوصول في اللحظة الأخيرة لا يعد تأخرًا كافيًا.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 64092,
+      "season": 1,
+      "episode": 18,
+      "netflix_episode_id": 80062083,
+      "nf_season": 1,
+      "nf_episode": 18,
+      "nf_title_en": "Never Say Clever Again",
+      "tmdb_name_en": "Never Say Clever Again",
+      "tmdb_air_date": "2016-02-16",
+      "ar_name": "لا تقل \"ماهر\" مجددًا",
+      "ar_overview": "تطوّر \"سكواكينكلاك\" نبتة كرفس وظيفتها زيادة نسبة ذكاء العملاء... لكن لسوء الحظ، يتحوّل هذا الاختراع في يديّ \"البارون\" إلى فكرة غبية جدًا.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 64092,
+      "season": 1,
+      "episode": 19,
+      "netflix_episode_id": 80062084,
+      "nf_season": 1,
+      "nf_episode": 19,
+      "nf_title_en": "#SinisterMouse",
+      "tmdb_name_en": "Sinister Mouse",
+      "tmdb_air_date": "2016-02-17",
+      "ar_name": "#فأر منحوس",
+      "ar_overview": "يُجنّد \"البارون\" نظير \"دينجر ماوس\" الشرير من عالم موازٍ لارتكاب جرائم وتلفيقها لـ \"دينجر ماوس\"، لكن بطلًا مفاجئًا يأتي للإنقاذ.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 64092,
+      "season": 1,
+      "episode": 20,
+      "netflix_episode_id": 80062085,
+      "nf_season": 1,
+      "nf_episode": 20,
+      "nf_title_en": "There's No Place Like Greenback",
+      "tmdb_name_en": "There's No Place Like Greenback",
+      "tmdb_air_date": "2016-02-18",
+      "ar_name": "لا مكان مثل \"غرينباك\"",
+      "ar_overview": "تنقلب خطة \"غرينباك\" الأخيرة ضده وتمحو ذاكرته، لذا يجب أن يأخذه \"دينجر ماوس\" و\"بينفولد\" في جولة خلال شريط ذكرياته.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 64092,
+      "season": 1,
+      "episode": 21,
+      "netflix_episode_id": 80062086,
+      "nf_season": 1,
+      "nf_episode": 21,
+      "nf_title_en": "From Duck to Dawn",
+      "tmdb_name_en": "From Duck to Dawn",
+      "tmdb_air_date": "2016-02-19",
+      "ar_name": "من البط إلى الفجر",
+      "ar_overview": "يذهب \"دينجر ماوس\" و\"بينفولد\" إلى \"ترانسلفانيا\" لإيقاف الكونت \"بطاكيولا\" محب الشهرة من تحويل سكان العالم إلى خضروات مُشاهِدة للتلفزيون.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 64092,
+      "season": 1,
+      "episode": 22,
+      "netflix_episode_id": 80062087,
+      "nf_season": 1,
+      "nf_episode": 22,
+      "nf_title_en": "Happy Boom Day!",
+      "tmdb_name_en": "Happy Boom Day!",
+      "tmdb_air_date": "2016-02-22",
+      "ar_name": "يوم انفجار سعيد!",
+      "ar_overview": "يخطط \"دينجر ماوس\" و\"بينفولد\" لحفلة عيد ميلاد مفاجئة للأستاذة \"سكواكينكلاك\"، بينما يمتلك \"البارون\" خططًا تجعله مفسد الحفلات الأكبر في العالم.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 64092,
+      "season": 1,
+      "episode": 23,
+      "netflix_episode_id": 80062088,
+      "nf_season": 1,
+      "nf_episode": 23,
+      "nf_title_en": "Frankensquawk's Monster",
+      "tmdb_name_en": "Frankensquawk's Monster",
+      "tmdb_air_date": "2016-02-23",
+      "ar_name": "وحش \"فرانكينسكواك\"",
+      "ar_overview": "بينما تزور والدة الأستاذة \"سكواكينكلاك\" المعمل، يُفسد وحش ضخم آكل للقمامة لمّ شمل العائلة. فهل يضمن \"دينجر ماوس\" تحقيق نهاية سعيدة؟",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 64092,
+      "season": 1,
+      "episode": 24,
+      "netflix_episode_id": 80062089,
+      "nf_season": 1,
+      "nf_episode": 24,
+      "nf_title_en": "Escape from Big Head",
+      "tmdb_name_en": "Escape from Big Head",
+      "tmdb_air_date": "2016-02-24",
+      "ar_name": "الفرار من الرأس الكبيرة",
+      "ar_overview": "تُعيد الأستاذة \"سكواكينكلاك\" برمجة \"بيغ هيد\" وتزوّدها بالقدرة على تحديد موقع المجرمين وسجنهم، ولكن الأمر ينتهي بسجن الفريق بأكمله.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 64092,
+      "season": 1,
+      "episode": 25,
+      "netflix_episode_id": 80062090,
+      "nf_season": 2,
+      "nf_episode": 1,
+      "nf_title_en": "Megahurtz Attacks",
+      "tmdb_name_en": "Megahurtz Attacks",
+      "tmdb_air_date": "2016-02-25",
+      "ar_name": "هجمات \"ميغاهيرتز\"",
+      "ar_overview": "حين يحتاج \"بينفولد\" إلى هزيمة مُجسّم شرير لتجنب أن يحلّ إنسان آليّ مكانه، يُساعده \"دينجر ماوس\" على الاحتيال، ممّا يُثير غضب المُجسّم.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 64092,
+      "season": 1,
+      "episode": 26,
+      "netflix_episode_id": 80062091,
+      "nf_season": 2,
+      "nf_episode": 2,
+      "nf_title_en": "The Hamster Effect",
+      "tmdb_name_en": "The Hamster Effect",
+      "tmdb_air_date": "2016-02-26",
+      "ar_name": "تأثير الهيمستر",
+      "ar_overview": "عبر آلته الزمنيّة، يعود \"برونيل\" في الزمن ويمنع \"دينجر ماوس\" و\"بينفولد\" من أن يلتقيا ببعضهما، تاركًا \"دينجر ماوس\" مُنهكًا دون شريك.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 64092,
+      "season": 1,
+      "episode": 27,
+      "netflix_episode_id": 80113970,
+      "nf_season": 2,
+      "nf_episode": 3,
+      "nf_title_en": "The Good, The Baaaaa and The Ugly",
+      "tmdb_name_en": "The Good, the Baaaaa and the Ugly",
+      "tmdb_air_date": "2016-06-03",
+      "ar_name": "الطيب والحمل والقبيح",
+      "ar_overview": "حين يكتشف \"دينجر ماوس\" و\"بينفولد\" أنّ \"دينجر شيب\" قد تحوّل إلى شرّير، يتخفّى \"دينجر ماوس\" في مسابقة ليكون المساعد الجديد لـ\"البارون\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 64092,
+      "season": 1,
+      "episode": 28,
+      "netflix_episode_id": 80113971,
+      "nf_season": 2,
+      "nf_episode": 4,
+      "nf_title_en": "Attack of the Clowns",
+      "tmdb_name_en": "Attack of the Clowns",
+      "tmdb_air_date": "2016-06-27",
+      "ar_name": "هجوم المهرجين",
+      "ar_overview": "حين يهبط جنس من المهرّجين الفضائيّين إلى الأرض، يعجز \"دينجر ماوس\" عن تمالك نفسه من الضحك، مسببًا الإهانة للمهرجين وإعلانهم الحرب على الكوكب.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 64092,
+      "season": 1,
+      "episode": 29,
+      "netflix_episode_id": 80113972,
+      "nf_season": 2,
+      "nf_episode": 5,
+      "nf_title_en": "Cheesemageddon",
+      "tmdb_name_en": "Cheesemageddon",
+      "tmdb_air_date": "2016-06-28",
+      "ar_name": "الجبن ونهاية العالم",
+      "ar_overview": "يقيِّد \"دينجر ماوس\" نفسه سهوًا بـ\"غرينباك\"، ويُضطران إلى العمل معًا لإلحاق الهزيمة بشرير يريد تحويل العالم إلى قُرص من الجُبن.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 64092,
+      "season": 1,
+      "episode": 31,
+      "netflix_episode_id": 80113974,
+      "nf_season": 2,
+      "nf_episode": 7,
+      "nf_title_en": "Hail Hydrant",
+      "tmdb_name_en": "Hail Hydrant",
+      "tmdb_air_date": "2016-06-30",
+      "ar_name": "تنظيم \"هايدرنت\" الإجرامي",
+      "ar_overview": "يسافر \"دينجر ماوس\" إلى \"نيويورك\" بعد خسارته جائزة أفضل عميل لذلك الشهر أمام \"جيبوردي ماوس\"، لكنّه مُتشكّك في طرق نظيرته الأمريكية.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 64092,
+      "season": 1,
+      "episode": 32,
+      "netflix_episode_id": 80113975,
+      "nf_season": 2,
+      "nf_episode": 8,
+      "nf_title_en": "Wicked Leaks",
+      "tmdb_name_en": "Wicked Leaks",
+      "tmdb_air_date": "2016-07-01",
+      "ar_name": "تسريبات خبيثة",
+      "ar_overview": "يؤدّي إدمان \"بينفولد\" على وسائل التواصل الاجتماعي لكشف الكثير من المعلومات عن \"دينجر ماوس\" عبر الإنترنت، مُهددًا بذلك خطّة لهزيمة \"البارون\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 64092,
+      "season": 1,
+      "episode": 33,
+      "netflix_episode_id": 80113976,
+      "nf_season": 2,
+      "nf_episode": 9,
+      "nf_title_en": "Tomorrow Never Comes",
+      "tmdb_name_en": "Tomorrow Never Comes",
+      "tmdb_air_date": "2016-07-04",
+      "ar_name": "الغد لا يأتي أبدًا",
+      "ar_overview": "تستخدم \"الأميرة\" قواها السحريّة للقضاء على أيّام الأسبوع وتجعل عطلة نهاية الأسبوع مُستمرّة للأبد، وينهار المجتمع حين لا يتمّ إنجاز أيّ عمل.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 64092,
+      "season": 1,
+      "episode": 34,
+      "netflix_episode_id": 80113977,
+      "nf_season": 2,
+      "nf_episode": 10,
+      "nf_title_en": "Half the World is Enough",
+      "tmdb_name_en": "Half the World is Enough",
+      "tmdb_air_date": "2016-07-05",
+      "ar_name": "نصف العالم يكفي",
+      "ar_overview": "يتسبّب \"دينجر ماوس\" عن غير قصد في فصل \"سكواكينكلاك\" من عملها، وأثناء محاولة فاشلة لإعادة توظيفها، يقطع \"البارون\" العالم إلى نصفين.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 64092,
+      "season": 1,
+      "episode": 35,
+      "netflix_episode_id": 80113978,
+      "nf_season": 2,
+      "nf_episode": 11,
+      "nf_title_en": "Send in the Clones",
+      "tmdb_name_en": "Send in the Clones",
+      "tmdb_air_date": "2016-07-06",
+      "ar_name": "مستنسخون",
+      "ar_overview": "تنطوي أحدث خطّة لـ\"كوارك\" على إنشاء جيش من مستنسخي \"دينجر ماوس\" و\"بينفولد\"، وبهذا يُقاتل \"دينجر ماوس\" و\"بينفولد\" الحقيقيان شخصياتهما البديلة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 64092,
+      "season": 1,
+      "episode": 36,
+      "netflix_episode_id": 80113979,
+      "nf_season": 2,
+      "nf_episode": 12,
+      "nf_title_en": "Masters of the Twistyverse",
+      "tmdb_name_en": "Masters of the Twystyverse",
+      "tmdb_air_date": "2016-07-07",
+      "ar_name": "ملوك الخداع",
+      "ar_overview": "تخترق نسخة شريرة من \"بينفولد\" الأرض، لذا يُسافر \"دينجر ماوس\" و\"بينفولد\" الطيّب إلى عالمٍ معاكس يُدعى \"تويستي فيرس\" لتصحيح الأوضاع.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 64092,
+      "season": 1,
+      "episode": 37,
+      "netflix_episode_id": 80113980,
+      "nf_season": 2,
+      "nf_episode": 13,
+      "nf_title_en": "Danger is Forever",
+      "tmdb_name_en": "Danger is Forever",
+      "tmdb_air_date": "2016-10-03",
+      "ar_name": "الخطر للأبد",
+      "ar_overview": "يُسرّع \"غرينباك\" من دوران الأرض عبر طواحين الهواء، مسببًا شيخوخة سريعة للجميع. والآن، يتعيّن على \"دينجر ماوس\" المسنّ على نحو مفاجئ أن يهزمه.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 64092,
+      "season": 1,
+      "episode": 38,
+      "netflix_episode_id": 80113981,
+      "nf_season": 2,
+      "nf_episode": 14,
+      "nf_title_en": "Very Important Penfold",
+      "tmdb_name_en": "Very Important Penfold",
+      "tmdb_air_date": "2016-10-04",
+      "ar_name": "\"بينفولد\" المهم للغاية",
+      "ar_overview": "يُدعى \"بينفولد\" للمشاركة في برنامج تحدّي المشاهير، وسرعان ما يصبح ظاهرة... لكنّ يشكّك \"دينجر ماوس\" فيما يدور حوله.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 64092,
+      "season": 1,
+      "episode": 39,
+      "netflix_episode_id": 80113982,
+      "nf_season": 2,
+      "nf_episode": 15,
+      "nf_title_en": "The Cute Shall Inherit the Earth",
+      "tmdb_name_en": "The Cute Shall Inherit the Earth",
+      "tmdb_air_date": "2016-10-05",
+      "ar_name": "القطط اللطيفة ترث الأرض",
+      "ar_overview": "يغضب \"دينجر ماوس\" حين تحلّ قطط ظريفة مكان الأشخاص المهمّين حول العالم، لكن ما مِن أحد يفهم سبب مُعارضته لشيء بهذه اللطافة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 64092,
+      "season": 1,
+      "episode": 40,
+      "netflix_episode_id": 80113983,
+      "nf_season": 2,
+      "nf_episode": 16,
+      "nf_title_en": "All 5 It",
+      "tmdb_name_en": "All 5 It",
+      "tmdb_air_date": "2016-10-06",
+      "ar_name": "فرقة \"أول فايف إيت\"",
+      "ar_overview": "يتخفّى \"دينجر ماوس\" كعضوٍ جديد في فرقة أولاد غنائيّة، لكنّه مُتحمّس جدًا للغناء والرقص لدرجة أنّه لا يدرك أنّ مدير الفرقة لا ينوي خيرًا.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 64092,
+      "season": 1,
+      "episode": 41,
+      "netflix_episode_id": 80113984,
+      "nf_season": 2,
+      "nf_episode": 17,
+      "nf_title_en": "Dream Worrier",
+      "tmdb_name_en": "Dream Worrier",
+      "tmdb_air_date": "2016-10-07",
+      "ar_name": "محارب الأحلام",
+      "ar_overview": "يُدخِل \"كوارك\" إعلانات عن الأثاث في أحلام الناس، ويتحتّم على \"دينجر ماوس\" الدخول في عقل \"بينفولد\" لإنقاذ المدينة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 64092,
+      "season": 1,
+      "episode": 42,
+      "netflix_episode_id": 80113985,
+      "nf_season": 2,
+      "nf_episode": 18,
+      "nf_title_en": "The Confidence Trick",
+      "tmdb_name_en": "The Confidence Trick",
+      "tmdb_air_date": "2016-10-10",
+      "ar_name": "خدعة الثقة",
+      "ar_overview": "مُحبطًا من الطرق غير الشرّيرة التي تتّبعها ابنته، يسرق \"البارون\" ثقة \"دينجر ماوس\" ويعطيها إليها، ممّا يؤدي إلى نتائج كارثيّة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 64092,
+      "season": 1,
+      "episode": 43,
+      "netflix_episode_id": 80113986,
+      "nf_season": 2,
+      "nf_episode": 19,
+      "nf_title_en": "The Spy Who Came in With a Cold",
+      "tmdb_name_en": "The Spy Who Came In With a Cold",
+      "tmdb_air_date": "2016-10-11",
+      "ar_name": "الجاسوس المصاب بالبرد",
+      "ar_overview": "يحاول \"البارون\" إصابة كلّ مَن في العالم بوباء حمّى الأفيال... ولكنّ الغريب في الأمر أنّ \"بينفولد\" مُحصّن ضدّ المرض.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 64092,
+      "season": 1,
+      "episode": 44,
+      "netflix_episode_id": 80113987,
+      "nf_season": 2,
+      "nf_episode": 20,
+      "nf_title_en": "Sir Danger de Mouse",
+      "tmdb_name_en": "Sir Danger de Mouse",
+      "tmdb_air_date": "2016-10-12",
+      "ar_name": "سير \"دينجر دي ماوس\"",
+      "ar_overview": "تُقنع ملكة الـ\"ويفلز\" \"دينجر ماوس\" أنّه فارس من العصور الوسطى ويحتاج لإنقاذها من السجن، ولكنّ \"بينفولد\" يعمل لقلب الأوضاع عليها.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 64092,
+      "season": 1,
+      "episode": 45,
+      "netflix_episode_id": 80113988,
+      "nf_season": 2,
+      "nf_episode": 21,
+      "nf_title_en": "The Duckula Show",
+      "tmdb_name_en": "The Duckula Show",
+      "tmdb_air_date": "2016-10-13",
+      "ar_name": "عرض \"دوكولا\"",
+      "ar_overview": "يختطف \"دوكولا\" القرود التي تؤلّف المسلسل ويجبرها على جعله نجمًا له، معرّضًا \"دينجر ماوس\" و\"بينفولد\" للإقصاء من النصّ.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 64092,
+      "season": 1,
+      "episode": 46,
+      "netflix_episode_id": 80113989,
+      "nf_season": 2,
+      "nf_episode": 22,
+      "nf_title_en": "Agent 58",
+      "tmdb_name_en": "Agent 58",
+      "tmdb_air_date": "2016-10-14",
+      "ar_name": "العميل 58",
+      "ar_overview": "يتحتّم على \"دينجر ماوس\" و\"بينفولد\" اختراق مؤتمر للمجرمين، حيث يهدّد عميل جديد مُتحوّل منصب \"بينفولد\" كمُساعد.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 64092,
+      "season": 1,
+      "episode": 47,
+      "netflix_episode_id": 80113990,
+      "nf_season": 2,
+      "nf_episode": 23,
+      "nf_title_en": "Thanks a Minion!",
+      "tmdb_name_en": "Thanks a Minion!",
+      "tmdb_air_date": "2016-10-17",
+      "ar_name": "جائزة \"سايد كيكي\"",
+      "ar_overview": "حين يختطف \"غرينباك\" حفل جوائز \"سايدكيكي\" بجيشٍ من الحشرات الآلية، يمنح \"دينجر ماوس\" \"بينفولد\" فرصة القيادة لهذه الليلة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 64092,
+      "season": 1,
+      "episode": 48,
+      "netflix_episode_id": 80113991,
+      "nf_season": 2,
+      "nf_episode": 24,
+      "nf_title_en": "High School Inedible",
+      "tmdb_name_en": "High School Inedible",
+      "tmdb_air_date": "2016-10-18",
+      "ar_name": "وحوش الهوت دوغ",
+      "ar_overview": "يهدف عالم أغذية شرّير ينتحل شخصيّة مُعلّم إلى إطلاق جيش من النقانق العملاقة الخطيرة، فيتخفّى \"دينجر ماوس\" و\"بينفولد\" كطالبَين لمنعه.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 64092,
+      "season": 1,
+      "episode": 50,
+      "netflix_episode_id": 80113993,
+      "nf_season": 2,
+      "nf_episode": 26,
+      "nf_title_en": "Mouse Rise",
+      "tmdb_name_en": "Mouse Rise (2)",
+      "tmdb_air_date": "2016-10-20",
+      "ar_name": "صعود فأر",
+      "ar_overview": "بعد أن سيطر \"كرامهورن\" على العالم، يُسافر \"بينفولد\" إلى غابة نائية ليعرف ما إذا كان يستطيع تحديد مكان \"دينجر ماوس\" المفقود.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

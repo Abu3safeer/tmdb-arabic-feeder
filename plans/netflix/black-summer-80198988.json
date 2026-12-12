@@ -1,0 +1,327 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "black-summer-80198988",
+  "netflix_id": "80198988",
+  "netflix_title_en": "Black Summer",
+  "netflix_title_ar": "",
+  "tmdb_tv": 88052,
+  "tmdb_name": "Black Summer",
+  "tmdb_popularity": 11.415,
+  "tmdb_genres": [
+    "Sci-Fi & Fantasy",
+    "Drama",
+    "Action & Adventure"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:05:52+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 16,
+    "disagree": 0,
+    "comparable": 16,
+    "pairs": 16,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 16,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 16,
+    "mapped": 16
+  },
+  "entries": [
+    {
+      "tmdb_tv": 88052,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 80225012,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Human Flow",
+      "tmdb_name_en": "Human Flow",
+      "tmdb_air_date": "2019-04-11",
+      "ar_name": "تدافع البشر",
+      "ar_overview": "تسود الفوضى مع بدايات كارثة اجتياح الزومبي للعالم، حيث تفقد \"روز\" عائلتها، ويحاول \"راين\" إدراك ما يحدث، بينما يتخفّى رجل يائس في مظهر جديد.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 88052,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 80225956,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Drive",
+      "tmdb_name_en": "Drive",
+      "tmdb_air_date": "2019-04-11",
+      "ar_name": "القيادة",
+      "ar_overview": "يحاول \"ويليام\" و\"صن\" و\"باربرا\" بلوغ الاستاد بالسيارة، ولكن يتضح أن الأمر أصعب مما تصوروه حين يعترض طريقهم اللصوص والموتى الأحياء المتجوّلون.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 88052,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 80225957,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Summer School",
+      "tmdb_name_en": "Summer School",
+      "tmdb_air_date": "2019-04-11",
+      "ar_name": "المدرسة الصيفية",
+      "ar_overview": "تعثر \"روز\" و\"سبيرز\" و\"راين\" و\"لانس\" على ملجأ. وحين يدركون أنّهم ليسوا وحدهم، يتلقّون درسًا في مخاطر اتّباع القلب وليس العقل.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 88052,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 80225958,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Alone",
+      "tmdb_name_en": "Alone",
+      "tmdb_air_date": "2019-04-11",
+      "ar_name": "بمفرده",
+      "ar_overview": "يضطرّ الناجون المتبقّون إلى الدفاع عن أنفسهم، ويتحتّم عليهم ابتكار سبُل للنجاة والحذر من الأحياء والموتى على حدّ سواء.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 88052,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 80225959,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Diner",
+      "tmdb_name_en": "Diner",
+      "tmdb_air_date": "2019-04-11",
+      "ar_name": "المطعم",
+      "ar_overview": "فيما يتعرّض التحالف للاختبار، يجب على \"ويليام\" و\"صن\" المحاصران في مطعم مهجور أن يقرّرا ما إذا كان بإمكانهما الاعتماد على الناجين من الشاحنة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 88052,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 80225960,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "Heist",
+      "tmdb_name_en": "Heist",
+      "tmdb_air_date": "2019-04-11",
+      "ar_name": "السطو",
+      "ar_overview": "تُقدِم المجموعة اليائسة، التي لا تزال تتحلّى بالإصرار، على شنّ هجوم جريء على مخزون أسلحة، ولكن الفوضى حولهم تُهدّد بتدميرهم.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 88052,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 80225961,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "The Tunnel",
+      "tmdb_name_en": "The Tunnel",
+      "tmdb_air_date": "2019-04-11",
+      "ar_name": "الممر",
+      "ar_overview": "يأتي جنديّان بخطط ووعود، ولكن حين يُقدِم أحد الناجين على خطوة جريئة، يبقى سؤالان دون إجابة... بمَن يُمكنك الوثوق؟ ولمَن تدين بولائك؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 88052,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 80225962,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "The Stadium",
+      "tmdb_name_en": "The Stadium",
+      "tmdb_air_date": "2019-04-11",
+      "ar_name": "الإستاد",
+      "ar_overview": "بينما تقترب المجموعة من الاستاد، يخرج كلّ شيء عن السيطرة... فيستنفد الناجون طلقاتهم، وبالتالي خياراتهم.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 88052,
+      "season": 2,
+      "episode": 1,
+      "netflix_episode_id": 81157309,
+      "nf_season": 2,
+      "nf_episode": 1,
+      "nf_title_en": "The Cold",
+      "tmdb_name_en": "The Cold",
+      "tmdb_air_date": "2021-06-17",
+      "ar_name": "البرد",
+      "ar_overview": "تخرج دورة الحياة والموت عن السيطرة بانتشار الهمجية والعنف، وتصارع وجوه مألوفة للنجاة من الواقع الوحشي فيما تقبع الخيانة المؤلمة في كل زاوية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 88052,
+      "season": 2,
+      "episode": 2,
+      "netflix_episode_id": 81157310,
+      "nf_season": 2,
+      "nf_episode": 2,
+      "nf_title_en": "Prelude",
+      "tmdb_name_en": "Prelude",
+      "tmdb_air_date": "2021-06-17",
+      "ar_name": "البداية",
+      "ar_overview": "لا يمرّ عملٌ حسنٌ دون عقاب وسط كارثة اجتياح الزومبي، فتنقلب الأمور بالنسبة لـ\"روز\" و\"صن\" و\"سبيرز\" و\"آنا\" ويجلب الشتاء صقيعًا وأهوالًا جديدة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 88052,
+      "season": 2,
+      "episode": 3,
+      "netflix_episode_id": 81157313,
+      "nf_season": 2,
+      "nf_episode": 3,
+      "nf_title_en": "Card Game",
+      "tmdb_name_en": "Card Game",
+      "tmdb_air_date": "2021-06-17",
+      "ar_name": "لعبة الورق",
+      "ar_overview": "تشعر \"روز\" و\"آنا\" بالدفء في الداخل، لكن هل هما آمنتان؟ فرغم اجتماع تحالف مفكّك، تتزايد حدّة التوتّرات، ويتسلّح الجميع، ويُفقد فأس في المكان.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 88052,
+      "season": 2,
+      "episode": 4,
+      "netflix_episode_id": 81157314,
+      "nf_season": 2,
+      "nf_episode": 4,
+      "nf_title_en": "Cold War",
+      "tmdb_name_en": "Cold War",
+      "tmdb_air_date": "2021-06-17",
+      "ar_name": "الحرب الباردة",
+      "ar_overview": "يتعيّن على \"روز\"، الأقل تسليحًا، اتّخاذ قرار مصيري. وتعود الحرب إلى الوطن حين تصارع مجموعات خطرة على ملاذ، وهو ما يضع \"صن\" في مرمى النيران.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 88052,
+      "season": 2,
+      "episode": 5,
+      "netflix_episode_id": 81157315,
+      "nf_season": 2,
+      "nf_episode": 5,
+      "nf_title_en": "White Horse",
+      "tmdb_name_en": "White Horse",
+      "tmdb_air_date": "2021-06-17",
+      "ar_name": "الحصان الأبيض",
+      "ar_overview": "بينما هو مُصاب ووحيد يتملّكه الجوع، يصادف \"سبيرز\" غريبًا ثرثارًا يدّعي أنّه يعرفه. وعبر الغابة، يمرّ فارس غامض يمتطي حصانًا شاحبًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 88052,
+      "season": 2,
+      "episode": 6,
+      "netflix_episode_id": 81157316,
+      "nf_season": 2,
+      "nf_episode": 6,
+      "nf_title_en": "Currency",
+      "tmdb_name_en": "Currency",
+      "tmdb_air_date": "2021-06-17",
+      "ar_name": "ثمن البقاء",
+      "ar_overview": "يُخرج الكنز أسوأ ما في الجميع، لكنّ الثقة هي أغلى ما يمكن الحصول عليه في هذه الأرض القاحلة. أمّا \"روز\"، فتتعلّق بالأمل وتخاطر \"صن\" بكلّ شيء.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 88052,
+      "season": 2,
+      "episode": 7,
+      "netflix_episode_id": 81157317,
+      "nf_season": 2,
+      "nf_episode": 7,
+      "nf_title_en": "The Lodge",
+      "tmdb_name_en": "The Lodge",
+      "tmdb_air_date": "2021-06-17",
+      "ar_name": "الكوخ",
+      "ar_overview": "يبدو الملجأ، المجهّز بمياه ساخنة وطعام وكل وسائل الراحة والتمدّن، رائعًا لحدّ لا يُصدّق. وفيما تستغرق \"روز\" في النوم، يزداد الخوف ويأتي ضيف.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 88052,
+      "season": 2,
+      "episode": 8,
+      "netflix_episode_id": 81157318,
+      "nf_season": 2,
+      "nf_episode": 8,
+      "nf_title_en": "The Plane",
+      "tmdb_name_en": "The Plane",
+      "tmdb_air_date": "2021-06-17",
+      "ar_name": "الطائرة",
+      "ar_overview": "عندما يحين وقت الإقلاع، يتواصل الحلفاء القدامى مجدّدًا عند مهبط الطائرات، وتستغلّ مجموعات جديدة الفرصة، ويبدو الهرب ممكنًا ولكن بشكل محيّر.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

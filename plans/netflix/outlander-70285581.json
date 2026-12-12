@@ -1,0 +1,326 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "outlander-70285581",
+  "netflix_id": "70285581",
+  "netflix_title_en": "Outlander",
+  "netflix_title_ar": "",
+  "tmdb_tv": 56570,
+  "tmdb_name": "Outlander",
+  "tmdb_popularity": 98.6542,
+  "tmdb_genres": [
+    "Drama",
+    "Sci-Fi & Fantasy"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:04:33+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 91,
+    "disagree": 0,
+    "comparable": 91,
+    "pairs": 91,
+    "method": "season_episode"
+  },
+  "stats": {
+    "to_fill": 16,
+    "already_on_tmdb": 75,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 91,
+    "mapped": 91
+  },
+  "entries": [
+    {
+      "tmdb_tv": 56570,
+      "season": 7,
+      "episode": 1,
+      "netflix_episode_id": 81692348,
+      "nf_season": 7,
+      "nf_episode": 1,
+      "nf_title_en": "A Life Well Lost",
+      "tmdb_name_en": "A Life Well Lost",
+      "tmdb_air_date": "2023-06-16",
+      "ar_name": "حياة قُدمت كتضحية",
+      "ar_overview": "عندما تصبح الحاجة ماسةً إلى قدراتها العلاجية، تُنقل \"كلير\" من السجن إلى متن سفينة بينما يواصل \"جيمس\" بحثه. ويبوح \"توماس\" باعتراف.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 56570,
+      "season": 7,
+      "episode": 2,
+      "netflix_episode_id": 81692349,
+      "nf_season": 7,
+      "nf_episode": 2,
+      "nf_title_en": "The Happiest Place on Earth",
+      "tmdb_name_en": "The Happiest Place on Earth",
+      "tmdb_air_date": "2023-06-23",
+      "ar_name": "أسعد مكان على وجه الأرض",
+      "ar_overview": "يكشف \"ألان\" عن حقيقة صادمة تتعلق بـ\"مالفا\"، بينما تنقذ رحلة عبر الأحجار حياة طفلة رضيعة، ويواجه زميل مسافر عبر الزمن \"كلير\"… ثم تقع مأساة.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 56570,
+      "season": 7,
+      "episode": 3,
+      "netflix_episode_id": 81692350,
+      "nf_season": 7,
+      "nf_episode": 3,
+      "nf_title_en": "Death Be Not Proud",
+      "tmdb_name_en": "Death Be Not Proud",
+      "tmdb_air_date": "2023-06-30",
+      "ar_name": "يا موت لا تفخر",
+      "ar_overview": "بعد وقوع كارثة، تقود مواجهة مع \"آرك\" \"جيمي\" إلى اكتشاف سرّ عائلة \"باغ\". ويعاني \"إيان\" جراء خطأ فادح.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 56570,
+      "season": 7,
+      "episode": 4,
+      "netflix_episode_id": 81692351,
+      "nf_season": 7,
+      "nf_episode": 4,
+      "nf_title_en": "A Most Uncomfortable Woman",
+      "tmdb_name_en": "A Most Uncomfortable Woman",
+      "tmdb_air_date": "2023-07-07",
+      "ar_name": "امرأة مزعجة حقًا",
+      "ar_overview": "تنحرف خطط آل \"فرايزر\" عن مسارها حين يُستدعى \"جيمي\" لأداء الواجب، وتصادف \"كلير\" وجهًا مألوفًا لكنه غير متوقع، ويعيد \"ويليام\" التفكير في ولاءاته.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 56570,
+      "season": 7,
+      "episode": 5,
+      "netflix_episode_id": 81692352,
+      "nf_season": 7,
+      "nf_episode": 5,
+      "nf_title_en": "Singapore",
+      "tmdb_name_en": "Singapore",
+      "tmdb_air_date": "2023-07-14",
+      "ar_name": "سنغافورة",
+      "ar_overview": "في طريقهم إلى الشمال، يتلقى \"ويليام\" وصديقاه الجديدان دعوة للإقامة في منزل رجل غريب، وتتعرض \"بريانا\" للمجافاة من قِبل زملائها الجدد في العمل.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 56570,
+      "season": 7,
+      "episode": 6,
+      "netflix_episode_id": 81692353,
+      "nf_season": 7,
+      "nf_episode": 6,
+      "nf_title_en": "Where the Waters Meet",
+      "tmdb_name_en": "Where the Waters Meet",
+      "tmdb_air_date": "2023-07-21",
+      "ar_name": "حيث تلتقي المياه",
+      "ar_overview": "يقود \"جيمي\" و\"كلير\" الآخرين بعيدًا عن \"تايكونديروغا\" بينما يتربص البريطانيون في الغابة. وبعد عودة \"ويليام\" إلى ارتداء الزي العسكري، يحرص \"إيان\" على تذكيره بأنه مدين له.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 56570,
+      "season": 7,
+      "episode": 7,
+      "netflix_episode_id": 81692354,
+      "nf_season": 7,
+      "nf_episode": 7,
+      "nf_title_en": "A Practical Guide for Time-travelers",
+      "tmdb_name_en": "A Practical Guide for Time-Travelers",
+      "tmdb_air_date": "2023-07-28",
+      "ar_name": "دليل عملي للمسافرين عبر الزمن",
+      "ar_overview": "يفاجئ مسافر من العائلة آل \"ماكينزي\" في \"لاليبروش\" ويشاركهم شكوكه بشأن صديقهم الجديد. وتبدأ معركة \"ساراتوغا\".",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 56570,
+      "season": 7,
+      "episode": 8,
+      "netflix_episode_id": 81692355,
+      "nf_season": 7,
+      "nf_episode": 8,
+      "nf_title_en": "Turning Points",
+      "tmdb_name_en": "Turning Points",
+      "tmdb_air_date": "2023-08-11",
+      "ar_name": "نقاط تحول",
+      "ar_overview": "يقايض جنرال لطيف مستلزمات طبية مع \"كلير\" التي تتملكها الدهشة حين تسمع اسمه، وقد تصبح \"ريتشيل\" عرضةً للخطر بسبب وعدها لـ\"إيان\".",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 56570,
+      "season": 7,
+      "episode": 9,
+      "netflix_episode_id": 81692356,
+      "nf_season": 7,
+      "nf_episode": 9,
+      "nf_title_en": "Unfinished Business",
+      "tmdb_name_en": "Unfinished Business",
+      "tmdb_air_date": "2024-11-22",
+      "ar_name": "أمور عالقة",
+      "ar_overview": "عندما تضع \"كلير\" ثقتها في العائلة، تطلب منها \"جيني\" أن تسدي إليها معروفًا. ويقرر \"جيمي\" مقابلة \"ليري\"، بينما يخشى \"روجر\" أن تكون رحلته قد سلكت مسارًا خاطئًا.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 56570,
+      "season": 7,
+      "episode": 10,
+      "netflix_episode_id": 81692357,
+      "nf_season": 7,
+      "nf_episode": 10,
+      "nf_title_en": "Brotherly Love",
+      "tmdb_name_en": "Brotherly Love",
+      "tmdb_air_date": "2024-11-29",
+      "ar_name": "حُب أخويّ",
+      "ar_overview": "فيما يقوم \"ذوو المعاطف الحمراء\" بعمل دوريات في أنحاء \"فيلادلفيا\"، تُجري \"كلير\" عملية جراحية خطيرة ويبحث \"إيان\" عن \"رايتشل\". أما \"كلير\"، فتجد نفسها لاحقًا أمام خيار مؤلم.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 56570,
+      "season": 7,
+      "episode": 11,
+      "netflix_episode_id": 81692358,
+      "nf_season": 7,
+      "nf_episode": 11,
+      "nf_title_en": "A Hundredweight of Stones",
+      "tmdb_name_en": "A Hundredweight of Stones",
+      "tmdb_air_date": "2024-12-06",
+      "ar_name": "مائة رطل من الحجارة",
+      "ar_overview": "بينما تحاول \"كلير\" التأقلم مع وضعها، تكتشف جانبًا آخر من حياة اللورد \"جون\". ويوضّح \"إيان\" لـ\"ريتشيل\" بعض الأمور من ماضيه. وفي غضون ذلك، تكتشف \"بريانا\" حقيقة قصة \"جيم\".",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 56570,
+      "season": 7,
+      "episode": 12,
+      "netflix_episode_id": 81692359,
+      "nf_season": 7,
+      "nf_episode": 12,
+      "nf_title_en": "Carnal Knowledge",
+      "tmdb_name_en": "Carnal Knowledge",
+      "tmdb_air_date": "2024-12-13",
+      "ar_name": "العلاقة الجسدية",
+      "ar_overview": "يتغير حال اللورد \"جون\" تغيّرًا جذريًا بعد اجتماع محتدم، وثمة صنيع استثنائي يستوجب عرضًا تكريميًا من الجنرال \"جورج واشنطن\".",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 56570,
+      "season": 7,
+      "episode": 13,
+      "netflix_episode_id": 81692360,
+      "nf_season": 7,
+      "nf_episode": 13,
+      "nf_title_en": "Hello, Goodbye",
+      "tmdb_name_en": "Hello, Goodbye",
+      "tmdb_air_date": "2024-12-20",
+      "ar_name": "لقاء ووداع",
+      "ar_overview": "تتزوج \"ريتشيل\" بـ\"إيان\" قبل أن يغادر إلى المعركة، ويكشف \"دينزيل\" خطط المتمردين تجاه اللورد \"جون\"، ويحث \"روجر\" و\"باك\" مسافرًا مثلهما على المسارعة إلى موضع الأحجار.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 56570,
+      "season": 7,
+      "episode": 14,
+      "netflix_episode_id": 81692361,
+      "nf_season": 7,
+      "nf_episode": 14,
+      "nf_title_en": "Ye Dinna Get Used To It",
+      "tmdb_name_en": "Ye Dinna Get Used to It",
+      "tmdb_air_date": "2024-12-27",
+      "ar_name": "لن تعتاد عليها",
+      "ar_overview": "يستضيف آل \"فرايزر\" عليّة القوم، ويستعدّ \"جيمي\" للقيادة، وتطلب \"جين\" من \"ويليام\" أن يحميها، وتتخذ \"بريانا\" قرارًا مهمًا بعد حادثة مروعة.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 56570,
+      "season": 7,
+      "episode": 15,
+      "netflix_episode_id": 81692362,
+      "nf_season": 7,
+      "nf_episode": 15,
+      "nf_title_en": "Written In My Own Heart's Blood",
+      "tmdb_name_en": "Written in My Own Heart's Blood",
+      "tmdb_air_date": "2025-01-03",
+      "ar_name": "مكتوب بدماء قلبي",
+      "ar_overview": "مع اشتداد وطأة الحرب، تتشاجر \"كلير\" مع طبيب عنيد في مركز تصنيف الإصابات. وتقع مأساة تجبر \"جيمي\" على إرسال خبر إلى القائد \"تشارلز لي\".",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 56570,
+      "season": 7,
+      "episode": 16,
+      "netflix_episode_id": 81692363,
+      "nf_season": 7,
+      "nf_episode": 16,
+      "nf_title_en": "A Hundred Thousand Angels",
+      "tmdb_name_en": "A Hundred Thousand Angels",
+      "tmdb_air_date": "2025-01-17",
+      "ar_name": "مائة ألف ملاك",
+      "ar_overview": "يطلب \"ويليام\" المُحبط المساعدة من \"جيمي\" في مهمة محاطة بالأخطار. وخوفًا من \"روب كاميرون\"، يقرر \"روجر\" و\"بريانا\" أنّ انتماءهما ليس مهمًا أن يكون مرتبطًا بمكان، بل بزمان معيّن.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

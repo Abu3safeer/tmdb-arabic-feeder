@@ -1,0 +1,127 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "pet-stars-81002465",
+  "netflix_id": "81002465",
+  "netflix_title_en": "Pet Stars",
+  "netflix_title_ar": "",
+  "tmdb_tv": 121629,
+  "tmdb_name": "Pet Stars",
+  "tmdb_popularity": 0.9143,
+  "tmdb_genres": [
+    "Reality"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:06:49+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 5,
+    "disagree": 0,
+    "comparable": 5,
+    "pairs": 5,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 5,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 5,
+    "mapped": 5
+  },
+  "entries": [
+    {
+      "tmdb_tv": 121629,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81056485,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Ugly Is Beautiful",
+      "tmdb_name_en": "Ugly Is Beautiful",
+      "tmdb_air_date": "2021-04-30",
+      "ar_name": "أجمل قبيح",
+      "ar_overview": "بعد توصيل صغير الفرو \"تشارلي\" الخاص بـ\"كولين\"، تخوض \"بيتس أون كيو\" رحلة إلى \"مسابقة أجمل كلب قبيح في العالم\" بحثًا عن القبح اللطيف والعملاء.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 121629,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81056487,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Party Animals",
+      "tmdb_name_en": "Party Animals",
+      "tmdb_air_date": "2021-04-30",
+      "ar_name": "حفل الحيوانات",
+      "ar_overview": "تدور المخلوقات اللطيفة وتقفز وتتبختر بزغبها من أجل إعلان لشركة أزياء، فيما تُجري \"كولين\" جلسة علاج حدسي على كلبة \"دالميشين\" تمّ إنقاذها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 121629,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81056486,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Leapin' Lizards",
+      "tmdb_name_en": "Leapin' Lizards",
+      "tmdb_air_date": "2021-04-30",
+      "ar_name": "نجم الزواحف",
+      "ar_overview": "بحثًا عن حيوانات أليفة غير تقليدية، تجري \"ميليسا\" و\"كولين\" تجربة أداء لدجاجة مخادعة، وتحوّلان تنينًا مُلتحيًا إلى نجم، ويسرق الصغار الأضواء.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 121629,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81056488,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Canine Couture",
+      "tmdb_name_en": "Canine Couture",
+      "tmdb_air_date": "2021-04-30",
+      "ar_name": "عرض أزياء",
+      "ar_overview": "ترتدي الحيوانات ملابس تذهل الجميع، ويصنع المصمّمون أزياء لكلاب مُنقذة، وحيوان مميّز أيضًا، لأجل عرض أزياء، فيما يحتاج ملاذ غريب إلى مساعدة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 121629,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 81056489,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Tides & Tails",
+      "tmdb_name_en": "Tides & Tails",
+      "tmdb_air_date": "2021-04-30",
+      "ar_name": "ركوب الأمواج والكلاب",
+      "ar_overview": "تستمتع \"ميليسا\" و\"كولين\" بالحياة الجميلة في مسابقة ركوب أمواج للكلاب وتتعرّفان إلى متنافسين جدد، وتبيعان قطعًا فنية في مزاد للأعمال الخيرية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

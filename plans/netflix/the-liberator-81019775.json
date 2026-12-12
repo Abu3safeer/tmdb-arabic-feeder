@@ -1,0 +1,111 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "the-liberator-81019775",
+  "netflix_id": "81019775",
+  "netflix_title_en": "The Liberator",
+  "netflix_title_ar": "",
+  "tmdb_tv": 111462,
+  "tmdb_name": "The Liberator",
+  "tmdb_popularity": 4.1862,
+  "tmdb_genres": [
+    "War & Politics",
+    "Drama",
+    "Animation"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:06:59+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 4,
+    "disagree": 0,
+    "comparable": 4,
+    "pairs": 4,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 4,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 4,
+    "mapped": 4
+  },
+  "entries": [
+    {
+      "tmdb_tv": 111462,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81056868,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Why We Fight",
+      "tmdb_name_en": "Why We Fight",
+      "tmdb_air_date": "2020-11-11",
+      "ar_name": "سبب القتال",
+      "ar_overview": "تواجه \"طيور الصاعقة\" وقتًا عصيبًا في \"ساليرنو\" وبعض العقبات الكبيرة، وتحديدًا النقيب \"سباركس\" الذي لا يزال يستكشف أيامه الأولى كقائد للوحدة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 111462,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81056869,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "One Word: Anzio",
+      "tmdb_name_en": "One Word: Anzio",
+      "tmdb_air_date": "2020-11-11",
+      "ar_name": "كلمة واحدة: أنزيو",
+      "ar_overview": "بعد كشف جناحهم، تتعرّض \"طيور الصاعقة\" لمواجهة وحشية مع الألمان أثناء الدفاع عن \"أنزيو\"، فيما يُعاقَب \"سباركس\" على أفعاله.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 111462,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81056870,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "The Enemy",
+      "tmdb_name_en": "The Enemy",
+      "tmdb_air_date": "2020-11-11",
+      "ar_name": "العدوّ",
+      "ar_overview": "في البداية، قد يبدو نقل السريّة \"إي\" إلى \"فرنسا\" بعد إعادة تشكيلها كهدنة، لكن سرعان ما يصبح الأمر مهمّة مستحيلة، ويتسلّم \"سباركس\" أوسمة شرف.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 111462,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81056871,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Home",
+      "tmdb_name_en": "Home",
+      "tmdb_air_date": "2020-11-11",
+      "ar_name": "الوطن",
+      "ar_overview": "بينما تقترب جيوش الحلفاء من القوات الألمانية التي يشتدّ يأسها، تشهد قوات \"طيور الصاعقة\" الأعمال الوحشية لعدوّها وزملائها من الجنود.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

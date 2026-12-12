@@ -1,0 +1,399 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "graveyard-81573856",
+  "netflix_id": "81573856",
+  "netflix_title_en": "Graveyard",
+  "netflix_title_ar": "",
+  "tmdb_tv": 204255,
+  "tmdb_name": "Graveyard",
+  "tmdb_popularity": 11.2801,
+  "tmdb_genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:09:29+00:00",
+  "show_match": {
+    "how": "search",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 8,
+    "disagree": 0,
+    "comparable": 8,
+    "pairs": 20,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 20,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 20,
+    "mapped": 20
+  },
+  "entries": [
+    {
+      "tmdb_tv": 204255,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81573858,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Hotter Than The Sun",
+      "tmdb_name_en": "Episode 1",
+      "tmdb_air_date": "2022-06-17",
+      "ar_name": "أكثر سخونة من الشمس",
+      "ar_overview": "تؤسس \"أونيم\" وحدة خاصة لتولي قضايا قتل نساء لم تُحلّ ألغازها، بينما تخرج \"سوديه\" عن صمتها وتواجه صدمة وفاة والدها التي لا تزال عالقة في الذاكرة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 204255,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81573859,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "A Breath Away",
+      "tmdb_name_en": "Episode 2",
+      "tmdb_air_date": "2022-06-17",
+      "ar_name": "فسحة بعيدة",
+      "ar_overview": "عندما يعثر أحدهم على جثة نجمة بوب في حاوية القمامة، تسعى وحدة \"أونيم\" إلى كشف حادثة وفاتها الغامضة. وتكافح \"صوفيا\" للتأقلم مع حياتها العملية الجديدة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 204255,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81573860,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "The Woman In The Lake",
+      "tmdb_name_en": "Episode 3",
+      "tmdb_air_date": "2022-06-17",
+      "ar_name": "امرأة في البحيرة",
+      "ar_overview": "يعثر أحد ضباط شرطة الجوّالة على جثة امرأة ملقاة في بحيرة. ويعتزم فريق الطب الشرعي اكتشاف هويتها عندما يكتشفون أنها خضعت لإجراءات غير عادية في جميع أنحاء جسدها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 204255,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81573861,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Bound",
+      "tmdb_name_en": "Episode 4",
+      "tmdb_air_date": "2022-06-17",
+      "ar_name": "تضييق الخناق",
+      "ar_overview": "تنصب \"أونيم\" فخًّا متقنًا للإيقاع بـ\"البحّار القاتل\" سيئ السمعة واستدراجه في شباك لعبته الخاصة، لتكتشف أنه مجرد طرف خيط بسيط من لغز محير.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 204255,
+      "season": 2,
+      "episode": 1,
+      "netflix_episode_id": 81652606,
+      "nf_season": 2,
+      "nf_episode": 1,
+      "nf_title_en": "Silent Devil Part 1",
+      "tmdb_name_en": "Silent Devil (1)",
+      "tmdb_air_date": "2025-02-27",
+      "ar_name": "الشيطان الصامت جزء 1",
+      "ar_overview": "تنتهي حفلة فخمة في الحديقة عندما يعثر أحدهم على امرأة حامل ميتة في منزلها. ومع كون نظرية انتحارها هي الأكثر احتمالًا، فإنّ \"أونيم\" أفضل من يعلم ماهية الأمر.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 204255,
+      "season": 2,
+      "episode": 2,
+      "netflix_episode_id": 81652607,
+      "nf_season": 2,
+      "nf_episode": 2,
+      "nf_title_en": "Silent Devil Part 2",
+      "tmdb_name_en": "Silent Devil (2)",
+      "tmdb_air_date": "2025-02-27",
+      "ar_name": "الشيطان الصامت جزء 2",
+      "ar_overview": "يواصل أفراد \"المقبرة\" البحث عن والد طفل \"ياسمين\"، مستعينين بقصة خيالية ولكن مألوفة تركتها على حاسوبها المحمول.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 204255,
+      "season": 2,
+      "episode": 3,
+      "netflix_episode_id": 81652608,
+      "nf_season": 2,
+      "nf_episode": 3,
+      "nf_title_en": "Bella Donna Part 1",
+      "tmdb_name_en": "Bella Donna (1)",
+      "tmdb_air_date": "2025-02-27",
+      "ar_name": "بيلادونا جزء 1",
+      "ar_overview": "تتعرض طبيبة للطعن بعد اندلاع شجار مع عائلة فتاة تعاني من مرض مزمن. ولكن مع وجود شاهدة عيان على جريمة القتل، هل تكون القضية بهذا الوضوح حقًا؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 204255,
+      "season": 2,
+      "episode": 4,
+      "netflix_episode_id": 81652609,
+      "nf_season": 2,
+      "nf_episode": 4,
+      "nf_title_en": "Bella Donna Part 2",
+      "tmdb_name_en": "Bella Donna (2)",
+      "tmdb_air_date": "2025-02-27",
+      "ar_name": "بيلادونا جزء 2",
+      "ar_overview": "تجد الوحدة روابط بين نتائج الاختبار المفقودة من المستشفى الذي تتعالج فيه \"أيجان\" وخطة شفاء شمولية مصدرها قريب، والتي يقود تنفيذها زعيم روحي مغرور.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 204255,
+      "season": 2,
+      "episode": 5,
+      "netflix_episode_id": 81903524,
+      "nf_season": 2,
+      "nf_episode": 5,
+      "nf_title_en": "The Inauspicious Island Part 1",
+      "tmdb_name_en": "The Inauspicious Island (1)",
+      "tmdb_air_date": "2025-02-27",
+      "ar_name": "الجزيرة المشؤومة جزء 1",
+      "ar_overview": "عندما يظهر في \"المقبرة\" صندوق مبرّد غامض يحوي ساق سيدة ميتة، تبدأ \"أونيم\" وفريقها بحثًا حثيثًا عن جسدها… وعن قاتلها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 204255,
+      "season": 2,
+      "episode": 6,
+      "netflix_episode_id": 81903525,
+      "nf_season": 2,
+      "nf_episode": 6,
+      "nf_title_en": "The Inauspicious Island Part 2",
+      "tmdb_name_en": "The Inauspicious Island (2)",
+      "tmdb_air_date": "2025-02-27",
+      "ar_name": "الجزيرة المشؤومة جزء 2",
+      "ar_overview": "بعد العثور أخيرًا على جثة الممثلة التي تقطعت أوصالها، يُضاف إلى قائمة المشتبه بهم معجب متيم وحبيبة غيورة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 204255,
+      "season": 2,
+      "episode": 7,
+      "netflix_episode_id": 81903526,
+      "nf_season": 2,
+      "nf_episode": 7,
+      "nf_title_en": "Nostos Algos Part 1",
+      "tmdb_name_en": "Nostos Algos (1)",
+      "tmdb_air_date": "2025-02-27",
+      "ar_name": "نوستوس ألغوس جزء 1",
+      "ar_overview": "يبدأ كبير المفتشين \"حسن\" إعادة مد جسور التواصل مع ابنه، لكنه يكافح ليحافظ على التوازن بين واجبه في تحقيق العدالة والحفاظ على الروابط العاطفية مع أفراد عائلته.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 204255,
+      "season": 2,
+      "episode": 8,
+      "netflix_episode_id": 81903527,
+      "nf_season": 2,
+      "nf_episode": 8,
+      "nf_title_en": "Nostos Algos Part 2",
+      "tmdb_name_en": "Nostos Algos (2)",
+      "tmdb_air_date": "2025-02-27",
+      "ar_name": "نوستوس ألغوس جزء 2",
+      "ar_overview": "تظهر معلومات جديدة عن مكان \"بلانت\" ليلة مقتل \"سحر\" فتطيح بكل الشكوك… ولكن للحقيقة طريقة طريفة في الخروج إلى النور.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 204255,
+      "season": 3,
+      "episode": 1,
+      "netflix_episode_id": 81652611,
+      "nf_season": 3,
+      "nf_episode": 1,
+      "nf_title_en": "Pandora’s Box",
+      "tmdb_name_en": "Episode 1",
+      "tmdb_air_date": "2026-08-28",
+      "ar_name": "صندوق المتاعب",
+      "ar_overview": "بعد تلقي عدة نساء طرودًا مشؤومة في منازلهن، تعود \"أونيم\" وأفراد وحدتها إلى التحقيق، غير أنّ وفاة إحدى المؤثرات تُعقّد القضية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 204255,
+      "season": 3,
+      "episode": 2,
+      "netflix_episode_id": 81652612,
+      "nf_season": 3,
+      "nf_episode": 2,
+      "nf_title_en": "Melis Says Hi",
+      "tmdb_name_en": "Episode 2",
+      "tmdb_air_date": "2026-08-28",
+      "ar_name": "ميليس ترسل التحية",
+      "ar_overview": "بينما تكشف \"أونيم\" عن الحياة المزدوجة لضحيتها، تعثر \"سيلين\" على دليل مثير للقلق في مجتمع إلكتروني مشحون بخطاب الكراهية ضد النساء.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 204255,
+      "season": 3,
+      "episode": 3,
+      "netflix_episode_id": 81652613,
+      "nf_season": 3,
+      "nf_episode": 3,
+      "nf_title_en": "The Book of Hate",
+      "tmdb_name_en": "Episode 3",
+      "tmdb_air_date": "2026-08-28",
+      "ar_name": "قاموس الكراهية",
+      "ar_overview": "تتحرّى \"أونيم\" في جريمة قتل صديقة قديمة لها، لكن القضية تأخذ منحًى مروعًا عندما يعثر \"برق\" على بصمات امرأة كان يُعتقد أنها ميتة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 204255,
+      "season": 3,
+      "episode": 4,
+      "netflix_episode_id": 81652614,
+      "nf_season": 3,
+      "nf_episode": 4,
+      "nf_title_en": "Number One",
+      "tmdb_name_en": "Episode 4",
+      "tmdb_air_date": "2026-08-28",
+      "ar_name": "رقم واحد",
+      "ar_overview": "بينما تتناول وسائل الإعلام قضية الطرود المرسلة، تكتشف \"غوكتشي\" و\"سيلين\" عشرات الضحايا الجدد، فيما يربط \"أونيم\" و\"سردار\" قضيتهما بعملية تستر داخل أحد المستشفيات.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 204255,
+      "season": 3,
+      "episode": 5,
+      "netflix_episode_id": 82117747,
+      "nf_season": 3,
+      "nf_episode": 5,
+      "nf_title_en": "Artemis’s Couriers",
+      "tmdb_name_en": "Episode 5",
+      "tmdb_air_date": "2026-08-28",
+      "ar_name": "سُعاة أرتيميس",
+      "ar_overview": "يقرر \"سردار\" مواجهة \"أونيم\" بشأن الخطر المحدق بها وحقيقة أن ثمة من يستهدفها، ويبدأ أفراد الوحدة في كشف شبكة الأسرار والضغائن المحيطة بمصرع إحدى مهندسات المصنع.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 204255,
+      "season": 3,
+      "episode": 6,
+      "netflix_episode_id": 82117748,
+      "nf_season": 3,
+      "nf_episode": 6,
+      "nf_title_en": "The Black Bow",
+      "tmdb_name_en": "Episode 6",
+      "tmdb_air_date": "2026-08-28",
+      "ar_name": "الأنشوطة السوداء",
+      "ar_overview": "يدقق الفريق في التعليقات المسيئة على الإنترنت بحثًا عن أدلة حول اختفاء أمّ بديلة، بينما يتأهب \"حسن\" و\"سيلين\" لعملية سرّية عالية المخاطر.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 204255,
+      "season": 3,
+      "episode": 7,
+      "netflix_episode_id": 82117749,
+      "nf_season": 3,
+      "nf_episode": 7,
+      "nf_title_en": "Where is Serra?",
+      "tmdb_name_en": "Episode 7",
+      "tmdb_air_date": "2026-08-28",
+      "ar_name": "أين سيرا؟",
+      "ar_overview": "تسافر \"أونيم\" و\"غوكتشي\" و\"حسن\" إلى \"إزمير\" لكشف الحقيقة وراء مقتل عاملة في أحد الفنادق، بينما يستجوب \"سردار\" مشتبهًا به رئيسيًا في \"إسطنبول\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 204255,
+      "season": 3,
+      "episode": 8,
+      "netflix_episode_id": 82117750,
+      "nf_season": 3,
+      "nf_episode": 8,
+      "nf_title_en": "Celsus’s Scales of Justice",
+      "tmdb_name_en": "Episode 8",
+      "tmdb_air_date": "2026-08-28",
+      "ar_name": "ميزان عدالة سيلسوس",
+      "ar_overview": "بينما تقف حياة امرأة على المحك، تكشف \"أونيم\" وفريقها خيوط ثأرٍ قديم يعود لعقود مضت، كان الشرارة التي أشعلت جرائم توصيل الصناديق.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

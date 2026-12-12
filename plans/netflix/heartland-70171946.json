@@ -1,0 +1,3189 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "heartland-70171946",
+  "netflix_id": "70171946",
+  "netflix_title_en": "Heartland",
+  "netflix_title_ar": "",
+  "tmdb_tv": 14929,
+  "tmdb_name": "Heartland",
+  "tmdb_popularity": 66.2813,
+  "tmdb_genres": [
+    "Family",
+    "Drama",
+    "Comedy"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:04:20+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 175,
+    "disagree": 1,
+    "comparable": 176,
+    "pairs": 176,
+    "method": "season_episode"
+  },
+  "stats": {
+    "to_fill": 175,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 176,
+    "mapped": 175
+  },
+  "entries": [
+    {
+      "tmdb_tv": 14929,
+      "season": 7,
+      "episode": 1,
+      "netflix_episode_id": 70297240,
+      "nf_season": 7,
+      "nf_episode": 1,
+      "nf_title_en": "Picking Up the Pieces",
+      "tmdb_name_en": "Picking Up the Pieces",
+      "tmdb_air_date": "2013-10-06",
+      "ar_name": "لمّ شتات النفس",
+      "ar_overview": "بينما تكافح العائلة للتأقلم مع التغيّرات الأخيرة في المزرعة، تدرك \"إيمي\" أن عليها أن تركّز على العودة إلى عملها مع الخيول.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 7,
+      "episode": 2,
+      "netflix_episode_id": 70297241,
+      "nf_season": 7,
+      "nf_episode": 2,
+      "nf_title_en": "Living the Moment",
+      "tmdb_name_en": "Living the Moment",
+      "tmdb_air_date": "2013-10-13",
+      "ar_name": "عِش اللحظة",
+      "ar_overview": "يعثر \"تاي\" و \"إيمي\" على مزرعة أحلامهما، بينما يحاول \"بيتر\" أن يسوّي الخلافات عندما تتشاجر \"جورجي\" و \"أوليفيا\" معًا.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 7,
+      "episode": 3,
+      "netflix_episode_id": 70297242,
+      "nf_season": 7,
+      "nf_episode": 3,
+      "nf_title_en": "Wrecking Ball",
+      "tmdb_name_en": "Wrecking Ball",
+      "tmdb_air_date": "2013-10-20",
+      "ar_name": "تدمير",
+      "ar_overview": "يجد \"لو\" و \"تيم\" نفسيهما أحد طرفي النزاع عندما يحاول \"تيم\" إعادة تسويق مطعم \"ماغي\" كسلسلة وجبات سريعة خالية من أي بريق أو روح.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 7,
+      "episode": 4,
+      "netflix_episode_id": 70297243,
+      "nf_season": 7,
+      "nf_episode": 4,
+      "nf_title_en": "The Penny Drops",
+      "tmdb_name_en": "The Penny Drops",
+      "tmdb_air_date": "2013-10-27",
+      "ar_name": "اتضاح الرؤية",
+      "ar_overview": "عندما تكتشف \"مالوري\" خطط \"جيك\" لمغادرة بلدة \"هدسون\"، تضطر لإعادة النظر في كل الخيارات التي اتخذتها.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 7,
+      "episode": 5,
+      "netflix_episode_id": 70297244,
+      "nf_season": 7,
+      "nf_episode": 5,
+      "nf_title_en": "Thread the Needle",
+      "tmdb_name_en": "Thread the Needle",
+      "tmdb_air_date": "2013-11-03",
+      "ar_name": "إيجاد السبيل",
+      "ar_overview": "تمد \"إيمي\" يد العون إلى أحد أفراد شرطة الخيالة الكندية للتغلّب على مشكلة شخصية لتحقيق حلم حياته في المشاركة في موكب الشرطة الموسيقي.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 7,
+      "episode": 6,
+      "netflix_episode_id": 70297245,
+      "nf_season": 7,
+      "nf_episode": 6,
+      "nf_title_en": "Now or Never",
+      "tmdb_name_en": "Now or Never",
+      "tmdb_air_date": "2013-11-10",
+      "ar_name": "الآن أو مطلقًا",
+      "ar_overview": "تشعر \"جورجي\" بالافتتان عندما ترى أحد عملاء \"إيمي\" يقوم بحيل ركوب الخيل، وتصمم على السعي في تنفيذها على الرغم من هواجس \"لو\".",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 7,
+      "episode": 7,
+      "netflix_episode_id": 70297246,
+      "nf_season": 7,
+      "nf_episode": 7,
+      "nf_title_en": "Best Man",
+      "tmdb_name_en": "Best Man",
+      "tmdb_air_date": "2013-11-17",
+      "ar_name": "إشبين",
+      "ar_overview": "عندما يلجأ صديق قديم إلى \"تاي\" طلبًا للمساعدة، يجد نفسه ممزقًا بين وفائه للماضي وولائه لعائلته في مزرعة \"هارتلاند\".",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 7,
+      "episode": 8,
+      "netflix_episode_id": 70297247,
+      "nf_season": 7,
+      "nf_episode": 8,
+      "nf_title_en": "Hot Shot",
+      "tmdb_name_en": "Hotshot",
+      "tmdb_air_date": "2013-12-01",
+      "ar_name": "شخص مهم",
+      "ar_overview": "ينطلق \"جيك\" و \"جورجي\" في رحلة صيد للأسماك طال انتظارها، والتي تورطهما في موقفٍ لم يتوقعاه على الإطلاق.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 7,
+      "episode": 9,
+      "netflix_episode_id": 70297248,
+      "nf_season": 7,
+      "nf_episode": 9,
+      "nf_title_en": "There But For Fortune",
+      "tmdb_name_en": "There But for Fortune",
+      "tmdb_air_date": "2013-12-08",
+      "ar_name": "لولا الحظ",
+      "ar_overview": "نجاح \"إيمي\" في العمل مع قافز محترف للحواجز يعرض حياتها للخطر الداهم في نهاية المطاف.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 7,
+      "episode": 10,
+      "netflix_episode_id": 70297249,
+      "nf_season": 7,
+      "nf_episode": 10,
+      "nf_title_en": "Darkness and Light",
+      "tmdb_name_en": "Darkness and Light",
+      "tmdb_air_date": "2014-01-12",
+      "ar_name": "الظلام والنور",
+      "ar_overview": "بينما تكافح \"آيمي\" للتأقلم مع إصاباتها ومواجهة مستقبلها الغامض، تنشأ انقسامات مؤلمة داخل العائلة بشأن كيفية علاجها.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 7,
+      "episode": 11,
+      "netflix_episode_id": 70297250,
+      "nf_season": 7,
+      "nf_episode": 11,
+      "nf_title_en": "Better Days",
+      "tmdb_name_en": "Better Days",
+      "tmdb_air_date": "2014-01-19",
+      "ar_name": "أيام أفضل",
+      "ar_overview": "يُرغم \"تاي\" \"إيمي\" على مواجهة مخاوفها، والعمل مع الحصان الذي أصابها من أجل إنقاذ حياته.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 7,
+      "episode": 12,
+      "netflix_episode_id": 70297251,
+      "nf_season": 7,
+      "nf_episode": 12,
+      "nf_title_en": "Walking Tall",
+      "tmdb_name_en": "Walking Tall",
+      "tmdb_air_date": "2014-01-26",
+      "ar_name": "الثقة بالنفس",
+      "ar_overview": "عندما يجلب \"تاي\" حصان \"تينيسي ووكر\" أُسيئت معاملته إلى \"هارتلاند\" حتى يتماثل للشفاء، تتخفى \"إيمي\" كي يُحاسَب المُعتدون أمام القضاء.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 7,
+      "episode": 13,
+      "netflix_episode_id": 70297252,
+      "nf_season": 7,
+      "nf_episode": 13,
+      "nf_title_en": "Lost Highway",
+      "tmdb_name_en": "Lost Highway",
+      "tmdb_air_date": "2014-03-09",
+      "ar_name": "الطريق المفقود",
+      "ar_overview": "تحاول \"آيمي\" مساعدة حصان في التغلّب على خوفه من المياه، لكن التوتر يبلغ ذروته عندما يكتشف \"جاك\" أنّ الحصان يخصّ عشيقته السابقة.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 7,
+      "episode": 14,
+      "netflix_episode_id": 70297253,
+      "nf_season": 7,
+      "nf_episode": 14,
+      "nf_title_en": "Things We Lost",
+      "tmdb_name_en": "Things We Lost",
+      "tmdb_air_date": "2014-03-16",
+      "ar_name": "أشياء فقدناها",
+      "ar_overview": "عندما تشهد رحلة برية منعطفًا سيئًا، يتوه \"جيك\" و \"ليزا\" في الغابة، لكن ربما يساعدهما استرجاع شريط الذكريات في إيجاد طريقهما سويًا.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 7,
+      "episode": 15,
+      "netflix_episode_id": 70297254,
+      "nf_season": 7,
+      "nf_episode": 15,
+      "nf_title_en": "Smoke 'n Mirrors",
+      "tmdb_name_en": "Smoke 'n Mirrors",
+      "tmdb_air_date": "2014-03-23",
+      "ar_name": "دخان ومرايا",
+      "ar_overview": "عندما تدفع أزمة منتصف العمر \"تيم\" إلى شراء حصان جامح، لا تجد \"آيمي\" خيارًا سوى مساعدته على استعادة رشده.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 7,
+      "episode": 16,
+      "netflix_episode_id": 70297255,
+      "nf_season": 7,
+      "nf_episode": 16,
+      "nf_title_en": "The Comeback Kid",
+      "tmdb_name_en": "The Comeback Kid",
+      "tmdb_air_date": "2014-03-30",
+      "ar_name": "الفتى العائد",
+      "ar_overview": "مع تراجع عمل \"آيمي\" وغياب عملائها، تُقنعها \"لو\" بإدارة عيادة التأهيل النفسي لمساعدة الناس والجياد… وسعيًا لإحياء مسيرتها المهنية.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 7,
+      "episode": 17,
+      "netflix_episode_id": 70297256,
+      "nf_season": 7,
+      "nf_episode": 17,
+      "nf_title_en": "On the Line",
+      "tmdb_name_en": "On the Line",
+      "tmdb_air_date": "2014-04-06",
+      "ar_name": "مخاطرة",
+      "ar_overview": "يختلف \"تاي\" و \"إيمي\" على استثمار \"تاي\" المحفوف بالمخاطر في حصان سباق، وتزداد الأمور صعوبة عندما تبدأ \"إيمي\" العمل مع الأمير \"أحمد\".",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 7,
+      "episode": 18,
+      "netflix_episode_id": 70297257,
+      "nf_season": 7,
+      "nf_episode": 18,
+      "nf_title_en": "Be Careful What You Wish For",
+      "tmdb_name_en": "Be Careful What You Wish For",
+      "tmdb_air_date": "2014-04-13",
+      "ar_name": "احذر مما تتمناه",
+      "ar_overview": "تتعاون \"إيمي\" مع \"تاي\" وحصان السباق الذي يملكه \"كيلب\"، وينتهي بها المطاف بامتطائه في سباق مستقبلي عالي الخطورة.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 8,
+      "episode": 1,
+      "netflix_episode_id": 80046269,
+      "nf_season": 8,
+      "nf_episode": 1,
+      "nf_title_en": "There and Back Again",
+      "tmdb_name_en": "There and Back Again",
+      "tmdb_air_date": "2014-09-28",
+      "ar_name": "رحيل وعودة",
+      "ar_overview": "بعد عودتها إلى مزرعة عائلتها، تبدأ \"إيمي\" في التساؤل عن وضعها هناك مع \"تاي\"، وتصبح \"جورجي\" معجبة بـ \"إيمي\"، لكنها تكتشف سرًا خطيرًا.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 8,
+      "episode": 2,
+      "netflix_episode_id": 80046270,
+      "nf_season": 8,
+      "nf_episode": 2,
+      "nf_title_en": "The Big Red Wall",
+      "tmdb_name_en": "The Big Red Wall",
+      "tmdb_air_date": "2014-10-05",
+      "ar_name": "الجدار الأحمر الكبير",
+      "ar_overview": "يجب على \"تاي\" التوسّط لحل خلاف حول تدريب الخيول بين \"إيمي\" و \"كيليب\"، بينما تُبعد \"جورجي\" نفسها عن \"إيمي\" بعد اكتشافها لأمرٍ صادم.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 8,
+      "episode": 3,
+      "netflix_episode_id": 80046271,
+      "nf_season": 8,
+      "nf_episode": 3,
+      "nf_title_en": "Severed Ties",
+      "tmdb_name_en": "Severed Ties",
+      "tmdb_air_date": "2014-10-12",
+      "ar_name": "علاقات مقطوعة",
+      "ar_overview": "تفشل \"آيمي\" في إعادة التواصل مع \"جورجي\"، وينضم \"تيم\" إلى \"جاك\" من أجل حدث خيري، بينما يتساءل \"تاي\" عن مدى جدوى الفرص الوظيفية المتاحة.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 8,
+      "episode": 4,
+      "netflix_episode_id": 80046272,
+      "nf_season": 8,
+      "nf_episode": 4,
+      "nf_title_en": "Secrets & Lies",
+      "tmdb_name_en": "Secrets and Lies",
+      "tmdb_air_date": "2014-10-19",
+      "ar_name": "أسرار وأكاذيب",
+      "ar_overview": "يعود الأمير ويعلن عن حبه لـ \"إيمي\"، وهو ما يزعزع علاقة \"إيمي\" بـ \"تاي\"، بينما تصطحب \"لو\" و \"بيتر\" \"كاتي\" إلى أخصائي تقييم.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 8,
+      "episode": 5,
+      "netflix_episode_id": 80046273,
+      "nf_season": 8,
+      "nf_episode": 5,
+      "nf_title_en": "Endings and Beginnings",
+      "tmdb_name_en": "Endings and Beginnings",
+      "tmdb_air_date": "2014-10-26",
+      "ar_name": "نهايات وبدايات",
+      "ar_overview": "تجد \"آيمي\" نفسها في مواجهة مدرب منافس، وتحاول \"جورجي\" لمّ شمل \"آيمي\" مع \"تاي\". وعلى صعيد آخر، تندم \"لو\" على قرارها توظيف \"جايد\" للعمل في المزرعة.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 8,
+      "episode": 6,
+      "netflix_episode_id": 80046274,
+      "nf_season": 8,
+      "nf_episode": 6,
+      "nf_title_en": "Steal Away",
+      "tmdb_name_en": "Steal Away",
+      "tmdb_air_date": "2014-11-02",
+      "ar_name": "التسلل خلسة",
+      "ar_overview": "تتعامل \"إيمي\" مع حصان لعميل يبدو أنه محترف في الهروب، بينما يستعين \"تاي\" بمساعدة \"سكوت\" في الإيقاع بمجموعة خطيرة للصيد غير القانوني.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 8,
+      "episode": 7,
+      "netflix_episode_id": 80046275,
+      "nf_season": 8,
+      "nf_episode": 7,
+      "nf_title_en": "Walk a Mile",
+      "tmdb_name_en": "Walk a Mile",
+      "tmdb_air_date": "2014-11-09",
+      "ar_name": "تَفهُّم",
+      "ar_overview": "بعد عودته من حلبة الروديو، تراود الشكوك \"تيم\" حول علاقته بـ \"كيسي\"، وتساعد \"إيمي\" و \"جورجي\" عائلة من الهوتريتيون في رعاية خيولهم.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 8,
+      "episode": 8,
+      "netflix_episode_id": 80046276,
+      "nf_season": 8,
+      "nf_episode": 8,
+      "nf_title_en": "The Family Tree",
+      "tmdb_name_en": "The Family Tree",
+      "tmdb_air_date": "2014-11-23",
+      "ar_name": "شجرة العائلة",
+      "ar_overview": "يكشف مشروع مدرسي لـ \"جورجي\" مفاجأة حول ماضيها، وتعتزم \"كيسي\" شراء حصان لمصارعة الثيران، و هو ما يدفع \"تيم\" إلى الاعتراف.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 8,
+      "episode": 9,
+      "netflix_episode_id": 80046277,
+      "nf_season": 8,
+      "nf_episode": 9,
+      "nf_title_en": "The Pike River Cull",
+      "tmdb_name_en": "The Pike River Cull",
+      "tmdb_air_date": "2014-12-07",
+      "ar_name": "قتل الخيل في \"بايك ريفر\"",
+      "ar_overview": "يساعد \"جاك\" و \"إيمي\" صديقًا قديمًا في \"بايك ريفر\" عندما يعرفان أن قطيعًا من الخيول في خطر، ويكذب \"بيتر\" على \"لو\" مما يوتّر زاوجهما.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 8,
+      "episode": 10,
+      "netflix_episode_id": 80046278,
+      "nf_season": 8,
+      "nf_episode": 10,
+      "nf_title_en": "The Heart of a River",
+      "tmdb_name_en": "The Heart of a River",
+      "tmdb_air_date": "2015-01-11",
+      "ar_name": "قلب النهر",
+      "ar_overview": "يتقارب \"تاي\" من \"إيمي\" مرة أخرى أثناء محاولتهما إنقاذ الخيول البرية، وتعقد \"لو\" و \"بيتر\" هدنة لمواجهة تهم مزيّفة بتعريض الأطفال للخطر.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 8,
+      "episode": 11,
+      "netflix_episode_id": 80046279,
+      "nf_season": 8,
+      "nf_episode": 11,
+      "nf_title_en": "The Silent Partner",
+      "tmdb_name_en": "The Silent Partner",
+      "tmdb_air_date": "2015-01-18",
+      "ar_name": "الشريك الصامت",
+      "ar_overview": "تكتشف \"آيمي\" أنّ \"بيتر\" رفض عرضًا مغريًا للعمل في \"كالغاري\". وفي ظل ارتباك مشاعرها، تتردد \"جورجي\" في قبول المساعدة بشأن \"فينيكس\".",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 8,
+      "episode": 12,
+      "netflix_episode_id": 80046280,
+      "nf_season": 8,
+      "nf_episode": 12,
+      "nf_title_en": "Broken Heartland",
+      "tmdb_name_en": "Broken Heartland",
+      "tmdb_air_date": "2015-02-01",
+      "ar_name": "الحسرة في \"هارتلاند\"",
+      "ar_overview": "تتعطل خطط \"آيمي\" و \"تاي\" للقيام برحلة برّية إلى \"مونتانا\"، بينما تتصاعد المواجهة بين \"لو\" و\"بيتر\" بعد انكشاف كذبه وخططه لتوسيع عمله في \"فانكوفر\".",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 8,
+      "episode": 13,
+      "netflix_episode_id": 80046281,
+      "nf_season": 8,
+      "nf_episode": 13,
+      "nf_title_en": "Cowgirls Don't Cry",
+      "tmdb_name_en": "Cowgirls Don't Cry",
+      "tmdb_air_date": "2015-02-15",
+      "ar_name": "راعيات البقر لا يبكينَ",
+      "ar_overview": "يفتتح \"تيم\" مدرسة للروديو ويواجه طالبًا متحديًا منذ اللحظة الأولى، ويلوم \"تاي\" زوج والدته بعد معرفته بعودتها إلى مصحّة إعادة التأهيل.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 8,
+      "episode": 14,
+      "netflix_episode_id": 80046282,
+      "nf_season": 8,
+      "nf_episode": 14,
+      "nf_title_en": "Riders on the Storm",
+      "tmdb_name_en": "Riders on the Storm",
+      "tmdb_air_date": "2015-03-01",
+      "ar_name": "فُرسان يخوضون العاصفة",
+      "ar_overview": "يفكر \"تيم\" في قبول مساعدة \"جاك\" في مدرسة الروديو، وتشجع \"إيمي\" و \"تاي\" ابن شقيق \"سكوت\" لمواصلة عادة عائلته في خوض سباق التتابع.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 8,
+      "episode": 15,
+      "netflix_episode_id": 80046283,
+      "nf_season": 8,
+      "nf_episode": 15,
+      "nf_title_en": "Eclipse of the Heart",
+      "tmdb_name_en": "Eclipse of the Heart",
+      "tmdb_air_date": "2015-03-08",
+      "ar_name": "خسوف القلب",
+      "ar_overview": "تعترف \"لو\" بأمر صادم، ويحاول \"جاك\" منع \"تيم\" من التطفل على زفاف \"ميراندا\"، بينما تكتشف \"آيمي\" مدى هشاشة شراكة \"كالب\" مع \"جيسي\".",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 8,
+      "episode": 16,
+      "netflix_episode_id": 80046284,
+      "nf_season": 8,
+      "nf_episode": 16,
+      "nf_title_en": "Faking It",
+      "tmdb_name_en": "Faking It",
+      "tmdb_air_date": "2015-03-15",
+      "ar_name": "الادعاء",
+      "ar_overview": "عندما يعلن \"بيتر\" و \"لو\" عن انفصالهما، تحاول \"إيمي\" مُساعدَة \"جورجي\" المحطّمة في تجاوز محنة الانفصال.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 8,
+      "episode": 17,
+      "netflix_episode_id": 80046285,
+      "nf_season": 8,
+      "nf_episode": 17,
+      "nf_title_en": "All I Need Is You",
+      "tmdb_name_en": "All I Need Is You",
+      "tmdb_air_date": "2015-03-22",
+      "ar_name": "كل ما أحتاجُه هو أنت",
+      "ar_overview": "تحت ضغط تحضيرات الزفاف، تصرف \"آيمي\" انتباهها برعاية أحد الأحصنة... لكن الحفل يصبح مهددًا بالإلغاء عندما يقع \"تاي\" في مشكلة.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 8,
+      "episode": 18,
+      "netflix_episode_id": 80046286,
+      "nf_season": 8,
+      "nf_episode": 18,
+      "nf_title_en": "Written in Stone",
+      "tmdb_name_en": "Written in Stone",
+      "tmdb_air_date": "2015-03-29",
+      "ar_name": "منقوش على الصخر",
+      "ar_overview": "تعتزم \"لو\" إقامة حفل الزفاف الذي يحلم به \"تاي\" و \"إيمي\"، لكن عقبات تظهر في اللحظة الأخيرة تجعل مهمتها صعبة بشكلٍ غير متوقع.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 9,
+      "episode": 1,
+      "netflix_episode_id": 80105361,
+      "nf_season": 9,
+      "nf_episode": 1,
+      "nf_title_en": "Brave New World",
+      "tmdb_name_en": "Brave New World",
+      "tmdb_air_date": "2015-10-04",
+      "ar_name": "عالم جديد شجاع",
+      "ar_overview": "يتعين على \"إيمي\" و \"جورجي\" إنقاذ حصان جريح مع تفادي دبّ خطير يحوم في الجوار، ويستعين \"بيتر\" و \"لو\" بمحاميّين في قضية الحضانة بينهما.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 9,
+      "episode": 2,
+      "netflix_episode_id": 80105362,
+      "nf_season": 9,
+      "nf_episode": 2,
+      "nf_title_en": "Begin Again",
+      "tmdb_name_en": "Begin Again",
+      "tmdb_air_date": "2015-10-11",
+      "ar_name": "بداية جديدة",
+      "ar_overview": "أثناء تحضيره للاحتفال بحدث تخرجه المهم والذي يقترب موعده على الأبواب، يتعاون \"تاي\" مع \"إيمي\" لتوفير العناية الطبية اللازمة لحصان منبوذ.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 9,
+      "episode": 3,
+      "netflix_episode_id": 80105363,
+      "nf_season": 9,
+      "nf_episode": 3,
+      "nf_title_en": "Riding for a Fall",
+      "tmdb_name_en": "Riding for a Fall",
+      "tmdb_air_date": "2015-10-18",
+      "ar_name": "سلوك مثير للمشكلات",
+      "ar_overview": "تلتمس \"جورجي\" نصيحة \"إيمي\" لمساعدتها في تعلم حيلة لمسابقة الروديو القادمة، لكن يصر \"بيتر\" و \"لو\" على أن تعطي الأولوية للأعمال المدرسية.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 9,
+      "episode": 4,
+      "netflix_episode_id": 80105364,
+      "nf_season": 9,
+      "nf_episode": 4,
+      "nf_title_en": "Ties of the Earth",
+      "tmdb_name_en": "Ties of the Earth",
+      "tmdb_air_date": "2015-10-25",
+      "ar_name": "الافتقاد إلى الأحبة",
+      "ar_overview": "يكافح \"جاك\" مع خسارة صديقه الوفي الوشيكة، وتحاول \"جورجي\" إقناع \"لو\" بطرد معلّمها الجديد على الرغم من أنها بحاجة للمساعدة في الرياضيات.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 9,
+      "episode": 5,
+      "netflix_episode_id": 80105365,
+      "nf_season": 9,
+      "nf_episode": 5,
+      "nf_title_en": "Back in the Saddle",
+      "tmdb_name_en": "Back in the Saddle",
+      "tmdb_air_date": "2015-11-01",
+      "ar_name": "العودة للعمل",
+      "ar_overview": "تطلب \"جورجي\" من \"جاك\" تدريبها لإحدى المنافسات على خيل جديد، على أمل أن يتواصل معه، بينما يُسدي \"تيم\" لـ \"بيتر\" نصيحة بشأن علاقته.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 9,
+      "episode": 6,
+      "netflix_episode_id": 80105366,
+      "nf_season": 9,
+      "nf_episode": 6,
+      "nf_title_en": "Over and Out",
+      "tmdb_name_en": "Over and Out",
+      "tmdb_air_date": "2015-11-08",
+      "ar_name": "وانتهى الأمر",
+      "ar_overview": "تأخذ عملية إنقاذ نسر منعطفًا خطيرًا حين يتعثر \"تاي\" من فوق جرف، ويتسبب متطوعا محمية الحيوانات \"جورجي\" و \"آدم\" في تحطيم عربة دفع رباعي.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 9,
+      "episode": 7,
+      "netflix_episode_id": 80105367,
+      "nf_season": 9,
+      "nf_episode": 7,
+      "nf_title_en": "Fearless",
+      "tmdb_name_en": "Fearless",
+      "tmdb_air_date": "2015-11-15",
+      "ar_name": "جسارة",
+      "ar_overview": "تتعلّم \"إيمي\" المبارزة على ظهر الخيل لمساعدة حصان جريح في استعادة ثقته، وينظّم \"تاي\" و \"إيمي\" حفلًا، كما يعلّم \"تيم\" \"جورجي\" القيادة.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 9,
+      "episode": 8,
+      "netflix_episode_id": 80105368,
+      "nf_season": 9,
+      "nf_episode": 8,
+      "nf_title_en": "Reckless Abandon",
+      "tmdb_name_en": "Reckless Abandon",
+      "tmdb_air_date": "2015-11-22",
+      "ar_name": "حماس مُتهوّر",
+      "ar_overview": "ترفض \"لو\" موعدًا ثانيًا مع مفتش التأمين الذي قام بتقييم عملها وأسقطه، وتحاول \"آيمي\" مساعدة \"جورجي\" في التعامل مع أخبار محزنة.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 9,
+      "episode": 9,
+      "netflix_episode_id": 80105369,
+      "nf_season": 9,
+      "nf_episode": 9,
+      "nf_title_en": "A Matter of Trust",
+      "tmdb_name_en": "A Matter of Trust",
+      "tmdb_air_date": "2015-12-06",
+      "ar_name": "مسألة ثقة",
+      "ar_overview": "قد يعود سبب مرض حصان \"كيلب\" الغامض إلى مياة النهر الملوثة، ويجد \"تاي\" و \"جاك\" حيوانات الأبسوم المفقودة، بينما تخطط \"لو\" لإجازة ممتعة.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 9,
+      "episode": 10,
+      "netflix_episode_id": 80105370,
+      "nf_season": 9,
+      "nf_episode": 10,
+      "nf_title_en": "Darkness Before Dawn",
+      "tmdb_name_en": "Darkness Before Dawn",
+      "tmdb_air_date": "2016-01-10",
+      "ar_name": "إن مع العسر يسرا",
+      "ar_overview": "تذهب عائلتها للبحث عن \"جورجي\" التي تشكّ في جدوى قرارها بالهرب، ويعمل \"تاي\" و \"إيمي\" على إنقاذ \"فينكس\" من التسمم جراء المبيد الحشري.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 9,
+      "episode": 11,
+      "netflix_episode_id": 80105371,
+      "nf_season": 9,
+      "nf_episode": 11,
+      "nf_title_en": "Making the Grade",
+      "tmdb_name_en": "Making the Grade",
+      "tmdb_air_date": "2016-01-17",
+      "ar_name": "أداء ناجح",
+      "ar_overview": "يقدّم \"تاي\" يد العون لـ\"جاك\" و\"تيم\" في مهمة نقل الماشية القادمة، لكن حادثة غير متوقعة تهدد مسعاهم بالكامل.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 9,
+      "episode": 12,
+      "netflix_episode_id": 80105372,
+      "nf_season": 9,
+      "nf_episode": 12,
+      "nf_title_en": "The Real Deal",
+      "tmdb_name_en": "The Real Deal",
+      "tmdb_air_date": "2016-01-24",
+      "ar_name": "الصفقة الحقيقية",
+      "ar_overview": "يشكّ \"تيم\" أن عرض الرعاية المقدم إلى \"جيد\" ليس شرعيًا مائة في المائة ويلتمس مساعدة \"إيمي\" و \"جورجي\" لإقناعها برفضه!",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 9,
+      "episode": 13,
+      "netflix_episode_id": 80105373,
+      "nf_season": 9,
+      "nf_episode": 13,
+      "nf_title_en": "Risky Business",
+      "tmdb_name_en": "Risky Business",
+      "tmdb_air_date": "2016-02-07",
+      "ar_name": "عمل خطير",
+      "ar_overview": "تغيّر زيارة حبيبة \"تيم\" السابقة منظوره عن علاقته الحالية، وتحاول \"إيمي\" و \"كاس\" إنقاذ فرس رهان يعاني من حالة خطيرة.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 9,
+      "episode": 14,
+      "netflix_episode_id": 80105374,
+      "nf_season": 9,
+      "nf_episode": 14,
+      "nf_title_en": "No Regrets",
+      "tmdb_name_en": "No Regrets",
+      "tmdb_air_date": "2016-02-14",
+      "ar_name": "لا أسفٌ",
+      "ar_overview": "تقوم \"جورجي\" بعمل مشروع مدرسي عن مالك \"براير ريدج\" و\"فال ستانتون\"، والدة \"جيسي\" و \"آشلي\"، ويُلهمها ذلك لاتخاذ خطوة جادّة مع \"آدم\".",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 9,
+      "episode": 15,
+      "netflix_episode_id": 80105375,
+      "nf_season": 9,
+      "nf_episode": 15,
+      "nf_title_en": "Making a Move",
+      "tmdb_name_en": "Making a Move",
+      "tmdb_air_date": "2016-02-21",
+      "ar_name": "مواجهة",
+      "ar_overview": "تنشغل \"لو\" عند عودتها من \"نيويورك\" مع عامل المزرعة الجديد في \"هارتلاند\"، وتؤثّر عربة طعام شعبيّة على عمل \"ماغي\".",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 9,
+      "episode": 16,
+      "netflix_episode_id": 80105376,
+      "nf_season": 9,
+      "nf_episode": 16,
+      "nf_title_en": "Pandora's Box",
+      "tmdb_name_en": "Pandora's Box",
+      "tmdb_air_date": "2016-03-06",
+      "ar_name": "صندوق باندورا",
+      "ar_overview": "تتحدث \"لو\" والعامل الجديد \"ميتش\" عن ماضيهما وهما عالقان في المزرعة سويًا، ويتردد \"تاي\" في فتح طرد من أبيه بسبب مشاعره المتضاربة.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 9,
+      "episode": 17,
+      "netflix_episode_id": 80105377,
+      "nf_season": 9,
+      "nf_episode": 17,
+      "nf_title_en": "Love Is Just a Word",
+      "tmdb_name_en": "Love Is Just a Word",
+      "tmdb_air_date": "2016-03-13",
+      "ar_name": "ما الحب إلا كلمة",
+      "ar_overview": "تساعد \"إيمي\" \"كاس\" في رعاية فرس قوي لكن المشكلة تضرب بجذور أعمق مما كان يظنان، بينما يصرّ \"تيم\" على أن يحضر الجميع حفل العطلة.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 9,
+      "episode": 18,
+      "netflix_episode_id": 80105378,
+      "nf_season": 9,
+      "nf_episode": 18,
+      "nf_title_en": "Resolutions",
+      "tmdb_name_en": "Resolutions",
+      "tmdb_air_date": "2016-03-20",
+      "ar_name": "قرارات",
+      "ar_overview": "بعد فشل تخطيطهما لرحلة رومانسية، يحتفل \"تاي\" و \"إيمي\" بأول ذكرى زواج في المنزل، حيث تكشف \"إيمي\" عن بعض الأخبار السعيدة.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 10,
+      "episode": 1,
+      "netflix_episode_id": 80149034,
+      "nf_season": 10,
+      "nf_episode": 1,
+      "nf_title_en": "There Will Be Changes",
+      "tmdb_name_en": "There Will Be Changes",
+      "tmdb_air_date": "2016-10-02",
+      "ar_name": "تغيرات جديدة",
+      "ar_overview": "تعمل \"آيمي\" و\"تاي\" لمساعدة فرس على تخطي مضاعفات طبية خطرة، في حين تدرس \"لو\" فرصة عمل جديدة تثير فضولها.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 10,
+      "episode": 2,
+      "netflix_episode_id": 80149035,
+      "nf_season": 10,
+      "nf_episode": 2,
+      "nf_title_en": "You Just Know",
+      "tmdb_name_en": "You Just Know",
+      "tmdb_air_date": "2016-10-09",
+      "ar_name": "أنت تعلم ذلك فحسب",
+      "ar_overview": "تواجه \"آيمي\" تحديات الأمومة المقبلة بالتزامن مع مضاعفات فرس بعد الحمل، وتفكر \"لو\" في مشروعها الجديد ومسألة عاطفية.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 10,
+      "episode": 3,
+      "netflix_episode_id": 80149036,
+      "nf_season": 10,
+      "nf_episode": 3,
+      "nf_title_en": "New Kid in Town",
+      "tmdb_name_en": "New Kid in Town",
+      "tmdb_air_date": "2016-10-16",
+      "ar_name": "فتًى جديد في البلدة",
+      "ar_overview": "يحصل \"تاي\" على فرصة قد تؤثر على زواجه، وتصرّ \"آيمي\" على العمل مع حصان متردد في الاستجابة رغم قلق \"تاي\" على صحتها.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 10,
+      "episode": 4,
+      "netflix_episode_id": 80149037,
+      "nf_season": 10,
+      "nf_episode": 4,
+      "nf_title_en": "New Horizons",
+      "tmdb_name_en": "New Horizons",
+      "tmdb_air_date": "2016-10-23",
+      "ar_name": "آفاق جديدة",
+      "ar_overview": "تعلم \"آيمي\" بالفرصة التي عُرضت على \"تاي\"، وتحاول مناقشتها معه على أمل التوصل إلى قرار يُرضي الطرفين.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 10,
+      "episode": 5,
+      "netflix_episode_id": 80149038,
+      "nf_season": 10,
+      "nf_episode": 5,
+      "nf_title_en": "Something to Prove",
+      "tmdb_name_en": "Something to Prove",
+      "tmdb_air_date": "2016-10-30",
+      "ar_name": "شيء للإثبات",
+      "ar_overview": "يُسبب وصول عمة \"ليسا\" المغرورة في إثارة موجة من الاستياء، بينما يتشاجر \"كاس\" و\"إيمي\" حول شراكة \"تاي\" في عيادة الطبيبة البيطرية.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 10,
+      "episode": 6,
+      "netflix_episode_id": 80149039,
+      "nf_season": 10,
+      "nf_episode": 6,
+      "nf_title_en": "The Green-Eyed Monster",
+      "tmdb_name_en": "The Green-Eyed Monster",
+      "tmdb_air_date": "2016-11-06",
+      "ar_name": "الجواد الغيور",
+      "ar_overview": "تواجه \"إيمي\" أزمة حين تغير عميلة رأيها بشأن استخدام خدماتها بعد معرفتها بأنها حبلى، وتبدأ \"جورجي\" بالشعور أن \"آدم\" بات شديد التعلق بها.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 10,
+      "episode": 7,
+      "netflix_episode_id": 80149040,
+      "nf_season": 10,
+      "nf_episode": 7,
+      "nf_title_en": "Riding Shotgun",
+      "tmdb_name_en": "Riding Shotgun",
+      "tmdb_air_date": "2016-11-13",
+      "ar_name": "مُرافقة مسلحة",
+      "ar_overview": "تشعر \"جورجي\" بالندم على طلبها المزيد من الخصوصية من \"آدم\". أمّا \"لو\"، فتجد نفسها أمام مفاجأة غير متوقعة حين يبتاع لها \"ميتش\" حصانًا، وتحاول فهم مغزى هذه البادرة.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 10,
+      "episode": 8,
+      "netflix_episode_id": 80149041,
+      "nf_season": 10,
+      "nf_episode": 8,
+      "nf_title_en": "Here and Now",
+      "tmdb_name_en": "Here and Now",
+      "tmdb_air_date": "2016-11-20",
+      "ar_name": "هنا والآن",
+      "ar_overview": "تحتفل \"جورجي\" باختيارها متصدّرة لفريق \"إكستريم\"، بينما تشعر \"آيمي\" بأنّ \"جورجي\" لم تتهيأ بعد لخوض بعض الحيل الخاصة بمَن يتولى مركز القيادة.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 10,
+      "episode": 9,
+      "netflix_episode_id": 80149042,
+      "nf_season": 10,
+      "nf_episode": 9,
+      "nf_title_en": "A Horse with No Rider",
+      "tmdb_name_en": "A Horse with No Rider",
+      "tmdb_air_date": "2016-12-04",
+      "ar_name": "جواد بلا فارس",
+      "ar_overview": "تسوء الأوضاع بالنسبة لـ \"إيمي\" و\"تيم\" و\"جورجي\" في عيادة خارج البلدة لعلاج الجياد، ويحاول \"تاي\" و\"بوب\" إنقاذ حياة دب أُصيب بطلقات نارية.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 10,
+      "episode": 10,
+      "netflix_episode_id": 80149043,
+      "nf_season": 10,
+      "nf_episode": 10,
+      "nf_title_en": "Together and Apart",
+      "tmdb_name_en": "Together, and Apart",
+      "tmdb_air_date": "2017-01-15",
+      "ar_name": "معًا وبعيدًا",
+      "ar_overview": "تنطلق \"جورجي\" للبحث عن \"تيم\" تاركةً \"إيمي\" تواجه حالتها غير المستقرة وحصانًا مذعورًا عالقًا في مقطورة.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 10,
+      "episode": 11,
+      "netflix_episode_id": 80149044,
+      "nf_season": 10,
+      "nf_episode": 11,
+      "nf_title_en": "Change of Course",
+      "tmdb_name_en": "Change of Course",
+      "tmdb_air_date": "2017-01-22",
+      "ar_name": "تغيير مؤكد",
+      "ar_overview": "ينظّم \"تيم\" صفً لتخطّي البراميل بالتعاون مع \"كيسي\"، ويعرض مرافقة \"إيمي\" إلى صف ما قبل الولادة، وترى \"كاس\" حبيبها مع امرأة أخرى.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 10,
+      "episode": 12,
+      "netflix_episode_id": 80149045,
+      "nf_season": 10,
+      "nf_episode": 12,
+      "nf_title_en": "Sound of Silence",
+      "tmdb_name_en": "Sound of Silence",
+      "tmdb_air_date": "2017-02-06",
+      "ar_name": "صوت الصمت",
+      "ar_overview": "تدمر نيران ملتهبة إحدى الحظائر بالقرب من منزل \"تيم\" و\"كيسي\". وكرمى لرفع الروح المعنوية، يصرّ \"تيم\" على المضي قدمًا في خطط إقامة السباق.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 10,
+      "episode": 13,
+      "netflix_episode_id": 80149046,
+      "nf_season": 10,
+      "nf_episode": 13,
+      "nf_title_en": "Home Sweet Home",
+      "tmdb_name_en": "Home Sweet Home",
+      "tmdb_air_date": "2017-02-12",
+      "ar_name": "ما أحلى العودة إلى الديار",
+      "ar_overview": "تسافر صديقة قديمة جوًا بشكلٍ مفاجئ من \"لندن\"، مخفيةً السبب الحقيقي لزيارتها. وبعد رؤيته لـ \"جورجي\" تتحدث مع \"كلاي\"، يشعر \"آدم\" بالغيرة.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 10,
+      "episode": 14,
+      "netflix_episode_id": 80149047,
+      "nf_season": 10,
+      "nf_episode": 14,
+      "nf_title_en": "Written In the Stars",
+      "tmdb_name_en": "Written in the Stars",
+      "tmdb_air_date": "2017-02-19",
+      "ar_name": "أمر محتوم",
+      "ar_overview": "بينما تحاول \"جورجي\" المضي قدمًا في حياتها بعد انفصالها عن \"آدم\"، تعترف \"مالوري\" أمام \"لو\" و\"جاك\" بأمر ما.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 10,
+      "episode": 15,
+      "netflix_episode_id": 80149048,
+      "nf_season": 10,
+      "nf_episode": 15,
+      "nf_title_en": "Forest for the Trees",
+      "tmdb_name_en": "Forest for the Trees",
+      "tmdb_air_date": "2017-03-05",
+      "ar_name": "غابة للأشجار",
+      "ar_overview": "تبدأ الكوابيس تراود \"إيمي\" حول \"تاي\"، تاركةً إياها تشعر بأن كل شيء ليس على ما يرام، بينما تذهب \"جورجي\" في موعد غرامي مع ابن عم \"كلاي\".",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 10,
+      "episode": 16,
+      "netflix_episode_id": 80149049,
+      "nf_season": 10,
+      "nf_episode": 16,
+      "nf_title_en": "A Long Shot",
+      "tmdb_name_en": "A Long Shot",
+      "tmdb_air_date": "2017-03-12",
+      "ar_name": "محاولة طويلة",
+      "ar_overview": "بينما يستعد لمغادرة المخيم والعودة إلى المنزل، يبدأ \"تاي\" في الشعور بالدوار ويسقط مغشيًا عليه. كما تظهر امرأة غامضة لمقابلة \"جاك\".",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 10,
+      "episode": 17,
+      "netflix_episode_id": 80149050,
+      "nf_season": 10,
+      "nf_episode": 17,
+      "nf_title_en": "Dreamer",
+      "tmdb_name_en": "Dreamer",
+      "tmdb_air_date": "2017-03-19",
+      "ar_name": "الحالم",
+      "ar_overview": "تجتمع العائلة بعد دخول \"تاي\" إلى المستشفى فورًا عقب عودته إلى المنزل، بينما تحظى \"جورجي\" بفرصة علاج حصان مريض.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 10,
+      "episode": 18,
+      "netflix_episode_id": 80149051,
+      "nf_season": 10,
+      "nf_episode": 18,
+      "nf_title_en": "Greater Expectations",
+      "tmdb_name_en": "Greater Expectations",
+      "tmdb_air_date": "2017-03-26",
+      "ar_name": "آمال كبيرة",
+      "ar_overview": "يستعدّ \"تاي\" و\"آيمي\" لاستقبال مولودهما الجديد، بينما تشعر \"لو\" بالارتباك حيال فكرة أن يكون زوجها السابق شريكًا لها في العمل.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 11,
+      "episode": 1,
+      "netflix_episode_id": 81012212,
+      "nf_season": 11,
+      "nf_episode": 1,
+      "nf_title_en": "Baby on Board",
+      "tmdb_name_en": "Baby on Board",
+      "tmdb_air_date": "2017-09-24",
+      "ar_name": "طفلة على المتن",
+      "ar_overview": "تحاول \"آيمي\" التوسّط بين \"تاي\" ووالدته التي أتت لزيارة حفيدتها، بينما تعمل \"جورجي\" و\"آيمي\" على تأهيل حصان قفز حواجز متميّز.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 11,
+      "episode": 2,
+      "netflix_episode_id": 81012213,
+      "nf_season": 11,
+      "nf_episode": 2,
+      "nf_title_en": "Highs and Lows",
+      "tmdb_name_en": "Highs and Lows",
+      "tmdb_air_date": "2017-10-01",
+      "ar_name": "نجاحات وإخفاقات",
+      "ar_overview": "تلتفّ العائلة حول \"جورجي\" عندما تتلقّى مقالًا صحفيًّا من أخيها، ويتعيّن عليها أن تقرّر ما إذا كانت ستواجه شبحًا من ماضيها أم لا.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 11,
+      "episode": 3,
+      "netflix_episode_id": 81012214,
+      "nf_season": 11,
+      "nf_episode": 3,
+      "nf_title_en": "Decision Time",
+      "tmdb_name_en": "Decision Time",
+      "tmdb_air_date": "2017-10-08",
+      "ar_name": "وقت اتّخاذ القرار",
+      "ar_overview": "يعمل \"تيم\" على تكثيف تدريب \"جيد\"، بعدما تفوّقت عليها مُنافِسة جديدة. وتواجه \"جورجي\" قرارًا صعبًا، ويحاول \"تاي\" و\"آيمي\" عيش حياة اجتماعيّة.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 11,
+      "episode": 4,
+      "netflix_episode_id": 81012215,
+      "nf_season": 11,
+      "nf_episode": 4,
+      "nf_title_en": "How to Say Goodbye",
+      "tmdb_name_en": "How to Say Goodbye",
+      "tmdb_air_date": "2017-10-15",
+      "ar_name": "وداع صعب",
+      "ar_overview": "تُجهّز \"آيمي\" و\"تاي\" حصانًا منغوليًّا لنقله إلى الخارج، ويناقش \"جاك\" و\"ليزا\" مستقبل علاقتهما، بينما تتشتت \"جورجي\" بسبب عودة \"وايت\".",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 11,
+      "episode": 5,
+      "netflix_episode_id": 81012216,
+      "nf_season": 11,
+      "nf_episode": 5,
+      "nf_title_en": "Measuring Up",
+      "tmdb_name_en": "Measuring Up",
+      "tmdb_air_date": "2017-10-22",
+      "ar_name": "على قدر المسؤوليّة",
+      "ar_overview": "تبذل \"آيمي\" ما في وُسْعها لرعاية الرضيعة في غياب \"تاي\". وتعود \"لو\" بقرار صعب لـ \"جورجي\"، ويتكيّف \"جاك\" و\"ليزا\" على العيش معًا.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 11,
+      "episode": 6,
+      "netflix_episode_id": 81012217,
+      "nf_season": 11,
+      "nf_episode": 6,
+      "nf_title_en": "Strange Bedfellows",
+      "tmdb_name_en": "Strange Bedfellows",
+      "tmdb_air_date": "2017-11-05",
+      "ar_name": "تقارب غريب",
+      "ar_overview": "تُقيم \"جين\" حفل تكريم لـ \"لو\". وتكشف \"ليزا\" أن الحصان الذي تُربّيه \"آيمي\" مُستنسَخ. وتطلب \"جورجي\" من \"آدم\" أن يُدرّس الرياضيات لـ \"وايت\".",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 11,
+      "episode": 7,
+      "netflix_episode_id": 81012218,
+      "nf_season": 11,
+      "nf_episode": 7,
+      "nf_title_en": "Our Sons and Daughters",
+      "tmdb_name_en": "Our Sons and Daughters",
+      "tmdb_air_date": "2017-11-12",
+      "ar_name": "أبناؤنا وبناتنا",
+      "ar_overview": "تُساعد \"آيمي\" ابن صديقين قديمين على التواصل مع حصان، وتنطلق \"جورجي\" في رحلة برّية مع \"آدم\" و\"وايت\"، بينما تعود \"كاتي\" متأخرة من جولة على ظهر الخيل.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 11,
+      "episode": 8,
+      "netflix_episode_id": 81012219,
+      "nf_season": 11,
+      "nf_episode": 8,
+      "nf_title_en": "Truth Be Told",
+      "tmdb_name_en": "Truth Be Told",
+      "tmdb_air_date": "2017-11-19",
+      "ar_name": "ساعة الحقيقة",
+      "ar_overview": "تفاجئ نوبات \"تيم\" الغاضبة العائلة وتُربكها، كما تُثير شكوك \"جاك\". وتقطع \"آيمي\" إجازتها لتطويع حصان سَبَق مُضطرب.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 11,
+      "episode": 9,
+      "netflix_episode_id": 81012220,
+      "nf_season": 11,
+      "nf_episode": 9,
+      "nf_title_en": "Challenges",
+      "tmdb_name_en": "Challenges",
+      "tmdb_air_date": "2017-12-03",
+      "ar_name": "تحدّيات",
+      "ar_overview": "بينما تُحاول \"آيمي\" ترتيب الأمور في المزرعة حتى تتمكّن من اللحاق بـ \"تاي\" في رحلة متعلّقة بالعمل، تَلقى معارضةً من أبيها القلِق.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 11,
+      "episode": 10,
+      "netflix_episode_id": 81012221,
+      "nf_season": 11,
+      "nf_episode": 10,
+      "nf_title_en": "A Fine Balance",
+      "tmdb_name_en": "A Fine Balance",
+      "tmdb_air_date": "2018-01-07",
+      "ar_name": "الحفاظ على التوازن",
+      "ar_overview": "تكتشف \"آيمي\" أن \"تاي\" في خطر عند وصولها إلى \"منغوليا\"، بينما تفقد \"جورجي\" ثقتها بنفسها قبل المنافسة. ويرعى \"ميتش\" و\"بيتر\" الرضيعة \"ليندي\".",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 11,
+      "episode": 11,
+      "netflix_episode_id": 81012222,
+      "nf_season": 11,
+      "nf_episode": 11,
+      "nf_title_en": "Somewhere in Between",
+      "tmdb_name_en": "Somewhere in Between",
+      "tmdb_air_date": "2018-01-14",
+      "ar_name": "في المنتصف",
+      "ar_overview": "يحدث تحوّل مفاجئ في الأحداث، يُجبر \"تيم\" على التعامل مع مشاعره تجاه \"كيسي\". وتُدرّب \"آيمي\" حصان سبق لا مالك له، بينما يُحذّر \"وايت\" \"جورجي\".",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 11,
+      "episode": 12,
+      "netflix_episode_id": 81012223,
+      "nf_season": 11,
+      "nf_episode": 12,
+      "nf_title_en": "Out of the Shadow",
+      "tmdb_name_en": "Out of the Shadows",
+      "tmdb_air_date": "2018-01-21",
+      "ar_name": "بعيدًا عن الظلال",
+      "ar_overview": "يُواجه \"تيم\" ندمه الأعمق أثناء تنظيمه رحلة عائلية تذكارية لتكريم \"ماريون\" في الذكرى العاشرة لرحيلها.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 11,
+      "episode": 13,
+      "netflix_episode_id": 81012224,
+      "nf_season": 11,
+      "nf_episode": 13,
+      "nf_title_en": "Reunion",
+      "tmdb_name_en": "Reunion",
+      "tmdb_air_date": "2018-01-28",
+      "ar_name": "تجمّع لمّ الشمل",
+      "ar_overview": "تبذل \"لو\" قصارى جهدها في التخطيط لحفل لمّ الشمل بالمدرسة الثانوية. وتواجه \"جورجي\" عقبات غير متوقعة أثناء بدئها التدريب مع \"فينيكس\".",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 11,
+      "episode": 14,
+      "netflix_episode_id": 81012225,
+      "nf_season": 11,
+      "nf_episode": 14,
+      "nf_title_en": "Past Imperfect",
+      "tmdb_name_en": "Past Imperfect",
+      "tmdb_air_date": "2018-02-04",
+      "ar_name": "الماضي المرير",
+      "ar_overview": "تدخل \"لو\" في حالة مراجعة للذات بسبب ما حدث في حفل لمّ الشمل. ويتسلّل شخص ما إلى منزل \"آيمي\" و\"تاي\"، وتُخبر \"جورجي\" \"آدم\" بأمر \"وايت\".",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 11,
+      "episode": 15,
+      "netflix_episode_id": 81012226,
+      "nf_season": 11,
+      "nf_episode": 15,
+      "nf_title_en": "Strength of Bonds",
+      "tmdb_name_en": "Strength of Bonds",
+      "tmdb_air_date": "2018-03-11",
+      "ar_name": "قوّة الروابط",
+      "ar_overview": "بينما تقترب عطلة عيد الشكر، تُدرّب \"آيمي\" حصان سَبَق مُضطربًا، ويضغط \"جاك\" و\"ليزا\" على \"لو\" لتكشف لهما وصفة عائلية سرية.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 11,
+      "episode": 16,
+      "netflix_episode_id": 81012227,
+      "nf_season": 11,
+      "nf_episode": 16,
+      "nf_title_en": "A Place to Call Home",
+      "tmdb_name_en": "A Place to Call Home",
+      "tmdb_air_date": "2018-03-18",
+      "ar_name": "هذا المكان بيتي",
+      "ar_overview": "بعد وقوع حادثة أثناء التدريب، يأتي زائر غير متوقع إلى المزرعة لمدّ يد العون... لكن \"جورجي\" تحمل مشاعر متضاربة حيال وجوده.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 11,
+      "episode": 17,
+      "netflix_episode_id": 81012228,
+      "nf_season": 11,
+      "nf_episode": 17,
+      "nf_title_en": "Doubt",
+      "tmdb_name_en": "Doubt",
+      "tmdb_air_date": "2018-04-01",
+      "ar_name": "الشكّ",
+      "ar_overview": "تفكّر \"جورجي\" في ترك تدريب خيول سباقات قفز الحواجز بعد انتشار مقطع فيديو مُغرِض. وينشأ خلاف بين \"جاك\" و\"تيم\" و\"ميتش\" بسبب فرصة عمل.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 11,
+      "episode": 18,
+      "netflix_episode_id": 81012229,
+      "nf_season": 11,
+      "nf_episode": 18,
+      "nf_title_en": "Naming Day",
+      "tmdb_name_en": "Naming Day",
+      "tmdb_air_date": "2018-04-08",
+      "ar_name": "يوم التسمية",
+      "ar_overview": "يسعى \"تاي\" للوفاء بوعد قطعه، بينما ترتّب \"آيمي\" شيئًا مميزًا لحفل تسمية \"ليندي\". وتحصل \"جورجي\" على عرض من \"فال\"، ويتلقى \"تيم\" أخبارًا سعيدة.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 12,
+      "episode": 1,
+      "netflix_episode_id": 81012231,
+      "nf_season": 12,
+      "nf_episode": 1,
+      "nf_title_en": "Dare to Dream",
+      "tmdb_name_en": "Dare to Dream",
+      "tmdb_air_date": "2019-01-06",
+      "ar_name": "الجرأة على الحلم",
+      "ar_overview": "بعلاج فرس البراري ومهرها، تتمكّن \"آيمي\" و\"تاي\" من التعامل مع بعض المشاكل الأبويّة المتعلقة بالتربيّة معًا.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 12,
+      "episode": 2,
+      "netflix_episode_id": 81012232,
+      "nf_season": 12,
+      "nf_episode": 2,
+      "nf_title_en": "Hearts Run Free",
+      "tmdb_name_en": "Hearts Run Free",
+      "tmdb_air_date": "2019-01-13",
+      "ar_name": "تحرر القلوب",
+      "ar_overview": "تنقلب الرحلة الرومانسيّة التي تخوضها \"آيمي\" و\"تاي\" إلى \"بايك ريفر\" رأسًا على عقب عندما يرافقهما طرف ثالث دخيل، وهو \"جاك\".",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 12,
+      "episode": 3,
+      "netflix_episode_id": 81012233,
+      "nf_season": 12,
+      "nf_episode": 3,
+      "nf_title_en": "Just Breathe",
+      "tmdb_name_en": "Just Breathe",
+      "tmdb_air_date": "2019-01-20",
+      "ar_name": "أتنفس فحسب",
+      "ar_overview": "يوافق \"تاي\" على إرشاد صبيّ صغير يواجه المتاعب، لكنّه يبذل قصارى جهده لإيجاد قاسم مشترك بينهما.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 12,
+      "episode": 4,
+      "netflix_episode_id": 81012234,
+      "nf_season": 12,
+      "nf_episode": 4,
+      "nf_title_en": "Risk and Reward",
+      "tmdb_name_en": "Risk and Reward",
+      "tmdb_air_date": "2019-01-27",
+      "ar_name": "المخاطر والمكاسب",
+      "ar_overview": "تنقطع أوّل رحلة تخييم لـ\"ليندي\" عندما يُصادف \"تاي\" و\"آيمي\" حيوانًا مصابًا.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 12,
+      "episode": 5,
+      "netflix_episode_id": 81012235,
+      "nf_season": 12,
+      "nf_episode": 5,
+      "nf_title_en": "Change of Heart",
+      "tmdb_name_en": "Change of Heart",
+      "tmdb_air_date": "2019-02-10",
+      "ar_name": "تغيير الرأي",
+      "ar_overview": "تستعين \"جورجي\" بـ\"وايات\" للمساعدة في إعادة جمع شمل فارسة الحركات الشهيرة مع حصانها المفقود منذ وقت طويل.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 12,
+      "episode": 6,
+      "netflix_episode_id": 81012236,
+      "nf_season": 12,
+      "nf_episode": 6,
+      "nf_title_en": "Diamond in the Rough",
+      "tmdb_name_en": "Diamond in the Rough",
+      "tmdb_air_date": "2019-02-17",
+      "ar_name": "دايموند في حالة قاسية",
+      "ar_overview": "تختلف \"آيمي\" و\"تاي\" حول طريقة التعامل المُثلى مع الجواد الذي تمتلكه المديرة الجديدة لـ\"فيرفيلد\".",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 12,
+      "episode": 7,
+      "netflix_episode_id": 81012237,
+      "nf_season": 12,
+      "nf_episode": 7,
+      "nf_title_en": "Running Scared",
+      "tmdb_name_en": "Running Scared",
+      "tmdb_air_date": "2019-03-03",
+      "ar_name": "الهروب في ذعر",
+      "ar_overview": "تنظّم \"آيمي\" و\"تيم\" فعاليّة لتحظير الماشية الجماعي مخصّصة لأفراد العائلة، لكنّ \"تيم\" يحولّها إلى حدث عامّ.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 12,
+      "episode": 8,
+      "netflix_episode_id": 81012238,
+      "nf_season": 12,
+      "nf_episode": 8,
+      "nf_title_en": "Stress Fractures",
+      "tmdb_name_en": "Stress Fractures",
+      "tmdb_air_date": "2019-03-10",
+      "ar_name": "كسر إجهادي",
+      "ar_overview": "تعود \"لو\" إلى \"هارتلاند\" ببعض الأفكار غير التقليديّة حول كيفيّة جذب المزيد من الزوّار إلى مزرعة \"ديود\".",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 12,
+      "episode": 9,
+      "netflix_episode_id": 81012239,
+      "nf_season": 12,
+      "nf_episode": 9,
+      "nf_title_en": "Long Road Back",
+      "tmdb_name_en": "Long Road Back",
+      "tmdb_air_date": "2019-03-24",
+      "ar_name": "طريق العودة الطويل",
+      "ar_overview": "يشكّل جواد سباق مُصاب قد أعطي مضاد الالتهاب لتخدير الألم تحدّيًا أمام \"آيمي\" و\"تاي\"، ويتعيّن عليهما البحث عن مصدر غير متوقّع للمساعدة.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 12,
+      "episode": 10,
+      "netflix_episode_id": 81012240,
+      "nf_season": 12,
+      "nf_episode": 10,
+      "nf_title_en": "All Hearts Lead Home",
+      "tmdb_name_en": "All Hearts Lead Home",
+      "tmdb_air_date": "2019-03-31",
+      "ar_name": "تقود القلوب إلى الديار",
+      "ar_overview": "يتلقّى \"جاك\" خبرًا مروّعًا عن صديق مُقرّب، مّما يصيب العائلة بحزن بالغ.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 12,
+      "episode": 11,
+      "netflix_episode_id": 81012241,
+      "nf_season": 12,
+      "nf_episode": 11,
+      "nf_title_en": "Room to Grow",
+      "tmdb_name_en": "Room to Grow",
+      "tmdb_air_date": "2019-04-07",
+      "ar_name": "مساحة للرعاية",
+      "ar_overview": "يكتشف \"جاك\" أنّ جياد \"ويل\" البرّيّة مُعرّضة للخطر، لذا تجتمع العائلة للاتّفاق على إحضارها إلى مزرعة \"هارتلاند\".",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 13,
+      "episode": 1,
+      "netflix_episode_id": 81210527,
+      "nf_season": 13,
+      "nf_episode": 1,
+      "nf_title_en": "Snakes and Ladders",
+      "tmdb_name_en": "Snakes and Ladders",
+      "tmdb_air_date": "2019-09-22",
+      "ar_name": "لا نجاح بلا عقبات",
+      "ar_overview": "تختلف \"آيمي\" مع \"تاي\" حول التعامل مع مالك حصان غاضب كعميل جديد... فهل يتّفقان في النهاية؟",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 13,
+      "episode": 2,
+      "netflix_episode_id": 81210528,
+      "nf_season": 13,
+      "nf_episode": 2,
+      "nf_title_en": "Wild One",
+      "tmdb_name_en": "Wild One",
+      "tmdb_air_date": "2019-09-29",
+      "ar_name": "الحصان البري",
+      "ar_overview": "تتم الاستعانة بـ\"آيمي\" لترويض أحد الخيول البرّية، لكنها تكتشف أنّ هذا الحصان قد يكون أكثر جموحًا من أن يستطيع أحد ترويضه... حتى بالنسبة لها.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 13,
+      "episode": 3,
+      "netflix_episode_id": 81210529,
+      "nf_season": 13,
+      "nf_episode": 3,
+      "nf_title_en": "Rearview Mirror",
+      "tmdb_name_en": "Rearview Mirror",
+      "tmdb_air_date": "2019-10-06",
+      "ar_name": "مرآة الذكريات",
+      "ar_overview": "تجد العائلة صعوبة في التوصل إلى طريقة تمكّنها من مساعدة \"جاك\" الذي يواجه ذكريات مؤلمة... فهل تجد سبيلًا إلى مساعدته أم تستمرّ معاناته؟",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 13,
+      "episode": 4,
+      "netflix_episode_id": 81210530,
+      "nf_season": 13,
+      "nf_episode": 4,
+      "nf_title_en": "The Eye of the Storm",
+      "tmdb_name_en": "The Eye of the Storm",
+      "tmdb_air_date": "2019-10-13",
+      "ar_name": "في قلب العاصفة",
+      "ar_overview": "أثناء احتماء \"جاك\" من عاصفة في قبو \"هارتلاند\"، يفصح عن سرّ مؤلم كان يكتمه... فما الذي يخفيه؟",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 13,
+      "episode": 5,
+      "netflix_episode_id": 81210531,
+      "nf_season": 13,
+      "nf_episode": 5,
+      "nf_title_en": "Fairytale",
+      "tmdb_name_en": "Fairytale",
+      "tmdb_air_date": "2019-10-20",
+      "ar_name": "قصة خيالية",
+      "ar_overview": "يساور \"آيمي\" و\"تاي\" القلق بشأن الأثر الذي ستتركه زائرة مفاجئة على \"لوك\"... فما ردّ فعله؟",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 13,
+      "episode": 6,
+      "netflix_episode_id": 81210532,
+      "nf_season": 13,
+      "nf_episode": 6,
+      "nf_title_en": "A Time to Remember",
+      "tmdb_name_en": "A Time to Remember",
+      "tmdb_air_date": "2019-10-27",
+      "ar_name": "لحظات لن تُنسى",
+      "ar_overview": "في يوم التخرج، يظهر شخص غامض فجأةً من ماضي \"جورجي\"... ولكن ما السبب وراء ذلك؟",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 13,
+      "episode": 7,
+      "netflix_episode_id": 81210533,
+      "nf_season": 13,
+      "nf_episode": 7,
+      "nf_title_en": "The Art of Trust",
+      "tmdb_name_en": "The Art of Trust",
+      "tmdb_air_date": "2019-11-03",
+      "ar_name": "فنّ الثقة",
+      "ar_overview": "في خلوة فنّية، تحصل \"آيمي\" على مهمّة لمساعدة حصان يبدو أنه يعاني من صدمة نفسية.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 13,
+      "episode": 8,
+      "netflix_episode_id": 81210534,
+      "nf_season": 13,
+      "nf_episode": 8,
+      "nf_title_en": "Legacy",
+      "tmdb_name_en": "Legacy",
+      "tmdb_air_date": "2019-11-10",
+      "ar_name": "التراث",
+      "ar_overview": "تعود حبيبة \"تيم\" السابقة إلى بلدة \"هدسون\" وتطلب مساعدته في تنظيم مسابقة \"روديو\"... فهل تتجدّد المشاعر أم أنّها أصبحت من الماضي؟",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 13,
+      "episode": 9,
+      "netflix_episode_id": 81210535,
+      "nf_season": 13,
+      "nf_episode": 9,
+      "nf_title_en": "Fight or Flight",
+      "tmdb_name_en": "Fight or Flight",
+      "tmdb_air_date": "2019-11-17",
+      "ar_name": "مواجهة أم هروب؟",
+      "ar_overview": "يهز \"هارتلاند\" خبر غير متوقع بشأن \"لوك\"، فيما يجب على \"آيمي\" مواجهة حقيقة بشأن \"سبارتان\".",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 13,
+      "episode": 10,
+      "netflix_episode_id": 81210536,
+      "nf_season": 13,
+      "nf_episode": 10,
+      "nf_title_en": "The Passing of the Torch",
+      "tmdb_name_en": "The Passing of the Torch",
+      "tmdb_air_date": "2019-11-24",
+      "ar_name": "الدفاع عن العائلة",
+      "ar_overview": "في مواجهة قرار مصيري، يتوجب على أهالي \"هارتلاند\" الوقوف صفًا واحدًا ودعم بعضهم بعضًا دون استثناء.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 14,
+      "episode": 1,
+      "netflix_episode_id": 81424874,
+      "nf_season": 14,
+      "nf_episode": 1,
+      "nf_title_en": "Keep Me in Your Heart",
+      "tmdb_name_en": "Keep Me in Your Heart",
+      "tmdb_air_date": "2021-01-10",
+      "ar_name": "مكاني في قلبك",
+      "ar_overview": "تتعايش \"آيمي\" مع محنة مؤلمة تواجهها في حياتها، بينما تتأقلم \"لو\" مع عالمها الجديد كعمدة \"هدسون\".",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 14,
+      "episode": 2,
+      "netflix_episode_id": 81424875,
+      "nf_season": 14,
+      "nf_episode": 2,
+      "nf_title_en": "The Last Goodbye",
+      "tmdb_name_en": "The Last Goodbye",
+      "tmdb_air_date": "2021-01-17",
+      "ar_name": "الوداع الأخير",
+      "ar_overview": "تحاول \"آيمي\" مساعدة فتاة في تكوين علاقة وثيقة تربطها بحصانها، لكنّ الأمور تتّخذ منعطفًا صعبًا.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 14,
+      "episode": 3,
+      "netflix_episode_id": 81424876,
+      "nf_season": 14,
+      "nf_episode": 3,
+      "nf_title_en": "Making Amends",
+      "tmdb_name_en": "Making Amends",
+      "tmdb_air_date": "2021-01-24",
+      "ar_name": "تصحيح نصاب الأمور",
+      "ar_overview": "تساعد \"آيمي\" والدة \"تاي\" بشأن حصان سباق مصاب بصدمة نفسيّة، وتفشل العمدة \"لو\" في محاولة الترويج للبلدة كوجهة سياحية جديدة.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 14,
+      "episode": 4,
+      "netflix_episode_id": 81424877,
+      "nf_season": 14,
+      "nf_episode": 4,
+      "nf_title_en": "Through the Smoke",
+      "tmdb_name_en": "Through the Smoke",
+      "tmdb_air_date": "2021-01-31",
+      "ar_name": "من خلال الدخان",
+      "ar_overview": "يؤدّي انفجار، تسبّب فيه انحراف قطار عن القضبان، إلى نشوب حريق هائل يهدّد بلدة \"هدسون\"... فهل يبقى خارجًا عن السيطرة؟",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 14,
+      "episode": 5,
+      "netflix_episode_id": 81424878,
+      "nf_season": 14,
+      "nf_episode": 5,
+      "nf_title_en": "Outsiders",
+      "tmdb_name_en": "Outsiders",
+      "tmdb_air_date": "2021-02-14",
+      "ar_name": "الدخلاء",
+      "ar_overview": "يطرد قائد جديد للقطيع الفحل الأسود الجامح الذي أنقذته \"آيمي\" من قطيعه.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 14,
+      "episode": 6,
+      "netflix_episode_id": 81424879,
+      "nf_season": 14,
+      "nf_episode": 6,
+      "nf_title_en": "The New Normal",
+      "tmdb_name_en": "The New Normal",
+      "tmdb_air_date": "2021-02-22",
+      "ar_name": "الوضع الطبيعي الجديد",
+      "ar_overview": "حين تحتاج بعض الجياد البرّية إلى بيت يأويها، تفتتح \"آيمي\" أوّل عيادة للخيول تحت إشرافها بعد انقطاع تجاوز العام.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 14,
+      "episode": 7,
+      "netflix_episode_id": 81424880,
+      "nf_season": 14,
+      "nf_episode": 7,
+      "nf_title_en": "Courage",
+      "tmdb_name_en": "Courage",
+      "tmdb_air_date": "2021-02-28",
+      "ar_name": "الشجاعة",
+      "ar_overview": "بينما يتنافس \"تيم\" في رياضة البولو، يلجأ إلى طلب المساعدة من مصدر غير متوقع.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 14,
+      "episode": 8,
+      "netflix_episode_id": 81424881,
+      "nf_season": 14,
+      "nf_episode": 8,
+      "nf_title_en": "Changing Gears",
+      "tmdb_name_en": "Changing Gears",
+      "tmdb_air_date": "2021-03-07",
+      "ar_name": "تغيير المعدّات",
+      "ar_overview": "يعثر \"كالب\" على تذكار من الماضي ويعتقد أنّه سيحمل معنًى خاصًّا عند \"آيمي\".",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 14,
+      "episode": 9,
+      "netflix_episode_id": 81424882,
+      "nf_season": 14,
+      "nf_episode": 9,
+      "nf_title_en": "Find Me in the Dark",
+      "tmdb_name_en": "Find Me in the Dark",
+      "tmdb_air_date": "2021-03-14",
+      "ar_name": "في الغرفة المظلمة",
+      "ar_overview": "يصل والد \"كوين\" الثريّ إلى \"هارتلاند\" وفي جعبته عرض من شأنه أن يغيّر مجريات الأمور.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 14,
+      "episode": 10,
+      "netflix_episode_id": 81424883,
+      "nf_season": 14,
+      "nf_episode": 10,
+      "nf_title_en": "Staying the Course",
+      "tmdb_name_en": "Staying the Course",
+      "tmdb_air_date": "2021-03-21",
+      "ar_name": "متابعة الخطى",
+      "ar_overview": "تعيد \"آيمي\" بناء مضمار الحواجز التدريبي الذي فاجأها به \"تاي\" منذ أعوام... وما عليها سوى اجتيازه يومًا ما.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 15,
+      "episode": 1,
+      "netflix_episode_id": 81489898,
+      "nf_season": 15,
+      "nf_episode": 1,
+      "nf_title_en": "Moving Toward the Light",
+      "tmdb_name_en": "Moving Toward the Light",
+      "tmdb_air_date": "2021-10-17",
+      "ar_name": "المضي نحو النور",
+      "ar_overview": "تساعد \"آيمي\" فنّانة استعراضية لديها جوادا سيرك ليسا على وفاق، ويتجاهل \"جاك\" التقاعد لشراء قطيع، وتخطّط \"ليندي\" لمفاجأة \"آيمي\" في عيد مولدها.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 15,
+      "episode": 2,
+      "netflix_episode_id": 81489899,
+      "nf_season": 15,
+      "nf_episode": 2,
+      "nf_title_en": "Runaway",
+      "tmdb_name_en": "Runaway",
+      "tmdb_air_date": "2021-10-24",
+      "ar_name": "الهارب",
+      "ar_overview": "تتسبب سرقة في مزرعة \"سام\" في هروب حصان جامح، وتقوم ليزا باستثمار غير آمن، ويتأقلم \"تيم\" و\"جيسيكا\" على الحياة في \"هارتلاند\" من جديد.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 15,
+      "episode": 3,
+      "netflix_episode_id": 81489900,
+      "nf_season": 15,
+      "nf_episode": 3,
+      "nf_title_en": "Bad Moon Rising",
+      "tmdb_name_en": "Bad Moon Rising",
+      "tmdb_air_date": "2021-10-31",
+      "ar_name": "قمر سيئ في الأفق",
+      "ar_overview": "تلتقي \"آيمي\" بمراهق يتمتّع بموهبة التعامل مع الجياد في مركز \"كوبر\" للعلاج النفسي، لكنّ الضغوط تشتدّ حول \"لو\" لإغلاقه بسبب موجة هجمات السطو.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 15,
+      "episode": 4,
+      "netflix_episode_id": 81489901,
+      "nf_season": 15,
+      "nf_episode": 4,
+      "nf_title_en": "Sins of a Father",
+      "tmdb_name_en": "Sins of a Father",
+      "tmdb_air_date": "2021-11-07",
+      "ar_name": "خطايا أب",
+      "ar_overview": "يستعيد \"جاك\" ذكريات أليمة بسبب اقتحام آخر، وتروّض \"آيمي\" و\"لوغان\" حصانًا برّيًّا لأجل \"جيسيكا\"، ويشعر \"تيم\" و\"باركر\" بالحماسة لإجراء تحرٍّ.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 15,
+      "episode": 5,
+      "netflix_episode_id": 81489902,
+      "nf_season": 15,
+      "nf_episode": 5,
+      "nf_title_en": "Blood and Water",
+      "tmdb_name_en": "Blood and Water",
+      "tmdb_air_date": "2021-11-14",
+      "ar_name": "دمّ وماء",
+      "ar_overview": "يعرّض نقل الماشية \"آيمي\" و\"شادو\" للخطر، وتشعر \"لو\" بتجاهلها عند طرح تعاقب إدارة \"هارتلاند\" للحوم البقرية، وتُجالس \"باركر\" و\"كايتي\" \"ليندي\".",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 15,
+      "episode": 6,
+      "netflix_episode_id": 81489903,
+      "nf_season": 15,
+      "nf_episode": 6,
+      "nf_title_en": "Happy Ever After",
+      "tmdb_name_en": "Happy Ever After",
+      "tmdb_air_date": "2021-11-21",
+      "ar_name": "سعداء للأبد",
+      "ar_overview": "يخطّط \"تيم\" و\"جيسيكا\" لتجمّع يضمّ المقرّبين، ولكن سرعان ما تخرج الأمور عن نطاق السيطرة، بينما تخفي \"لو\" عن العائلة إعادة توطيد علاقة قديمة.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 15,
+      "episode": 7,
+      "netflix_episode_id": 81489904,
+      "nf_season": 15,
+      "nf_episode": 7,
+      "nf_title_en": "Bluebird",
+      "tmdb_name_en": "Bluebird",
+      "tmdb_air_date": "2021-11-28",
+      "ar_name": "عصفور أزرق",
+      "ar_overview": "يتسبب خبر عودة الرجل الذي أطلق النار على \"تاي\" إلى \"هدسون\" في معاناة للعائلة، وتستعين \"جيسيكا\" بـ\"كايتي\" و\"باركر\" في التعامل مع ضيفة متطلبة.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 15,
+      "episode": 8,
+      "netflix_episode_id": 81489905,
+      "nf_season": 15,
+      "nf_episode": 8,
+      "nf_title_en": "Brand New Day",
+      "tmdb_name_en": "Brand New Day",
+      "tmdb_air_date": "2021-12-05",
+      "ar_name": "يوم جديد كليًا",
+      "ar_overview": "تعيد \"آيمي\" تدريب جواد الـ\"كلايدسدايل\" ومالكه لأجل سباق أحصنة الجرّ في مسابقات \"هدسون\" للحطّابين… والتي يشارك فيها \"تيم\" أيضًا.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 15,
+      "episode": 9,
+      "netflix_episode_id": 81489906,
+      "nf_season": 15,
+      "nf_episode": 9,
+      "nf_title_en": "The Long Game",
+      "tmdb_name_en": "The Long Game",
+      "tmdb_air_date": "2021-12-12",
+      "ar_name": "اللعب على المدى الطويل",
+      "ar_overview": "تدرك \"آيمي\" أن \"سبارتان\" لا يزال غير مستعد للتقاعد، فتُشركه في سباق قدرة وتحمّل، ويحاول \"جاك\" تدريب حصان خطير… وتذهب \"لو\" و\"كايتي\" للتخييم.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 15,
+      "episode": 10,
+      "netflix_episode_id": 81489907,
+      "nf_season": 15,
+      "nf_episode": 10,
+      "nf_title_en": "Leaving a Legacy",
+      "tmdb_name_en": "Leaving a Legacy",
+      "tmdb_air_date": "2021-12-19",
+      "ar_name": "نترك إرثًا",
+      "ar_overview": "تتلقّى \"آيمي\" إرثًا غير متوقّع فيما تتعرّض خطط سباق \"ليزا\" للخطر، ويقلق \"تيم\" من كون \"جيسيكا\" تخفي شيئًا... أمّا \"لو\" فتتخذ قرارًا مصيريًا.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 16,
+      "episode": 1,
+      "netflix_episode_id": 81670189,
+      "nf_season": 16,
+      "nf_episode": 1,
+      "nf_title_en": "Something's Got to Give",
+      "tmdb_name_en": "Something's Got to Give",
+      "tmdb_air_date": "2022-10-02",
+      "ar_name": "لا يمكن للوضع أن يستمر",
+      "ar_overview": "تكتسب \"آيمي\" و\"ليندي\"، عن غير قصد، شهرة من مقاطع فيديو منتشرة عبر الإنترنت عند ترويضهما لجواد مذعور. وينتقل \"تيم\" و\"جيسيكا\" إلى بيت ريفي ضيق.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 16,
+      "episode": 2,
+      "netflix_episode_id": 81670190,
+      "nf_season": 16,
+      "nf_episode": 2,
+      "nf_title_en": "Changes",
+      "tmdb_name_en": "Changes",
+      "tmdb_air_date": "2022-10-09",
+      "ar_name": "تغييرات",
+      "ar_overview": "تعمل \"آيمي\" على رعاية وترويض \"موندانس\"، الجواد ذي الطباع الصعبة الذي يشبه مالكته كثيرًا، ما يثير استياء \"لوغان\". وتستلهم \"كايتي\" العبر والدروس من مذكرات جدتها الكبرى.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 16,
+      "episode": 3,
+      "netflix_episode_id": 81670191,
+      "nf_season": 16,
+      "nf_episode": 3,
+      "nf_title_en": "On the Ropes",
+      "tmdb_name_en": "On the Ropes",
+      "tmdb_air_date": "2022-10-16",
+      "ar_name": "تدريب الحبال",
+      "ar_overview": "تُدرب \"آيمي\" الجواد \"هوك\" ليصبح مناسبًا لشدّ العجول، لكن مصير \"بلو\" يبقى غير محدد. ويتبادل \"لوغان\" و\"كايتي\" حوارًا عميقًا خلال رحلة التجديف… التي تحيد عن مسارها.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 16,
+      "episode": 4,
+      "netflix_episode_id": 81670192,
+      "nf_season": 16,
+      "nf_episode": 4,
+      "nf_title_en": "Spark to Flame",
+      "tmdb_name_en": "Spark to Flame",
+      "tmdb_air_date": "2022-10-23",
+      "ar_name": "شرارة أشعلت النيران",
+      "ar_overview": "يفوز \"تيم\" و\"جاك\" بجائزة، لكنها تثير بعض الاهتمام غير المرغوب فيه. ويعود \"فين\" إلى المدينة وتساعده \"آيمي\" في معرفة السبب وراء توتّر الجواد \"تاكر\" من تركيب حدوة له.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 16,
+      "episode": 5,
+      "netflix_episode_id": 81670193,
+      "nf_season": 16,
+      "nf_episode": 5,
+      "nf_title_en": "Higher Ground",
+      "tmdb_name_en": "Higher Ground",
+      "tmdb_air_date": "2022-10-30",
+      "ar_name": "أرض مرتفعة",
+      "ar_overview": "تقدّم عائلة \"بارتلت فليمنغ\" العون إلى النازحين من الفيضانات في \"روزفيل\"، ولكن حين تحاول \"ليسا\" مساعدة زوجين شابين، يتسبب ذلك في حدوث خلاف مع \"جاك\".",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 16,
+      "episode": 6,
+      "netflix_episode_id": 81670194,
+      "nf_season": 16,
+      "nf_episode": 6,
+      "nf_title_en": "In the Wild",
+      "tmdb_name_en": "Into the Wild",
+      "tmdb_air_date": "2022-11-06",
+      "ar_name": "حياة البراري",
+      "ar_overview": "يحاول \"تيم\" إصلاح خطأ ارتكبه في الماضي أثناء انضمامه إلى معرض \"جيسيكا\" للصور الفوتوغرافية في \"نيويورك\"، وتساعد \"آيمي\" حيوانًا غريبًا جرى إنقاذه من إحدى حدائق الحيوانات.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 16,
+      "episode": 7,
+      "netflix_episode_id": 81670195,
+      "nf_season": 16,
+      "nf_episode": 7,
+      "nf_title_en": "Vigil",
+      "tmdb_name_en": "Vigil",
+      "tmdb_air_date": "2022-11-13",
+      "ar_name": "وقفة حداد",
+      "ar_overview": "يقع حادث مأساوي يعيد صديقين قديمين إلى المزرعة، وينشأ نوع من الألفة بين \"آيمي\" و\"فين\" حين يصارحها بماضيه، وتختلس \"لو\" النظر إلى يوميات \"كايتي\".",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 16,
+      "episode": 8,
+      "netflix_episode_id": 81670196,
+      "nf_season": 16,
+      "nf_episode": 8,
+      "nf_title_en": "Running down a Dream",
+      "tmdb_name_en": "Running Down a Dream",
+      "tmdb_air_date": "2022-11-20",
+      "ar_name": "السعي وراء حلم",
+      "ar_overview": "تقابل \"ليندي\" متسابقة أسطورية في سباقات الدوران حول البراميل، ما يلهم \"تيم\" و\"كالب\" للتفكير في مشروع تجاري جديد. ويستقبل \"لوغان\" من جهته زائرًا مفاجئًا.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 16,
+      "episode": 9,
+      "netflix_episode_id": 81670197,
+      "nf_season": 16,
+      "nf_episode": 9,
+      "nf_title_en": "True Colours, New Tricks",
+      "tmdb_name_en": "True Colours, New Tricks",
+      "tmdb_air_date": "2022-11-27",
+      "ar_name": "حقائق الأمور، حيل جديدة",
+      "ar_overview": "يأتي حبيب \"جيسيكا\" السابق إلى المزرعة بدافع خفي، ولاحقًا تتحوّل جولة ليلية على ظهور الخيول إلى مواجهة. ويعمد \"جاك\" إلى تحذير \"آيمي\" من \"فين\".",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 16,
+      "episode": 10,
+      "netflix_episode_id": 81670198,
+      "nf_season": 16,
+      "nf_episode": 10,
+      "nf_title_en": "Lurking in the Shadows",
+      "tmdb_name_en": "Lurking in the Shadows",
+      "tmdb_air_date": "2022-12-04",
+      "ar_name": "تربّص في الظلال",
+      "ar_overview": "تُصدم \"آيمي\" حين تكتشف أنّ امرأة تنتحل شخصيتها، فتنطلق في رحلة برية لمقابلتها. وفي الوقت نفسه، تهدد أحداث غامضة استعراض مدرسة الروديو التي ينتمي إليها \"تيم\" و\"كالب\".",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 16,
+      "episode": 11,
+      "netflix_episode_id": 81670199,
+      "nf_season": 16,
+      "nf_episode": 11,
+      "nf_title_en": "Head over heels",
+      "tmdb_name_en": "Head over Heels",
+      "tmdb_air_date": "2023-01-08",
+      "ar_name": "وقوع في الغرام",
+      "ar_overview": "بينما يبحث \"تيم\" الغاضب عن \"مايك\"، تخوض \"آيمي\" محادثة صادقة مع \"جاك\" بشأن \"فين\". وتلاحظ \"كايتي\" نظرات \"لوغان\" إلى حفيدة \"شيري\".",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 16,
+      "episode": 12,
+      "netflix_episode_id": 81670200,
+      "nf_season": 16,
+      "nf_episode": 12,
+      "nf_title_en": "Memory",
+      "tmdb_name_en": "Memory",
+      "tmdb_air_date": "2023-01-15",
+      "ar_name": "الذكريات",
+      "ar_overview": "تُقابل \"آيمي\" المرأة الأخرى في حياة \"فين\" حين توافق على مساعدة حصان مضطرب. ويلبّي \"ريك\" دعوة عشاء غير مريح مع \"بيتر\" و\"لو\".",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 16,
+      "episode": 13,
+      "netflix_episode_id": 81670201,
+      "nf_season": 16,
+      "nf_episode": 13,
+      "nf_title_en": "Striking a Balance",
+      "tmdb_name_en": "Striking a Balance",
+      "tmdb_air_date": "2023-01-22",
+      "ar_name": "تحقيق التوازن",
+      "ar_overview": "يلاحظ \"كالب\" أنّ \"آيمي\" خلعت خاتم زواجها ويعترف بسبب شعوره بالخزي من الذهاب إلى لمّ شمل عائلته، بينما يعود \"جاك\" إلى جذوره الموسيقية.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 16,
+      "episode": 15,
+      "netflix_episode_id": 81670203,
+      "nf_season": 16,
+      "nf_episode": 15,
+      "nf_title_en": "A light in the dark",
+      "tmdb_name_en": "A Light in the Dark",
+      "tmdb_air_date": "2023-02-05",
+      "ar_name": "ضوء في الظلام",
+      "ar_overview": "يتخذ \"بيتر\" و\"لو\" قرارًا بشأن علاقتهما، بينما تفكر \"جورجي\" في مستقبلها، ويعيد \"جاك\" النظر في خلاف قديم من منظور جديد.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 17,
+      "episode": 1,
+      "netflix_episode_id": 81702902,
+      "nf_season": 17,
+      "nf_episode": 1,
+      "nf_title_en": "The Path Less Traveled",
+      "tmdb_name_en": "The Path Less Traveled",
+      "tmdb_air_date": "2023-10-01",
+      "ar_name": "درب يسلكه القلّة",
+      "ar_overview": "تتفاجأ \"آيمي\" من وصول \"مالوري\"، ويتعامل \"جاك\" و\"تيم\" مع المنافسة على الصعيد التجاري. فيما يبدو أن خصم \"لو\" السياسي شخص مألوف.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 17,
+      "episode": 2,
+      "netflix_episode_id": 81702903,
+      "nf_season": 17,
+      "nf_episode": 2,
+      "nf_title_en": "Taking the Reins",
+      "tmdb_name_en": "Taking the Reins",
+      "tmdb_air_date": "2023-10-08",
+      "ar_name": "الإمساك باللجام",
+      "ar_overview": "تتوطد العلاقة بين \"آيمي\" و\"إدوين\" أثناء إعادة تدريب حصانه، فيما تتناقش \"لو\" و\"تيم\" حول نتائج الانتخابات. أما عائلة \"بارتلت\"-\"فليمنغ\"، فتعاني من خسارة فادحة.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 17,
+      "episode": 3,
+      "netflix_episode_id": 81702904,
+      "nf_season": 17,
+      "nf_episode": 3,
+      "nf_title_en": "The Heart Wants",
+      "tmdb_name_en": "The Heart Wants",
+      "tmdb_air_date": "2023-10-15",
+      "ar_name": "رغبة القلب",
+      "ar_overview": "يشكّل أحد المهور تحديًا حقيقيًا لـ\"آيمي\"، وتطلق \"لو\" و\"جيسيكا\" مشروعًا تجاريًا بينما تجرب \"كايتي\" نوعًا جديدًا من ركوب الخيل. في سياق آخر، تحل مأساة على مدرسة الروديو.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 17,
+      "episode": 4,
+      "netflix_episode_id": 81702905,
+      "nf_season": 17,
+      "nf_episode": 4,
+      "nf_title_en": "A Piece Apart",
+      "tmdb_name_en": "A Piece Apart",
+      "tmdb_air_date": "2023-10-22",
+      "ar_name": "فترة من البعد",
+      "ar_overview": "تعمد \"آيمي\" إلى مساعدة \"ليندي\" في التغلب على خوفها من الخيول. ويقود شعور \"لوغان\" بالذنب حيال حادث \"مايلي\" إلى اتخاذه قرارًا مهمًا. أما \"شاين\" و\"كلوي\"، فيُدليان بتصريح مبهج.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 17,
+      "episode": 5,
+      "netflix_episode_id": 81702906,
+      "nf_season": 17,
+      "nf_episode": 5,
+      "nf_title_en": "How to Say Goodbye",
+      "tmdb_name_en": "How to Say Goodbye",
+      "tmdb_air_date": "2023-10-29",
+      "ar_name": "من الصعب أن نقول وداعًا",
+      "ar_overview": "ينتاب \"ليسا\" الحزن إثر خسارة عاطفية، وتواجه \"جيسيكا\" \"لو\" بشأن مشاكل تتعلق بالعمل، الأمر الذي يضطر \"تيم” للتأمل. من جهتها، تشتري \"كايتي\" خلسة دراجة ترابية مستخدمة.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 17,
+      "episode": 6,
+      "netflix_episode_id": 81702907,
+      "nf_season": 17,
+      "nf_episode": 6,
+      "nf_title_en": "Heat of the Moment",
+      "tmdb_name_en": "Heat of the Moment",
+      "tmdb_air_date": "2023-11-05",
+      "ar_name": "في قلب اللحظة",
+      "ar_overview": "تقود مسابقة خيول إلى تكوين صداقات والإدلاء باعترافات رومانسية جديدة. فيما يثبت \"جاك\" و\"ليسا\" أن بوسعهما خوض المغامرات. أما \"كايتي\"، فتتأقلم مع ضغوط أقرانها.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 17,
+      "episode": 7,
+      "netflix_episode_id": 81702908,
+      "nf_season": 17,
+      "nf_episode": 7,
+      "nf_title_en": "Unknown Caller",
+      "tmdb_name_en": "Unknown Caller",
+      "tmdb_air_date": "2023-11-12",
+      "ar_name": "المتصل المجهول",
+      "ar_overview": "تُرى ما هو سبب أرق \"لو\"؟ ويثير \"جاك\" إعجاب ضيفة مثيرة للمشكلات في مزرعة \"ديود\"، بينما تكتشف \"آيمي\" سرًا صادمًا يتعلق بـ\"ناثان\" و\"لو\".",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 17,
+      "episode": 8,
+      "netflix_episode_id": 81702909,
+      "nf_season": 17,
+      "nf_episode": 8,
+      "nf_title_en": "Harmony",
+      "tmdb_name_en": "Harmony",
+      "tmdb_air_date": "2023-11-19",
+      "ar_name": "التوافق",
+      "ar_overview": "تعمل \"آيمي\" مع فريق قفز مضطرب، يضم أمهات وبناتهن، و يواجه \"كالب\" صعوبة في اتخاذ قرار مصيري، فيما يُدرك \"لوغان\" أخيرًا شغفه الحقيقي.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 17,
+      "episode": 9,
+      "netflix_episode_id": 81702910,
+      "nf_season": 17,
+      "nf_episode": 9,
+      "nf_title_en": "Fear is a Liar",
+      "tmdb_name_en": "Fear Is a Liar",
+      "tmdb_air_date": "2023-11-26",
+      "ar_name": "الخوف كاذب",
+      "ar_overview": "يعمل \"ناثان\" و\"آيمي\" معًا على إعادة تدريب حصانه، ويقود زواج \"شاين\" و\"كلوي\" الوشيك إلى تأجيج توترات عائلية. أما \"هارتلاند بيف\"، فتصلها أخبار سيئة.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 17,
+      "episode": 10,
+      "netflix_episode_id": 81702911,
+      "nf_season": 17,
+      "nf_episode": 10,
+      "nf_title_en": "Just the Beginning",
+      "tmdb_name_en": "Just the Beginning",
+      "tmdb_air_date": "2023-12-03",
+      "ar_name": "إنها البداية فحسب",
+      "ar_overview": "يحاول \"ناثان\" التصالح مع \"آيمي\"، ويتعمق الشرخ بين \"غارلاند فودز\" و\"هارتلاند بيف\"، وتهدد حادثة نارية حفل الزفاف.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 18,
+      "episode": 1,
+      "netflix_episode_id": 82058532,
+      "nf_season": 18,
+      "nf_episode": 1,
+      "nf_title_en": "True Grit",
+      "tmdb_name_en": "True Grit",
+      "tmdb_air_date": "2024-09-29",
+      "ar_name": "عزيمة حديدية",
+      "ar_overview": "تتعاون \"آيمي\" و\"ناثان\" على المشاركة في مسابقة لكلاب الرعي. وفي تلك الأثناء، ينافس \"برايس بيف\" أسعار مزرعة \"هارتلاند\" ويعلن الحرب داخل ممرات متاجر البقالة.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 18,
+      "episode": 2,
+      "netflix_episode_id": 82058533,
+      "nf_season": 18,
+      "nf_episode": 2,
+      "nf_title_en": "Bird’s Eye View",
+      "tmdb_name_en": "Bird's Eye View",
+      "tmdb_air_date": "2024-10-06",
+      "ar_name": "صورة شاملة",
+      "ar_overview": "تتولى \"آيمي\" ترويض حصان آيسلندي صعب المراس في حين تشتد ظروف الجفاف، مما يجبر \"لو\" على العمل جنبًا إلى جنب مع المنافس الرئيسي لمزرعتهما.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 18,
+      "episode": 3,
+      "netflix_episode_id": 82058534,
+      "nf_season": 18,
+      "nf_episode": 3,
+      "nf_title_en": "You Can Lead a Horse to Water",
+      "tmdb_name_en": "You Can Lead a Horse to Water",
+      "tmdb_air_date": "2024-10-13",
+      "ar_name": "أزمة جفاف",
+      "ar_overview": "بينما يتفاقم الجفاف، يرى \"جاك\" و\"تيم\" أن حفر بئر جديدة قد ينقذ المزرعة. ويختلف \"لوغان\" و\"آيمي\" في آرائهما حول طرق التدريب.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 18,
+      "episode": 4,
+      "netflix_episode_id": 82058535,
+      "nf_season": 18,
+      "nf_episode": 4,
+      "nf_title_en": "Into the Unknown",
+      "tmdb_name_en": "Into the Unknown",
+      "tmdb_air_date": "2024-10-20",
+      "ar_name": "نحو المجهول",
+      "ar_overview": "ثمة شائعة عن خروج \"هارتلاند\" من سوق العمل تدفع بـ\"جاك\" في مهمة للعثور على إجابات، وتتضافر جهود \"آيمي\" و\"ناثان\" لمساعدة حصان \"بولو\" متوتر.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 18,
+      "episode": 5,
+      "netflix_episode_id": 82058536,
+      "nf_season": 18,
+      "nf_episode": 5,
+      "nf_title_en": "Fork in the Road",
+      "tmdb_name_en": "Fork in the Road",
+      "tmdb_air_date": "2024-10-27",
+      "ar_name": "مفترق طرق",
+      "ar_overview": "تتعلم \"لو\" و\"جاك\" كيفية العناية بقطيعهما الجديد من البيسون. ويجذب \"ناثان\" و\"آيمي\" الانتباه بشدة في \"هدسون روديو\" بصفتهما فريقًا يشارك في مسابقة شدّ العجل.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 18,
+      "episode": 6,
+      "netflix_episode_id": 82058537,
+      "nf_season": 18,
+      "nf_episode": 6,
+      "nf_title_en": "Sisters",
+      "tmdb_name_en": "Sisters",
+      "tmdb_air_date": "2024-11-03",
+      "ar_name": "الأختان",
+      "ar_overview": "تتوجه \"ليسا\" و\"لو\" و\"آيمي\" إلى \"فانكوفر\" من أجل التحضير لمشروع جديد يتعلق بالبيسون. أمّا \"كايتي\"، فتستضيف نادي علم الفلك، لكنها تتطلع إلى ما هو أكثر من النجوم.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 18,
+      "episode": 7,
+      "netflix_episode_id": 82058538,
+      "nf_season": 18,
+      "nf_episode": 7,
+      "nf_title_en": "World on a String",
+      "tmdb_name_en": "World on a String",
+      "tmdb_air_date": "2024-11-10",
+      "ar_name": "تحت السيطرة",
+      "ar_overview": "تساعد \"آيمي\" مدرّبة صقر تمتطي حصانًا في الحفاظ على الملجأ الذي تديره، وتحاول أيضًا التعامل مع تداعيات اجتماع \"لو\" مع مورّد البيسون.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 18,
+      "episode": 8,
+      "netflix_episode_id": 82058539,
+      "nf_season": 18,
+      "nf_episode": 8,
+      "nf_title_en": "Throwing Your Hat in the Ring",
+      "tmdb_name_en": "Throwing Your Hat in the Ring",
+      "tmdb_air_date": "2024-11-17",
+      "ar_name": "صراع الوحوش",
+      "ar_overview": "يهيمن آل \"هارتلاند\" على سوق مزارعي \"هدسون\"، لينتهي بهم الأمر في صدام مع \"برايس بيف\". أمّا \"تيم\"، فيفكر في اتخاذ خطوة كبيرة تخصّ مسيرته المهنية.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 18,
+      "episode": 9,
+      "netflix_episode_id": 82058540,
+      "nf_season": 18,
+      "nf_episode": 9,
+      "nf_title_en": "Leave No Trace",
+      "tmdb_name_en": "Leave No Trace",
+      "tmdb_air_date": "2024-11-24",
+      "ar_name": "بلا أثر",
+      "ar_overview": "تضع \"لو\" نفسها في مأزق أثناء رحلة منفردة فيما يحاول \"جاك\" و\"ناثان\" التخفيف من حدّة أزمة في رحلة صيد.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 18,
+      "episode": 10,
+      "netflix_episode_id": 82058541,
+      "nf_season": 18,
+      "nf_episode": 10,
+      "nf_title_en": "Open House",
+      "tmdb_name_en": "Open House",
+      "tmdb_air_date": "2024-12-01",
+      "ar_name": "معرض مفتوح",
+      "ar_overview": "يعرقل اجتياز موقف عصيب بأعجوبة ترتيبات \"لو\" لاستضافة الزوار ضمن فعالية تعريفية بمزرعة \"هارتلاند\"، وفي غضون ذلك، تحاول \"آيمي\" مساعدة \"ستيتسون\" حصان أختها كي يتغلب على مخاوف جديدة.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 19,
+      "episode": 1,
+      "netflix_episode_id": 82676955,
+      "nf_season": 19,
+      "nf_episode": 1,
+      "nf_title_en": "Risk Everything",
+      "tmdb_name_en": "Risk Everything",
+      "tmdb_air_date": "2025-10-05",
+      "ar_name": "المخاطرة بكلّ شيء",
+      "ar_overview": "تلوذ عائلة \"بارتلت\"-\"فليمنغ\" بالفرار حين يتجه حريق غابات هائل نحو منزلها... لكن \"جاك\" يرفض ترك المزرعة لقمة سائغة للنيران.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 19,
+      "episode": 2,
+      "netflix_episode_id": 82676956,
+      "nf_season": 19,
+      "nf_episode": 2,
+      "nf_title_en": "Two Can Keep a Secret",
+      "tmdb_name_en": "Two Can Keep a Secret",
+      "tmdb_air_date": "2025-10-12",
+      "ar_name": "السرّ بين اثنين بأمان",
+      "ar_overview": "تدفع الأسعار الزهيدة للحوم \"برايس بيف\" \"لو\" للتساؤل عمّا إذا كان وراءها سر تجاري مشبوه، فيما تخرج \"كايتي\" من منطقة راحتها لتُثبت براعتها في ركوب الخيل.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 19,
+      "episode": 3,
+      "netflix_episode_id": 82676957,
+      "nf_season": 19,
+      "nf_episode": 3,
+      "nf_title_en": "Ghosts",
+      "tmdb_name_en": "Ghosts",
+      "tmdb_air_date": "2025-10-19",
+      "ar_name": "أطياف",
+      "ar_overview": "تثير رحلة إلى \"بايك ريفر\" مواجع \"آيمي\" وذكرياتها الأليمة عن \"تاي\"، بينما تستعين \"غريسي\" بـ\"لو\" للتعامل مع ذئب تعتقد أنه يهدد الماشية.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 19,
+      "episode": 4,
+      "netflix_episode_id": 82676958,
+      "nf_season": 19,
+      "nf_episode": 4,
+      "nf_title_en": "Braving the Wilderness",
+      "tmdb_name_en": "Braving the Wilderness",
+      "tmdb_air_date": "2025-10-26",
+      "ar_name": "صمود في مواجهة البرّية",
+      "ar_overview": "بعد أن سئمتا انتظار المساعدة، تقتحم \"آيمي\" و\"آشلي\" الغابة على ظهر الخيل للتعامل مع حالة طارئة. أما العامل الجديد في مزرعة \"جاك\"، فيواجه بداية متعثرة.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 19,
+      "episode": 5,
+      "netflix_episode_id": 82676959,
+      "nf_season": 19,
+      "nf_episode": 5,
+      "nf_title_en": "Suspicious Minds",
+      "tmdb_name_en": "Suspicious Minds",
+      "tmdb_air_date": "2025-11-02",
+      "ar_name": "في قلبي شك",
+      "ar_overview": "تحاول \"غريسي\" مصالحة \"آيمي\" بعدما أساءت إليها، فيما تواجه المزرعة ليلة عصيبة حين يتوعك \"سبارتان\"، لا سيما في وجود حصان أولمبي في عهدتها.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 19,
+      "episode": 6,
+      "netflix_episode_id": 82676960,
+      "nf_season": 19,
+      "nf_episode": 6,
+      "nf_title_en": "Under the Lights",
+      "tmdb_name_en": "Under the Lights",
+      "tmdb_air_date": "2025-11-09",
+      "ar_name": "تحت الأضواء",
+      "ar_overview": "تحظى \"آيمي\" بفرصة لإنقاذ سمعتها شرط إثبات جدارتها في مسابقات \"الروديو\"، وتنفق \"غريسي\" ببذخ على \"مايلي\" لكسب الأفضلية على حساب \"هارتلاند\".",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 19,
+      "episode": 7,
+      "netflix_episode_id": 82676962,
+      "nf_season": 19,
+      "nf_episode": 7,
+      "nf_title_en": "Fall Down, Get Back Up",
+      "tmdb_name_en": "Fall Down, Get Back Up",
+      "tmdb_air_date": "2025-11-16",
+      "ar_name": "كبوة ونهوض",
+      "ar_overview": "بينما يطلب \"ديكس\" المساعدة بعد أن أصبح بلا مأوى، يرفض \"جاك\" مواجهة مشكلته الخاصة، وتساعد \"آيمي\" صديق \"نايثان\" المتوتر على تعلم ركوب الخيل.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 19,
+      "episode": 8,
+      "netflix_episode_id": 82676963,
+      "nf_season": 19,
+      "nf_episode": 8,
+      "nf_title_en": "Lost and Found",
+      "tmdb_name_en": "Lost and Found",
+      "tmdb_air_date": "2025-11-23",
+      "ar_name": "ضياع وعودة",
+      "ar_overview": "يصارع \"جاك\" هواجس التقدم في السن حين يزور والد \"نايثان\" في دار المسنين، وتتعقب \"ليسا\" أختها، إلا أن لقاءهما يفتقر إلى الود.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 19,
+      "episode": 9,
+      "netflix_episode_id": 82676964,
+      "nf_season": 19,
+      "nf_episode": 9,
+      "nf_title_en": "Revenge",
+      "tmdb_name_en": "Revenge",
+      "tmdb_air_date": "2025-11-30",
+      "ar_name": "انتقام",
+      "ar_overview": "يعود فرد محبوب من العائلة إلى \"هارتلاند\" طالبًا المساعدة من \"آيمي\"، فيما يثير لصوص الماشية الذعر بين المزارع ويباغت \"ديكس\" زائرًا غير مرحب به.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 14929,
+      "season": 19,
+      "episode": 10,
+      "netflix_episode_id": 82676965,
+      "nf_season": 19,
+      "nf_episode": 10,
+      "nf_title_en": "Forgiveness",
+      "tmdb_name_en": "Forgiveness",
+      "tmdb_air_date": "2025-12-07",
+      "ar_name": "تسامح",
+      "ar_overview": "في ظل الأضرار التي خلّفها لصوص الماشية، يبقى مستقبل \"هارتلاند\" مجهولًا، فيما يتوصل \"نايثان\" إلى اكتشاف صادم ويجد نفسه مضطرًا لتحديد الجهة التي يدين لها بالولاء.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

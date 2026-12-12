@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "the-law-of-beasts-81769097",
+  "netflix_id": "81769097",
+  "netflix_title_en": "The Law of Beasts",
+  "netflix_title_ar": "",
+  "tmdb_tv": 332839,
+  "tmdb_name": "The Law of Beasts",
+  "tmdb_popularity": 6.143,
+  "tmdb_genres": [
+    "Crime",
+    "Drama"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:10:38+00:00",
+  "show_match": {
+    "how": "search",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 0,
+    "disagree": 0,
+    "comparable": 0,
+    "pairs": 4,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 4,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 4,
+    "mapped": 4
+  },
+  "entries": [
+    {
+      "tmdb_tv": 332839,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81995167,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Episode 1",
+      "tmdb_name_en": "Episode 1",
+      "tmdb_air_date": "2026-11-18",
+      "ar_name": "",
+      "ar_overview": "يثير احتمال الإفراج عن \"ماريوش ترينكيفيتش\" عام 2014 غضبًا شعبيًا واسعًا، ما يدفع مديرة مصلحة السجون والمحققة السابقة \"آنا\" إلى العودة لمواجهة القضية التي ظنت أنها انتهت.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 332839,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81995168,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Episode 2",
+      "tmdb_name_en": "Episode 2",
+      "tmdb_air_date": "2026-11-18",
+      "ar_name": "",
+      "ar_overview": "في عام 1988، تواجه \"آنا\" ضغوطًا متزايدة للعثور على القاتل، لكن خيطًا جديدًا يكشف لها جانبًا من ماضيه. وفي عام 2014، تعيد \"أنييشكا\" تقييم حالته النفسية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 332839,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81995169,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Episode 3",
+      "tmdb_name_en": "Episode 3",
+      "tmdb_air_date": "2026-11-18",
+      "ar_name": "",
+      "ar_overview": "يعترف \"ترينكيفيتش\" بارتكاب جزء من جريمته، وتواجه \"أنييشكا\" ضغوطًا بسبب تشخيصها لحالته. وبعد عدة عقود، يظهر قانون جديد قد يقلب الأمور رأسًا على عقب.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 332839,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81995170,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Episode 4",
+      "tmdb_name_en": "Episode 4",
+      "tmdb_air_date": "2026-11-18",
+      "ar_name": "",
+      "ar_overview": "في عام 1988، تنشب خلافات بين \"آنا\" و\"أنييشكا\" حول التشخيص المحتمل. وفي عام 2014، تلجأ \"أنييشكا\" إلى محامٍ للحفاظ على نزاهة مهنتها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    }
+  ]
+}

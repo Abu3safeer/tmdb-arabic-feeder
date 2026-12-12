@@ -1,0 +1,110 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "world-war-ii-behind-enemy-lines-81958050",
+  "netflix_id": "81958050",
+  "netflix_title_en": "World War II: Behind Enemy Lines",
+  "netflix_title_ar": "",
+  "tmdb_tv": 343798,
+  "tmdb_name": "World War II: Behind Enemy Lines",
+  "tmdb_popularity": 6.6232,
+  "tmdb_genres": [
+    "Documentary",
+    "War & Politics"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:10:55+00:00",
+  "show_match": {
+    "how": "search",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 4,
+    "disagree": 0,
+    "comparable": 4,
+    "pairs": 4,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 4,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 4,
+    "mapped": 4
+  },
+  "entries": [
+    {
+      "tmdb_tv": 343798,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 82029382,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "D-Day",
+      "tmdb_name_en": "D-Day",
+      "tmdb_air_date": "2026-12-02",
+      "ar_name": "يوم الإنزال",
+      "ar_overview": "بعد قفزهم بالمظلات في \"يوم الإنزال\" في فرنسا التي يحتلّها النازيون، يجد نخبة مظليّي \"الفرقة 101 المحمولة جوًا\" أنفسهم متفرقين وأقل عددًا فيسعون إلى لمّ شمل قواتهم وتأمين \"كارنتان\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 343798,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 82029383,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Hell's Highway",
+      "tmdb_name_en": "Hell's Highway",
+      "tmdb_air_date": "2026-12-02",
+      "ar_name": "طريق الجحيم",
+      "ar_overview": "تهبط الفرقة 101 المحمولة جوًا في \"هولندا\" ضمن عملية \"ماركت غاردن\"، حيث تتحدى الكمائن الألمانية على \"طريق الجحيم\" لإنقاذ القوات البريطانية المعزولة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 343798,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 82029384,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Battle of the Bulge",
+      "tmdb_name_en": "Battle of the Bulge",
+      "tmdb_air_date": "2026-12-02",
+      "ar_name": "معركة الثغرة",
+      "ar_overview": "بعد إرسال \"النسور الصارخة\" على عجل للدفاع عن \"باستون\" خلال \"معركة الثغرة\"، يصمد أفراد الفرقة تحت حصار وسط برد قارس، فيما تهدّد القوات الألمانية بشطر قوات \"الحلفاء\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 343798,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 82029385,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Eagle's Nest",
+      "tmdb_name_en": "Eagle's Nest",
+      "tmdb_air_date": "2026-12-02",
+      "ar_name": "عشّ النسر",
+      "ar_overview": "مع اقتراب الحرب من نهايتها، تشقّ \"الفرقة 101\" طريقها نحو معقل \"هتلر\" الجبلي \"عشّ النسر\"، فيما تواجه قوات \"الحلفاء\" أدلة مروّعة على جرائم النازيين.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,145 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "the-playlist-81186296",
+  "netflix_id": "81186296",
+  "netflix_title_en": "The Playlist",
+  "netflix_title_ar": "",
+  "tmdb_tv": 210195,
+  "tmdb_name": "The Playlist",
+  "tmdb_popularity": 5.2634,
+  "tmdb_genres": [
+    "Drama"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:07:49+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 6,
+    "disagree": 0,
+    "comparable": 6,
+    "pairs": 6,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 6,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 6,
+    "mapped": 6
+  },
+  "entries": [
+    {
+      "tmdb_tv": 210195,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81238047,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "The Vision",
+      "tmdb_name_en": "The Vision",
+      "tmdb_air_date": "2022-10-13",
+      "ar_name": "الرؤية",
+      "ar_overview": "بعد تحقيق هدف جريء للشركة الناشئة، يواجه المبرمج الذي علّم نفسه بنفسه \"دانيال إيك\" التحدي المتمثّل في حلّ مشكلة القرصنة التي تواجهها صناعة الموسيقى.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 210195,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81238048,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "The Industry",
+      "tmdb_name_en": "The Industry",
+      "tmdb_air_date": "2022-10-13",
+      "ar_name": "الصناعة",
+      "ar_overview": "خلال محاكمة حقوق الطبع والنشر ضد موقع \"بايرت باي\"، يدرك رئيس شركة التسجيلات \"بير سوندين\" أن معارضته للقرصنة قد يكون لها تأثير معاكس.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 210195,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81238049,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "The Law",
+      "tmdb_name_en": "The Law",
+      "tmdb_air_date": "2022-10-13",
+      "ar_name": "القانون",
+      "ar_overview": "تترك محامية واعدة منصبها في شركة محاماة مرموقة لتتعامل مع قضايا \"سبوتيفاي\" القانونية المعقدة وتقف في وجه شركات التسجيلات الكبرى.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 210195,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81238050,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "The Coder",
+      "tmdb_name_en": "The Coder",
+      "tmdb_air_date": "2022-10-13",
+      "ar_name": "المبرمج",
+      "ar_overview": "حين يسأم من وظيفته التي لا مستقبل لها، ينضمّ إلى الفريق مبرمج موهوب، يحمل رؤية مشتركة مع \"دانيال\" حول الإتاحة والاستقلالية، وذلك لحلّ التحديات التقنية التي تواجههم.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 210195,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 81238051,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "The Partner",
+      "tmdb_name_en": "The Partner",
+      "tmdb_air_date": "2022-10-13",
+      "ar_name": "الشريك",
+      "ar_overview": "يستذكر \"مارتن لورنتزون\"، رائد الأعمال غريب الأطوار والشريك المؤسّس لمنصة \"سبوتيفاي\"، أول خمس سنوات من \"دَفع ثمن أخطاء دانيال\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 210195,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 81457400,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "The Artist",
+      "tmdb_name_en": "The Artist",
+      "tmdb_air_date": "2022-10-13",
+      "ar_name": "الفنّانة",
+      "ar_overview": "تعتقد الموسيقية \"بوبي تي\" أنّ نموذج مشروع \"سبوتيفاي\" يستغلّ الفنانين، فتواجه \"دانيال إيك\" في جلسة استماع أمام الكونغرس… وهو أمر قد يقضي على شركته.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

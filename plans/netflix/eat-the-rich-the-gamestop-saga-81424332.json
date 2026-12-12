@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "eat-the-rich-the-gamestop-saga-81424332",
+  "netflix_id": "81424332",
+  "netflix_title_en": "Eat the Rich: The GameStop Saga",
+  "netflix_title_ar": "",
+  "tmdb_tv": 209663,
+  "tmdb_name": "Eat the Rich: The GameStop Saga",
+  "tmdb_popularity": 2.6788,
+  "tmdb_genres": [
+    "Documentary"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:08:52+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 3,
+    "disagree": 0,
+    "comparable": 3,
+    "pairs": 3,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 3,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 3,
+    "mapped": 3
+  },
+  "entries": [
+    {
+      "tmdb_tv": 209663,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81453120,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "I Like The Stock",
+      "tmdb_name_en": "I Like The Stock",
+      "tmdb_air_date": "2022-09-28",
+      "ar_name": "السهم يعجبني",
+      "ar_overview": "في عام 2020، اكتشفت بعض الشركات الناشئة التي تتصف بالجرأة على موقع \"ريديت\" فرصة لتحقيق الثراء سريعًا والقضاء على \"وول ستريت\" من خلال الاستثمار في سلسلة بيع بالتجزئة متداعية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 209663,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81453121,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "To the Moon",
+      "tmdb_name_en": "To the Moon",
+      "tmdb_air_date": "2022-09-28",
+      "ar_name": "إلى القمر",
+      "ar_overview": "يستدرج مستخدمان لـ\"ريديت\" المزيد من الأشخاص للمشاركة في خطّتهما، ويبدأ سعر أسهم شركة \"غيم ستوب\" في الارتفاع بجنون… لكنّ كارثة اقتصادية قد تلوح في الأفق.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 209663,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81453122,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "The Reckoning",
+      "tmdb_name_en": "The Reckoning",
+      "tmdb_air_date": "2022-09-28",
+      "ar_name": "تصفية الحساب",
+      "ar_overview": "بعد ضائقة المراكز المكشوفة، تحوم الشبهات حول أحد مستخدمي \"ريديت\" وتطبيق استثمار يُدعى \"روبن هود\" بسبب علاقتهما بالمؤسّسة المالية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+name: Netflix queue (all verified Netflix plans, self-chaining)
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: tmdb-writer-netflix   # separate from Crunchyroll's tmdb-writer: both sources run at the same time
+  cancel-in-progress: false
+on:
+  workflow_dispatch:
+    inputs:
+      auto_chain: { description: "Start the next run automatically while episodes remain", type: boolean, default: true }
+      max_minutes: { description: "Minutes of editing per run (GitHub job limit is 6 h)", default: "300" }
+      max_episodes: { description: "Stop after this many episodes per run (0 = no limit)", default: "0" }
+      min_delay: { description: "Seconds to wait after each finished save", default: "3" }
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    env:
+      TMDB_USERNAME: ${{ secrets.TMDB_USERNAME }}
+      TMDB_PASSWORD: ${{ secrets.TMDB_PASSWORD }}
+      TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
+      COMMIT_STATE: "1"
+      PYTHONUNBUFFERED: "1"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Install Python deps + Playwright Chromium
+        run: |
+          pip install -r requirements.txt
+          python -m playwright install --with-deps chromium
+      - name: Fill the Netflix queue strictly from the verified plans
+        id: queue
+        run: python3 run_netflix_queue.py --min-delay "${{ inputs.min_delay }}" --max-delay "${{ inputs.min_delay }}" --max-minutes "${{ inputs.max_minutes }}" --max-episodes "${{ inputs.max_episodes }}" --commit-every 50
+      - name: Commit Netflix state back to main (also on partial runs)
+        if: always()
+        run: |
+          git config user.name "tmdb-arabic-feeder[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          python3 build_netflix_dashboard_data.py || echo "netflix dashboard refresh failed (ignored)"
+          git add -- state/netflix_synced.json 2>/dev/null || true
+          [ -f docs/netflix_data.json ] && git add -- docs/netflix_data.json
+          if git diff --cached --quiet; then echo "no state changes"; exit 0; fi
+          git commit -q -m "netflix state: ${{ github.workflow }} run ${{ github.run_id }} [skip ci]"
+          for i in 1 2 3 4 5; do
+            git push -q origin HEAD:main && exit 0
+            sleep $((i * 2))
+            git pull -q --rebase --autostash origin main || git rebase --abort
+          done
+          exit 1
+      - name: Start the next run (self-chaining)
+        if: always() && inputs.auto_chain && steps.queue.outputs.remaining != '' && steps.queue.outputs.remaining != '0' && steps.queue.outputs.filled != '0' && !contains(fromJSON('["login_failed","login_lost","rate_limited","too_many_errors"]'), steps.queue.outputs.stop)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          echo "remaining=${{ steps.queue.outputs.remaining }} stop=${{ steps.queue.outputs.stop }} -> dispatching next run"
+          gh workflow run run_netflix_queue.yml --repo "${{ github.repository }}" --ref main \
+            -f auto_chain=true -f max_minutes="${{ inputs.max_minutes }}" \
+            -f max_episodes="${{ inputs.max_episodes }}" -f min_delay="${{ inputs.min_delay }}"

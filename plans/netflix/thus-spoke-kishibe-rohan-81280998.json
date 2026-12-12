@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "thus-spoke-kishibe-rohan-81280998",
+  "netflix_id": "81280998",
+  "netflix_title_en": "Thus Spoke Kishibe Rohan",
+  "netflix_title_ar": "",
+  "tmdb_tv": 118443,
+  "tmdb_name": "Thus Spoke Kishibe Rohan",
+  "tmdb_popularity": 8.0146,
+  "tmdb_genres": [
+    "Mystery",
+    "Animation"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:08:13+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 4,
+    "disagree": 0,
+    "comparable": 4,
+    "pairs": 4,
+    "method": "english_title"
+  },
+  "stats": {
+    "to_fill": 4,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 4,
+    "mapped": 4
+  },
+  "entries": [
+    {
+      "tmdb_tv": 118443,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81281001,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Millionaire Village",
+      "tmdb_name_en": "Episode 5: Millionaire Village",
+      "tmdb_air_date": "2017-09-20",
+      "ar_name": "",
+      "ar_overview": "يرافق \"روهان\" المحرّرة التي يعمل معها إلى قرية جبلية مليئة بفيلات فاخرة بعدما تتلقّى دعوة لم تخطر على بالها لشراء منزل هناك.",
+      "match_method": "english_title",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 118443,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81281000,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Mutsu-kabe Hill",
+      "tmdb_name_en": "Episode 2: Mutsu-kabe Hill",
+      "tmdb_air_date": "2018-07-19",
+      "ar_name": "",
+      "ar_overview": "يتوسّل \"روهان\" المفلس إلى المحرّر أن يأخذ دفعة مقدّمة من أجره، مؤكدًا أنّ الأرض التي ابتاعها لإجراء دراسات عن قصّته لم تكن استثمارًا مهدرًا.",
+      "match_method": "english_title",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 118443,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81281003,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "At a Confessional",
+      "tmdb_name_en": "Episode 16: At a Confessional",
+      "tmdb_air_date": "2020-03-25",
+      "ar_name": "",
+      "ar_overview": "يروي \"روهان\" قصّة الاعتراف المريع الذي سمعه بالصدفة في إحدى كنائس \"البندقية\".",
+      "match_method": "english_title",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 118443,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81281002,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "The Run",
+      "tmdb_name_en": "Episode 9: The Run",
+      "tmdb_air_date": "2020-03-25",
+      "ar_name": "",
+      "ar_overview": "بعد التعرّض لإصابات خطيرة في اليد، يلوم \"روهان\" نفسه بسبب خوض منافسة حمقاء ضدّ عارض أزياء في الصالة الرياضية للفندق.",
+      "match_method": "english_title",
+      "fill": [
+        "overview"
+      ]
+    }
+  ]
+}

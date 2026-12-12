@@ -1,0 +1,325 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "the-life-and-movies-of-ersan-kuneri-81316610",
+  "netflix_id": "81316610",
+  "netflix_title_en": "The Life and Movies of Erşan Kuneri",
+  "netflix_title_ar": "",
+  "tmdb_tv": 197679,
+  "tmdb_name": "The Life and Movies of Erşan Kuneri",
+  "tmdb_popularity": 6.2563,
+  "tmdb_genres": [
+    "Comedy"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:08:27+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 16,
+    "disagree": 0,
+    "comparable": 16,
+    "pairs": 16,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 16,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 16,
+    "mapped": 16
+  },
+  "entries": [
+    {
+      "tmdb_tv": 197679,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81346882,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Dry Murad",
+      "tmdb_name_en": "Dry Murad",
+      "tmdb_air_date": "2022-05-13",
+      "ar_name": "مراد الناشف",
+      "ar_overview": "بعد شعوره بالملل من اتّجاهه المعتاد، يقرّر \"أرشان\" صنع فيلم حركة تاريخي مركّب بشخصية رئيسية تُدعى \"مراد الناشف\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 197679,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81346883,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "The Midwife's Hunt",
+      "tmdb_name_en": "The Midwife's Hunt",
+      "tmdb_air_date": "2022-05-13",
+      "ar_name": "ابن القابلة",
+      "ar_overview": "مع تحضيرات \"أرشان\" لفيلم الرعب \"ابن القابلة\"، يكتشف مرطبان خيار مخلّل ملعونًا يخص \"أليف\"، فيخطّط لإخافتها بجلسة تحضير أرواح مقنعة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 197679,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81346884,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Cooperative Kemal",
+      "tmdb_name_en": "Cooperative Kemal",
+      "tmdb_air_date": "2022-05-13",
+      "ar_name": "كمال الجماعي",
+      "ar_overview": "يصوّر طاقم العمل فيلمًا دراميًّا تدور أحداثه في قرية أناضولية، ويؤدّي \"أرشان\" دور معلّم زائر يُدعى \"كمال الجماعي\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 197679,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81346885,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Bad Stuff",
+      "tmdb_name_en": "Bad Stuff",
+      "tmdb_air_date": "2022-05-13",
+      "ar_name": "بضاعة سيّئة",
+      "ar_overview": "يتعارك الطاقم على آلة ألعاب فيديو، فيتصدّر عناوين الصحف. ويتألّق \"أرشان\" في فيلم \"بضاعة سيّئة\" الذي يحثّ الشعب على الإقلاع عن المخدّرات.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 197679,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 81346886,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Faqbadi",
+      "tmdb_name_en": "Faqbadi",
+      "tmdb_air_date": "2022-05-13",
+      "ar_name": "فقبادي",
+      "ar_overview": "تصبح \"أليف\" مخطوبة لمُخرج إيراني قَدِم إلى \"إسطنبول\" لصنع فيلم، ويؤدّي \"أرشان\" دور معالج ودجّال رحّالة يُدعى \"فقبادي\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 197679,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 81346887,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "Blue Box",
+      "tmdb_name_en": "Blue Box",
+      "tmdb_air_date": "2022-05-13",
+      "ar_name": "الصندوق الأزرق",
+      "ar_overview": "يتحمّس \"تومتوم\" لأداء دور بطل خارق في لباس مطّاطي، فينتهي به المطاف في زيّ قملة، ويتخيّل \"أرشان\" فيلمًا لعام 2022 بتقنية \"الصندوق الأزرق\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 197679,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 81346888,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "Er-Man",
+      "tmdb_name_en": "Er-Man",
+      "tmdb_air_date": "2022-05-13",
+      "ar_name": "إيرمان",
+      "ar_overview": "تتواصل ملحمة البطل الخارق ذي الرداء، فيُغرم \"إيرمان\" بمراسلة صحفية تُدعى \"لالي\" لكنه يواجه اعتراضًا من والده الذي يأمره بالزواج من \"سونغول\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 197679,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 81346889,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "Couldn't Get Enough",
+      "tmdb_name_en": "Couldn't Get Enough",
+      "tmdb_air_date": "2022-05-13",
+      "ar_name": "لا يمكنني الاكتفاء",
+      "ar_overview": "تعصف اضطرابات مالية بـ\"أرشان\" بعد فشل فيلمه في السينما فيحاول تعويض خسارته بـ\"لا يمكنني الاكتفاء\"، فيلم ميلودرامي محرّك للمشاعر ومثير للحزن.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 197679,
+      "season": 2,
+      "episode": 1,
+      "netflix_episode_id": 81625948,
+      "nf_season": 2,
+      "nf_episode": 1,
+      "nf_title_en": "A Bad Path - Prostitution",
+      "tmdb_name_en": "A Bad Path - Prostitution",
+      "tmdb_air_date": "2024-10-10",
+      "ar_name": "طريق الضلال: الدعارة",
+      "ar_overview": "يشقّ \"أرشان\" طريقه في هذا المجال بإصداره الجزء المتمم الأول له، وهو الجزء الثاني من سلسلة \"بضاعة سيّئة\" حول الشرطي الرفيق.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 197679,
+      "season": 2,
+      "episode": 2,
+      "netflix_episode_id": 81625949,
+      "nf_season": 2,
+      "nf_episode": 2,
+      "nf_title_en": "Time to Slide",
+      "tmdb_name_en": "Time to Slide",
+      "tmdb_air_date": "2024-10-10",
+      "ar_name": "حان وقت الانزلاق",
+      "ar_overview": "حين يتعرّف \"أرشان\" على ابنه المفقود منذ فترة طويلة في إحدى تجارب الأداء، يختاره على الفور للعمل في فيلم كوميدي قادم تدور أحداثه في منتجع للتزلج على الجليد.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 197679,
+      "season": 2,
+      "episode": 3,
+      "netflix_episode_id": 81625950,
+      "nf_season": 2,
+      "nf_episode": 3,
+      "nf_title_en": "Pastry Job",
+      "tmdb_name_en": "Pastry Job",
+      "tmdb_air_date": "2024-10-10",
+      "ar_name": "مهمة في متجر معجنات",
+      "ar_overview": "يركز \"أرشان\" والرجال المشاركون في البطولة على جانبهم الأنثوي بعد تمثيلهم متخفّين في أدوار نساء في فيلم السرقة المطلقة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 197679,
+      "season": 2,
+      "episode": 4,
+      "netflix_episode_id": 81625951,
+      "nf_season": 2,
+      "nf_episode": 4,
+      "nf_title_en": "Wrapped Up: Yaprak",
+      "tmdb_name_en": "Wrapped Up: Yaprak",
+      "tmdb_air_date": "2024-10-10",
+      "ar_name": "ورق عنب: يبرق",
+      "ar_overview": "سعيًا وراء جذب جماهير أكثر رقيًا، يؤدي \"أرشان\" الدور الذي يمثل التحدي الأكبر له حتى الآن في فيلم درامي مقتبس من رواية معروفة مرموقة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 197679,
+      "season": 2,
+      "episode": 5,
+      "netflix_episode_id": 81625952,
+      "nf_season": 2,
+      "nf_episode": 5,
+      "nf_title_en": "Bitter Father",
+      "tmdb_name_en": "Bitter Father",
+      "tmdb_air_date": "2024-10-10",
+      "ar_name": "الأب المجروح",
+      "ar_overview": "في حدث استثنائي يمثل التغيير الأول في مجاله، يؤدي \"أرشان\" دور الأب في فيلم عائلي كلاسيكي مؤثر، من بطولة \"مامي\" في دور الكابتن \"هزير\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 197679,
+      "season": 2,
+      "episode": 6,
+      "netflix_episode_id": 81625953,
+      "nf_season": 2,
+      "nf_episode": 6,
+      "nf_title_en": "Stage Dust",
+      "tmdb_name_en": "Stage Dust",
+      "tmdb_air_date": "2024-10-10",
+      "ar_name": "غبار المسرح",
+      "ar_overview": "يتذكر \"أرشان\" عرضه المسرحي المفضل في أحد الملاهي، مع نظرة مأساوية على كواليس التدريبات التي سبقت الأمسية الافتتاحية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 197679,
+      "season": 2,
+      "episode": 7,
+      "netflix_episode_id": 81625954,
+      "nf_season": 2,
+      "nf_episode": 7,
+      "nf_title_en": "This Stingy Life",
+      "tmdb_name_en": "This Stingy Life",
+      "tmdb_air_date": "2024-10-10",
+      "ar_name": "هذه الحياة المؤلمة",
+      "ar_overview": "يُرفع الستار وتقدّم رقصة \"هذه الحياة المؤلمة\" أمام جماهير المسرح مباشرة في عرض موسيقي مذهل برقصات متقنة يمتد لليلة واحدة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 197679,
+      "season": 2,
+      "episode": 8,
+      "netflix_episode_id": 81625955,
+      "nf_season": 2,
+      "nf_episode": 8,
+      "nf_title_en": "Sugar Pasha",
+      "tmdb_name_en": "Sugar Pasha",
+      "tmdb_air_date": "2024-10-10",
+      "ar_name": "سكر باشا",
+      "ar_overview": "يروي \"أرشان\" قصة تجسيد فيلم \"شوغر باشا\" المفضّل لدى الجماهير، والشخص الذي سُرق النصّ منه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

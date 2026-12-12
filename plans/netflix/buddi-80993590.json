@@ -1,0 +1,128 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "buddi-80993590",
+  "netflix_id": "80993590",
+  "netflix_title_en": "Buddi",
+  "netflix_title_ar": "",
+  "tmdb_tv": 100746,
+  "tmdb_name": "Buddi",
+  "tmdb_popularity": 3.0559,
+  "tmdb_genres": [
+    "Kids",
+    "Animation"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:06:41+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 5,
+    "disagree": 0,
+    "comparable": 5,
+    "pairs": 5,
+    "method": "english_title"
+  },
+  "stats": {
+    "to_fill": 5,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 16,
+    "mapped": 5
+  },
+  "entries": [
+    {
+      "tmdb_tv": 100746,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 81027544,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Puzzle / Maze",
+      "tmdb_name_en": "Puzzle",
+      "tmdb_air_date": "2020-03-20",
+      "ar_name": "أحجية الصور \\ المتاهة",
+      "ar_overview": "يحلّ الأصحاب لغز بعض الأشياء الغريبة المتناثرة. وتتسبّب متاهة كبيرة في إحباطهم، ثم يحظون بمتعة رائعة في النهاية.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 100746,
+      "season": 1,
+      "episode": 9,
+      "netflix_episode_id": 81027545,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Gooey Ball / Rocks",
+      "tmdb_name_en": "Gooey Ball",
+      "tmdb_air_date": "2020-03-20",
+      "ar_name": "الكرة اللزجة \\ الصخور",
+      "ar_overview": "يحقّق الأصحاب الفضوليّون في أمر شيء غريب مُطيّن يتدحرج بالقرب منهم. وبعد ذلك، ترشد صخرة ملوّنة راقصة الأصدقاء إلى كهف العجائب.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 100746,
+      "season": 1,
+      "episode": 15,
+      "netflix_episode_id": 81027549,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "Little Bug / Paint",
+      "tmdb_name_en": "Little Bug",
+      "tmdb_air_date": "2020-03-20",
+      "ar_name": "اليرقة الصغيرة \\ أرض الألوان",
+      "ar_overview": "ينشغل الأصحاب بالشهية الشرهة لحشرة صغيرة وكذلك مفاجأة مدهشة. وحين يجدون طلاءً، يأخذ كلّ منهم دوره في إحداث فوضًى ممتعة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 100746,
+      "season": 2,
+      "episode": 12,
+      "netflix_episode_id": 81027555,
+      "nf_season": 2,
+      "nf_episode": 6,
+      "nf_title_en": "Star / Mudcake",
+      "tmdb_name_en": "Mudcake",
+      "tmdb_air_date": "2020-09-11",
+      "ar_name": "النجم \\ كعكة الطين",
+      "ar_overview": "يشعر نجم بالخوف بعد سقوطه من السماء، فيساعده الأصحاب في العودة إلى موطنه. ولاحقًا، يسوء شجارٌ بالطين حين تنجرح المشاعر.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 100746,
+      "season": 2,
+      "episode": 15,
+      "netflix_episode_id": 81027557,
+      "nf_season": 2,
+      "nf_episode": 8,
+      "nf_title_en": "Snow",
+      "tmdb_name_en": "Snow",
+      "tmdb_air_date": "2020-09-11",
+      "ar_name": "الثلج",
+      "ar_overview": "يرشد رجل ثلج سحري ودود \"الأصحاب\" عبر أرض عجائب شتوية، حيث يجدون بركة متجمدة يتزلجون عليها وبيتًا جليديًا مريحًا يتأملون النجوم من داخله.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

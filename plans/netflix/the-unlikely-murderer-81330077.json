@@ -1,0 +1,122 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "the-unlikely-murderer-81330077",
+  "netflix_id": "81330077",
+  "netflix_title_en": "The Unlikely Murderer",
+  "netflix_title_ar": "",
+  "tmdb_tv": 132316,
+  "tmdb_name": "The Unlikely Murderer",
+  "tmdb_popularity": 3.3127,
+  "tmdb_genres": [
+    "Drama"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:08:30+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 0,
+    "disagree": 0,
+    "comparable": 0,
+    "pairs": 5,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 5,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 5,
+    "mapped": 5
+  },
+  "entries": [
+    {
+      "tmdb_tv": 132316,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81351038,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Episode 1",
+      "tmdb_name_en": "Episode 1",
+      "tmdb_air_date": "2021-11-05",
+      "ar_name": "",
+      "ar_overview": "بعد وقت قصير من اغتيال \"بالمه\"، يبدأ \"إنغستروم\" سعيه إلى جذب الانتباه كشاهد في مسرح الجريمة، ويتعرقل التحقيق بسبب انقسامات بين رجال الشرطة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 132316,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81351039,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Episode 2",
+      "tmdb_name_en": "Episode 2",
+      "tmdb_air_date": "2021-11-05",
+      "ar_name": "",
+      "ar_overview": "بعد إدراكه أنّ قصّة \"إنغستروم\" غير منطقية، يحاول \"إيرفيل\" تشديد الخناق عليه. وبعد عقود من جريمة القتل، يبدأ صحفيّ إعادة التحقيق في القضية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 132316,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81351040,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Episode 3",
+      "tmdb_name_en": "Episode 3",
+      "tmdb_air_date": "2021-11-05",
+      "ar_name": "",
+      "ar_overview": "تكشف أساليب \"إيرفيل\" النظامية عن المزيد من الأدلّة التي تدين \"إنغستروم\"، ولكن تعنّت \"هولمير\" وضيق أفقه يأخذان المحقّقين إلى طريق مسدود.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 132316,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81351041,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Episode 4",
+      "tmdb_name_en": "Episode 4",
+      "tmdb_air_date": "2021-11-05",
+      "ar_name": "",
+      "ar_overview": "تعتقل الشرطة مشتبهًا به ظلمًا، ويستمرّ \"إنغستروم\" الذي يسعى لمزيد من الانتباه في التحدّث علنًا، ويحاول \"توماس\" إثبات صلة \"إنغستروم\" بالمسدس.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 132316,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 81351042,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Episode 5",
+      "tmdb_name_en": "Episode 5",
+      "tmdb_air_date": "2021-11-05",
+      "ar_name": "",
+      "ar_overview": "تتدهور صحّة \"إنغستروم\" النفسية وتنهار حياته. وبعد سنوات، يعيد مدّعٍ عامّ النظر في القضية ويصدر إعلانًا مهمًّا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    }
+  ]
+}

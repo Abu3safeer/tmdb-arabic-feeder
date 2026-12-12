@@ -1,0 +1,146 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "alias-grace-80119411",
+  "netflix_id": "80119411",
+  "netflix_title_en": "Alias Grace",
+  "netflix_title_ar": "",
+  "tmdb_tv": 72615,
+  "tmdb_name": "Alias Grace",
+  "tmdb_popularity": 7.1274,
+  "tmdb_genres": [
+    "Crime",
+    "Drama"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:05:18+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 0,
+    "disagree": 0,
+    "comparable": 0,
+    "pairs": 6,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 6,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 6,
+    "mapped": 6
+  },
+  "entries": [
+    {
+      "tmdb_tv": 72615,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 80119801,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Part 1",
+      "tmdb_name_en": "Part 1",
+      "tmdb_air_date": "2017-09-25",
+      "ar_name": "جزء 1",
+      "ar_overview": "يصل الطبيب الأمريكي الشاب \"سايمون جوردان\" إلى إصلاحية \"كينغستون\" في كندا لدراسة العقل المحيّر للقاتلة المُدانة... \"غريس ماركس\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 72615,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 80119802,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Part 2",
+      "tmdb_name_en": "Part 2",
+      "tmdb_air_date": "2017-10-02",
+      "ar_name": "جزء 2",
+      "ar_overview": "تشارك \"غريس\" توقعات قارئة كفّ مريعة لمستقبلها وتتذكر مصير صديقتها \"ماري ويتني\"، تلك الفتاة التي كانت مفعمة بالحيوية وحبّ الحياة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 72615,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 80119803,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Part 3",
+      "tmdb_name_en": "Part 3",
+      "tmdb_air_date": "2017-10-09",
+      "ar_name": "جزء 3",
+      "ar_overview": "تتصارع \"غريس\" مع سرّ مُريع. ولاحقًا، تقابل مدبرة المنزل الجميلة \"نانسي مونتغومري\" التي ستغيّر مجرى حياتها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 72615,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 80119804,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Part 4",
+      "tmdb_name_en": "Part 4",
+      "tmdb_air_date": "2017-10-16",
+      "ar_name": "جزء 4",
+      "ar_overview": "يغوص دكتور \"جوردان\" عميقًا في ذكريات \"غريس\" ليعرف المزيد عن \"جيمس ماكديرموت\"، وهو حرفي حاد المزاج ساعد اعترافه على إدانتها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 72615,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 80119805,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Part 5",
+      "tmdb_name_en": "Part 5",
+      "tmdb_air_date": "2017-10-23",
+      "ar_name": "جزء 5",
+      "ar_overview": "تتذكر \"غريس\" يوم وقوع الجرائم بمزيد من التفاصيل بمجرّد تهديد شخص مألوف من ماضيها بإفساد كل ما كان يعمل دكتور \"جوردان\" من أجله.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 72615,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 80119806,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "Part 6",
+      "tmdb_name_en": "Part 6",
+      "tmdb_air_date": "2017-10-30",
+      "ar_name": "جزء 6",
+      "ar_overview": "بعد التحدث مع محامي \"غريس\" في تورونتو، يعود دكتور \"جوردان\" إلى الإصلاحية بدافع الشك لمراقبة \"تجربة\" دكتور \"دوبونت\" غير التقليدية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

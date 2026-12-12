@@ -1,0 +1,93 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "mighty-little-bheem-kite-festival-81273728",
+  "netflix_id": "81273728",
+  "netflix_title_en": "Mighty Little Bheem: Kite Festival",
+  "netflix_title_ar": "",
+  "tmdb_tv": 116215,
+  "tmdb_name": "Mighty Little Bheem: Kite Festival",
+  "tmdb_popularity": 0.9302,
+  "tmdb_genres": [
+    "Animation",
+    "Comedy",
+    "Kids"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:08:10+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 3,
+    "disagree": 0,
+    "comparable": 3,
+    "pairs": 3,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 3,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 3,
+    "mapped": 3
+  },
+  "entries": [
+    {
+      "tmdb_tv": 116215,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81273730,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "The Mighty Bulls",
+      "tmdb_name_en": "The Mighty Bulls",
+      "tmdb_air_date": "2021-01-08",
+      "ar_name": "الثيران القويّة",
+      "ar_overview": "عندما تستعرض أضخم ثيران القرية قوّتها، هل يستطيع \"فهيم\" مساعدة صديقه العجل في إبهار الجمهور أيضًا؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 116215,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81273731,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Master Chef Bheem",
+      "tmdb_name_en": "Master Chef Bheem",
+      "tmdb_air_date": "2021-01-08",
+      "ar_name": "فهيم كبير الطهاة",
+      "ar_overview": "يطهو سكّان البلدة الطعام من أجل المهرجان، فيرغب \"فهيم\" في التباهي بمهاراته في الطهي أيضًا… لكنّه قد يحتاج إلى بعض التدخّل الإلهي.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 116215,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81273732,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "The Peacock Kite",
+      "tmdb_name_en": "The Peacock Kite",
+      "tmdb_air_date": "2021-01-08",
+      "ar_name": "طائرة الطاووس الورقية",
+      "ar_overview": "عندما يُطلق الأصدقاء والأُسر طائراتهم الورقية لتحلّق في السماء، يلمح \"فهيم\" طائرة مميّزة جميلة… تُرى مَن يكون صاحبها؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

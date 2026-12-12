@@ -1,0 +1,123 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "who-killed-little-gregory-80222157",
+  "netflix_id": "80222157",
+  "netflix_title_en": "Who Killed Little Gregory?",
+  "netflix_title_ar": "",
+  "tmdb_tv": 95637,
+  "tmdb_name": "Who Killed Little Gregory?",
+  "tmdb_popularity": 1.198,
+  "tmdb_genres": [
+    "Documentary",
+    "Crime"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:06:15+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 0,
+    "disagree": 0,
+    "comparable": 0,
+    "pairs": 5,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 5,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 5,
+    "mapped": 5
+  },
+  "entries": [
+    {
+      "tmdb_tv": 95637,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 80231627,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Episode 1",
+      "tmdb_name_en": "Episode 1",
+      "tmdb_air_date": "2019-11-20",
+      "ar_name": "",
+      "ar_overview": "بعد العثور على طفل قتيل في أحد الأنهار، تركّز الشرطة تحقيقاتها على التهديدات الشخصية المجهولة التي تعرّض لها والديه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 95637,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 80231628,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Episode 2",
+      "tmdb_name_en": "Episode 2",
+      "tmdb_air_date": "2019-11-20",
+      "ar_name": "",
+      "ar_overview": "بينما تتحوّل الشكوك نحو أحد أقارب الضحية، تتراجع فتاة كان من المفترض أنها من الشهود عن إفاداتها، مما يزيد سير التحقيق تعقيدًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 95637,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 80231629,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Episode 3",
+      "tmdb_name_en": "Episode 3",
+      "tmdb_air_date": "2019-11-20",
+      "ar_name": "",
+      "ar_overview": "يبدأ فريق جديد من المحققين البحث عن قاتل \"غريغوري\" من جديد، فيما تدخل \"كريستين\"، والدة الضحية، دائرة الاتهام.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 95637,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 80231630,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Episode 4",
+      "tmdb_name_en": "Episode 4",
+      "tmdb_air_date": "2019-11-20",
+      "ar_name": "",
+      "ar_overview": "فيما لا تزال \"كريستين\"، التي تنتظر مولودًا، تترنّح إثر فعل \"جان ماري\" الصادم، يزداد تشويه صورتها في الصحافة وأمام الرأي العام.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 95637,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 80235085,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Episode 5",
+      "tmdb_name_en": "Episode 5",
+      "tmdb_air_date": "2019-11-20",
+      "ar_name": "",
+      "ar_overview": "تُسنَد القضية إلى قاضٍ جديد، لكنّ محاولاته الدؤوبة للوصول إلى الحقيقة تُقوّضها سلسلة من الزلات... فهل سنعرف الحقيقة أم أنها دُفنت مع الضحية؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    }
+  ]
+}

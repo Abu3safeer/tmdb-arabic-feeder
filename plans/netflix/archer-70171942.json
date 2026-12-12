@@ -1,0 +1,2343 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "archer-70171942",
+  "netflix_id": "70171942",
+  "netflix_title_en": "Archer",
+  "netflix_title_ar": "",
+  "tmdb_tv": 10283,
+  "tmdb_name": "Archer",
+  "tmdb_popularity": 75.6615,
+  "tmdb_genres": [
+    "Comedy",
+    "Action & Adventure",
+    "Animation"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:04:15+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 128,
+    "disagree": 0,
+    "comparable": 128,
+    "pairs": 128,
+    "method": "english_title"
+  },
+  "stats": {
+    "to_fill": 128,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 143,
+    "mapped": 128
+  },
+  "entries": [
+    {
+      "tmdb_tv": 10283,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 70138593,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Pilot: Mole Hunt",
+      "tmdb_name_en": "Mole Hunt",
+      "tmdb_air_date": "2009-09-17",
+      "ar_name": "اختبار: مطاردة الجاسوس",
+      "ar_overview": "أثناء بحث زملائه عن جاسوس في صفوفهم، يخترق \"آرتشر\" حواسيب الوكالة لإخفاء بعض التناقضات في حسابات مصروفاته.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 10283,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 70138594,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Training Day",
+      "tmdb_name_en": "Training Day",
+      "tmdb_air_date": "2010-01-14",
+      "ar_name": "يوم التدريب",
+      "ar_overview": "مع اكتشافها أن \"لانا\" لا تزال ترغب في \"أرتشر\"، تعين \"مالوري\" المحاسب \"سيريل\" كأحدث المنضمين لكوكبة العملاء الميدانيين.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 10283,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 70138596,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Diversity Hire",
+      "tmdb_name_en": "Diversity Hire",
+      "tmdb_air_date": "2010-01-21",
+      "ar_name": "توظيفٌ متنوع الانتماء",
+      "ar_overview": "تعيّن الوكالة عميلًا جذابًا بسبب انتمائه لإحدى الأقليات، ويكون ظهوره الأول رائعًا… لكن \"آرتشر\" يشكّ في دوافعه الخفية.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 10283,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 70138595,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Killing Utne",
+      "tmdb_name_en": "Killing Utne",
+      "tmdb_air_date": "2010-01-28",
+      "ar_name": "قتل أتني",
+      "ar_overview": "تقيم \"مالوري\" حفل بسيط لتبادل الحديث مع موظف الأمم المتحدة رفيع المستوى \"تورفالد أتنى\"، فيما توشك مجموعة من القتلة على اغتياله.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 10283,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 70138597,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Honeypot",
+      "tmdb_name_en": "Honeypot",
+      "tmdb_air_date": "2010-02-04",
+      "ar_name": "وعاء العسل",
+      "ar_overview": "في محاولة لاسترداد شريط فيديو فاضح من أحد المبتزين، يتلقى \"أرتشر\" تكليفًا من \"مالوري\" بإغراء الجاني وهو عميل سري كوبي مثلي الميول.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 10283,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 70138598,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "Skorpio",
+      "tmdb_name_en": "Skorpio",
+      "tmdb_air_date": "2010-02-11",
+      "ar_name": "سكوربيو",
+      "ar_overview": "تسافر \"لانا\" إلى جنة استوائية للقضاء على تاجر أسلحة، لكنها تقع رهينة، بينما \"مالوري\" غارقة في حب عشيقها من المخابرات الروسية.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 10283,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 70138599,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "Skytanic",
+      "tmdb_name_en": "Skytanic",
+      "tmdb_air_date": "2010-02-18",
+      "ar_name": "المركبة تانيك",
+      "ar_overview": "تنكشف مؤامرة خطيرة عند الاستعانة بـ\"آرتشر\" وزملائه للبحث عن قنبلة يهدد وجودها بنسف منطاد فاخر.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 10283,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 70138600,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "The Rock",
+      "tmdb_name_en": "The Rock",
+      "tmdb_air_date": "2010-03-04",
+      "ar_name": "الصخرة",
+      "ar_overview": "عندما تتفوق \"أودين\" على الوكالة مرة أخرى، يتفق \"آرتشر\" و\"لانا\" على الانتقام منها بسرقة ماسة ثمينة تخص أفضل عملائها.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 10283,
+      "season": 1,
+      "episode": 9,
+      "netflix_episode_id": 70138601,
+      "nf_season": 1,
+      "nf_episode": 9,
+      "nf_title_en": "Job Offer",
+      "tmdb_name_en": "Job Offer",
+      "tmdb_air_date": "2010-03-11",
+      "ar_name": "عرض عمل",
+      "ar_overview": "تحاول \"مالوري\" استعادة \"آرتشر\" بعد مغادرته الوكالة للالتحاق بـ\"أودين\"، بينما تسعى \"لانا\" لنيل الوظيفة لنفسها.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 10283,
+      "season": 1,
+      "episode": 10,
+      "netflix_episode_id": 70138602,
+      "nf_season": 1,
+      "nf_episode": 10,
+      "nf_title_en": "Dial M for Mother",
+      "tmdb_name_en": "Dial M for Mother",
+      "tmdb_air_date": "2010-03-18",
+      "ar_name": "اتصل بأُمك",
+      "ar_overview": "يخوض \"آرتشر\" و\"مالوري\" جدالًا عنيفًا حول هوية والده، و\"لانا\" تقرر الانتقام من \"سيريل\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 10283,
+      "season": 2,
+      "episode": 1,
+      "netflix_episode_id": 70225764,
+      "nf_season": 2,
+      "nf_episode": 1,
+      "nf_title_en": "Swiss Miss",
+      "tmdb_name_en": "Swiss Miss",
+      "tmdb_air_date": "2011-01-27",
+      "ar_name": "الآنسة السويسرية",
+      "ar_overview": "يذهب \"آرتشر\" إلى منتجع سويسري ليحمي ابنة ملياردير، وسرعان ما يكتشف أن الفتاة على استعداد لفعل أي شيء لإغوائه.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 10283,
+      "season": 2,
+      "episode": 2,
+      "netflix_episode_id": 70225765,
+      "nf_season": 2,
+      "nf_episode": 2,
+      "nf_title_en": "A Going Concern",
+      "tmdb_name_en": "A Going Concern",
+      "tmdb_air_date": "2011-02-03",
+      "ar_name": "قلق مستمر",
+      "ar_overview": "فقدت \"مالوري\" كل مالها في عملية احتيال، وتنوي بيع الوكالة إلى منظمة \"أودن\"، ويذهب \"آرتشر\" وزملاؤه لمنعها من ذلك.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 10283,
+      "season": 2,
+      "episode": 3,
+      "netflix_episode_id": 70225766,
+      "nf_season": 2,
+      "nf_episode": 3,
+      "nf_title_en": "Blood Test",
+      "tmdb_name_en": "Blood Test",
+      "tmdb_air_date": "2011-02-10",
+      "ar_name": "تحليل دم",
+      "ar_overview": "عندما تدّعي بائعة الهوى المفضلة لديه أنه والد طفلها، لا يألو \"آرتشر\" جهدًا للتلاعب بنتائج اختبار الأبوة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 10283,
+      "season": 2,
+      "episode": 4,
+      "netflix_episode_id": 70225767,
+      "nf_season": 2,
+      "nf_episode": 4,
+      "nf_title_en": "Pipeline Fever",
+      "tmdb_name_en": "Pipeline Fever",
+      "tmdb_air_date": "2011-02-17",
+      "ar_name": "حُمى الأُنبوب",
+      "ar_overview": "ترسل الوكالة \"آرتشر\" و\"لانا\" إلى مستنقعات ولاية \"لويزيانا\" لحماية خط أنابيب الغاز الطبيعي من عصابة إرهابية بيئية تعتزم تدميره.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 10283,
+      "season": 2,
+      "episode": 5,
+      "netflix_episode_id": 70225768,
+      "nf_season": 2,
+      "nf_episode": 5,
+      "nf_title_en": "The Double Deuce",
+      "tmdb_name_en": "The Double Deuce",
+      "tmdb_air_date": "2011-02-24",
+      "ar_name": "الاثنان والعشرون",
+      "ar_overview": "عندما يكتشف \"وودهاوس\" أن صديقه القديم في الجيش قد قتل، يتأهب \"آرتشر\" لحماية خادمه ومعرفة القاتل، كل هذا إلى جانب رعاية الطفل \"سيموس\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 10283,
+      "season": 2,
+      "episode": 6,
+      "netflix_episode_id": 70225769,
+      "nf_season": 2,
+      "nf_episode": 6,
+      "nf_title_en": "Tragical History",
+      "tmdb_name_en": "Tragical History",
+      "tmdb_air_date": "2011-03-03",
+      "ar_name": "تاريخ مأساوي",
+      "ar_overview": "أملاً في القضاء على ما يشيع عن فشله، يقوم \"سيريل\" سرًا بتحميل فيروس على حواسيب الوكالة، ثم يهزمه بعدها كي يصبح بطلاً.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 10283,
+      "season": 2,
+      "episode": 7,
+      "netflix_episode_id": 70225770,
+      "nf_season": 2,
+      "nf_episode": 7,
+      "nf_title_en": "Movie Star",
+      "tmdb_name_en": "Movie Star",
+      "tmdb_air_date": "2011-03-10",
+      "ar_name": "نجم الفيلم",
+      "ar_overview": "عندما تقضي ممثلة وقتها مع الوكلاء للتحضير من أجل دور ستقدمه، تزيد نجوميتها من تفكك العلاقات الذي تعاني منه الوكالة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 10283,
+      "season": 2,
+      "episode": 8,
+      "netflix_episode_id": 70225771,
+      "nf_season": 2,
+      "nf_episode": 8,
+      "nf_title_en": "Stage Two",
+      "tmdb_name_en": "Stage Two",
+      "tmdb_air_date": "2011-03-17",
+      "ar_name": "المرحلة الثانية",
+      "ar_overview": "بعد أن يكتشف أنه يجب عليه الخضوع لجراحة سرطان الثدي، يحاول \"آرتشر\" تعويض \"لانا\" وزملائه الآخرين في الوكالة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 10283,
+      "season": 2,
+      "episode": 9,
+      "netflix_episode_id": 70225772,
+      "nf_season": 2,
+      "nf_episode": 9,
+      "nf_title_en": "Placebo Effect",
+      "tmdb_name_en": "Placebo Effect",
+      "tmdb_air_date": "2011-03-24",
+      "ar_name": "الدواء الوهمي",
+      "ar_overview": "يغضب \"آرتشر\" بشدة عندما يكتشف أن العقاقير المضادة للسرطان التي أخذها زائفة، ويشن حربًا شعواء ضد المسؤولين المحتالين.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 10283,
+      "season": 2,
+      "episode": 10,
+      "netflix_episode_id": 70225773,
+      "nf_season": 2,
+      "nf_episode": 10,
+      "nf_title_en": "El Secuestro",
+      "tmdb_name_en": "El Secuestro",
+      "tmdb_air_date": "2011-03-31",
+      "ar_name": "الاختطاف",
+      "ar_overview": "يأخذ الخاطفون \"بام\" بالخطأ بدلاً من \"شيريل/ كارول\" وتتوقف الوكالة عن العمل، وتكتشف العصابة أمرًا مفاجئًا حول \"شيريل/ كارول\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 10283,
+      "season": 2,
+      "episode": 11,
+      "netflix_episode_id": 70225774,
+      "nf_season": 2,
+      "nf_episode": 11,
+      "nf_title_en": "Jeu Monégasque",
+      "tmdb_name_en": "Jeu Monégasque",
+      "tmdb_air_date": "2011-04-07",
+      "ar_name": "لعبة موناكو",
+      "ar_overview": "يسافر العملاء إلى موناكو لدفع مال لمبتز، لكن \"آرتشر\" يفقد المال على طاولة القمار ويندفع الجميع لاستردادها.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 10283,
+      "season": 2,
+      "episode": 12,
+      "netflix_episode_id": 70225776,
+      "nf_season": 2,
+      "nf_episode": 12,
+      "nf_title_en": "White Nights",
+      "tmdb_name_en": "White Nights",
+      "tmdb_air_date": "2011-04-14",
+      "ar_name": "ليالي بيضاء",
+      "ar_overview": "يذهب \"آرتشر\" إلى روسيا للبحث عن والده فتقبض عليه المخابرات السوفيتية. لكن \"مالوري\" ترسل \"باري ديلون\" من منظمة \"أودن\" لإنقاذه.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 10283,
+      "season": 2,
+      "episode": 13,
+      "netflix_episode_id": 70225778,
+      "nf_season": 2,
+      "nf_episode": 13,
+      "nf_title_en": "Double Trouble",
+      "tmdb_name_en": "Double Trouble",
+      "tmdb_air_date": "2011-04-21",
+      "ar_name": "مشكلة مزدوجة",
+      "ar_overview": "يعود \"آرتشر\" من مغامرته في روسيا ومعه عميلة منشقة عن المخابرات السوفيتية تُدعى \"كاتيا كازانوفا\". لكن هل هي عميلة مزدوجة؟",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 10283,
+      "season": 3,
+      "episode": 1,
+      "netflix_episode_id": 70251202,
+      "nf_season": 3,
+      "nf_episode": 4,
+      "nf_title_en": "The Man from Jupiter",
+      "tmdb_name_en": "The Man from Jupiter",
+      "tmdb_air_date": "2012-01-19",
+      "ar_name": "رجل من المشتري",
+      "ar_overview": "يصاب \"آرتشر\" بصدمة عندما يعلم أن والدته تواعد مثله الأعلى \"برت رينولدز\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 10283,
+      "season": 3,
+      "episode": 2,
+      "netflix_episode_id": 70251203,
+      "nf_season": 3,
+      "nf_episode": 5,
+      "nf_title_en": "El Contador",
+      "tmdb_name_en": "El Contador",
+      "tmdb_air_date": "2012-01-26",
+      "ar_name": "العدّاد",
+      "ar_overview": "تقوم \"مالوري\" بترقية \"سيريل\" إلى عميل ميداني، كما تبدأ سياسة حازمة جديدة لاختبارات المخدرات، وكلا الأمرين لم يعجبا طاقم الوكالة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 10283,
+      "season": 3,
+      "episode": 3,
+      "netflix_episode_id": 70251204,
+      "nf_season": 3,
+      "nf_episode": 6,
+      "nf_title_en": "The Limited",
+      "tmdb_name_en": "The Limited",
+      "tmdb_air_date": "2012-02-02",
+      "ar_name": "المحدود",
+      "ar_overview": "إرهابي كندي ماكر يهرب من السجن أثناء قيام الوكالة بنقله على متن قطار إلى وطنه الأم.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 10283,
+      "season": 3,
+      "episode": 4,
+      "netflix_episode_id": 70251205,
+      "nf_season": 3,
+      "nf_episode": 7,
+      "nf_title_en": "Drift Problem",
+      "tmdb_name_en": "Drift Problem",
+      "tmdb_air_date": "2012-02-09",
+      "ar_name": "مشكلة درفت",
+      "ar_overview": "عندما يسرق مجموعة من المحتالين الخطرين سيارة الجاسوسية الجديدة لـ \"آرتشر\"، يجب عليه استعادتها قبل أن تكتشف \"مالوري\" اختفاءها.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 10283,
+      "season": 3,
+      "episode": 5,
+      "netflix_episode_id": 70251201,
+      "nf_season": 3,
+      "nf_episode": 8,
+      "nf_title_en": "Lo Scandalo",
+      "tmdb_name_en": "Lo Scandalo",
+      "tmdb_air_date": "2012-02-16",
+      "ar_name": "الفضيحة",
+      "ar_overview": "تطلب \"مالوري\" من \"آرتشر\" و\"لانا\" مساعدتها في الخروج من مأزق وفاة سياسي إيطالي ذائع الصيت في شقتها.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 10283,
+      "season": 3,
+      "episode": 6,
+      "netflix_episode_id": 70251207,
+      "nf_season": 3,
+      "nf_episode": 9,
+      "nf_title_en": "Bloody Ferlin",
+      "tmdb_name_en": "Bloody Ferlin",
+      "tmdb_air_date": "2012-02-23",
+      "ar_name": "فرلين اللعينة",
+      "ar_overview": "عندما يحاول شقيق \"راي\" معارضة مأمور ريفي فاسد، يتسلل \"آرتشر\" والعصابة من الوكالة لإنقاذه.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 10283,
+      "season": 3,
+      "episode": 7,
+      "netflix_episode_id": 70251206,
+      "nf_season": 3,
+      "nf_episode": 10,
+      "nf_title_en": "Crossing Over",
+      "tmdb_name_en": "Crossing Over",
+      "tmdb_air_date": "2012-03-01",
+      "ar_name": "العبور",
+      "ar_overview": "عندما تم إرسال عميل المخابرات السوفيتية \"نيكولاي ياكوف\" إلى سيبيريا، قرر الانضمام إلى الوكالة. بينما بدأت حفلات \"آرتشر\" تؤثر عليه.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 10283,
+      "season": 3,
+      "episode": 8,
+      "netflix_episode_id": 70251208,
+      "nf_season": 3,
+      "nf_episode": 11,
+      "nf_title_en": "Skin Game",
+      "tmdb_name_en": "Skin Game",
+      "tmdb_air_date": "2012-03-08",
+      "ar_name": "لعبة الجلد",
+      "ar_overview": "يُصاب \"آرتشر\" بصدمة في مختبر \"كريغر\" عندما يكتشف أنّ خطيبته \"كاتيا\" المتوفية لم تفارق الحياة في الحقيقة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 10283,
+      "season": 4,
+      "episode": 1,
+      "netflix_episode_id": 70272488,
+      "nf_season": 4,
+      "nf_episode": 1,
+      "nf_title_en": "Fugue and Riffs",
+      "tmdb_name_en": "Fugue and Riffs",
+      "tmdb_air_date": "2013-01-17",
+      "ar_name": "شرود وإيقاعات",
+      "ar_overview": "يُصاب \"آرتشر\" بضعف الذاكرة ويقرر أن العلاج الوحيد له هو قضاء عطلة نهاية الأسبوع بالمنتجع الصحي.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 10283,
+      "season": 4,
+      "episode": 2,
+      "netflix_episode_id": 70272489,
+      "nf_season": 4,
+      "nf_episode": 2,
+      "nf_title_en": "The Wind Cries Mary",
+      "tmdb_name_en": "The Wind Cries Mary",
+      "tmdb_air_date": "2013-01-24",
+      "ar_name": "الرياح تصرخ باسم ماري",
+      "ar_overview": "\"آرتشر\" وصديقه العزيز السابق يتحصنان في البرية في \"فيرمونت\"، ويقاتلان من أجل الوصول إلى القمة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 10283,
+      "season": 4,
+      "episode": 3,
+      "netflix_episode_id": 70272490,
+      "nf_season": 4,
+      "nf_episode": 3,
+      "nf_title_en": "Legs",
+      "tmdb_name_en": "Legs",
+      "tmdb_air_date": "2013-01-31",
+      "ar_name": "أقدام",
+      "ar_overview": "خوف \"آرتشر\" من الآليين يطرق بابه عندما يعرض \"كريغر\" على \"جيليت\" أن يصنع له ساقين آليتين.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 10283,
+      "season": 4,
+      "episode": 4,
+      "netflix_episode_id": 70272491,
+      "nf_season": 4,
+      "nf_episode": 4,
+      "nf_title_en": "Midnight Ron",
+      "tmdb_name_en": "Midnight Ron",
+      "tmdb_air_date": "2013-02-07",
+      "ar_name": "رون منتصف الليل",
+      "ar_overview": "الكراهية اللطيفة بين \"آرتشر\" وزوج والدته الجديد في بدايتها، وسرعان ما تذهب لحالها عندما يُطارد الاثنان من قبل بعض رجال العصابات.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 10283,
+      "season": 4,
+      "episode": 5,
+      "netflix_episode_id": 70272492,
+      "nf_season": 4,
+      "nf_episode": 5,
+      "nf_title_en": "Viscous Coupling",
+      "tmdb_name_en": "Viscous Coupling",
+      "tmdb_air_date": "2013-02-14",
+      "ar_name": "التعشيق اللزج",
+      "ar_overview": "خطيبة \"آرتشر\" السابقة تطلب منه أن ينقذ حبيبها الآلي المحاصر في الفضاء الخارجي، لكن \"آرتشر\" يرغب في أشياء أخرى.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 10283,
+      "season": 4,
+      "episode": 6,
+      "netflix_episode_id": 70272493,
+      "nf_season": 4,
+      "nf_episode": 6,
+      "nf_title_en": "Once Bitten",
+      "tmdb_name_en": "Once Bitten",
+      "tmdb_air_date": "2013-02-21",
+      "ar_name": "ملدوغ",
+      "ar_overview": "تزداد غرابة الأمور بشكلٍ كبير بعد أن لدغت الكوبرا \"آرتشر\" في مكانٍ خاص.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 10283,
+      "season": 4,
+      "episode": 7,
+      "netflix_episode_id": 70272494,
+      "nf_season": 4,
+      "nf_episode": 7,
+      "nf_title_en": "Live and Let Dine",
+      "tmdb_name_en": "Live and Let Dine",
+      "tmdb_air_date": "2013-02-28",
+      "ar_name": "لِنَعِش ونأكل",
+      "ar_overview": "يتخفى \"آرتشر\" و\"لانا\" و\"سيريل\" في مطبخ الطاهي الشهير \"لانس كاستو\"… مع ضيف الشرف \"أنتوني بوردين\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 10283,
+      "season": 4,
+      "episode": 8,
+      "netflix_episode_id": 70272495,
+      "nf_season": 4,
+      "nf_episode": 8,
+      "nf_title_en": "Coyote Lovely",
+      "tmdb_name_en": "Coyote Lovely",
+      "tmdb_air_date": "2013-03-07",
+      "ar_name": "المهرب اللطيف",
+      "ar_overview": "يتوجه \"آرتشر\" إلى حدود \"المكسيك\" للقبض على مجرم شهير متخصص في تهريب المهاجرين غير الشرعيين إلى داخل البلاد.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 10283,
+      "season": 4,
+      "episode": 9,
+      "netflix_episode_id": 70272496,
+      "nf_season": 4,
+      "nf_episode": 9,
+      "nf_title_en": "The Honeymooners",
+      "tmdb_name_en": "The Honeymooners",
+      "tmdb_air_date": "2013-03-14",
+      "ar_name": "العروسان الجديدان",
+      "ar_overview": "ينتحل \"آرتشر\" و\"لانا\" دور عروسين حديثي الزواج لإيقاف بيع يورانيوم مخصب، وتنفجر \"لانا\" غاضبة قبل القنبلة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 10283,
+      "season": 4,
+      "episode": 10,
+      "netflix_episode_id": 70272497,
+      "nf_season": 4,
+      "nf_episode": 10,
+      "nf_title_en": "Un Chien Tangerine",
+      "tmdb_name_en": "Un Chien Tangerine",
+      "tmdb_air_date": "2013-03-21",
+      "ar_name": "كلب طنجي",
+      "ar_overview": "يستخلص \"آرتشر\" و\"لانا\" عميلًا من المغرب، فقط ليكتشفا أن نباحه أسوأ من عضاته.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 10283,
+      "season": 4,
+      "episode": 11,
+      "netflix_episode_id": 70272498,
+      "nf_season": 4,
+      "nf_episode": 11,
+      "nf_title_en": "The Papal Chase",
+      "tmdb_name_en": "The Papal Chase",
+      "tmdb_air_date": "2013-03-28",
+      "ar_name": "مطاردة بابوية",
+      "ar_overview": "يتعين على \"آرتشر\" إنقاذ البابا من مؤامرة اغتيال باستخدام \"وودهاوس\" كطعم. وتُمنح عملية \"العادة المذمومة\" الضوء الأخضر.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 10283,
+      "season": 5,
+      "episode": 1,
+      "netflix_episode_id": 70301372,
+      "nf_season": 5,
+      "nf_episode": 1,
+      "nf_title_en": "Archer Vice: White Elephant",
+      "tmdb_name_en": "White Elephant",
+      "tmdb_air_date": "2014-01-13",
+      "ar_name": "خطايا آرتشر: فيل أبيض",
+      "ar_overview": "يموت أحد الأشخاص، شخص كان مع طاقم عمل الوكالة من البداية قبل أن تسوء الأمور بصورة جنونية.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 10283,
+      "season": 5,
+      "episode": 2,
+      "netflix_episode_id": 70301373,
+      "nf_season": 5,
+      "nf_episode": 2,
+      "nf_title_en": "Archer Vice: A Kiss While Dying",
+      "tmdb_name_en": "A Kiss While Dying",
+      "tmdb_air_date": "2014-01-20",
+      "ar_name": "خطايا آرتشر: قبلة الموت",
+      "ar_overview": "يسافر \"آرتشر\" و\"بام\" و\"لانا\" إلى ميامي ويلتقون بأصدقائهم القدامى، إنها حفلة \"فوندو\"!",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 10283,
+      "season": 5,
+      "episode": 3,
+      "netflix_episode_id": 70301374,
+      "nf_season": 5,
+      "nf_episode": 3,
+      "nf_title_en": "Archer Vice: A Debt of Honor",
+      "tmdb_name_en": "A Debt of Honor",
+      "tmdb_air_date": "2014-01-27",
+      "ar_name": "خطايا آرتشر: ديون شرف",
+      "ar_overview": "تعقد \"بام\" صفقة تعرض الجميع لخطر داهم. و\"آرتشر\" يرتدي حُلته حالكة السواد لإنقاذ ما يمكن إنقاذه.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 10283,
+      "season": 5,
+      "episode": 4,
+      "netflix_episode_id": 70301375,
+      "nf_season": 5,
+      "nf_episode": 4,
+      "nf_title_en": "Archer Vice: House Call",
+      "tmdb_name_en": "House Call",
+      "tmdb_air_date": "2014-02-03",
+      "ar_name": "خطايا آرتشر: نداء المنزل",
+      "ar_overview": "يتعين على \"آرتشر\" أن يتدخل لصالح \"بام\"، لكن ضيفًا غير مرغوب فيه يعرقل الأمر.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 10283,
+      "season": 5,
+      "episode": 5,
+      "netflix_episode_id": 70301376,
+      "nf_season": 5,
+      "nf_episode": 5,
+      "nf_title_en": "Archer Vice: Southbound and Down",
+      "tmdb_name_en": "Southbound and Down",
+      "tmdb_air_date": "2014-02-24",
+      "ar_name": "خطايا آرتشر: جنوباً وما دون",
+      "ar_overview": "تشتري \"مالوري\" حافلة لإحضار \"شرلين\" إلى حفل موسيقي في تكساس، وتصطحب الجميع في رحلة إلى هناك. لننطلق بأقصى سرعة ولنبدأ المرح.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 10283,
+      "season": 5,
+      "episode": 6,
+      "netflix_episode_id": 70301380,
+      "nf_season": 5,
+      "nf_episode": 9,
+      "nf_title_en": "Archer Vice: Baby Shower",
+      "tmdb_name_en": "Baby Shower",
+      "tmdb_air_date": "2014-03-03",
+      "ar_name": "خطايا آرتشر: حمّام الطفل",
+      "ar_overview": "يقرر \"آرتشر\" منح \"لانا\" الهدية المثالية بمناسبة المولود الجديد بإجبار \"كيني لوغنز\" على الغناء مع \"شرلين\"!",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 10283,
+      "season": 5,
+      "episode": 7,
+      "netflix_episode_id": 70301377,
+      "nf_season": 5,
+      "nf_episode": 6,
+      "nf_title_en": "Archer Vice: Smugglers' Blues",
+      "tmdb_name_en": "Smugglers' Blues",
+      "tmdb_air_date": "2014-03-10",
+      "ar_name": "خطايا آرتشر: شجن المهربين",
+      "ar_overview": "يسافر \"آرتشر\" إلى كولومبيا في مهمة سرية تفقد سريتها بعدما يفرط في الشراب.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 10283,
+      "season": 5,
+      "episode": 8,
+      "netflix_episode_id": 70301378,
+      "nf_season": 5,
+      "nf_episode": 7,
+      "nf_title_en": "Archer Vice: The Rules of Extraction",
+      "tmdb_name_en": "The Rules of Extraction",
+      "tmdb_air_date": "2014-03-17",
+      "ar_name": "خطايا آرتشر: قواعد الاستخلاص",
+      "ar_overview": "يطوف \"آرتشر\" و\"راي\" و\"سيريل\" عبر المياه التي تعج بالتماسيح، بينما تخطط \"لانا\" و\"بام\" ليوم تقضيه \"مالوري\" في أحد المنتجعات.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 10283,
+      "season": 5,
+      "episode": 9,
+      "netflix_episode_id": 70301379,
+      "nf_season": 5,
+      "nf_episode": 8,
+      "nf_title_en": "Archer Vice: On the Carpet",
+      "tmdb_name_en": "On the Carpet",
+      "tmdb_air_date": "2014-03-24",
+      "ar_name": "خطايا آرتشر: على البساط",
+      "ar_overview": "يتجنب \"آرتشر\" تحطم الطائرة أثناء هبوط اضطراري في مستنقع خطير، ليجد نفسه وجهًا لوجه مع تاجر أسلحة غامض.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 10283,
+      "season": 5,
+      "episode": 12,
+      "netflix_episode_id": 70301383,
+      "nf_season": 5,
+      "nf_episode": 12,
+      "nf_title_en": "Archer Vice: Filibuster",
+      "tmdb_name_en": "Filibuster",
+      "tmdb_air_date": "2014-04-14",
+      "ar_name": "خطايا آرتشر: مماطلة",
+      "ar_overview": "يصبح \"سيريل\" رئيس \"سان ماركوس\"، وتصبح \"شيرلين\" السيدة الأولى لـ\"موسيقى الكانتري\"، ويصبح \"آرتشر\" أحد مقاتلي المقاومة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 10283,
+      "season": 5,
+      "episode": 13,
+      "netflix_episode_id": 70301384,
+      "nf_season": 5,
+      "nf_episode": 13,
+      "nf_title_en": "Archer Vice: Arrival / Departure",
+      "tmdb_name_en": "Arrival/Departure",
+      "tmdb_air_date": "2014-04-21",
+      "ar_name": "خطايا آرتشر: وصول / مغادرة",
+      "ar_overview": "يساعد \"آرتشر\" \"لانا\" في ولادتها، بينما يسعى \"كريغر\" لمنع ولادة سلاح فتاك.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 10283,
+      "season": 6,
+      "episode": 1,
+      "netflix_episode_id": 80046146,
+      "nf_season": 6,
+      "nf_episode": 1,
+      "nf_title_en": "The Holdout",
+      "tmdb_name_en": "The Holdout",
+      "tmdb_air_date": "2015-01-08",
+      "ar_name": "المعقل",
+      "ar_overview": "أثناء بحث \"آرتشر\" عن طائرة من زمن الحرب العالمية الثانية في غابات \"بورنيو\"، يهاجمه جندي ياباني لا يعلم بانتهاء الحرب.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 10283,
+      "season": 6,
+      "episode": 2,
+      "netflix_episode_id": 80046147,
+      "nf_season": 6,
+      "nf_episode": 2,
+      "nf_title_en": "Three to Tango",
+      "tmdb_name_en": "Three to Tango",
+      "tmdb_air_date": "2015-01-15",
+      "ar_name": "هناك عدة أشخاص متورطون",
+      "ar_overview": "\"سليتر\" يرسل \"آرتشر\" و\"لانا\" إلى \"بوينس آيرس\" لتعقب عميل \"سي آي إيه\" خائن يخطط لبيع معلومات حساسة إلى دولة أجنبية.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 10283,
+      "season": 6,
+      "episode": 3,
+      "netflix_episode_id": 80046148,
+      "nf_season": 6,
+      "nf_episode": 3,
+      "nf_title_en": "The Archer Sanction",
+      "tmdb_name_en": "The Archer Sanction",
+      "tmdb_air_date": "2015-01-22",
+      "ar_name": "عقوبة آرتشر",
+      "ar_overview": "يذهب \" آرتشر\" و\"لانا\" و\"راي\" لتسلق جبال \"الألب\" للقضاء على قاتل دولي، لكن \"آرتشر\" لا يتذكر هوية الهدف.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 10283,
+      "season": 6,
+      "episode": 4,
+      "netflix_episode_id": 80046149,
+      "nf_season": 6,
+      "nf_episode": 4,
+      "nf_title_en": "Edie's Wedding",
+      "tmdb_name_en": "Edie's Wedding",
+      "tmdb_air_date": "2015-01-29",
+      "ar_name": "زفاف إدي",
+      "ar_overview": "بينما \"باري ديلان\" يخطف \"بام\" أثناء حضورها زفاف شقيقتها في \"ويسكونسن\"، يجب على \"آرتشر\" تعقبهما في مزرعة مهجورة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 10283,
+      "season": 6,
+      "episode": 5,
+      "netflix_episode_id": 80046150,
+      "nf_season": 6,
+      "nf_episode": 5,
+      "nf_title_en": "Vision Quest",
+      "tmdb_name_en": "Vision Quest",
+      "tmdb_air_date": "2015-02-05",
+      "ar_name": "استكشاف الذات",
+      "ar_overview": "تعلق المجموعة داخل مصعد وسرعان ما يشتعل الخلاف بينهم، وأملهم الوحيد في الهروب هو محمصة خبز عالية التقنية.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 10283,
+      "season": 6,
+      "episode": 6,
+      "netflix_episode_id": 80046151,
+      "nf_season": 6,
+      "nf_episode": 6,
+      "nf_title_en": "Sitting",
+      "tmdb_name_en": "Sitting",
+      "tmdb_air_date": "2015-02-12",
+      "ar_name": "الجلوس",
+      "ar_overview": "أثناء جلوس \"آرتشر\" مع \"إيه جيه\" في البيت لأجل \"لانا\"، يظهر \"سليتر\" مجروحًا برصاصة وفي أثره عميل باكستاني بارع في استخدام السلاح.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 10283,
+      "season": 6,
+      "episode": 7,
+      "netflix_episode_id": 80046152,
+      "nf_season": 6,
+      "nf_episode": 7,
+      "nf_title_en": "Nellis",
+      "tmdb_name_en": "Nellis",
+      "tmdb_air_date": "2015-02-19",
+      "ar_name": "نيليس",
+      "ar_overview": "تتعطل الطائرة وتتوقف في المنطقة 51 فيُضطر \"آرتشر\" لانتحال شخصية العميل \"سليتر\"، بينما يبحث \"كريغر\" و\"بام\" عن الكائنات الفضائية.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 10283,
+      "season": 6,
+      "episode": 8,
+      "netflix_episode_id": 80046153,
+      "nf_season": 6,
+      "nf_episode": 8,
+      "nf_title_en": "The Kanes",
+      "tmdb_name_en": "The Kanes",
+      "tmdb_air_date": "2015-02-26",
+      "ar_name": "آل كينز",
+      "ar_overview": "يذهب \"آرتشر\" و\"لانا\" إلى \"سان فرانسيسكو\" كي ترى العائلة \"إيه جيه\"، فيضطران إلى مطاردة مسلحين غامضين سرقوا أبحاث والدها.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 10283,
+      "season": 6,
+      "episode": 9,
+      "netflix_episode_id": 80046154,
+      "nf_season": 6,
+      "nf_episode": 9,
+      "nf_title_en": "Pocket Listing",
+      "tmdb_name_en": "Pocket Listing",
+      "tmdb_air_date": "2015-03-05",
+      "ar_name": "قائمة غير مُعلنة",
+      "ar_overview": "أثناء تجوله في القصر، يحاول \"آرتشر\" والفريق سرقة بصمات يد الأمير \"دورهان\" ومسح شبكية عينه.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 10283,
+      "season": 6,
+      "episode": 10,
+      "netflix_episode_id": 80046155,
+      "nf_season": 6,
+      "nf_episode": 10,
+      "nf_title_en": "Reignition Sequence",
+      "tmdb_name_en": "Reignition Sequence",
+      "tmdb_air_date": "2015-03-12",
+      "ar_name": "ولع متعاقب",
+      "ar_overview": "بعد عودة العلاقة بين \" آرتشر\" و\"لانا\" مرة أخرى، يتآمر \"بام\" و\"سيريل\" و\"راي\" وبقية الفريق مع مجموعة من الروس لإفشال العلاقة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 10283,
+      "season": 6,
+      "episode": 11,
+      "netflix_episode_id": 80046156,
+      "nf_season": 6,
+      "nf_episode": 11,
+      "nf_title_en": "Achub Y Morfilod",
+      "tmdb_name_en": "Achub Y Morfilod",
+      "tmdb_air_date": "2015-03-19",
+      "ar_name": "أنقذوا الويلزيين",
+      "ar_overview": "يسافر \"آرتشر\" و\"لانا\" إلى ويلز أملاً في الحصول على عطلة رومانسية، لكنهما يتورطان في مساعدة مجموعة من الانفصاليين الويلزيين هناك.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 10283,
+      "season": 7,
+      "episode": 1,
+      "netflix_episode_id": 80100596,
+      "nf_season": 7,
+      "nf_episode": 1,
+      "nf_title_en": "The Figgis Agency",
+      "tmdb_name_en": "The Figgis Agency",
+      "tmdb_air_date": "2016-03-31",
+      "ar_name": "وكالة \"فيغيس\"",
+      "ar_overview": "بينما يكافح \"آرتشر\" وفريقه لإنجاح وكالة التحقيقات الخاصة بهم في \"لوس أنجلوس\"، تستعين نجمة سينمائية بخدماتهم لاستعادة قرص حاسوب مفقود.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 10283,
+      "season": 7,
+      "episode": 2,
+      "netflix_episode_id": 80100597,
+      "nf_season": 7,
+      "nf_episode": 2,
+      "nf_title_en": "The Handoff",
+      "tmdb_name_en": "The Handoff",
+      "tmdb_air_date": "2016-04-07",
+      "ar_name": "التسليم",
+      "ar_overview": "عندما تأخذ مهمة استعادة القرص منحًى خطيرًا، تعود عادة \"آرشر\" لترك رسائل صوتية زائفة متقنة لتؤرّقه.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 10283,
+      "season": 7,
+      "episode": 3,
+      "netflix_episode_id": 80100598,
+      "nf_season": 7,
+      "nf_episode": 3,
+      "nf_title_en": "Deadly Prep",
+      "tmdb_name_en": "Deadly Prep",
+      "tmdb_air_date": "2016-04-14",
+      "ar_name": "المدرسة التحضيرية المميتة",
+      "ar_overview": "تتسبب محاولات \"لانا\" إدخال \"إيه جي\" مدرسة خاصة في مواجهة \"آرشر\" مع متنمّر منذ المرحلة الثانوية، والذي يقدم له عرضًا استثنائيًا.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 10283,
+      "season": 7,
+      "episode": 4,
+      "netflix_episode_id": 80100599,
+      "nf_season": 7,
+      "nf_episode": 4,
+      "nf_title_en": "Motherless Child",
+      "tmdb_name_en": "Motherless Child",
+      "tmdb_air_date": "2016-04-21",
+      "ar_name": "طفل بلا أم",
+      "ar_overview": "يستخدم عدو \"آرشر\" اللدود القديم، \"باري\"، أساليب متطرفة لإجبار الفريق على البحث عن أمه البيولوجية.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 10283,
+      "season": 7,
+      "episode": 7,
+      "netflix_episode_id": 80100902,
+      "nf_season": 7,
+      "nf_episode": 7,
+      "nf_title_en": "Double Indecency",
+      "tmdb_name_en": "Double Indecency",
+      "tmdb_air_date": "2016-05-12",
+      "ar_name": "سفالة مزدوجة",
+      "ar_overview": "يوكل كل من رجل وزوجته على حدة المؤسسة للقبض على الآخر متلبسًا بالخيانة، وهو ما يشعل المنافسة بين العملاء لمعرفة من هو الأكثر إثارة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 10283,
+      "season": 7,
+      "episode": 8,
+      "netflix_episode_id": 80100903,
+      "nf_season": 7,
+      "nf_episode": 8,
+      "nf_title_en": "Liquid Lunch",
+      "tmdb_name_en": "Liquid Lunch",
+      "tmdb_air_date": "2016-05-19",
+      "ar_name": "غَذاء سائل",
+      "ar_overview": "أثناء تعقب ضابط استخبارات غُسِل دماغه بأمر من \"سليتر\"، يزداد التوتر بين \"ارشر\" و\"لانا\"، ويجري \"كريغر\" عدة تجارب للسيطرة على العقل.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 10283,
+      "season": 8,
+      "episode": 1,
+      "netflix_episode_id": 80172820,
+      "nf_season": 8,
+      "nf_episode": 1,
+      "nf_title_en": "No Good Deed",
+      "tmdb_name_en": "No Good Deed",
+      "tmdb_air_date": "2017-04-05",
+      "ar_name": "لا معروف أبدًا",
+      "ar_overview": "يحلم \"آرتشر\" أثناء غيبوبته بأنه محقق خاص في حقبة الأربعينيات في \"لوس أنجلوس\" يطارد قاتل شريكه العزيز على قلبه.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 10283,
+      "season": 8,
+      "episode": 2,
+      "netflix_episode_id": 80172821,
+      "nf_season": 8,
+      "nf_episode": 2,
+      "nf_title_en": "Berenice",
+      "tmdb_name_en": "Berenice",
+      "tmdb_air_date": "2017-04-12",
+      "ar_name": "بيرنيس",
+      "ar_overview": "تشرح \"شارلوت\" سبب مطلبها غير العادي، وسرعان ما يلحظ \"آرشر\" سريعًا أن ليس كل شيء كما يبدو عليه في \"دريم لاند\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 10283,
+      "season": 8,
+      "episode": 3,
+      "netflix_episode_id": 80172822,
+      "nf_season": 8,
+      "nf_episode": 3,
+      "nf_title_en": "Jane Doe",
+      "tmdb_name_en": "Jane Doe",
+      "tmdb_air_date": "2017-04-19",
+      "ar_name": "مجهولة الهوية",
+      "ar_overview": "يُجبَر \"آرتشر\" على الانتظار بعد احتجازه في السجن إلى جانب جماعة من موسيقيي الجاز المتشاحنين، والذين يُحتمل أن يكونوا تذكرة خروجه للحرية.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 10283,
+      "season": 8,
+      "episode": 4,
+      "netflix_episode_id": 80172823,
+      "nf_season": 8,
+      "nf_episode": 4,
+      "nf_title_en": "Ladyfingers",
+      "tmdb_name_en": "Ladyfingers",
+      "tmdb_air_date": "2017-04-26",
+      "ar_name": "أصابع الرهينة",
+      "ar_overview": "يبذل \"آرشر\" قصارى جهده لإقناع آل \"فاندرتانت\" أن \"شارلوت\" مُختطفة. وفي الوقت نفسه، يبدأ \"فيغز\" و\"بوفي\" تحريًا خاصًا بهما.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 10283,
+      "season": 8,
+      "episode": 5,
+      "netflix_episode_id": 80172824,
+      "nf_season": 8,
+      "nf_episode": 5,
+      "nf_title_en": "Sleepers Wake",
+      "tmdb_name_en": "Sleepers Wake",
+      "tmdb_air_date": "2017-05-03",
+      "ar_name": "صحوة الراقدين",
+      "ar_overview": "يكافح \"فيغز\" في الوصول إلى استنتاجات واضحة، ويتعامل \"آرشر\" مع أحد الهواة المزعجين، بينما يبدو \"داتش\" بمظهر جديد للمرة الأولى.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 10283,
+      "season": 8,
+      "episode": 6,
+      "netflix_episode_id": 80172825,
+      "nf_season": 8,
+      "nf_episode": 6,
+      "nf_title_en": "Waxing Gibbous",
+      "tmdb_name_en": "Waxing Gibbous",
+      "tmdb_air_date": "2017-05-10",
+      "ar_name": "القمر ليس مكتملًا",
+      "ar_overview": "يختبر \"آرشر\" قوة مهاراته الفنية بعد احتدام الأمور. وفي الوقت ذاته، تتدهور مشاكل سيارة \"لانا\" من سيئ إلى أسوأ.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 10283,
+      "season": 8,
+      "episode": 7,
+      "netflix_episode_id": 80172826,
+      "nf_season": 8,
+      "nf_episode": 7,
+      "nf_title_en": "Gramercy, Halberd!",
+      "tmdb_name_en": "Gramercy, Halberd!",
+      "tmdb_air_date": "2017-05-17",
+      "ar_name": "يا إلهي، مطارد!",
+      "ar_overview": "يعود ماضي \"آرشر\" ليقضّ مضجعه، ويثبت \"داتش\" أنه رجل يصعُب التخلص منه، بينما يخطط \"تريكسلر\" لعملية هروب كبيرة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 10283,
+      "season": 8,
+      "episode": 8,
+      "netflix_episode_id": 80172827,
+      "nf_season": 8,
+      "nf_episode": 8,
+      "nf_title_en": "Auflösung",
+      "tmdb_name_en": "Auflösung",
+      "tmdb_air_date": "2017-05-24",
+      "ar_name": "القرار",
+      "ar_overview": "في نهاية الموسم، يُزيح \"آرشر\" الستار عن قاتل \"وودهاوس\"، بينما تعود \"بوفي\" إلى المنزل على إثر أخبار مُفاجئة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 10283,
+      "season": 9,
+      "episode": 1,
+      "netflix_episode_id": 80990431,
+      "nf_season": 9,
+      "nf_episode": 1,
+      "nf_title_en": "Strange Pilot",
+      "tmdb_name_en": "Strange Pilot",
+      "tmdb_air_date": "2018-04-25",
+      "ar_name": "طيّار غريب",
+      "ar_overview": "تؤدي علاقة عابرة بين \"آرتشر\" وامرأة متزوجة حديثًا إلى عواقب طويلة الأمد… علاوة على ذلك، أصبح طائره يستطيع التحدث.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 10283,
+      "season": 9,
+      "episode": 2,
+      "netflix_episode_id": 80990432,
+      "nf_season": 9,
+      "nf_episode": 2,
+      "nf_title_en": "Disheartening Situation",
+      "tmdb_name_en": "Disheartening Situation",
+      "tmdb_air_date": "2018-05-02",
+      "ar_name": "وضع محبط",
+      "ar_overview": "بينما يتكيّف \"بام\" و\"فيوكس\" و\"كراكرز\" والأميرة \"لانا لوا كالاني\" مع بيئتهم الجديدة، يُجري \"آرتشر\" حساباته للقيام بهبوط اضطراري.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 10283,
+      "season": 9,
+      "episode": 3,
+      "netflix_episode_id": 80990433,
+      "nf_season": 9,
+      "nf_episode": 3,
+      "nf_title_en": "Different Modes of Preparing the Fruit",
+      "tmdb_name_en": "Different Modes of Preparing the Fruit",
+      "tmdb_air_date": "2018-05-09",
+      "ar_name": "أنماط متباينة لإعداد الفاكهة",
+      "ar_overview": "بعد أن أصدرت \"مالوري\" تحذيرًا شديد اللهجة، يبحث \"آرتشر\" و\"بام\" عن طرق لجني المال دون أن تحلّق طائرة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 10283,
+      "season": 9,
+      "episode": 4,
+      "netflix_episode_id": 80990434,
+      "nf_season": 9,
+      "nf_episode": 4,
+      "nf_title_en": "A Warrior in Costume",
+      "tmdb_name_en": "A Warrior in Costume",
+      "tmdb_air_date": "2018-05-16",
+      "ar_name": "محارب في زي تقليدي",
+      "ar_overview": "يسوء صباح \"آرتشر\" عندما يعلم بأمر تغييرات \"بام\" غير المُصرّح بها على \"لوس غوس\"، عدوّه اللدود الآخذ في الظهور.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 10283,
+      "season": 9,
+      "episode": 5,
+      "netflix_episode_id": 80990435,
+      "nf_season": 9,
+      "nf_episode": 5,
+      "nf_title_en": "Strange Doings in the Taboo Groves",
+      "tmdb_name_en": "Strange Doings in the Taboo Groves",
+      "tmdb_air_date": "2018-05-23",
+      "ar_name": "أفعال غريبة في بساتين المحظورات",
+      "ar_overview": "تكشف \"بام\" معلومة استخباراتية مهمّة دون قصد، وتحاول \"مالوري\" استقاء معلومات من \"شارلوت\"، وتمنح \"لانالواكالاي\" \"فيوكس\" دافعًا جديدًا.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 10283,
+      "season": 9,
+      "episode": 6,
+      "netflix_episode_id": 80990436,
+      "nf_season": 9,
+      "nf_episode": 6,
+      "nf_title_en": "Some Remarks on Cannibalism",
+      "tmdb_name_en": "Some Remarks on Cannibalism",
+      "tmdb_air_date": "2018-05-30",
+      "ar_name": "بعض الملاحظات حول آكل لحوم البشر",
+      "ar_overview": "بينما تنطلق \"لانالواكالاي\" و\"مالوري\" و\"شارلوت\" و\"كراكيرز\" والألمان بحثًا عن تمثال، يوبّخ السكان المحلّيون \"آرتشر\" و\"بام\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 10283,
+      "season": 9,
+      "episode": 7,
+      "netflix_episode_id": 80990437,
+      "nf_season": 9,
+      "nf_episode": 7,
+      "nf_title_en": "Comparative Wickedness of Civilized and Unenlightened Peoples",
+      "tmdb_name_en": "Comparative Wickedness of Civilized and Unenlightened Peoples",
+      "tmdb_air_date": "2018-06-06",
+      "ar_name": "مقارنة بين شرور المتحضرين والبدائين",
+      "ar_overview": "يتّحد \"آرتشر\" و\"بام\" مع السكان المحليين وبعض الضيوف غير المتوقعين في معركتهم ضدّ النازيين المتطفّلين البغيضين.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 10283,
+      "season": 9,
+      "episode": 8,
+      "netflix_episode_id": 80990438,
+      "nf_season": 9,
+      "nf_episode": 8,
+      "nf_title_en": "A Discovery",
+      "tmdb_name_en": "A Discovery",
+      "tmdb_air_date": "2018-06-13",
+      "ar_name": "اكتشاف",
+      "ar_overview": "يخوض \"آرتشر\" ورفاقه مخاطر المعبد آملين في العثور على التمثال، ولكنّهم ليسوا وحدهم الطامعين في العثور عليه.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 10283,
+      "season": 10,
+      "episode": 1,
+      "netflix_episode_id": 81131382,
+      "nf_season": 10,
+      "nf_episode": 1,
+      "nf_title_en": "Bort the Garj",
+      "tmdb_name_en": "Bort the Garj",
+      "tmdb_air_date": "2019-05-29",
+      "ar_name": "بورت الغارجي",
+      "ar_overview": "في رحلتهم عبر الفضاء الخارجي، يصادف \"آرتشر\" وطاقمه مخلوقًا لزجًا يسافر خلسة على متن مركبتهم، قد تكسبهم عودته إلى دياره آمنًا مكسبًا سخيًا.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 10283,
+      "season": 10,
+      "episode": 2,
+      "netflix_episode_id": 81131383,
+      "nf_season": 10,
+      "nf_episode": 2,
+      "nf_title_en": "Happy Borthday",
+      "tmdb_name_en": "Happy Borthday",
+      "tmdb_air_date": "2019-06-05",
+      "ar_name": "عيد ميلاد بورت",
+      "ar_overview": "بينما يدخل \"آرتشر\" في جدال مع خصمه الآلي، يناقش باقي أفراد الطاقم المحتَجزين الأطراف التي ستتواجه في قتال حتى الموت.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 10283,
+      "season": 10,
+      "episode": 3,
+      "netflix_episode_id": 81131384,
+      "nf_season": 10,
+      "nf_episode": 3,
+      "nf_title_en": "The Leftovers",
+      "tmdb_name_en": "The Leftovers",
+      "tmdb_air_date": "2019-06-12",
+      "ar_name": "البقايا",
+      "ar_overview": "تتسبب بقايا شطيرة \"بام\" بخلق مشكلة للطاقم بعد هروبها من الثلاجة ووضعها لكميات هائلة من البيض المقزز... يا للقرف!",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 10283,
+      "season": 10,
+      "episode": 4,
+      "netflix_episode_id": 81131385,
+      "nf_season": 10,
+      "nf_episode": 4,
+      "nf_title_en": "Dining with the Zarglorp",
+      "tmdb_name_en": "Dining with the Zarglorp",
+      "tmdb_air_date": "2019-06-19",
+      "ar_name": "في معدة زارغلورب",
+      "ar_overview": "يعلَق \"آرتشر\" وأعضاء طاقمه في جوف معدة وحش، ويحاولون الخروج من داخله بمساعدة مناضلة مُضحِيّة تفوح منها روائح مقرفة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 10283,
+      "season": 10,
+      "episode": 5,
+      "netflix_episode_id": 81131386,
+      "nf_season": 10,
+      "nf_episode": 5,
+      "nf_title_en": "Mr. Deadly Goes to Town",
+      "tmdb_name_en": "Mr. Deadly Goes to Town",
+      "tmdb_air_date": "2019-06-26",
+      "ar_name": "السيد ديدلي في المدينة",
+      "ar_overview": "بعد مقابلتهم صدفة لآلة نهاية العالم الواعية التي تتمنى الموت، يبذل \"آرتشر\" وأعضاء طاقمه قصارى جهدهم لإعطاء صديقهم الجديد أملًا للعيش.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 10283,
+      "season": 10,
+      "episode": 6,
+      "netflix_episode_id": 81131387,
+      "nf_season": 10,
+      "nf_episode": 6,
+      "nf_title_en": "Road Trip",
+      "tmdb_name_en": "Road Trip",
+      "tmdb_air_date": "2019-07-10",
+      "ar_name": "الرحلة",
+      "ar_overview": "يتسبب انسكاب مشروب حامض الويسكي في هبوط صعب يؤدي إلى مواجهة مصيرية تثير تساؤلات الطاقم عن طبيعة المكان والزمان.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 10283,
+      "season": 10,
+      "episode": 7,
+      "netflix_episode_id": 81131388,
+      "nf_season": 10,
+      "nf_episode": 7,
+      "nf_title_en": "Space Pirates",
+      "tmdb_name_en": "Space Pirates",
+      "tmdb_air_date": "2019-07-17",
+      "ar_name": "قراصنة الفضاء",
+      "ar_overview": "تؤجل \"لانا\" و\"آرتشر\" مشاحناتهما عند ظهور سفينة قراصنة غامضة، وقد تكون على الأرجح مربحة أيضًا.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 10283,
+      "season": 10,
+      "episode": 8,
+      "netflix_episode_id": 81131389,
+      "nf_season": 10,
+      "nf_episode": 8,
+      "nf_title_en": "Cubert",
+      "tmdb_name_en": "Cubert",
+      "tmdb_air_date": "2019-07-24",
+      "ar_name": "كيوبرت",
+      "ar_overview": "هل يتسبب مكعب فضائي غامض في دفع أعضاء الطاقم إلى التصرف بغرابة؟ أم أنّ زمام الأمور قد بدأ أخيرًا يفلت من بين يدي \"آرتشر\"؟",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 10283,
+      "season": 10,
+      "episode": 9,
+      "netflix_episode_id": 81148300,
+      "nf_season": 10,
+      "nf_episode": 9,
+      "nf_title_en": "Robert De Niro",
+      "tmdb_name_en": "Robert De Niro",
+      "tmdb_air_date": "2019-07-31",
+      "ar_name": "روبرت دي نيرو",
+      "ar_overview": "تُؤجَّل محاكمة \"آرتشر\" إلى أجل غير مسمًّى، حين يصعد على متن السفينة حشد غاضب من المدججين بالسلاح.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 10283,
+      "season": 11,
+      "episode": 1,
+      "netflix_episode_id": 81392382,
+      "nf_season": 11,
+      "nf_episode": 1,
+      "nf_title_en": "The Orpheus Gambit",
+      "tmdb_name_en": "The Orpheus Gambit",
+      "tmdb_air_date": "2020-09-16",
+      "ar_name": "مناورة أورفيوس",
+      "ar_overview": "يعود \"آرتشر\" ولديه ثلاث مهامّ… الأولى، حراسة تمثال لا يُقدّر بثمن. والثانية، التصريح لـ\"لانا\" بمشاعره الصادقة. والثالثة، الشُرب حتى الثمالة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 10283,
+      "season": 11,
+      "episode": 2,
+      "netflix_episode_id": 81392383,
+      "nf_season": 11,
+      "nf_episode": 2,
+      "nf_title_en": "Bloodsploosh",
+      "tmdb_name_en": "Bloodsploosh",
+      "tmdb_air_date": "2020-09-16",
+      "ar_name": "الدوري الدموي",
+      "ar_overview": "يحضر \"آرتشر\" وفريقه بطولة للفنون القتالية على أمل القبض على تاجر أسلحة دولي والعودة به حيًّا.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 10283,
+      "season": 11,
+      "episode": 3,
+      "netflix_episode_id": 81392384,
+      "nf_season": 11,
+      "nf_episode": 3,
+      "nf_title_en": "Helping Hands",
+      "tmdb_name_en": "Helping Hands",
+      "tmdb_air_date": "2020-09-23",
+      "ar_name": "هاندز تقدّم المساعدة",
+      "ar_overview": "تحاول \"لانا\" و\"سيريل\" سرقة جهاز تقني تجريبي من مخترعة انطوائية، ولكنّهما نسيا عنصرًا مهمًّا للغاية، ألا وهو \"سترلينغ آرتشر\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 10283,
+      "season": 11,
+      "episode": 4,
+      "netflix_episode_id": 81392385,
+      "nf_season": 11,
+      "nf_episode": 4,
+      "nf_title_en": "Robot Factory",
+      "tmdb_name_en": "Robot Factory",
+      "tmdb_air_date": "2020-09-30",
+      "ar_name": "مصنع رجال آليين",
+      "ar_overview": "يتعاون \"آرتشر\" مع عدوّه \"باري\" ليمنعا بأي طريقة جيشًا مكوّنًا من رجال \"باري\" الآليين من تحويل العالم إلى مليار نسخة عن \"باري\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 10283,
+      "season": 11,
+      "episode": 5,
+      "netflix_episode_id": 81392386,
+      "nf_season": 11,
+      "nf_episode": 5,
+      "nf_title_en": "Best Friends",
+      "tmdb_name_en": "Best Friends",
+      "tmdb_air_date": "2020-10-07",
+      "ar_name": "أفضل صديقين",
+      "ar_overview": "يسيطر على \"آرتشر\" إعجاب مطلق يحمل جانبًا إيجابيًا تجاه خادمه الجديد \"أليستر\"، ولكن أيعني ذلك أنّه سوف يؤدّي أخيرًا تمارينه الموصى بها؟",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 10283,
+      "season": 11,
+      "episode": 6,
+      "netflix_episode_id": 81392387,
+      "nf_season": 11,
+      "nf_episode": 6,
+      "nf_title_en": "The Double Date",
+      "tmdb_name_en": "The Double Date",
+      "tmdb_air_date": "2020-10-14",
+      "ar_name": "موعد مزدوج",
+      "ar_overview": "يتفاخر \"آرتشر\" برفيقته أمام \"لانا\" التي لا تستطيع غضّ الطرف عن تشابههما الملحوظ، بينما تظهر على \"سيريل\" خيبة أمل في زملائه.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 10283,
+      "season": 11,
+      "episode": 7,
+      "netflix_episode_id": 81392388,
+      "nf_season": 11,
+      "nf_episode": 7,
+      "nf_title_en": "Caught Napping",
+      "tmdb_name_en": "Caught Napping",
+      "tmdb_air_date": "2020-10-21",
+      "ar_name": "عملية اختطاف",
+      "ar_overview": "بعد اختطاف \"أي جاي\" من مدرستها الداخلية، ينضمّ \"آرتشر\" و\"لانا\" والفريق إلى \"روبرت\" في مهمّة إنقاذ دولية… فهل يُكتَب لها النجاح؟",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 10283,
+      "season": 11,
+      "episode": 8,
+      "netflix_episode_id": 81392389,
+      "nf_season": 11,
+      "nf_episode": 8,
+      "nf_title_en": "Cold Fusion",
+      "tmdb_name_en": "Cold Fusion",
+      "tmdb_air_date": "2020-10-28",
+      "ar_name": "انصهار الجليد",
+      "ar_overview": "يسافر \"آرتشر\" وأفراد الفريق إلى قاعدة بحثية نائية في \"القطب الجنوبي\" حيث يجدون أنفسهم متورّطين في لغز جريمة قتل غامضة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 10283,
+      "season": 12,
+      "episode": 1,
+      "netflix_episode_id": 81507972,
+      "nf_season": 12,
+      "nf_episode": 1,
+      "nf_title_en": "Identity Crisis",
+      "tmdb_name_en": "Identity Crisis",
+      "tmdb_air_date": "2021-08-25",
+      "ar_name": "أزمة هويّة",
+      "ar_overview": "بعد إنقاذ \"آرتشر\" وفريقه العالَم من كارثة نووية، تتمّ مكافأتهم بقضاء خمس ليالٍ في فندق \"مولدوفي\" يعجّ بالجرذان.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 10283,
+      "season": 12,
+      "episode": 2,
+      "netflix_episode_id": 81507973,
+      "nf_season": 12,
+      "nf_episode": 2,
+      "nf_title_en": "Lowjacked",
+      "tmdb_name_en": "Lowjacked",
+      "tmdb_air_date": "2021-08-25",
+      "ar_name": "اختطاف الطائرة قبل الإقلاع",
+      "ar_overview": "بينما تجهّز الوكالة تمرينًا لبناء الفريق في \"باريس\"، تضع جماعة إرهابية مناصرة للبيئة خطة للتأكد من إحباط تلك الرحلة وعرقلة وصولها.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 10283,
+      "season": 12,
+      "episode": 3,
+      "netflix_episode_id": 81507974,
+      "nf_season": 12,
+      "nf_episode": 3,
+      "nf_title_en": "London Time",
+      "tmdb_name_en": "London Time",
+      "tmdb_air_date": "2021-09-01",
+      "ar_name": "لندن تثير الذكريات",
+      "ar_overview": "تتحوّل مهمّة في الجانب الآخر من المحيط إلى رحلة في بحر الذكريات بالنسبة إلى \"مالوري\"، فيما تتلقّى \"بام\" دروسًا مكثّفة في التاريخ البريطاني.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 10283,
+      "season": 12,
+      "episode": 4,
+      "netflix_episode_id": 81507975,
+      "nf_season": 12,
+      "nf_episode": 4,
+      "nf_title_en": "Photo Op",
+      "tmdb_name_en": "Photo Op",
+      "tmdb_air_date": "2021-09-08",
+      "ar_name": "جلسة تصوير",
+      "ar_overview": "يواجه \"آرتشر\" و\"لانا\" الأفاعي والتماسيح والمرتزقة خلال رحلة إلى \"أفريقيا\" تهدف إلى تحسين صورة وكالتهما.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 10283,
+      "season": 12,
+      "episode": 5,
+      "netflix_episode_id": 81507976,
+      "nf_season": 12,
+      "nf_episode": 5,
+      "nf_title_en": "Shots",
+      "tmdb_name_en": "Shots",
+      "tmdb_air_date": "2021-09-15",
+      "ar_name": "الكؤوس",
+      "ar_overview": "يسترخي \"آرتشر\" والفريق، ويحتفلون بمهمّة أخرى تمّ إنجازها بصعوبة عبر معاقرة الملذّات… وركوب الشاحنات الوحشية.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 10283,
+      "season": 12,
+      "episode": 6,
+      "netflix_episode_id": 81507977,
+      "nf_season": 12,
+      "nf_episode": 6,
+      "nf_title_en": "Dingo, Baby, et Cetera",
+      "tmdb_name_en": "Dingo, Baby, Et Cetera",
+      "tmdb_air_date": "2021-09-22",
+      "ar_name": "دينغو والحب الأول والمزيد",
+      "ar_overview": "الوجهة هذه المرّة إلى \"اليابان\"… وفيها ترتكب \"لانا\" أخطاءً ساذجة بينما يعود ماضي \"آرتشر\" ليقضّ مضجعه في إحدى المهامّ.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 10283,
+      "season": 12,
+      "episode": 7,
+      "netflix_episode_id": 81511924,
+      "nf_season": 12,
+      "nf_episode": 7,
+      "nf_title_en": "Colt Express",
+      "tmdb_name_en": "Colt Express",
+      "tmdb_air_date": "2021-09-29",
+      "ar_name": "التواصل مع كولت",
+      "ar_overview": "على أمل استعادة المعلومات التي يُريدها فريقه لإعادة بناء جهاز مسروق، يخوض \"آرتشر\" مغامرة جريئة داخل عقل رجل في حالة غيبوبة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 10283,
+      "season": 12,
+      "episode": 8,
+      "netflix_episode_id": 81511925,
+      "nf_season": 12,
+      "nf_episode": 8,
+      "nf_title_en": "Mission: Difficult",
+      "tmdb_name_en": "Mission: Difficult",
+      "tmdb_air_date": "2021-10-06",
+      "ar_name": "مهمّة صعبة",
+      "ar_overview": "يُحاصَر \"آرتشر\" داخل مقرّ \"وكالة الاستخبارات العالمية\"، بينما يُحتجز \"باري\" داخل \"باري الآخر\"… لكن الأمر المثير للدهشة أن لا أحد يعرف ما هو الحل.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 10283,
+      "season": 13,
+      "episode": 1,
+      "netflix_episode_id": 81636466,
+      "nf_season": 13,
+      "nf_episode": 1,
+      "nf_title_en": "The Big Con",
+      "tmdb_name_en": "The Big Con",
+      "tmdb_air_date": "2022-08-24",
+      "ar_name": "المؤتمر الكبير",
+      "ar_overview": "يتعيّن على \"آرتشر\" الفوز في منافسة مهارات العملاء في \"مؤتمر التجسّس\" للحفاظ على وحدة الفريق، فيما يهدد \"روبرت\" العميلة \"لانا\" بكل هدوء، وتتجوّل \"بام\" داخل الغرفة الخطأ.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 10283,
+      "season": 13,
+      "episode": 2,
+      "netflix_episode_id": 81636467,
+      "nf_season": 13,
+      "nf_episode": 2,
+      "nf_title_en": "Operation: Fang",
+      "tmdb_name_en": "Operation: Fang",
+      "tmdb_air_date": "2022-08-31",
+      "ar_name": "عملية: الناب",
+      "ar_overview": "تتعرقل مهمّة في غابات \"الأمازون\" بسبب مشاحنات صغيرة على مستوى القيادة، وبعض الاختلافات في الآراء، وزعيم ماكر… وفرس نهر جائع.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 10283,
+      "season": 13,
+      "episode": 3,
+      "netflix_episode_id": 81636468,
+      "nf_season": 13,
+      "nf_episode": 3,
+      "nf_title_en": "Saturday",
+      "tmdb_name_en": "Saturday",
+      "tmdb_air_date": "2022-09-07",
+      "ar_name": "السبت",
+      "ar_overview": "تُلغى خطط \"لانا\" مع \"إيه جاي\" حين يكلّفها \"فيبيان\" بحماية \"السمسار\"، وهو خبير مفاوضات سيّئ السمعة في عالم الجريمة تلاحقه عدّة عصابات.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 10283,
+      "season": 13,
+      "episode": 4,
+      "netflix_episode_id": 81636469,
+      "nf_season": 13,
+      "nf_episode": 4,
+      "nf_title_en": "The Laws of Attraction",
+      "tmdb_name_en": "The Laws of Attraction",
+      "tmdb_air_date": "2022-09-14",
+      "ar_name": "قوانين الجذب",
+      "ar_overview": "يضع عملاء سويسريون سرّيون أيديهم على أجهزة \"كريغر\"، ويحاول \"سيريل\" تولّي مسؤولية المهمّة لاستعادتها، فيما تلتقي \"بام\" بإحدى الشخصيات.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 10283,
+      "season": 13,
+      "episode": 5,
+      "netflix_episode_id": 81636470,
+      "nf_season": 13,
+      "nf_episode": 5,
+      "nf_title_en": "Out of Network",
+      "tmdb_name_en": "Out of Network",
+      "tmdb_air_date": "2022-09-21",
+      "ar_name": "خارج الشبكة",
+      "ar_overview": "يكتشف الفريق أنّ \"آرتشر\" يخضع، على الأرجح، للعلاج النفسي. وحين تكتشف \"وكالة الاستخبارات\" أنّ طبيبته النفسية المعالجة خارج شبكة التأمين، يفتح ذلك بابًا لوابل من المشاكل.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 10283,
+      "season": 13,
+      "episode": 6,
+      "netflix_episode_id": 81636471,
+      "nf_season": 13,
+      "nf_episode": 6,
+      "nf_title_en": "Bank Run at Mr. Bank's Bank",
+      "tmdb_name_en": "Bank Run at Mr. Bank's Bank",
+      "tmdb_air_date": "2022-09-28",
+      "ar_name": "الفرار من مصرف السيد بنك",
+      "ar_overview": "يقدّم \"فيبيان\" عرضًا للفريق ليتمكّنوا من استعادة السيطرة الكاملة على \"الوكالة\". ولكن في البداية، سيتعيّن عليهم ارتكاب جريمة واحد صغيرة لأجله.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 10283,
+      "season": 13,
+      "episode": 7,
+      "netflix_episode_id": 81636472,
+      "nf_season": 13,
+      "nf_episode": 7,
+      "nf_title_en": "Distraction Action",
+      "tmdb_name_en": "Distraction Action",
+      "tmdb_air_date": "2022-10-05",
+      "ar_name": "سلسلة من الإلهاءات",
+      "ar_overview": "يختبئ الفريق من المباحث الفيدرالية، لكنّ \"لانا\" تريد حضور جلسة حضانة \"إيه جاي\". ويبتكر \"آرتشر\" مخطّطًا سخيفًا لتوصيلها إلى المحكمة في الوقت المناسب.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 10283,
+      "season": 13,
+      "episode": 8,
+      "netflix_episode_id": 81636473,
+      "nf_season": 13,
+      "nf_episode": 8,
+      "nf_title_en": "Dough, Ray, and Me",
+      "tmdb_name_en": "Dough, Ray and Me",
+      "tmdb_air_date": "2022-10-12",
+      "ar_name": "أنا وراي والعجين",
+      "ar_overview": "بمساعدة صديق قديم، يحاول الفريق إفساد خطط \"فابيان\" الغادرة، وتنجح الوكالة أخيرًا في حلّ مشاكل القيادة التي تعاني منها.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 10283,
+      "season": 14,
+      "episode": 1,
+      "netflix_episode_id": 81726971,
+      "nf_season": 14,
+      "nf_episode": 1,
+      "nf_title_en": "The Anglerfish Stratagem",
+      "tmdb_name_en": "The Anglerfish Stratagem",
+      "tmdb_air_date": "2023-08-30",
+      "ar_name": "حيلة سمكة أبو الشص",
+      "ar_overview": "ينتقل الفريق إلى \"باريس\" للقبض على عصابة لصوص مجوهرات، لكن معاونتهم من \"الشرطة الدولية\" تثير لديهم شكوكًا متضاربة. ويوقف اكتشاف غريب خطط \"لانا\" المتعلقة بإعادة التصميم.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 10283,
+      "season": 14,
+      "episode": 2,
+      "netflix_episode_id": 81726972,
+      "nf_season": 14,
+      "nf_episode": 2,
+      "nf_title_en": "30 for 30",
+      "tmdb_name_en": "30 for 30",
+      "tmdb_air_date": "2023-08-30",
+      "ar_name": "ثلاثون مقابل ثلاثين",
+      "ar_overview": "يشكك \"آرتشر\" في خطة \"زارا\" للقضاء على زعيم \"فانغارد\"، الأمر الذي يحوّل مهمتهما إلى مسابقة محتدمة لهزيمة أكبر عدد ممكن من الحرّاس وإفقادهم الوعي.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 10283,
+      "season": 14,
+      "episode": 3,
+      "netflix_episode_id": 81726973,
+      "nf_season": 14,
+      "nf_episode": 3,
+      "nf_title_en": "Plaque Removal",
+      "tmdb_name_en": "Plaque Removal",
+      "tmdb_air_date": "2023-09-06",
+      "ar_name": "إزالة اللوحة",
+      "ar_overview": "يتعين على \"الوكالة\" حماية تحفة ذهبية يُشاع أنها ملعونة، وكذلك منع أحد قطّاع الطرق من محاولة إعادتها إلى \"نيجيريا\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 10283,
+      "season": 14,
+      "episode": 4,
+      "netflix_episode_id": 81726974,
+      "nf_season": 14,
+      "nf_episode": 4,
+      "nf_title_en": "Chill Barry",
+      "tmdb_name_en": "Chill Barry",
+      "tmdb_air_date": "2023-09-13",
+      "ar_name": "اهدأ يا باري",
+      "ar_overview": "يعود \"باري\"، وكذلك \"باري\" الآخر العازم على تدمير البشرية… لأجل ذلك، يتجه الفريق نحو موقع نفايات مشعة لإفشال مخططه الشرير.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 10283,
+      "season": 14,
+      "episode": 5,
+      "netflix_episode_id": 81726975,
+      "nf_season": 14,
+      "nf_episode": 5,
+      "nf_title_en": "Keys Open Doors",
+      "tmdb_name_en": "Keys Open Doors",
+      "tmdb_air_date": "2023-09-20",
+      "ar_name": "مفاتيح تفتح الأبواب",
+      "ar_overview": "تنحرف مهمة لإغلاق مرفق لإنتاج المخدرات في الخارج عن مسارها حين يحاول الجواسيس الاندماج مع السكان المحليين… وتجرّب \"لانا\" البضاعة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 10283,
+      "season": 14,
+      "episode": 6,
+      "netflix_episode_id": 81726976,
+      "nf_season": 14,
+      "nf_episode": 6,
+      "nf_title_en": "Face Off",
+      "tmdb_name_en": "Face Off",
+      "tmdb_air_date": "2023-09-27",
+      "ar_name": "مواجهة",
+      "ar_overview": "يتسلل الفريق إلى مركز جراحة تجميلية فاخر للقبض على تاجر مخدرات مهم ومراوغ يوشك أن يجري عملية. وتكتشف \"لانا\" أحد الأسرار القذرة التي تخفيها المؤسسة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 10283,
+      "season": 14,
+      "episode": 7,
+      "netflix_episode_id": 81726977,
+      "nf_season": 14,
+      "nf_episode": 7,
+      "nf_title_en": "Mission Out of Control Room",
+      "tmdb_name_en": "Mission Out of Control Room",
+      "tmdb_air_date": "2023-10-04",
+      "ar_name": "غرفة عمليات خارجة عن السيطرة",
+      "ar_overview": "تحاول \"لانا\" مراقبة المهمات من مركز التحكم الجديد فائق التطور الذي أنشأته، ولكن سرعان ما يواجه \"آرتشر\" والعملاء مشكلات تقنية أثناء تأدية المهمة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 10283,
+      "season": 14,
+      "episode": 8,
+      "netflix_episode_id": 81726978,
+      "nf_season": 14,
+      "nf_episode": 8,
+      "nf_title_en": "Breaking Fabian",
+      "tmdb_name_en": "Breaking Fabian",
+      "tmdb_air_date": "2023-10-11",
+      "ar_name": "تحطيم فابيان",
+      "ar_overview": "حين يُقتل موظفو \"وكالة الاستخبارات العالمية\" بطريقة غامضة، يتعين على الفريق إيقاف جيش من الطائرات المسيّرة القاتلة. وتتعرض \"لانا\" و\"سيريل\" للاستجواب من جانب \"الأمم المتحدة\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 10283,
+      "season": 14,
+      "episode": 9,
+      "netflix_episode_id": 81751272,
+      "nf_season": 14,
+      "nf_episode": 9,
+      "nf_title_en": "Into the Cold",
+      "tmdb_name_en": "Into the Cold",
+      "tmdb_air_date": "2023-12-17",
+      "ar_name": "نحو الحرب الباردة",
+      "ar_overview": "عندما تتجه الأمم المتحدة نحو تجريم وكالات التجسس الخاصة، يواجه \"آرتشر\" وفريقه المتنوع مهمة أخيرة تتمثل في الحيلولة دون اندلاع حرب باردة جديدة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

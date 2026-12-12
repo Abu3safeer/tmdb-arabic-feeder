@@ -31,3 +31,24 @@ Secrets: `TMDB_USERNAME`, `TMDB_PASSWORD`, `TMDB_API_KEY`.
 ## Whole Crunchyroll catalog (map first, then queue)
 - `build_all_crunchyroll_plans.py` (run locally, read-only): maps every Arabic Crunchyroll series to TMDB and writes `plans/crunchyroll/<slug>.json` (only shows with >= 1 verified missing episode) + `plans/crunchyroll_index.json` (most popular first). Uncertain shows -> `state/unmatched_shows.json` (fix with `data/show_overrides.json`), shows without a main Arabic title -> `state/missing_show_titles.json`, progress -> `state/plan_build_progress.json`.
 - **Crunchyroll queue** (`run_crunchyroll_queue.yml`): `run_queue.py` fills the index in order (3 s after each save), commits `state/` every 50 saves, and starts the next run itself while episodes remain (no chaining after HTTP 429, a login failure, 3 errors in a row or a run with no progress).
+
+## Netflix (separate source, runs in parallel with Crunchyroll)
+
+Arabic episode titles/synopses come from Netflix's public no-login web GraphQL (`sources/netflix.py`,
+method from the "Netflix Episode title and description Extractor" userscript).
+
+1. `python build_netflix_catalog.py` – every Netflix TV series reachable without login (Netflix sitemap +
+   public genre pages + Wikidata Netflix IDs, each verified with GraphQL) -> `state/netflix_catalog.json`.
+2. `python build_netflix_plans.py` – matches each series to TMDB (Wikidata link or English name, verified
+   with episode structure / English episode titles), checks live TMDB `ar-SA` data and writes
+   `plans/netflix/*.json` + `plans/netflix_index.json` (most popular first), `state/netflix_unmatched.json`,
+   `state/netflix_missing_show_titles.json`. **Crunchyroll priority:** a TMDB show with a Crunchyroll plan,
+   and any episode in `state/synced.json`, is never planned or written by Netflix.
+3. Actions → **Netflix queue** (`run_netflix_queue.yml`, concurrency group `tmdb-writer-netflix`) runs
+   `run_netflix_queue.py`; it writes and commits only `state/netflix_synced.json`,
+   `state/netflix_queue_status.json` and `docs/netflix_data.json` (`core/gitsync.py paths=`, 5 push retries
+   with `pull --rebase --autostash`). The Crunchyroll queue (`tmdb-writer`) never stages Netflix files, so
+   both run at the same time.
+
+Dashboard: `docs/netflix.html` (data `docs/netflix_data.json`, built by `build_netflix_dashboard_data.py`),
+with tabs at the top of both pages to switch between كرانشي رول and نتفلكس.

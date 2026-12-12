@@ -1,0 +1,127 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "we-speak-dance-80194813",
+  "netflix_id": "80194813",
+  "netflix_title_en": "We Speak Dance",
+  "netflix_title_ar": "",
+  "tmdb_tv": 79078,
+  "tmdb_name": "We Speak Dance",
+  "tmdb_popularity": 0.4847,
+  "tmdb_genres": [
+    "Documentary"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:05:47+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 5,
+    "disagree": 0,
+    "comparable": 5,
+    "pairs": 5,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 5,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 5,
+    "mapped": 5
+  },
+  "entries": [
+    {
+      "tmdb_tv": 79078,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 80194734,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Lagos",
+      "tmdb_name_en": "Lagos",
+      "tmdb_air_date": "2018-01-01",
+      "ar_name": "لاغوس",
+      "ar_overview": "تتجلّى روح ثورية في مدينة \"لاغوس\" الحديثة، حيث تلازم \"فاندانا\" راقصي الشوارع وتقابل \"فيمي كوتي\"... ابن أسطورة موسيقى الأفروبيت \"فيلا كوتي\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 79078,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 80194732,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Vietnam",
+      "tmdb_name_en": "Vietnam",
+      "tmdb_air_date": "2018-01-01",
+      "ar_name": "فيتنام",
+      "ar_overview": "من رقصة مشية القمر لـ\"مايكل جاكسون\" وحتى رقص العمود الاحترافي، تُغيّر السلوكيات المتطوّرة التي يغذّيها الاقتصاد طريقة تطور \"فيتنام\" بأسرها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 79078,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 80194733,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Beirut",
+      "tmdb_name_en": "Beirut",
+      "tmdb_air_date": "2018-01-01",
+      "ar_name": "بيروت",
+      "ar_overview": "يوحّد الرقص المدينة المتشددة في لبنان... بينما نُعرّج على حفل زفاف ومعسكر للاجئين وملهًى ليلي يعجّ براقصات هزّ الوسط.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 79078,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 80194735,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Bali",
+      "tmdb_name_en": "Bali",
+      "tmdb_air_date": "2018-01-01",
+      "ar_name": "بالي",
+      "ar_overview": "تقدم جزيرة \"بالي\" مزيجًا مذهلًا من الحركات المقدسة، ومزيج الهيب هوب وحفلات رقص الإكستاتيك... وهو ما يجذب الناس من شتى بقاع العالم.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 79078,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 80194731,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Paris",
+      "tmdb_name_en": "Paris",
+      "tmdb_air_date": "2018-01-01",
+      "ar_name": "باريس",
+      "ar_overview": "تتضمّن ثقافة الرقص الباريسية مزيجًا انتقائيًا من ألوان الرقص... بدءًا من الباليه والبورليسك وحتى حفلات الفوغ السريّة ومنافسة الهيب هوب.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

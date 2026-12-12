@@ -1,0 +1,127 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "johnny-hallyday-beyond-rock-81203371",
+  "netflix_id": "81203371",
+  "netflix_title_en": "Johnny Hallyday: Beyond Rock",
+  "netflix_title_ar": "",
+  "tmdb_tv": 194838,
+  "tmdb_name": "Johnny Hallyday: Beyond Rock",
+  "tmdb_popularity": 1.283,
+  "tmdb_genres": [
+    "Documentary"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:07:52+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 5,
+    "disagree": 0,
+    "comparable": 5,
+    "pairs": 5,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 5,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 5,
+    "mapped": 5
+  },
+  "entries": [
+    {
+      "tmdb_tv": 194838,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81335274,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "The Myth",
+      "tmdb_name_en": "The Myth",
+      "tmdb_air_date": "2022-03-29",
+      "ar_name": "الخرافة",
+      "ar_overview": "إنّه شابّ موهوب يهجره والداه، فيعيد اكتشاف نفسه كمحترف لموسيقى الروك آند رول… لكنّ الشهرة وتكوين أسرة مع \"سيلفي فارتان\" يأتيان بضغوط جديدة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 194838,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81335275,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Live Fast, Die Young",
+      "tmdb_name_en": "Live Fast, Die Young",
+      "tmdb_air_date": "2022-03-29",
+      "ar_name": "عش سريعًا، ومُت شابًّا",
+      "ar_overview": "بعد عودته من أعماق اليأس، يتبنّى \"جوني هاليداي\" موسيقًى جديدة ويقدّم حفلات موسيقية مثيرة. ومع ذلك، يستمرّ التأثير السلبي لجولاته المتواصلة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 194838,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81335276,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Reborn",
+      "tmdb_name_en": "Reborn",
+      "tmdb_air_date": "2022-03-29",
+      "ar_name": "الولادة من جديد",
+      "ar_overview": "يبحث \"جوني\"، المُحطَّم والمُطلَّق، عن إلهام جديد في الثمانينيّات، ويجده في الممثّلة \"نتالي باي\" ومؤلّف الأغاني \"ميشيل بيرجيه\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 194838,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81335277,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "My America",
+      "tmdb_name_en": "My America",
+      "tmdb_air_date": "2022-03-29",
+      "ar_name": "حلمي الأمريكي",
+      "ar_overview": "يعتلي \"جوني\" موجة نجاح كبيرة، فيشرع في علاقة رومانسية مع ابنة أعزّ أصدقائه، ويعيش حُلمه الأمريكي بالأداء في \"فيغاس\" برفقة معجبيه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 194838,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 81335278,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Immortal",
+      "tmdb_name_en": "Immortal",
+      "tmdb_air_date": "2022-03-29",
+      "ar_name": "الخالد",
+      "ar_overview": "عقب \"فيغاس\"، يخاطر \"جوني\" بمغامرة أخرى كبيرة من خلال تقديم ألبوم جديد وأداء سلسلة عروض مذهلة في \"استاد دو فرانس\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "gabby-s-dollhouse-makers-and-bakers-holiday-83131696",
+  "netflix_id": "83131696",
+  "netflix_title_en": "Gabby’s Dollhouse: Makers and Bakers Holiday",
+  "netflix_title_ar": "",
+  "tmdb_tv": 336605,
+  "tmdb_name": "Gabby's Dollhouse: Makers and Bakers Holiday",
+  "tmdb_popularity": 3.736,
+  "tmdb_genres": [
+    "Reality",
+    "Kids"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:11:19+00:00",
+  "show_match": {
+    "how": "search",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 0,
+    "disagree": 0,
+    "comparable": 0,
+    "pairs": 4,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 4,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 4,
+    "mapped": 4
+  },
+  "entries": [
+    {
+      "tmdb_tv": 336605,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 82977374,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "O Catmas Tree!",
+      "tmdb_name_en": "Episode 1",
+      "tmdb_air_date": "2026-12-09",
+      "ar_name": "يا شجرة الميلاد المقطّطة!",
+      "ar_overview": "يا لها من شجرة عيد ميلاد مقطّطة! يضفي كل ثنائي من الحِرفيين والخبّازين لمسته الخاصة على أحد الرموز الراسخة لموسم الأعياد، ثم يخبز زينة صالحة للأكل لتزيين الشجرة بها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 336605,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 82977376,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Snow Day!",
+      "tmdb_name_en": "Episode 2",
+      "tmdb_air_date": "2026-12-09",
+      "ar_name": "يوم ثلجي!",
+      "ar_overview": "تتقلص الأحجام أكثر من المعتاد عندما يصمم كل فريق مشهدًا احتفاليًّا تتسع له بلّورة ثلجية عملاقة، ويبتكر حلوى مستوحاة من أرض العجائب الشتوية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 336605,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 82977377,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Home for the Paw-lidays",
+      "tmdb_name_en": "Episode 3",
+      "tmdb_air_date": "2026-12-09",
+      "ar_name": "بيت للكلاب في موسم الأعياد",
+      "ar_overview": "تحلّ \"دوزي\"، شقيقة \"غابي\" المحبة للكلاب، ضيفة لمساعدة الفرق في صنع بيت أحلام للكلاب وخَبز زينة احتفالية للحديقة استعدادًا لموسم الأعياد.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 336605,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 82977375,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Nutty Nutcracker",
+      "tmdb_name_en": "Episode 4",
+      "tmdb_air_date": "2026-12-09",
+      "ar_name": "كسّارة البندق المجنونة",
+      "ar_overview": "تصنع الفِرق كسّارات بندق على هيئة شخصيات مقطّطة، وتخبز إلى جانبها حلوى شهية تليق بها... فمن سينجح في إبهار الحكّام أكثر من غيره؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

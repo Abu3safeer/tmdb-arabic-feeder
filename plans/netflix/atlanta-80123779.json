@@ -1,0 +1,766 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "atlanta-80123779",
+  "netflix_id": "80123779",
+  "netflix_title_en": "Atlanta",
+  "netflix_title_ar": "",
+  "tmdb_tv": 65495,
+  "tmdb_name": "Atlanta",
+  "tmdb_popularity": 24.1544,
+  "tmdb_genres": [
+    "Comedy",
+    "Drama"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:05:20+00:00",
+  "show_match": {
+    "how": "search",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 31,
+    "disagree": 0,
+    "comparable": 31,
+    "pairs": 41,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 41,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 41,
+    "mapped": 41
+  },
+  "entries": [
+    {
+      "tmdb_tv": 65495,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 80216971,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "The Big Bang",
+      "tmdb_name_en": "The Big Bang",
+      "tmdb_air_date": "2016-09-06",
+      "ar_name": "الانفجار الكبير",
+      "ar_overview": "\"بايبر بوي\"؟ من هذا بحق الجحيم؟ أقسم أن الجميع يريدون أن يكونوا مغنِّي راب هذه الأيام بطريقةٍ ما... الأغنية جيدة رغم ذلك.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65495,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 80216972,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Streets On Lock",
+      "tmdb_name_en": "Streets on Lock",
+      "tmdb_air_date": "2016-09-06",
+      "ar_name": "الشوارع تحت السيطرة",
+      "ar_overview": "كل مغني راب يظن نفسه مجرمًا عتيدًا... أنت ترتكب الجريمة، وتقضي العقوبة، فلا تُسقط الصابونة أرضًا. الحرية لعمي \"جاي\"!",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65495,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 80216973,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Go for Broke",
+      "tmdb_name_en": "Go for Broke",
+      "tmdb_air_date": "2016-09-13",
+      "ar_name": "مُفلس في موعد غرامي",
+      "ar_overview": "إن \"إيرن\" رجل مفلس تمامًا، فكيف ستخرج في موعد غرامي بلا نقود؟ يبدو أن فتيَي \"أتلانتا\" يعبثان، لكن قد يكون \"بايبر بوي\" منسجمًا مع هذه الحياة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65495,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 80216974,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "The Streisand Effect",
+      "tmdb_name_en": "The Streisand Effect",
+      "tmdb_air_date": "2016-09-20",
+      "ar_name": "تأثير سترايسند",
+      "ar_overview": "تقود هذه المدونة \"بايبر بوي\" إلى الجنون، لكنه مجرد \"تويتر\" يا أخي، إنه تسلية. يجب أن يعطي أحدهم \"إيرن\" بعض المال، فالمال في كل مكان يا رجل.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65495,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 80216975,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Nobody Beats the Biebs",
+      "tmdb_name_en": "Nobody Beats the Biebs",
+      "tmdb_air_date": "2016-09-27",
+      "ar_name": "الفتى الرائع يهزم الجميع",
+      "ar_overview": "مرحبًا! لدينا مشاهير في المبنى يجمعون مالًا للأطفال، فليتني أقابل \"جاستن بيبر\". يا صاح، إن \"بايبر بوي\" يظل كارهًا لكل هذا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65495,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 80216976,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "Value",
+      "tmdb_name_en": "Value",
+      "tmdb_air_date": "2016-10-04",
+      "ar_name": "القيمة",
+      "ar_overview": "أحب أعز صديقاتي ولكني لا أطيقها أيضًا. إن \"فان\" غيورة فقط من كون صديقتها تتحدث عن الثراء... لا بأس، استمتعي بكونك قيّمة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65495,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 80216977,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "B.A.N.",
+      "tmdb_name_en": "B.A.N.",
+      "tmdb_air_date": "2016-10-11",
+      "ar_name": "شبكة السود الأمريكيين",
+      "ar_overview": "في حلقة الليلة من \"مونتاغيو\"، الفنان الموسيقي \"بايبر بوي\" والمدافعة عن حقوق المتحولين جسديًا، الدكتورة \"ديبرا هولت\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65495,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 80216978,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "The Club",
+      "tmdb_name_en": "The Club",
+      "tmdb_air_date": "2016-10-18",
+      "ar_name": "النادي",
+      "ar_overview": "احذروا من لاعب الكرة! لاعب كرة القدم \"ماركوس مايلز\" وشباب المشروبات في نادي \"برايمال\"، وسيحضر \"بايبر بوي\" أيضًا... رائع، لدي تذاكر للحضور.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65495,
+      "season": 1,
+      "episode": 9,
+      "netflix_episode_id": 80216979,
+      "nf_season": 1,
+      "nf_episode": 9,
+      "nf_title_en": "Juneteenth",
+      "tmdb_name_en": "Juneteenth",
+      "tmdb_air_date": "2016-10-25",
+      "ar_name": "عيد 19 يونيو",
+      "ar_overview": "لماذا تحاول عمتي إجباري على الذهاب إلى حفلات \"عيد 19 يونيو\" المتعالية هذه؟ لا أحب أولئك الناس المتعجرفين وسأفوت عروضي... يا للأسف.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65495,
+      "season": 1,
+      "episode": 10,
+      "netflix_episode_id": 80216980,
+      "nf_season": 1,
+      "nf_episode": 10,
+      "nf_title_en": "The Jacket",
+      "tmdb_name_en": "The Jacket",
+      "tmdb_air_date": "2016-11-01",
+      "ar_name": "السترة",
+      "ar_overview": "الليلة الفائتة كانت جنونية... لقد كدت أفقد عقلي، إذ فقدت الفتاة هاتفها، وفقد هذا الأحمق \"إيرن\" سترته بطريقةٍ ما... ولكن من يهتم (laugh-crying emoji).",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65495,
+      "season": 2,
+      "episode": 1,
+      "netflix_episode_id": 80992952,
+      "nf_season": 2,
+      "nf_episode": 1,
+      "nf_title_en": "Alligator Man",
+      "tmdb_name_en": "Alligator Man",
+      "tmdb_air_date": "2018-03-01",
+      "ar_name": "رجل التمساح",
+      "ar_overview": "أهلًا بكم! لقد عدنا إلى المدينة، لكنّ الأمور تبدو مختلفة... لا بدّ أنّه \"موسم السطو\"، الحرّيّة لـ\"بايبر بوي\"!",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65495,
+      "season": 2,
+      "episode": 2,
+      "netflix_episode_id": 80992953,
+      "nf_season": 2,
+      "nf_episode": 2,
+      "nf_title_en": "Sportin' Waves",
+      "tmdb_name_en": "Sportin' Waves",
+      "tmdb_air_date": "2018-03-08",
+      "ar_name": "التموجات",
+      "ar_overview": "بيع المخدّرات أمر ليس بالسهل، أتفهمني؟ تحيّة لكلّ أصدقائي من محتالي بطاقات الائتمان في الملهى الليلة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65495,
+      "season": 2,
+      "episode": 3,
+      "netflix_episode_id": 80992954,
+      "nf_season": 2,
+      "nf_episode": 3,
+      "nf_title_en": "Money Bag Shawty",
+      "tmdb_name_en": "Money Bag Shawty",
+      "tmdb_air_date": "2018-03-15",
+      "ar_name": "حقيبة المال يا فاتنة",
+      "ar_overview": "لا يزال \"إيرن\" هنا يجني المال، لكنّه للأسف يبدو كأنّه مفلس تمامًا... هذه المدينة كلّها تقوم على المظاهر، هل فهمتني؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65495,
+      "season": 2,
+      "episode": 4,
+      "netflix_episode_id": 80992955,
+      "nf_season": 2,
+      "nf_episode": 4,
+      "nf_title_en": "Helen",
+      "tmdb_name_en": "Helen",
+      "tmdb_air_date": "2018-03-22",
+      "ar_name": "هيلين",
+      "ar_overview": "عندما تخرج من المدينة، يتصرّف بيض البشرة بطريقة مختلفة... لهذا، لا أستطيع الذهاب إلى \"ماريتا\"، فالمكان أغرب من اللازم.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65495,
+      "season": 2,
+      "episode": 5,
+      "netflix_episode_id": 80992956,
+      "nf_season": 2,
+      "nf_episode": 5,
+      "nf_title_en": "Barbershop",
+      "tmdb_name_en": "Barbershop",
+      "tmdb_air_date": "2018-03-29",
+      "ar_name": "صالون حلاقة",
+      "ar_overview": "أتعرف شعورك حين تحتاج إلى قصّة شعر جديدة لكنّ حلّاقك يتعاطى دائمًا مخدّرات سيّئة؟ لحسن حظّه أنّي لا أثق بغيره.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65495,
+      "season": 2,
+      "episode": 6,
+      "netflix_episode_id": 80992957,
+      "nf_season": 2,
+      "nf_episode": 6,
+      "nf_title_en": "Teddy Perkins",
+      "tmdb_name_en": "Teddy Perkins",
+      "tmdb_air_date": "2018-04-05",
+      "ar_name": "تيدي بركينز",
+      "ar_overview": "يفزع \"داريوس\" بشدّة في هذه الحلقة... تعلمون جميعكم أنّي لو كنت مكانه لغادرت.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65495,
+      "season": 2,
+      "episode": 7,
+      "netflix_episode_id": 80992958,
+      "nf_season": 2,
+      "nf_episode": 7,
+      "nf_title_en": "Champagne Papi",
+      "tmdb_name_en": "Champagne Papi",
+      "tmdb_air_date": "2018-04-12",
+      "ar_name": "ملك الشامبانيا",
+      "ar_overview": "نعم يا فتاة، سنحتفل الليلة! لكن أنت لم تنشري الصوّر على \"إنستغرام\"، فهل حدث الحفل حقًا؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65495,
+      "season": 2,
+      "episode": 8,
+      "netflix_episode_id": 80992959,
+      "nf_season": 2,
+      "nf_episode": 8,
+      "nf_title_en": "Woods",
+      "tmdb_name_en": "Woods",
+      "tmdb_air_date": "2018-04-19",
+      "ar_name": "الأدغال",
+      "ar_overview": "لماذا يتصرف \"بايبر بوي\" دائمًا بعصبية؟ إنّه ثريّ، أليس كذلك؟ لهذا لا أتعاطف مع هؤلاء المشاهير.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65495,
+      "season": 2,
+      "episode": 9,
+      "netflix_episode_id": 80992960,
+      "nf_season": 2,
+      "nf_episode": 9,
+      "nf_title_en": "North of the Border",
+      "tmdb_name_en": "North of the Border",
+      "tmdb_air_date": "2018-04-26",
+      "ar_name": "شمال الحدود",
+      "ar_overview": "ربما يجب علينا اتخاذ هذه الخطوة الليلة... لقد سمعت أنّ هناك حفل بجامات، وأنّ \"بايبر بوي\" سيحضرها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65495,
+      "season": 2,
+      "episode": 10,
+      "netflix_episode_id": 80992961,
+      "nf_season": 2,
+      "nf_episode": 10,
+      "nf_title_en": "Fubu",
+      "tmdb_name_en": "FUBU",
+      "tmdb_air_date": "2018-05-03",
+      "ar_name": "فوبو",
+      "ar_overview": "لا تعرفون أيها الصغار أيّ شيء عن هذا، فهذه الحلقة تعود بي إلى المدرسة الإعدادية... تحيّة منّي إلى \"ميلر غروف\"!",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65495,
+      "season": 2,
+      "episode": 11,
+      "netflix_episode_id": 81017226,
+      "nf_season": 2,
+      "nf_episode": 11,
+      "nf_title_en": "Crabs in a Barrel",
+      "tmdb_name_en": "Crabs in a Barrel",
+      "tmdb_air_date": "2018-05-10",
+      "ar_name": "حقد طبقي",
+      "ar_overview": "أحيانًا يجب أن تذهب حيث يكون المال، لكنّي أشعر بأنّ شيئًا يمنعني، كأنّي أعجز عن مغادرة مكاني.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65495,
+      "season": 3,
+      "episode": 1,
+      "netflix_episode_id": 81618281,
+      "nf_season": 3,
+      "nf_episode": 1,
+      "nf_title_en": "Three Slaps",
+      "tmdb_name_en": "Three Slaps",
+      "tmdb_air_date": "2022-03-24",
+      "ar_name": "ثلاث صفعات",
+      "ar_overview": "يا للعجب، لقد مرّ وقت طويل! إنني أحبّ تلك الحلقة عن الطفل الذي يعيش حياة مضطربة، ولكن هل انتظرنا خمسين عامًا لأجل هذا؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65495,
+      "season": 3,
+      "episode": 2,
+      "netflix_episode_id": 81618282,
+      "nf_season": 3,
+      "nf_episode": 2,
+      "nf_title_en": "Sinterklaas is Coming to Town",
+      "tmdb_name_en": "Sinterklaas Is Coming to Town",
+      "tmdb_air_date": "2022-03-24",
+      "ar_name": "عيد سنتركلاس يحلّ في البلدة",
+      "ar_overview": "أعتقد أنّ الجميع يعرف أنّ الوجه الأسود لم يعد رائجًا، لكنهم يحاولون جاهدين للانتشار بشكل واسع.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65495,
+      "season": 3,
+      "episode": 3,
+      "netflix_episode_id": 81618283,
+      "nf_season": 3,
+      "nf_episode": 3,
+      "nf_title_en": "The Old Man and the Tree",
+      "tmdb_name_en": "The Old Man and the Tree",
+      "tmdb_air_date": "2022-03-31",
+      "ar_name": "الرجل المُسنّ والشجرة",
+      "ar_overview": "الذهاب إلى حفلات الأثرياء ومقابلة غريبي الأطوار جعل منها حلقة جيّدة… الموسم الأول كان أفضل.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65495,
+      "season": 3,
+      "episode": 4,
+      "netflix_episode_id": 81618284,
+      "nf_season": 3,
+      "nf_episode": 4,
+      "nf_title_en": "The Big Payback",
+      "tmdb_name_en": "The Big Payback",
+      "tmdb_air_date": "2022-04-07",
+      "ar_name": "دفع الثمن غاليًا",
+      "ar_overview": "شعرت بخوف شديد أثناء مشاهدتها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65495,
+      "season": 3,
+      "episode": 5,
+      "netflix_episode_id": 81618285,
+      "nf_season": 3,
+      "nf_episode": 5,
+      "nf_title_en": "Cancer Attack",
+      "tmdb_name_en": "Cancer Attack",
+      "tmdb_air_date": "2022-04-14",
+      "ar_name": "نوبة سرطان",
+      "ar_overview": "أحيانًا تربكني مشاهدة العروض التي تدّعي التعمّق… أين النكات الشعبية؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65495,
+      "season": 3,
+      "episode": 6,
+      "netflix_episode_id": 81618286,
+      "nf_season": 3,
+      "nf_episode": 6,
+      "nf_title_en": "White Fashion",
+      "tmdb_name_en": "White Fashion",
+      "tmdb_air_date": "2022-04-21",
+      "ar_name": "عالم موضة البِيض",
+      "ar_overview": "مؤكد أنني رأيت هذا من قبل في عرض أفضل. إنهم يسرقون الأفكار دائمًا، لكن عالم صناعة الأزياء يجب أن ينكشف… #أزياء_الشارع.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65495,
+      "season": 3,
+      "episode": 7,
+      "netflix_episode_id": 81618287,
+      "nf_season": 3,
+      "nf_episode": 7,
+      "nf_title_en": "Trini 2 De Bone",
+      "tmdb_name_en": "Trini 2 De Bone",
+      "tmdb_air_date": "2022-04-28",
+      "ar_name": "تريني حتى النخاع",
+      "ar_overview": "لسان حال البيض الذين يشاهدون هو… الألم.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65495,
+      "season": 3,
+      "episode": 8,
+      "netflix_episode_id": 81618288,
+      "nf_season": 3,
+      "nf_episode": 8,
+      "nf_title_en": "New Jazz",
+      "tmdb_name_en": "New Jazz",
+      "tmdb_air_date": "2022-05-05",
+      "ar_name": "نيو جاز",
+      "ar_overview": "يتجوّل \"آل\" و\"داريوس\" في أنحاء \"أمستردام\"… يا له من عبث! يمكنني تأليف عرض أفضل من ذلك.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65495,
+      "season": 3,
+      "episode": 9,
+      "netflix_episode_id": 81618289,
+      "nf_season": 3,
+      "nf_episode": 9,
+      "nf_title_en": "Rich Wigga, Poor Wigga",
+      "tmdb_name_en": "Rich Wigga, Poor Wigga",
+      "tmdb_air_date": "2022-05-12",
+      "ar_name": "المتشبّهون بالسود من الأغنياء والفقراء",
+      "ar_overview": "حلقة بالأبيض والأسود؟ يا له من ملل! هل الهدف منها حصد جائزة ®Emmy؟ لماذا يكرهون النساء صاحبات البشرة السمراء؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65495,
+      "season": 3,
+      "episode": 10,
+      "netflix_episode_id": 81618290,
+      "nf_season": 3,
+      "nf_episode": 10,
+      "nf_title_en": "Tarrare",
+      "tmdb_name_en": "Tarrare",
+      "tmdb_air_date": "2022-05-19",
+      "ar_name": "تارار",
+      "ar_overview": "لقد كانت \"يو تارار\" شخصية حقيقية… لكن عليهم التوقف عن السرقة من تلك العروض التي تقدّم الأفضل.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65495,
+      "season": 4,
+      "episode": 1,
+      "netflix_episode_id": 81679195,
+      "nf_season": 4,
+      "nf_episode": 1,
+      "nf_title_en": "Episode 1",
+      "tmdb_name_en": "The Most Atlanta",
+      "tmdb_air_date": "2022-09-15",
+      "ar_name": "",
+      "ar_overview": "عجبت لحال \"أتلانتا\" التي أصبحت \"الحي الفقير\" في هذه الأيام. أفكر في الانتقال إلى \"ميامي\" حيث الأمان، وتجاهل جميع حبيباتي السابقات.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65495,
+      "season": 4,
+      "episode": 2,
+      "netflix_episode_id": 81679196,
+      "nf_season": 4,
+      "nf_episode": 2,
+      "nf_title_en": "Episode 2",
+      "tmdb_name_en": "The Homeliest Little Horse",
+      "tmdb_air_date": "2022-09-15",
+      "ar_name": "",
+      "ar_overview": "لدينا هنا رجال ناضجون يتصرّفون بهذه التفاهة. أنتم جميعًا تحتاجون حقًا إلى العلاج النفسي. أمّا أنا فلا، لأنني أعرف مشكلتي بالفعل.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65495,
+      "season": 4,
+      "episode": 3,
+      "netflix_episode_id": 81679197,
+      "nf_season": 4,
+      "nf_episode": 3,
+      "nf_title_en": "Episode 3",
+      "tmdb_name_en": "Born 2 Die",
+      "tmdb_air_date": "2022-09-22",
+      "ar_name": "",
+      "ar_overview": "لقد مللت من جميع الكارهين الذين عفا عليهم الزمن، دعوني فحسب أستمع إلى موسيقى \"دريل\" الإيطالية و\"تراب\" البِيض بسلام. أمّا أنتم، فاستمعوا إلى \"دي أنجيلو\" أو ما شابه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65495,
+      "season": 4,
+      "episode": 4,
+      "netflix_episode_id": 81679198,
+      "nf_season": 4,
+      "nf_episode": 4,
+      "nf_title_en": "Episode 4",
+      "tmdb_name_en": "Light Skinned-Ed",
+      "tmdb_air_date": "2022-09-29",
+      "ar_name": "",
+      "ar_overview": "عائلتي في منتهى الجنون إلى درجة أننا نحتاج إلى مسلسل واقعي يدور حولنا، فكيف لا يزال الغضب مكتومًا من السبعينيات؟ وأنتنّ يا نساء، توقفن عن التغزل في آباء الآخرين!",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65495,
+      "season": 4,
+      "episode": 5,
+      "netflix_episode_id": 81679199,
+      "nf_season": 4,
+      "nf_episode": 5,
+      "nf_title_en": "Episode 5",
+      "tmdb_name_en": "Work Ethic!",
+      "tmdb_air_date": "2022-10-06",
+      "ar_name": "",
+      "ar_overview": "ذات يوم كنت سأؤدي دورًا ثانويًا في مسلسل لكنهم بدؤوا يسألونني عن رقم الضمان الاجتماعي والضرائب ويطلبون مني الحضور عند الخامسة صباحًا… أعرف أنكم لا تفعلون ذلك مع \"تاراجي\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65495,
+      "season": 4,
+      "episode": 6,
+      "netflix_episode_id": 81679200,
+      "nf_season": 4,
+      "nf_episode": 6,
+      "nf_title_en": "Episode 6",
+      "tmdb_name_en": "Crank Dat Killer",
+      "tmdb_air_date": "2022-10-13",
+      "ar_name": "",
+      "ar_overview": "هل تذكرون كيف اعتدنا على زيارة الملاهي الليلية وأداء رقصة \"بول بالاس\" و\"كرانك ذات\" ولم يتعرض أحد لإطلاق النار؟ نعم، أنا أيضًا لا أتذكر.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65495,
+      "season": 4,
+      "episode": 7,
+      "netflix_episode_id": 81679201,
+      "nf_season": 4,
+      "nf_episode": 7,
+      "nf_title_en": "Episode 7",
+      "tmdb_name_en": "Snipe Hunt",
+      "tmdb_air_date": "2022-10-20",
+      "ar_name": "",
+      "ar_overview": "رجال \"الميزان\" هم الأسوأ، فكيف تكونون من برج هوائي ولا تمتلكون جواز سفر؟ إذ لا أحد يقضي العطلة في الغابة مع الحشرات.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65495,
+      "season": 4,
+      "episode": 8,
+      "netflix_episode_id": 81679202,
+      "nf_season": 4,
+      "nf_episode": 8,
+      "nf_title_en": "Episode 8",
+      "tmdb_name_en": "The Goof Who Sat by the Door",
+      "tmdb_air_date": "2022-10-27",
+      "ar_name": "",
+      "ar_overview": "نظرة متعمقة إلى صناعة الفيلم الأمريكي الكلاسيكي A Goofy Movie.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65495,
+      "season": 4,
+      "episode": 9,
+      "netflix_episode_id": 81679203,
+      "nf_season": 4,
+      "nf_episode": 9,
+      "nf_title_en": "Episode 9",
+      "tmdb_name_en": "Andrew Wyeth. Alfred's World.",
+      "tmdb_air_date": "2022-11-03",
+      "ar_name": "",
+      "ar_overview": "دائمًا يجعلون \"بايبر بوي\" يمر بموقف عصيب.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65495,
+      "season": 4,
+      "episode": 10,
+      "netflix_episode_id": 81679204,
+      "nf_season": 4,
+      "nf_episode": 10,
+      "nf_title_en": "Episode 10",
+      "tmdb_name_en": "It Was All a Dream",
+      "tmdb_air_date": "2022-11-10",
+      "ar_name": "",
+      "ar_overview": "أتعرفون؟ بقدر ما كرهت هذا البرنامج، أعتقد أنني سأفتقده.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    }
+  ]
+}

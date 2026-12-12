@@ -1,0 +1,127 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "paparazzi-king-81707342",
+  "netflix_id": "81707342",
+  "netflix_title_en": "Paparazzi King",
+  "netflix_title_ar": "",
+  "tmdb_tv": 308558,
+  "tmdb_name": "Paparazzi King",
+  "tmdb_popularity": 1.0953,
+  "tmdb_genres": [
+    "Documentary"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:10:15+00:00",
+  "show_match": {
+    "how": "search",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 5,
+    "disagree": 0,
+    "comparable": 5,
+    "pairs": 5,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 5,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 5,
+    "mapped": 5
+  },
+  "entries": [
+    {
+      "tmdb_tv": 308558,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81774383,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "At the Sultan's Court",
+      "tmdb_name_en": "At the Sultan's Court",
+      "tmdb_air_date": "2026-01-09",
+      "ar_name": "في بلاط السلطان",
+      "ar_overview": "خلال مطلع الألفية الجديدة ومع بداية تحوّل التيارات الثقافية في \"إيطاليا\"، يدخل \"فابريتزيو كورونا\"، عضو المجتمع الراقي البارز، دائرة الضوء مختلطًا بأقطاب الإعلام وعالم الموضة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 308558,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81774384,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Paparazzi King",
+      "tmdb_name_en": "Paparazzi King",
+      "tmdb_air_date": "2026-01-09",
+      "ar_name": "ملك الباباراتزي",
+      "ar_overview": "يستغلّ \"فابريتزيو كورونا\" علاقته العاطفية بالعارضة \"نينا موريتش\" ويؤسس وكالته الخاصة بالتصوير بعد اللعب على جميع أطراف مثلث حبّ \"فرانشيسكو توتي\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 308558,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81774385,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Between Fact and Fiction",
+      "tmdb_name_en": "Between Fact and Fiction",
+      "tmdb_air_date": "2026-01-09",
+      "ar_name": "بين الحقيقة والخيال",
+      "ar_overview": "من تغطية إحدى الجنازات إلى مواجهة تهم جنائية، يواصل \"كورونا\" ابتكار أساليب جريئة لتعزيز علامته التجارية وتقديم أكثر الأخبار إثارة… حتى من خلف القضبان.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 308558,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81774386,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Justice Shows No Mercy",
+      "tmdb_name_en": "Justice Shows No Mercy",
+      "tmdb_air_date": "2026-01-09",
+      "ar_name": "العدالة لا ترحم",
+      "ar_overview": "يسعى \"كورونا\" إلى استهداف \"لابو إلكان\" ويتلقى خبرًا قاسيًا بينما يعيش قصة حبّ جديدة مع \"بيلين رودريغيز\"، الأمر الذي يجبره على مواجهة عواقب أفعاله أو وضع خطة للهروب.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 308558,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 82074581,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "The Master of Money",
+      "tmdb_name_en": "The Master of Money",
+      "tmdb_air_date": "2026-01-09",
+      "ar_name": "سيّد الأموال",
+      "ar_overview": "بعد حياة قضاها خلف القضبان وعلاقات تحطمت، يجد \"كورونا\" أن الحظ لم يعد في صفه. فهل ينجح الملك في الحفاظ على عرشه في هذا العصر الحديث؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

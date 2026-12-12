@@ -1,0 +1,182 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "creature-81504235",
+  "netflix_id": "81504235",
+  "netflix_title_en": "Creature",
+  "netflix_title_ar": "",
+  "tmdb_tv": 214081,
+  "tmdb_name": "Creature",
+  "tmdb_popularity": 4.5315,
+  "tmdb_genres": [
+    "Drama",
+    "Sci-Fi & Fantasy"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:09:14+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 8,
+    "disagree": 0,
+    "comparable": 8,
+    "pairs": 8,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 8,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 8,
+    "mapped": 8
+  },
+  "entries": [
+    {
+      "tmdb_tv": 214081,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81568246,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Heal Him",
+      "tmdb_name_en": "Heal Him",
+      "tmdb_air_date": "2023-10-20",
+      "ar_name": "اشفه!",
+      "ar_overview": "يجلب مخلوق غامض رجلًا يحتضر إلى قرية تتساقط فيها الثلوج. ويترك \"ضياء\" بلدته وحبيبته \"آسيا\" لدراسة الطب في \"إسطنبول\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 214081,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81568247,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Voices In My Head",
+      "tmdb_name_en": "Voices In My Head",
+      "tmdb_air_date": "2023-10-20",
+      "ar_name": "الأصوات في رأسي",
+      "ar_overview": "يقدّم المخلوق عرضًا للقرية التي تتضوّر جوعًا. وبعد بداية غير موفقة في الجامعة، يبحث \"ضياء\" عن معلم سابق غامض وغريب الأطوار.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 214081,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81568248,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Blood Shall Flow Warm",
+      "tmdb_name_en": "Blood Shall Flow Warm",
+      "tmdb_air_date": "2023-10-20",
+      "ar_name": "يجب أن يتدفق الدم دافئًا",
+      "ar_overview": "يبذل \"ضياء\" قصارى جهده ليقنع \"إحسان\" بأن يعلمه أساليبه العلمية التجريبية، لكن اختبارهما الأول ينتهي بكارثة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 214081,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81568249,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "A Soul Will Rise From the Dead",
+      "tmdb_name_en": "A Soul Will Rise From the Dead",
+      "tmdb_air_date": "2023-10-20",
+      "ar_name": "ستنهض روح من الموت",
+      "ar_overview": "يواجه \"ضياء\" المصدوم عواقب ما اقترفته يداه ويطلب المساعدة من \"يونس\". ولاحقًا، تسافر \"آسيا\" إلى \"إسطنبول\" لتفاجئ حبيبها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 214081,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 81568250,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Resurrection",
+      "tmdb_name_en": "Resurrection",
+      "tmdb_air_date": "2023-10-20",
+      "ar_name": "العودة إلى الحياة",
+      "ar_overview": "يعود \"ضياء\" المتسخ والمريض إلى \"بورصة\"، ليكتشف أن الأشخاص الذين عاد من أجلهم قد رحلوا. ويعثر \"إحسان\" على جماعة من الناس التابعين لكرنفال متنقل.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 214081,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 81568251,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "Who Am I?",
+      "tmdb_name_en": "Who Am I?",
+      "tmdb_air_date": "2023-10-20",
+      "ar_name": "مَن أكون؟",
+      "ar_overview": "يقع \"إحسان\" طيب النية في مأزق أثناء وجوده في الكرنفال. ويحاول \"ضياء\" الاستقرار وسط حياة القرية الهادئة، لكن ماضيه يطارده.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 214081,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 81568252,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "My Name was Ihsan",
+      "tmdb_name_en": "My Name was Ihsan",
+      "tmdb_air_date": "2023-10-20",
+      "ar_name": "كان اسمي إحسان",
+      "ar_overview": "بعد سنوات من الاشتياق وأسابيع من التحضير، يتخذ \"ضياء\" و\"آسيا\" خطوة مهمة. وأثناء هربه من الخطر، يلتقي \"إحسان\" بشخصية عزيزة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 214081,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 81568253,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "I'm Done With Man(kind)",
+      "tmdb_name_en": "I'm Done With Man(kind)",
+      "tmdb_air_date": "2023-10-20",
+      "ar_name": "اكتفيت من البشرية",
+      "ar_overview": "بعد التئام شمله بصانعه، يخبر \"إحسان\" \"ضياء\" عن أسفاره. وحين ينشب قتال شرس، يجمع أحد الشهود خيوط اللغز المأساوي معًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

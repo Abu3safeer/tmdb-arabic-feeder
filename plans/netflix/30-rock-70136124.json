@@ -1,0 +1,2341 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "30-rock-70136124",
+  "netflix_id": "70136124",
+  "netflix_title_en": "30 Rock",
+  "netflix_title_ar": "",
+  "tmdb_tv": 4608,
+  "tmdb_name": "30 Rock",
+  "tmdb_popularity": 89.4374,
+  "tmdb_genres": [
+    "Comedy"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:03:50+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 128,
+    "disagree": 0,
+    "comparable": 128,
+    "pairs": 128,
+    "method": "english_title"
+  },
+  "stats": {
+    "to_fill": 128,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 135,
+    "mapped": 128
+  },
+  "entries": [
+    {
+      "tmdb_tv": 4608,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 70080669,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Pilot",
+      "tmdb_name_en": "Pilot",
+      "tmdb_air_date": "2006-10-11",
+      "ar_name": "حلقة تجريبية",
+      "ar_overview": "تواجه رئيسة الكتّاب \"ليز ليمون\" تحديات كثيرة حين يعيد المدير التنفيذي \"جاك دوناغي\" هيكلة فريق عمل \"ذا غيرلي شو\"، إذ يعين الممثل \"ترايسي جوردان\"، دافعًا \"ليز\" إلى حافة الانهيار.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4608,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 70080670,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "The Aftermath",
+      "tmdb_name_en": "The Aftermath",
+      "tmdb_air_date": "2006-10-18",
+      "ar_name": "التداعيات",
+      "ar_overview": "تكافح \"ليز\" للحفاظ على استمرارية البرنامج مع نجمه الجديد غير المتوقع \"ترايسي\"، ويقيم كلاهما حفلًا على أمل توحيد صف فريق العمل المفكك.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4608,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 70080673,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Blind Date",
+      "tmdb_name_en": "Blind Date",
+      "tmdb_air_date": "2006-10-25",
+      "ar_name": "موعد غرامي عشوائي",
+      "ar_overview": "يرتب \"جاك\" موعدًا غراميًّا عشوائيًّا لـ\"ليز\". وبينما يواصل \"جاك\" اقتحام الحياة الشخصية لموظفيه، يفرض نفسه على اجتماع الكتّاب الأسبوعي للبوكر.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4608,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 70080684,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Jack the Writer",
+      "tmdb_name_en": "Jack the Writer",
+      "tmdb_air_date": "2006-11-01",
+      "ar_name": "جاك الكاتب",
+      "ar_overview": "تحظر \"ليز\" على \"جاك\" دخول غرفة الكتّاب لاستعادة سطوتها، بينما يتولى \"كينيث\" دورًا جديدًا مرهقًا كمساعد \"ترايسي\" الشخصي.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4608,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 70080685,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Jack-Tor",
+      "tmdb_name_en": "Jack-Tor",
+      "tmdb_air_date": "2006-11-16",
+      "ar_name": "جاك الممثل",
+      "ar_overview": "تحدد \"ليز\" دورًا لـ\"جاك\" في مشهد هزلي، وتعتقد \"جينا\" أنها ستُفصل من العمل، وتزداد شكوك \"ليز\" حول كراهية \"ترايسي\" لشاشة التلقين.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4608,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 70080683,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "Jack Meets Dennis",
+      "tmdb_name_en": "Jack Meets Dennis",
+      "tmdb_air_date": "2006-11-30",
+      "ar_name": "جاك يقابل دينيس",
+      "ar_overview": "يتولى \"جاك\" دعم \"ليز\" بعد عود علاقتها مع حبيبها السابق، وتراود \"جينا\" بعض المخاوف بشأن ظهور علامات التقدم بالعمر عليها، ويخشى \"ترايسي\" أنه فقد بريقه.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4608,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 70080688,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "Tracy Does Conan",
+      "tmdb_name_en": "Tracy Does Conan",
+      "tmdb_air_date": "2006-12-07",
+      "ar_name": "ترايسي يظهر مع كونان",
+      "ar_overview": "يتقرر ظهور \"جينا\" في برنامج \"كونان أوبراين\"، لكن \"جاك\" يختار \"ترايسي\" بدلًا منها، فيبدأ في الانهيار يوم البرنامج.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4608,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 70080674,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "The Break-up",
+      "tmdb_name_en": "The Break-Up",
+      "tmdb_air_date": "2006-12-14",
+      "ar_name": "الانفصال",
+      "ar_overview": "تهجر \"ليز\" حبيبها الفاشل، ويعاني \"جاك\" من علاقة عاطفية مع موظفة في \"البيت الأبيض\". وفي الأثناء، ينشب نزاع بين \"ترايسي\" و\"توفر\" بسبب اختلافاتهما الشخصية.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4608,
+      "season": 1,
+      "episode": 9,
+      "netflix_episode_id": 70080671,
+      "nf_season": 1,
+      "nf_episode": 9,
+      "nf_title_en": "The Baby Show",
+      "tmdb_name_en": "The Baby Show",
+      "tmdb_air_date": "2007-01-04",
+      "ar_name": "برنامج الأطفال",
+      "ar_overview": "تفكر \"ليز\" في مستقبلها من جميع النواحي وتلجأ إلى \"جينا\" طلبًا للدعم، وينزعج \"جاك\" من مكالمات والدته الهاتفية، ويرفض \"جوش\" التوقف عن تقليد \"ترايسي\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4608,
+      "season": 1,
+      "episode": 10,
+      "netflix_episode_id": 70080686,
+      "nf_season": 1,
+      "nf_episode": 10,
+      "nf_title_en": "The Rural Juror",
+      "tmdb_name_en": "The Rural Juror",
+      "tmdb_air_date": "2007-01-11",
+      "ar_name": "القانوني الريفي",
+      "ar_overview": "تخبر \"ليز\" \"جينا\" عن رأيها في فيلمها المستقل الجديد بأنه فاشل، ويستغل \"ترايسي\" شهرته في الترويج لجهاز مطبخي أملًا في تجنب الإفلاس.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4608,
+      "season": 1,
+      "episode": 11,
+      "netflix_episode_id": 70080681,
+      "nf_season": 1,
+      "nf_episode": 11,
+      "nf_title_en": "The Head and the Hair",
+      "tmdb_name_en": "The Head and the Hair",
+      "tmdb_air_date": "2007-01-18",
+      "ar_name": "العقل والجاذبية",
+      "ar_overview": "يثير إعجاب \"ليز\" و\"جينا\" رجلان يسكنان معهما في المبنى ذاته وتطلقان عليهما اسمين مستعارين هما \"ذا هيد\" و\"ذا هير\"، فيما يكتشف \"جاك\" ما يمرّ به \"كينيث\" على الصعيد النفسي.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4608,
+      "season": 1,
+      "episode": 12,
+      "netflix_episode_id": 70080672,
+      "nf_season": 1,
+      "nf_episode": 12,
+      "nf_title_en": "Black Tie",
+      "tmdb_name_en": "Black Tie",
+      "tmdb_air_date": "2007-02-01",
+      "ar_name": "حفلة رسمية",
+      "ar_overview": "تتلقى \"ليز\" دعوة من \"جاك\" لمرافقته إلى حفل عيد ميلاد ملكي باذخ حيث تلتقي بزوجته السابقة الفاتنة، فيما يقيم \"ترايسي\" حفل عمل.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4608,
+      "season": 1,
+      "episode": 13,
+      "netflix_episode_id": 70080689,
+      "nf_season": 1,
+      "nf_episode": 13,
+      "nf_title_en": "Up All Night",
+      "tmdb_name_en": "Up All Night",
+      "tmdb_air_date": "2007-02-08",
+      "ar_name": "سهر طوال الليل",
+      "ar_overview": "يضطر الفريق إلى العمل طوال الليل في يوم الحب، وتتلقى \"ليز\" زهورًا من معجب سرّي، ويقبل \"ترايسي\" بالتنقل بين الحانات أمام ضغط \"جاك\" حديث العهد بالطلاق.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4608,
+      "season": 1,
+      "episode": 14,
+      "netflix_episode_id": 70080675,
+      "nf_season": 1,
+      "nf_episode": 14,
+      "nf_title_en": "The \"C\" Word",
+      "tmdb_name_en": "The C Word",
+      "tmdb_air_date": "2007-02-15",
+      "ar_name": "الكلمة البذيئة",
+      "ar_overview": "بعد سماع زملائها في العمل يطلقون عليها اسمًا شنيعًا، تتعهد \"ليز\" بأن تخفف من حدة متطلباتها وتكثف ساعات العمل. ويتلقى \"ترايسي\" دعوة من \"جاك\" لحضور بطولة غولف.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4608,
+      "season": 1,
+      "episode": 15,
+      "netflix_episode_id": 70080680,
+      "nf_season": 1,
+      "nf_episode": 15,
+      "nf_title_en": "Hard Ball",
+      "tmdb_name_en": "Hard Ball",
+      "tmdb_air_date": "2007-02-22",
+      "ar_name": "صراع الأطماع",
+      "ar_overview": "ينتهي عقد \"جوش\" فيفكر \"جاك\" في تسريحه، ويثير \"كينيث\" بلبلة وسط حاشية \"ترايسي\"، وتُقتبس أقوال \"جينا\" بشكل خاطئ خلال لقاء مع مجلة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4608,
+      "season": 1,
+      "episode": 16,
+      "netflix_episode_id": 70080687,
+      "nf_season": 1,
+      "nf_episode": 16,
+      "nf_title_en": "The Source Awards",
+      "tmdb_name_en": "The Source Awards",
+      "tmdb_air_date": "2007-03-01",
+      "ar_name": "حفل جوائز سورس",
+      "ar_overview": "ينجح \"جاك\" في إقناع \"ترايسي\" بتقديم حفل جوائز \"سورس\"، بينما تحاول \"ليز\" التملص من رفيقها المريع دون أن تعطي انطباعًا خاطئًا.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4608,
+      "season": 1,
+      "episode": 17,
+      "netflix_episode_id": 70080678,
+      "nf_season": 1,
+      "nf_episode": 17,
+      "nf_title_en": "The Fighting Irish",
+      "tmdb_name_en": "The Fighting Irish",
+      "tmdb_air_date": "2007-03-08",
+      "ar_name": "الأيرلندي المقاتل",
+      "ar_overview": "يظهر \"إيدي\" شقيق \"جاك\" حاملًا خبرًا مؤسفًا، في حين تتدخل مشاعر \"ليز\" في قراراتها حين يُطلب منها تقليص عدد الموظفين.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4608,
+      "season": 1,
+      "episode": 18,
+      "netflix_episode_id": 70080679,
+      "nf_season": 1,
+      "nf_episode": 18,
+      "nf_title_en": "Fireworks",
+      "tmdb_name_en": "Fireworks",
+      "tmdb_air_date": "2007-04-05",
+      "ar_name": "الألعاب النارية",
+      "ar_overview": "يكتشف \"جاك\" أن مديرًا تنفيذيًّا شابًا يسعى لنيل وظيفته، ويفجر اختبار أبوة مفاجأة عن تاريخ \"ترايسي\" العائلي، وتترصد \"ليز\" رجلًا وسيمًا.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4608,
+      "season": 1,
+      "episode": 19,
+      "netflix_episode_id": 70080677,
+      "nf_season": 1,
+      "nf_episode": 19,
+      "nf_title_en": "Corporate Crush",
+      "tmdb_name_en": "Corporate Crush",
+      "tmdb_air_date": "2007-04-12",
+      "ar_name": "إعجاب داخل العمل",
+      "ar_overview": "يعرف \"جاك\" أن وظيفته على المحك حين يتلقّى زيارة من المدير الأعلى \"دون غايز\"، وتُعرّف \"ليز\" حبيبها الجديد على \"جاك\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4608,
+      "season": 1,
+      "episode": 20,
+      "netflix_episode_id": 70080676,
+      "nf_season": 1,
+      "nf_episode": 20,
+      "nf_title_en": "Cleveland",
+      "tmdb_name_en": "Cleveland",
+      "tmdb_air_date": "2007-04-19",
+      "ar_name": "كليفلاند",
+      "ar_overview": "يود \"فلويد\" أن تنتقل \"ليز\" معه إلى \"كليفلاند\"، وينطلق \"جاك\" و\"فيبي\" إلى \"باريس\"، ويعتقد \"ترايسي\" أن جماعة الصليبيين السود تستهدفه.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4608,
+      "season": 1,
+      "episode": 21,
+      "netflix_episode_id": 70080682,
+      "nf_season": 1,
+      "nf_episode": 21,
+      "nf_title_en": "Hiatus",
+      "tmdb_name_en": "Hiatus",
+      "tmdb_air_date": "2007-04-26",
+      "ar_name": "فترة الانقطاع",
+      "ar_overview": "تسعى \"ليز\" جاهدة لإنجاح علاقتها بينما تحاول تحديد مكان \"ترايسي\" الذي عمد إلى الاختباء، ويتلقى \"جاك\" زيارة من والدته.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4608,
+      "season": 2,
+      "episode": 1,
+      "netflix_episode_id": 70108657,
+      "nf_season": 2,
+      "nf_episode": 1,
+      "nf_title_en": "SeinfeldVision",
+      "tmdb_name_en": "Seinfeldvision",
+      "tmdb_air_date": "2007-10-04",
+      "ar_name": "ساينفيلد فيشن",
+      "ar_overview": "يتصادم \"جيري ساينفيلد\" مع \"جاك\" حول \"ساينفيلدفيجن\"، أحدث بنات أفكار \"جاك\"! وتحاول \"ليز\" حل بعض المشاكل مع فريق العمل.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4608,
+      "season": 2,
+      "episode": 2,
+      "netflix_episode_id": 70108658,
+      "nf_season": 2,
+      "nf_episode": 2,
+      "nf_title_en": "Jack Gets in the Game",
+      "tmdb_name_en": "Jack Gets in the Game",
+      "tmdb_air_date": "2007-10-11",
+      "ar_name": "جاك يدخل اللعبة",
+      "ar_overview": "يتنافس \"جاك\" مع \"ديفين\" على منصب المدير التنفيذي التالي لشركة \"جي إي\"، وتستمتع \"جينا\" بمستوى الشهرة الجديد الذي بلغته، ويحاول \"كينيث\" أن يقنع \"ترايسي\" بالتصالح مع \"آنجي\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4608,
+      "season": 2,
+      "episode": 3,
+      "netflix_episode_id": 70108659,
+      "nf_season": 2,
+      "nf_episode": 3,
+      "nf_title_en": "The Collection",
+      "tmdb_name_en": "The Collection",
+      "tmdb_air_date": "2007-10-18",
+      "ar_name": "المجموعة",
+      "ar_overview": "ليضمن منصب المدير التنفيذي التالي لشركة \"جي إي\"، يعيّن \"جاك\" محققًا ليعرف إذا كانت لديه أسرار. ويصطحب \"ترايسي\" زوجته إلى العمل… كل يوم.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4608,
+      "season": 2,
+      "episode": 4,
+      "netflix_episode_id": 70108660,
+      "nf_season": 2,
+      "nf_episode": 4,
+      "nf_title_en": "Rosemary's Baby",
+      "tmdb_name_en": "Rosemary's Baby",
+      "tmdb_air_date": "2007-10-25",
+      "ar_name": "طفلة روزماري",
+      "ar_overview": "بعدما تبدأ \"ليز\" تعيين الكاتبة الكوميدية غريبة الأطوار \"روزماري هاوارد\"، من جيل السبعينيات، يقدّم لها \"جاك\" نصيحة مهمة بأن لا تذهب مع شخص غريب أبدًا وتكرر الخطأ نفسه مرتين\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4608,
+      "season": 2,
+      "episode": 5,
+      "netflix_episode_id": 70108661,
+      "nf_season": 2,
+      "nf_episode": 5,
+      "nf_title_en": "Greenzo",
+      "tmdb_name_en": "Greenzo",
+      "tmdb_air_date": "2007-11-08",
+      "ar_name": "غرينزو",
+      "ar_overview": "يبالغ ممثل مستأجر لتجسيد تميمة \"إن بي سي\" الصديقة للبيئة في أداء دوره، وتأتي محاولات \"ترايسي\" لمساعدة \"كينيث\" في إقامة حفل بنتائج عكسية.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4608,
+      "season": 2,
+      "episode": 6,
+      "netflix_episode_id": 70108662,
+      "nf_season": 2,
+      "nf_episode": 6,
+      "nf_title_en": "Somebody to Love",
+      "tmdb_name_en": "Somebody to Love",
+      "tmdb_air_date": "2007-11-15",
+      "ar_name": "البحث عن حبيب",
+      "ar_overview": "يبدأ \"جاك\" علاقة غرامية مع عضوة ليبرالية في الكونغرس ويحاول إخفاء الأمر عن زملائه المحافظين، وتظن \"ليز\" بالخطأ أن جارها إرهابي.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4608,
+      "season": 2,
+      "episode": 7,
+      "netflix_episode_id": 70108663,
+      "nf_season": 2,
+      "nf_episode": 7,
+      "nf_title_en": "Cougars",
+      "tmdb_name_en": "Cougars",
+      "tmdb_air_date": "2007-11-29",
+      "ar_name": "المتصابيات",
+      "ar_overview": "يسخر الكتّاب من \"ليز\" بقسوة حين تواعد شابًّا أصغر منها بكثير، ويتسبب \"جاك\" عن غير قصد في تمرد \"دوري الصغار\" الذي يدربه \"ترايسي\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4608,
+      "season": 2,
+      "episode": 8,
+      "netflix_episode_id": 70108664,
+      "nf_season": 2,
+      "nf_episode": 8,
+      "nf_title_en": "Secrets and Lies",
+      "tmdb_name_en": "Secrets and Lies",
+      "tmdb_air_date": "2007-12-06",
+      "ar_name": "أسرار وأكاذيب",
+      "ar_overview": "تودّ حبيبة \"جاك\" رفيعة المستوى إشهار علاقتهما، بينما يدخل \"ترايسي\" و\"جينا\" في صراع لإثبات الأفضلية عبر التباهي بالحاشية والجوائز.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4608,
+      "season": 2,
+      "episode": 9,
+      "netflix_episode_id": 70108665,
+      "nf_season": 2,
+      "nf_episode": 9,
+      "nf_title_en": "Ludachristmas",
+      "tmdb_name_en": "Ludachristmas",
+      "tmdb_air_date": "2007-12-13",
+      "ar_name": "حفلة عشية عيد الميلاد",
+      "ar_overview": "يندهش \"جاك\" بالتناقض الرهيب بين والديّ \"ليز\" الحنونَيْن ووالدته، التي تدفع سخريتها اللاذعة \"ليز\" إلى كشف سر عائلة \"ليمون\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4608,
+      "season": 2,
+      "episode": 11,
+      "netflix_episode_id": 70108667,
+      "nf_season": 2,
+      "nf_episode": 11,
+      "nf_title_en": "MILF Island",
+      "tmdb_name_en": "MILF Island",
+      "tmdb_air_date": "2008-04-10",
+      "ar_name": "جزيرة الأمهات المثيرات",
+      "ar_overview": "يُذيق \"جاك\" موظفيه الأمرّين ليكتشف مَن تجرأ وأساء إليه في إحدى المقالات الصحفية، بينما يصبح الجميع مدمنًا على مشاهدة برنامج سخيف وتافه من برامج تلفزيون الواقع.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4608,
+      "season": 2,
+      "episode": 12,
+      "netflix_episode_id": 70108668,
+      "nf_season": 2,
+      "nf_episode": 12,
+      "nf_title_en": "Subway Hero",
+      "tmdb_name_en": "Subway Hero",
+      "tmdb_air_date": "2008-04-17",
+      "ar_name": "بطل مترو الأنفاق",
+      "ar_overview": "يصر \"جاك\" على أن تستضيف \"ليز\" حبيبها السابق في البرنامج بعد أن أصبح بطلًا محليًا، بينما يسعى لتحويل \"ترايسي\" إلى الوجه الدعائي الأشهر للحزب الجمهوري.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4608,
+      "season": 2,
+      "episode": 13,
+      "netflix_episode_id": 70108669,
+      "nf_season": 2,
+      "nf_episode": 13,
+      "nf_title_en": "Succession",
+      "tmdb_name_en": "Succession",
+      "tmdb_air_date": "2008-04-24",
+      "ar_name": "خليفة في المنصب",
+      "ar_overview": "يكشف \"دون غايس\" عن اختياره لرئيس شركة \"جي إيه\" القادم، بينما يحاول \"ترايسي\" نيل إعجاب أبنائه عبر ابتكار لعبة فيديو فريدة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4608,
+      "season": 2,
+      "episode": 14,
+      "netflix_episode_id": 70108670,
+      "nf_season": 2,
+      "nf_episode": 14,
+      "nf_title_en": "Sandwich Day",
+      "tmdb_name_en": "Sandwich Day",
+      "tmdb_air_date": "2008-05-01",
+      "ar_name": "يوم الشطائر",
+      "ar_overview": "تستقبل \"ليز\" زائرًا من خارج البلدة، وعندما ينخفض منصب \"جاك\" ليتولى مكتبًا في الطابق الـ12، يتخذ قرارًا مهنيًا يصدم جميع من في \"30 روك\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4608,
+      "season": 2,
+      "episode": 15,
+      "netflix_episode_id": 70108671,
+      "nf_season": 2,
+      "nf_episode": 15,
+      "nf_title_en": "Cooter",
+      "tmdb_name_en": "Cooter",
+      "tmdb_air_date": "2008-05-08",
+      "ar_name": "كوتر",
+      "ar_overview": "يغادر \"جاك\" شبكة \"إن بي سي\" ليشغل منصبًا في العاصمة \"واشنطن\". وفي مبنى \"30 روك\"، تشكّ \"ليز\" في أنها حبلى وتخشى أن يكون \"دينيس\" هو والد الجنين.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4608,
+      "season": 3,
+      "episode": 1,
+      "netflix_episode_id": 70126103,
+      "nf_season": 3,
+      "nf_episode": 1,
+      "nf_title_en": "Do-Over",
+      "tmdb_name_en": "Do-Over",
+      "tmdb_air_date": "2008-10-30",
+      "ar_name": "محاولة ثانية",
+      "ar_overview": "تزور موظفة تعمل في قسم التبّني \"ليز\" كي تقيّم مدى أهليتها لتصبح أمًّا، بينما يعود \"جاك\" إلى شبكة NBC معتزمًا الإطاحة بـ\"ديفين\" والفوز بالمنصب الرفيع.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4608,
+      "season": 3,
+      "episode": 3,
+      "netflix_episode_id": 70126105,
+      "nf_season": 3,
+      "nf_episode": 2,
+      "nf_title_en": "The One with the Cast of \"Night Court\"",
+      "tmdb_name_en": "The One with the Cast of Night Court",
+      "tmdb_air_date": "2008-11-13",
+      "ar_name": "الحلقة التي يظهر فيها طاقم نايت كورت",
+      "ar_overview": "تزور \"ليز\" و\"جينا\"، صديقة \"كلير\"، \"مدينة نيويورك\". وفي الأثناء، يحاول \"تريسي\" الترويح عن \"كينيث\" بدعوة طاقم برنامج \"نايت كورت\" إلى المكتب.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4608,
+      "season": 3,
+      "episode": 4,
+      "netflix_episode_id": 70126106,
+      "nf_season": 3,
+      "nf_episode": 3,
+      "nf_title_en": "Gavin Volure",
+      "tmdb_name_en": "Gavin Volure",
+      "tmdb_air_date": "2008-11-20",
+      "ar_name": "غافن فولور",
+      "ar_overview": "يقع \"غافن\"، صديق \"جاك\"، في حب \"ليز\"، ويخشى \"ترايسي\" أن تكون نوايا ولديه خبيثة، بينما يضع \"كينيث\" ثقته في \"جاك\" لاستثمار مدخراته.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4608,
+      "season": 3,
+      "episode": 5,
+      "netflix_episode_id": 70126107,
+      "nf_season": 3,
+      "nf_episode": 4,
+      "nf_title_en": "Reunion",
+      "tmdb_name_en": "Reunion",
+      "tmdb_air_date": "2008-12-04",
+      "ar_name": "لمّ الشمل",
+      "ar_overview": "تحضر \"ليز\" حفل لمّ شمل مدرستها الثانوية، لتكتشف أن ذكرياتها عن تلك الفترة تختلف تمامًا عن زملائها. وفي الأثناء، يستفيق \"دون\" من غيبوبته ويختار رئيس شركة \"جي إي\" الجديد.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4608,
+      "season": 3,
+      "episode": 6,
+      "netflix_episode_id": 70126108,
+      "nf_season": 3,
+      "nf_episode": 5,
+      "nf_title_en": "Christmas Special",
+      "tmdb_name_en": "Christmas Special",
+      "tmdb_air_date": "2008-12-11",
+      "ar_name": "حلقة عيد الميلاد المجيد الخاصة",
+      "ar_overview": "مع اقتراب عيد الميلاد المجيد، تمد \"ليز\" يد العون للأطفال المحتاجين. وفي الأثناء، يبحث \"جاك\" عن حيلة لتجنب أمه التي تقضي فترة نقاهة في منزله.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4608,
+      "season": 3,
+      "episode": 7,
+      "netflix_episode_id": 70126109,
+      "nf_season": 3,
+      "nf_episode": 6,
+      "nf_title_en": "Senor Macho Solo",
+      "tmdb_name_en": "Señor Macho Solo",
+      "tmdb_air_date": "2009-01-08",
+      "ar_name": "السيد ماتشو سولو",
+      "ar_overview": "يساعد \"جاك\" \"ترايسي\" وزوجته \"آنجي\" على صياغة وثيقة ما بعد الزواج، بينما تظن \"جينا\" أن سر انجذاب \"ليز\" إلى حبها الجديد هو رغبتها في إنجاب طفل فحسب.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4608,
+      "season": 3,
+      "episode": 8,
+      "netflix_episode_id": 70126110,
+      "nf_season": 3,
+      "nf_episode": 7,
+      "nf_title_en": "Flu Shot",
+      "tmdb_name_en": "Flu Shot",
+      "tmdb_air_date": "2009-01-15",
+      "ar_name": "تطعيم الإنفلونزا",
+      "ar_overview": "عندما يجتاح وباء إنفلونزا طاقم عمل \"تي جي إس\"، يُضطر \"جاك\" إلى اتخاذ قرار بشأن من سيتلقى التطعيم ومن سيُحرم منه.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4608,
+      "season": 3,
+      "episode": 9,
+      "netflix_episode_id": 70126111,
+      "nf_season": 3,
+      "nf_episode": 8,
+      "nf_title_en": "Retreat to Move Forward",
+      "tmdb_name_en": "Retreat to Move Forward",
+      "tmdb_air_date": "2009-01-22",
+      "ar_name": "رحلة عمل بالإكراه",
+      "ar_overview": "يطلب \"جاك\" من \"ليز\" مرافقته في رحلة عمل، فيما يحاول \"فرانك\" استغلال تقمّص \"جينا\" لدورها التمثيلي، ويساعد \"كينيث\" زميله \"تريسي\" على فهم مرض السكر.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4608,
+      "season": 3,
+      "episode": 10,
+      "netflix_episode_id": 70126112,
+      "nf_season": 3,
+      "nf_episode": 9,
+      "nf_title_en": "Generalissimo",
+      "tmdb_name_en": "Generalissimo",
+      "tmdb_air_date": "2009-02-05",
+      "ar_name": "القائد الأعلى",
+      "ar_overview": "يؤدي الشبه الكبير بين \"جاك\" وبطل مسلسل لاتيني إلى خلاف بينه وبين جدة \"إليزا\"، فيما تحاول \"ليز\" بدء علاقة مع جارٍ جديد.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4608,
+      "season": 3,
+      "episode": 11,
+      "netflix_episode_id": 70126113,
+      "nf_season": 3,
+      "nf_episode": 10,
+      "nf_title_en": "St. Valentine's Day",
+      "tmdb_name_en": "St. Valentine's Day",
+      "tmdb_air_date": "2009-02-12",
+      "ar_name": "يوم الحب",
+      "ar_overview": "تصر \"ليز\" على أن يكون موعدها الغرامي الأول مع \"درو\" في يوم الحب، ويستعين \"كينيث\" بـ\"تريسي\" لاستمالة زميلة جديدة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4608,
+      "season": 3,
+      "episode": 12,
+      "netflix_episode_id": 70126114,
+      "nf_season": 3,
+      "nf_episode": 11,
+      "nf_title_en": "Larry King",
+      "tmdb_name_en": "Larry King",
+      "tmdb_air_date": "2009-02-26",
+      "ar_name": "لاري كينغ",
+      "ar_overview": "يعقد \"تريسي\" مقابلة مع \"لاري كينغ\"، ويقلق \"جاك\" بشأن علاقته مع \"إليزا\"، بينما تنسى \"ليز\" هاتفها في سيارة أجرة وتطلب من \"كينيث\" البحث عنه.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4608,
+      "season": 3,
+      "episode": 13,
+      "netflix_episode_id": 70126115,
+      "nf_season": 3,
+      "nf_episode": 12,
+      "nf_title_en": "Goodbye, My Friend",
+      "tmdb_name_en": "Goodbye, My Friend",
+      "tmdb_air_date": "2009-03-05",
+      "ar_name": "وداعًا يا صديقي",
+      "ar_overview": "تصادق \"ليز\" مراهقة حبلى، ويخطط \"كينيث\" لإقامة حفل عيد ميلاد مزدوج لـ\"تريسي\" و\"جينا\"، لكن \"جينا\" تريد حفلها الخاص.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4608,
+      "season": 3,
+      "episode": 14,
+      "netflix_episode_id": 70126116,
+      "nf_season": 3,
+      "nf_episode": 13,
+      "nf_title_en": "The Funcooker",
+      "tmdb_name_en": "The Funcooker",
+      "tmdb_air_date": "2009-03-12",
+      "ar_name": "الطباخ المرح",
+      "ar_overview": "يبحث \"جاك\" عن اسم للميكرويف الجديد، فيما تعجز \"ليز\" عن التملص من واجباتها في هيئة المحلفين، ويرى \"تريسي\" أن قدرته على سداد غرامات هيئة الاتصالات تمنحه حق الشتم على الشاشة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4608,
+      "season": 3,
+      "episode": 15,
+      "netflix_episode_id": 70126117,
+      "nf_season": 3,
+      "nf_episode": 14,
+      "nf_title_en": "The Bubble",
+      "tmdb_name_en": "The Bubble",
+      "tmdb_air_date": "2009-03-19",
+      "ar_name": "الفقاعة",
+      "ar_overview": "تكتشف \"ليز\" أن مظهر \"درو\" الثري يمنحه معاملة خاصة، فيما تأمل \"جينا\" أن قصة شعرها الجديدة ستجعلها محط الأنظار، ويحاول \"جاك\" الإبقاء على \"تريسي\" في \"تي جي إس\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4608,
+      "season": 3,
+      "episode": 16,
+      "netflix_episode_id": 70126118,
+      "nf_season": 3,
+      "nf_episode": 15,
+      "nf_title_en": "Apollo, Apollo",
+      "tmdb_name_en": "Apollo, Apollo",
+      "tmdb_air_date": "2009-03-26",
+      "ar_name": "أبولو",
+      "ar_overview": "يخطط \"جاك\" لحفل مثالي بمناسبة عيد ميلاده الـ50، وتدفع \"ليز\" \"تريسي\" للاعتقاد بأنه سيذهب في رحلة إلى الفضاء. وفي الأثناء، يحاول \"دينيس\" مصالحة \"ليز\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4608,
+      "season": 3,
+      "episode": 17,
+      "netflix_episode_id": 70126119,
+      "nf_season": 3,
+      "nf_episode": 16,
+      "nf_title_en": "Cutbacks",
+      "tmdb_name_en": "Cutbacks",
+      "tmdb_air_date": "2009-04-09",
+      "ar_name": "تسريح الموظفين",
+      "ar_overview": "يتحول الحماس للحلقة الـ50 إلى قلق عندما يعلن \"جاك\" عن تسريح بعض الموظفين، وتدرك \"ليز\" أن عليها التفاوض للحفاظ على وظائف الفريق.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4608,
+      "season": 3,
+      "episode": 18,
+      "netflix_episode_id": 70126120,
+      "nf_season": 3,
+      "nf_episode": 17,
+      "nf_title_en": "Jackie Jormp-Jomp",
+      "tmdb_name_en": "Jackie Jormp-Jomp",
+      "tmdb_air_date": "2009-04-16",
+      "ar_name": "جاكي جورمب جامب",
+      "ar_overview": "تجرب \"ليز\" عيشة الأثرياء، بينما يحاول \"جاك\" مساعدة \"جينا\" على إثارة ضجة حول فيلم \"جانيس جوبلين\" الذي ستشارك فيه.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4608,
+      "season": 3,
+      "episode": 19,
+      "netflix_episode_id": 70126121,
+      "nf_season": 3,
+      "nf_episode": 18,
+      "nf_title_en": "The Ones",
+      "tmdb_name_en": "The Ones",
+      "tmdb_air_date": "2009-04-23",
+      "ar_name": "الشريك المثالي",
+      "ar_overview": "يستعين \"جاك\" بـ\"ليز\" لاختيار خاتم الخطبة لـ\"إليزا\"، فيما تُغرم \"جينا\" بفنّي إسعاف وتفعل المستحيل لتقابله مجددًا.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4608,
+      "season": 3,
+      "episode": 20,
+      "netflix_episode_id": 70126122,
+      "nf_season": 3,
+      "nf_episode": 19,
+      "nf_title_en": "The Natural Order",
+      "tmdb_name_en": "The Natural Order",
+      "tmdb_air_date": "2009-04-30",
+      "ar_name": "النظام الطبيعي",
+      "ar_overview": "يوافق \"تريسي\" و\"ليز\" على التخلي عن المعاملة الخاصة التي يتلقيانها في العمل. وفي الأثناء، تزور \"كولين\" \"جاك\"، وتقرر \"جينا\" تربية حيوان جبون.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4608,
+      "season": 3,
+      "episode": 21,
+      "netflix_episode_id": 70126123,
+      "nf_season": 3,
+      "nf_episode": 20,
+      "nf_title_en": "Mamma Mia",
+      "tmdb_name_en": "Mamma Mia",
+      "tmdb_air_date": "2009-05-07",
+      "ar_name": "ماما ميا",
+      "ar_overview": "يتلقى \"جاك\" المساعدة من \"ليز\" في رحلة البحث عن والده، ويعتقد \"بيت\" و\"ليز\" أن ابن \"ترايسي\" المزعوم محتال، بينما تتشارك \"جينا\" الفضل في ابتكار عبارة لازمة جديدة مع \"ليز\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4608,
+      "season": 3,
+      "episode": 22,
+      "netflix_episode_id": 70126124,
+      "nf_season": 3,
+      "nf_episode": 21,
+      "nf_title_en": "Kidney Now!",
+      "tmdb_name_en": "Kidney Now!",
+      "tmdb_air_date": "2009-05-14",
+      "ar_name": "نحتاج إلى كِلية الآن!",
+      "ar_overview": "تتوطد علاقة \"جاك\" بـ\"ميلتون\". وفي الأثناء، يبدأ الناس في اللجوء إلى \"ليز\" بصفتها مستشارة عاطفية، بعد مقاطعها الساخرة التي تحمل عنوان \"ذلك مدعاة للانفصال\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4608,
+      "season": 4,
+      "episode": 2,
+      "netflix_episode_id": 70151960,
+      "nf_season": 4,
+      "nf_episode": 2,
+      "nf_title_en": "Into the Crevasse",
+      "tmdb_name_en": "Into the Crevasse",
+      "tmdb_air_date": "2009-10-22",
+      "ar_name": "في عمق الشق الجليدي",
+      "ar_overview": "تغضب \"آنجي\" من \"ترايسي\" بسبب ما قرأته في كتاب \"ديل بريكرز\"، من تأليف \"ليز\"، فتطرده. وفي الوقت نفسه، يهدد \"ديفون\" مسيرة \"جاك\" المهنية.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4608,
+      "season": 4,
+      "episode": 3,
+      "netflix_episode_id": 70151961,
+      "nf_season": 4,
+      "nf_episode": 3,
+      "nf_title_en": "Stone Mountain",
+      "tmdb_name_en": "Stone Mountain",
+      "tmdb_air_date": "2009-10-29",
+      "ar_name": "ستون ماونتن",
+      "ar_overview": "بينما يبحث \"جاك\" و\"ليز\" عن موهبة أمريكية أصيلة في مسقط رأس \"كينيث\"، تتملق \"جينا\" الكتّاب خشية أن يخطف الممثلون الجدد الأضواء منها.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4608,
+      "season": 4,
+      "episode": 4,
+      "netflix_episode_id": 70151962,
+      "nf_season": 4,
+      "nf_episode": 4,
+      "nf_title_en": "Audition Day",
+      "tmdb_name_en": "Audition Day",
+      "tmdb_air_date": "2009-11-05",
+      "ar_name": "يوم تجارب الأداء",
+      "ar_overview": "تبدأ المكائد في يوم الاختبار، إذ يحاول كلّ فرد توظيف الممثل الذي يريده، بينما يتعلّم \"جاك\" درسًا مهمًا.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4608,
+      "season": 4,
+      "episode": 5,
+      "netflix_episode_id": 70151963,
+      "nf_season": 4,
+      "nf_episode": 5,
+      "nf_title_en": "The Problem Solvers",
+      "tmdb_name_en": "The Problem Solvers",
+      "tmdb_air_date": "2009-11-12",
+      "ar_name": "صنّاع الحلول",
+      "ar_overview": "يرغب \"جاك\" في تحويل مشهد \"مدعاة للانفصال\" إلى مسلسل لكنّه يصطدم مع \"ليز\" خلال المفاوضات. من جهة أخرى، يصل \"داني\"، الممثل المُنضمّ حديثًا لبرنامج \"تي جي إس\"، إلى موقع التصوير.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4608,
+      "season": 4,
+      "episode": 6,
+      "netflix_episode_id": 70151964,
+      "nf_season": 4,
+      "nf_episode": 6,
+      "nf_title_en": "Sun Tea",
+      "tmdb_name_en": "Sun Tea",
+      "tmdb_air_date": "2009-11-19",
+      "ar_name": "شاي الشمس",
+      "ar_overview": "بينما يخضع مجمّع \"30 روك\" لتجديدات صديقة للبيئة، تكتشف \"ليز\" أن المبنى الذي تسكنه سيتحوّل إلى شقق تمليك، فيما يفكر \"جاك\" و\"تريسي\" في إجراء عملية قطع القناة الدافقة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4608,
+      "season": 4,
+      "episode": 7,
+      "netflix_episode_id": 70151965,
+      "nf_season": 4,
+      "nf_episode": 7,
+      "nf_title_en": "Dealbreakers Talk Show #0001",
+      "tmdb_name_en": "Dealbreakers Talk Show #0001",
+      "tmdb_air_date": "2009-12-03",
+      "ar_name": "برنامج \"مدعاة للانفصال\" الحواري - حلقة #0001",
+      "ar_overview": "بينما يستعد \"جاك\" و\"ليز\" لبرنامج \"ليز\" الحواري الجديد، يتولى \"فرانك\" منصب كبير الكتّاب في \"TGS\"، فيما تصرّ تريسي على الفوز بجوائز \"EGOT\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4608,
+      "season": 4,
+      "episode": 8,
+      "netflix_episode_id": 70151966,
+      "nf_season": 4,
+      "nf_episode": 8,
+      "nf_title_en": "Secret Santa",
+      "tmdb_name_en": "Secret Santa",
+      "tmdb_air_date": "2009-12-10",
+      "ar_name": "سانتا السرّي",
+      "ar_overview": "يتواصل \"جاك\" مجددًا مع \"نانسي دونوفان\"، وهي حبيبة قديمة من أيام المدرسة الثانوية يتعرض زواجها للانهيار. وينظم \"كينيث\" لعبة \"تبادل سانتا السرّي الممتع\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4608,
+      "season": 4,
+      "episode": 9,
+      "netflix_episode_id": 70151967,
+      "nf_season": 4,
+      "nf_episode": 9,
+      "nf_title_en": "Klaus and Greta",
+      "tmdb_name_en": "Klaus and Greta",
+      "tmdb_air_date": "2010-01-14",
+      "ar_name": "كلاوس وغريتا",
+      "ar_overview": "يقتحم \"جاك\" منزل \"نانسي\" ليحذف رسالة تركها على جهاز الرد الآلي. أمّا \"جينا\"، فتتدخل بين \"جيمس فرانكو\" وحبه الجديد.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4608,
+      "season": 4,
+      "episode": 10,
+      "netflix_episode_id": 70151968,
+      "nf_season": 4,
+      "nf_episode": 10,
+      "nf_title_en": "Black Light Attack!",
+      "tmdb_name_en": "Black Light Attack!",
+      "tmdb_air_date": "2010-01-14",
+      "ar_name": "هجوم الضوء فوق البنفسجيّ!",
+      "ar_overview": "يشعر \"جاك\" بالغيرة من علاقة \"ليز\" و\"داني\"، ويرغب \"ترايسي\" في إضافة امرأة إلى حاشيته، وتتقدم \"جينا\" لتجربة أداء من أجل دور في مسلسل \"الفتاة النمّامّة\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4608,
+      "season": 4,
+      "episode": 11,
+      "netflix_episode_id": 70151969,
+      "nf_season": 4,
+      "nf_episode": 11,
+      "nf_title_en": "Winter Madness",
+      "tmdb_name_en": "Winter Madness",
+      "tmdb_air_date": "2010-01-21",
+      "ar_name": "جنون الشتاء",
+      "ar_overview": "تنقل \"ليز\" تصوير برنامج \"تي جي إس\" إلى \"بوسطن\"، فيلومها الموظفون على جميع مشاكلهم، ويكتشف \"جاك\" انفصال \"نانسي\" عن زوجها.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4608,
+      "season": 4,
+      "episode": 12,
+      "netflix_episode_id": 70151970,
+      "nf_season": 4,
+      "nf_episode": 12,
+      "nf_title_en": "Verna",
+      "tmdb_name_en": "Verna",
+      "tmdb_air_date": "2010-02-04",
+      "ar_name": "فيرنا",
+      "ar_overview": "ينتقل \"فرانك\" للسكن مع \"ليز\"، ويحاولان معًا التخلص من عاداتهما السيئة، في حين تطلب \"جينا\" المساعدة من \"جاك\" عندما تأتي والدتها لزيارتها.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4608,
+      "season": 4,
+      "episode": 13,
+      "netflix_episode_id": 70151971,
+      "nf_season": 4,
+      "nf_episode": 13,
+      "nf_title_en": "Anna Howard Shaw Day",
+      "tmdb_name_en": "Anna Howard Shaw Day",
+      "tmdb_air_date": "2010-02-11",
+      "ar_name": "يوم آنا هوارد شو",
+      "ar_overview": "تحاول \"ليز\" الهروب من كآبة يوم عيد الحب بإجراء علاج لقناة جذر الأسنان، ويبدأ \"جاك\" بمواعدة \"إيفري جيسيب\"، مذيعة الأخبار في المحطة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4608,
+      "season": 4,
+      "episode": 14,
+      "netflix_episode_id": 70151972,
+      "nf_season": 4,
+      "nf_episode": 14,
+      "nf_title_en": "Future Husband",
+      "tmdb_name_en": "Future Husband",
+      "tmdb_air_date": "2010-03-11",
+      "ar_name": "زوج المستقبل",
+      "ar_overview": "يستنفر \"جاك\" حين تدرس شركة \"شاينهارت ويغ\" بيع قناة \"إن بي سي\". من جهتها، تحاول \"ليز\" تعقّب رجل غامض سُجّل رقم التواصل معه في هاتفها باسم \"زوج المستقبل\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4608,
+      "season": 4,
+      "episode": 15,
+      "netflix_episode_id": 70151973,
+      "nf_season": 4,
+      "nf_episode": 15,
+      "nf_title_en": "Don Geiss, America, and Hope",
+      "tmdb_name_en": "Don Geiss, America and Hope",
+      "tmdb_air_date": "2010-03-18",
+      "ar_name": "دون غايس وأمريكا والأمل",
+      "ar_overview": "تتوالى المصادفات التي تجمع \"ليز ليمون\" و\"ويزلي\"، ما يدفعهما إلى التشكيك في قرارهما، بينما يحاول \"جاك\" إثبات جدارته مع \"كيبلتاون\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4608,
+      "season": 4,
+      "episode": 16,
+      "netflix_episode_id": 70151974,
+      "nf_season": 4,
+      "nf_episode": 16,
+      "nf_title_en": "Floyd",
+      "tmdb_name_en": "Floyd",
+      "tmdb_air_date": "2010-03-25",
+      "ar_name": "فلويد",
+      "ar_overview": "يعود \"فلويد\"، حبيب \"ليز ليمون\" السابق، حاملًا خبرًا مهمًّا، ويتعلم \"داني بايكر\" كيفية تنفيذ مقلب.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4608,
+      "season": 4,
+      "episode": 17,
+      "netflix_episode_id": 70151975,
+      "nf_season": 4,
+      "nf_episode": 17,
+      "nf_title_en": "Lee Marvin vs. Derek Jeter",
+      "tmdb_name_en": "Lee Marvin vs. Derek Jeter",
+      "tmdb_air_date": "2010-04-22",
+      "ar_name": "\"لي مارفين\" مقابل \"ديريك جيتر\"",
+      "ar_overview": "تحاول \"ليز ليمون\" الانفتاح على المواعدة، بينما يجد \"جاك\" نفسه حائرًا بين \"إيفري\" و\"نانسي\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4608,
+      "season": 4,
+      "episode": 18,
+      "netflix_episode_id": 70151976,
+      "nf_season": 4,
+      "nf_episode": 18,
+      "nf_title_en": "Khonani",
+      "tmdb_name_en": "Khonani",
+      "tmdb_air_date": "2010-04-22",
+      "ar_name": "كوناني",
+      "ar_overview": "تثبت \"ليز\" أنّ صُحبتها في الحفلات أمر ممتع، ويتعيّن على \"جاك\" اتخاذ قرار صعب يتعلّق باثنين من عمّال النظافة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4608,
+      "season": 4,
+      "episode": 19,
+      "netflix_episode_id": 70151977,
+      "nf_season": 4,
+      "nf_episode": 19,
+      "nf_title_en": "Argus",
+      "tmdb_name_en": "Argus",
+      "tmdb_air_date": "2010-04-29",
+      "ar_name": "آرغوس",
+      "ar_overview": "يتعين على \"ليز\" التعامل مع عواقب الإعلان عن موعد زفاف \"غريز\"، في حين ترتبط \"جينا\" بحبيب جديد، ويرث \"جاك\" هدية من مدرّبه.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4608,
+      "season": 4,
+      "episode": 20,
+      "netflix_episode_id": 70151978,
+      "nf_season": 4,
+      "nf_episode": 20,
+      "nf_title_en": "The Moms",
+      "tmdb_name_en": "The Moms",
+      "tmdb_air_date": "2010-05-06",
+      "ar_name": "الأمهات",
+      "ar_overview": "خلال زيارتها لحضور حلقة خاصة في برنامج \"تي جي إس\" بمناسبة عيد الأم، تنهال والدة \"جاك\" عليه بالانتقادات حول حياته العاطفية، وتكشف والدة \"ليز\" عن هوية حبيبها السابق الشهير.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4608,
+      "season": 4,
+      "episode": 21,
+      "netflix_episode_id": 70151979,
+      "nf_season": 4,
+      "nf_episode": 21,
+      "nf_title_en": "Emmanuelle Goes to Dinosaur Land",
+      "tmdb_name_en": "Emanuelle Goes to Dinosaur Land",
+      "tmdb_air_date": "2010-05-13",
+      "ar_name": "إيمانويل يذهب إلى أرض الديناصورات",
+      "ar_overview": "تزور \"ليز\" عددًا من أحبائها القدامى للحصول على رفيق لحفل زفاف قادم، وتتردد مشاعر \"جاك\" ما بين \"نانسي\" و\"إيفري\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4608,
+      "season": 5,
+      "episode": 1,
+      "netflix_episode_id": 70202460,
+      "nf_season": 5,
+      "nf_episode": 1,
+      "nf_title_en": "The Fabian Strategy",
+      "tmdb_name_en": "The Fabian Strategy",
+      "tmdb_air_date": "2010-09-23",
+      "ar_name": "استراتيجية فابيان",
+      "ar_overview": "يتدخل \"جاك\" في علاقة \"ليز\" المتنامية مع \"كارول\". وفي المنزل، يكافح أيضًا للتوصل إلى تسوية مع \"إيفري\" بينما تعيد تجديد شقته.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4608,
+      "season": 5,
+      "episode": 2,
+      "netflix_episode_id": 70202461,
+      "nf_season": 5,
+      "nf_episode": 2,
+      "nf_title_en": "When It Rains, It Pours",
+      "tmdb_name_en": "When It Rains, It Pours",
+      "tmdb_air_date": "2010-09-30",
+      "ar_name": "المصائب لا تأتي فرادى",
+      "ar_overview": "عندما تلاحظ \"ليز\" أنها باتت تلفت انتباه المزيد من الرجال، توضح لها \"جينا\" أن ثقتها بنفسها ارتفعت بفضل علاقتها الجديدة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4608,
+      "season": 5,
+      "episode": 3,
+      "netflix_episode_id": 70202462,
+      "nf_season": 5,
+      "nf_episode": 3,
+      "nf_title_en": "Let's Stay Together",
+      "tmdb_name_en": "Let's Stay Together",
+      "tmdb_air_date": "2010-10-07",
+      "ar_name": "لنظل معًا",
+      "ar_overview": "تطالب عضوة الكونغرس \"ريجينا بوكمان\" بمزيد من التنوع في جدول برامج \"إن بي سي\"، فيسارع \"جاك\" إلى الاستعانة بجهود \"ترايسي\" لابتكار بعض الأفكار الجديدة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4608,
+      "season": 5,
+      "episode": 4,
+      "netflix_episode_id": 70202463,
+      "nf_season": 5,
+      "nf_episode": 4,
+      "nf_title_en": "Live Show: West Coast Version",
+      "tmdb_name_en": "Live Show",
+      "tmdb_air_date": "2010-10-14",
+      "ar_name": "البرنامج المباشر: نسخة الساحل الغربي",
+      "ar_overview": "لا أحد يتذكر عيد ميلاد \"ليز\". أمّا \"ترايسي\"، فهو مقتنع بأن لا شيء أظرف من فنان يخرج عن شخصيته، فيقرّر فعل ذلك طوال الليل.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4608,
+      "season": 5,
+      "episode": 5,
+      "netflix_episode_id": 70202464,
+      "nf_season": 5,
+      "nf_episode": 5,
+      "nf_title_en": "Reaganing",
+      "tmdb_name_en": "Reaganing",
+      "tmdb_air_date": "2010-10-21",
+      "ar_name": "على طريقة ريغان",
+      "ar_overview": "يحاول \"جاك\" مساعدة \"ليز\" في فهم علاقتها مع \"كارول\"، في حين تستعين \"جينا\" و\"كينيث\" بجهود \"كيلسي غرامر\" لتنفيذ عملية احتيال باستخدام المثلجات.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4608,
+      "season": 5,
+      "episode": 6,
+      "netflix_episode_id": 70202465,
+      "nf_season": 5,
+      "nf_episode": 6,
+      "nf_title_en": "Gentleman's Intermission",
+      "tmdb_name_en": "Gentleman's Intermission",
+      "tmdb_air_date": "2010-11-04",
+      "ar_name": "نقاهة رجولية",
+      "ar_overview": "يضع \"جاك\" بعض الحدود عندما تشير \"إيفري\" إلى غرابة علاقته مع \"ليز\"، ويجدد \"ترايسي\" تشكيل شخصيته بعد مشاهدة فيديو ينعي وفاته.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4608,
+      "season": 5,
+      "episode": 7,
+      "netflix_episode_id": 70202466,
+      "nf_season": 5,
+      "nf_episode": 7,
+      "nf_title_en": "Brooklyn Without Limits",
+      "tmdb_name_en": "Brooklyn Without Limits",
+      "tmdb_air_date": "2010-11-11",
+      "ar_name": "بروكلين بلا حدود",
+      "ar_overview": "يحاول \"جاك\" التأثير على انتخابات الكونغرس من أجل مصلحة الشبكة الإعلامية، في حين تكتسب \"ليز\" ثقة جديدة بنفسها بفضل بنطال جينز مناسب تمامًا لها.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4608,
+      "season": 5,
+      "episode": 8,
+      "netflix_episode_id": 70202467,
+      "nf_season": 5,
+      "nf_episode": 8,
+      "nf_title_en": "College",
+      "tmdb_name_en": "College",
+      "tmdb_air_date": "2010-11-18",
+      "ar_name": "الجامعة",
+      "ar_overview": "يشعر \"جاك\" بالقلق من أن مبيعات شركة \"جي إي\" للمايكروويف ارتفعت كثيرًا دون أي دور له، وتشارك \"ليز\" في مسابقة يانصيب من طاقم العمل رغم تحذيرات تمنعها من ذلك.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4608,
+      "season": 5,
+      "episode": 9,
+      "netflix_episode_id": 70202468,
+      "nf_season": 5,
+      "nf_episode": 9,
+      "nf_title_en": "Chain Reaction of Mental Anguish",
+      "tmdb_name_en": "Chain Reaction of Mental Anguish",
+      "tmdb_air_date": "2010-12-02",
+      "ar_name": "ردود أفعال من المعاناة الذهنية",
+      "ar_overview": "عندما ينصحها \"جاك\" بأن تبدأ في زيارة معالج نفسي، تتحدث \"ليز\" مع \"كينيث\" عن مشاكلها. وينجح \"ترايسي\" في إقناع \"جاك\" بالاستثمار في مشروع ابنه.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4608,
+      "season": 5,
+      "episode": 11,
+      "netflix_episode_id": 70202470,
+      "nf_season": 5,
+      "nf_episode": 10,
+      "nf_title_en": "Mrs. Donaghy",
+      "tmdb_name_en": "Mrs. Donaghy",
+      "tmdb_air_date": "2011-01-20",
+      "ar_name": "السيدة دوناغي",
+      "ar_overview": "تؤثر تخفيضات الميزانية على فريق \"تي جي سي\"، وتحاول \"ليز\" استغلال خطأ \"جاك\" في حفل الزفاف لصالحها. وفي تلك الأثناء، تتشارك \"جينا\" و\"داني\" غرفة تبديل الملابس.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4608,
+      "season": 5,
+      "episode": 12,
+      "netflix_episode_id": 70202471,
+      "nf_season": 5,
+      "nf_episode": 11,
+      "nf_title_en": "Operation Righteous Cowboy Lightning",
+      "tmdb_name_en": "Operation Righteous Cowboy Lightning",
+      "tmdb_air_date": "2011-01-27",
+      "ar_name": "عملية صاعقة راعي البقر الصالح",
+      "ar_overview": "عندما يلاحق طاقم تلفزيوني \"ترايسي\"، تحاول \"ليز\" استغلال الأمر لصالحها. أمّا \"جاك\"، فيحاول تحقيق الربح من خلال تسجيل برامج تلفزيونية مسبقًا لجمع تبرعات للكوارث الطبيعية.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4608,
+      "season": 5,
+      "episode": 13,
+      "netflix_episode_id": 70202472,
+      "nf_season": 5,
+      "nf_episode": 12,
+      "nf_title_en": "¡Qué Sorpresa!",
+      "tmdb_name_en": "¡Qué Sorpresa!",
+      "tmdb_air_date": "2011-02-03",
+      "ar_name": "يا للمفاجأة!",
+      "ar_overview": "يحاول \"جاك\" إبهار مالك \"كيبلتاون\"، في حين تقدّم \"ليز\" المساعدة إلى \"إيفري\" في إخفاء حملها عن زميلتها المنافسة لها \"كارمن شاو\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4608,
+      "season": 5,
+      "episode": 14,
+      "netflix_episode_id": 70202473,
+      "nf_season": 5,
+      "nf_episode": 13,
+      "nf_title_en": "Double-Edged Sword",
+      "tmdb_name_en": "Double-Edged Sword",
+      "tmdb_air_date": "2011-02-10",
+      "ar_name": "سلاح ذو حدين",
+      "ar_overview": "يذهب \"جاك\" و\"إيفري\" إلى \"كندا\" لقضاء عطلة أخيرة قبل أن يصبحا والدين، ولكن عندما تشعر \"إيفري\" بآلام المخاض، يحاولان تجنّب إنجاب طفل كندي.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4608,
+      "season": 5,
+      "episode": 15,
+      "netflix_episode_id": 70202474,
+      "nf_season": 5,
+      "nf_episode": 14,
+      "nf_title_en": "It's Never Too Late for Now",
+      "tmdb_name_en": "It's Never Too Late for Now",
+      "tmdb_air_date": "2011-02-17",
+      "ar_name": "لم يفت الأوان بعد",
+      "ar_overview": "تصطحب \"جينا\" صديقتها \"ليز\" في نزهة لتشتيتها عن انفصالها، بينما يفقد \"جاك\"، وقد أصبح أبًا جديدًا محرومًا من النوم، تركيزه عند التفاوض على راتب المربّية.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4608,
+      "season": 5,
+      "episode": 16,
+      "netflix_episode_id": 70202475,
+      "nf_season": 5,
+      "nf_episode": 15,
+      "nf_title_en": "TGS Hates Women",
+      "tmdb_name_en": "TGS Hates Women",
+      "tmdb_air_date": "2011-02-24",
+      "ar_name": "تي جي إس يكره النساء",
+      "ar_overview": "حينما تتهم إحدى المدونات برنامج \"تي جي إس\" بالتمييز ضد النساء، تسارع \"ليز\" لتعيين كاتبة جديدة لتحسين صورة البرنامج؛ غير أن الخطة تنحرف عن مسارها بسبب اختلاف طباع الطرفين.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4608,
+      "season": 5,
+      "episode": 18,
+      "netflix_episode_id": 70202477,
+      "nf_season": 5,
+      "nf_episode": 17,
+      "nf_title_en": "Plan B",
+      "tmdb_name_en": "Plan B",
+      "tmdb_air_date": "2011-03-24",
+      "ar_name": "الخطة البديلة",
+      "ar_overview": "تحاول \"ليز\" طمأنة موظفيها بأن التوقف القسري للعرض هو وضع مؤقت، لكن الجميع يبدؤون في التركيز على خططهم البديلة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4608,
+      "season": 5,
+      "episode": 19,
+      "netflix_episode_id": 70202478,
+      "nf_season": 5,
+      "nf_episode": 18,
+      "nf_title_en": "I Heart Connecticut",
+      "tmdb_name_en": "I Heart Connecticut",
+      "tmdb_air_date": "2011-04-14",
+      "ar_name": "أحب كونيتيكت",
+      "ar_overview": "تتقمص \"ليز\" و\"كينيث\" دور المحقق للعثور على \"ترايسي\". وفي تلك الأثناء، يقدّم \"جاك\" المساعدة إلى \"جينا\" لضمان نجاح مشروعها الجديد على الصعيد المالي.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4608,
+      "season": 5,
+      "episode": 22,
+      "netflix_episode_id": 70202480,
+      "nf_season": 5,
+      "nf_episode": 21,
+      "nf_title_en": "Everything Sunny All the Time Always",
+      "tmdb_name_en": "Everything Sunny All the Time Always",
+      "tmdb_air_date": "2011-04-28",
+      "ar_name": "دائمًا، كل شيء مشمس",
+      "ar_overview": "تواجه \"ليز\" عقبة أثناء إصلاح شقتها، بينما ينشغل \"جاك\" بمشاكله الخاصة بعد احتجاز \"إيفري\" رهينة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4608,
+      "season": 5,
+      "episode": 23,
+      "netflix_episode_id": 70202481,
+      "nf_season": 5,
+      "nf_episode": 22,
+      "nf_title_en": "Respawn",
+      "tmdb_name_en": "Respawn",
+      "tmdb_air_date": "2011-05-05",
+      "ar_name": "إعادة إحياء",
+      "ar_overview": "مع انتهاء الموسم الخامس من برنامج \"تي جي إس\"، يستعدّ الجميع للصيف. وتفسد عطلة \"ليز\" في \"هامبتونز\" عندما ينتقل \"ترايسي\" إلى المنزل المجاور.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4608,
+      "season": 6,
+      "episode": 1,
+      "netflix_episode_id": 70241690,
+      "nf_season": 6,
+      "nf_episode": 1,
+      "nf_title_en": "Dance Like Nobody's Watching",
+      "tmdb_name_en": "Dance Like Nobody's Watching",
+      "tmdb_air_date": "2012-01-12",
+      "ar_name": "ارقص كأن أحدًا لا يشاهدك",
+      "ar_overview": "بعد العودة من عطلة الأعياد، ترى \"ليز\" الحياة بمنظور جديد، بينما يغار \"ترايسي\" من صيت \"جينا\" الذائع مؤخرًا كواحدة من الحكام المشاهير.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4608,
+      "season": 6,
+      "episode": 2,
+      "netflix_episode_id": 70241691,
+      "nf_season": 6,
+      "nf_episode": 2,
+      "nf_title_en": "Idiots Are People Two!",
+      "tmdb_name_en": "Idiots Are People Two! (1)",
+      "tmdb_air_date": "2012-01-19",
+      "ar_name": "الحمقى بشر أيضًا، مرّتين",
+      "ar_overview": "تحاول \"ليز\" إخفاء هوية حبيبها الجديد عن \"جاك\"، في حين تسارع لإصلاح فوضى إعلامية.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4608,
+      "season": 6,
+      "episode": 3,
+      "netflix_episode_id": 70241692,
+      "nf_season": 6,
+      "nf_episode": 3,
+      "nf_title_en": "Idiots Are People Three!",
+      "tmdb_name_en": "Idiots Are People Three! (2)",
+      "tmdb_air_date": "2012-01-26",
+      "ar_name": "الحمقى بشر أيضًا، 3 مرّات",
+      "ar_overview": "يلجأ \"جاك\" إلى غريمه \"ديفين بانكس\" طلبًا للمساعدة في حل مشاكل العلاقات العامة لشبكة \"إن بي سي\"، بينما يتعين على \"ليز\" التعامل مع اعتراضات \"ترايسي\" وعلاقتها مع \"كريس\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4608,
+      "season": 6,
+      "episode": 4,
+      "netflix_episode_id": 70241693,
+      "nf_season": 6,
+      "nf_episode": 4,
+      "nf_title_en": "The Ballad of Kenneth Parcell",
+      "tmdb_name_en": "The Ballad of Kenneth Parcell",
+      "tmdb_air_date": "2012-01-26",
+      "ar_name": "قصة كينيث بارسل",
+      "ar_overview": "يحاول \"جاك\" إبهار \"هانك هوبر\" بأساليبه في خفض التكاليف من خلال إلغاء برنامج المتدربين، وتبحث \"ليز\" عن صداقة مقربة جديدة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4608,
+      "season": 6,
+      "episode": 5,
+      "netflix_episode_id": 70241694,
+      "nf_season": 6,
+      "nf_episode": 5,
+      "nf_title_en": "Today You Are a Man",
+      "tmdb_name_en": "Today You Are a Man",
+      "tmdb_air_date": "2012-02-02",
+      "ar_name": "اليوم أنت رجل",
+      "ar_overview": "تدخل \"ليز\" في مواجهة حامية مع \"جاك\" بشأن عقدها الجديد، بينما تقدّم \"جينا\" و\"ترايسي\" عرضًا في حفلة بلوغ، ويواجه \"كينيث\" صعوبة في وظيفته الجديدة كمتدرب.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4608,
+      "season": 6,
+      "episode": 6,
+      "netflix_episode_id": 81486853,
+      "nf_season": 6,
+      "nf_episode": 6,
+      "nf_title_en": "Hey Baby, What's Wrong? Pt. 1",
+      "tmdb_name_en": "Hey, Baby, What's Wrong? (1)",
+      "tmdb_air_date": "2012-02-09",
+      "ar_name": "حبيبتي، ما الخطب؟ - الجزء الأول",
+      "ar_overview": "في عيد الحب، تضع \"ليز\" علاقتها مع \"كريس\" في اختبار نهائي بالذهاب معه إلى \"آيكيا\"، ويقضي \"جاك\" بعض الوقت مع حماته.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4608,
+      "season": 6,
+      "episode": 7,
+      "netflix_episode_id": 81486854,
+      "nf_season": 6,
+      "nf_episode": 7,
+      "nf_title_en": "Hey Baby, What's Wrong? Pt. 2",
+      "tmdb_name_en": "Hey, Baby, What's Wrong? (2)",
+      "tmdb_air_date": "2012-02-09",
+      "ar_name": "ما المشكلة يا عزيزتي؟ جزء 2",
+      "ar_overview": "تتشاجر \"ليز\" و\"كريس\" في متجر \"آيكيا\"، ويحاول \"بيت\" مساعدة \"جينا\" حين تفقد أعصابها على المسرح، ويحتاج \"جاك\" إلى مَخرج لإحباطه المكبوت.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4608,
+      "season": 6,
+      "episode": 8,
+      "netflix_episode_id": 70241696,
+      "nf_season": 6,
+      "nf_episode": 8,
+      "nf_title_en": "The Tuxedo Begins",
+      "tmdb_name_en": "The Tuxedo Begins",
+      "tmdb_air_date": "2012-02-16",
+      "ar_name": "وقت ارتداء التوكسيدو",
+      "ar_overview": "يتعرض \"جاك\" لاعتداء ويقرر الترشح لمنصب العمدة، في حين تصل \"جينا\" و\"باول\" إلى مستوى جديد في علاقتهما.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4608,
+      "season": 6,
+      "episode": 9,
+      "netflix_episode_id": 70241697,
+      "nf_season": 6,
+      "nf_episode": 9,
+      "nf_title_en": "Leap Day",
+      "tmdb_name_en": "Leap Day",
+      "tmdb_air_date": "2012-02-23",
+      "ar_name": "29 فبراير",
+      "ar_overview": "في عالم يعدّ فيه يوم 29 فبراير عطلة حقيقية، تطرق الأشباح باب \"جاك\"، فيما تحاول \"ليز\" مجاراة التقاليد العبثية الخاصة بـ\"ويليام اليوم الكبيس\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4608,
+      "season": 6,
+      "episode": 10,
+      "netflix_episode_id": 70241698,
+      "nf_season": 6,
+      "nf_episode": 10,
+      "nf_title_en": "Alexis Goodlooking and the Case of the Missing Whisky",
+      "tmdb_name_en": "Alexis Goodlooking and the Case of the Missing Whisky",
+      "tmdb_air_date": "2012-03-01",
+      "ar_name": "أليكسيس غودلوكينغ وقضية الويسكي المفقود",
+      "ar_overview": "يكشف \"جاك\" لـ\"كينيث\" الجانب المظلم في عالم الأعمال، بينما تتورط \"ليز\" في علاقة مزيفة مع \"فرانك\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4608,
+      "season": 6,
+      "episode": 11,
+      "netflix_episode_id": 70241699,
+      "nf_season": 6,
+      "nf_episode": 11,
+      "nf_title_en": "Standards and Practices",
+      "tmdb_name_en": "Standards and Practices",
+      "tmdb_air_date": "2012-03-08",
+      "ar_name": "معايير وممارسات",
+      "ar_overview": "تؤدي وظيفة \"كينيث\" الجديدة إلى وضعه في موقف تنافسي مع \"ليز\"، ويتعامل \"جاك\" مع مشكلة خصومة مع فتاة مراهقة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4608,
+      "season": 6,
+      "episode": 12,
+      "netflix_episode_id": 70241700,
+      "nf_season": 6,
+      "nf_episode": 12,
+      "nf_title_en": "St. Patrick's Day",
+      "tmdb_name_en": "St. Patrick's Day",
+      "tmdb_air_date": "2012-03-15",
+      "ar_name": "عيد القديس باتريك",
+      "ar_overview": "تنصب لعنة على \"ليز\" في \"عيد القديس باتريك\" حين يظهر حبيبها القديم \"دينيس\" فجأة مقاطعًا يومها مع \"كريس\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4608,
+      "season": 6,
+      "episode": 13,
+      "netflix_episode_id": 70241701,
+      "nf_season": 6,
+      "nf_episode": 13,
+      "nf_title_en": "Grandmentor",
+      "tmdb_name_en": "Grandmentor",
+      "tmdb_air_date": "2012-03-22",
+      "ar_name": "تدريب متسلسل",
+      "ar_overview": "يعقد \"جاك\" تحالفًا غير متوقع من أجل إنقاذ زوجته. أمّا \"ليز\"، فتوافق على إرشاد المتدربة الجديدة \"هيزل\"، لكنّها سرعان ما تُدرك أنّ نصائحها تفضي إلى نتائج كارثية.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4608,
+      "season": 6,
+      "episode": 14,
+      "netflix_episode_id": 70241702,
+      "nf_season": 6,
+      "nf_episode": 14,
+      "nf_title_en": "Kidnapped by Danger",
+      "tmdb_name_en": "Kidnapped by Danger",
+      "tmdb_air_date": "2012-03-22",
+      "ar_name": "اختطاف وراءه خطر",
+      "ar_overview": "يثير سيناريو الفيلم التلفزيوني الذي كتبته \"ليز\" عن \"إيفري\" المتاعب لـ\"جاك\" و\"ديانا\". وفي الأثناء، تفتعل \"جينا\" نزاعًا غريبًا مع \"ويرد أل يانكوفيك\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4608,
+      "season": 6,
+      "episode": 15,
+      "netflix_episode_id": 70241703,
+      "nf_season": 6,
+      "nf_episode": 15,
+      "nf_title_en": "The Shower Principle",
+      "tmdb_name_en": "The Shower Principle",
+      "tmdb_air_date": "2012-03-29",
+      "ar_name": "مبدأ الدش",
+      "ar_overview": "يحاول \"جاك\" جاهدًا ابتكار فكرة لامعة لتوسيع إمبراطورية \"كيبلتاون\"، وتحاول \"ليز\" التخلص من نمط حياتها الرتيب.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4608,
+      "season": 6,
+      "episode": 16,
+      "netflix_episode_id": 70241704,
+      "nf_season": 6,
+      "nf_episode": 16,
+      "nf_title_en": "Nothing Left to Lose",
+      "tmdb_name_en": "Nothing Left to Lose",
+      "tmdb_air_date": "2012-04-05",
+      "ar_name": "لا شيء تبقى لخسارته",
+      "ar_overview": "يثير افتقار \"بيت\" إلى الطموح إحباط \"جاك\"، ويستعيد \"ترايسي\" حاسة الشم، فيما تنخرط \"جينا\" في جولة مقالب مع الكتّاب.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4608,
+      "season": 6,
+      "episode": 17,
+      "netflix_episode_id": 70241705,
+      "nf_season": 6,
+      "nf_episode": 17,
+      "nf_title_en": "Meet the Woggels!",
+      "tmdb_name_en": "Meet the Woggels!",
+      "tmdb_air_date": "2012-04-12",
+      "ar_name": "قابل ذا ووغلز",
+      "ar_overview": "تحاول \"ليز\" إقناع \"جاك\" أخيرًا بخوض حديث صادق مع والدته. وفي تلك الأثناء، تبدأ \"جينا\" بمواعدة نجم روك خلال فترة انفصالها عن \"بول\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4608,
+      "season": 6,
+      "episode": 18,
+      "netflix_episode_id": 70241706,
+      "nf_season": 6,
+      "nf_episode": 18,
+      "nf_title_en": "Murphy Brown Lied to Us",
+      "tmdb_name_en": "Murphy Brown Lied to Us",
+      "tmdb_air_date": "2012-04-19",
+      "ar_name": "ميرفي براون كذب علينا",
+      "ar_overview": "يميل \"جاك\" إلى الابتكار حين تنحرف فكرته الجديدة في مجال الأعمال لـ\"كيبلتاون\" عن مسارها، وترتب \"جينا\" لانهيار علني لاستعادة علاقتها بـ\"بول\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4608,
+      "season": 6,
+      "episode": 21,
+      "netflix_episode_id": 70241710,
+      "nf_season": 6,
+      "nf_episode": 20,
+      "nf_title_en": "The Return of Avery Jessup",
+      "tmdb_name_en": "The Return of Avery Jessup",
+      "tmdb_air_date": "2012-05-10",
+      "ar_name": "عودة إيفري جيسيب",
+      "ar_overview": "تعود \"إيفري\" أخيرًا من \"كوريا الشمالية\"، لكن \"جاك\" يشكّ في إخلاصها أثناء وجودها خارج البلاد، وتحاول \"جينا\" الحصول على شركات راعية لحفل زفافها المرتقب.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4608,
+      "season": 6,
+      "episode": 22,
+      "netflix_episode_id": 70241709,
+      "nf_season": 6,
+      "nf_episode": 21,
+      "nf_title_en": "What Will Happen to the Gang Next Year?",
+      "tmdb_name_en": "What Will Happen to the Gang Next Year?",
+      "tmdb_air_date": "2012-05-17",
+      "ar_name": "ماذا سيحدث للرفاق العام القادم؟",
+      "ar_overview": "تجديد عهود الزواج بين \"جاك\" و\"إيفري\" يدفع \"كريس\" لمحاولة إثبات نفسه أمام \"ليز\" وإقناعها بأنه يستحق الزواج. وفي الوقت نفسه، يسعى \"ترايسي\" لتحسين صورته ليصبح قدوة أفضل.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4608,
+      "season": 7,
+      "episode": 1,
+      "netflix_episode_id": 70286833,
+      "nf_season": 7,
+      "nf_episode": 1,
+      "nf_title_en": "The Beginning of the End",
+      "tmdb_name_en": "The Beginning of the End",
+      "tmdb_air_date": "2012-10-04",
+      "ar_name": "بداية النهاية",
+      "ar_overview": "يطوّر\"جاك\" استراتيجية تجارية غريبة لفرض بيع قناة \"إن بي سي\"، بينما تحاول \"ليز\" مواكبة تحديات أن تكون إشبينة \"جينا\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4608,
+      "season": 7,
+      "episode": 2,
+      "netflix_episode_id": 70286834,
+      "nf_season": 7,
+      "nf_episode": 2,
+      "nf_title_en": "Governor Dunston",
+      "tmdb_name_en": "Governor Dunston",
+      "tmdb_air_date": "2012-10-11",
+      "ar_name": "المحافظ دانستون",
+      "ar_overview": "يجد \"جاك\" نفسه في حيرة بين العمل والسياسة، بينما تكتشف \"ليز\" طريقة جديدة لإضفاء الإثارة على حياتها العاطفية مع حبيبها \"كريس\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4608,
+      "season": 7,
+      "episode": 3,
+      "netflix_episode_id": 70286835,
+      "nf_season": 7,
+      "nf_episode": 3,
+      "nf_title_en": "Stride of Pride",
+      "tmdb_name_en": "Stride of Pride",
+      "tmdb_air_date": "2012-10-18",
+      "ar_name": "مشية الفخر",
+      "ar_overview": "تنشغل \"ليز\" بالكامل بإدارة نجميها بينما تحاول حماية \"جينا\" من بعض التقارير الصحفية السيئة، وتصطدم مع \"ترايسي\" بسبب تغريدة مهينة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4608,
+      "season": 7,
+      "episode": 4,
+      "netflix_episode_id": 70286836,
+      "nf_season": 7,
+      "nf_episode": 4,
+      "nf_title_en": "Unwindulax",
+      "tmdb_name_en": "Unwindulax (1)",
+      "tmdb_air_date": "2012-10-25",
+      "ar_name": "الراحة والاسترخاء",
+      "ar_overview": "يجد \"جاك\" و\"ليز\" نفسيهما في خضم مواجهة سياسية شرسة، بينما يثير جمهور \"جينا\" المتعصب المشكلات في برنامج \"تي جي إس\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4608,
+      "season": 7,
+      "episode": 5,
+      "netflix_episode_id": 70286837,
+      "nf_season": 7,
+      "nf_episode": 5,
+      "nf_title_en": "There's No I in America",
+      "tmdb_name_en": "There's No I in America (2)",
+      "tmdb_air_date": "2012-10-31",
+      "ar_name": "لا مكان للأنانية في أمريكا",
+      "ar_overview": "تجتاح حمى يوم الانتخابات برنامجَ \"تي جي إس\"، حيث يتنافس \"جاك\" و\"ليز\" لاستمالة \"جينا\" وكسب نفوذها السياسي. وفي الأثناء، يقدّم \"ترايسي\" النصح لـ\"كينيث\" حيال التصويت.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4608,
+      "season": 7,
+      "episode": 6,
+      "netflix_episode_id": 70286838,
+      "nf_season": 7,
+      "nf_episode": 6,
+      "nf_title_en": "Aunt Phatso vs. Jack Donaghy",
+      "tmdb_name_en": "Aunt Phatso vs. Jack Donaghy",
+      "tmdb_air_date": "2012-11-15",
+      "ar_name": "العمة فاتسو ضد جاك دوناغي",
+      "ar_overview": "تخضع \"ليز\" لجراحة قدم تُمثل أهمية رمزية بالغة، بينما يسعى \"جاك\" إلى الانتقام بعدما صوّره \"ترايسي\" على أنه الشرير في فيلمه الجديد.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4608,
+      "season": 7,
+      "episode": 7,
+      "netflix_episode_id": 70286839,
+      "nf_season": 7,
+      "nf_episode": 7,
+      "nf_title_en": "Mazel Tov, Dummies!",
+      "tmdb_name_en": "Mazel Tov, Dummies!",
+      "tmdb_air_date": "2012-11-29",
+      "ar_name": "تهانينا أيها الأحمقان!",
+      "ar_overview": "يتخذ \"كريس\" و\"ليز\" خطوة جريئة تجاه تكوين أسرة، فيما يحدد \"جاك\" و\"جينا\" معايير قيمتهما الذاتية، ويتعامل \"تريسي\" مع أنباء حول حالته الصحية.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4608,
+      "season": 7,
+      "episode": 8,
+      "netflix_episode_id": 70286840,
+      "nf_season": 7,
+      "nf_episode": 8,
+      "nf_title_en": "My Whole Life Is Thunder",
+      "tmdb_name_en": "My Whole Life Is Thunder",
+      "tmdb_air_date": "2012-12-06",
+      "ar_name": "حياتي كاملة تحت الأضواء",
+      "ar_overview": "تغضب \"جينا\" من \"ليز\" إذ تخطف منها الأضواء في يوم زفافها، ويحوك \"جاك\" خطة كي لا يخذل والدته، فيما يحاول \"ترايسي\" الترويح عن \"كينيث\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4608,
+      "season": 7,
+      "episode": 9,
+      "netflix_episode_id": 70286841,
+      "nf_season": 7,
+      "nf_episode": 9,
+      "nf_title_en": "Game Over",
+      "tmdb_name_en": "Game Over",
+      "tmdb_air_date": "2013-01-10",
+      "ar_name": "انتهت اللعبة",
+      "ar_overview": "في مناورة لفرض سلطته على \"كيبلتاون\"، يتحالف \"جاك\" مع \"ديفين بانكس\" ضد \"كايلي هوبر\". وفي الأثناء، تتأمل \"ليز\" مستقبلها كأمّ.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4608,
+      "season": 7,
+      "episode": 10,
+      "netflix_episode_id": 70286842,
+      "nf_season": 7,
+      "nf_episode": 10,
+      "nf_title_en": "Florida",
+      "tmdb_name_en": "Florida",
+      "tmdb_air_date": "2013-01-17",
+      "ar_name": "فلوريدا",
+      "ar_overview": "يذهب \"جاك\" و\"ليز\" إلى \"فلوريدا\" لتسوية تركة أمه الراحلة، ليتركا إدارة برنامج \"تي جي إس\" لـ\"ترايسي\" و\"جينا\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4608,
+      "season": 7,
+      "episode": 11,
+      "netflix_episode_id": 70286843,
+      "nf_season": 7,
+      "nf_episode": 11,
+      "nf_title_en": "A Goon's Deed in a Weary World",
+      "tmdb_name_en": "A Goon's Deed in a Weary World",
+      "tmdb_air_date": "2013-01-24",
+      "ar_name": "الفعل الغبي في العالم المضجر",
+      "ar_overview": "تبذل \"ليز\" قصارى جهدها لمنع إلغاء برنامج \"تي جي إس\"، بينما يقدّم \"كينيث\" المساعدة لـ\"جاك\" في تعيين رئيس جديد لـ\"شركة الإذاعة الوطنية\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4608,
+      "season": 7,
+      "episode": 12,
+      "netflix_episode_id": 82748654,
+      "nf_season": 7,
+      "nf_episode": 12,
+      "nf_title_en": "Hogcock!",
+      "tmdb_name_en": "Hogcock!",
+      "tmdb_air_date": "2013-01-31",
+      "ar_name": "كلام هراء!",
+      "ar_overview": "بينما تفتقد \"ليز\" عملها وتكافح في دورها الجديد بالمنزل، يدرك \"جاك\" حقيقة مزعجة، وتؤدي ترقية \"كينيث\" الجديدة في شبكة \"إن بي سي\" إلى تحديات متزايدة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 4608,
+      "season": 7,
+      "episode": 13,
+      "netflix_episode_id": 82748655,
+      "nf_season": 7,
+      "nf_episode": 13,
+      "nf_title_en": "Last Lunch",
+      "tmdb_name_en": "Last Lunch",
+      "tmdb_air_date": "2013-01-31",
+      "ar_name": "الغداء الأخير",
+      "ar_overview": "في أثناء التحضير للحلقة الأخير من \"تي جي إس\"، يزداد قلق \"ليز\" على \"جاك\"، وتعمُّ الفوضى عندما يبحث طاقم العمل والممثلون عن إرضاء مصالحهم الشخصية.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

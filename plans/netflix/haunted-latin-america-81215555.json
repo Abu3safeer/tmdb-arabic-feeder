@@ -1,0 +1,127 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "haunted-latin-america-81215555",
+  "netflix_id": "81215555",
+  "netflix_title_en": "Haunted: Latin America",
+  "netflix_title_ar": "",
+  "tmdb_tv": 120587,
+  "tmdb_name": "Haunted: Latin America",
+  "tmdb_popularity": 0.9538,
+  "tmdb_genres": [
+    "Reality"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:07:56+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 5,
+    "disagree": 0,
+    "comparable": 5,
+    "pairs": 5,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 5,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 5,
+    "mapped": 5
+  },
+  "entries": [
+    {
+      "tmdb_tv": 120587,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81252557,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "The House of the Damned",
+      "tmdb_name_en": "The House of the Damned",
+      "tmdb_air_date": "2021-03-31",
+      "ar_name": "المنزل الملعون",
+      "ar_overview": "يتحوّل الوعد بالانتقال لمسكن جديد إلى رعب مطلق عندما تكتشف أمّ عزباء وجود كيانات خبيثة في منزلها تريد إيذاء أسرتها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 120587,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81252554,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "The Cursed Doll",
+      "tmdb_name_en": "The Cursed Doll",
+      "tmdb_air_date": "2021-03-31",
+      "ar_name": "الدُّمية الملعونة",
+      "ar_overview": "يتحوّل الهوس بدُمية إلى ظلمة مستشرية، ويتعقّد الأمر حين تبدأ هذه اللعبة في إخافة الأصدقاء، ومهاجمة الأحباء، وإضمار المشاعر تجاه صاحبتها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 120587,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81252556,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "The Woman from El Molino",
+      "tmdb_name_en": "The Woman from El Molino",
+      "tmdb_air_date": "2021-03-31",
+      "ar_name": "سيّدة إل مولينو",
+      "ar_overview": "يدبّ الرعب في قلب ضابط شرطة بعدما يرى امرأة فارقت الحياة منذ زمن ويسمع همسها الغريب، لكنّه لا يزال يؤمن بأنّ الأشباح هي التي حمته.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 120587,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81252559,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Something's Knocking at the Door",
+      "tmdb_name_en": "Something's Knocking at the Door",
+      "tmdb_air_date": "2021-03-31",
+      "ar_name": "شيء ما يطرق الباب",
+      "ar_overview": "يشعر رجل بحضور غامض يطارده في جميع جوانب حياته، ويعزو أسباب هذا الكابوس المروّع إلى ما حدث في شقّة جاره العلوية حيث وقعت وفاة غامضة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 120587,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 81252555,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "The Devil Dances Before Easter",
+      "tmdb_name_en": "The Devil Dances before Easter",
+      "tmdb_air_date": "2021-03-31",
+      "ar_name": "الشيطان يخرج للرقص قبل عيد الفصح",
+      "ar_overview": "بعد أن عصى هذا الفتى أوامر جدّته بعدم مغادرة المنزل أثناء \"الأسبوع المقدّس\"، يصادف قوّة شرّيرة لن يستطيع نسيانها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

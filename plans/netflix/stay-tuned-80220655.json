@@ -1,0 +1,122 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "stay-tuned-80220655",
+  "netflix_id": "80220655",
+  "netflix_title_en": "Stay Tuned!",
+  "netflix_title_ar": "",
+  "tmdb_tv": 87814,
+  "tmdb_name": "Stay Tuned!",
+  "tmdb_popularity": 4.0856,
+  "tmdb_genres": [
+    "Comedy"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:06:13+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 0,
+    "disagree": 0,
+    "comparable": 0,
+    "pairs": 5,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 5,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 5,
+    "mapped": 5
+  },
+  "entries": [
+    {
+      "tmdb_tv": 87814,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 80220549,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Episode 1",
+      "tmdb_name_en": "Episode 1",
+      "tmdb_air_date": "2019-03-18",
+      "ar_name": "",
+      "ar_overview": "تعمل \"هاناكو يوكيمارو\"، الموظّفة حديثًا في \"اتش اتش تي في\"، جاهدة لكن هفواتها المستمرة تسبب مشاكل لزملائها، وتتمكن بشكل ما من النجاة دائمًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 87814,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 80220550,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Episode 2",
+      "tmdb_name_en": "Episode 2",
+      "tmdb_air_date": "2019-03-19",
+      "ar_name": "",
+      "ar_overview": "يتساءل مراسل الطقس \"فورويا\" عن سبب تجاهل المشاهدين لتنبؤاته شديدة الدقة، فتقدّم \"هاناكو\" له وللآخرين بعض النصائح المفيدة بشكل غير تقليديّ.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 87814,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 80220551,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Episode 3",
+      "tmdb_name_en": "Episode 3",
+      "tmdb_air_date": "2019-03-20",
+      "ar_name": "",
+      "ar_overview": "تندلع شرارة صراع بين قسمَيّ الأخبار والمبيعات إثر شكاوًى من أحد المُعلنين، وتُقدّم \"هاناكو\" نشرات على الهواء، ممّا يثير حفيظة \"ياماني\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 87814,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 80220552,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Episode 4",
+      "tmdb_name_en": "Episode 4",
+      "tmdb_air_date": "2019-03-21",
+      "ar_name": "",
+      "ar_overview": "تشنّ محطة منافسة هجومًا على \"اتش اتش تي في\" مستخدمة أساليب قذرة لمحاولة تحقيق انتصار ساحق، وعلى \"هاناكو\" أن تُكافح كي تتجنّب إيقاف برنامجها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 87814,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 80220553,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Episode 5",
+      "tmdb_name_en": "Episode 5",
+      "tmdb_air_date": "2019-03-22",
+      "ar_name": "",
+      "ar_overview": "يحتدم الصراع بين قناتي \"اتش اتش تي في\" و\"هيغوما\"، ويتفتّق ذهن \"هاناكو\" عن فكرة لتطوير المحتوى، وتتلقّى لاحقًا اتصالاً من شخص غير متوقّع.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,181 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "marianne-80217779",
+  "netflix_id": "80217779",
+  "netflix_title_en": "Marianne",
+  "netflix_title_ar": "",
+  "tmdb_tv": 92916,
+  "tmdb_name": "Marianne",
+  "tmdb_popularity": 5.6726,
+  "tmdb_genres": [
+    "Mystery"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:06:09+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 8,
+    "disagree": 0,
+    "comparable": 8,
+    "pairs": 8,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 8,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 8,
+    "mapped": 8
+  },
+  "entries": [
+    {
+      "tmdb_tv": 92916,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81023579,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Your Dreams",
+      "tmdb_name_en": "Your Dreams",
+      "tmdb_air_date": "2019-09-13",
+      "ar_name": "أحلامك",
+      "ar_overview": "ما إن تعلن المؤلفة الشهيرة \"إيما لارسيمون\" عن توقفها عن كتابة روايات الرعب، تجبرها زيارة مربكة من صديقة قديمة بالعودة لمسقط رأسها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 92916,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81023580,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Tradition",
+      "tmdb_name_en": "Tradition",
+      "tmdb_air_date": "2019-09-13",
+      "ar_name": "التقاليد",
+      "ar_overview": "بينما يبحث محقق شرطة غريب الأطوار في قضية والدَي \"إيما\"، تُعيد \"إيما\" \"كاميل\" إلى منزل \"كارو\" وتتواصل من جديد مع بقية أصدقائها القدامى.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 92916,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81023581,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Not an Easy Person",
+      "tmdb_name_en": "Not an Easy Person",
+      "tmdb_air_date": "2019-09-13",
+      "ar_name": "أنا صعبة المراس",
+      "ar_overview": "يكتشف \"تونيو\" أمرًا مزعجًا على الشاطئ. وبعد ليلة مرعبة أخرى مع \"إيما\"، تصل \"كاميل\" إلى أقصى حدود تحمّلها، وتزيد \"ماريان\" من حدّة الأمور.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 92916,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81023582,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Beautiful Moment",
+      "tmdb_name_en": "Beautiful Moment",
+      "tmdb_air_date": "2019-09-13",
+      "ar_name": "لحظة جميلة",
+      "ar_overview": "يقطع طلبٌ عاجلٌ فترة حِداد \"إيما\"، ويقود مشهدٌ مروعٌ في منزل عائلة \"دوجيرون\" المفتش \"رونان\" إلى عالم من الأسرار الشيطانيّة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 92916,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 81023583,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "You Left Her",
+      "tmdb_name_en": "You Left Her",
+      "tmdb_air_date": "2019-09-13",
+      "ar_name": "أنت تركتها",
+      "ar_overview": "قبل خمسة عشر عامًا، وفي محاولة منهم لصرف كوابيس \"إيما\"، يجتمع الأصدقاء في مدرستهم القديمة لأداء طقس ما سيؤدي إلى تغيير حياتهم.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 92916,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 81023584,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "Memories",
+      "tmdb_name_en": "Memories",
+      "tmdb_air_date": "2019-09-13",
+      "ar_name": "للذكرى",
+      "ar_overview": "يربط المفتش \"رونان\" بين روايات \"إيما\" وحدوث المزيد من المآسي في عالم الواقع، ويضع مع \"إيما\" و\"سيبي\" خطة للقضاء على \"ماريان\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 92916,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 81023585,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "Too Young to Handle It",
+      "tmdb_name_en": "Too Young to Handle It",
+      "tmdb_air_date": "2019-09-13",
+      "ar_name": "صغار على المواجهة",
+      "ar_overview": "خلال فرارهم إلى أماكن مختلفة على الجزيرة، يواجه الأصدقاء مناظر مخيفة ورُسلًا من الأشباح. وينقلبون واحدًا تلو الآخر على \"إيما\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 92916,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 81023586,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "Tuesday",
+      "tmdb_name_en": "Tuesday",
+      "tmdb_air_date": "2019-09-13",
+      "ar_name": "الثلاثاء",
+      "ar_overview": "في محاولة يائسة من القس لطرد \"ماريان\"، تجد \"إيما\" نفسها ممزقة بين عالمين، وتبحث \"أورور\" عن سبيل لإنقاذ صديقتها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

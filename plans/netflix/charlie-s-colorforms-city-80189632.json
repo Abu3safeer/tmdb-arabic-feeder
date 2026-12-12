@@ -1,0 +1,92 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "charlie-s-colorforms-city-80189632",
+  "netflix_id": "80189632",
+  "netflix_title_en": "Charlie's Colorforms City",
+  "netflix_title_ar": "",
+  "tmdb_tv": 87822,
+  "tmdb_name": "Charlie's Colorforms City",
+  "tmdb_popularity": 5.507,
+  "tmdb_genres": [
+    "Animation",
+    "Kids"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:05:45+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 3,
+    "disagree": 0,
+    "comparable": 3,
+    "pairs": 3,
+    "method": "english_title"
+  },
+  "stats": {
+    "to_fill": 3,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 34,
+    "mapped": 3
+  },
+  "entries": [
+    {
+      "tmdb_tv": 87822,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 80189634,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Rock Star Charlie / Birthday Charlie",
+      "tmdb_name_en": "Birthday Charlie",
+      "tmdb_air_date": "2019-03-22",
+      "ar_name": "تشارلي نجم الروك / عيد ميلاد تشارلي",
+      "ar_overview": "تواجه فرقة \"تشارلي\" لموسيقى الروك صعوبة في إيجاد مكان للعزف. ويحلّ عيد ميلاد \"تشارلي\"، لكنّه ينسى أن يرسل بطاقات الدعوة إلى حفلته!",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 87822,
+      "season": 1,
+      "episode": 25,
+      "netflix_episode_id": 80189645,
+      "nf_season": 1,
+      "nf_episode": 13,
+      "nf_title_en": "Sick Charlie / Charlie's Restaurant",
+      "tmdb_name_en": "Sick Charlie",
+      "tmdb_air_date": "2019-03-22",
+      "ar_name": "تشارلي المريض / مطعم تشارلي",
+      "ar_overview": "يمرض \"تشارلي\" المسكين وينتقل بعطاسه من قصة إلى أخرى! ويصنع الطاهي \"تشارلي\" بيتزا غريبة لزبائنه غير المألوفين.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 87822,
+      "season": 5,
+      "episode": 6,
+      "netflix_episode_id": 81237778,
+      "nf_season": 5,
+      "nf_episode": 6,
+      "nf_title_en": "Construction Worker Charlie",
+      "tmdb_name_en": "Construction Worker Charlie",
+      "tmdb_air_date": "2022-06-20",
+      "ar_name": "تشارلي عامل البناء",
+      "ar_overview": "يساعد \"تشارلي\"، عامل البناء، والمديرة \"طقس\" ساكنًا سرّيًّا في أكثر المنازل رعبًا داخل مدينة \"الأشكال الملونة\" عن طريق إصلاح ما حطّماه.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

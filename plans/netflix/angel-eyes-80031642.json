@@ -1,0 +1,72 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "angel-eyes-80031642",
+  "netflix_id": "80031642",
+  "netflix_title_en": "Angel Eyes",
+  "netflix_title_ar": "",
+  "tmdb_tv": 63787,
+  "tmdb_name": "Angel Eyes",
+  "tmdb_popularity": 8.0846,
+  "tmdb_genres": [
+    "Drama",
+    "Romance"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:04:44+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 0,
+    "disagree": 0,
+    "comparable": 0,
+    "pairs": 20,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 2,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 18,
+    "netflix_episodes": 20,
+    "mapped": 20
+  },
+  "entries": [
+    {
+      "tmdb_tv": 63787,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 80031843,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Episode 1",
+      "tmdb_name_en": "Episode 1",
+      "tmdb_air_date": "2014-04-05",
+      "ar_name": "",
+      "ar_overview": "يوصل الطالب المتفوق في مرحلة الدراسة الثانوية \"دونغ جو\" الطعام إلى زميلته الطالبة \"سو وان\" الشغوفة بعلم الفلك، وسرعان ما تتلألأ في سمائهما نجوم الحب.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63787,
+      "season": 1,
+      "episode": 14,
+      "netflix_episode_id": 80031856,
+      "nf_season": 1,
+      "nf_episode": 14,
+      "nf_title_en": "Episode 14",
+      "tmdb_name_en": "Episode 14",
+      "tmdb_air_date": "2014-05-25",
+      "ar_name": "",
+      "ar_overview": "تكتشف \"سو وان\" هوية المتبرع بقرنية العين التي أنقذت بصرها، بينما يطلب \"دونغ جو\" من \"جاي بوم\" إقناع \"سو وان\" بالإسراع في اتخاذ قرارها ليتمكنا من المغادرة إلى \"بوسطن\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    }
+  ]
+}

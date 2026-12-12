@@ -1,0 +1,109 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "lugar-de-mulher-81161538",
+  "netflix_id": "81161538",
+  "netflix_title_en": "Lugar de Mulher",
+  "netflix_title_ar": "",
+  "tmdb_tv": 95927,
+  "tmdb_name": "Lugar de Mulher",
+  "tmdb_popularity": 0.9504,
+  "tmdb_genres": [
+    "Comedy"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:07:44+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 4,
+    "disagree": 0,
+    "comparable": 4,
+    "pairs": 4,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 4,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 4,
+    "mapped": 4
+  },
+  "entries": [
+    {
+      "tmdb_tv": 95927,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81180448,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Bruna Louise",
+      "tmdb_name_en": "Bruna Louise",
+      "tmdb_air_date": "2019-11-28",
+      "ar_name": "برونا لويز",
+      "ar_overview": "تتحدّث \"برونا لويز\" عن كونها عزباء، وقصة فتاة تعرّضت للتحرش، وقلق صديقاتها من أن تصبح عانسًا... لكن لمَ العجلة وهي تتمتع بحياة جنسية مثالية؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 95927,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81180449,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Micheli Machado",
+      "tmdb_name_en": "Micheli Machado",
+      "tmdb_air_date": "2019-11-28",
+      "ar_name": "ميشيلي ماتشادو",
+      "ar_overview": "تتناول \"ميشيلي ماتشادو\" بدايتها كطفلة مؤديّة في أحد البرامج، وموقف كُرات \"إل أو إل\"، وكيفية مواجهة مساوئ كبر الزوجين في السنّ معًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 95927,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81180450,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Cintia Rosini",
+      "tmdb_name_en": "Cintia Rosini",
+      "tmdb_air_date": "2019-11-28",
+      "ar_name": "سنتيا روزيني",
+      "ar_overview": "توضح \"سنتيا روزيني\" سبب صعوبة أن تكون ممثلة سحاقية في \"البرازيل\"، وأن السبب الوجيه لتعلمها التنجيم كان تحسين فرصة مواعدتها عبر تطبيق \"تندر\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 95927,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81180451,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Carol Zoccoli",
+      "tmdb_name_en": "Carol Zoccoli",
+      "tmdb_air_date": "2019-11-28",
+      "ar_name": "كارول زوغلي",
+      "ar_overview": "تخوض \"كارول زوغلي\"، تلك القصيرة المفعمة بالحيوية، في أعماق السياسة والمخدرات والدين وتقدم محاولة عملية للتوفيق بين اليسار واليمين المنقسمين.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

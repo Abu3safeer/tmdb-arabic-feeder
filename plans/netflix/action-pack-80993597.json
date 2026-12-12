@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "action-pack-80993597",
+  "netflix_id": "80993597",
+  "netflix_title_en": "Action Pack",
+  "netflix_title_ar": "",
+  "tmdb_tv": 10779,
+  "tmdb_name": "Action Pack",
+  "tmdb_popularity": 4.6246,
+  "tmdb_genres": [
+    "Animation",
+    "Family",
+    "Kids",
+    "Action & Adventure"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:06:41+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 2,
+    "disagree": 0,
+    "comparable": 2,
+    "pairs": 2,
+    "method": "english_title"
+  },
+  "stats": {
+    "to_fill": 2,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 16,
+    "mapped": 2
+  },
+  "entries": [
+    {
+      "tmdb_tv": 10779,
+      "season": 1,
+      "episode": 9,
+      "netflix_episode_id": 81185851,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "A Good Day to Dino",
+      "tmdb_name_en": "A Good Day To Dino",
+      "tmdb_air_date": "2022-01-04",
+      "ar_name": "يوم جيّد لتصبح ديناصورًا",
+      "ar_overview": "تسعى \"داينا ريكس\" الماكرة لإقامة حفل شاي بطابع الديناصورات، فتحوّل أهل البلدة إلى ديناصورات مختلفة باستخدام شعاع تحويل \"آكشن باك\" المسروق.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 10779,
+      "season": 2,
+      "episode": 11,
+      "netflix_episode_id": 81185948,
+      "nf_season": 2,
+      "nf_episode": 6,
+      "nf_title_en": "Once in a Blue Noon",
+      "tmdb_name_en": "Once in a Blue Noon",
+      "tmdb_air_date": "2022-06-06",
+      "ar_name": "استحقاق الوسام",
+      "ar_overview": "حين تبدأ زهرة خاصّة في النموّ بحجم عملاق، يتعيّن على فريق \"آكشن باك\" التأكّد من أنّ معترشاتها اللزجة لا تخرج عن السيطرة وتستولي على المدينة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

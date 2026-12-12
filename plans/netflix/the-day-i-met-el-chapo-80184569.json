@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "the-day-i-met-el-chapo-80184569",
+  "netflix_id": "80184569",
+  "netflix_title_en": "The Day I Met El Chapo",
+  "netflix_title_ar": "",
+  "tmdb_tv": 74579,
+  "tmdb_name": "The Day I Met El Chapo: The Kate del Castillo Story",
+  "tmdb_popularity": 2.4057,
+  "tmdb_genres": [
+    "Documentary"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:05:39+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 0.61
+  },
+  "episode_match": {
+    "agree": 3,
+    "disagree": 0,
+    "comparable": 3,
+    "pairs": 3,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 3,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 3,
+    "mapped": 3
+  },
+  "entries": [
+    {
+      "tmdb_tv": 74579,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 80184570,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Destined to Meet",
+      "tmdb_name_en": "Destined to Meet",
+      "tmdb_air_date": "2017-10-20",
+      "ar_name": "لقاء محتوم",
+      "ar_overview": "تُعيد \"كيت ديل كاستيو\" التفكير بتغريداتها المثيرة للجدل عن \"إل تشابو\"... والتي أدت إلى حصولها على حقوق نشر قصة حياته.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 74579,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 80184571,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Face to Face",
+      "tmdb_name_en": "Face to Face",
+      "tmdb_air_date": "2017-10-20",
+      "ar_name": "وجهًا لوجه",
+      "ar_overview": "تسافر \"كيت\" و\"شون بين\" لمقابلة \"إل تشابو\" في مكان سرّي داخل المكسيك، حيث تأخذ مناقشة عن صنع فيلم منحًى صادمًا ومفاجئًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 74579,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 80184572,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "The Fallout",
+      "tmdb_name_en": "The Fallout",
+      "tmdb_air_date": "2017-10-20",
+      "ar_name": "التداعيات",
+      "ar_overview": "بعد إلقاء القبض على \"إل تشابو\"، تواجه \"كيت\" عالم الأضواء العالمية وحدها حيث تشعر بالخيانة والخوف من الحكومة المكسيكية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

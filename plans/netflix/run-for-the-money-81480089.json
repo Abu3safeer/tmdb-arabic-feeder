@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "run-for-the-money-81480089",
+  "netflix_id": "81480089",
+  "netflix_title_en": "Run for the Money",
+  "netflix_title_ar": "",
+  "tmdb_tv": 212630,
+  "tmdb_name": "Run for the Money",
+  "tmdb_popularity": 4.1008,
+  "tmdb_genres": [
+    "Reality",
+    "Action & Adventure"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:09:07+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 0,
+    "disagree": 0,
+    "comparable": 0,
+    "pairs": 4,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 4,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 4,
+    "mapped": 4
+  },
+  "entries": [
+    {
+      "tmdb_tv": 212630,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81480101,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Episode 1",
+      "tmdb_name_en": "Episode 1",
+      "tmdb_air_date": "2022-11-15",
+      "ar_name": "",
+      "ar_overview": "يجتمع تسعة وعشرون من المشاهير في منتجع \"هاوس تين بوس\" ذي المناظر الخلابة، لكنّ الظروف حتمًا ليست في صالحهم، إذ ينطلق عشرون صيّادًا لمطاردتهم.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 212630,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81480102,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Episode 2",
+      "tmdb_name_en": "Episode 2",
+      "tmdb_air_date": "2022-11-15",
+      "ar_name": "",
+      "ar_overview": "تعمّ الشكوك ويسود الارتياب بين اللاعبين عندما يتمّ الإعلان عن قاعدة جديدة تمنح جائزة مالية ضخمة لمن يغدر بزملائه من اللاعبين.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 212630,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81480103,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Episode 3",
+      "tmdb_name_en": "Episode 3",
+      "tmdb_air_date": "2022-11-15",
+      "ar_name": "",
+      "ar_overview": "تمكّن المتسابقون الصامدون الخمسة عشر من جمع كمّ كبير من المال، لكن لا يوجد وقت للتراخي، فهناك 100 صياد على وشك أن يجتاحوا الحديقة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 212630,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81480104,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Episode 4",
+      "tmdb_name_en": "Episode 4",
+      "tmdb_air_date": "2022-11-15",
+      "ar_name": "",
+      "ar_overview": "بينما يشارف الوقت على الانتهاء، يستعدّ عدد متزايد من الصيادين للانطلاق خلف المتسابقين الباقين المنهكين.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    }
+  ]
+}

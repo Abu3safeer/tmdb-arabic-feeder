@@ -1,0 +1,975 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "falling-skies-70181814",
+  "netflix_id": "70181814",
+  "netflix_title_en": "Falling Skies",
+  "netflix_title_ar": "",
+  "tmdb_tv": 34967,
+  "tmdb_name": "Falling Skies",
+  "tmdb_popularity": 40.7667,
+  "tmdb_genres": [
+    "Action & Adventure",
+    "Sci-Fi & Fantasy",
+    "Drama"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:04:15+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 52,
+    "disagree": 0,
+    "comparable": 52,
+    "pairs": 52,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 52,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 52,
+    "mapped": 52
+  },
+  "entries": [
+    {
+      "tmdb_tv": 34967,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 70259049,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Live and Learn",
+      "tmdb_name_en": "Live and Learn",
+      "tmdb_air_date": "2011-06-19",
+      "ar_name": "عش وتعلّم",
+      "ar_overview": "بعد غزو فضائي مدمّر للأرض، يقود أستاذ التاريخ الجامعي الأرمل \"توم ميسون\" الناجين لمحاربة الغزاة وإنقاذ أبنائه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34967,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 70259058,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "The Armory",
+      "tmdb_name_en": "The Armory",
+      "tmdb_air_date": "2011-06-19",
+      "ar_name": "مستودع الأسلحة",
+      "ar_overview": "أثناء بحثهم عن الإمدادات، يواجه \"توم\" و\"هال\" وفرقتهم مجموعة من اللصوص العنيفين المصممين على بناء ترسانة للأسلحة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34967,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 70259050,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Prisoner of War",
+      "tmdb_name_en": "Prisoner of War",
+      "tmdb_air_date": "2011-06-26",
+      "ar_name": "أسرى حرب",
+      "ar_overview": "ينضم الدكتور \"مايكل هاريس\" إلى ميليشيا \"كتيبة ماساتشوستس الثانية\" للتحقيق في مصير المراهقين المخطوفين، بينما يشرع \"توم\" في مهمة محفوفة بالمخاطر لإنقاذ ابنه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34967,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 70259051,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Grace",
+      "tmdb_name_en": "Grace",
+      "tmdb_air_date": "2011-07-03",
+      "ar_name": "صلوات المائدة",
+      "ar_overview": "ينجح \"توم\" وفريقه في مهمة البحث عن مزيد من الدراجات النارية لـ\"كتيبة ماساتشوستس الثانية\"... إلى أن يهاجمهم مراهقون خطيرون مدججون بالأسلحة، ما يعرض الفرقة للخطر.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34967,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 70259052,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Silent Kill",
+      "tmdb_name_en": "Silent Kill",
+      "tmdb_air_date": "2011-07-10",
+      "ar_name": "قتل صامت",
+      "ar_overview": "يضع \"هال\" خطة لإنقاذ المراهقين الأسرى… لكن الأمر قد يتطلب تعريض شخص للخطر. وفي تلك الأثناء، تحلّ عليهم مأساة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34967,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 70259053,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "Sanctuary: Part 1",
+      "tmdb_name_en": "Sanctuary (1)",
+      "tmdb_air_date": "2011-07-17",
+      "ar_name": "ملاذ: جزء 1",
+      "ar_overview": "ينذر الملازم \"تيري كلايتون\" من \"كتيبة ماساتشوستس السابعة\" بهجوم فضائي وشيك، ويقترح ضرورة إجلاء أطفال \"كتيبة ماساتشوستس الثانية\"، غير أنّ \"توم\" يشكّ في خطته.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34967,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 70259054,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "Sanctuary: Part 2",
+      "tmdb_name_en": "Sanctuary (2)",
+      "tmdb_air_date": "2011-07-24",
+      "ar_name": "ملاذ: جزء 2",
+      "ar_overview": "يستعد \"هال\" لمجابهة تهديد مفاجئ لأطفال \"كتيبة ماساتشوستس الثانية\"، وتضطر \"آن\" إلى التصرف فورًا حين تشعر \"سارة\" بآلام المخاض.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34967,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 70259055,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "What Hides Beneath",
+      "tmdb_name_en": "What Hides Beneath",
+      "tmdb_air_date": "2011-07-31",
+      "ar_name": "خفايا كامنة",
+      "ar_overview": "يشكّ\"توم\" في قدرة \"ويفر\" على تولّي زمام القيادة، وتستعدّ \"كتيبة ماساتشوستس الثانية\" لشنّ هجوم جريء على قاعدة فضائية من أجل قلب المعركة لصالح البشرية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34967,
+      "season": 1,
+      "episode": 9,
+      "netflix_episode_id": 70259056,
+      "nf_season": 1,
+      "nf_episode": 9,
+      "nf_title_en": "Mutiny",
+      "tmdb_name_en": "Mutiny",
+      "tmdb_air_date": "2011-08-07",
+      "ar_name": "تمرّد",
+      "ar_overview": "مع استعداد \"كتيبة ماساتشوستس الثانية\" لمواجهة هجمات عنيفة، تمثّل الانقسامات داخل صفوفها تهديدًا محتملًا بالشقاق بين أفراد الوحدة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34967,
+      "season": 1,
+      "episode": 10,
+      "netflix_episode_id": 70259057,
+      "nf_season": 1,
+      "nf_episode": 10,
+      "nf_title_en": "Eight Hours",
+      "tmdb_name_en": "Eight Hours",
+      "tmdb_air_date": "2011-08-07",
+      "ar_name": "ثمان ساعات",
+      "ar_overview": "يتولى \"ويفر\" قيادة الهجوم على قوّات \"الإيشفينيين\"، ويتخلّف \"توم\" عن المشاركة معهم لحماية المدنيين الذين يتم إجلاؤهم قبل مواجهة أزمة مفاجئة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34967,
+      "season": 2,
+      "episode": 1,
+      "netflix_episode_id": 70302304,
+      "nf_season": 2,
+      "nf_episode": 1,
+      "nf_title_en": "Worlds Apart",
+      "tmdb_name_en": "Worlds Apart",
+      "tmdb_air_date": "2012-06-17",
+      "ar_name": "عوالم متباعدة",
+      "ar_overview": "بعد ثلاثة أشهر من تنازل \"توم\"، يتولى \"ويفر\" قيادة \"كتيبة ماساتشوستس الثانية\"، وتشكّ المجموعة في ولاء \"توم\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34967,
+      "season": 2,
+      "episode": 2,
+      "netflix_episode_id": 70302305,
+      "nf_season": 2,
+      "nf_episode": 2,
+      "nf_title_en": "Shall We Gather at the River",
+      "tmdb_name_en": "Shall We Gather at the River?",
+      "tmdb_air_date": "2012-06-17",
+      "ar_name": "هل نجتمع عند النهر",
+      "ar_overview": "يعاني \"توم\" من ذكريات السجن المروعة التي لا تفارقه، بينما يشرع \"بوب\" في إجراء استجواب، ما يزرع الشكوك ويُفاقم عدم الثقة بين الناجين.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34967,
+      "season": 2,
+      "episode": 3,
+      "netflix_episode_id": 70302306,
+      "nf_season": 2,
+      "nf_episode": 3,
+      "nf_title_en": "Compass",
+      "tmdb_name_en": "Compass",
+      "tmdb_air_date": "2012-06-24",
+      "ar_name": "بوصلة",
+      "ar_overview": "تنتقل \"كتيبة ماساتشوستس الثانية\" إلى مستودع مطار، لكن \"آن\" تخشى على صحة أفراد الوحدة. وفي الأثناء، يخطط مقاتلون متمردون للتخلص من \"توم\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34967,
+      "season": 2,
+      "episode": 4,
+      "netflix_episode_id": 70302307,
+      "nf_season": 2,
+      "nf_episode": 4,
+      "nf_title_en": "Young Bloods",
+      "tmdb_name_en": "Young Bloods",
+      "tmdb_air_date": "2012-07-01",
+      "ar_name": "دماء شابّة",
+      "ar_overview": "يحاول \"بن\" و\"هال\" مساعدة فتًى صغير، لكن اللصوص يسرقون دراجاتهما النارية. وحين يبحثان عنهما، يكتشفان أمرًا أكثر أهمية وشخصًا مفقودًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34967,
+      "season": 2,
+      "episode": 5,
+      "netflix_episode_id": 70302308,
+      "nf_season": 2,
+      "nf_episode": 5,
+      "nf_title_en": "Love and Other Acts of Courage",
+      "tmdb_name_en": "Love and Other Acts of Courage",
+      "tmdb_air_date": "2012-07-08",
+      "ar_name": "الحب وأفعال شجاعة مختلفة",
+      "ar_overview": "يعود وجه مألوف إلى \"كتيبة ماساتشوستس الثانية\" بنوايا مجهولة، فيما يعود كائن \"سكيتر\" إلى المخيم كأسير.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34967,
+      "season": 2,
+      "episode": 6,
+      "netflix_episode_id": 70302309,
+      "nf_season": 2,
+      "nf_episode": 6,
+      "nf_title_en": "Homecoming",
+      "tmdb_name_en": "Homecoming",
+      "tmdb_air_date": "2012-07-15",
+      "ar_name": "العودة إلى الوطن",
+      "ar_overview": "يعثر \"هال\" على قبر جماعي يضم أشخاصًا يعرفهم، ويشكّ \"توم\" في أنه لا يملك كل المعلومات المتعلقة بصحة \"ويفر\" المستمرة في التدهور.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34967,
+      "season": 2,
+      "episode": 7,
+      "netflix_episode_id": 70302310,
+      "nf_season": 2,
+      "nf_episode": 7,
+      "nf_title_en": "Molon Labe",
+      "tmdb_name_en": "Molon Labe",
+      "tmdb_air_date": "2012-07-22",
+      "ar_name": "تعال وخذها!",
+      "ar_overview": "يواجه \"بن\" الخطر من شخص ظن أنه جدير بالثقة ويحتجز \"توم\" رهينة، فيما يعرض \"ويفر\" مهمة على \"مات\" ويقع أعضاء من \"كتيبة ماساتشوستس الثانية\" في الأسر.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34967,
+      "season": 2,
+      "episode": 8,
+      "netflix_episode_id": 70302311,
+      "nf_season": 2,
+      "nf_episode": 8,
+      "nf_title_en": "Death March",
+      "tmdb_name_en": "Death March",
+      "tmdb_air_date": "2012-08-05",
+      "ar_name": "مسيرة الموت",
+      "ar_overview": "يحزن الناجون على خسارة المجموعة، ويكشف \"ويفر\" المزيد من المعلومات عن ماضي \"تيكتور\" قبل الغزو، ويصادق \"مات\" شخصية نجت مؤخرًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34967,
+      "season": 2,
+      "episode": 9,
+      "netflix_episode_id": 70302312,
+      "nf_season": 2,
+      "nf_episode": 9,
+      "nf_title_en": "The Price of Greatness",
+      "tmdb_name_en": "The Price of Greatness",
+      "tmdb_air_date": "2012-08-12",
+      "ar_name": "ثمن العظمة",
+      "ar_overview": "يقابل أفراد \"كتيبة ماساتشوستس الثانية\" وجوهًا جديدة، ويلتقي \"توم\" بمعلّمه السابق. أمّا \"ماغي\"، فتدرك أنّ \"بوب\" قد يغادر الوحدة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34967,
+      "season": 2,
+      "episode": 10,
+      "netflix_episode_id": 70302313,
+      "nf_season": 2,
+      "nf_episode": 10,
+      "nf_title_en": "A More Perfect Union",
+      "tmdb_name_en": "A More Perfect Union",
+      "tmdb_air_date": "2012-08-19",
+      "ar_name": "اتحاد أكثر مثالية",
+      "ar_overview": "بينما تتجمع قوات المتمردين لقتل حاكم فضائي، تهدد الصراعات داخل \"كتيبة ماساتشوستس الثانية\" وحدتهم. وفي هذه الأثناء، تفكر \"آن\" في كيفية التعامل مع تطور جديد.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34967,
+      "season": 3,
+      "episode": 1,
+      "netflix_episode_id": 70302314,
+      "nf_season": 3,
+      "nf_episode": 1,
+      "nf_title_en": "On Thin Ice",
+      "tmdb_name_en": "On Thin Ice",
+      "tmdb_air_date": "2013-06-09",
+      "ar_name": "وضع حرج",
+      "ar_overview": "بعد مضي سبعة أشهر من وصول \"كتيبة ماساتشوستس الثانية\" إلى \"تشارلستون\"، يُنتخب \"توم\" لشغل منصب سياسي في الحرب ضد \"الإيشفينيين\" بينما يصارع \"هال\" الكوابيس.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34967,
+      "season": 3,
+      "episode": 2,
+      "netflix_episode_id": 70302315,
+      "nf_season": 3,
+      "nf_episode": 2,
+      "nf_title_en": "Collateral Damage",
+      "tmdb_name_en": "Collateral Damage",
+      "tmdb_air_date": "2013-06-09",
+      "ar_name": "أضرار جانبيّة",
+      "ar_overview": "تشتعل التوترات عندما يستعين \"توم\" بخبير نووي لتنفيذ ضربة جريئة تستهدف تدمير مصدر طاقة الغزاة ومعقلهم الاستراتيجي.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34967,
+      "season": 3,
+      "episode": 3,
+      "netflix_episode_id": 70302316,
+      "nf_season": 3,
+      "nf_episode": 3,
+      "nf_title_en": "Badlands",
+      "tmdb_name_en": "Badlands",
+      "tmdb_air_date": "2013-06-16",
+      "ar_name": "بالد لاندز",
+      "ar_overview": "بينما تلوح الذكرى السنوية الثانية للغزو في الأفق، يتأهّب أهالي \"تشارلستون\" لهجوم عنيف... إلى أن يثير هجوم أحد القنّاصين الخوف والشكوك.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34967,
+      "season": 3,
+      "episode": 4,
+      "netflix_episode_id": 70302317,
+      "nf_season": 3,
+      "nf_episode": 4,
+      "nf_title_en": "At All Costs",
+      "tmdb_name_en": "At All Costs",
+      "tmdb_air_date": "2013-06-23",
+      "ar_name": "مهما كان الثمن",
+      "ar_overview": "يدعو زعيم قوي \"توم\" للنظر في مقترح الوحدة في ما بينهم بعد أن يتصدّى مواطنو \"تشارلستون\" لهجوم أجنبي مدمر باستخدام أسلحة متطورة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34967,
+      "season": 3,
+      "episode": 5,
+      "netflix_episode_id": 70302318,
+      "nf_season": 3,
+      "nf_episode": 5,
+      "nf_title_en": "Search and Recover",
+      "tmdb_name_en": "Search and Recover",
+      "tmdb_air_date": "2013-06-30",
+      "ar_name": "عملية بحث",
+      "ar_overview": "تجبر مهمة فاشلة \"توم\" و\"بوب\" على الدخول في تحالف متقلّب. وفي هذه الأثناء، يبحث \"ويفر\" والناجون الآخرون عن أعضاء مفقودين من \"كتيبة ماساتشوستس الثانية\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34967,
+      "season": 3,
+      "episode": 6,
+      "netflix_episode_id": 70302319,
+      "nf_season": 3,
+      "nf_episode": 6,
+      "nf_title_en": "Be Silent and Come Out",
+      "tmdb_name_en": "Be Silent and Come Out",
+      "tmdb_air_date": "2013-07-07",
+      "ar_name": "اصمت، واخرج",
+      "ar_overview": "يستنتج \"توم\" أنّ \"هال\" يواجه أمرًا ما فيسعى للقتال في سبيل إنقاذه. وفي ظل تطور وضع محتدم، تتناقش \"كتيبة ماساتشوستس الثانية\" حول أفضل استراتيجية تتبعها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34967,
+      "season": 3,
+      "episode": 7,
+      "netflix_episode_id": 70302320,
+      "nf_season": 3,
+      "nf_episode": 7,
+      "nf_title_en": "The Pickett Line",
+      "tmdb_name_en": "The Pickett Line",
+      "tmdb_air_date": "2013-07-14",
+      "ar_name": "آل بيكيت",
+      "ar_overview": "يواجه آل \"مايسون\" مشاكل متواصلة حين تظهر عائلة من الخارجين عن القانون، وتتزايد الشكوك حول بناء سلاح فضائي ضخم.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34967,
+      "season": 3,
+      "episode": 8,
+      "netflix_episode_id": 70302321,
+      "nf_season": 3,
+      "nf_episode": 8,
+      "nf_title_en": "Strange Brew",
+      "tmdb_name_en": "Strange Brew",
+      "tmdb_air_date": "2013-07-21",
+      "ar_name": "غرابة",
+      "ar_overview": "يستيقظ \"توم\" من حلم مبهج لعيد الميلاد المجيد، معتقدًا أنّ الغزو لم يكن سوى كابوس. وفي طريق عودته إلى \"تشارلستون\"، يواجه الواقع القاسي.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34967,
+      "season": 3,
+      "episode": 9,
+      "netflix_episode_id": 70302322,
+      "nf_season": 3,
+      "nf_episode": 9,
+      "nf_title_en": "Journey to Xibalba",
+      "tmdb_name_en": "Journey to Xilbalba",
+      "tmdb_air_date": "2013-07-28",
+      "ar_name": "رحلة إلى شيبالبا",
+      "ar_overview": "يعود \"توم\" إلى \"تشارلستون\" ويدعو إلى شنّ هجوم على \"بوسطن\"… لكن التخريب يعرقل الاعتداء الجديد ويحبس الناجين من تحالف الـ\"فولم\" تحت الأرض.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34967,
+      "season": 3,
+      "episode": 10,
+      "netflix_episode_id": 70302323,
+      "nf_season": 3,
+      "nf_episode": 10,
+      "nf_title_en": "Brazil",
+      "tmdb_name_en": "Brazil",
+      "tmdb_air_date": "2013-08-04",
+      "ar_name": "البرازيل",
+      "ar_overview": "عندما تدمر \"كتيبة ماساتشوستس الثانية\" قاعدة \"الإيشفينيين\" المهمة وعدوًا قويًا، يجتمع أفراد عائلة \"ميسون\" مع الناجين المتفرقين وأفراد العائلة المفقودين.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34967,
+      "season": 4,
+      "episode": 1,
+      "netflix_episode_id": 80041072,
+      "nf_season": 4,
+      "nf_episode": 1,
+      "nf_title_en": "Ghost in the Machine",
+      "tmdb_name_en": "Ghost in the Machine",
+      "tmdb_air_date": "2014-06-22",
+      "ar_name": "شبح في الآلة",
+      "ar_overview": "يحدث هجوم بآلة حربية جديدة ومهيبة من ترسانة \"الإيشفينيين\"، مما يشتت أفراد \"كتيبة ماساتشوستس الثانية\"، ويجبرهم على تطوير استراتيجيات جديدة للنجاة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34967,
+      "season": 4,
+      "episode": 2,
+      "netflix_episode_id": 80041073,
+      "nf_season": 4,
+      "nf_episode": 2,
+      "nf_title_en": "The Eye",
+      "tmdb_name_en": "The Eye",
+      "tmdb_air_date": "2014-06-29",
+      "ar_name": "العين",
+      "ar_overview": "يقع على عاتق \"توم\" اتخاذ خيار مريع حين يكتشف تفاصيل خطة \"الإيشفينيين\" تجاه البشرية، فيما تُثار التساؤلات حول ولاء \"ليكسي\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34967,
+      "season": 4,
+      "episode": 3,
+      "netflix_episode_id": 80041074,
+      "nf_season": 4,
+      "nf_episode": 3,
+      "nf_title_en": "Exodus",
+      "tmdb_name_en": "Exodus",
+      "tmdb_air_date": "2014-07-06",
+      "ar_name": "الرحيل الجماعي",
+      "ar_overview": "بقيادة \"توم\"، تضع \"كتيبة ماساتشوستس الثانية\" خطة للهروب من منطقة \"الإيشفينيين\" المعزولة، وترتب \"ميرا\" للهروب من معسكر الشباب التابع لـ\"الإيشفينيين\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34967,
+      "season": 4,
+      "episode": 4,
+      "netflix_episode_id": 80041075,
+      "nf_season": 4,
+      "nf_episode": 4,
+      "nf_title_en": "Evolve or Die",
+      "tmdb_name_en": "Evolve or Die",
+      "tmdb_air_date": "2014-07-13",
+      "ar_name": "التطور أو الموت",
+      "ar_overview": "تعرض كائنات الـ\"فولم\" على أعضاء \"كتيبة ماساتشوستس الثانية\" ملاذًا بعد هروبهم من منطقة \"الإيشفينيين\" المعزولة، وتتوصل \"آن\" إلى اكتشاف مذهل بعد لقائها مجددًا بـ\"ليكسي\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34967,
+      "season": 4,
+      "episode": 5,
+      "netflix_episode_id": 80041076,
+      "nf_season": 4,
+      "nf_episode": 5,
+      "nf_title_en": "Mind Wars",
+      "tmdb_name_en": "Mind Wars",
+      "tmdb_air_date": "2014-07-20",
+      "ar_name": "حروب العقل",
+      "ar_overview": "ينجح \"توم\" في إنقاذ \"مات\" من معسكر الشباب التابع لـ\"الإيشفينيين\" ويواجه غرباء جددًا عنيفين. ويحاول \"هال\" قيادة الـ\"فولم\" و\"كتيبة ماساتشوستس الثانية\" إلى موقع يُفترض أنه آمن.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34967,
+      "season": 4,
+      "episode": 6,
+      "netflix_episode_id": 80041077,
+      "nf_season": 4,
+      "nf_episode": 6,
+      "nf_title_en": "Door Number Three",
+      "tmdb_name_en": "Door Number Three",
+      "tmdb_air_date": "2014-07-27",
+      "ar_name": "الباب رقم ثلاثة",
+      "ar_overview": "عندما تصاب \"ليكسي\" بمرض له صلة بحمضها النووي الهجين، تنقسم \"كتيبة ماساتشوستس الثانية\" إلى حزبين ما بين مؤيد ومعارض لمسألة الثقة بها وبقدراتها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34967,
+      "season": 4,
+      "episode": 7,
+      "netflix_episode_id": 80041078,
+      "nf_season": 4,
+      "nf_episode": 7,
+      "nf_title_en": "Saturday Night Massacre",
+      "tmdb_name_en": "Saturday Night Massacre",
+      "tmdb_air_date": "2014-08-03",
+      "ar_name": "مذبحة ليلة السبت",
+      "ar_overview": "توحد \"كتيبة ماساتشوستس الثانية\" والـ\"فولم\" صفوفهما لاستدراج هجوم جديد من \"الإيشفينيين\" إلى داخل المدينة، حيث يعقدان الأمل على تكتيك ماكر بتدمير الغزاة في غمضة عين.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34967,
+      "season": 4,
+      "episode": 8,
+      "netflix_episode_id": 80041079,
+      "nf_season": 4,
+      "nf_episode": 8,
+      "nf_title_en": "A Thing with Feathers",
+      "tmdb_name_en": "A Thing With Feathers",
+      "tmdb_air_date": "2014-08-10",
+      "ar_name": "بصيص الأمل",
+      "ar_overview": "بعد معركة كارثية، تصارع \"ماغي\" للبقاء على قيد الحياة خلال معاناتها من إصابة خطرة، ويستولي \"توم\" و\"دينغان\" على مركبة عاطلة تابعة للعدو من طراز \"بيمر\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34967,
+      "season": 4,
+      "episode": 9,
+      "netflix_episode_id": 80041080,
+      "nf_season": 4,
+      "nf_episode": 9,
+      "nf_title_en": "Till Death Do Us Part",
+      "tmdb_name_en": "Till Death Do Us Part",
+      "tmdb_air_date": "2014-08-17",
+      "ar_name": "حتى يفرقنا الموت",
+      "ar_overview": "في طريقه إلى ملقى إمدادات تابع للـ\"فولم\"، يلتقي \"توم\" بـ\"ميرا\" التي تزعم أنها هربت من \"الإيشفينيين\"… لكنه يشكّ بأنها تخفي أمرًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34967,
+      "season": 4,
+      "episode": 10,
+      "netflix_episode_id": 80041081,
+      "nf_season": 4,
+      "nf_episode": 10,
+      "nf_title_en": "Drawing Straws",
+      "tmdb_name_en": "Drawing Straws",
+      "tmdb_air_date": "2014-08-24",
+      "ar_name": "سحب القرعة",
+      "ar_overview": "يقترع أعضاء \"كتيبة ماساتشوستس الثانية\" لتحديد الشخص المفترض أن يقود مركبة \"بيمر\" المصادَرة إلى القمر وإطلاق هجمة على مصدر طاقة \"الإيشفينيين\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34967,
+      "season": 4,
+      "episode": 11,
+      "netflix_episode_id": 80041082,
+      "nf_season": 4,
+      "nf_episode": 11,
+      "nf_title_en": "Space Oddity",
+      "tmdb_name_en": "Space Oddity",
+      "tmdb_air_date": "2014-08-31",
+      "ar_name": "غرائب الفضاء",
+      "ar_overview": "تنضم \"ليكسي\" إلى \"توم\" في مهمته إلى القمر لإثبات ولائها، وتضطر إلى بذل جهد كبير وسريع لإنقاذ حياتها وحياته حين تتعطل المركبة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34967,
+      "season": 4,
+      "episode": 12,
+      "netflix_episode_id": 80041083,
+      "nf_season": 4,
+      "nf_episode": 12,
+      "nf_title_en": "Shoot the Moon",
+      "tmdb_name_en": "Shoot the Moon",
+      "tmdb_air_date": "2014-08-31",
+      "ar_name": "معركة القمر",
+      "ar_overview": "يعترض أحد قادة \"الإيشفينيين\" طريق \"توم\" و\"ليكسي\" في مهمتهما لتدمير مصدر طاقتهم على القمر، وتواجه \"كتيبة ماساتشوستس الثانية\" هجومًا \"إيشفينيًا\" جديدًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34967,
+      "season": 5,
+      "episode": 1,
+      "netflix_episode_id": 80058543,
+      "nf_season": 5,
+      "nf_episode": 1,
+      "nf_title_en": "Find Your Warrior",
+      "tmdb_name_en": "Find Your Warrior",
+      "tmdb_air_date": "2015-06-28",
+      "ar_name": "اكتشف محاربك",
+      "ar_overview": "بعد مهمة مأساوية رغم نجاحها لتدمير مصدر طاقة \"الإيشفينيين\" على القمر بمشاركة \"ليكسي\"، يواجه \"توم\" أزمة جديدة مع تعطّل مركبته الـ\"بيمر\" وانجرافها سابحة في الفضاء.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34967,
+      "season": 5,
+      "episode": 2,
+      "netflix_episode_id": 80058544,
+      "nf_season": 5,
+      "nf_episode": 2,
+      "nf_title_en": "Hunger Pains",
+      "tmdb_name_en": "Hunger Pains",
+      "tmdb_air_date": "2015-07-05",
+      "ar_name": "آلام الجوع",
+      "ar_overview": "تشنّ كائنات الـ\"سكيتر\" هجومًا على \"كتيبة ماساتشوستس الثانية\"، مما يدفعها إلى خوض مهمة خطرة لملء مخزونها من الطعام، فيما تكتشف الوحدة أن \"الإيشفينيين\" صنعوا كائنًا هجينًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34967,
+      "season": 5,
+      "episode": 3,
+      "netflix_episode_id": 80058545,
+      "nf_season": 5,
+      "nf_episode": 3,
+      "nf_title_en": "Hatchlings",
+      "tmdb_name_en": "Hatchlings",
+      "tmdb_air_date": "2015-07-12",
+      "ar_name": "صغار العدو",
+      "ar_overview": "بينما يوحد \"توم\" جماعات المقاومة الأخرى في العالم تحت رايته، تبحث \"كتيبة ماساتشوستس الثانية\" عن مصدر قوّات العدو الذي يبدو لا نهائيًّا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34967,
+      "season": 5,
+      "episode": 4,
+      "netflix_episode_id": 80058546,
+      "nf_season": 5,
+      "nf_episode": 4,
+      "nf_title_en": "Pope Breaks Bad",
+      "tmdb_name_en": "Pope Breaks Bad",
+      "tmdb_air_date": "2015-07-19",
+      "ar_name": "بوب المقاتل الشرس",
+      "ar_overview": "يتعهد \"بوب\" بالانتقام ممن قتل \"سارة\" ويصوب هدفه على \"توم مايسون\"، وتقترح \"آن\" حلًّا لإطالة عمر \"كوتشيز\" حتى يبقى حاضرًا بين أفراد الوحدة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34967,
+      "season": 5,
+      "episode": 5,
+      "netflix_episode_id": 80058547,
+      "nf_season": 5,
+      "nf_episode": 5,
+      "nf_title_en": "Non-Essential Personnel",
+      "tmdb_name_en": "Non-Essential Personnel",
+      "tmdb_air_date": "2015-07-26",
+      "ar_name": "عديمو الفائدة",
+      "ar_overview": "مع زحف \"كتيبة ماساتشوستس الثانية\" من الحي الصيني نحو مواجهتها الأخيرة مع \"الإيشفينيين\"، يختطف رجل مسلح \"ويفر\" ويطالب بتقديم فدية من الذخيرة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34967,
+      "season": 5,
+      "episode": 6,
+      "netflix_episode_id": 80058548,
+      "nf_season": 5,
+      "nf_episode": 6,
+      "nf_title_en": "Respite",
+      "tmdb_name_en": "Respite",
+      "tmdb_air_date": "2015-08-02",
+      "ar_name": "فترة راحة",
+      "ar_overview": "خلال معاناته مع الإصابة، يجد \"توم\" مأوًى عند أسرة منعزلة ويعثر \"هال\" و\"إيزابيلا\" على دبور عملاق أثناء محاولتهما تحديد مكانه، بينما يكتشف الفريق جهازًا يعود إلى الـ\"إيشفينيين\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34967,
+      "season": 5,
+      "episode": 7,
+      "netflix_episode_id": 80058549,
+      "nf_season": 5,
+      "nf_episode": 7,
+      "nf_title_en": "Everybody Has Their Reasons",
+      "tmdb_name_en": "Everybody Has Their Reasons",
+      "tmdb_air_date": "2015-08-09",
+      "ar_name": "لكل شخص أسبابه",
+      "ar_overview": "بعد الوصول إلى موقع آمن بمخزون وفير تديره زميلة سابقة لـ\"ويفر\"، تبدأ \"كتيبة ماساتشوستس الثانية\" في التخطيط لهجمة قوية على معقل \"الإيشفينيين\" في العاصمة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34967,
+      "season": 5,
+      "episode": 8,
+      "netflix_episode_id": 80058550,
+      "nf_season": 5,
+      "nf_episode": 8,
+      "nf_title_en": "Stalag 14th Virginia",
+      "tmdb_name_en": "Stalag 14th Virginia",
+      "tmdb_air_date": "2015-08-16",
+      "ar_name": "معسكر الاعتقال الرابع عشر في فرجينيا",
+      "ar_overview": "بعدما يكتشف الحقيقة الصادمة عن صديقة قديمة، يصرّ \"ويفر\" على حماية \"كتيبة ماساتشوستس الثانية\". ويقود \"توم\" الوحدة في محاولة هروب.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34967,
+      "season": 5,
+      "episode": 9,
+      "netflix_episode_id": 80058551,
+      "nf_season": 5,
+      "nf_episode": 9,
+      "nf_title_en": "Reunion",
+      "tmdb_name_en": "Reunion",
+      "tmdb_air_date": "2015-08-23",
+      "ar_name": "لمّ الشمل",
+      "ar_overview": "يبرز سلاح قوي جديد من شأنه أن يساهم في هزيمة \"الإيشفينيين\". وبينما يخاطر \"بن\" بحياته للاستحواذ على خطط العدو، يطلق \"بوب\" هجومًا، ويحضر زائر غير متوقع.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 34967,
+      "season": 5,
+      "episode": 10,
+      "netflix_episode_id": 80058552,
+      "nf_season": 5,
+      "nf_episode": 10,
+      "nf_title_en": "Reborn",
+      "tmdb_name_en": "Reborn",
+      "tmdb_air_date": "2015-08-30",
+      "ar_name": "بداية جديدة",
+      "ar_overview": "تجتمع \"كتيبة ماساتشوستس الثانية\" وعائلة \"مايسون\" وحلفاؤهم الجدد عند أثر أمريكي أيقوني وهم يستعدّون لوقفتهم الأخيرة في وجه الغزاة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

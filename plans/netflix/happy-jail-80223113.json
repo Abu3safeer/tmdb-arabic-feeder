@@ -1,0 +1,127 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "happy-jail-80223113",
+  "netflix_id": "80223113",
+  "netflix_title_en": "Happy Jail",
+  "netflix_title_ar": "",
+  "tmdb_tv": 92381,
+  "tmdb_name": "Happy Jail",
+  "tmdb_popularity": 1.3419,
+  "tmdb_genres": [
+    "Documentary"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:06:16+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 5,
+    "disagree": 0,
+    "comparable": 5,
+    "pairs": 5,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 5,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 5,
+    "mapped": 5
+  },
+  "entries": [
+    {
+      "tmdb_tv": 92381,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 80223034,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "A Happy Jail for Happy Inmates",
+      "tmdb_name_en": "A Happy Jail for Happy Inmates",
+      "tmdb_air_date": "2019-08-14",
+      "ar_name": "أسوار لسجناء غير تعساء",
+      "ar_overview": "يصوّر نزلاء أحد السجون في الفلبين مقطعًا لرقصة تأخذ السجن إلى عالم الشهرة، لكنّ الجدل يندلع حين يتولّى السجين السابق \"ماركو تورال\" إدارته.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 92381,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 80223035,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Everybody Needs a Second Chance",
+      "tmdb_name_en": "Everybody Needs a Second Chance",
+      "tmdb_air_date": "2019-08-14",
+      "ar_name": "الكل بحاجة إلى فرصة ثانية",
+      "ar_overview": "يقتصّ \"تورال\" لنفسه عندما يُسرَق تلفزيونه، فيما يصل زعيم عصابة مخدّرات سيّئ السمعة إلى السجن، الأمر الذي يشكّل خطرًا على سلامة \"تورال\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 92381,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 80223036,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "I Dream",
+      "tmdb_name_en": "I Dream",
+      "tmdb_air_date": "2019-08-14",
+      "ar_name": "يراودني حلم",
+      "ar_overview": "ينهار \"تورال\" مع تزايد أعداد نزلاء السجن وإدانة المراقبين لعمليّات الإتجار بالمخدّرات داخل أسواره، فيما يتحضّر السجناء للزيارات العائلية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 92381,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 80223037,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "A Free Man",
+      "tmdb_name_en": "A Free Man",
+      "tmdb_air_date": "2019-08-14",
+      "ar_name": "رجل حرّ",
+      "ar_overview": "يتسبّب الهروب الجريء لأحد السجناء أثناء زيارة عائلية بهجمة إعلامية عنيفة وتحرّك سياسي، الأمر الذي يُثير قلق \"تورال\" على وظيفته.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 92381,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 80223038,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "No Dance Killing, Man",
+      "tmdb_name_en": "No Dance Killing, Man",
+      "tmdb_air_date": "2019-08-14",
+      "ar_name": "الرقص لا يقتل يا رجل!",
+      "ar_overview": "تُفرَض تغييرات جديدة غير مرغوب بها في السجن، من ضمنها إلغاء أحد البرامج المحبّبة، وذلك بعد استقالة شخصين بشكل قسري.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

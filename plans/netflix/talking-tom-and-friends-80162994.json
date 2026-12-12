@@ -1,0 +1,939 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "talking-tom-and-friends-80162994",
+  "netflix_id": "80162994",
+  "netflix_title_en": "Talking Tom and Friends",
+  "netflix_title_ar": "",
+  "tmdb_tv": 81425,
+  "tmdb_name": "Talking Tom and Friends",
+  "tmdb_popularity": 31.5615,
+  "tmdb_genres": [
+    "Animation",
+    "Comedy",
+    "Kids"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:05:29+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 50,
+    "disagree": 2,
+    "comparable": 52,
+    "pairs": 52,
+    "method": "season_episode"
+  },
+  "stats": {
+    "to_fill": 50,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 52,
+    "mapped": 50
+  },
+  "entries": [
+    {
+      "tmdb_tv": 81425,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 80162995,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "The Audition",
+      "tmdb_name_en": "The Audition",
+      "tmdb_air_date": "2014-12-23",
+      "ar_name": "تجربة الأداء",
+      "ar_overview": "يحاول \"توم\" تصوير فيديو للترويج لبرنامج واقعي من بطولته، لكن الأمور لا تسير كما خطط لها فيحتاج إلى مساعدة بركة الأعياد من \"بابا نويل\".",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 81425,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 80162996,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Untalking Tom",
+      "tmdb_name_en": "Untalking Tom",
+      "tmdb_air_date": "2015-04-30",
+      "ar_name": "\"توم\" الصامت",
+      "ar_overview": "بينما يستعد \"توم\" لمسابقة تصميم تطبيقات عالية المخاطر، يعرّض نفسه لصدمة كهربائية عن غير قصد ويفقد صوته.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 81425,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 80162998,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Future Tron",
+      "tmdb_name_en": "Future Tron",
+      "tmdb_air_date": "2015-05-21",
+      "ar_name": "فيوتشور ترون",
+      "ar_overview": "يرى \"توم\" و\"بين\" مطورَي تكنولوجيا من أعز الأصدقاء يتشاجران في مؤتمر، ويقلقان من أن تعاني صداقتهما من المصير ذاته.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 81425,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 80163200,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "Magnetic Ben",
+      "tmdb_name_en": "Magnetic Ben",
+      "tmdb_air_date": "2015-06-18",
+      "ar_name": "بن المغناطيسي",
+      "ar_overview": "يشكل \"توم\" و\"بين\" فريقًا للفوز بحقوق استخدام آلة البيع في الحي من \"جينجر\" و\"غاردنر\"، وذلك في دورة سباق \"كينتوسي\" لرمي حدوات الأحصنة.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 81425,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 80163201,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "Angela's Scarf",
+      "tmdb_name_en": "Angela's Scarf",
+      "tmdb_air_date": "2015-07-02",
+      "ar_name": "وشاح أنجيلا",
+      "ar_overview": "تغضب \"آنجيلا\" من أن \"توم\" سيحرجها في عرض أزياء مهم، ولكن ينتهي به المطاف تاركًا انطباعًا بأناقته الشديدة.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 81425,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 80163202,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "Ben's High Score",
+      "tmdb_name_en": "Ben's High Score",
+      "tmdb_air_date": "2015-07-16",
+      "ar_name": "رقم بن القياسي",
+      "ar_overview": "اعتاد \"بين\" أن يكون الأفضل في كل شيء، ولكن هناك بطل جديد في المدينة، وذلك حين يهزمه \"هانك\" في لعبة \"توم المتكلم المتأرجح\".",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 81425,
+      "season": 1,
+      "episode": 9,
+      "netflix_episode_id": 80163203,
+      "nf_season": 1,
+      "nf_episode": 9,
+      "nf_title_en": "Strategic Hot Mess",
+      "tmdb_name_en": "Strategic Hot Mess",
+      "tmdb_air_date": "2015-07-30",
+      "ar_name": "الفوضى الاستراتيجية للائحة \"هوت\"",
+      "ar_overview": "تصبح \"آنجيلا\" أكثر شهرة بمزاجها الحاد بدلًا من شهرتها في الغناء، لكنها تعتنق الشهرة وتوظف \"جينجر\" المُندفع كمدير جديد لأعمالها.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 81425,
+      "season": 1,
+      "episode": 10,
+      "netflix_episode_id": 80163204,
+      "nf_season": 1,
+      "nf_episode": 10,
+      "nf_title_en": "Man on the Moon",
+      "tmdb_name_en": "Man on the Moon",
+      "tmdb_air_date": "2015-08-13",
+      "ar_name": "رجل على القمر",
+      "ar_overview": "يتجهز كل مِن \"توم\" و\"هانك\" و\"بين\" لرحلة التخييم السنوية، ولكن \"بين\" ليس سعيدًا بسبب دعوة رفيقيه لـ \"آنجيلا\" و\"جينجر\".",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 81425,
+      "season": 1,
+      "episode": 11,
+      "netflix_episode_id": 80163205,
+      "nf_season": 1,
+      "nf_episode": 11,
+      "nf_title_en": "Man on the Moon 2",
+      "tmdb_name_en": "Man on the Moon 2",
+      "tmdb_air_date": "2015-10-08",
+      "ar_name": "رجل على القمر 2",
+      "ar_overview": "ينطلق \"بين\" لزيارة صديقته الجديدة، القمر، تاركًا \"توم\" خلفه على الأرض ليعمل على تحديث جديد للتطبيق الخاص بهما.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 81425,
+      "season": 1,
+      "episode": 12,
+      "netflix_episode_id": 80163206,
+      "nf_season": 1,
+      "nf_episode": 12,
+      "nf_title_en": "Hank the Millionaire",
+      "tmdb_name_en": "Hank the Millionaire",
+      "tmdb_air_date": "2015-10-15",
+      "ar_name": "المليونير هانك",
+      "ar_overview": "يحاول \"هانك\" تمويل حلمه بشراء هامبرغر لذيذ عن طريق جمع التبرعات. لكن تعهده المجنون الذي كان قد أخذه على عاتقه، يترتّب عليه عواقب وخيمة.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 81425,
+      "season": 1,
+      "episode": 13,
+      "netflix_episode_id": 80163207,
+      "nf_season": 1,
+      "nf_episode": 13,
+      "nf_title_en": "App-y Halloween",
+      "tmdb_name_en": "App-y Halloween!",
+      "tmdb_air_date": "2015-10-22",
+      "ar_name": "تطبيق الهالوين",
+      "ar_overview": "يستعد \"جينجر\" لهالوين ممتع ومليء بالحلوى، ولكن الغضب يصيبه حينما يعرف أن أصدقاءه الحيوانات تتجاهل العطلة هذا العام.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 81425,
+      "season": 1,
+      "episode": 14,
+      "netflix_episode_id": 80163208,
+      "nf_season": 1,
+      "nf_episode": 14,
+      "nf_title_en": "Big Ben",
+      "tmdb_name_en": "Big Ben",
+      "tmdb_air_date": "2015-10-29",
+      "ar_name": "\"بن\" الضخم",
+      "ar_overview": "لا يبعث عرض \"بين\" الكوميدي الارتجالي المعتاد الناس على الضحك، لذا فهو يبتكر جهازًا يجعله يترك انطباعًا مُنقطع النظير.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 81425,
+      "season": 1,
+      "episode": 15,
+      "netflix_episode_id": 80163209,
+      "nf_season": 1,
+      "nf_episode": 15,
+      "nf_title_en": "Think Hank",
+      "tmdb_name_en": "Think Hank",
+      "tmdb_air_date": "2015-11-05",
+      "ar_name": "هانك الوهمي",
+      "ar_overview": "عندما يرفض \"هانك\" تغيير القناة إلى برنامج \"جينجر\" المفضل، يقنعه \"جينجر\" بأنه شخصية خيالية -- وهي كذبة تنعكس سلبًا على مُطلِقها.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 81425,
+      "season": 1,
+      "episode": 16,
+      "netflix_episode_id": 80163210,
+      "nf_season": 1,
+      "nf_episode": 16,
+      "nf_title_en": "The Germinator",
+      "tmdb_name_en": "The Germinator",
+      "tmdb_air_date": "2015-11-12",
+      "ar_name": "جهاز موضعة الجراثيم",
+      "ar_overview": "يُكبِّر \"بين\" جرثومة تُدعى \"جيريمي\" تجعل \"هانك\" مريضًا، ولكن \"جيريمي\" يكسب حب المجموعة جميعها على الفور، رغم خطته لإلحاق المرض بها.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 81425,
+      "season": 1,
+      "episode": 17,
+      "netflix_episode_id": 80163211,
+      "nf_season": 1,
+      "nf_episode": 17,
+      "nf_title_en": "Hank the Director",
+      "tmdb_name_en": "Hank the Director",
+      "tmdb_air_date": "2015-11-19",
+      "ar_name": "المخرج هانك",
+      "ar_overview": "يرغب \"هانك\" في الاحتفال بعيد ميلاده وذلك بتصوير حلقة من مسلسله التلفزيوني المفضل، وليس أمام أصدقائه خيار سوى مجاراته.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 81425,
+      "season": 1,
+      "episode": 18,
+      "netflix_episode_id": 80163212,
+      "nf_season": 1,
+      "nf_episode": 18,
+      "nf_title_en": "GlovePhone",
+      "tmdb_name_en": "Glove Phone",
+      "tmdb_air_date": "2015-11-26",
+      "ar_name": "الهاتف القفاز",
+      "ar_overview": "ينتظر \"توم\" والمجموعة في الطابور مُدّة يومين للحصول على الهاتف القفاز، ولكن قطع الجهاز الجديد المثير تُباع بأكملها.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 81425,
+      "season": 1,
+      "episode": 19,
+      "netflix_episode_id": 80163213,
+      "nf_season": 1,
+      "nf_episode": 19,
+      "nf_title_en": "Ping Pong Wizard",
+      "tmdb_name_en": "Ping Pong Wizard",
+      "tmdb_air_date": "2015-12-03",
+      "ar_name": "ساحر كرة الطاولة",
+      "ar_overview": "يتذكر \"توم\" والمجموعة المرّة الأولى التي تمّ فيها الحصول على طاولة لعبة \"كرة الطاولة\"، ويصبح \"بين\" على الفور مهووسًا بهذه الرياضة.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 81425,
+      "season": 1,
+      "episode": 20,
+      "netflix_episode_id": 80163214,
+      "nf_season": 1,
+      "nf_episode": 20,
+      "nf_title_en": "Doc Hank",
+      "tmdb_name_en": "Doc Hank",
+      "tmdb_air_date": "2015-12-10",
+      "ar_name": "دكتور هانك",
+      "ar_overview": "حين يضغط \"هانك\" عن غير قصد على إعلان منبثق، يلتحق بكلية طبية على الإنترنت ويحاول تشخيص مرض \"بين\" الغامض الجديد.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 81425,
+      "season": 1,
+      "episode": 21,
+      "netflix_episode_id": 80163215,
+      "nf_season": 1,
+      "nf_episode": 21,
+      "nf_title_en": "Angela's Heckler",
+      "tmdb_name_en": "Angela's Heckler",
+      "tmdb_air_date": "2015-12-17",
+      "ar_name": "مُقاطع أنجيلا",
+      "ar_overview": "عندما يُقاطع أحدهم \"آنجيلا\" أثناء التجربة النهائية التي تجريها لحفل عيد الميلاد الموسيقي، يتعهد \"توم\" بمعرفة الطرف المُذنب.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 81425,
+      "season": 1,
+      "episode": 22,
+      "netflix_episode_id": 80163216,
+      "nf_season": 1,
+      "nf_episode": 22,
+      "nf_title_en": "Blanket Fort",
+      "tmdb_name_en": "Blanket Fort",
+      "tmdb_air_date": "2015-12-24",
+      "ar_name": "الحصن",
+      "ar_overview": "يكبر حصن البطانيات الذي أنشأه \"جينجر\" و\"هانك\" ليصبح قلعة ضخمة مُستوليًا على المرآب، ومضايقًا كل مِن \"توم\" و\"بين\" و\"آنجيلا\".",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 81425,
+      "season": 1,
+      "episode": 23,
+      "netflix_episode_id": 80163217,
+      "nf_season": 1,
+      "nf_episode": 23,
+      "nf_title_en": "CEO in Trouble",
+      "tmdb_name_en": "CEO in Trouble",
+      "tmdb_air_date": "2015-12-31",
+      "ar_name": "المدير التنفيذي في مأزق",
+      "ar_overview": "حين يعلق رئيس تنفيذي ملياردير في مِرآب \"توم\" أثناء عاصفة ثلجية، يحاول \"توم\" أن يبيع له بعضًا من أفكاره التجارية اللامعة.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 81425,
+      "season": 1,
+      "episode": 24,
+      "netflix_episode_id": 80163218,
+      "nf_season": 1,
+      "nf_episode": 24,
+      "nf_title_en": "The Perfect Roommate",
+      "tmdb_name_en": "The Perfect Roommate",
+      "tmdb_air_date": "2016-03-10",
+      "ar_name": "الشريك المثالي في السكن",
+      "ar_overview": "يجب أن ينتقل \"توم\" و\"بين\" و\"جينجر\" و\"هانك\" مؤقتًا للعيش مع \"آنجيلا\" حين يُعلِم مالك العقار المجموعة أن هناك بركان أسفل المنزل.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 81425,
+      "season": 1,
+      "episode": 25,
+      "netflix_episode_id": 80163219,
+      "nf_season": 1,
+      "nf_episode": 25,
+      "nf_title_en": "The Contest",
+      "tmdb_name_en": "The Contest",
+      "tmdb_air_date": "2016-03-17",
+      "ar_name": "المسابقة",
+      "ar_overview": "يتنافس \"توم\" وأصدقاؤه لمعرفة من يمكنه التوقف عن استخدام التكنولوجيا لأطول وقت، والفائز يحصل على رحلة إلى جزيرة \"القرص المرن\".",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 81425,
+      "season": 1,
+      "episode": 26,
+      "netflix_episode_id": 80163220,
+      "nf_season": 1,
+      "nf_episode": 26,
+      "nf_title_en": "Angela's Critic",
+      "tmdb_name_en": "Angela's Critic",
+      "tmdb_air_date": "2016-03-24",
+      "ar_name": "ناقدة أنجيلا",
+      "ar_overview": "بعد أن حصلت أحدث أغاني \"آنجيلا\" على نقدٍ سيئ من أحد النقاد المهمين، تحتاج إلى بعض المساعدة من أصدقائها لتُفكر بطريقة إيجابية.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 81425,
+      "season": 1,
+      "episode": 27,
+      "netflix_episode_id": 80163976,
+      "nf_season": 1,
+      "nf_episode": 27,
+      "nf_title_en": "The Perfect Day",
+      "tmdb_name_en": "The Perfect Day",
+      "tmdb_air_date": "2016-03-31",
+      "ar_name": "اليوم المثالي",
+      "ar_overview": "بعد أن ينشئ \"بن\" تطبيقًا لتحديد موقع القبعات، يتوقع أن يحظى هو و\"توم\" بالشهرة والثروة، لكن الاختراع يجذب انتباه فضائيي القبعات غير المرئيين.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 81425,
+      "season": 1,
+      "episode": 28,
+      "netflix_episode_id": 80163977,
+      "nf_season": 1,
+      "nf_episode": 28,
+      "nf_title_en": "Tom's Love Song",
+      "tmdb_name_en": "Tom's Love Song",
+      "tmdb_air_date": "2016-04-07",
+      "ar_name": "أغنية توم الرومانسية",
+      "ar_overview": "يكتب \"توم\" بعض الأغاني الشخصية التي تكشف مشاعره تجاه \"آنجيلا\"، ولكن يجب عليه أن يستخدم السحر لاستعادتها حين تقع في يد \"جينجر\".",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 81425,
+      "season": 1,
+      "episode": 29,
+      "netflix_episode_id": 80163978,
+      "nf_season": 1,
+      "nf_episode": 29,
+      "nf_title_en": "Ghost Pirate Hunting",
+      "tmdb_name_en": "Ghost Pirate Hunting",
+      "tmdb_air_date": "2016-04-14",
+      "ar_name": "صيد شبح القرصان",
+      "ar_overview": "في مُحاولة منه لِيُبعد \"هانك\" و\"جينجر\" عن كمبيوتر \"بين\"، يخبرهما \"توم\" بقصة مخيفة عن القرصان الشبح.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 81425,
+      "season": 1,
+      "episode": 30,
+      "netflix_episode_id": 80163979,
+      "nf_season": 1,
+      "nf_episode": 30,
+      "nf_title_en": "Tennis Kid",
+      "tmdb_name_en": "Tennis Kid",
+      "tmdb_air_date": "2016-04-21",
+      "ar_name": "صبي التنس",
+      "ar_overview": "يتنافس \"توم\" و\"آنجيلا\" على من سيكون أروع مدرب تنس لـ \"جينجر\"، ولكن تتجاوز شخصية \"آنجيلا\" التنافسية الحدود.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 81425,
+      "season": 1,
+      "episode": 31,
+      "netflix_episode_id": 80163980,
+      "nf_season": 1,
+      "nf_episode": 31,
+      "nf_title_en": "Every Girl’s Dream",
+      "tmdb_name_en": "Every Girl's Dream",
+      "tmdb_air_date": "2016-04-28",
+      "ar_name": "حلم كل فتاة",
+      "ar_overview": "تشعر \"آنجيلا\" بإعجابٍ شديد نحو ممثل الأفلام الرومانسي \"تانر فون كوادز\"، فيحاول \"توم\" لفت انتباهها بتحوله إلى \"الرجل المثالي\".",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 81425,
+      "season": 1,
+      "episode": 32,
+      "netflix_episode_id": 80163981,
+      "nf_season": 1,
+      "nf_episode": 32,
+      "nf_title_en": "Lost Friend Will Zee",
+      "tmdb_name_en": "Lost Friend Will Zee",
+      "tmdb_air_date": "2016-05-05",
+      "ar_name": "الصديق المفقود ويل زي",
+      "ar_overview": "عندما يأتي صديق طفولة \"توم\" لزيارته، يُصدم \"توم\" بمعرفته أن \"ويلي\" الأخرق تحول إلى \"ويل زي\" الرائع.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 81425,
+      "season": 1,
+      "episode": 33,
+      "netflix_episode_id": 80163982,
+      "nf_season": 1,
+      "nf_episode": 33,
+      "nf_title_en": "Angela's Secret",
+      "tmdb_name_en": "Angela's Secret",
+      "tmdb_air_date": "2016-05-12",
+      "ar_name": "سر أنجيلا",
+      "ar_overview": "حين يكتشف الرفاق مخزونًا من الفاكهة في شقة \"آنجيلا\"، يشتبه الرفاق بأنها لصة الفواكه السيئة السمعة.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 81425,
+      "season": 1,
+      "episode": 34,
+      "netflix_episode_id": 80163983,
+      "nf_season": 1,
+      "nf_episode": 34,
+      "nf_title_en": "Jetpack Ninja",
+      "tmdb_name_en": "Jetpack Ninja",
+      "tmdb_air_date": "2016-05-19",
+      "ar_name": "الطائرة النينجا النفاثة",
+      "ar_overview": "بعد مشاهدة \"جينجر\" \"النينجا الصغير\" مع \"هانك\"، يقرر \"جينجر\" أن يصبح نينجا، لكن هل سيستخدم مهاراته الجديدة في الخير بدلًا من الأذى؟",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 81425,
+      "season": 1,
+      "episode": 35,
+      "netflix_episode_id": 80163984,
+      "nf_season": 1,
+      "nf_episode": 35,
+      "nf_title_en": "Online Romance",
+      "tmdb_name_en": "Online Romance",
+      "tmdb_air_date": "2016-05-26",
+      "ar_name": "رومانسية عبر الإنترنت",
+      "ar_overview": "يصبح \"توم\" مدمنًا على علاقاته الجديدة في تطبيق التواصل الاجتماعي لدرجة أنه قد يفوّت يوم مخفوق الحليب المجاني مع صداقاته الحقيقية.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 81425,
+      "season": 1,
+      "episode": 36,
+      "netflix_episode_id": 80163985,
+      "nf_season": 1,
+      "nf_episode": 36,
+      "nf_title_en": "Friends Forever",
+      "tmdb_name_en": "Friends Forever",
+      "tmdb_air_date": "2016-06-02",
+      "ar_name": "أصدقاء للأبد",
+      "ar_overview": "بينما يلعب \"توم\" الغميضة مع أصدقائه، يعلق سوار الصداقة الذي تلقاه من \"آنجيلا\" في نابض الأريكة، حاصرًا إياه في مكانه.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 81425,
+      "season": 1,
+      "episode": 37,
+      "netflix_episode_id": 80163986,
+      "nf_season": 1,
+      "nf_episode": 37,
+      "nf_title_en": "Daddy Ben",
+      "tmdb_name_en": "Daddy Ben",
+      "tmdb_air_date": "2016-06-09",
+      "ar_name": "أبي بن",
+      "ar_overview": "أثناء تنظيف المرآب، يكتشف \"توم\" و\"بين\" جهازًا قديمًا: كمبيوتر طفل يظن أن \"بين\" هو والده.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 81425,
+      "season": 1,
+      "episode": 38,
+      "netflix_episode_id": 80163987,
+      "nf_season": 1,
+      "nf_episode": 38,
+      "nf_title_en": "The Famous Monster",
+      "tmdb_name_en": "The Famous Monster",
+      "tmdb_air_date": "2016-06-16",
+      "ar_name": "الوحش الذائع الصيت",
+      "ar_overview": "يخطف \"توم\" الأضواء من \"آنجيلا\" حين يختاره مخرج لأداء إعلان جديد، ولكن تعبير وجهه يتجمد في مكانه قبل التصوير.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 81425,
+      "season": 1,
+      "episode": 39,
+      "netflix_episode_id": 80163988,
+      "nf_season": 1,
+      "nf_episode": 39,
+      "nf_title_en": "Heatwave",
+      "tmdb_name_en": "Heatwave",
+      "tmdb_air_date": "2016-06-23",
+      "ar_name": "موجة حر",
+      "ar_overview": "في يومٍ حار، يخترق \"بين\" منظم حرارة المنزل المحظور عليه الدخول إليه ليحصل على الهواء البارد، ولكن تحكمه في الحرارة يسيطر على عقله.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 81425,
+      "season": 1,
+      "episode": 40,
+      "netflix_episode_id": 80163989,
+      "nf_season": 1,
+      "nf_episode": 40,
+      "nf_title_en": "Germinator 2: Zombies",
+      "tmdb_name_en": "Germinator 2: Zombies",
+      "tmdb_air_date": "2016-09-22",
+      "ar_name": "جهاز موضعة الجراثيم 2: الأموات الأحياء",
+      "ar_overview": "يعود \"جيريمي\" الجرثومة لنشر المرض في جميع أنحاء الحي، ولكن لن يستسلم \"توم\" وأصدقاؤه دون مقاومة.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 81425,
+      "season": 1,
+      "episode": 41,
+      "netflix_episode_id": 80163990,
+      "nf_season": 1,
+      "nf_episode": 41,
+      "nf_title_en": "Angela the Cheerleader",
+      "tmdb_name_en": "Angela the Cheerleader",
+      "tmdb_air_date": "2016-09-29",
+      "ar_name": "أنجيلا زعيمة المشجعات",
+      "ar_overview": "قبل بدء اللعب بين فريق الباراكودا وفريق البيرانا، تجد \"آنجيلا\" نفسها في خضم خصومة كبيرة بين مشجعي كرة السلة.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 81425,
+      "season": 1,
+      "episode": 42,
+      "netflix_episode_id": 80163991,
+      "nf_season": 1,
+      "nf_episode": 42,
+      "nf_title_en": "Hank’s New Job",
+      "tmdb_name_en": "Hank's New Job",
+      "tmdb_air_date": "2016-10-06",
+      "ar_name": "وظيفة هانك الجديدة",
+      "ar_overview": "بعد إجبار \"هانك\" على الحصول على وظيفة غسل الأطباق، يستولي عمله الجديد على حياته، فيحاول أصدقاؤه مساعدته لاستعادة التوازن الصحي.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 81425,
+      "season": 1,
+      "episode": 43,
+      "netflix_episode_id": 80163992,
+      "nf_season": 1,
+      "nf_episode": 43,
+      "nf_title_en": "Parallel Universe",
+      "tmdb_name_en": "Parallel Universe",
+      "tmdb_air_date": "2016-10-13",
+      "ar_name": "عالم موازٍ",
+      "ar_overview": "ينتقل \"توم\" عبر ثقبٍ دودي إلى عالمٍ موازٍ حيث يلتقي نسخًا بديلة من أصدقائه بما فيهم \"آنجيلا\" المعجبة به.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 81425,
+      "season": 1,
+      "episode": 44,
+      "netflix_episode_id": 80163993,
+      "nf_season": 1,
+      "nf_episode": 44,
+      "nf_title_en": "Love Formula",
+      "tmdb_name_en": "Love Formula",
+      "tmdb_air_date": "2016-10-20",
+      "ar_name": "معادلة الحب",
+      "ar_overview": "يتحمس \"بين\" عندما يقابل فتاة في متجر \"غريب غيك\" ويحدد موعده الأول معها، ولسوء الحظ يأخذ بنصائح أصدقائه الرومانسية.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 81425,
+      "season": 1,
+      "episode": 45,
+      "netflix_episode_id": 80163994,
+      "nf_season": 1,
+      "nf_episode": 45,
+      "nf_title_en": "Funny Robot Galileo",
+      "tmdb_name_en": "Funny Robot Galileo",
+      "tmdb_air_date": "2016-10-27",
+      "ar_name": "الروبوت المضحك غاليليو",
+      "ar_overview": "يحاول \"بين\" أن يكون أظرف لأجل حفل عيد ميلاد رئيس شركته، فيخترع روبوتًا مبرمجًا على الفكاهة اسمه \"غاليليو\"، والذي يتحول فجأة إلى شرير.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 81425,
+      "season": 1,
+      "episode": 46,
+      "netflix_episode_id": 80163995,
+      "nf_season": 1,
+      "nf_episode": 46,
+      "nf_title_en": "The Voice Switch",
+      "tmdb_name_en": "The Voice Switch",
+      "tmdb_air_date": "2016-11-03",
+      "ar_name": "تبادل الأصوات",
+      "ar_overview": "قبل ساعاتٍ من موعد غناء \"آنجيلا\"، يتعطل أحدث اختراعات \"بين\" ويستبدل عن طريق الخطأ صوتها بصوت \"توم\".",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 81425,
+      "season": 1,
+      "episode": 47,
+      "netflix_episode_id": 80163996,
+      "nf_season": 1,
+      "nf_episode": 47,
+      "nf_title_en": "Poker Face",
+      "tmdb_name_en": "Poker Face",
+      "tmdb_air_date": "2016-11-10",
+      "ar_name": "وجه جامد",
+      "ar_overview": "عندما يخسر \"توم\" رهانًا، يفرض مالك العقار سيطرته على شركة \"توم\" و\"بين\" بصفته رئيسها التنفيذي الجديد ويحولها إلى خدمة تنظيف.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 81425,
+      "season": 1,
+      "episode": 48,
+      "netflix_episode_id": 80163997,
+      "nf_season": 1,
+      "nf_episode": 48,
+      "nf_title_en": "Museum Madness",
+      "tmdb_name_en": "Museum Madness",
+      "tmdb_air_date": "2016-11-17",
+      "ar_name": "جنون المتحف",
+      "ar_overview": "تجبر المجموعة \"بين\" على أخذ يوم إجازة، ويرغب هو في قضائه في \"متحف المرح\"، بينما يدير \"جينجر\" استوديو التطبيقات ويجد لوح التزلج الصوتي.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 81425,
+      "season": 1,
+      "episode": 49,
+      "netflix_episode_id": 80163998,
+      "nf_season": 1,
+      "nf_episode": 49,
+      "nf_title_en": "Embarrassing Memories",
+      "tmdb_name_en": "Embarrassing Memories",
+      "tmdb_air_date": "2016-11-24",
+      "ar_name": "ذكريات محرجة",
+      "ar_overview": "بعد اختراع \"توم\" و\"بين\" لجهاز سفر عبر الزمن، يتعيّن عليهما زيارة بعض من أكثر لحظاتهما إحراجًا فيما هما يتجنبان مجموعة \"بين\" المستقبلية.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 81425,
+      "season": 1,
+      "episode": 50,
+      "netflix_episode_id": 80163999,
+      "nf_season": 1,
+      "nf_episode": 50,
+      "nf_title_en": "A Secret Worth Keeping: Part 1",
+      "tmdb_name_en": "A Secret Worth Keeping: Part 1",
+      "tmdb_air_date": "2016-12-01",
+      "ar_name": "السر يستحق الكتمان: الجزء 1",
+      "ar_overview": "يخطط الأصدقاء لحفلٍ مفاجئ بمناسبة عيد ميلاد \"آنجيلا\"، ولكن ينتهي الحال بالمجموعة تائهة في الصحراء وهي في طريقها لجلب التحلية.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 81425,
+      "season": 1,
+      "episode": 51,
+      "netflix_episode_id": 80164200,
+      "nf_season": 1,
+      "nf_episode": 51,
+      "nf_title_en": "A Secret Worth Keeping: Part 2",
+      "tmdb_name_en": "A Secret Worth Keeping: Part 2",
+      "tmdb_air_date": "2016-12-15",
+      "ar_name": "السر يستحق الكتمان: الجزء 2",
+      "ar_overview": "بسبب شعورها بالقلق من كشف \"بين\" لسرها الكبير، تضع \"آنجيلا\" خطة لمحوه من دماغه إلى الأبد.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 81425,
+      "season": 1,
+      "episode": 52,
+      "netflix_episode_id": 80164201,
+      "nf_season": 1,
+      "nf_episode": 52,
+      "nf_title_en": "A Secret Worth Keeping: Part 3",
+      "tmdb_name_en": "A Secret Worth Keeping: Part 3",
+      "tmdb_air_date": "2016-12-22",
+      "ar_name": "السر يستحق الكتمان: الجزء 3",
+      "ar_overview": "مع خروج المؤتمر التكنولوجي عن السيطرة، تدرك \"آنجيلا\" أنه قد يكون من المناسب أن تعترف بكل شيء وتكشف عن سرها.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

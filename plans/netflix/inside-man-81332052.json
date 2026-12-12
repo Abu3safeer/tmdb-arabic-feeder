@@ -1,0 +1,107 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "inside-man-81332052",
+  "netflix_id": "81332052",
+  "netflix_title_en": "Inside Man",
+  "netflix_title_ar": "",
+  "tmdb_tv": 121710,
+  "tmdb_name": "Inside Man",
+  "tmdb_popularity": 7.3207,
+  "tmdb_genres": [
+    "Drama",
+    "Crime",
+    "Mystery"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:08:30+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 0,
+    "disagree": 0,
+    "comparable": 0,
+    "pairs": 4,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 4,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 4,
+    "mapped": 4
+  },
+  "entries": [
+    {
+      "tmdb_tv": 121710,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81417549,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Episode 1",
+      "tmdb_name_en": "Episode 1",
+      "tmdb_air_date": "2022-09-26",
+      "ar_name": "",
+      "ar_overview": "تلتقي \"بيث\"، الصحفية المحقّقة، بصديقة جديدة وتُجري مقابلة مع سجين فظّ، في حين يضع سوء تفاهم قسّ البلدة في موقف لا يُحسد عليه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 121710,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81417550,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Episode 2",
+      "tmdb_name_en": "Episode 2",
+      "tmdb_air_date": "2022-09-27",
+      "ar_name": "",
+      "ar_overview": "توافق \"بيث\" على حضور أحد تحقيقات \"غريف\"، وتخوض \"ماري\" محادثةً مع \"جانيس\"... بينما تأتي محاولات \"هاري\" للحصول على اعتراف من \"إدغار\" بنتائج عكسية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 121710,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81417551,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Episode 3",
+      "tmdb_name_en": "Episode 3",
+      "tmdb_air_date": "2022-10-03",
+      "ar_name": "",
+      "ar_overview": "يتلقّى \"غريف\" أنباءً مثيرة للقلق، ويجعل \"بيث\" تلتقي بشريكة له في \"المملكة المتحدة\"... بينما تتساءل الشرطة - و\"بن\" - عمّا ينوي \"هاري\" فعله.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 121710,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81417552,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Episode 4",
+      "tmdb_name_en": "Episode 4",
+      "tmdb_air_date": "2022-10-04",
+      "ar_name": "",
+      "ar_overview": "تدخل \"ماري\" و\"هاري\" في شجار بشأن ضيفتهما في القبو... وتبحث \"بيث\" عن \"جانيس\" في صراع مع الوقت وفيما يستخدم \"غريف\" نفوذه الخفيّ.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    }
+  ]
+}

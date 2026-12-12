@@ -1,0 +1,127 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "queer-eye-germany-81208166",
+  "netflix_id": "81208166",
+  "netflix_title_en": "Queer Eye: Germany",
+  "netflix_title_ar": "",
+  "tmdb_tv": 156572,
+  "tmdb_name": "Queer Eye Germany",
+  "tmdb_popularity": 0.8361,
+  "tmdb_genres": [
+    "Reality"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:07:54+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 5,
+    "disagree": 0,
+    "comparable": 5,
+    "pairs": 5,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 5,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 5,
+    "mapped": 5
+  },
+  "entries": [
+    {
+      "tmdb_tv": 156572,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81406722,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "More is More",
+      "tmdb_name_en": "More is More",
+      "tmdb_air_date": "2022-03-09",
+      "ar_name": "الأولوية للتكديس",
+      "ar_overview": "تخيّم مشاعر انعدام الثقة بالنفس على أب عازب مهووس بالرياضة ومولع بابنه، لكنّه أيضًا يبحث عن حبّ جديد… وهدف الفريق مساعدته على استعادة رونقه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 156572,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81406721,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "The Plastic Box Dilemma",
+      "tmdb_name_en": "The Plastic Box Dilemma",
+      "tmdb_air_date": "2022-03-09",
+      "ar_name": "معضلة الصناديق البلاستيكية",
+      "ar_overview": "عازمةً على إيجاد سعادتها من جديد، تحاول أمّ لطفلين إعادة ترتيب فوضى حياتها والتخلّص من نمطها الرتيب… وأكوام حافظات الطعام البلاستيكية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 156572,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81406718,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Football’s Coming Out",
+      "tmdb_name_en": "Football's Coming Out",
+      "tmdb_air_date": "2022-03-09",
+      "ar_name": "اعتراف مدرّب كرة قدم",
+      "ar_overview": "يتخلّى مدرّب مثليّ في الـ22 من عمره عن خجله، ويتألّق بمساعدة المجموعة في سعيه للإفصاح عن ميوله، والانتقال من منزل والديه ليبدأ حياة جديدة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 156572,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81406719,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "A Day at the Beach",
+      "tmdb_name_en": "A Day at the Beach",
+      "tmdb_air_date": "2022-03-09",
+      "ar_name": "يوم على الشاطئ",
+      "ar_overview": "حان وقت الألوان، والضحك، وتعديل سيارة فتاة في الثامنة عشر تبحث عن الأمل عقب عمليّة زراعة قلب… وهي تئنّ تحت وطأة خسارة مفجعة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 156572,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 81406720,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "May the Force Be with Eugen",
+      "tmdb_name_en": "May the Force Be with Eugen",
+      "tmdb_air_date": "2022-03-09",
+      "ar_name": "لتكن القوّة مع أويغن",
+      "ar_overview": "يمتلك فريق \"فاب 5\" القوة، إذ يساعد أفراده أحد معجبي سلسلة \"ستار وورز\" في إعادة اكتشاف قيمته الذاتيّة، والتغلّب على الاكتئاب والبطالة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

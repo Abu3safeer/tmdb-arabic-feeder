@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "gift-83132023",
+  "netflix_id": "83132023",
+  "netflix_title_en": "Gift",
+  "netflix_title_ar": "",
+  "tmdb_tv": 302987,
+  "tmdb_name": "Gift",
+  "tmdb_popularity": 21.2147,
+  "tmdb_genres": [
+    "Drama"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:11:20+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 2,
+    "disagree": 0,
+    "comparable": 2,
+    "pairs": 12,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 2,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 10,
+    "netflix_episodes": 12,
+    "mapped": 12
+  },
+  "entries": [
+    {
+      "tmdb_tv": 302987,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 83132062,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "A Game of Faith",
+      "tmdb_name_en": "A Game of Faith",
+      "tmdb_air_date": "2026-12-05",
+      "ar_name": "مباراة إيمان",
+      "ar_overview": "بعد أن لُفّقت له تهمة وفقد وظيفته، يظن \"جونغ مين يونغ\" أنّ مسيرته في تدريب البيسبول قد انتهت... إلى أن تمنحه حادثة غير متوقعة موهبة لم تكن في الحسبان.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 302987,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 83132063,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Relief Pitcher",
+      "tmdb_name_en": "Relief Pitcher",
+      "tmdb_air_date": "2026-12-06",
+      "ar_name": "رامي الإنقاذ",
+      "ar_overview": "متسلّحًا بموهبته الجديدة في التنبؤ، يحلم \"جونغ مين يونغ\" بتحقيق إنجازات كبرى، لكن رحيلًا مفجعًا يعيده إلى ثانوية \"دوكتشون\"، حيث تصدم أساليبه غير التقليدية الجميع.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

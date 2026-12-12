@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "pj-masks-80187223",
+  "netflix_id": "80187223",
+  "netflix_title_en": "PJ Masks",
+  "netflix_title_ar": "",
+  "tmdb_tv": 65417,
+  "tmdb_name": "PJ Masks",
+  "tmdb_popularity": 44.9661,
+  "tmdb_genres": [
+    "Animation",
+    "Kids",
+    "Family",
+    "Sci-Fi & Fantasy",
+    "Action & Adventure"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:05:43+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 2,
+    "disagree": 0,
+    "comparable": 2,
+    "pairs": 2,
+    "method": "english_title"
+  },
+  "stats": {
+    "to_fill": 2,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 52,
+    "mapped": 2
+  },
+  "entries": [
+    {
+      "tmdb_tv": 65417,
+      "season": 4,
+      "episode": 2,
+      "netflix_episode_id": 81488553,
+      "nf_season": 4,
+      "nf_episode": 1,
+      "nf_title_en": "Heroes of the Sky /Heroes of the Sky Part 2",
+      "tmdb_name_en": "Heroes of the Sky (Part 2)",
+      "tmdb_air_date": "2020-05-15",
+      "ar_name": "أبطال السماء \\ أبطال السماء، جزء 2",
+      "ar_overview": "تهرب \"الفتاة لونا\" بعد سطوها على المتحف، لكنّ \"المقنّعين الصغار\" مستعدون لمطاردتها.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65417,
+      "season": 4,
+      "episode": 26,
+      "netflix_episode_id": 81488565,
+      "nf_season": 4,
+      "nf_episode": 13,
+      "nf_title_en": "Munkigu’s Dragon / Gekko Loves Lionel",
+      "tmdb_name_en": "Gekko Loves Lionel",
+      "tmdb_air_date": "2020-11-02",
+      "ar_name": "تنين مانكي غو \\ الزاحف يحبّ ليونيل",
+      "ar_overview": "تحاول \"آن يو\" مساعدة الثلاثي بعد تحول طوّافة \"مانكي غو\" إلى مصدر خطر، ويفضّل \"ليونيل\" اللعب مع \"مانكي غو\" بدلًا من \"زاحف\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

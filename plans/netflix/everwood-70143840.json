@@ -1,0 +1,1620 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "everwood-70143840",
+  "netflix_id": "70143840",
+  "netflix_title_en": "Everwood",
+  "netflix_title_ar": "",
+  "tmdb_tv": 1950,
+  "tmdb_name": "Everwood",
+  "tmdb_popularity": 47.5422,
+  "tmdb_genres": [
+    "Drama",
+    "Family"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:03:50+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 86,
+    "disagree": 1,
+    "comparable": 87,
+    "pairs": 89,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 88,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 89,
+    "mapped": 88
+  },
+  "entries": [
+    {
+      "tmdb_tv": 1950,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 82170742,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Pilot",
+      "tmdb_name_en": "Pilot",
+      "tmdb_air_date": "2002-09-16",
+      "ar_name": "حلقة تجريبية",
+      "ar_overview": "بعد وفاة زوجته، ينتقل الجرّاح المتفاني في مهنته \"أندرو براون\" من \"مانهاتن\" إلى بلدة في \"كولورادو\"، لكن ابنه المراهق لا يتقبل هذه الخطوة بسهولة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1950,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 82170743,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "The Great Doctor Brown",
+      "tmdb_name_en": "The Great Doctor Brown",
+      "tmdb_air_date": "2002-09-23",
+      "ar_name": "الطبيب الرائع براون",
+      "ar_overview": "خلال مهرجان الخريف السنوي، يتعرّف \"إيفرام\" إلى \"آمي\"، بينما يزداد غضبه تجاه والده \"آندي\" الذي يبدو أنه يفضّل العمل على العائلة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1950,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 82170744,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Friendly Fire",
+      "tmdb_name_en": "Friendly Fire",
+      "tmdb_air_date": "2002-09-30",
+      "ar_name": "نيران صديقة",
+      "ar_overview": "يسارع \"آندي\" لمساعدة جارته الحبلى على الولادة، وهي أمّ بديلة تواجه رفض البلدة، بينما تحاول \"ديليا\" تكوين صداقات، وتصرّ \"آمي\" على تجاهل \"إيفرام\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1950,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 82170745,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "The Kissing Bridge",
+      "tmdb_name_en": "The Kissing Bridge",
+      "tmdb_air_date": "2002-10-07",
+      "ar_name": "جسر المحبة",
+      "ar_overview": "بعد تفشي مرض منقول جنسيًا في البلدة، يتعاون \"آندي\" مع الدكتور \"أبوت\" لتوعية المراهقين. وتنهار \"آمي\" عاطفيًا لأن \"كولين\" لا يستطيع مرافقتها إلى حفل الخريف الراقص.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1950,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 82170746,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Deer God",
+      "tmdb_name_en": "Deer God",
+      "tmdb_air_date": "2002-10-14",
+      "ar_name": "غزالة ضائعة",
+      "ar_overview": "يحاول \"آندي\" التقرب من \"إيفرام\" بعد أن تدخل غزالة تائهة فناء المنزل، بينما يبوح \"إيفرام\" لـ\"آمي\" بأنه لم يطلب من والده إجراء الجراحة لـ\"كولين\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1950,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 82170747,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "The Doctor Is In",
+      "tmdb_name_en": "The Doctor Is In",
+      "tmdb_air_date": "2002-10-21",
+      "ar_name": "وصول الطبيب",
+      "ar_overview": "تتأجج المشاعر حين يتحدّث \"آندي\" مع والدي \"كولين\" حول حالة ابنهما الصحية، بينما تواجه \"ديليا\" صعوبة في مقابلة صديقتها الوحيدة، وتثير معالجة متنقلة المشاكل.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1950,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 82170748,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "We Hold These Truths",
+      "tmdb_name_en": "We Hold These Truths",
+      "tmdb_air_date": "2002-10-28",
+      "ar_name": "نتمسك بهذه الحقائق",
+      "ar_overview": "يجري \"آندي\" عملية دقيقة لـ\"كولين\" بمساعدة زميله القادم من \"نيويورك\"، بينما تترقّب \"آمي\" النتائج بقلق، ويكشف \"برايت\" عن تفاصيل الحادثة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1950,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 82170749,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "Till Death Do Us Part",
+      "tmdb_name_en": "Till Death Do Us Part",
+      "tmdb_air_date": "2002-11-04",
+      "ar_name": "حتى يفرقنا الموت",
+      "ar_overview": "يعيش \"إيفرام\" و\"آمي\" لحظة حميمية خلال رحلة ميدانية مدرسية، بينما يواجه \"آندي\" وحيدًا أول ذكرى زواج له بعد وفاة زوجته ويحاول التأقلم مع حزنه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1950,
+      "season": 1,
+      "episode": 9,
+      "netflix_episode_id": 82170750,
+      "nf_season": 1,
+      "nf_episode": 9,
+      "nf_title_en": "Turf Wars",
+      "tmdb_name_en": "Turf Wars",
+      "tmdb_air_date": "2002-11-11",
+      "ar_name": "مشاكل عائلية",
+      "ar_overview": "يزور أهل زوجة \"آندي\" الراحلة البلدة ويوجّهون الانتقادات لأسلوبه في التربية، ويتسلل \"إيفرام\" خلسة ليقابل \"آمي\"، وتنشب بعض الخلافات بين جدّته وإحدى نساء البلدة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1950,
+      "season": 1,
+      "episode": 10,
+      "netflix_episode_id": 82170751,
+      "nf_season": 1,
+      "nf_episode": 10,
+      "nf_title_en": "Is There a Doctor in the House",
+      "tmdb_name_en": "Is There a Doctor in the House?",
+      "tmdb_air_date": "2002-11-18",
+      "ar_name": "هل يوجد طبيب في المنزل؟",
+      "ar_overview": "يضطرّ \"آندي\" والدكتور \"أبوت\" لإجراء عملية طارئة حين تحتجزهما عاصفة أثناء وجودهما في حفلة، بينما يهدد \"إيفرام\" والده أثناء مشادة حادّة بينهما.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1950,
+      "season": 1,
+      "episode": 11,
+      "netflix_episode_id": 82170752,
+      "nf_season": 1,
+      "nf_episode": 11,
+      "nf_title_en": "A Thanksgiving Tale",
+      "tmdb_name_en": "A Thanksgiving Tale",
+      "tmdb_air_date": "2002-11-25",
+      "ar_name": "حكاية عيد الشكر",
+      "ar_overview": "يعيد \"إيفرام\" إحياء تقاليد الأعياد من أجل شقيقته \"ديليا\" في أول عيد شكر لهما بعد رحيل والدتهما، بينما يشعر الدكتور \"أبوت\" بالقلق حول إرثه ومكانته في البلدة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1950,
+      "season": 1,
+      "episode": 12,
+      "netflix_episode_id": 82170753,
+      "nf_season": 1,
+      "nf_episode": 12,
+      "nf_title_en": "Vegetative State",
+      "tmdb_name_en": "Vegetative State",
+      "tmdb_air_date": "2003-01-06",
+      "ar_name": "الحالة النباتية",
+      "ar_overview": "يتحول بيت لزراعة الماريجوانا الطبية إلى مصدر للفوضى في البلدة، وتستعدّ \"آمي\" لعودة \"كولين\" من المستشفى، بينما يثقل الحزن قلب \"إيفرام\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1950,
+      "season": 1,
+      "episode": 13,
+      "netflix_episode_id": 82170754,
+      "nf_season": 1,
+      "nf_episode": 13,
+      "nf_title_en": "The Price of Fame",
+      "tmdb_name_en": "The Price of Fame",
+      "tmdb_air_date": "2003-01-20",
+      "ar_name": "ثمن الشهرة",
+      "ar_overview": "تتضارب مشاعر \"إيفرام\" عندما يحاول \"كولين\" مصادقته، بينما ينتزع \"آندي\" دور البطولة من الدكتور \"أبوت\" في المسرحية المحلية \"أنا والملك\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1950,
+      "season": 1,
+      "episode": 14,
+      "netflix_episode_id": 82170755,
+      "nf_season": 1,
+      "nf_episode": 14,
+      "nf_title_en": "Colin the Second",
+      "tmdb_name_en": "Colin the Second",
+      "tmdb_air_date": "2003-01-27",
+      "ar_name": "الملك كولن الثاني",
+      "ar_overview": "يشجع \"آندي\" ابنه على استئناف موهبته في عزف البيانو، بينما يبدأ \"إيفرام\" في تقبّل صداقته مع \"كولين\" رغم عاصفة المشاعر التي تثيرها \"آمي\" في قلبه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1950,
+      "season": 1,
+      "episode": 15,
+      "netflix_episode_id": 82170756,
+      "nf_season": 1,
+      "nf_episode": 15,
+      "nf_title_en": "Snow Job",
+      "tmdb_name_en": "Snow Job",
+      "tmdb_air_date": "2003-02-03",
+      "ar_name": "مهمة في رحلة التزلج",
+      "ar_overview": "أثناء رحلة تزلج نظّمتها الكنسية، تجذب \"لايني\" انتباه \"إيفرام\" بينما تستعيد \"آمي\" علاقتها. أمّا \"آندي\"، فيحضر فعالية العزّاب على مضض.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1950,
+      "season": 1,
+      "episode": 16,
+      "netflix_episode_id": 82170757,
+      "nf_season": 1,
+      "nf_episode": 16,
+      "nf_title_en": "My Funny Valentine",
+      "tmdb_name_en": "My Funny Valentine",
+      "tmdb_air_date": "2003-02-10",
+      "ar_name": "عيد حب فوق العادي",
+      "ar_overview": "مع عودة المعالجة المتنقّلة إلى البلدة، يدرك \"آندي\" أنه قد يحمل مشاعر رومانسية تجاهها، بينما يخوض \"إيفرام\" أول تجربة له في المواعدة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1950,
+      "season": 1,
+      "episode": 17,
+      "netflix_episode_id": 82170758,
+      "nf_season": 1,
+      "nf_episode": 17,
+      "nf_title_en": "Everwood Confidential",
+      "tmdb_name_en": "Everwood, Confidential",
+      "tmdb_air_date": "2003-02-17",
+      "ar_name": "تحقيق سرّي في إيفروود",
+      "ar_overview": "يكتشف الدكتور \"أبوت\" سرًّا صادمًا عن والده ويقف \"آندي\" إلى جانبه لمساعدته على معرفة الحقيقة، بينما يكافح \"إيفرام\" لتجاوز مشاعره تجاه \"آمي\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1950,
+      "season": 1,
+      "episode": 18,
+      "netflix_episode_id": 82170759,
+      "nf_season": 1,
+      "nf_episode": 18,
+      "nf_title_en": "The Unveiling",
+      "tmdb_name_en": "The Unveiling",
+      "tmdb_air_date": "2003-02-24",
+      "ar_name": "الذاكرة المكبوتة",
+      "ar_overview": "مع اقتراب ذكرى وفاة والدته، يستحضر \"إيفرام\" غلطة مؤلمة ارتكبها والده، بينما تشعر \"آمي\" بالقلق حول صحة \"كولين\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1950,
+      "season": 1,
+      "episode": 19,
+      "netflix_episode_id": 82170760,
+      "nf_season": 1,
+      "nf_episode": 19,
+      "nf_title_en": "The Miracle of Everwood",
+      "tmdb_name_en": "The Miracle of Everwood",
+      "tmdb_air_date": "2003-04-21",
+      "ar_name": "معجزة إيفروود",
+      "ar_overview": "يساور \"إيفرام\" القلق بعد أن يلاحظ تصرّفات \"كولين\" الغريبة، بينما ترفض \"آمي\" و\"برايت\" تصديق الأمر، ويجري صحفي من \"نيويورك\" مقابلة مع \"آندي\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1950,
+      "season": 1,
+      "episode": 20,
+      "netflix_episode_id": 82170761,
+      "nf_season": 1,
+      "nf_episode": 20,
+      "nf_title_en": "Moonlight Sonata",
+      "tmdb_name_en": "Moonlight Sonata",
+      "tmdb_air_date": "2003-04-28",
+      "ar_name": "تحت ضوء القمر",
+      "ar_overview": "تُعاقَب \"آمي\" بالبقاء في المنزل لكنها تتسلل لرؤية \"كولين\" مستغلّة جدّتها كذريعة، بينما يستعدّ \"إيفرام\" لأدائه الأول على البيانو في \"إيفروود\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1950,
+      "season": 1,
+      "episode": 21,
+      "netflix_episode_id": 82170762,
+      "nf_season": 1,
+      "nf_episode": 21,
+      "nf_title_en": "Episode 20",
+      "tmdb_name_en": "Episode 20",
+      "tmdb_air_date": "2003-05-05",
+      "ar_name": "",
+      "ar_overview": "يواجه \"آندي\" معضلة عندما تطلب منه مراهقة حبلى النصيحة، بينما يتعرض \"إيفرام\" لإحراج كبير أمام الجميع في حفل المدرسة الربيعي بسبب تصرفات مرافقته.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1950,
+      "season": 1,
+      "episode": 22,
+      "netflix_episode_id": 82170763,
+      "nf_season": 1,
+      "nf_episode": 22,
+      "nf_title_en": "Fear Itself",
+      "tmdb_name_en": "Fear Itself",
+      "tmdb_air_date": "2003-05-12",
+      "ar_name": "جوهر الخوف",
+      "ar_overview": "يفكر والدَا \"كولين\" في إخضاعه لجراحة ثانية، بينما يتعرض \"إيفرام\" لحادثة خطيرة أثناء رحلة مع والده.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1950,
+      "season": 1,
+      "episode": 23,
+      "netflix_episode_id": 82170764,
+      "nf_season": 1,
+      "nf_episode": 23,
+      "nf_title_en": "Home",
+      "tmdb_name_en": "Home",
+      "tmdb_air_date": "2003-05-19",
+      "ar_name": "الديار",
+      "ar_overview": "قبل العملية المرتقبة، يقضي \"كولين\" يومه مسترجعًا الذكريات مع \"آمي\" و\"برايت\"، بينما يطلب \"آندي\" المشورة الطبية من أستاذه السابق.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1950,
+      "season": 2,
+      "episode": 1,
+      "netflix_episode_id": 82170765,
+      "nf_season": 2,
+      "nf_episode": 1,
+      "nf_title_en": "The Last of Summer",
+      "tmdb_name_en": "The Last of Summer",
+      "tmdb_air_date": "2003-09-15",
+      "ar_name": "في أواخر الصيف",
+      "ar_overview": "بعد فشل جراحة \"كولين\"، تواجه عائلة \"براون\" عزلة اجتماعية عندما يتكشّف الاتفاق السرّي الذي أبرمته مع \"آندي\" قبل العملية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1950,
+      "season": 2,
+      "episode": 2,
+      "netflix_episode_id": 82170766,
+      "nf_season": 2,
+      "nf_episode": 2,
+      "nf_title_en": "Extra Ordinary",
+      "tmdb_name_en": "Extra Ordinary",
+      "tmdb_air_date": "2003-09-22",
+      "ar_name": "فوق العادي",
+      "ar_overview": "يستعدّ \"إيفرام\" لاختبار أداء مدرسة \"جوليارد\" بينما يشعر \"آندي\" بالقلق حول أنشطة ابنه اللامنهجية، وتُهدد درجات \"برايت\" الدراسية خططه للانضمام إلى فريق كرة القدم الجامعي.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1950,
+      "season": 2,
+      "episode": 3,
+      "netflix_episode_id": 82170767,
+      "nf_season": 2,
+      "nf_episode": 3,
+      "nf_title_en": "My Brother's Keeper",
+      "tmdb_name_en": "My Brother's Keeper",
+      "tmdb_air_date": "2003-09-29",
+      "ar_name": "حماية أخوية",
+      "ar_overview": "تُربك عودة الدكتورة \"ليندا أبوت\" العائلة بأكملها، لكنها تثير غضب \"هارولد\" بشكل خاص عندما تطلب الانضمام إلى عيادته، وتثير تصرّفات \"آمي\" قلق \"برايت\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1950,
+      "season": 2,
+      "episode": 4,
+      "netflix_episode_id": 82170768,
+      "nf_season": 2,
+      "nf_episode": 4,
+      "nf_title_en": "East Meets West",
+      "tmdb_name_en": "East Meets West",
+      "tmdb_air_date": "2003-10-06",
+      "ar_name": "صراع متداخل",
+      "ar_overview": "يختلف الدكتور \"أبوت\" مع شقيقته حول فلسفة ممارسات الطب، ويشعر \"آندي\" بالقلق بسبب إدمان \"جيمس\" على الكحول ويتجاهل \"نينا\" في وقت تحتاج فيه إلى دعمه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1950,
+      "season": 2,
+      "episode": 5,
+      "netflix_episode_id": 82170769,
+      "nf_season": 2,
+      "nf_episode": 5,
+      "nf_title_en": "Daddy's Little Girl",
+      "tmdb_name_en": "Daddy's Little Girl",
+      "tmdb_air_date": "2003-10-13",
+      "ar_name": "فتاة أبي الصغيرة",
+      "ar_overview": "تثور \"ديليا\" غضبًا بسبب ضيفة \"آندي\" على العشاء. وتغرق \"آمي\" في الحزن والكآبة، لكن والدها يرفض وصف أدوية لها لعلاج اكتئابها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1950,
+      "season": 2,
+      "episode": 6,
+      "netflix_episode_id": 82170770,
+      "nf_season": 2,
+      "nf_episode": 6,
+      "nf_title_en": "Blind Faith",
+      "tmdb_name_en": "Blind Faith",
+      "tmdb_air_date": "2003-10-20",
+      "ar_name": "الإيمان المطلق",
+      "ar_overview": "تتأجج المشاعر بين \"آندي\" والدكتورة \"ليندا أبوت\"، بينما يعيد \"إيفرام\" التفكير في مشاعره تجاه \"ماديسون\"، ويلجأ أحد الواعظين إلى الإيمان لعلاج فقدان بصره.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1950,
+      "season": 2,
+      "episode": 7,
+      "netflix_episode_id": 82170771,
+      "nf_season": 2,
+      "nf_episode": 7,
+      "nf_title_en": "Three Miners from Everwood",
+      "tmdb_name_en": "Three Miners From Everwood",
+      "tmdb_air_date": "2003-11-03",
+      "ar_name": "ثلاثة عمال مناجم من إيفروود",
+      "ar_overview": "مع انهيار منجم الفحم، يجد الأطباء في \"إيفروود\" أنفسهم في سباق مع الزمن لإنقاذ الجرحى، وسط قلة الموارد وانقطاع الكهرباء التي تعرقل مهمتهم.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1950,
+      "season": 2,
+      "episode": 8,
+      "netflix_episode_id": 82170772,
+      "nf_season": 2,
+      "nf_episode": 8,
+      "nf_title_en": "The Burden of Truth",
+      "tmdb_name_en": "The Burden of Truth",
+      "tmdb_air_date": "2003-11-10",
+      "ar_name": "عبء الحقيقة",
+      "ar_overview": "يخبر \"آندي\" مريضًا صغيرًا أنه مصاب بالإنفلونزا. ولكن عندما ينجح ميكانيكي في تشخيص حالته على أنها التهاب سحايا، يعتقد سكّان \"إيفروود\" أنه يمتلك قدرات روحانية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1950,
+      "season": 2,
+      "episode": 9,
+      "netflix_episode_id": 82170773,
+      "nf_season": 2,
+      "nf_episode": 9,
+      "nf_title_en": "Just Like in the Movies",
+      "tmdb_name_en": "Just Like in the Movies",
+      "tmdb_air_date": "2003-11-17",
+      "ar_name": "دراما كما في الأفلام",
+      "ar_overview": "تقع \"آمي\" في حبّ شابّ جذاب جديد في البلدة بعد إصغائه لمشاكلها، بينما يحاول \"آندي\" إثارة إعجاب \"ليندا\" بأسلوب جريء رغم تحذيرات الدكتور \"أبوت\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1950,
+      "season": 2,
+      "episode": 10,
+      "netflix_episode_id": 82170774,
+      "nf_season": 2,
+      "nf_episode": 10,
+      "nf_title_en": "Unhappy Holidays",
+      "tmdb_name_en": "Unhappy Holidays",
+      "tmdb_air_date": "2003-11-24",
+      "ar_name": "إجازات غير سعيدة",
+      "ar_overview": "في عيد الشكر، يشعر \"آندي\" بالاستياء عند اكتشافه علاقة \"إيفرام\" بـ\"ماديسون\"، بينما تواجه \"ديليا\" صعوبة في تقبّل علاقة والدها العاطفية الجديدة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1950,
+      "season": 2,
+      "episode": 11,
+      "netflix_episode_id": 82170775,
+      "nf_season": 2,
+      "nf_episode": 11,
+      "nf_title_en": "Family Dynamics",
+      "tmdb_name_en": "Family Dynamics",
+      "tmdb_air_date": "2004-01-19",
+      "ar_name": "اضطرابات عائلية",
+      "ar_overview": "في الوقت الذي يعارض فيه \"إيفرام\" و\"ديليا\" علاقة والدهما بـ\"ليندا\"، تقرر \"آمي\" مغادرة المنزل لتتحرر من قيود والديها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1950,
+      "season": 2,
+      "episode": 12,
+      "netflix_episode_id": 82170776,
+      "nf_season": 2,
+      "nf_episode": 12,
+      "nf_title_en": "Controlling Interest",
+      "tmdb_name_en": "Controlling Interest",
+      "tmdb_air_date": "2004-01-26",
+      "ar_name": "سيطرة المصالح",
+      "ar_overview": "يتدخل \"آندي\" لإنقاذ مصارع موهوب يلجأ إلى طرق خطيرة لإنقاص وزنه، ويظن \"إيفرام\" أنّ \"ماديسون\" تخجل من الظهور معه بسبب فارق العمر.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1950,
+      "season": 2,
+      "episode": 13,
+      "netflix_episode_id": 82170777,
+      "nf_season": 2,
+      "nf_episode": 13,
+      "nf_title_en": "Forget Me Not",
+      "tmdb_name_en": "Forget Me Not",
+      "tmdb_air_date": "2004-02-02",
+      "ar_name": "أتمنى أن أبقى في ذاكرتك",
+      "ar_overview": "تشعر \"نينا\" أنّ \"آندي\" يهملها بسبب انشغاله بعلاقته العاطفية الجديدة. وتنسى \"آمي\" عيد ميلاد والدها إثر خلافها مع صديقها، ما يثير التوتر في الأجواء العائلية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1950,
+      "season": 2,
+      "episode": 14,
+      "netflix_episode_id": 82170778,
+      "nf_season": 2,
+      "nf_episode": 14,
+      "nf_title_en": "No Sure Thing",
+      "tmdb_name_en": "No Sure Thing",
+      "tmdb_air_date": "2004-02-09",
+      "ar_name": "مسألة غير مؤكدة",
+      "ar_overview": "تقرر \"آمي\" توطيد علاقتها، لكنها تحتاج أولًا إلى محادثة والدها، بينما تزداد علاقة \"إيفرام\" و\"ماديسون\" عمقًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1950,
+      "season": 2,
+      "episode": 15,
+      "netflix_episode_id": 82170779,
+      "nf_season": 2,
+      "nf_episode": 15,
+      "nf_title_en": "The L Word",
+      "tmdb_name_en": "The L Word",
+      "tmdb_air_date": "2004-02-16",
+      "ar_name": "الهزيمة",
+      "ar_overview": "يتلقّى \"إيفرام\" ردًا غير متوقع بعد أن يبوح بمشاعره لـ\"ماديسون\"، وتمكث \"ليندا\" مع \"ديليا\" كجليسة أطفال عندما يذهب \"آندي\" و\"إيفرام\" إلى حفل موسيقي مسائي.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1950,
+      "season": 2,
+      "episode": 16,
+      "netflix_episode_id": 82170780,
+      "nf_season": 2,
+      "nf_episode": 16,
+      "nf_title_en": "Unspoken Truths",
+      "tmdb_name_en": "Unspoken Truths",
+      "tmdb_air_date": "2004-02-23",
+      "ar_name": "حقائق خفيّة",
+      "ar_overview": "باستخدام هويّة مزيفة، يحضر \"إيفرام\" حفلًا لفرقة \"ماديسون\" في أحد النوادي وينتهي به الأمر في مأزق أكبر، بينما تتورط \"آمي\" و\"تومي\" في حفلة تأخذ منحًى خطيرًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1950,
+      "season": 2,
+      "episode": 17,
+      "netflix_episode_id": 82170781,
+      "nf_season": 2,
+      "nf_episode": 17,
+      "nf_title_en": "Unfinished Business",
+      "tmdb_name_en": "Unfinished Business",
+      "tmdb_air_date": "2004-04-05",
+      "ar_name": "أمور عالقة",
+      "ar_overview": "لا تخلو عودة \"آمي\" إلى منزلها من التوترات، بينما يشعر \"إيفرام\" بالقلق حيال علاقته. ويقدّم \"آندي\" الدعم لـ\"نينا\" بعد أن يرفع طليقها دعوى حضانة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1950,
+      "season": 2,
+      "episode": 18,
+      "netflix_episode_id": 82170782,
+      "nf_season": 2,
+      "nf_episode": 18,
+      "nf_title_en": "Last Looks",
+      "tmdb_name_en": "Last Looks",
+      "tmdb_air_date": "2004-04-12",
+      "ar_name": "النظرات الأخيرة",
+      "ar_overview": "بينما يترقّب \"برايت\" خطاب قبوله الجامعي، يشعر \"آندي\" بالقلق من عودة \"ماديسون\" إلى العمل معه، وتحصل \"آمي\" على نصيحة من قريبتها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1950,
+      "season": 2,
+      "episode": 19,
+      "netflix_episode_id": 82170783,
+      "nf_season": 2,
+      "nf_episode": 19,
+      "nf_title_en": "Episode 19",
+      "tmdb_name_en": "Sick",
+      "tmdb_air_date": "2004-04-19",
+      "ar_name": "",
+      "ar_overview": "تكشف \"ليندا\" عن حالتها الطبية لـ\"ديليا\"، لكن سرّها ينتشر في البلدة مهددًا مستقبل العيادة. وتبوح \"آمي\" لـ\"برايت\" بمشاعرها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1950,
+      "season": 2,
+      "episode": 20,
+      "netflix_episode_id": 82170784,
+      "nf_season": 2,
+      "nf_episode": 20,
+      "nf_title_en": "Do Or Die",
+      "tmdb_name_en": "Do or Die",
+      "tmdb_air_date": "2004-04-26",
+      "ar_name": "إقدام أو مخاطرة",
+      "ar_overview": "تغادر \"ليندا\" بلدة \"إيفروود\" بالتزامن مع استعداد \"آندي\" لإجراء جراحة دماغ خطيرة، وتذهب \"آمي\" مع \"إيفرام\" إلى حفلة التخرج حيث يتعرّضان لموقف محرج.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1950,
+      "season": 2,
+      "episode": 21,
+      "netflix_episode_id": 82170785,
+      "nf_season": 2,
+      "nf_episode": 21,
+      "nf_title_en": "Your Future Awaits",
+      "tmdb_name_en": "Your Future Awaits",
+      "tmdb_air_date": "2004-05-03",
+      "ar_name": "مستقبلك في انتظارك",
+      "ar_overview": "تحضر \"آمي\" تجربة أداء \"إيفرام\" للالتحاق بمدرسة \"جوليارد\" لدعمه معنويًا، بينما يقرر \"برايت\" عدم حضور تخرجه، ويواجه الدكتور \"أبوت\" خطر فقدان عمله.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1950,
+      "season": 2,
+      "episode": 22,
+      "netflix_episode_id": 82170786,
+      "nf_season": 2,
+      "nf_episode": 22,
+      "nf_title_en": "The Day is Done",
+      "tmdb_name_en": "The Day Is Done",
+      "tmdb_air_date": "2004-05-10",
+      "ar_name": "نهاية يوم صعب",
+      "ar_overview": "يتلقى \"إيفرام\" ردًا من مدرسة \"جوليارد\"، لكن اعتراف \"آمي\" بمشاعرها يعقّد الأمور عليه. ويتخذ الدكتور \"أبوت\" قرارًا مهنيًا مفاجئًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1950,
+      "season": 3,
+      "episode": 1,
+      "netflix_episode_id": 82170787,
+      "nf_season": 3,
+      "nf_episode": 1,
+      "nf_title_en": "For Every Action…",
+      "tmdb_name_en": "For Every Action...",
+      "tmdb_air_date": "2004-09-13",
+      "ar_name": "لكلّ فعل...",
+      "ar_overview": "تلاحظ \"آمي\" تغيّرًا في سلوك \"إيفرام\" بعد عودته من \"جوليارد\"، بينما يتساءل \"آندي\" عمّا إذا كان قراره بإبعاد \"ماديسون\" صائبًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1950,
+      "season": 3,
+      "episode": 2,
+      "netflix_episode_id": 82170788,
+      "nf_season": 3,
+      "nf_episode": 2,
+      "nf_title_en": "…There Is a Reaction",
+      "tmdb_name_en": "...There Is a Reaction",
+      "tmdb_air_date": "2004-09-20",
+      "ar_name": "...ردّ فعل",
+      "ar_overview": "يختلف الدكتور \"أبوت\" مع الدكتور \"هارتمان\" حول حملة التوعية الصحية، وتطلب \"نينا\" من \"إيفرام\" مساعدة ابنة صديقها الجديد في المدرسة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1950,
+      "season": 3,
+      "episode": 3,
+      "netflix_episode_id": 82170789,
+      "nf_season": 3,
+      "nf_episode": 3,
+      "nf_title_en": "Staking Claim",
+      "tmdb_name_en": "Staking Claim",
+      "tmdb_air_date": "2004-09-27",
+      "ar_name": "تأكيد الحقوق",
+      "ar_overview": "تصبح \"آمي\" و\"هانا\" صديقتين مقربتين، لكن \"إيفرام\" يظن أنها تشتت انتباه \"آمي\" عنه. ويخشى \"آندي\" أن تكون إحدى مريضاته في خطر داخل منزلها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1950,
+      "season": 3,
+      "episode": 4,
+      "netflix_episode_id": 82170790,
+      "nf_season": 3,
+      "nf_episode": 4,
+      "nf_title_en": "The Birds & The Batteries",
+      "tmdb_name_en": "The Birds & the Batteries",
+      "tmdb_air_date": "2004-10-04",
+      "ar_name": "حديث عن العلاقات",
+      "ar_overview": "يعبّر \"إيفرام\" عن مشاعره تجاه \"آمي\" من خلال رسالة حبّ، بينما تنشغل هي بمحاولة تعزيز شعبية \"هانا\" في المدرسة. ويواجه \"آندي\" موقفًا محرجًا كأب.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1950,
+      "season": 3,
+      "episode": 5,
+      "netflix_episode_id": 82170791,
+      "nf_season": 3,
+      "nf_episode": 5,
+      "nf_title_en": "Sacrifice",
+      "tmdb_name_en": "Sacrifice",
+      "tmdb_air_date": "2004-10-11",
+      "ar_name": "تضحية",
+      "ar_overview": "يتسبب \"آندي\" دون قصد في كسب عداوة شخص محبوب في \"إيفروود\"، بينما تخرج \"نينا\" في موعد غرامي، ويعيد \"إيفرام\" و\"برايت\" التفكير في صداقتهما.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1950,
+      "season": 3,
+      "episode": 6,
+      "netflix_episode_id": 82170792,
+      "nf_season": 3,
+      "nf_episode": 6,
+      "nf_title_en": "Shoot the Moon",
+      "tmdb_name_en": "Shoot the Moon",
+      "tmdb_air_date": "2004-10-25",
+      "ar_name": "السعي نحو هدف عالٍ",
+      "ar_overview": "يشعر والدا كل من \"آمي\" و\"إيفرام\" بالقلق عندما يبدو أنهما يغيران خططهما الجامعية، بينما يقدّم \"آندي\" المساعدة إلى \"أماندا\" في تجربة علاج جديد لزوجها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1950,
+      "season": 3,
+      "episode": 7,
+      "netflix_episode_id": 82170793,
+      "nf_season": 3,
+      "nf_episode": 7,
+      "nf_title_en": "Best Laid Plans",
+      "tmdb_name_en": "Best Laid Plans",
+      "tmdb_air_date": "2004-11-01",
+      "ar_name": "فشل الخطط المُحكمة",
+      "ar_overview": "يقرر \"آندي\" والدكتور \"أبوت\" إقناع \"آمي\" و\"إيفرام\" بتأجيل علاقتهما الجسدية بعد أن يحضر \"إيفرام\" لمقابلة الدكتور \"هارتمان\" لإجراء اختبار مرض منقول جنسيًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1950,
+      "season": 3,
+      "episode": 8,
+      "netflix_episode_id": 82170794,
+      "nf_season": 3,
+      "nf_episode": 8,
+      "nf_title_en": "The Tipping Point",
+      "tmdb_name_en": "The Tipping Point",
+      "tmdb_air_date": "2004-11-15",
+      "ar_name": "نقطة التحوّل",
+      "ar_overview": "يستشير \"إيفرام\" معلمه في العزف حول المقطوعة المناسبة من أجل تجربة أداء مدرسة \"جوليارد\"، بينما يشرع \"برايت\" في علاقة جديدة مع فتاة تعمل معه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1950,
+      "season": 3,
+      "episode": 9,
+      "netflix_episode_id": 82170795,
+      "nf_season": 3,
+      "nf_episode": 9,
+      "nf_title_en": "The Reflex",
+      "tmdb_name_en": "The Reflex",
+      "tmdb_air_date": "2004-11-22",
+      "ar_name": "الاستجابة التلقائية",
+      "ar_overview": "يذهب \"إيفرام\" و\"آمي\" في رحلة رومانسية معًا، ويكتشف \"آندي\" و\"أماندا\" مشاعر متبادلة بينهما تتعدى حدود الصداقة، ويتدخل \"جيك\" لمساعدة \"نينا\" في موقف صعب.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1950,
+      "season": 3,
+      "episode": 10,
+      "netflix_episode_id": 82170796,
+      "nf_season": 3,
+      "nf_episode": 10,
+      "nf_title_en": "Need to Know",
+      "tmdb_name_en": "Need to Know",
+      "tmdb_air_date": "2004-11-29",
+      "ar_name": "الحاجة إلى المعرفة",
+      "ar_overview": "يطلب \"إيفرام\" نصيحة \"برايت\" بعد علمه أنّ فرقة \"ماديسون\" ستعزف في مدينة قريبة، بينما توجّه \"آمي\" أسئلة شخصية إلى \"هانا\" تتعلق بعائلتها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1950,
+      "season": 3,
+      "episode": 11,
+      "netflix_episode_id": 82170797,
+      "nf_season": 3,
+      "nf_episode": 11,
+      "nf_title_en": "Complex Guilt",
+      "tmdb_name_en": "Complex Guilt",
+      "tmdb_air_date": "2005-01-17",
+      "ar_name": "شعور معقد بالذنب",
+      "ar_overview": "ترسل \"أماندا\" زوجها لمواصلة العلاج، وينهار \"آندي\" فجأة لينقله الدكتور \"أبوت\" إلى المستشفى، بينما تستاء \"آمي\" بسبب أكاذيب \"إيفرام\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1950,
+      "season": 3,
+      "episode": 12,
+      "netflix_episode_id": 82170798,
+      "nf_season": 3,
+      "nf_episode": 12,
+      "nf_title_en": "Giving Up the Girl",
+      "tmdb_name_en": "Giving Up the Girl",
+      "tmdb_air_date": "2005-01-24",
+      "ar_name": "التخلي عنها",
+      "ar_overview": "تتعقد الأمور بين \"جيك\" و\"نينا\" بعد وصول زائر مفاجئ من خارج الولاية، بينما يشعر والدا \"آمي\" بالقلق من اهتمامها المتجدد بالباليه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1950,
+      "season": 3,
+      "episode": 13,
+      "netflix_episode_id": 82170799,
+      "nf_season": 3,
+      "nf_episode": 13,
+      "nf_title_en": "The Perfect Day",
+      "tmdb_name_en": "The Perfect Day",
+      "tmdb_air_date": "2005-01-31",
+      "ar_name": "اليوم المثالي",
+      "ar_overview": "تشكّ \"نينا\" في أخلاق \"آندي\" حين تكتشف كذبته، ويحاول \"إيفرام\" و\"آمي\" إقناع \"هانا\" بالتغيب عن المدرسة ليوم واحد وينضم \"برايت\" إليهم.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1950,
+      "season": 3,
+      "episode": 14,
+      "netflix_episode_id": 82170800,
+      "nf_season": 3,
+      "nf_episode": 14,
+      "nf_title_en": "Since You've Been Gone",
+      "tmdb_name_en": "Since You've Been Gone",
+      "tmdb_air_date": "2005-02-07",
+      "ar_name": "منذ رحيلك",
+      "ar_overview": "تخشى \"آمي\" أن تكون \"هانا\" متمسكة بـ\"برايت\" دون جدوى، ويُفاجأ \"آندي\" و\"أماندا\" برد فعل غير متوقع من \"ديليا\" و\"تشارلي\" بعد إعلانهما عن علاقتهما.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1950,
+      "season": 3,
+      "episode": 15,
+      "netflix_episode_id": 82170801,
+      "nf_season": 3,
+      "nf_episode": 15,
+      "nf_title_en": "Surprise",
+      "tmdb_name_en": "Surprise",
+      "tmdb_air_date": "2005-02-14",
+      "ar_name": "مفاجأة",
+      "ar_overview": "يتلقى \"إيفرام\" أخبارًا من \"جوليارد\"، وتحصل \"أماندا\" على تحديث صادم حول زوجها، وتكتشف \"آمي\" السبب الحقيقي وراء مغادرة \"ماديسون\" لبلدة \"إيفروود\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1950,
+      "season": 3,
+      "episode": 16,
+      "netflix_episode_id": 82170802,
+      "nf_season": 3,
+      "nf_episode": 16,
+      "nf_title_en": "A Mountain Town",
+      "tmdb_name_en": "A Mountain Town",
+      "tmdb_air_date": "2005-02-21",
+      "ar_name": "بلدة جبلية",
+      "ar_overview": "يسافر \"آندي\" إلى \"نيويورك\" مع \"إيفرام\" ويصادفان \"ماديسون\"، ما يدفع \"آندي\" إلى إعادة التفكير في قراره بإخفاء الحمل عن ابنه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1950,
+      "season": 3,
+      "episode": 17,
+      "netflix_episode_id": 82170803,
+      "nf_season": 3,
+      "nf_episode": 17,
+      "nf_title_en": "Fate Accompli",
+      "tmdb_name_en": "Fate Accomplis",
+      "tmdb_air_date": "2005-04-18",
+      "ar_name": "الأمر الواقع",
+      "ar_overview": "يلتقي \"إيفرام\" بـ\"ماديسون\" فتكشف له سرًّا يغيّر حياته. وفي \"إيفروود\"، تتساءل \"آمي\" إن كانت علاقتهما قادرة على الاستمرار.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1950,
+      "season": 3,
+      "episode": 18,
+      "netflix_episode_id": 82170804,
+      "nf_season": 3,
+      "nf_episode": 18,
+      "nf_title_en": "Fallout",
+      "tmdb_name_en": "Fallout",
+      "tmdb_air_date": "2005-04-25",
+      "ar_name": "التبعات",
+      "ar_overview": "يعود \"إيفرام\" إلى البلدة وهو يشعر بالضعف، فتتحمل \"آمي\" وطأة انفعالاته. ويشجع \"برايت\" صديقته \"هانا\" على الخروج في موعد مع \"توفر\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1950,
+      "season": 3,
+      "episode": 19,
+      "netflix_episode_id": 82170805,
+      "nf_season": 3,
+      "nf_episode": 19,
+      "nf_title_en": "Acceptance",
+      "tmdb_name_en": "Acceptance",
+      "tmdb_air_date": "2005-05-02",
+      "ar_name": "القبول",
+      "ar_overview": "تنتاب \"جيك\" الشكوك حول علاقته، فيلجأ إلى شخص غير متوقع طلبًا للنصيحة. وتبدأ \"آمي\" بالاشتباه في أنّ والدها يتدخل في شؤونها بعد قبولها في جامعة \"برينستون\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1950,
+      "season": 3,
+      "episode": 20,
+      "netflix_episode_id": 82170806,
+      "nf_season": 3,
+      "nf_episode": 20,
+      "nf_title_en": "He Who Hesitates",
+      "tmdb_name_en": "He Who Hesitates",
+      "tmdb_air_date": "2005-05-09",
+      "ar_name": "لا مجال للتردد",
+      "ar_overview": "من أجل جمع المال لشراء تذكرة سفر إلى أوروبا، يقدّم \"إيفرام\" تضحية كبيرة. وتدرك \"ديليا\" محاولات والدها \"آندي\" لإخفاء مشاعره تجاه \"نينا\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1950,
+      "season": 3,
+      "episode": 22,
+      "netflix_episode_id": 82170808,
+      "nf_season": 3,
+      "nf_episode": 22,
+      "nf_title_en": "Where the Heart Is",
+      "tmdb_name_en": "Where the Heart Is",
+      "tmdb_air_date": "2005-05-23",
+      "ar_name": "حيث يسكن الحب",
+      "ar_overview": "يحصل \"آندي\" على عرض عمل في \"شيكاغو\"، ويبدأ التفكير بقبوله بعد رحيل \"إيفرام\". في الوقت نفسه، يستجمع \"برايت\" شجاعته ليعترف بمشاعره تجاه الفتاة التي يكنّ لها مشاعر الإعجاب.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1950,
+      "season": 4,
+      "episode": 1,
+      "netflix_episode_id": 82170809,
+      "nf_season": 4,
+      "nf_episode": 1,
+      "nf_title_en": "A Kiss to Build a Dream On",
+      "tmdb_name_en": "A Kiss to Build a Dream On",
+      "tmdb_air_date": "2005-09-29",
+      "ar_name": "قبلة الأحلام",
+      "ar_overview": "بعد أن ترجوه \"ديليا\" للعودة، يعود \"إيفرام\" إلى \"إيفروود\". ويجدد \"إيرف\" و\"إدنا\" عهودهما، بينما يعيش \"برايت\" و\"هانا\" لحظة لمّ شمل مؤثرة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1950,
+      "season": 4,
+      "episode": 2,
+      "netflix_episode_id": 82170810,
+      "nf_season": 4,
+      "nf_episode": 2,
+      "nf_title_en": "The Next Step",
+      "tmdb_name_en": "The Next Step",
+      "tmdb_air_date": "2005-10-06",
+      "ar_name": "الخطوة التالية",
+      "ar_overview": "يتحدث \"إيفرام\" بصراحة مع \"آمي\" ويخبر \"آندي\" أنه لا ينوي العودة للعيش في المنزل. وتثير قواعد \"برايت\" في المواعدة قلق \"هانا\"، بينما يفتتح \"جيك\" و\"نينا\" مطعمهما الجديد.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1950,
+      "season": 4,
+      "episode": 3,
+      "netflix_episode_id": 82170811,
+      "nf_season": 4,
+      "nf_episode": 3,
+      "nf_title_en": "Put on a Happy Face",
+      "tmdb_name_en": "Put On A Happy Face",
+      "tmdb_air_date": "2005-10-13",
+      "ar_name": "السعادة المزيفة",
+      "ar_overview": "تستعدّ \"آمي\" لمعرفة \"إيفرام\" بشكل أكثر عمقًا من ذي قبل بما أنه سيعيش مع شقيقها، بينما تخوض \"هانا\" أولى تجاربها في حياة الحفلات الجامعية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1950,
+      "season": 4,
+      "episode": 4,
+      "netflix_episode_id": 82170812,
+      "nf_season": 4,
+      "nf_episode": 4,
+      "nf_title_en": "Pieces of Me",
+      "tmdb_name_en": "Pieces of Me",
+      "tmdb_air_date": "2005-10-20",
+      "ar_name": "ذكريات صعبة",
+      "ar_overview": "يبدأ \"إيفرام\" بإعطاء دروس بيانو لمراهق متمرد يذكّره بنفسه، وتخبر \"ديليا\" والدها برغبتها في إقامة حفل بلوغ خاص بها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1950,
+      "season": 4,
+      "episode": 5,
+      "netflix_episode_id": 82170813,
+      "nf_season": 4,
+      "nf_episode": 5,
+      "nf_title_en": "Connect Four",
+      "tmdb_name_en": "Connect Four",
+      "tmdb_air_date": "2005-10-27",
+      "ar_name": "الروابط الأربعة",
+      "ar_overview": "في رحلة تخييم مع الآباء، يصارح \"برايت\" والده بشأن علاقته مع \"هانا\"، بينما يكشف \"إيفرام\" عن السبب الحقيقي وراء عودته من \"أوروبا\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1950,
+      "season": 4,
+      "episode": 6,
+      "netflix_episode_id": 82170814,
+      "nf_season": 4,
+      "nf_episode": 6,
+      "nf_title_en": "Free Fall",
+      "tmdb_name_en": "Free Fall",
+      "tmdb_air_date": "2005-11-03",
+      "ar_name": "السقوط الحُر",
+      "ar_overview": "تقترح \"نينا\" على \"آندي\" و\"جيك\" الذهاب إلى معالج نفسي معًا. ويكتشف \"إيفرام\" أنّ لدى \"آمي\" اهتمامًا عاطفيًا جديدًا، وفي الوقت نفسه يبدأ بالتقرب من تلميذه في العزف.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1950,
+      "season": 4,
+      "episode": 7,
+      "netflix_episode_id": 82170815,
+      "nf_season": 4,
+      "nf_episode": 7,
+      "nf_title_en": "Pro Choice",
+      "tmdb_name_en": "Pro Choice",
+      "tmdb_air_date": "2005-11-10",
+      "ar_name": "اختيارات دقيقة",
+      "ar_overview": "تتلقى \"هانا\" أخبارًا مأساوية عن والدها فيساندها \"برايت\"، ويحاول \"إيفرام\" كبح مشاعره تجاه \"آمي\" عندما يراها مع شخص آخر.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1950,
+      "season": 4,
+      "episode": 8,
+      "netflix_episode_id": 82170816,
+      "nf_season": 4,
+      "nf_episode": 8,
+      "nf_title_en": "So Long, Farewell…",
+      "tmdb_name_en": "So Long, Farewell...",
+      "tmdb_air_date": "2005-11-18",
+      "ar_name": "إلى اللقاء، وداعًا...",
+      "ar_overview": "مع اقتراب مغادرة \"هانا\" إلى \"مينيسوتا\"، تضطرّ \"آمي\" و\"برايت\" إلى مواجهة الوداع الصعب. ويخوض \"آندي\" و\"الدكتور أبوت\" تجربة القفز المظلي معًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1950,
+      "season": 4,
+      "episode": 9,
+      "netflix_episode_id": 82170817,
+      "nf_season": 4,
+      "nf_episode": 9,
+      "nf_title_en": "Getting to Know You",
+      "tmdb_name_en": "Getting to Know You",
+      "tmdb_air_date": "2005-12-08",
+      "ar_name": "التعرّف إليك أكثر",
+      "ar_overview": "تتبدد مخاوف \"إيفرام\" من أنّ \"آمي\" تعتبره مجرد صديق، بينما يظل \"آندي\" قلقًا من احتمال أن تنجرف \"ديليا\" نحو رفقة سيئة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1950,
+      "season": 4,
+      "episode": 10,
+      "netflix_episode_id": 82170818,
+      "nf_season": 4,
+      "nf_episode": 10,
+      "nf_title_en": "Ghosts",
+      "tmdb_name_en": "Ghosts",
+      "tmdb_air_date": "2006-03-09",
+      "ar_name": "غموض",
+      "ar_overview": "بعد الليلة التي قضياها معًا، يحاول \"إيفرام\" و\"آمي\" فهم طبيعة علاقتهما الجديدة، وتكتشف \"نينا\" سرّ \"جيك\"، بينما يرى \"آندي\" نفسه من منظور مختلف.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1950,
+      "season": 4,
+      "episode": 11,
+      "netflix_episode_id": 82170819,
+      "nf_season": 4,
+      "nf_episode": 11,
+      "nf_title_en": "Lost and Found",
+      "tmdb_name_en": "Lost and Found",
+      "tmdb_air_date": "2006-03-16",
+      "ar_name": "ضياع وعودة",
+      "ar_overview": "تتطوع \"آمي\" في \"تنظيم الأبوة المخططة\"، لكن \"هانا\" لا ترحب بذلك. وفي هذه الأثناء، يتلقى \"إيفرام\" خبرًا مأساويًا عن معلمه في العزف على البيانو.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1950,
+      "season": 4,
+      "episode": 12,
+      "netflix_episode_id": 82170820,
+      "nf_season": 4,
+      "nf_episode": 12,
+      "nf_title_en": "You're a Good Man, Andy Brown",
+      "tmdb_name_en": "You're a Good Man, Andy Brown",
+      "tmdb_air_date": "2006-03-23",
+      "ar_name": "أندي براون، أنت رجل طيب",
+      "ar_overview": "تشعر \"نينا\" بالإرهاق أثناء رعايتها لـ\"جيك\" بعد عودته إلى المنزل، بينما يقدّم \"إيفرام\" الدعم إلى \"كايل\" لاستعادة التواصل مع والده الذي تجنّبه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1950,
+      "season": 4,
+      "episode": 13,
+      "netflix_episode_id": 82170821,
+      "nf_season": 4,
+      "nf_episode": 13,
+      "nf_title_en": "An Ounce of Prevention",
+      "tmdb_name_en": "An Ounce of Prevention",
+      "tmdb_air_date": "2006-03-30",
+      "ar_name": "درهم وقاية",
+      "ar_overview": "يجد \"آندي\" نفسه في موقف صعب عندما تطلب منه مراهقة إجراء استئصال وقائي للثدي، وتحاول \"هانا\" إبقاء الأمور ممتعة في علاقتها مع \"برايت\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1950,
+      "season": 4,
+      "episode": 14,
+      "netflix_episode_id": 82170822,
+      "nf_season": 4,
+      "nf_episode": 14,
+      "nf_title_en": "Across the Lines",
+      "tmdb_name_en": "Across the Lines",
+      "tmdb_air_date": "2006-04-06",
+      "ar_name": "على الجانب الآخر",
+      "ar_overview": "يشهد \"جيك\" و\"آندي\" حادث قيادة تحت تأثير الكحول لكنه يثير خلافًا بينهما حول ضرورة إبلاغ الشرطة، بينما تتعرّف \"هانا\" على أصدقاء \"آمي\" في الجامعة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1950,
+      "season": 4,
+      "episode": 15,
+      "netflix_episode_id": 82170823,
+      "nf_season": 4,
+      "nf_episode": 15,
+      "nf_title_en": "The Land of Confusion",
+      "tmdb_name_en": "The Land of Confusion",
+      "tmdb_air_date": "2006-04-24",
+      "ar_name": "أرض الارتباك",
+      "ar_overview": "يقابل \"إيفرام\" عازف بيانو يساعده على إعادة النظر في حياته، وتكشف \"نينا\" لـ\"آندي\" أنها مستعدة لعلاقة جدّية مع \"جيك\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1950,
+      "season": 4,
+      "episode": 16,
+      "netflix_episode_id": 82170824,
+      "nf_season": 4,
+      "nf_episode": 16,
+      "nf_title_en": "Truth…",
+      "tmdb_name_en": "Truth...",
+      "tmdb_air_date": "2006-05-01",
+      "ar_name": "الحقيقة...",
+      "ar_overview": "بينما يطلق \"إيفرام\" و\"آمي\" غضبهما على \"برايت\" بسبب سلوكه تجاه \"هانا\"، تكتشف وكالة التبني خداعًا في طلب عائلة \"أبوت\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1950,
+      "season": 4,
+      "episode": 17,
+      "netflix_episode_id": 82170825,
+      "nf_season": 4,
+      "nf_episode": 17,
+      "nf_title_en": "All The Lonely People",
+      "tmdb_name_en": "All the Lonely People",
+      "tmdb_air_date": "2006-05-08",
+      "ar_name": "كل الذين يشعرون بالوحدة",
+      "ar_overview": "بعد طرده من كلية الطب، يغرق \"ريد\" في صعوبات التكيف مع الأمر ويُقدم على قرار مأساوي. أمّا \"نينا\"، فتحاول استكشاف مشاعرها تجاه \"آندي\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1950,
+      "season": 4,
+      "episode": 18,
+      "netflix_episode_id": 82170826,
+      "nf_season": 4,
+      "nf_episode": 18,
+      "nf_title_en": "Enjoy The Ride",
+      "tmdb_name_en": "Enjoy the Ride",
+      "tmdb_air_date": "2006-05-15",
+      "ar_name": "استمتع بالرحلة",
+      "ar_overview": "يشعر \"برايت\" بالغيرة عندما تخرج \"هانا\" في موعد مزدوج مع رجل آخر، ويتعين على \"نينا\" اتخاذ قرار مهم عندما يطلب منها \"جيك\" الانتقال إلى \"كاليفورنيا\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1950,
+      "season": 4,
+      "episode": 19,
+      "netflix_episode_id": 82170827,
+      "nf_season": 4,
+      "nf_episode": 19,
+      "nf_title_en": "Reckoning",
+      "tmdb_name_en": "Reckoning",
+      "tmdb_air_date": "2006-05-22",
+      "ar_name": "إعادة حساب",
+      "ar_overview": "يظهر زائر غير متوقع في منزل عائلة \"براون\" ويصدم بحضوره الجميع، بينما يتحول احتفال \"برايت\" بعيد ميلاده الحادي والعشرين إلى حادثة خطيرة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1950,
+      "season": 4,
+      "episode": 20,
+      "netflix_episode_id": 82170828,
+      "nf_season": 4,
+      "nf_episode": 20,
+      "nf_title_en": "Goodbye, Love",
+      "tmdb_name_en": "Goodbye, Love",
+      "tmdb_air_date": "2006-05-29",
+      "ar_name": "وداعًا أحبائي",
+      "ar_overview": "بينما يغرق سكان البلدة في حالة حداد على جارهم المحبوب، تدفع أحزان \"آمي\" بها إلى إعادة تقييم حياتها. ويكشف \"إيفرام\" لـ\"نينا\" عن مشاعر \"آندي\" قبل مغادرتها المدينة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1950,
+      "season": 4,
+      "episode": 21,
+      "netflix_episode_id": 82170829,
+      "nf_season": 4,
+      "nf_episode": 21,
+      "nf_title_en": "Foreverwood, part 1",
+      "tmdb_name_en": "Foreverwood (1)",
+      "tmdb_air_date": "2006-06-05",
+      "ar_name": "إيفروود: الجزء 1",
+      "ar_overview": "تجوب \"نينا\" منزل \"آندي\" خلسة بحثًا عن خاتم الخطوبة. وفي حفل بلوغ \"ديليا\"، تدرك \"آمي\" مشاعرها الحقيقية تجاه \"إيفرام\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1950,
+      "season": 4,
+      "episode": 22,
+      "netflix_episode_id": 82170830,
+      "nf_season": 4,
+      "nf_episode": 22,
+      "nf_title_en": "Foreverwood, part 2",
+      "tmdb_name_en": "Foreverwood (2)",
+      "tmdb_air_date": "2006-06-05",
+      "ar_name": "إيفروود: الجزء 2",
+      "ar_overview": "يسافر \"آندي\" لحل مسألة من ماضيه، بينما يواجه \"برايت\" احتمال رحيل \"هانا\"، وتتخذ \"آمي\" قرارًا مصيريًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

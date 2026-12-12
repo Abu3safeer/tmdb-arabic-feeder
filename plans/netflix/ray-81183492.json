@@ -1,0 +1,109 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "ray-81183492",
+  "netflix_id": "81183492",
+  "netflix_title_en": "Ray",
+  "netflix_title_ar": "",
+  "tmdb_tv": 126829,
+  "tmdb_name": "Ray",
+  "tmdb_popularity": 3.9258,
+  "tmdb_genres": [
+    "Drama"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:07:48+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 4,
+    "disagree": 0,
+    "comparable": 4,
+    "pairs": 4,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 4,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 4,
+    "mapped": 4
+  },
+  "entries": [
+    {
+      "tmdb_tv": 126829,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81187447,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Forget Me Not",
+      "tmdb_name_en": "Forget Me Not",
+      "tmdb_air_date": "2021-06-25",
+      "ar_name": "لا تنسوني",
+      "ar_overview": "رجل أعمال ناجح لا ندّ له يفتخر دائمًا بذاكرته النشطة… إلى أن يلتقي بامرأة لا يستطيع تذكّرها، فيغرق في دوامة من الشكّ وعدم الثقة في النفس.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 126829,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81187445,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Bahrupiya",
+      "tmdb_name_en": "Bahrupiya",
+      "tmdb_air_date": "2021-06-25",
+      "ar_name": "المحتال",
+      "ar_overview": "يبدأ فنّان تجميل خجول في صنع أعضاء اصطناعية واستخدامها للانتقام من أشخاص يشعر أنّهم ظلموه… فهل تصبح أقنعته درعًا له أو سببًا في هلاكه؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 126829,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81187449,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Hungama Hai Kyon Barpa",
+      "tmdb_name_en": "Hungama Hai Kyon Barpa",
+      "tmdb_air_date": "2021-06-25",
+      "ar_name": "لمَ كلّ هذه المُشاحنات؟",
+      "ar_overview": "عندما يلتقي مغنٍّ مُصاب بداء السرقة صدفةً بأحد ضحايا سرقاته بعد عدّة سنوات، فإنّ محاولته للتكفير عن خطاياه لا تسير كما خُطّط لها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 126829,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81187448,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Spotlight",
+      "tmdb_name_en": "Spotlight",
+      "tmdb_air_date": "2021-06-25",
+      "ar_name": "تحت الأضواء",
+      "ar_overview": "يعاني ممثّل مشهور لكنّه يفتقر إلى الحسّ الإبداعي من تزايد شعوره بعدم الأمان بعدما تسطع هالة أيقونة أخرى وتهدّد بأفول نجمه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

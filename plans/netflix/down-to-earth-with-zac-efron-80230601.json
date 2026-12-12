@@ -1,0 +1,325 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "down-to-earth-with-zac-efron-80230601",
+  "netflix_id": "80230601",
+  "netflix_title_en": "Down to Earth with Zac Efron",
+  "netflix_title_ar": "",
+  "tmdb_tv": 105288,
+  "tmdb_name": "Down to Earth with Zac Efron",
+  "tmdb_popularity": 5.6587,
+  "tmdb_genres": [
+    "Documentary"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:06:21+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 16,
+    "disagree": 0,
+    "comparable": 16,
+    "pairs": 16,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 16,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 16,
+    "mapped": 16
+  },
+  "entries": [
+    {
+      "tmdb_tv": 105288,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 80230581,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Iceland",
+      "tmdb_name_en": "Iceland",
+      "tmdb_air_date": "2020-07-10",
+      "ar_name": "آيسلندا",
+      "ar_overview": "أثناء الاطّلاع على جهود \"آيسلندا\" لاستغلال مصادر الطاقة المتجددة، ينغمس \"زاك\" و\"ديرين\" في منتجع صحي ويجربان لحم الرنة ويشاهدان عجائب طبيعية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 105288,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 80230583,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "France",
+      "tmdb_name_en": "France",
+      "tmdb_air_date": "2020-07-10",
+      "ar_name": "فرنسا",
+      "ar_overview": "قبل التوجّه إلى \"باريس\" للتعرف إلى نظام ماء الصنبور، ينضم \"زاك\" إلى \"آنا كيندريك\" في درس عن الماء يقدمه خبير في تذوّق الماء في \"لوس أنجلوس\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 105288,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 80230584,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Costa Rica",
+      "tmdb_name_en": "Costa Rica",
+      "tmdb_air_date": "2020-07-10",
+      "ar_name": "كوستاريكا",
+      "ar_overview": "يجرب \"زاك\" و\"ديرين\" الحياة في قرية ساحرة صديقة للبيئة تهدف لترك أقل أثر سيئ عليها، ويزوران مأوى حياة برية، ويستمتعان برحلة تزحلق على الحبال.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 105288,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 80230585,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Sardinia",
+      "tmdb_name_en": "Sardinia",
+      "tmdb_air_date": "2020-07-10",
+      "ar_name": "سردينيا",
+      "ar_overview": "على متن جزيرة تتباهى بعدد ملحوظ من المعمّرين المئويين، يعيد \"زاك\" النظر في فكرته عن التغذية متسائلًا عن سرّ طول عمر سكّانها وصحّتهم الجيدة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 105288,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 80230586,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Lima",
+      "tmdb_name_en": "Lima",
+      "tmdb_air_date": "2020-07-10",
+      "ar_name": "ليما",
+      "ar_overview": "عقب دورة مكثفة عن زراعة التفاح، يتوجه \"زاك\" و\"ديرين\" إلى \"بيرو\" لاكتشاف عالم حفظ البطاطا بالبرودة والقرصنة الحيوية ورياضة التزلج على الرمال.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 105288,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 80230580,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "Puerto Rico",
+      "tmdb_name_en": "Puerto Rico",
+      "tmdb_air_date": "2020-07-10",
+      "ar_name": "بورتوريكو",
+      "ar_overview": "في أعقاب إعصار \"ماريا\" المدمّر، يستكشف \"زاك\" مجال الاستدامة في المنطقة، حيث يلتقي بالطاهي \"خوسيه أندريس\"، ويحلب عنزة، ويتناول طبق \"سيبيتشي\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 105288,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 80230582,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "London",
+      "tmdb_name_en": "London",
+      "tmdb_air_date": "2020-07-10",
+      "ar_name": "لندن",
+      "ar_overview": "بعد خوضه تجربة تربية النحل على سطح أحد مباني مدينة \"نيويورك\"، يتفقّد \"زاك\" جهود مكافحة التلوث في \"لندن\"، من الجدران الخضراء حتى جمع القمامة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 105288,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 80230587,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "Iquitos",
+      "tmdb_name_en": "Iquitos",
+      "tmdb_air_date": "2020-07-10",
+      "ar_name": "إكيتوس",
+      "ar_overview": "يعزّز \"زاك\" جهازه المناعي في غابة \"الأمازون\" المطيرة قبل تسلّق نخلة، ويستكشف سياحة نبتة \"الأياواسكا\" ويُراقب عشاءه يتلوّى في طبق.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 105288,
+      "season": 2,
+      "episode": 1,
+      "netflix_episode_id": 81383161,
+      "nf_season": 2,
+      "nf_episode": 1,
+      "nf_title_en": "Habitat Conservation",
+      "tmdb_name_en": "Habitat Conservation",
+      "tmdb_air_date": "2022-11-11",
+      "ar_name": "حفظ الموائل",
+      "ar_overview": "من \"سيدني\" إلى \"الجبال الزرقاء العظيمة\"، يلتقي \"زاك\" و\"ديرين\" بمحاربين بيئيين رائدين لمعرفة معلومات عن المناطق المحمية والحفاظ على المواطن.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 105288,
+      "season": 2,
+      "episode": 2,
+      "netflix_episode_id": 81383162,
+      "nf_season": 2,
+      "nf_episode": 2,
+      "nf_title_en": "Regenerative Agriculture",
+      "tmdb_name_en": "Regenerative Agriculture",
+      "tmdb_air_date": "2022-11-11",
+      "ar_name": "الزراعة المتجددة",
+      "ar_overview": "لا يأبه \"زاك\" و\"ديرين\" أن تتّسخ أيديهما من العمل أثناء استكشاف منهج طبيعي للزراعة عبر الزراعة المتجدّدة وإنتاج الطعام العضوي.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 105288,
+      "season": 2,
+      "episode": 3,
+      "netflix_episode_id": 81383163,
+      "nf_season": 2,
+      "nf_episode": 3,
+      "nf_title_en": "Great Barrier Reef",
+      "tmdb_name_en": "Great Barrier Reef",
+      "tmdb_air_date": "2022-11-11",
+      "ar_name": "الحيد المرجاني العظيم",
+      "ar_overview": "على طول خطّ الساحل، ينطلق \"زاك\" و\"ديرين\" في رحلة بحث عميقة لاستكشاف تقنيات ترميم الشعاب المرجانية التي تدعم نظامًا بيئيًّا واسعًا تحت الماء.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 105288,
+      "season": 2,
+      "episode": 4,
+      "netflix_episode_id": 81383167,
+      "nf_season": 2,
+      "nf_episode": 4,
+      "nf_title_en": "Torres Strait",
+      "tmdb_name_en": "Torres Strait",
+      "tmdb_air_date": "2022-11-11",
+      "ar_name": "مضيق توريس",
+      "ar_overview": "يختبر \"زاك\" و\"ديرين\" مهاراتهما في الطهي في \"ملبورن\" قبل الاتجاه إلى جزر مضيق \"توريس\" لفهم تأثير ارتفاع منسوب البحر.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 105288,
+      "season": 2,
+      "episode": 5,
+      "netflix_episode_id": 81383165,
+      "nf_season": 2,
+      "nf_episode": 5,
+      "nf_title_en": "Waste",
+      "tmdb_name_en": "Waste",
+      "tmdb_air_date": "2022-11-11",
+      "ar_name": "النفايات",
+      "ar_overview": "أثناء البحث عن طرق لتقليل انبعاثات الكربون، يزور \"زاك\" و\"ديرين\" منزلًا يحقق الاكتفاء الذاتي وأعمالًا تجارية أخرى تتطوّر لتقليل النفايات.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 105288,
+      "season": 2,
+      "episode": 6,
+      "netflix_episode_id": 81383166,
+      "nf_season": 2,
+      "nf_episode": 6,
+      "nf_title_en": "Wildfire",
+      "tmdb_name_en": "Wildfire",
+      "tmdb_air_date": "2022-11-11",
+      "ar_name": "حرائق الغابات",
+      "ar_overview": "في أعقاب موسم من حرائق الغابات المأساوية، يعرف \"زاك\" و\"ديرين\" أكثر عن الجهود المبذولة لإعادة تأهيل تعداد الحياة البرّية والماشية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 105288,
+      "season": 2,
+      "episode": 7,
+      "netflix_episode_id": 81383164,
+      "nf_season": 2,
+      "nf_episode": 7,
+      "nf_title_en": "Aboriginal Voices",
+      "tmdb_name_en": "Aboriginal Voice",
+      "tmdb_air_date": "2022-11-11",
+      "ar_name": "أصوات السكّان الأصليين",
+      "ar_overview": "يعرض قائدو مجتمعات السكّان الأصليين وممثلوها لـ\"زاك\" و\"ديرين\" كيف تعيش ثقافاتهم لحماية الأرض والحفاظ عليها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 105288,
+      "season": 2,
+      "episode": 8,
+      "netflix_episode_id": 81383168,
+      "nf_season": 2,
+      "nf_episode": 8,
+      "nf_title_en": "Eco Innovators",
+      "tmdb_name_en": "Eco Innovators",
+      "tmdb_air_date": "2022-11-11",
+      "ar_name": "مبتكرون بيئيون",
+      "ar_overview": "يلتقي \"زاك\" و\"ديرين\" بالمبتكرين البيئيين الذين أوجدوا طرقًا فريدة رخيصة التكلفة للتعامل مع مشكلات معقّدة والمساعدة في علاج البيئة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

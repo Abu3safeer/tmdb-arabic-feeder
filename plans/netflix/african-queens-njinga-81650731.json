@@ -1,0 +1,109 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "african-queens-njinga-81650731",
+  "netflix_id": "81650731",
+  "netflix_title_en": "African Queens: Njinga",
+  "netflix_title_ar": "",
+  "tmdb_tv": 218804,
+  "tmdb_name": "African Queens: Njinga",
+  "tmdb_popularity": 2.6251,
+  "tmdb_genres": [
+    "Documentary"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:09:54+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 4,
+    "disagree": 0,
+    "comparable": 4,
+    "pairs": 4,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 4,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 4,
+    "mapped": 4
+  },
+  "entries": [
+    {
+      "tmdb_tv": 218804,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81459059,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Death of a King",
+      "tmdb_name_en": "Death of a King",
+      "tmdb_air_date": "2023-02-15",
+      "ar_name": "موت ملك",
+      "ar_overview": "في مملكة \"ندونغو\"، يصبح الملك مستهدفًا بينما تتزايد قوة المعارضة. ومع انقسام الولاءات في البيت الملكي، تبحث \"نزينغا\" عن حليف جديد بمفردها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 218804,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81459060,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Power is Not Given",
+      "tmdb_name_en": "Power Is Not Given",
+      "tmdb_air_date": "2023-02-15",
+      "ar_name": "السُلطة لا تُمنح",
+      "ar_overview": "يطلب \"مباندي\" اليائس مساعدة \"نزينغا\" التي تحاول إرساء السلام مع \"البرتغال\". وبعد موت مباغت، تتبوأ \"نزينغا\" منصبًا محوريًّا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 218804,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81459061,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "The Blood Oath",
+      "tmdb_name_en": "The Blood Oath",
+      "tmdb_air_date": "2023-02-15",
+      "ar_name": "قسَم الدم",
+      "ar_overview": "مع اعتلائها للعرش، يتعيّن على \"نزينغا\" أن تنمّي جيشها وترسّخ سُلطتها... فيما تقودها حاجتها للموارد إلى التضحية وعقد صفقة مع عدو سابق.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 218804,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81459062,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Legacy",
+      "tmdb_name_en": "Legacy",
+      "tmdb_air_date": "2023-02-15",
+      "ar_name": "إرث",
+      "ar_overview": "تزداد حدّة التوتر بينما تتفاوض \"نزينغا\" مع سُلطة أوروبية لإنقاذ عائلتها، فيما تسعى في سبيل تأسيس مملكة مستقلة والاعتراف بها كملكة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

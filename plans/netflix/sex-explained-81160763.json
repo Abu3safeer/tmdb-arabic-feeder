@@ -1,0 +1,127 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "sex-explained-81160763",
+  "netflix_id": "81160763",
+  "netflix_title_en": "Sex, Explained",
+  "netflix_title_ar": "",
+  "tmdb_tv": 96815,
+  "tmdb_name": "Sex, Explained",
+  "tmdb_popularity": 5.1173,
+  "tmdb_genres": [
+    "Documentary"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:07:43+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 5,
+    "disagree": 0,
+    "comparable": 5,
+    "pairs": 5,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 5,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 5,
+    "mapped": 5
+  },
+  "entries": [
+    {
+      "tmdb_tv": 96815,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81062194,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Sexual Fantasies",
+      "tmdb_name_en": "Sexual Fantasies",
+      "tmdb_air_date": "2020-01-02",
+      "ar_name": "التخيّلات الجنسية",
+      "ar_overview": "لست وحدك مَن تراوده تخيّلات جنسية مثيرة، فمن المحتمل أن تنحصر رغباتك في واحد من بين ثلاثة أحداث مثيرة... فهل أثرنا اهتمامك؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 96815,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81062193,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Attraction",
+      "tmdb_name_en": "Attraction",
+      "tmdb_air_date": "2020-01-02",
+      "ar_name": "الانجذاب",
+      "ar_overview": "هل تفضّل طرازًا معينًا من الأشخاص أو ربما أكثر من طراز؟ اكتشف ما يحدث حين تنجذب لشخص ما جنسيًّا، وتعرّف على العوامل المسبّبة لهذه الأحاسيس.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 96815,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81062195,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Birth Control",
+      "tmdb_name_en": "Birth Control",
+      "tmdb_air_date": "2020-01-02",
+      "ar_name": "تحديد النسل",
+      "ar_overview": "ظهرت وسائل تحديد النسل منذ آلاف السنين، ولكن الوضع لم يتحسّن... فرغم حبوب منع الحمل واللولب الرحمي، لا يزال الأمر يمثّل تحدّيًا كبيرًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 96815,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81062196,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Fertility",
+      "tmdb_name_en": "Fertility",
+      "tmdb_air_date": "2020-01-02",
+      "ar_name": "الخصوبة",
+      "ar_overview": "بالتأكيد تعلمون من أين يأتي الأطفال! ولكن لمَ لا يزال الكثير من الناس يعانون لإنجاب طفل رغم أن التقدّم الطبي يتيح خيارات تناسلية أفضل وأكثر؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 96815,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 81062197,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Childbirth",
+      "tmdb_name_en": "Childbirth",
+      "tmdb_air_date": "2020-01-02",
+      "ar_name": "الولادة",
+      "ar_overview": "في أفضل الأحوال، تكون معجزة الولادة تجربة عسيرة بما يسبقها من آلام مخاض وما يعقبها من صدمات نفسية، فما سبب صعوبتها؟ وكيف يمكن تخفيف مشقّتها؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

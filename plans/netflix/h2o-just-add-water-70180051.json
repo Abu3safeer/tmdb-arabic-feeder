@@ -1,0 +1,975 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "h2o-just-add-water-70180051",
+  "netflix_id": "70180051",
+  "netflix_title_en": "H2O: Just Add Water",
+  "netflix_title_ar": "",
+  "tmdb_tv": 2260,
+  "tmdb_name": "H2O: Just Add Water",
+  "tmdb_popularity": 23.2502,
+  "tmdb_genres": [
+    "Drama",
+    "Family",
+    "Sci-Fi & Fantasy"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:04:12+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 52,
+    "disagree": 0,
+    "comparable": 52,
+    "pairs": 52,
+    "method": "season_episode"
+  },
+  "stats": {
+    "to_fill": 52,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 52,
+    "mapped": 52
+  },
+  "entries": [
+    {
+      "tmdb_tv": 2260,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 70116372,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Metamorphosis",
+      "tmdb_name_en": "Metamorphosis",
+      "tmdb_air_date": "2006-07-07",
+      "ar_name": "التحوّل الجذريّ",
+      "ar_overview": "تكتشف ثلاث مراهقات كهفًا تحت الماء على \"جزيرة ماكو\"، ويتحوّلن تحوّلاً سحريًّا.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 2260,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 70116373,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Pool Party",
+      "tmdb_name_en": "Pool Party",
+      "tmdb_air_date": "2006-07-14",
+      "ar_name": "حفلة مسبح",
+      "ar_overview": "تحاول الفتيات إخفاء سر امتلاكهن لأذيال سمك ولكن حين تنظم \"ميريام\" عضوة المجتمع البارزة حفلة مسبح، كل ما يمكنهن فعله هو أن يبتعدن عن الماء.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 2260,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 70116374,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Catch of the Day",
+      "tmdb_name_en": "Catch of the Day",
+      "tmdb_air_date": "2006-07-21",
+      "ar_name": "صيد اليوم",
+      "ar_overview": "حين تعلم الفتيات أن سلاحف البحر تعلق في الشباك، تنطلق \"ريكي\" و\"إيما\" لإنقاذها، ولكنّ الصيّادين يظنّون أنّهم يواجهون مشكلة مع أسماك القرش.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 2260,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 70116375,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Party Girls",
+      "tmdb_name_en": "Party Girls",
+      "tmdb_air_date": "2006-07-28",
+      "ar_name": "فتيات الحفل",
+      "ar_overview": "فيما تقرّر \"إيما\" إقامة حفل مبيتها السنويّ، تتّجه \"إيما\" إلى \"جزيرة ماكو\" بحثًا عن دليل.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 2260,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 70116376,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Something Fishy",
+      "tmdb_name_en": "Something Fishy",
+      "tmdb_air_date": "2006-08-04",
+      "ar_name": "شيء مريب",
+      "ar_overview": "حين تحصل شقيقة \"كليو\" الصغيرة على مذكّراتها، تهدّد بفضح سرّ الصديقات الثلاث.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 2260,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 70116377,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "Young Love",
+      "tmdb_name_en": "Young Love",
+      "tmdb_air_date": "2006-08-11",
+      "ar_name": "الحبّ اليافع",
+      "ar_overview": "يُزهر الحبّ في قلب شقيق \"إيما\" الصغير، \"إليوت\"، حين يُنقَذ من الغرق.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 2260,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 70116378,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "Moon Spell",
+      "tmdb_name_en": "Moon Spell",
+      "tmdb_air_date": "2006-08-18",
+      "ar_name": "تعويذة القمر",
+      "ar_overview": "تُحذِّر امرأة غامضة \"كليو\" من الاقتراب من الماء، وتنصحها بتجنّب النظر إلى القمر المكتمل.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 2260,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 70116379,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "The Denman Affair",
+      "tmdb_name_en": "The Denman Affair",
+      "tmdb_air_date": "2006-08-25",
+      "ar_name": "معضلة دينمان",
+      "ar_overview": "حين يقبل \"لويس\" بوظيفة مساعد أبحاث لعالمة أحياء مائية ذائعة الصيت، تخشى الفتيات من أن يبوح بسرّهنّ عن غير قصد.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 2260,
+      "season": 1,
+      "episode": 9,
+      "netflix_episode_id": 70116380,
+      "nf_season": 1,
+      "nf_episode": 9,
+      "nf_title_en": "Dangerous Waters",
+      "tmdb_name_en": "Dangerous Waters",
+      "tmdb_air_date": "2006-09-01",
+      "ar_name": "المأزق",
+      "ar_overview": "حينما تحاول \"ريكي\" صيد سمكة لأجل \"كليو\"، توافق على عرض عمل من مربّي أسماك يتطلّب جمع السمك النادر، ويتّضح أنّ الأمر ليس كما يبدو عليه.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 2260,
+      "season": 1,
+      "episode": 10,
+      "netflix_episode_id": 70116381,
+      "nf_season": 1,
+      "nf_episode": 10,
+      "nf_title_en": "The Camera Never Lies",
+      "tmdb_name_en": "The Camera Never Lies",
+      "tmdb_air_date": "2006-09-08",
+      "ar_name": "الكاميرا لا تكذب أبدًا",
+      "ar_overview": "تشارك الفتيات في مسابقة أفلام تدور حول الأبطال، لكنّ موضوعها البطوليّ يُثير الجدال بين الصديقات.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 2260,
+      "season": 1,
+      "episode": 11,
+      "netflix_episode_id": 70116382,
+      "nf_season": 1,
+      "nf_episode": 11,
+      "nf_title_en": "Sink or Swim",
+      "tmdb_name_en": "Sink or Swim",
+      "tmdb_air_date": "2006-09-15",
+      "ar_name": "اغرق أو اسبح",
+      "ar_overview": "يطلب نجم ركوب أمواج محليّ من \"إيما\" أن تكون مدرّبته في السباحة، لكنّها تتردّد تجاه الخوض في هذا الدور بسبب سرّها.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 2260,
+      "season": 1,
+      "episode": 12,
+      "netflix_episode_id": 70116383,
+      "nf_season": 1,
+      "nf_episode": 12,
+      "nf_title_en": "The Siren Effect",
+      "tmdb_name_en": "The Siren Effect",
+      "tmdb_air_date": "2006-09-22",
+      "ar_name": "تأثير حوريّات البحر",
+      "ar_overview": "مع قرب اكتمال القمر، تستعرض \"كليو\" صوتها الشجيّ وتغنّي أغنية حوريّات البحر، فتصيب جميع شباب البلدة بالذهول.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 2260,
+      "season": 1,
+      "episode": 13,
+      "netflix_episode_id": 70116384,
+      "nf_season": 1,
+      "nf_episode": 13,
+      "nf_title_en": "Shipwrecked",
+      "tmdb_name_en": "Shipwrecked",
+      "tmdb_air_date": "2006-09-29",
+      "ar_name": "حطام السفينة",
+      "ar_overview": "تُصرّ الآنسة \"تشاذيم\" على استعادة قطعة ثمينة من الكنز، لكنّ المهمّة تودي بها إلى حالة صحّيّة طارئة.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 2260,
+      "season": 1,
+      "episode": 14,
+      "netflix_episode_id": 70116385,
+      "nf_season": 1,
+      "nf_episode": 14,
+      "nf_title_en": "Surprise!",
+      "tmdb_name_en": "Surprise!",
+      "tmdb_air_date": "2006-10-06",
+      "ar_name": "مفاجأة!",
+      "ar_overview": "تواجه \"كليو\" حفل عيد ميلاد آخر يقيمه لها والدها، وينطلق \"زاين\" لمعرفة هويّة الكائن البحريّ الذي يعتقد بأنّه أنقذ حياته.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 2260,
+      "season": 1,
+      "episode": 15,
+      "netflix_episode_id": 70116386,
+      "nf_season": 1,
+      "nf_episode": 15,
+      "nf_title_en": "The Big Chill",
+      "tmdb_name_en": "The Big Chill",
+      "tmdb_air_date": "2006-10-13",
+      "ar_name": "التجمد الهائل",
+      "ar_overview": "حين تتولّى \"إيما\" مسؤولية المقهى في نهاية الأسبوع، تقاسي موظّفتها الجديدة \"ريكي\" الأمرّين في التأقلم على أسلوبها في الإدارة.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 2260,
+      "season": 1,
+      "episode": 16,
+      "netflix_episode_id": 70116387,
+      "nf_season": 1,
+      "nf_episode": 16,
+      "nf_title_en": "Lovesick",
+      "tmdb_name_en": "Lovesick",
+      "tmdb_air_date": "2006-10-20",
+      "ar_name": "لوعة الحبّ",
+      "ar_overview": "يُتابع \"زاين\" بحثه عن منقذه البحريّ. وفي الوقت نفسه، تتوصّل أسرة \"كليو\" وأصدقاؤها إلى قناعة بأنّ لها حبيبًا سرّيًّا.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 2260,
+      "season": 1,
+      "episode": 17,
+      "netflix_episode_id": 70116388,
+      "nf_season": 1,
+      "nf_episode": 17,
+      "nf_title_en": "Under the Weather",
+      "tmdb_name_en": "Under the Weather",
+      "tmdb_air_date": "2006-10-27",
+      "ar_name": "وعكة صحية",
+      "ar_overview": "في يوم اختبار مهمّ لمادّة الأحياء، تُجبر عاصفة رعديّة الفتيات على التظاهر بالمرض لئلّا يذهبنَ إلى المدرسة.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 2260,
+      "season": 1,
+      "episode": 18,
+      "netflix_episode_id": 70116389,
+      "nf_season": 1,
+      "nf_episode": 18,
+      "nf_title_en": "Bad Moon Rising",
+      "tmdb_name_en": "Bad Moon Rising",
+      "tmdb_air_date": "2006-11-03",
+      "ar_name": "قمر سيئ في الأفق",
+      "ar_overview": "بسبب التحقيقات التي يجريها، يكتشف \"زاين\" \"جزيرة ماكو\"، حيث يصادف وجهًا يألفه.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 2260,
+      "season": 1,
+      "episode": 19,
+      "netflix_episode_id": 70116390,
+      "nf_season": 1,
+      "nf_episode": 19,
+      "nf_title_en": "Hurricane Angela",
+      "tmdb_name_en": "Hurricane Angela",
+      "tmdb_air_date": "2006-11-10",
+      "ar_name": "أنجيلا المتهورة الجامحة",
+      "ar_overview": "أثناء زيارتها، يتّضح أنّ \"أنجيلا\" قريبة \"كليو\" ما هي إلاّ طفلة جامحة متعطّشة إلى المرح في الماء.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 2260,
+      "season": 1,
+      "episode": 20,
+      "netflix_episode_id": 70116391,
+      "nf_season": 1,
+      "nf_episode": 20,
+      "nf_title_en": "Hook, Line and Sinker",
+      "tmdb_name_en": "Hook, Line and Sinker",
+      "tmdb_air_date": "2006-11-17",
+      "ar_name": "ثقة عمياء",
+      "ar_overview": "حين يدخل \"لويس\" في مسابقة صيد للسمك، تعود خطّة \"كليو\" لمساعدته على الفوز بأثر عكسيّ.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 2260,
+      "season": 1,
+      "episode": 21,
+      "netflix_episode_id": 70116392,
+      "nf_season": 1,
+      "nf_episode": 21,
+      "nf_title_en": "Red Herring",
+      "tmdb_name_en": "Red Herring",
+      "tmdb_air_date": "2006-11-24",
+      "ar_name": "التضليل",
+      "ar_overview": "تصبغ \"إيما\" شعرها بلون جديد وجريء، وتقود أسطورة المخلوق البحريّ \"زاين\" إلى منزل الآنسة \"تشاذيم\" القديم.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 2260,
+      "season": 1,
+      "episode": 22,
+      "netflix_episode_id": 70116393,
+      "nf_season": 1,
+      "nf_episode": 22,
+      "nf_title_en": "Fish Out of Water",
+      "tmdb_name_en": "Fish Out Of Water",
+      "tmdb_air_date": "2006-12-01",
+      "ar_name": "موقف صعب",
+      "ar_overview": "حالما تكتشف \"كليو\" و\"إيما\" علاقة \"ريكي\" العاطفيّة الجديدة، يتعيّن عليها أن تتّخذ قرارًا صعبًا.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 2260,
+      "season": 1,
+      "episode": 23,
+      "netflix_episode_id": 70116394,
+      "nf_season": 1,
+      "nf_episode": 23,
+      "nf_title_en": "In Too Deep",
+      "tmdb_name_en": "In Too Deep",
+      "tmdb_air_date": "2006-12-08",
+      "ar_name": "التورط",
+      "ar_overview": "يعجز \"زاين\" عن فهم سبب رغبة \"ريكي\" الملحّة للحصول على القلادة التي لمحتها في محل المجوهرات والتي تشبه قلادة \"كليو\" إلى حد كبير.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 2260,
+      "season": 1,
+      "episode": 24,
+      "netflix_episode_id": 70116395,
+      "nf_season": 1,
+      "nf_episode": 24,
+      "nf_title_en": "Love Potion #9",
+      "tmdb_name_en": "Love Potion #9",
+      "tmdb_air_date": "2006-12-15",
+      "ar_name": "جرعة الحب السحرية #9",
+      "ar_overview": "تأمل \"إيما\" و\"كليو\" في أن يطلب \"بايرون\" و\"لويس\" مرافقتهما إلى حفل المدرسة الراقص. وأثناء هذا، يبتكر \"لويس\" تركيبة خاصّة للفتيات.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 2260,
+      "season": 1,
+      "episode": 25,
+      "netflix_episode_id": 70116396,
+      "nf_season": 1,
+      "nf_episode": 25,
+      "nf_title_en": "Dr. Danger",
+      "tmdb_name_en": "Dr. Danger",
+      "tmdb_air_date": "2006-12-22",
+      "ar_name": "الدكتورة الخطرة",
+      "ar_overview": "ترفض \"إيما\" مصاحبة أسرتها في رحلتها السنويّة، وتكتشف الدكتورة \"دينمان\" أمرًا يقرّبها من معرفة سرّ الفتيات.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 2260,
+      "season": 1,
+      "episode": 26,
+      "netflix_episode_id": 70116397,
+      "nf_season": 1,
+      "nf_episode": 26,
+      "nf_title_en": "A Twist in the Tail",
+      "tmdb_name_en": "A Twist in the Tail",
+      "tmdb_air_date": "2006-12-29",
+      "ar_name": "تطّور في النهاية",
+      "ar_overview": "يتعيّن على \"كليو\" و\"إيما\" و\"ريكي\" الهرب من فخّ تدبّره الدكتورة \"دينمان\".",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 2260,
+      "season": 2,
+      "episode": 1,
+      "netflix_episode_id": 70185074,
+      "nf_season": 2,
+      "nf_episode": 1,
+      "nf_title_en": "Stormy Weather",
+      "tmdb_name_en": "Stormy Weather",
+      "tmdb_air_date": "2007-09-28",
+      "ar_name": "الطقس العاصف",
+      "ar_overview": "تحت ضوء القمر المكتمل، تتعرّض الفتيات إلى تحوّل آخر ويتعيّن عليهنّ السيطرة على قواهنّ التي اكتسبنها حديثًا.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 2260,
+      "season": 2,
+      "episode": 2,
+      "netflix_episode_id": 70185075,
+      "nf_season": 2,
+      "nf_episode": 2,
+      "nf_title_en": "Control",
+      "tmdb_name_en": "Control",
+      "tmdb_air_date": "2007-10-05",
+      "ar_name": "السيطرة",
+      "ar_overview": "تنتقل فتاة جديدة إلى \"ساحل الذهب\"، وتساعد \"إيما\" \"إليوت\" في تسجيل هدف في ملعب كرة القدم، وتتّخذ علاقة \"كليو\" و\"لويس\" منعطفًا مفاجئًا.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 2260,
+      "season": 2,
+      "episode": 3,
+      "netflix_episode_id": 70185076,
+      "nf_season": 2,
+      "nf_episode": 3,
+      "nf_title_en": "The One That Got Away",
+      "tmdb_name_en": "The One That Got Away",
+      "tmdb_air_date": "2007-10-12",
+      "ar_name": "الحُلم الّذي أفلت من بين أيدينا",
+      "ar_overview": "يحاول \"زاين\" استمالة \"ريكي\" مجدّدًا، بينما تحاول \"كليو\" كشف أسرار \"تشارلوت\".",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 2260,
+      "season": 2,
+      "episode": 4,
+      "netflix_episode_id": 70185077,
+      "nf_season": 2,
+      "nf_episode": 4,
+      "nf_title_en": "Fire and Ice",
+      "tmdb_name_en": "Fire and Ice",
+      "tmdb_air_date": "2007-10-19",
+      "ar_name": "النار والجليد",
+      "ar_overview": "تُقيم \"إيما\" حفلًا صاخبًا في منزلها، ويعرض \"نايت\" على \"لويس\" المساعدة ولكن لغرض في نفسه... تُرى ما هو؟",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 2260,
+      "season": 2,
+      "episode": 5,
+      "netflix_episode_id": 70185078,
+      "nf_season": 2,
+      "nf_episode": 5,
+      "nf_title_en": "Hocus Pocus",
+      "tmdb_name_en": "Hocus Pocus",
+      "tmdb_air_date": "2007-10-26",
+      "ar_name": "الخزعبلات",
+      "ar_overview": "بينما يكتشف \"لويس\" كتابًا قديمًا عن حوريّات البحر، يختبر هو والفتيات وصفة شراب سحريّ تقودهم إلى نتائج مفاجئة.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 2260,
+      "season": 2,
+      "episode": 6,
+      "netflix_episode_id": 70185079,
+      "nf_season": 2,
+      "nf_episode": 6,
+      "nf_title_en": "Pressure Cooker",
+      "tmdb_name_en": "Pressure Cooker",
+      "tmdb_air_date": "2007-11-02",
+      "ar_name": "حالة من الضغط",
+      "ar_overview": "تشعر \"كليو\" بقلق من المرأة التي يدعوها والدها إلى العشاء، خاصّةً عندما يتّضح أنّها والدة \"تشارلوت\".",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 2260,
+      "season": 2,
+      "episode": 7,
+      "netflix_episode_id": 70185080,
+      "nf_season": 2,
+      "nf_episode": 7,
+      "nf_title_en": "In Hot Water",
+      "tmdb_name_en": "In Hot Water",
+      "tmdb_air_date": "2007-11-09",
+      "ar_name": "موقف صعب",
+      "ar_overview": "تحاول \"ريكي\" و\"إيما\" مساعدة \"كليو\"، وينتهي بهنّ الأمر في مهمّة بحث عن دولفين مفقود من \"المتنزه البحري\".",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 2260,
+      "season": 2,
+      "episode": 8,
+      "netflix_episode_id": 70185081,
+      "nf_season": 2,
+      "nf_episode": 8,
+      "nf_title_en": "Wrong Side of the Tracks",
+      "tmdb_name_en": "Wrong Side of the Tracks",
+      "tmdb_air_date": "2007-11-16",
+      "ar_name": "الاتجاه الخاطئ",
+      "ar_overview": "في هذه الحلقة، يتورّط \"زاين\" في موقف لا يُحسَد عليه، فيما تضطرّ \"ريكي\" للاعتراف بحقيقة وضعها الاجتماعيّ.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 2260,
+      "season": 2,
+      "episode": 9,
+      "netflix_episode_id": 70185082,
+      "nf_season": 2,
+      "nf_episode": 9,
+      "nf_title_en": "Riding for a Fall",
+      "tmdb_name_en": "Riding for a Fall",
+      "tmdb_air_date": "2007-11-23",
+      "ar_name": "سلوك مثير للمشكلات",
+      "ar_overview": "حين يمرض أحد الجياد، تصبح \"إيما\" واسعة الحيلة، فيما يبحث \"لويس\" عن رفيقة يصطحبها إلى حفل عشاء توزيع الجوائز.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 2260,
+      "season": 2,
+      "episode": 10,
+      "netflix_episode_id": 70185083,
+      "nf_season": 2,
+      "nf_episode": 10,
+      "nf_title_en": "Missed the Boat",
+      "tmdb_name_en": "Missed the Boat",
+      "tmdb_air_date": "2007-11-30",
+      "ar_name": "الفرصة الضائعة",
+      "ar_overview": "حين ترسب \"كليو\" في امتحان، يتمّ اختيار معلّمة جديدة لها. وفي الوقت ذاته، تتعقّد مشاعرها تجاه \"لويس\".",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 2260,
+      "season": 2,
+      "episode": 11,
+      "netflix_episode_id": 70185084,
+      "nf_season": 2,
+      "nf_episode": 11,
+      "nf_title_en": "In Over our Heads",
+      "tmdb_name_en": "In Over Our Heads",
+      "tmdb_air_date": "2007-12-07",
+      "ar_name": "المأزق",
+      "ar_overview": "في هذه الحلقة، تضع مهمّة بحث عن تمثال غارق في قاع المحيط مقابل مكافأة كبرى صداقةَ الفتيات أمام اختبار حقيقيّ.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 2260,
+      "season": 2,
+      "episode": 12,
+      "netflix_episode_id": 70185085,
+      "nf_season": 2,
+      "nf_episode": 12,
+      "nf_title_en": "Fish Fever",
+      "tmdb_name_en": "Fish Fever",
+      "tmdb_air_date": "2007-12-14",
+      "ar_name": "حمى الأسماك",
+      "ar_overview": "حين تجرح شوكةُ الشعاب المرجانيّة إصبعَ \"إيما\"، تبدأ في التصرّف كسمكة بصورة متزايدة، ويحاول \"لويس\" إيجاد علاج لها... فهل ينجح في مهمّته؟",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 2260,
+      "season": 2,
+      "episode": 13,
+      "netflix_episode_id": 70185086,
+      "nf_season": 2,
+      "nf_episode": 13,
+      "nf_title_en": "Moonwalker",
+      "tmdb_name_en": "Moonwalker",
+      "tmdb_air_date": "2007-12-21",
+      "ar_name": "اكتمال القمر",
+      "ar_overview": "يصطحب \"دون\" الأسرة في رحلة تخييم على \"جزيرة ماكو\" أثناء اكتمال القمر، ممّا يدفع الفتيات لمحاولة درء تأثيراته.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 2260,
+      "season": 2,
+      "episode": 14,
+      "netflix_episode_id": 70185087,
+      "nf_season": 2,
+      "nf_episode": 14,
+      "nf_title_en": "Get Off My Trail",
+      "tmdb_name_en": "Get Off My Tail",
+      "tmdb_air_date": "2007-12-28",
+      "ar_name": "العراقيل",
+      "ar_overview": "ينضمّ مدير جديد إلى حانة العصائر التي تعمل فيها \"إيما\"، بينما تتولّد خصومة لنيل إعجاب \"لويس\"... فمن تفوز به؟",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 2260,
+      "season": 2,
+      "episode": 15,
+      "netflix_episode_id": 70185088,
+      "nf_season": 2,
+      "nf_episode": 15,
+      "nf_title_en": "Irresistible",
+      "tmdb_name_en": "Irresistable",
+      "tmdb_air_date": "2008-01-04",
+      "ar_name": "لا يُقاوم",
+      "ar_overview": "في هذه الحلقة، يكتشف \"لويس\" و\"زاين\" رائحةً تجذب حوريّات البحر. وتبدأ الفتيات في الانجذاب إلى \"نايت\".",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 2260,
+      "season": 2,
+      "episode": 16,
+      "netflix_episode_id": 70185089,
+      "nf_season": 2,
+      "nf_episode": 16,
+      "nf_title_en": "Double Trouble",
+      "tmdb_name_en": "Double Trouble",
+      "tmdb_air_date": "2008-01-11",
+      "ar_name": "مشكلة مزدوجة",
+      "ar_overview": "ينزعج \"لويس\" من كابوس يرى فيه انكشاف أمر حوريّات البحر، بينما تساور \"إيما\" الشكوك تجاه لقاءات \"ريكي\" و\"آش\" السرّيّة.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 2260,
+      "season": 2,
+      "episode": 17,
+      "netflix_episode_id": 70185090,
+      "nf_season": 2,
+      "nf_episode": 17,
+      "nf_title_en": "Moonstruck",
+      "tmdb_name_en": "Moonstruck",
+      "tmdb_air_date": "2008-01-18",
+      "ar_name": "شارد الذهن",
+      "ar_overview": "في هذه الحلقة، تُشجّع \"كليو\" و\"ريكي\" \"آش\" على القيام بلفتة رومانسيّة جريئة من أجل \"إيما\"... ولكنّ اكتمال القمر قد يُفشِل ترتيباته.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 2260,
+      "season": 2,
+      "episode": 18,
+      "netflix_episode_id": 70185091,
+      "nf_season": 2,
+      "nf_episode": 18,
+      "nf_title_en": "The Heat is On",
+      "tmdb_name_en": "The Heat Is On",
+      "tmdb_air_date": "2008-01-25",
+      "ar_name": "وقت الإثارة",
+      "ar_overview": "يحدث خلاف بين \"زاين\" و\"آش\"، فيتعيّن على \"ريكي\" و\"إيما\" الاختيار. أما \"كليو\"، فتحاول تنظيم حفل إحياء الذكرى السنوية لتحولهنّ إلى حوريّات بحر.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 2260,
+      "season": 2,
+      "episode": 19,
+      "netflix_episode_id": 70185092,
+      "nf_season": 2,
+      "nf_episode": 19,
+      "nf_title_en": "The Gracie Code, Part 1",
+      "tmdb_name_en": "The Gracie Code (1)",
+      "tmdb_air_date": "2008-02-01",
+      "ar_name": "كود غرايسي، جزء 1",
+      "ar_overview": "في هذه الحلقة، يتعقّب \"لويس\" أحد الباحثين كي يعرف المزيد عن تحوّلات الفتيات إلى حوريّات بحر.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 2260,
+      "season": 2,
+      "episode": 20,
+      "netflix_episode_id": 70185093,
+      "nf_season": 2,
+      "nf_episode": 20,
+      "nf_title_en": "The Gracie Code, Part 2",
+      "tmdb_name_en": "The Gracie Code (2)",
+      "tmdb_air_date": "2008-02-08",
+      "ar_name": "كود غرايسي، جزء 2",
+      "ar_overview": "تجد الفتيات شريط أفلام قديمًا بين أوراق البحث الذي أجراه \"ماكس\"، بينما يكاد \"آش\" يكشف سرّ \"إيما\".",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 2260,
+      "season": 2,
+      "episode": 21,
+      "netflix_episode_id": 70185094,
+      "nf_season": 2,
+      "nf_episode": 21,
+      "nf_title_en": "An Then There Were Four",
+      "tmdb_name_en": "And Then There Were Four",
+      "tmdb_air_date": "2008-02-15",
+      "ar_name": "الأربعة",
+      "ar_overview": "تدور أحداث هذه الحلقة حول \"تشارلوت\" التي تُفتّش في ماضي جدّتها، وتمضي إلى \"مسبح القمر\".",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 2260,
+      "season": 2,
+      "episode": 22,
+      "netflix_episode_id": 70185095,
+      "nf_season": 2,
+      "nf_episode": 22,
+      "nf_title_en": "Bubble Bubble Toil and Trouble",
+      "tmdb_name_en": "Bubble Bubble, Toil and Trouble",
+      "tmdb_air_date": "2008-02-22",
+      "ar_name": "الكدح والعناء",
+      "ar_overview": "تُصادق الفتيات حوريّة بحر رابعة. ورغم توطّد العلاقة بينهنّ كلاعبات في فريق المدرسة لكرة الشاطئ، لا تزال لدى \"كليو\" و\"إيما\" و\"ريكي\" تحفّظات.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 2260,
+      "season": 2,
+      "episode": 23,
+      "netflix_episode_id": 70185096,
+      "nf_season": 2,
+      "nf_episode": 23,
+      "nf_title_en": "Reckless",
+      "tmdb_name_en": "Reckless",
+      "tmdb_air_date": "2008-02-29",
+      "ar_name": "تصرّف طائش",
+      "ar_overview": "تحاول الفتيات ردع \"تشارلوت\" حين تبدأ في استخدام قواها بتهوّر، وذلك حتى لا ينكشف سرّهنّ.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 2260,
+      "season": 2,
+      "episode": 24,
+      "netflix_episode_id": 70185097,
+      "nf_season": 2,
+      "nf_episode": 24,
+      "nf_title_en": "Three's Company",
+      "tmdb_name_en": "Three's Company",
+      "tmdb_air_date": "2008-03-07",
+      "ar_name": "ثلاثة رفاق",
+      "ar_overview": "تنظّم \"تشارلوت\" حفلًا مفاجئًا من أجل \"لويس\"، وتَعلَق \"كليو\" و\"إيما\" في غرفة تخزين تغمرها المياه.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 2260,
+      "season": 2,
+      "episode": 25,
+      "netflix_episode_id": 70185098,
+      "nf_season": 2,
+      "nf_episode": 25,
+      "nf_title_en": "Sea Change",
+      "tmdb_name_en": "Sea Change",
+      "tmdb_air_date": "2008-03-14",
+      "ar_name": "تغيير جذري",
+      "ar_overview": "حين تعبث \"تشارلوت\" بصداقة \"كليو\" و\"لويس\"، تهرب \"كليو\" من المنزل وتجد نفسها عالقة في موقف خطير.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 2260,
+      "season": 2,
+      "episode": 26,
+      "netflix_episode_id": 70185099,
+      "nf_season": 2,
+      "nf_episode": 26,
+      "nf_title_en": "Unfathomable",
+      "tmdb_name_en": "Unfathomable",
+      "tmdb_air_date": "2008-03-21",
+      "ar_name": "لا يُسبر غوره",
+      "ar_overview": "في هذه الحلقة المتفجّرة بالأحداث، تسنح فرصة لتجريد الفتيات من قوى حوريّات البحر التي يمتلكنَها، وإلى الأبد... فهل يفقدنَ أهمّ ما يميّزهنّ؟",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

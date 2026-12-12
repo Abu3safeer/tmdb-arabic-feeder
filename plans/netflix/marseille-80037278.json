@@ -1,0 +1,326 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "marseille-80037278",
+  "netflix_id": "80037278",
+  "netflix_title_en": "Marseille",
+  "netflix_title_ar": "",
+  "tmdb_tv": 65466,
+  "tmdb_name": "Marseille",
+  "tmdb_popularity": 9.3774,
+  "tmdb_genres": [
+    "Drama",
+    "Crime"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:04:46+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 16,
+    "disagree": 0,
+    "comparable": 16,
+    "pairs": 16,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 16,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 16,
+    "mapped": 16
+  },
+  "entries": [
+    {
+      "tmdb_tv": 65466,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 80037467,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "20 Years",
+      "tmdb_name_en": "20 Years",
+      "tmdb_air_date": "2016-05-05",
+      "ar_name": "20 عامًا",
+      "ar_overview": "بينما يحشد عمدة مارسيليا الدعم لإقامة مشروع ملهًى ليليّ مثير للجدل، يستعد ربيبه التابع له منذ فترة طويلة لاتخاذ خطوة جريئة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65466,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 80037468,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Straw Man",
+      "tmdb_name_en": "Straw Man",
+      "tmdb_air_date": "2016-05-05",
+      "ar_name": "خداع",
+      "ar_overview": "بينما يخطط \"باريس\" و\"تارو\" لخطواتهما القادمة، يهز عمل وحشي المدينة، فيما تحاول \"راشيل\" العثور على ما كان يخفيه زوجها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65466,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 80037469,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Crocodile",
+      "tmdb_name_en": "Crocodile",
+      "tmdb_air_date": "2016-05-05",
+      "ar_name": "تمساح",
+      "ar_overview": "تثير رسائل غامضة التوتر في نفس \"تارو\" عندما يبحث عن طريق مختصر للعودة إلى السباق، وتكافح \"راشيل\" للتعايش مع مستقبلها الجديد.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65466,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 80037470,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Intox (Brainwashing)",
+      "tmdb_name_en": "Intox (Brainwashing)",
+      "tmdb_air_date": "2016-05-05",
+      "ar_name": "غسيل مخ",
+      "ar_overview": "يستغل \"باريس\" الاضطرابات التي تعصف بالحزب ويزيد من قوة هجماته، ويكتشف \"تارو\" معلومات صادمة عن ماضي خصمه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65466,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 80037471,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Face-off",
+      "tmdb_name_en": "Face-off",
+      "tmdb_air_date": "2016-05-05",
+      "ar_name": "مواجهة",
+      "ar_overview": "تواجه \"جوليا\" \"لوكا\" عندما يعيد والدها التفكير ثانية فيما يخص الحملة الانتخابية، بينما يحاول \"إريك\" الغيور إلحاق الضرر بـ \"سليم\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65466,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 80037472,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "Liberty, Equality, without Pity",
+      "tmdb_name_en": "Liberty, Equality, Without Pity",
+      "tmdb_air_date": "2016-05-05",
+      "ar_name": "عدالة، مساواة، دون شفقة",
+      "ar_overview": "تؤجّج رسالة إلكترونية غامضة حدة التوتر بين \"روبير\" و\"راشيل\"، بينما ترسم \"جوليا\" خطة ذكية للحملة، ويحاول \"فريد\" التلاعب بالأصوات.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65466,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 80037473,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "Voted",
+      "tmdb_name_en": "Voted",
+      "tmdb_air_date": "2016-05-05",
+      "ar_name": "تصويت",
+      "ar_overview": "تتسبب الولاءات المتغيرة والخطط الملتوية المدمرة في ترنّح الحملتين في ظل اقتراب موعد التصويت الأخير.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65466,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 80037474,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "The Final Battle",
+      "tmdb_name_en": "The Final Battle",
+      "tmdb_air_date": "2016-05-05",
+      "ar_name": "المعركة الأخيرة",
+      "ar_overview": "تُحدث مفاجأة كبيرة في المناظرة زلزالاً شديدًا في سباق الترشح، بينما تزور \"جوليا\" السجن وتبدأ في تجميع أحداث قصة دُفنت منذ وقت طويل.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65466,
+      "season": 2,
+      "episode": 1,
+      "netflix_episode_id": 80160455,
+      "nf_season": 2,
+      "nf_episode": 1,
+      "nf_title_en": "Perjury",
+      "tmdb_name_en": "Perjury",
+      "tmdb_air_date": "2018-02-23",
+      "ar_name": "الحنث باليمين",
+      "ar_overview": "بعدما تُقحم الانتخابات في الاضطراب، يجد \"لوكا\" نفسه واقعًا في قلب حالة هيجان تغذيها الاضطرابات السياسية، وتُدلي \"راشيل\" بتصريح عام صاعق.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65466,
+      "season": 2,
+      "episode": 2,
+      "netflix_episode_id": 80160456,
+      "nf_season": 2,
+      "nf_episode": 2,
+      "nf_title_en": "Dominance",
+      "tmdb_name_en": "Dominance",
+      "tmdb_air_date": "2018-02-23",
+      "ar_name": "الهيمنة",
+      "ar_overview": "بينما يتكيف \"لوكا\" مع منصبه الجديد، يُزعزع موت أحد الرموز العامة استقرار المدينة، وتبحث \"جوليا\" عن معلومات حول رجل غامض اختفى فجأة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65466,
+      "season": 2,
+      "episode": 3,
+      "netflix_episode_id": 80160457,
+      "nf_season": 2,
+      "nf_episode": 3,
+      "nf_title_en": "Conquest",
+      "tmdb_name_en": "Conquest",
+      "tmdb_air_date": "2018-02-23",
+      "ar_name": "الغزو",
+      "ar_overview": "بينما يحاول \"روبير\" منع بيع الإستاد، تضغط \"جان\" على \"لوكا\" لتعزيز أمن المدينة، وتقود شكوك \"جوليا\" إياها إلى منطقة خطرة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65466,
+      "season": 2,
+      "episode": 4,
+      "netflix_episode_id": 80160458,
+      "nf_season": 2,
+      "nf_episode": 4,
+      "nf_title_en": "Resistance",
+      "tmdb_name_en": "Resistance",
+      "tmdb_air_date": "2018-02-23",
+      "ar_name": "الصمود",
+      "ar_overview": "يمضي \"روبير\" قُدمًا في بحث \"جوليا\"، وتتمرد \"جان\"، وتخاطر \"راشيل\" من أجل مساعدة \"تود\". وفي تلك الأثناء، يستعد \"شهيد\" لمهمته المصيرية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65466,
+      "season": 2,
+      "episode": 5,
+      "netflix_episode_id": 80160459,
+      "nf_season": 2,
+      "nf_episode": 5,
+      "nf_title_en": "Capitulation",
+      "tmdb_name_en": "Capitulation",
+      "tmdb_air_date": "2018-02-23",
+      "ar_name": "الاستسلام",
+      "ar_overview": "يحاول \"إريك\" تجنب حدوث، مأساة ويُدلي \"إدريس\" بإعلان مفاجئ... بينما يجد \"لوكا\" نفسه عالقًا في موقف عصيب وضعيف بسبب أزمة ما.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65466,
+      "season": 2,
+      "episode": 6,
+      "netflix_episode_id": 80160460,
+      "nf_season": 2,
+      "nf_episode": 6,
+      "nf_title_en": "Revelation",
+      "tmdb_name_en": "Revelation",
+      "tmdb_air_date": "2018-02-23",
+      "ar_name": "كشف",
+      "ar_overview": "تُشعل التغييرات المفاجئة في مجلس المدينة فوضى عارمة في \"مارسيليا\"، ويُبلغ \"إريك\" \"راشيل\" بتعرض \"جوليا\" لمحنة، وتكتشف \"جان\" أمرًا مُقلقًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65466,
+      "season": 2,
+      "episode": 7,
+      "netflix_episode_id": 80160461,
+      "nf_season": 2,
+      "nf_episode": 7,
+      "nf_title_en": "Abandon",
+      "tmdb_name_en": "Abandon",
+      "tmdb_air_date": "2018-02-23",
+      "ar_name": "تخلي",
+      "ar_overview": "بعد إصابة المدينة بفاجعة جديدة بفقدان أحد أبنائها، يتعهد \"روبير\" بملاحقة الجناة، ويشعر \"لوكا\" بالتخبط بعد أخبار \"جان\"، وتنكشف أسرار \"إريك\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65466,
+      "season": 2,
+      "episode": 8,
+      "netflix_episode_id": 80160462,
+      "nf_season": 2,
+      "nf_episode": 8,
+      "nf_title_en": "Justice",
+      "tmdb_name_en": "Justice",
+      "tmdb_air_date": "2018-02-23",
+      "ar_name": "العدالة",
+      "ar_overview": "تجرب \"جوليا\" طريقة جديدة لاستعادة ذاكرتها، وتأخذ \"جان\" خطوة كبيرة لحماية مسيرتها المهنية، ويخطط \"روبير\" و\"لوكا\" إلى إنقاذ مدينتهما.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

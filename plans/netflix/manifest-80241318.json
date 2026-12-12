@@ -1,0 +1,1155 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "manifest-80241318",
+  "netflix_id": "80241318",
+  "netflix_title_en": "Manifest",
+  "netflix_title_ar": "",
+  "tmdb_tv": 79696,
+  "tmdb_name": "Manifest",
+  "tmdb_popularity": 40.8007,
+  "tmdb_genres": [
+    "Sci-Fi & Fantasy",
+    "Mystery",
+    "Drama"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:06:31+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 60,
+    "disagree": 0,
+    "comparable": 62,
+    "pairs": 62,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 62,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 62,
+    "mapped": 62
+  },
+  "entries": [
+    {
+      "tmdb_tv": 79696,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81473801,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Pilot",
+      "tmdb_name_en": "Pilot",
+      "tmdb_air_date": "2018-09-24",
+      "ar_name": "حلقة تجريبية",
+      "ar_overview": "تصل الرحلة 828 إلى \"نيويورك\" وعلى متنها ركّاب غير مدركين أنّهم في عداد المفقودين منذ سنوات بينما تؤثّر إحدى الظواهر الغريبة في سلوكهم.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 79696,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81473802,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Reentry",
+      "tmdb_name_en": "Reentry",
+      "tmdb_air_date": "2018-10-01",
+      "ar_name": "عودة إلى مجرى الحياة",
+      "ar_overview": "تستجوب وكالة الأمن القومي ركّاب الرحلة 828 الذين يحاولون استئناف حياتهم والمضيّ قدمًا، وتسقط راكبة ضحيّة لجريمة بعد التحدّث لوسائل الإعلام.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 79696,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81473803,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Turbulence",
+      "tmdb_name_en": "Turbulence",
+      "tmdb_air_date": "2018-10-08",
+      "ar_name": "مطبّات",
+      "ar_overview": "تزور \"ميكايلا\" والدي \"إيفي\" اللذين يعانيان من آلام الخسارة، ويحاول الشقيقان التوأم \"كال\" و\"أوليف\" التواصل بعد فراق دام خمس سنوات ونصفًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 79696,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81473804,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Unclaimed Baggage",
+      "tmdb_name_en": "Unclaimed Baggage",
+      "tmdb_air_date": "2018-10-15",
+      "ar_name": "أمتعة لا صاحب لها",
+      "ar_overview": "تُسيء \"ميكايلا\" تفسير رؤاها الأخيرة فتتسبّب في وقوع خطيبها السابق \"جاريد\" في مأزق، ويبحث \"بين\" و\"سانفي\" عن مضيفة طيران الرحلة 828.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 79696,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 81473805,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Connecting Flights",
+      "tmdb_name_en": "Connecting Flights",
+      "tmdb_air_date": "2018-10-22",
+      "ar_name": "رحلات متّصلة",
+      "ar_overview": "تكشف ذكريات الماضي عن كيفيّة تعامل الأحبّاء مع اختفاء الرحلة 828، بينما يذهب \"بين\" في مغامرة مع \"كال\" للهروب من الصوت الذي يتردّد في رأسه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 79696,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 81473806,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "Off Radar",
+      "tmdb_name_en": "Off Radar",
+      "tmdb_air_date": "2018-11-05",
+      "ar_name": "خارج الرادار",
+      "ar_overview": "حين يصاب \"كال\" بالحمّى ويبدأ في التحدّث بلغة أخرى، ينطلق \"بين\" للعثور على علاج من خلال البحث عن راكب آخر كان على متن الطائرة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 79696,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 81473807,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "S.N.A.F.U.",
+      "tmdb_name_en": "S.N.A.F.U.",
+      "tmdb_air_date": "2018-11-12",
+      "ar_name": "الوضع خارج السيطرة",
+      "ar_overview": "يحقّق \"بين\" في مكان وجود أحد عشر راكبًا مفقودًا من الرحلة 828، بينما تكتشف \"ميكايلا\" أمرًا مروّعًا بعد ندائها الأخير.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 79696,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 81473808,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "Point of No Return",
+      "tmdb_name_en": "Point of No Return",
+      "tmdb_air_date": "2018-11-19",
+      "ar_name": "نقطة اللاعودة",
+      "ar_overview": "يمثّل مدير الأمن القومي \"فانس\" شريكًا مفاجئًا لـ\"بين\" خلال تحديد مكان الركّاب المفقودين، وتتلقّى \"ميكايلا\" نداءً غريبًا، ويعود \"كال\" إلى المدرسة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 79696,
+      "season": 1,
+      "episode": 9,
+      "netflix_episode_id": 81473809,
+      "nf_season": 1,
+      "nf_episode": 9,
+      "nf_title_en": "Dead Reckoning",
+      "tmdb_name_en": "Dead Reckoning",
+      "tmdb_air_date": "2018-11-26",
+      "ar_name": "موقع تقديري",
+      "ar_overview": "بينما يهرع \"بين\" و\"ميكايلا\" لإنقاذ الركّاب المفقودين الآخرين، تأخذ مهمّتهما الخطيرة منحنًى غير متوقّع.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 79696,
+      "season": 1,
+      "episode": 10,
+      "netflix_episode_id": 81473810,
+      "nf_season": 1,
+      "nf_episode": 10,
+      "nf_title_en": "Crosswinds",
+      "tmdb_name_en": "Crosswinds",
+      "tmdb_air_date": "2019-01-07",
+      "ar_name": "رياح معترضة",
+      "ar_overview": "بينما يستمرّ \"بين\" في حزنه على خسارة حليف، يشكّل تحالفًا جديدًا ليساعده في تحديد هويّة شخصيّة غامضة ربّما تكون مسؤولة عن اختفاء الركّاب.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 79696,
+      "season": 1,
+      "episode": 11,
+      "netflix_episode_id": 81473811,
+      "nf_season": 1,
+      "nf_episode": 11,
+      "nf_title_en": "Contrails",
+      "tmdb_name_en": "Contrails",
+      "tmdb_air_date": "2019-01-14",
+      "ar_name": "مسارات نفّاثة",
+      "ar_overview": "بعد نداء \"كال\"، ينطلق \"بين\" لمساعدة ربّان الرحلة 828 الذي يحاول جاهدًا إثبات أنّه لم يكن مسؤولًا عن اختفاء الطائرة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 79696,
+      "season": 1,
+      "episode": 12,
+      "netflix_episode_id": 81473812,
+      "nf_season": 1,
+      "nf_episode": 12,
+      "nf_title_en": "Vanishing Point",
+      "tmdb_name_en": "Vanishing Point",
+      "tmdb_air_date": "2019-01-21",
+      "ar_name": "نقطة اختفاء",
+      "ar_overview": "عندما يختفي \"كال\"، يذهب \"بين\" و\"غرايس\" إلى شمال \"نيويورك\" للعثور عليه حيث يظهر متجوّل غامض، فيما تشرع \"ميكايلا\" بمواجهة \"أوتم\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 79696,
+      "season": 1,
+      "episode": 13,
+      "netflix_episode_id": 81473813,
+      "nf_season": 1,
+      "nf_episode": 13,
+      "nf_title_en": "Cleared for Approach",
+      "tmdb_name_en": "Cleared for Approach",
+      "tmdb_air_date": "2019-01-28",
+      "ar_name": "سماح بالهبوط",
+      "ar_overview": "تتعمّق \"ميكايلا\" في بحثها عن معلومات حول \"زيك\"، فيما يحقّق \"جاريد\" في أمر رجل يدير موقع مؤامرة إلكترونيًا حول ركّاب رحلة 828.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 79696,
+      "season": 1,
+      "episode": 14,
+      "netflix_episode_id": 81473814,
+      "nf_season": 1,
+      "nf_episode": 14,
+      "nf_title_en": "Upgrade",
+      "tmdb_name_en": "Upgrade",
+      "tmdb_air_date": "2019-02-04",
+      "ar_name": "ترقية",
+      "ar_overview": "تقابل \"سانفي\" عضوة في مجموعة تعتقد أنّ ركّاب الرحلة 828 يمكنهم صنع المعجزات، فيما يتلقّى \"كال\" و\"زيك\" نداءين مشؤومين.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 79696,
+      "season": 1,
+      "episode": 15,
+      "netflix_episode_id": 81473815,
+      "nf_season": 1,
+      "nf_episode": 15,
+      "nf_title_en": "Hard Landing",
+      "tmdb_name_en": "Hard Landing",
+      "tmdb_air_date": "2019-02-11",
+      "ar_name": "هبوط عسير",
+      "ar_overview": "أثناء تحرّيات الشرطة، تلتقي \"ميكايلا\" برجل يثير التساؤلات بين أفراد المجموعة، فيما تجاهد \"سانفي\" للتعافي بعد المحنة التي أصابتها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 79696,
+      "season": 1,
+      "episode": 16,
+      "netflix_episode_id": 81473816,
+      "nf_season": 1,
+      "nf_episode": 16,
+      "nf_title_en": "Estimated Time of Departure",
+      "tmdb_name_en": "Estimated Time of Departure",
+      "tmdb_air_date": "2019-02-18",
+      "ar_name": "الزمن التقديري للمغادرة",
+      "ar_overview": "تحاول \"ميكايلا\" و\"بين\" منع \"غريفين\" من تنفيذ تهديده بكشف ما يعرفه عن النداءات تزامنًا مع اقتراب موعد نهائي أمام جميع الركّاب.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 79696,
+      "season": 2,
+      "episode": 1,
+      "netflix_episode_id": 81473817,
+      "nf_season": 2,
+      "nf_episode": 1,
+      "nf_title_en": "Fasten Your Seatbelts",
+      "tmdb_name_en": "Fasten Your Seatbelts",
+      "tmdb_air_date": "2020-01-06",
+      "ar_name": "التأهّب للمواجهة",
+      "ar_overview": "تحظى \"ميكايلا\" بنقيبة وشريكة جديدتين بينما يتعامل \"زيك\" مع تبعات تصرّفاته، ويواصل الرائد محاولات التلاعب بـ\"سانفي\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 79696,
+      "season": 2,
+      "episode": 2,
+      "netflix_episode_id": 81473818,
+      "nf_season": 2,
+      "nf_episode": 2,
+      "nf_title_en": "Grounded",
+      "tmdb_name_en": "Grounded",
+      "tmdb_air_date": "2020-01-13",
+      "ar_name": "العقاب",
+      "ar_overview": "بعد اكتشاف صادم، يلتقي \"بين\" بطالب كان على متن الرحلة 828. وحين تشعر \"أوليف\" بالغربة، تلجأ إلى مجموعة غير متوقّعة طلبًا للدعم والمساندة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 79696,
+      "season": 2,
+      "episode": 3,
+      "netflix_episode_id": 81473819,
+      "nf_season": 2,
+      "nf_episode": 3,
+      "nf_title_en": "False Horizon",
+      "tmdb_name_en": "False Horizon",
+      "tmdb_air_date": "2020-01-20",
+      "ar_name": "نداءات مزيّفة",
+      "ar_overview": "تحاول \"سانفي\" معرفة من كان يقوم بتسريب أبحاثها فيما يصادق \"جاريد\" امرأة على صلة بمجموعة \"المعارضين\" التي تستهدف ركّاب رحلة 828.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 79696,
+      "season": 2,
+      "episode": 4,
+      "netflix_episode_id": 81473820,
+      "nf_season": 2,
+      "nf_episode": 4,
+      "nf_title_en": "Black Box",
+      "tmdb_name_en": "Black Box",
+      "tmdb_air_date": "2020-01-27",
+      "ar_name": "الصندوق الأسود",
+      "ar_overview": "تقود نداءات \"ميكايلا\" و\"زيك\" إلى عملية سطو على بنك مرتبطة بأحد ركاب الرحلة 828، بينما يجمع \"بين\" و\"تي جاي\" مجموعة من الأدلّة الأسطورية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 79696,
+      "season": 2,
+      "episode": 5,
+      "netflix_episode_id": 81473821,
+      "nf_season": 2,
+      "nf_episode": 5,
+      "nf_title_en": "Coordinated Flight",
+      "tmdb_name_en": "Coordinated Flight",
+      "tmdb_air_date": "2020-02-03",
+      "ar_name": "رحلة مُنسّقة",
+      "ar_overview": "توفّر \"أوليف\" لـ\"ميكايلا\" معلومات بشأن \"المعارضين\" بعد أن تشهد هجومًا وحشيًّا، بينما يتكشّف سرّ من ماضي \"زيك\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 79696,
+      "season": 2,
+      "episode": 6,
+      "netflix_episode_id": 81473822,
+      "nf_season": 2,
+      "nf_episode": 6,
+      "nf_title_en": "Return Trip",
+      "tmdb_name_en": "Return Trip",
+      "tmdb_air_date": "2020-02-10",
+      "ar_name": "رحلة العودة",
+      "ar_overview": "يكتشف \"بين\" و\"ميكايلا\" أمرًا مزعجًا يخصّ \"سانفي\" وبحثها عن \"تاريخ وفاة\" الركّاب، في حين يتورّط \"جاريد\" أكثر مع \"المعارضين\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 79696,
+      "season": 2,
+      "episode": 7,
+      "netflix_episode_id": 81473823,
+      "nf_season": 2,
+      "nf_episode": 7,
+      "nf_title_en": "Emergency Exit",
+      "tmdb_name_en": "Emergency Exit",
+      "tmdb_air_date": "2020-02-17",
+      "ar_name": "مخرج الطوارئ",
+      "ar_overview": "يهمّ \"بين\" بمواجهة \"آدريان\" بشأن موضوع \"كنيسة العائدين\"، وتُوجَّه دعوة إلى عدد كبير من ركّاب الرحلة 828 لحضور حدث ما تحت حجج واهية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 79696,
+      "season": 2,
+      "episode": 8,
+      "netflix_episode_id": 81473824,
+      "nf_season": 2,
+      "nf_episode": 8,
+      "nf_title_en": "Carry On",
+      "tmdb_name_en": "Carry On",
+      "tmdb_air_date": "2020-03-02",
+      "ar_name": "المضي قُدمًا",
+      "ar_overview": "بعد معاناة \"أوليف\" من هول المأساة التي وقعت في النادي، ترافق والدها عندما يقودهما النداء الأخير الذي تلقّاه إلى أحد مراكز التأمّل.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 79696,
+      "season": 2,
+      "episode": 9,
+      "netflix_episode_id": 81473825,
+      "nf_season": 2,
+      "nf_episode": 9,
+      "nf_title_en": "Airplane Bottles",
+      "tmdb_name_en": "Airplane Bottles",
+      "tmdb_air_date": "2020-03-09",
+      "ar_name": "وسط العاصفة",
+      "ar_overview": "يشكّ \"زيك\" في أنّ \"سانفي\" قد تعاني من فقدان الذاكرة، ويربط نداء بين حدث مرّت عليه قرون من الزمن والرحلة 828.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 79696,
+      "season": 2,
+      "episode": 10,
+      "netflix_episode_id": 81473826,
+      "nf_season": 2,
+      "nf_episode": 10,
+      "nf_title_en": "Course Deviation",
+      "tmdb_name_en": "Course Deviation",
+      "tmdb_air_date": "2020-03-16",
+      "ar_name": "الانحراف عن المسار",
+      "ar_overview": "بعد أن يقود نداءٌ ما \"آدريان\" و\"غرايس\" إلى جسر، يتشارك \"آدريان\" و\"كال\" نداءً آخر يدور حول ثلاث شخصيّات مشؤومة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 79696,
+      "season": 2,
+      "episode": 11,
+      "netflix_episode_id": 81473827,
+      "nf_season": 2,
+      "nf_episode": 11,
+      "nf_title_en": "Unaccompanied Minors",
+      "tmdb_name_en": "Unaccompanied Minors",
+      "tmdb_air_date": "2020-03-23",
+      "ar_name": "فتًى بلا مرافق",
+      "ar_overview": "يواجه \"بين\" و\"تي جاي\" نداءً مرتبطًا بـ\"زيك\" الذي يقترب تاريخ وفاته، فيما تضبط \"ميكايلا\" مراهقًا يسرق متجرًا وتجد نفسها في معضلة أخلاقية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 79696,
+      "season": 2,
+      "episode": 12,
+      "netflix_episode_id": 81473828,
+      "nf_season": 2,
+      "nf_episode": 12,
+      "nf_title_en": "Call Sign",
+      "tmdb_name_en": "Call Sign",
+      "tmdb_air_date": "2020-03-30",
+      "ar_name": "إشارة النداءات",
+      "ar_overview": "تسعى \"سانفي\" للحصول على مساعدة \"فانس\" ليحميها من الرائد. وعزمًا منهم على الانتقام، يخطّط \"جيس\" و\"بيت\" و\"كوري\" للهرب من حافلة السجن.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 79696,
+      "season": 2,
+      "episode": 13,
+      "netflix_episode_id": 81473829,
+      "nf_season": 2,
+      "nf_episode": 13,
+      "nf_title_en": "Icing Conditions",
+      "tmdb_name_en": "Icing Conditions",
+      "tmdb_air_date": "2020-04-06",
+      "ar_name": "ظروف عصيبة",
+      "ar_overview": "بينما يبحث الجميع باستماتة عن \"كال\"، يتلقّى \"زيك\" نداءً يحمل دليلًا عن مكانه، ممّا يقود إلى محاولة إنقاذ جريئة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 79696,
+      "season": 3,
+      "episode": 1,
+      "netflix_episode_id": 81473830,
+      "nf_season": 3,
+      "nf_episode": 1,
+      "nf_title_en": "Tailfin",
+      "tmdb_name_en": "Tailfin",
+      "tmdb_air_date": "2021-04-01",
+      "ar_name": "الذيل",
+      "ar_overview": "يتقصّى \"بين\" و\"فانس\" أمر الذيل في \"كوبا\"، بينما تتحرّى \"ميكايلا\" و\"زيك\" نداء في \"كوستاريكا\"، ويساعد \"جاريد\" امرأة والدتها مفقودة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 79696,
+      "season": 3,
+      "episode": 2,
+      "netflix_episode_id": 81473831,
+      "nf_season": 3,
+      "nf_episode": 2,
+      "nf_title_en": "Deadhead",
+      "tmdb_name_en": "Deadhead",
+      "tmdb_air_date": "2021-04-08",
+      "ar_name": "مسافر متطفل",
+      "ar_overview": "تحقق \"ميكايلا\" في حدث مثير للرعب عند البحيرة وتساعد \"أوليف\" \"أنجيلينا\" في تفسير نداء، وتلجأ \"غرايس\" لأخيها غير الشقيق المنفصل عنها للمساعدة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 79696,
+      "season": 3,
+      "episode": 3,
+      "netflix_episode_id": 81473832,
+      "nf_season": 3,
+      "nf_episode": 3,
+      "nf_title_en": "Wingman",
+      "tmdb_name_en": "Wingman",
+      "tmdb_air_date": "2021-04-15",
+      "ar_name": "المساعِد",
+      "ar_overview": "يتلقّى \"بين\" وأحد ركاب الرحلة 828 النداء نفسه، وتحاول \"أوليف\" أن تربط الأمر بآثار مصرية، وتشعر \"أنجلينا\" بنداء يدعوها إلى زيارة \"بيت\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 79696,
+      "season": 3,
+      "episode": 4,
+      "netflix_episode_id": 81473833,
+      "nf_season": 3,
+      "nf_episode": 4,
+      "nf_title_en": "Tailspin",
+      "tmdb_name_en": "Tailspin",
+      "tmdb_air_date": "2021-04-22",
+      "ar_name": "الفوضى",
+      "ar_overview": "يزور \"بين\" و\"سانفي\" فريق التحقيق في الرحلة 828 الجديد، \"مشروع يوريكا\"، حيث يعلمان المزيد عن مصيريهما، ويلوح تاريخ وفاة \"بيت\" و\"كوري\" و\"جيس\" في الأفق.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 79696,
+      "season": 3,
+      "episode": 5,
+      "netflix_episode_id": 81473834,
+      "nf_season": 3,
+      "nf_episode": 5,
+      "nf_title_en": "Water Landing",
+      "tmdb_name_en": "Water Landing",
+      "tmdb_air_date": "2021-04-29",
+      "ar_name": "هبوط على الماء",
+      "ar_overview": "يتعامل \"فانس\" مع \"جاريد\"، الذي يقترب من الحقيقة... ويسعى \"جيس\" للانتقام من آل \"ستون\" فيما تتنبأ مخطوطة قديمة بمصائر \"بيت\" و\"كوري\" و\"جيس\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 79696,
+      "season": 3,
+      "episode": 6,
+      "netflix_episode_id": 81473835,
+      "nf_season": 3,
+      "nf_episode": 6,
+      "nf_title_en": "Graveyard Spiral",
+      "tmdb_name_en": "Graveyard Spiral",
+      "tmdb_air_date": "2021-04-29",
+      "ar_name": "سقوط لولبي",
+      "ar_overview": "يصل \"جيس\" إلى موقع \"كال\" بينما يحاول الآخرون منع وقوع مأساة، ويؤدّي جزء مفقود من البرديّة إلى اكتشاف مفاجئ.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 79696,
+      "season": 3,
+      "episode": 7,
+      "netflix_episode_id": 81473836,
+      "nf_season": 3,
+      "nf_episode": 7,
+      "nf_title_en": "Precious Cargo",
+      "tmdb_name_en": "Precious Cargo",
+      "tmdb_air_date": "2021-05-06",
+      "ar_name": "بضائع ثمينة",
+      "ar_overview": "تتبع \"ميكايلا\" و\"إيغن\" وآخرون من ركّاب الرحلة 828 نداءً تصحبه سحابة سوداء فيجعل \"إيغن\" يتصرّف بحدّة، وتحرز \"سانفي\" تقدمًا هائلًا في بحثها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 79696,
+      "season": 3,
+      "episode": 8,
+      "netflix_episode_id": 81473837,
+      "nf_season": 3,
+      "nf_episode": 8,
+      "nf_title_en": "Destination Unknown",
+      "tmdb_name_en": "Destination Unknown",
+      "tmdb_air_date": "2021-05-06",
+      "ar_name": "وجهة مجهولة",
+      "ar_overview": "يتدخّل \"بين\" حين تحاول واحدة من ركّاب الرحلة 828 إيذاء زوجها السابق، وتفحص \"سانفي\" و\"غوبتا\" قطعة أثرية عمرها 6000 عام ترتبط بلغز الرحلة 828.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 79696,
+      "season": 3,
+      "episode": 9,
+      "netflix_episode_id": 81473838,
+      "nf_season": 3,
+      "nf_episode": 9,
+      "nf_title_en": "Bogey",
+      "tmdb_name_en": "Bogey",
+      "tmdb_air_date": "2021-05-13",
+      "ar_name": "الشبح",
+      "ar_overview": "تتلقّى \"ميكايلا\" و\"بين\" و\"إيغن\" نداءات متشابهة، ولكن مع بعض الاختلافات. وتتعرّض \"سانفي\" لظرف صحّي غريب، ويفكّر \"بين\" مليًّا في نتيجة محتملة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 79696,
+      "season": 3,
+      "episode": 10,
+      "netflix_episode_id": 81473839,
+      "nf_season": 3,
+      "nf_episode": 10,
+      "nf_title_en": "Compass Calibration",
+      "tmdb_name_en": "Compass Calibration",
+      "tmdb_air_date": "2021-05-20",
+      "ar_name": "معايرة البوصلة",
+      "ar_overview": "تضرب ظاهرة نادرة \"نيويورك\"، وترى \"سانفي\" أنّها المسؤولة. ويتلقّى \"بين\" نداءً عن راكبة الرحلة 828 \"أستريد\"، وتفقد \"غرايس\" صبرها مع \"أنجلينا\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 79696,
+      "season": 3,
+      "episode": 11,
+      "netflix_episode_id": 81473840,
+      "nf_season": 3,
+      "nf_episode": 11,
+      "nf_title_en": "Duty Free",
+      "tmdb_name_en": "Duty Free",
+      "tmdb_air_date": "2021-06-03",
+      "ar_name": "السوق الحرّة",
+      "ar_overview": "يواجه ركاب الرحلة 828 تدقيقًا متزايدًا من قبل الحكومة الأمريكية ودول أخرى، وتستعد \"سانفي\" لتسليم نفسها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 79696,
+      "season": 3,
+      "episode": 12,
+      "netflix_episode_id": 81473841,
+      "nf_season": 3,
+      "nf_episode": 12,
+      "nf_title_en": "Mayday: Part 1",
+      "tmdb_name_en": "Mayday (1)",
+      "tmdb_air_date": "2021-06-10",
+      "ar_name": "نداء استغاثة: جزء 1",
+      "ar_overview": "عازمًا على رؤية ذيل الطائرة، يظهر \"كال\" في \"مشروع يوريكا\"... وتتلقى \"ميكايلا\" والعديد من الركاب الآخرين نداءً مشتركًا يشير إلى وفاة شخص ما.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 79696,
+      "season": 3,
+      "episode": 13,
+      "netflix_episode_id": 81473842,
+      "nf_season": 3,
+      "nf_episode": 13,
+      "nf_title_en": "Mayday: Part 2",
+      "tmdb_name_en": "Mayday (2)",
+      "tmdb_air_date": "2021-06-10",
+      "ar_name": "نداء استغاثة: جزء 2",
+      "ar_overview": "يخطّط \"بين\" و\"فانس\" لسرقة الذيل للعثور على \"كال\"، ويتّهم \"إيغن\" وركّاب آخرون آل \"ستون\" بالعمل مع وكالة الأمن القومي... ثمّ تحلّ مأساة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 79696,
+      "season": 4,
+      "episode": 1,
+      "netflix_episode_id": 81509585,
+      "nf_season": 4,
+      "nf_episode": 1,
+      "nf_title_en": "Touch-and-Go",
+      "tmdb_name_en": "Touch-and-Go",
+      "tmdb_air_date": "2022-11-04",
+      "ar_name": "وضع غير مأمون",
+      "ar_overview": "أثناء التحقيق في نداء ما، تكتشف \"ميكايلا\" وجود مسافر متخفٍّ يكتنفه الغموض. ويتشبّث \"بين\" بمعتقداته، ويخرج \"كال\" من مخبئه ليطارد دليلًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 79696,
+      "season": 4,
+      "episode": 2,
+      "netflix_episode_id": 81509586,
+      "nf_season": 4,
+      "nf_episode": 2,
+      "nf_title_en": "All-Call",
+      "tmdb_name_en": "All-Call",
+      "tmdb_air_date": "2022-11-04",
+      "ar_name": "نداء للجميع",
+      "ar_overview": "ثمّة أصوات مكتومة تَصدر من الصندوق الأسود تجذب \"سانفي\" إليها، ويتسلّل \"كال\" لرؤية \"هنري\" المُعتقَل. وخلال ظهور نشرة صوتية، يطلب \"بين\" المساعدة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 79696,
+      "season": 4,
+      "episode": 3,
+      "netflix_episode_id": 81509587,
+      "nf_season": 4,
+      "nf_episode": 3,
+      "nf_title_en": "High Flight",
+      "tmdb_name_en": "High Flight",
+      "tmdb_air_date": "2022-11-04",
+      "ar_name": "تحليق في عنان السماء",
+      "ar_overview": "يحاول \"كال\" أن يفهم سبب إصابته بندبة. أمّا \"ميكايلا\"، فيقودها نداء إلى مساعد طيار الرحلة 828 \"أموتا\" الذي يسلّط الضوء على ما رآه، ويجري \"بين\" اتّصالًا عاطفيًّا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 79696,
+      "season": 4,
+      "episode": 4,
+      "netflix_episode_id": 81509588,
+      "nf_season": 4,
+      "nf_episode": 4,
+      "nf_title_en": "Go-Around",
+      "tmdb_name_en": "Go-Around",
+      "tmdb_air_date": "2022-11-04",
+      "ar_name": "التفاف",
+      "ar_overview": "ثمّة رؤية مشتركة تجمع بين \"ميكايلا\" و\"كايل\" لسبب مفجع. وفي غضون ذلك، يقدّم \"إيغن\" لـ\"بين\" معلومات قيّمة… ولكن لكلّ شيء ثمنه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 79696,
+      "season": 4,
+      "episode": 5,
+      "netflix_episode_id": 81509589,
+      "nf_season": 4,
+      "nf_episode": 5,
+      "nf_title_en": "Squawk",
+      "tmdb_name_en": "Squawk",
+      "tmdb_air_date": "2022-11-04",
+      "ar_name": "الرمز التعريفي",
+      "ar_overview": "يسفر بحث \"ميكايلا\" و\"فانس\" و\"جاريد\" و\"زيك\" عن \"بين\" في المجمّع إلى مواجهة محتدمة… وإلى معجزة إلهية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 79696,
+      "season": 4,
+      "episode": 6,
+      "netflix_episode_id": 81509590,
+      "nf_season": 4,
+      "nf_episode": 6,
+      "nf_title_en": "Relative Bearing",
+      "tmdb_name_en": "Relative Bearing",
+      "tmdb_air_date": "2022-11-04",
+      "ar_name": "اتجاه زاوي نسبي",
+      "ar_overview": "يضطرّ الجميع إلى التأقلم، في حين يخفي \"كال\" سرًّا ما. ويستكمل \"إيغن\" مهمّته الخاصّة، وتزيح \"ميكايلا\" الستار عن جريمة قتل مأساوية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 79696,
+      "season": 4,
+      "episode": 7,
+      "netflix_episode_id": 81509591,
+      "nf_season": 4,
+      "nf_episode": 7,
+      "nf_title_en": "Romeo",
+      "tmdb_name_en": "Romeo",
+      "tmdb_air_date": "2022-11-04",
+      "ar_name": "روميو",
+      "ar_overview": "بعد العثور على جثّة أخرى، تحاول \"ميكايلا\" و\"جاريد\" تعقّب قاتل متسلسل. ويخرج \"كال\" في موعد غرامي، ويواجه \"زيك\" أشباح الماضي.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 79696,
+      "season": 4,
+      "episode": 8,
+      "netflix_episode_id": 81509592,
+      "nf_season": 4,
+      "nf_episode": 8,
+      "nf_title_en": "Full Upright and Locked Position",
+      "tmdb_name_en": "Full Upright and Locked Position",
+      "tmdb_air_date": "2022-11-04",
+      "ar_name": "وضع مستقيم ومحكم",
+      "ar_overview": "يقع \"كال\" في مأزق عصيب ويحاول تبرئة اسمه بينما يستمرّ البحث عن القاتل، وتختبر \"سانفي\" فرضية على متطوّع متردّد.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 79696,
+      "season": 4,
+      "episode": 9,
+      "netflix_episode_id": 81509593,
+      "nf_season": 4,
+      "nf_episode": 9,
+      "nf_title_en": "Rendezvous",
+      "tmdb_name_en": "Rendezvous",
+      "tmdb_air_date": "2022-11-04",
+      "ar_name": "التقاء",
+      "ar_overview": "يعكّر نداء مشؤوم صفو حفلة \"ميكايلا\" و\"زيك\"، ويتلقّى \"كال\" و\"بين\" خبرًا صادمًا، وتبحث \"ميكايلا\" و\"سانفي\" و\"إيغن\" عن ياقوت \"أوميغا\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 79696,
+      "season": 4,
+      "episode": 10,
+      "netflix_episode_id": 81509594,
+      "nf_season": 4,
+      "nf_episode": 10,
+      "nf_title_en": "Inversion Illusion",
+      "tmdb_name_en": "Inversion Illusion",
+      "tmdb_air_date": "2022-11-04",
+      "ar_name": "وهم الانقلاب",
+      "ar_overview": "بينما تهرع عائلة \"ستون\" للعثور على ياقوت \"أوميغا\"، يتجدّد الأمل لدى \"بين\" بسبب نداء يجمعه بوجه مألوف، ويواجه \"زيك\" اختيارًا صعبًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 79696,
+      "season": 4,
+      "episode": 11,
+      "netflix_episode_id": 81509595,
+      "nf_season": 4,
+      "nf_episode": 11,
+      "nf_title_en": "Final Descent",
+      "tmdb_name_en": "Final Descent",
+      "tmdb_air_date": "2023-06-02",
+      "ar_name": "الهبوط الأخير",
+      "ar_overview": "بينما يتأقلم الركاب على واقع جديد محبط، يغتنم \"بين\" و\"ميكايلا\" فرصة وجداها لحل \"نداء\"، غير أن \"مكتب الرحلة 828\" في أعقابهم.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 79696,
+      "season": 4,
+      "episode": 12,
+      "netflix_episode_id": 81509596,
+      "nf_season": 4,
+      "nf_episode": 12,
+      "nf_title_en": "Bug Out",
+      "tmdb_name_en": "Bug Out",
+      "tmdb_air_date": "2023-06-02",
+      "ar_name": "خروج الحشرات",
+      "ar_overview": "تجد \"ميكايلا\" السلوى في مساعدة \"جاريد\" في إجراء تحقيق، فيما يُجرّب \"كال\" ملَكَة جديدة. أما \"بين\" و\"سانفي\"، فيحاولان تفسير رسالة غامضة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 79696,
+      "season": 4,
+      "episode": 13,
+      "netflix_episode_id": 81509597,
+      "nf_season": 4,
+      "nf_episode": 13,
+      "nf_title_en": "Ghost Plane",
+      "tmdb_name_en": "Ghost Plane",
+      "tmdb_air_date": "2023-06-02",
+      "ar_name": "الطائرة الشبح",
+      "ar_overview": "تذهب \"ميكايلا\" برفقة \"جاريد\" إلى رصيف ميناء للنظر في أمر \"نداء\" تلقّاه \"بين\". فيما ينفّذ \"كال\" مهمة عصيبة بتوجيه من \"سانفي\"، ويتغلغل كيان غامض بين آل \"ستون\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 79696,
+      "season": 4,
+      "episode": 14,
+      "netflix_episode_id": 81509598,
+      "nf_season": 4,
+      "nf_episode": 14,
+      "nf_title_en": "Fata Morgana",
+      "tmdb_name_en": "Fata Morgana",
+      "tmdb_air_date": "2023-06-02",
+      "ar_name": "الجنية مورغانا",
+      "ar_overview": "تجتاح أوبئة مرعبة مركز الاحتجاز، ما يدفع بـ\"سانفي\" للمسارعة في إيجاد حل للأمر، وتتدخل \"ميكايلا\" للتعامل مع وضع متأزم. ومن جهته، يحاول \"كال\" التواصل مع \"أنجلينا\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 79696,
+      "season": 4,
+      "episode": 15,
+      "netflix_episode_id": 81509599,
+      "nf_season": 4,
+      "nf_episode": 15,
+      "nf_title_en": "Throttle",
+      "tmdb_name_en": "Throttle",
+      "tmdb_air_date": "2023-06-02",
+      "ar_name": "السيطرة على الوضع",
+      "ar_overview": "يُقدِم \"بين\"، الذي يسعى جاهدًا لوقف \"أنجلينا\"، على مجازفة تؤدي إلى تبعات غير متوقعة. وثمة حالة أسرية طارئة تنتهي بـ\"ميكايلا\" في اتجاه مختلف.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 79696,
+      "season": 4,
+      "episode": 16,
+      "netflix_episode_id": 81509600,
+      "nf_season": 4,
+      "nf_episode": 16,
+      "nf_title_en": "Furball",
+      "tmdb_name_en": "Furball",
+      "tmdb_air_date": "2023-06-02",
+      "ar_name": "فوضى عارمة",
+      "ar_overview": "تستفيد \"ميكايلا\" و\"جاريد\" من تدبير اتخذاه استفادة عظيمة، وتتلقى \"أنجلينا\" الدعم من \"إيغن\". أما المحتَجَزون، فيصيبهم الذعر جرّاء كارثة في المنشأة التي يتم احتجازهم فيها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 79696,
+      "season": 4,
+      "episode": 17,
+      "netflix_episode_id": 81509601,
+      "nf_season": 4,
+      "nf_episode": 17,
+      "nf_title_en": "Threshold",
+      "tmdb_name_en": "Threshold",
+      "tmdb_air_date": "2023-06-02",
+      "ar_name": "العتبة",
+      "ar_overview": "فيما يصبح \"تاريخ الوفاة\" وشيكًا، تُلقي \"النداءات\" بثقلها على كاهل \"كال\". فيما تصرخ المجموعة طلبًا للمساعدة، ويمنح وجه مألوف \"الركاب\" الأمل من مكان غير متوقع.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 79696,
+      "season": 4,
+      "episode": 18,
+      "netflix_episode_id": 81509602,
+      "nf_season": 4,
+      "nf_episode": 18,
+      "nf_title_en": "Lift/Drag",
+      "tmdb_name_en": "Lift/Drag",
+      "tmdb_air_date": "2023-06-02",
+      "ar_name": "قوة الرفع / قوة السحب",
+      "ar_overview": "يسابق الركاب الزمن لحل نداءاتهم، بينما تجرّب \"سانفي\" نظرية على المرضى. ومن جهته، يُقدِم \"إيغن\" على خطوة مفاجئة. أما \"ميكايلا\"، فتواجه حقائق قاسية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 79696,
+      "season": 4,
+      "episode": 19,
+      "netflix_episode_id": 81509603,
+      "nf_season": 4,
+      "nf_episode": 19,
+      "nf_title_en": "Formation",
+      "tmdb_name_en": "Formation",
+      "tmdb_air_date": "2023-06-02",
+      "ar_name": "تشكيل جوي",
+      "ar_overview": "تدفع العلامات التي تشير كلها إلى نهاية العالم آل \"ستون\" والركاب إلى التعاون وفك طلاسم دلائل مشفرة قبل فوات الأوان.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 79696,
+      "season": 4,
+      "episode": 20,
+      "netflix_episode_id": 81509604,
+      "nf_season": 4,
+      "nf_episode": 20,
+      "nf_title_en": "Final Boarding",
+      "tmdb_name_en": "Final Boarding",
+      "tmdb_air_date": "2023-06-02",
+      "ar_name": "الإقلاع الأخير",
+      "ar_overview": "لقد حل \"تاريخ الوفاة\"، وفي ظل تصاعد حدة التوتر وكشف المستور، يجتمع شمل ركاب \"رحلة 828\" مجددًا ويواجهون المجهول معًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,739 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "one-day-at-a-time-80095532",
+  "netflix_id": "80095532",
+  "netflix_title_en": "One Day at a Time",
+  "netflix_title_ar": "",
+  "tmdb_tv": 69017,
+  "tmdb_name": "One Day at a Time",
+  "tmdb_popularity": 21.1744,
+  "tmdb_genres": [
+    "Comedy"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:05:05+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 39,
+    "disagree": 0,
+    "comparable": 39,
+    "pairs": 39,
+    "method": "season_episode"
+  },
+  "stats": {
+    "to_fill": 39,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 39,
+    "mapped": 39
+  },
+  "entries": [
+    {
+      "tmdb_tv": 69017,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 80118600,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "This Is It",
+      "tmdb_name_en": "This Is It",
+      "tmdb_air_date": "2017-01-06",
+      "ar_name": "هذه هي الحياة",
+      "ar_overview": "تحاول \"بينيلوبي\" إقناع ابنتها \"إيلينا\"،المؤيدة لحقوق المرأة، بإقامة حفل تقليدي لمناسبة عيد ميلادها الخامس عشر وتمجيد أصولها الكوبية.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 69017,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 80118601,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Bobos and Mamitas",
+      "tmdb_name_en": "Bobos and Mamitas",
+      "tmdb_air_date": "2017-01-06",
+      "ar_name": "أغبياء وجميلات",
+      "ar_overview": "عندما تشكو كلٌ من \"بينيلوبي\" و \"إيلينا\" من عدم أخذهما بجدية كنساء في العمل والمدرسة، تُسدي لهما \"ليديا\" نصيحة من أجيال سابقة.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 69017,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 80118602,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "No Mass",
+      "tmdb_name_en": "No Mass",
+      "tmdb_air_date": "2017-01-06",
+      "ar_name": "هذا يكفي",
+      "ar_overview": "عندما تختفي \"ليديا\" بعد نقاش محتدم مع ابنتها عن الدين، يتهاوى حُسن سير العمل في المنزل في ظل غيابها.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 69017,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 80118603,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "A Snowman's Tale",
+      "tmdb_name_en": "A Snowman's Tale",
+      "tmdb_air_date": "2017-01-06",
+      "ar_name": "قصة رجل ثلجيّ",
+      "ar_overview": "تجد \"بينيلوبي\" نفسها فجأة في عالم المواعدة مرة أخرى بعد أن أرشدها \"شنايدر\" كيف تستخدم تطبيقًا عبر الإنترنت للقاء أشخاص.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 69017,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 80118604,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Strays",
+      "tmdb_name_en": "Strays",
+      "tmdb_air_date": "2017-01-06",
+      "ar_name": "شاردون",
+      "ar_overview": "تزداد شكوك \"ليديا\" حول علاقة \"إيلينا\" و \"كارمن\" الوطيدة، بينما تكتشف \"بينيلوبي\" لاحقًا أن الصديقتين المتلازمتين تُخفيان سرًا كبيرًا.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 69017,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 80118605,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "The Death of Mrs. Resnick",
+      "tmdb_name_en": "The Death of Mrs. Resnick",
+      "tmdb_air_date": "2017-01-06",
+      "ar_name": "موت السيدة رزنيك",
+      "ar_overview": "حين تتعطل السيارة الوفية لـ \"بينيلوبي\" أخيرًا للأبد وتُرغَم على مقايضتها، تلتقي بروح مشابهة لها وذلك في أبغض الأماكن على الإطلاق.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 69017,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 80118606,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "Hold, Please",
+      "tmdb_name_en": "Hold, Please",
+      "tmdb_air_date": "2017-01-06",
+      "ar_name": "انتظر، من فضلك!",
+      "ar_overview": "بينما تُبحر عبر متاهة لا نهائية من بيروقراطية \"شؤون المحاربين القدامى\" من أجل حجز موعد طبي، تصل \"بينيلوبي\" إلى حافة الانهيار.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 69017,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 80118607,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "One Lie at a Time",
+      "tmdb_name_en": "One Lie at a Time",
+      "tmdb_air_date": "2017-01-06",
+      "ar_name": "كذبة واحدة كل مرة",
+      "ar_overview": "تدعي \"بينيلوبي\" بأن لديها موعدًا غراميًّا وتقول \"ليديا\" أنها ستزور الكنيسة، لكنهما تذهبان إلى أمكنة أخرى. وتختبر \"إيلينا\" انجذابها إلى شاب.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 69017,
+      "season": 1,
+      "episode": 9,
+      "netflix_episode_id": 80118608,
+      "nf_season": 1,
+      "nf_episode": 9,
+      "nf_title_en": "Viva Cuba",
+      "tmdb_name_en": "Viva Cuba",
+      "tmdb_air_date": "2017-01-06",
+      "ar_name": "تحيا \"كوبا\"!",
+      "ar_overview": "يصل خطاب تهنئة إلى \"إيلينا\" حيث يترك لديها شعورًا بالمرارة، ويُجري \"آليكس\" مقابلة مع \"ليديا\" من أجل مشروع مدرسي حيث تكشف سرًا عائليًا.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 69017,
+      "season": 1,
+      "episode": 10,
+      "netflix_episode_id": 80118609,
+      "nf_season": 1,
+      "nf_episode": 10,
+      "nf_title_en": "Sex Talk",
+      "tmdb_name_en": "Sex Talk",
+      "tmdb_air_date": "2017-01-06",
+      "ar_name": "حديث عن الجنس",
+      "ar_overview": "حين تجد \"بينيلوبي\" محتوًى إباحيًا على حاسوب \"آليكس\"، تجد صعوبة في التحدث معه عن الجنس، لكن حديثهما المُمتعض يؤدي إلى اكتشاف مفاجئ.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 69017,
+      "season": 1,
+      "episode": 11,
+      "netflix_episode_id": 80118610,
+      "nf_season": 1,
+      "nf_episode": 11,
+      "nf_title_en": "Pride & Prejudice",
+      "tmdb_name_en": "Pride & Prejudice",
+      "tmdb_air_date": "2017-01-06",
+      "ar_name": "كبرياء وتحامل",
+      "ar_overview": "رغم أنها تريد أن تصبح شخصية متقبّلة ومنفتحة، تشعر \"بينيلوبي\" بغرابة حول مُجاهرة \"إيلينا\". وخلال التماسها للمشورة، تشرع في علاقة مُفاجئة.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 69017,
+      "season": 1,
+      "episode": 12,
+      "netflix_episode_id": 80118611,
+      "nf_season": 1,
+      "nf_episode": 12,
+      "nf_title_en": "Hurricane Victor",
+      "tmdb_name_en": "Hurricane Victor",
+      "tmdb_air_date": "2017-01-06",
+      "ar_name": "إعصار \"فيكتور\"",
+      "ar_overview": "بعدما بدأت \"بينيلوبي\" المواعدة مجددًا، يأتي زوجها \"فيكتور\" المنفصل عنها في زيارة مفاجئة إلى المنزل، والتي تُشعل بداخلهما مشاعر قديمة.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 69017,
+      "season": 1,
+      "episode": 13,
+      "netflix_episode_id": 80118612,
+      "nf_season": 1,
+      "nf_episode": 13,
+      "nf_title_en": "Quinces",
+      "tmdb_name_en": "Quinces",
+      "tmdb_air_date": "2017-01-06",
+      "ar_name": "خمسة عشر ربيعًا",
+      "ar_overview": "يساعد الجميع في التحضير لحفل عيد ميلاد \"إيلينا\" الخامس عشر. وأثناء التمرّن على رقصة الأب والابنة، تبوح \"إيلينا\" بحقيقة تخصها إلى أبيها.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 69017,
+      "season": 2,
+      "episode": 1,
+      "netflix_episode_id": 80175354,
+      "nf_season": 2,
+      "nf_episode": 1,
+      "nf_title_en": "The Turn",
+      "tmdb_name_en": "The Turn",
+      "tmdb_air_date": "2018-01-26",
+      "ar_name": "التحوّل",
+      "ar_overview": "تقلق \"بينيلوبي\" من تبدل أحوال \"آليكس\" الذي يتورط في المشاكل في المدرسة، وتتساءل \"إيلينا\" إن كان الآخرون يسيئون الحكم عليها بناءً على مظهرها.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 69017,
+      "season": 2,
+      "episode": 2,
+      "netflix_episode_id": 80175353,
+      "nf_season": 2,
+      "nf_episode": 2,
+      "nf_title_en": "Schooled",
+      "tmdb_name_en": "Schooled",
+      "tmdb_air_date": "2018-01-26",
+      "ar_name": "مُتَدَرّب",
+      "ar_overview": "حين تكتشف \"بينيلوبي\" أن تولي أمور أسرتها وعملها ودراستها هو تحدٍ كبير، يعرض \"شنايدر\" عليها طريقة تزيد بها من تركيزها وتُحسّن بها درجاتها.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 69017,
+      "season": 2,
+      "episode": 3,
+      "netflix_episode_id": 80175355,
+      "nf_season": 2,
+      "nf_episode": 3,
+      "nf_title_en": "To Zir, With Love",
+      "tmdb_name_en": "To Zir, With Love",
+      "tmdb_air_date": "2018-01-26",
+      "ar_name": "إلي زر، مع حبي",
+      "ar_overview": "تتلقى \"إيلينا\" النصح من \"ليديا\" للتقرب ممن يعجبها. وبعد لقاء \"بينيلوبي\" بزميل وسيم يعمل في الجيش وهو أعزب، تعيد التفكير في قواعدها للمواعدة.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 69017,
+      "season": 2,
+      "episode": 4,
+      "netflix_episode_id": 80175356,
+      "nf_season": 2,
+      "nf_episode": 4,
+      "nf_title_en": "Roots",
+      "tmdb_name_en": "Roots",
+      "tmdb_air_date": "2018-01-26",
+      "ar_name": "الجذور",
+      "ar_overview": "تُصاب \"إيلينا\" بالذهول عندما تكتشف أن جدتها لا تُصوّت، أما \"بينيلوبي\" فتعلّم ابنها كل حيلها في كيفية توفير المال في دار العرض السينمائي.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 69017,
+      "season": 2,
+      "episode": 5,
+      "netflix_episode_id": 80175357,
+      "nf_season": 2,
+      "nf_episode": 5,
+      "nf_title_en": "Locked Down",
+      "tmdb_name_en": "Locked Down",
+      "tmdb_air_date": "2018-01-26",
+      "ar_name": "الإقفال تام",
+      "ar_overview": "يتعرّض موعد \"بينيلوبي\" السري في المنزل مع \"ماكس\" للمقاطعة بعد فرض حالة الإقفال التام على الحي وعودة بقية أفراد العائلة إلى المنزل باكرًا.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 69017,
+      "season": 2,
+      "episode": 6,
+      "netflix_episode_id": 80175358,
+      "nf_season": 2,
+      "nf_episode": 6,
+      "nf_title_en": "Work Hard, Play Hard",
+      "tmdb_name_en": "Work Hard, Play Hard",
+      "tmdb_air_date": "2018-01-26",
+      "ar_name": "عمل بجد، لعب بجد",
+      "ar_overview": "في محاولة تعليم \"آليكس\" قيمة المال، تُجبره \"بينيلوبي\" على العمل صيفًا في مكان عملها، فيما تعثر \"إيلينا\" على طريقة لجني المال بممارسة هوايتها.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 69017,
+      "season": 2,
+      "episode": 7,
+      "netflix_episode_id": 80175359,
+      "nf_season": 2,
+      "nf_episode": 7,
+      "nf_title_en": "Exclusive",
+      "tmdb_name_en": "Exclusive",
+      "tmdb_air_date": "2018-01-26",
+      "ar_name": "حصري",
+      "ar_overview": "تعلم \"ليديا\" بذهاب د. \"بركويتز\" إلى الأوبرا دونها. وحين يسأل \"شنايدر\" \"بينيلوبي\" إن كانت على علاقة حصرية بـ\"ماكس\"، تدرك أن الوقت حان للتحدث.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 69017,
+      "season": 2,
+      "episode": 8,
+      "netflix_episode_id": 80175360,
+      "nf_season": 2,
+      "nf_episode": 8,
+      "nf_title_en": "What Happened",
+      "tmdb_name_en": "What Happened",
+      "tmdb_air_date": "2018-01-26",
+      "ar_name": "ما حدث",
+      "ar_overview": "تستعيد \"بينيلوبي\" ذكرى مولد \"إيلينا\" عام 2001، وكيف أن حدثًا غير متوقّع قد غير خططها التي كانت قد أعدتها مع زوجها بشكل جذري.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 69017,
+      "season": 2,
+      "episode": 9,
+      "netflix_episode_id": 80175361,
+      "nf_season": 2,
+      "nf_episode": 9,
+      "nf_title_en": "Hello, Penelope",
+      "tmdb_name_en": "Hello, Penelope",
+      "tmdb_air_date": "2018-01-26",
+      "ar_name": "مرحبًا يا بينيلوبي",
+      "ar_overview": "بعد شعورها بالاستقرار في حياتها أخيرًا، تُقلع \"بينيلوبي\" عن تعاطي مضادات الاكتئاب بطريقة غير حكيمة كي لا تضطر إلى إخبار \"ماكس\" بتعاطيها لها.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 69017,
+      "season": 2,
+      "episode": 10,
+      "netflix_episode_id": 80175362,
+      "nf_season": 2,
+      "nf_episode": 10,
+      "nf_title_en": "Storage Wars",
+      "tmdb_name_en": "Storage Wars",
+      "tmdb_air_date": "2018-01-26",
+      "ar_name": "حروب المخزون",
+      "ar_overview": "كمُتدربة لدى \"شنايدر\"، تدرك \"إيلينا\" أن مهام مُشرف المبنى تتعدى إصلاح الأشياء، وتتشاجر \"بينيلوبي\" و\"ليديا\" على مرآبهما الممتلئ بالصناديق.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 69017,
+      "season": 2,
+      "episode": 11,
+      "netflix_episode_id": 80175363,
+      "nf_season": 2,
+      "nf_episode": 11,
+      "nf_title_en": "Homecoming",
+      "tmdb_name_en": "Homecoming",
+      "tmdb_air_date": "2018-01-26",
+      "ar_name": "حفل عودة الطلاب القدامى",
+      "ar_overview": "تحاول \"إيلينا\" أن تتصرف كالمشاهير أمام \"سيد\" في حفل المدرسة الراقص، ويصل المرافقان \"بينيلوبي\" و\"ماكس\" إلى مرحلة جديدة في علاقتهما العاطفية.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 69017,
+      "season": 2,
+      "episode": 12,
+      "netflix_episode_id": 80175364,
+      "nf_season": 2,
+      "nf_episode": 12,
+      "nf_title_en": "Citizen Lydia",
+      "tmdb_name_en": "Citizen Lydia",
+      "tmdb_air_date": "2018-01-26",
+      "ar_name": "المواطنة ليديا",
+      "ar_overview": "تخضع \"ليديا\" و\"شنايدر\" إلى اختبارات المواطنة الأمريكية، وتتساءل \"بينيلوبي\" إن كانت ترغب في إنجاب طفل آخر لتحقق أمنية \"ماكس\" في أن يكون أبًا.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 69017,
+      "season": 2,
+      "episode": 13,
+      "netflix_episode_id": 80175365,
+      "nf_season": 2,
+      "nf_episode": 13,
+      "nf_title_en": "Not Yet",
+      "tmdb_name_en": "Not Yet",
+      "tmdb_air_date": "2018-01-26",
+      "ar_name": "ليس بعد",
+      "ar_overview": "زيارات سريرية واعترافات بالندم ولحظات تنوير ومصارحة بالحبّ وتجارب الخروج من الجسد... كل هذا بسبب حالة طوارئ طبية!",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 69017,
+      "season": 3,
+      "episode": 1,
+      "netflix_episode_id": 80994155,
+      "nf_season": 3,
+      "nf_episode": 1,
+      "nf_title_en": "The Funeral",
+      "tmdb_name_en": "The Funeral",
+      "tmdb_air_date": "2019-02-08",
+      "ar_name": "الجنازة",
+      "ar_overview": "في جنازة أحد الأقارب، تحثّ \"بينيلوبي\" \"ليديا\" على إنهاء شجارها التافه مع شقيقتها، فيما تتساءل \"إيلينا\" عمّا إذا كانت قريبتها \"بيلار\" مثليّة.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 69017,
+      "season": 3,
+      "episode": 2,
+      "netflix_episode_id": 80990870,
+      "nf_season": 3,
+      "nf_episode": 2,
+      "nf_title_en": "Outside",
+      "tmdb_name_en": "Outside",
+      "tmdb_air_date": "2019-02-08",
+      "ar_name": "التحرّش الجنسي",
+      "ar_overview": "عندما تكتشف \"بينيلوبي\" حساب \"آليكس\" السرّيّ على \"إنستاغرام\"، تُثير منشوراته البذيئة نقاشًا عائليًّا محتدمًا حول الموافقة والتحرّش.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 69017,
+      "season": 3,
+      "episode": 3,
+      "netflix_episode_id": 80994150,
+      "nf_season": 3,
+      "nf_episode": 3,
+      "nf_title_en": "Benefit with Friends",
+      "tmdb_name_en": "Benefit with Friends",
+      "tmdb_air_date": "2019-02-08",
+      "ar_name": "مزاد مع الأصدقاء",
+      "ar_overview": "تُخفي \"إيلينا\" أحذية الكعب العالي لجدّتها، وتبدأ \"بينيلوبي\" في رؤية صديق بنظرة جديد، ويقابل \"شنايدر\" من تتقارب روحها معه في المزاد المدرسيّ.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 69017,
+      "season": 3,
+      "episode": 4,
+      "netflix_episode_id": 80994151,
+      "nf_season": 3,
+      "nf_episode": 4,
+      "nf_title_en": "Hermanos",
+      "tmdb_name_en": "Hermanos",
+      "tmdb_air_date": "2019-02-08",
+      "ar_name": "الشقيقان",
+      "ar_overview": "يُطلّ تنافس الأشقاء بوجهه القبيح حين يأتي شقيق \"بينيلوبي\"، الذي لا يرتكب أيّ خطأ في نظر أمّهما، أثناء عطلة عائلية في \"سان دييغو\".",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 69017,
+      "season": 3,
+      "episode": 5,
+      "netflix_episode_id": 80994152,
+      "nf_season": 3,
+      "nf_episode": 5,
+      "nf_title_en": "Nip It in the Bud",
+      "tmdb_name_en": "Nip It in the Bud",
+      "tmdb_air_date": "2019-02-08",
+      "ar_name": "إجهاض الأمر في مهده",
+      "ar_overview": "تُمسك \"بينيلوبي\" بـ\"آليكس\" وهو يدخن الحشيش في حفل موسيقي، وحين تُصاب \"ليديا\" بنوبة سعال في الأوبرا، تجرّب أقراص استحلاب الدكتور \"بي\" الخاصة.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 69017,
+      "season": 3,
+      "episode": 6,
+      "netflix_episode_id": 80994153,
+      "nf_season": 3,
+      "nf_episode": 6,
+      "nf_title_en": "One Valentine's Day at a Time",
+      "tmdb_name_en": "One Valentine's Day at a Time",
+      "tmdb_air_date": "2019-02-08",
+      "ar_name": "كلّ عيد حبّ في وقته",
+      "ar_overview": "يُفسد المطر خطط عيد الحبّ، مسببًا اندلاع أوّل شجار بين أكثر من حبيبين، فيما يحاول \"شنايدر\" إخفاء أصوله الثريّة عن \"إيفري\".",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 69017,
+      "season": 3,
+      "episode": 7,
+      "netflix_episode_id": 80994154,
+      "nf_season": 3,
+      "nf_episode": 7,
+      "nf_title_en": "The First Time",
+      "tmdb_name_en": "The First Time",
+      "tmdb_air_date": "2019-02-08",
+      "ar_name": "أوّل مرّة",
+      "ar_overview": "تكتشف \"بينيلوبي\" أنّ \"إيلينا\" و\"سيد\" حجزا غرفة فندق سرًّا، ويستعين \"آليكس\" المعاقَب بـ\"ليديا\" لتقف في طابور وتشتري له أحدث حذاء لمصمّم شهير.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 69017,
+      "season": 3,
+      "episode": 8,
+      "netflix_episode_id": 80994156,
+      "nf_season": 3,
+      "nf_episode": 8,
+      "nf_title_en": "She Drives Me Crazy",
+      "tmdb_name_en": "She Drives Me Crazy",
+      "tmdb_air_date": "2019-02-08",
+      "ar_name": "تقودني للجنون",
+      "ar_overview": "تنجرح \"بينيلوبي\" لمعرفتها أنّ إحدى أمنيات أمها في \"القائمة المتنوعة\" تتعلّق بها، ويجد الدكتور \"بي\" طريقة لتعليم \"إيلينا\" القيادة بعد معاناة.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 69017,
+      "season": 3,
+      "episode": 9,
+      "netflix_episode_id": 80994157,
+      "nf_season": 3,
+      "nf_episode": 9,
+      "nf_title_en": "Anxiety",
+      "tmdb_name_en": "Anxiety",
+      "tmdb_air_date": "2019-02-08",
+      "ar_name": "نوبة قلق",
+      "ar_overview": "عندما تعاني \"بينيلوبي\" من نوبات قلق، تساعدها مجموعتها الداعمة في اكتشاف ما يثير هذه النوبات، وكيفيّة التأقلم وسبب إخفاء الأمر عن أطفالها.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 69017,
+      "season": 3,
+      "episode": 10,
+      "netflix_episode_id": 80994158,
+      "nf_season": 3,
+      "nf_episode": 10,
+      "nf_title_en": "The Man",
+      "tmdb_name_en": "The Man",
+      "tmdb_air_date": "2019-02-08",
+      "ar_name": "الرجل الحقيقي",
+      "ar_overview": "يتّخذ \"شنايدر\" قرارًا مصيريًا لإرضاء أبيه الذي يزوره على حساب عائلة \"بينيلوبي\"، بينما تعثر \"ليديا\" على حشيش \"آليكس\" الذي تمّت مصادرته.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 69017,
+      "season": 3,
+      "episode": 11,
+      "netflix_episode_id": 80994159,
+      "nf_season": 3,
+      "nf_episode": 11,
+      "nf_title_en": "A Penny and a Nicole",
+      "tmdb_name_en": "A Penny and a Nicole",
+      "tmdb_air_date": "2019-02-08",
+      "ar_name": "بيني ونيكول",
+      "ar_overview": "عندما يُعرّف زوجها السابق الأسرة على حبيبته الجديدة، تشعر \"بينيلوبي\" بالامتعاض على نحو مفاجئ، وتدرك أمرًا بشأن \"ماتيو\".",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 69017,
+      "season": 3,
+      "episode": 12,
+      "netflix_episode_id": 80994160,
+      "nf_season": 3,
+      "nf_episode": 12,
+      "nf_title_en": "Drinking and Driving",
+      "tmdb_name_en": "Drinking and Driving",
+      "tmdb_air_date": "2019-02-08",
+      "ar_name": "الثمالة والقيادة",
+      "ar_overview": "يوقع \"شنايدر\" \"آليكس\" في مأزق، فيتلقّى حبًّا صارمًا من \"بينيلوبي\"، ويلجأ الدكتور \"بي\" لقائمة \"ليديا\" المتنوعة لأخذ فكرة عن هدية \"لا عاطفية\".",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 69017,
+      "season": 3,
+      "episode": 13,
+      "netflix_episode_id": 80994161,
+      "nf_season": 3,
+      "nf_episode": 13,
+      "nf_title_en": "Ghosts",
+      "tmdb_name_en": "Ghosts",
+      "tmdb_air_date": "2019-02-08",
+      "ar_name": "أشباح",
+      "ar_overview": "في زفاف زوجها السابق، تخوض \"بينيلوبي\" حوارًا غريبًا، وتكتشف \"إيلينا\" أنّ لديها المزيد لتقوله لأبيها، ويقدّم الدكتور \"بي\" هديّته إلى \"ليديا\".",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

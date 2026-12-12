@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "six-kings-slam-82146358",
+  "netflix_id": "82146358",
+  "netflix_title_en": "Six Kings Slam",
+  "netflix_title_ar": "",
+  "tmdb_tv": 303214,
+  "tmdb_name": "Six Kings Slam",
+  "tmdb_popularity": 0.2651,
+  "tmdb_genres": [
+    "Reality"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:11:07+00:00",
+  "show_match": {
+    "how": "search",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 3,
+    "disagree": 0,
+    "comparable": 3,
+    "pairs": 3,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 3,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 3,
+    "mapped": 3
+  },
+  "entries": [
+    {
+      "tmdb_tv": 303214,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 82146360,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Quarterfinals",
+      "tmdb_name_en": "Quarterfinals",
+      "tmdb_air_date": "2025-10-15",
+      "ar_name": "الدور ربع النهائي",
+      "ar_overview": "في مباريات الربع النهائي في \"الرياض\" بـ\"السعودية\"، يتحدى \"ألكسندر زفيريف\" منافسه \"تايلور فريتز\"، تليها مواجهة بين البطل المدافع عن لقبه \"يانيك سينر\" و\"ستيفانوس تسيتيباس\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 303214,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 82146361,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Semifinals",
+      "tmdb_name_en": "Semifinals",
+      "tmdb_air_date": "2025-10-16",
+      "ar_name": "الدور نصف النهائي",
+      "ar_overview": "في الدور نصف النهائي، يتحدّى المصنف الأول عالميًّا \"كارلوس ألكاراز\"، منافسه \"تايلور فريتز\"، تليها مواجهة بين \"نوفاك ديوكوفيتش\" والبطل المدافع عن اللقب \"يانيك سينر\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 303214,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 82146362,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Final",
+      "tmdb_name_en": "Final",
+      "tmdb_air_date": "2025-10-18",
+      "ar_name": "الدور النهائي",
+      "ar_overview": "تتجدّد المنافسة التاريخية بين \"كارلوس ألكاراز\" و\"يانيك سينر\" في نهائي \"بطولة الملوك الستة للتنس\"، فيما يتبارى \"نوفاك ديوكوفيتش\" و\"تايلور فريتز\" على المركز الثالث.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

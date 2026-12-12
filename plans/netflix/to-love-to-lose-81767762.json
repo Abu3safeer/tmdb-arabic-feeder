@@ -1,0 +1,181 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "to-love-to-lose-81767762",
+  "netflix_id": "81767762",
+  "netflix_title_en": "To Love, To Lose",
+  "netflix_title_ar": "",
+  "tmdb_tv": 310045,
+  "tmdb_name": "To Love, To Lose",
+  "tmdb_popularity": 3.8349,
+  "tmdb_genres": [
+    "Drama"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:10:37+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 0,
+    "disagree": 0,
+    "comparable": 0,
+    "pairs": 8,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 8,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 8,
+    "mapped": 8
+  },
+  "entries": [
+    {
+      "tmdb_tv": 310045,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81928545,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Encounter",
+      "tmdb_name_en": "Episode 1",
+      "tmdb_air_date": "2026-01-15",
+      "ar_name": "المواجهة",
+      "ar_overview": "حين تتأزم أوضاعها المادية، تجمع \"عفيفة\" كل مصادرها الممكنة لتُبقي مطعم العائلة قائمًا، لكن أتُراها متورطة في مشاكل أكبر مما تظن؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 310045,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81928546,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Conflict",
+      "tmdb_name_en": "Episode 2",
+      "tmdb_air_date": "2026-01-15",
+      "ar_name": "الصراع",
+      "ar_overview": "يدرك \"كمال\" أنه يعرف \"عفيفة\" من قبل، لكن ذلك لا يمنع أسرته من تضييق الخناق عليها. ويزعم \"باتوراي\" أن لديه حلًّا لكل مشاكل عائلتها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 310045,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81928547,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Chaos",
+      "tmdb_name_en": "Episode 3",
+      "tmdb_air_date": "2026-01-15",
+      "ar_name": "الفوضى",
+      "ar_overview": "يبيع فريق كتابة السيناريو قصة مألوفة عن غير قصد للمديرين التنفيذيين للقناة التلفزيونية. ويتصاعد التوتر بين \"نسليهان\" و\"عفيفة\" أثناء تناول عشاء ودّي.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 310045,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81928548,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Getting Closer",
+      "tmdb_name_en": "Episode 4",
+      "tmdb_air_date": "2026-01-15",
+      "ar_name": "توطيد العلاقة",
+      "ar_overview": "بينما تسعى عائلتها لجمع كل ما تملك من مقتنيات قيّمة، تحاول \"عفيفة\" استجماع شجاعتها لتطلب المساعدة من \"كمال\" في كتابة السيناريو الجديد.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 310045,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 81928549,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Change",
+      "tmdb_name_en": "Episode 5",
+      "tmdb_air_date": "2026-01-15",
+      "ar_name": "التغيير",
+      "ar_overview": "تحاول \"عفيفة\" و\"كمال\" إنكار المشاعر العميقة التي يكنّها كل منهما للآخر. وتبدأ الأسرار في الانكشاف حين يفصح \"محرّم\" عن حقائق تخص حياته المليئة بالتقلبات.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 310045,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 81928550,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "Love",
+      "tmdb_name_en": "Episode 6",
+      "tmdb_air_date": "2026-01-15",
+      "ar_name": "الحب",
+      "ar_overview": "تُضطر \"بيريهان\" إلى مواجهة أشباح ماضيها المضطرب، في حين يُجبر \"كمال\" على اتخاذ قرار صعب مثقلًا بما تمليه عليه مبادئه الأخلاقية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 310045,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 81928551,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "The Hero",
+      "tmdb_name_en": "Episode 7",
+      "tmdb_air_date": "2026-01-15",
+      "ar_name": "البطل",
+      "ar_overview": "تتخذ \"نسليهان\" بعض القرارت المتهورة مدفوعة بشكوكها، ويكتشف \"كمال\" أن الشرطة تراقب عائلته عن كثب أكثر مما كان يتصور.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 310045,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 81928552,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "Melodrama",
+      "tmdb_name_en": "Episode 8",
+      "tmdb_air_date": "2026-01-15",
+      "ar_name": "دراما مفعمة بالعاطفة",
+      "ar_overview": "تبدي عائلة \"كازان\" حزنها على خسارة بيتها بسرد ذكريات الماضي. ويحاول \"كمال\" تصحيح الأمور في محاولة أخيرة لمساعدة من يحب.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

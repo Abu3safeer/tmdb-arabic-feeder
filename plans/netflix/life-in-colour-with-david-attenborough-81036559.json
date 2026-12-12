@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "life-in-colour-with-david-attenborough-81036559",
+  "netflix_id": "81036559",
+  "netflix_title_en": "Life in Colour with David Attenborough",
+  "netflix_title_ar": "",
+  "tmdb_tv": 119815,
+  "tmdb_name": "Attenborough's Life in Colour",
+  "tmdb_popularity": 3.4941,
+  "tmdb_genres": [
+    "Documentary"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:07:08+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 0.42
+  },
+  "episode_match": {
+    "agree": 2,
+    "disagree": 0,
+    "comparable": 2,
+    "pairs": 2,
+    "method": "season_episode"
+  },
+  "stats": {
+    "to_fill": 2,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 3,
+    "mapped": 2
+  },
+  "entries": [
+    {
+      "tmdb_tv": 119815,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81094026,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Seeing in Color",
+      "tmdb_name_en": "Seeing in Colour",
+      "tmdb_air_date": "2021-02-28",
+      "ar_name": "الرؤية بالألوان",
+      "ar_overview": "يتباهى قرد الميمون بألوانه فيما تفتن الطيور والفراشات الأنظار، وبينما يسدّد قريدس السرعوف الطاووسي لكمةً، يتقاتل ضفدعان أحمران.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 119815,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81094027,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Hiding in Color",
+      "tmdb_name_en": "Hiding in Colour",
+      "tmdb_air_date": "2021-03-07",
+      "ar_name": "الاختباء بالألوان",
+      "ar_overview": "سواء بالاختفاء أم التباهي أم ممارسة الحيل والخدع، فهذه الكائنات الخبيرة بالتنكّر تبدّل أشكالها لتختبئ من الصيادين أو لتؤمّن وجبتها التالية.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

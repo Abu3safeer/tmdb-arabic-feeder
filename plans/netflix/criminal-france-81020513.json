@@ -1,0 +1,93 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "criminal-france-81020513",
+  "netflix_id": "81020513",
+  "netflix_title_en": "Criminal: France",
+  "netflix_title_ar": "",
+  "tmdb_tv": 93888,
+  "tmdb_name": "Criminal: France",
+  "tmdb_popularity": 3.6448,
+  "tmdb_genres": [
+    "Drama",
+    "Crime",
+    "Mystery"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:07:00+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 3,
+    "disagree": 0,
+    "comparable": 3,
+    "pairs": 3,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 3,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 3,
+    "mapped": 3
+  },
+  "entries": [
+    {
+      "tmdb_tv": 93888,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81020515,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Émilie",
+      "tmdb_name_en": "Émilie",
+      "tmdb_air_date": "2019-09-20",
+      "ar_name": "إيميلي",
+      "ar_overview": "حينما تروي امرأة ما تتذكّره عن حادث الهجوم الذي وقع في ملهى \"باتاكلان\" وراح حبيبها ضحيته، يُصبح المحقّقون على قناعة بأنّها تُخفي أمرًا ما.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 93888,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81020516,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Caroline",
+      "tmdb_name_en": "Caroline",
+      "tmdb_air_date": "2019-09-20",
+      "ar_name": "كارولين",
+      "ar_overview": "بعد وقوع حادث أسفر عن إصابة جسيمة لعامل في موقع بناء، يستجوب الفريق مسؤولة تنفيذية في مجال البناء يبدو أنها تعرف عن الضحية أكثر مما تبوح به.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 93888,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81020517,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Jérôme",
+      "tmdb_name_en": "Jérôme",
+      "tmdb_air_date": "2019-09-20",
+      "ar_name": "جيرومي",
+      "ar_overview": "يُستدعَى فريق التحقيق قُبيل الفجر لاستجواب مدير مبيعات يُشتبه في ارتكابه جريمة قتل عنيفة بدافع الكراهية، وتحاول \"أودري\" كسب ثقة زملائها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

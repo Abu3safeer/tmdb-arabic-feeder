@@ -1,0 +1,128 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "true-haunting-81564923",
+  "netflix_id": "81564923",
+  "netflix_title_en": "True Haunting",
+  "netflix_title_ar": "",
+  "tmdb_tv": 300999,
+  "tmdb_name": "True Haunting",
+  "tmdb_popularity": 3.8372,
+  "tmdb_genres": [
+    "Documentary",
+    "Mystery"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:09:26+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 5,
+    "disagree": 0,
+    "comparable": 5,
+    "pairs": 5,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 5,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 5,
+    "mapped": 5
+  },
+  "entries": [
+    {
+      "tmdb_tv": 300999,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81686903,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Eerie Hall: Part 1",
+      "tmdb_name_en": "Eerie Hall (1)",
+      "tmdb_air_date": "2025-10-07",
+      "ar_name": "قاعة عجيبة: جزء 1",
+      "ar_overview": "جامعة \"جينيسيو\"، عام 1984، يتطلّع العداء الشغوف \"كريس دي تشزيريه\" للشروع في سنته الدراسية الأولى، إلى أن تحاصره أصوات غريبة ومشاعر هلع لا يستطيع تفسيرها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 300999,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81686904,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Eerie Hall: Part 2",
+      "tmdb_name_en": "Eerie Hall (2)",
+      "tmdb_air_date": "2025-10-07",
+      "ar_name": "قاعة عجيبة: جزء 2",
+      "ar_overview": "بينما ينغمس \"كريس\" في عزلته أكثر فأكثر، يحثّه صديق على محاولة التواصل مع الكيان الذي يطارده، لكن لا شيء يتغير سوى أن الكوابيس التي تحرمه النوم تزداد سوءًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 300999,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81686905,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Eerie Hall: Part 3",
+      "tmdb_name_en": "Eerie Hall (3)",
+      "tmdb_air_date": "2025-10-07",
+      "ar_name": "قاعة عجيبة: جزء 3",
+      "ar_overview": "تنتشر الشائعات بعد مصادفة مروعة تتعرض لها إحدى صديقات \"كريس\"، وبعد أن يكتشف أمرًا مشؤومًا أثناء الجري مع والده، يقرر مواجهة القوة الغامضة وحده.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 300999,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81686898,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "This House Murdered Me: Part 1",
+      "tmdb_name_en": "This House Murdered Me (1)",
+      "tmdb_air_date": "2025-10-07",
+      "ar_name": "هذا المنزل قتلني: جزء 1",
+      "ar_overview": "تنتقل عائلة صغيرة متحمسة لبداية جديدة إلى منزل على الطراز الفيكتوري هو أقرب إلى الخيال، لكن سرعان ما يتحول هذا المنزل الريفي إلى مكان مزعج بتكلفة باهظة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 300999,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 81686899,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "This House Murdered Me: Part 2",
+      "tmdb_name_en": "This House Murdered Me (2)",
+      "tmdb_air_date": "2025-10-07",
+      "ar_name": "هذا المنزل قتلني: جزء 2",
+      "ar_overview": "من حرق بخور الميرمية إلى الاستعانة بمحققين في الظواهر الخارقة للطبيعة، تبذل \"أبريل\" و\"مات\" أقصى ما في وسعهما من أجل المنزل، فهل يستطيعان مواجهة تاريخه المروّع واستعادته من جديد؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

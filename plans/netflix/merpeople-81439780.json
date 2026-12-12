@@ -1,0 +1,109 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "merpeople-81439780",
+  "netflix_id": "81439780",
+  "netflix_title_en": "MerPeople",
+  "netflix_title_ar": "",
+  "tmdb_tv": 225732,
+  "tmdb_name": "MerPeople",
+  "tmdb_popularity": 1.2839,
+  "tmdb_genres": [
+    "Documentary"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:08:56+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 4,
+    "disagree": 0,
+    "comparable": 4,
+    "pairs": 4,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 4,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 4,
+    "mapped": 4
+  },
+  "entries": [
+    {
+      "tmdb_tv": 225732,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81473715,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "No Dead Mermaids",
+      "tmdb_name_en": "No Dead Mermaids",
+      "tmdb_air_date": "2023-05-23",
+      "ar_name": "حوريات البحر على قيد الحياة",
+      "ar_overview": "تواجه حورية من سكّان الأرض صعوبة في العثور على وظيفة، وتستعيد حوريات \"ويكي واتشي\" السابقات ذكريات أيام المجد، ويفتتح صانع ذيول من أهل البحر المربى المائي الذي يتمناه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 225732,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81473716,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Pack Your Tail, Sweetie",
+      "tmdb_name_en": "Pack Your Tail, Sweetie",
+      "tmdb_air_date": "2023-05-23",
+      "ar_name": "لنمضِ قدمًا يا عزيزتي",
+      "ar_overview": "يجري الخياط \"ميرتايلور\" تجارب أداء لمرباه المائي، ويصوّر ملك البحر في \"كارولاينا الجنوبية\" فيديو موسيقي، ويحضر \"أهل البحر\" مؤتمر \"سحر أهل البحر\"، وتُقدم \"سباركلز\" على مغامرة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 225732,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81473717,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Fly Free, Little Fishy",
+      "tmdb_name_en": "Fly Free, Little Fishy",
+      "tmdb_air_date": "2023-05-23",
+      "ar_name": "انطلقي نحو الحريّة، أيتها السمكة الصغيرة",
+      "ar_overview": "يساور \"سباركلز\" القلق بشأن أدائها داخل خزان مياه باردة، بينما ينبهرالناس ببراعة \"بليكسونامي\" في \"تايمز سكوير\" في \"نيويورك\"، ويقدّم الخياط \"ميرتايلور\" عرضًا مكلفًا للهالوين.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 225732,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81473718,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Fin for the Win",
+      "tmdb_name_en": "Fin for the Win",
+      "tmdb_air_date": "2023-05-23",
+      "ar_name": "الزعنفة وسيلة للفوز",
+      "ar_overview": "يتنافس \"أهل البحر\" لمعرفة من سيفوز بلقب \"ملك وملكة البحار\" في المسابقة، بينما تجمع الذكرى السنوية الخامسة والسبعون لينابيع \"ويكي واتشي\" شمل الحوريات… والأصدقاء.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

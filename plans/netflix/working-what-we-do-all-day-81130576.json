@@ -1,0 +1,109 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "working-what-we-do-all-day-81130576",
+  "netflix_id": "81130576",
+  "netflix_title_en": "Working: What We Do All Day",
+  "netflix_title_ar": "",
+  "tmdb_tv": 225462,
+  "tmdb_name": "Working: What We Do All Day",
+  "tmdb_popularity": 3.0933,
+  "tmdb_genres": [
+    "Documentary"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:07:35+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 4,
+    "disagree": 0,
+    "comparable": 4,
+    "pairs": 4,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 4,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 4,
+    "mapped": 4
+  },
+  "entries": [
+    {
+      "tmdb_tv": 225462,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81261205,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Service Jobs",
+      "tmdb_name_en": "Service Jobs",
+      "tmdb_air_date": "2023-05-17",
+      "ar_name": "أعمال الخدمة",
+      "ar_overview": "تضطر أمّ إلى الاستقالة من عملها بسبب جدول المواعيد المؤرق، وتشعر أخرى بضغط المنصات الاجتماعية خلال توفيقها بين وظائف مؤقتة، ويخشى طاقم فندق \"ذا بيير\" من غزو الأنظمة الآلية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 225462,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81261206,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "The Middle",
+      "tmdb_name_en": "The Middle",
+      "tmdb_air_date": "2023-05-17",
+      "ar_name": "في المنتصف",
+      "ar_overview": "لدعم مشواره الموسيقي، يعمل رجل بنظام الأجر بالساعة في شركة سيارات ذاتية القيادة، وتواجه مشرفة رعاية منزلية نقصًا في العمالة بسبب تدنّي الأجور.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 225462,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81261207,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Dream Jobs",
+      "tmdb_name_en": "Dream Jobs",
+      "tmdb_air_date": "2023-05-17",
+      "ar_name": "وظائف الأحلام",
+      "ar_overview": "يعترف أب شابّ بأنه يولي العمل اهتمامًا كبيرًا ويتحدث إلى زملائه بعد ساعات الدوام، ويدعم عضو في إحدى جماعات الضغط في ولاية \"مسيسيبي\" مجال تقديم الرعاية المتعثر.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 225462,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81261208,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "The Boss",
+      "tmdb_name_en": "The Boss",
+      "tmdb_air_date": "2023-05-17",
+      "ar_name": "المدير",
+      "ar_overview": "تتقاضى مؤسِسة شركة رعاية منزلية أجرًا زهيدًا لتتمكن من منح موظفيها رواتب أفضل، ويعترف مدير تنفيذي بأنّ شاحناته ذاتية القيادة ستسلب الوظائف من العاملين في هذا المجال.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

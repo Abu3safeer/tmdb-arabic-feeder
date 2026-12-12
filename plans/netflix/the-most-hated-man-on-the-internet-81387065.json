@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "the-most-hated-man-on-the-internet-81387065",
+  "netflix_id": "81387065",
+  "netflix_title_en": "The Most Hated Man on the Internet",
+  "netflix_title_ar": "",
+  "tmdb_tv": 205106,
+  "tmdb_name": "The Most Hated Man on the Internet",
+  "tmdb_popularity": 3.9685,
+  "tmdb_genres": [
+    "Documentary"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:08:39+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 0,
+    "disagree": 0,
+    "comparable": 0,
+    "pairs": 3,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 3,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 3,
+    "mapped": 3
+  },
+  "entries": [
+    {
+      "tmdb_tv": 205106,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81413924,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Episode 1",
+      "tmdb_name_en": "Episode 1",
+      "tmdb_air_date": "2022-07-27",
+      "ar_name": "",
+      "ar_overview": "عندما يتم نشر صور خاصة ومعلومات عن ابنتها على الإنترنت، تقوم أمّ تبحث عن العدالة باتخاذ خطوات سريعة ضد الموقع الإلكتروني وصاحبه المعروف.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 205106,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81413925,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Episode 2",
+      "tmdb_name_en": "Episode 2",
+      "tmdb_air_date": "2022-07-27",
+      "ar_name": "",
+      "ar_overview": "تتواصل \"شارلوت لوز\" مع صحفية، وتجعل مقابلة على التلفزيون المحلي من \"هنتر مور\" هدفًا، ما يلفت انتباه مكتب التحقيقات الفيدرالي ورائد أعمال.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 205106,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81413926,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Episode 3",
+      "tmdb_name_en": "Episode 3",
+      "tmdb_air_date": "2022-07-27",
+      "ar_name": "",
+      "ar_overview": "يتحقق مكتب التحقيقات الفيدرالي من مؤامرة، وتتحالف \"شارلوت\" مع مجموعة قراصنة إنترنت. وإثر حصول اعتقال، تجد إحدى الضحايا فرصة لتتحدث علنًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    }
+  ]
+}

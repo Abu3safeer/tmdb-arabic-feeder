@@ -1,0 +1,129 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "batwheels-81687176",
+  "netflix_id": "81687176",
+  "netflix_title_en": "Batwheels",
+  "netflix_title_ar": "",
+  "tmdb_tv": 155780,
+  "tmdb_name": "Batwheels",
+  "tmdb_popularity": 41.1704,
+  "tmdb_genres": [
+    "Kids",
+    "Animation",
+    "Comedy"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:10:09+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 5,
+    "disagree": 0,
+    "comparable": 5,
+    "pairs": 5,
+    "method": "english_title"
+  },
+  "stats": {
+    "to_fill": 5,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 39,
+    "mapped": 5
+  },
+  "entries": [
+    {
+      "tmdb_tv": 155780,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81772134,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Secret Origin of the Batwheels",
+      "tmdb_name_en": "Secret Origin of the Batwheels",
+      "tmdb_air_date": "2022-10-15",
+      "ar_name": "الأصل السرّي للبات ويلز",
+      "ar_overview": "عندما يظهر تهديد كبير يجعل \"كهف بات\" في حاجة إلى الدعم، تبث \"بات كمبيوتر\" الحياة في جميع سيارات \"بات\" باستخدام تحديث ذكي… الأمر الذي ينتج عنه ولادة \"بات ويلز\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 155780,
+      "season": 1,
+      "episode": 17,
+      "netflix_episode_id": 81772135,
+      "nf_season": 1,
+      "nf_episode": 9,
+      "nf_title_en": "Holidays on Ice",
+      "tmdb_name_en": "Holidays on Ice",
+      "tmdb_air_date": "2022-12-05",
+      "ar_name": "احتفالات على الجليد",
+      "ar_overview": "لا تشعر \"وينغ\" بأجواء العيد والإجازات أو حتى بروح الفريق… لكنها سرعان ما تدرك أنّ مكافحة الجريمة تصبح أفضل عندما يتعاون الأصدقاء معًا.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 155780,
+      "season": 2,
+      "episode": 13,
+      "netflix_episode_id": 81772160,
+      "nf_season": 2,
+      "nf_episode": 7,
+      "nf_title_en": "T-Rexcellent Adventure / Bats in Show",
+      "tmdb_name_en": "Bats in Show",
+      "tmdb_air_date": "2025-02-19",
+      "ar_name": "مغامرة تي ريكس ممتازة \\ باتس في العرض",
+      "ar_overview": "يواجه الفريق \"إيغ هيد\"، وهو شرير لديه خطة خبيثة مذهلة ينفّذها ببيضة عملاقة. ويشتبه \"روبن\" في أن \"هارلي\" تخطط لإحداث بعض الشغب في عرض الكلاب.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 155780,
+      "season": 2,
+      "episode": 20,
+      "netflix_episode_id": 81772164,
+      "nf_season": 2,
+      "nf_episode": 10,
+      "nf_title_en": "The Wizard of Bats: Parts 1 and 2",
+      "tmdb_name_en": "The Wizard of Bats",
+      "tmdb_air_date": "2024-09-21",
+      "ar_name": "ساحر الوطاويط: جزء 1 و2",
+      "ar_overview": "تنتقل \"بيبي\" إلى عالم \"ساحر أوز\"، حيث ينضم إليها أصدقاء جدد من السيارات في قتالها ضد الساحرة الشريرة \"جيستا\" ويقدّمون لها المساعدة في العثور على الساحر.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 155780,
+      "season": 2,
+      "episode": 21,
+      "netflix_episode_id": 81992629,
+      "nf_season": 2,
+      "nf_episode": 13,
+      "nf_title_en": "The Great Christmas Caper: Parts 1 and 2",
+      "tmdb_name_en": "The Great Christmas Caper",
+      "tmdb_air_date": "2024-12-06",
+      "ar_name": "مغامرة عيد الميلاد المجيد الكبيرة: جزء 1 و2",
+      "ar_overview": "يستعين \"سانتا\" بفريق \"بات ويلز\" لتوصيل الهدايا لأطفال \"غوثام\"، ومنع عصابة \"زووم\" من سرقتها.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "the-many-deaths-of-nora-dalmasso-81752476",
+  "netflix_id": "81752476",
+  "netflix_title_en": "The Many Deaths of Nora Dalmasso",
+  "netflix_title_ar": "",
+  "tmdb_tv": 293130,
+  "tmdb_name": "The Many Deaths of Nora Dalmasso",
+  "tmdb_popularity": 1.7689,
+  "tmdb_genres": [
+    "Documentary",
+    "Crime"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:10:33+00:00",
+  "show_match": {
+    "how": "search",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 3,
+    "disagree": 0,
+    "comparable": 3,
+    "pairs": 3,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 3,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 3,
+    "mapped": 3
+  },
+  "entries": [
+    {
+      "tmdb_tv": 293130,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81757536,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "The Crime",
+      "tmdb_name_en": "The Crime",
+      "tmdb_air_date": "2025-06-19",
+      "ar_name": "الجريمة",
+      "ar_overview": "تُقتل زوجة وأمّ من الطبقة الراقية وسط منزلها في مدينة \"ريو كوارتو\"، مما يثير ضجة إعلامية تُهدد بتفريق عائلتها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 293130,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81757537,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "The Accused",
+      "tmdb_name_en": "The Accused",
+      "tmdb_air_date": "2025-06-19",
+      "ar_name": "المُتهم",
+      "ar_overview": "تتحول وفاة \"نورا\" إلى قضية سياسية وتنشب حرب بين عائلة \"ماكارون\" ووسائل الإعلام حين يشير فحص للحمض النووي إلى احتمال تورط \"فاكوندو\"، مما يستوجب تدخل مكتب التحقيقات الفيدرالي.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 293130,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81757538,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "The Trial",
+      "tmdb_name_en": "The Trial",
+      "tmdb_air_date": "2025-06-19",
+      "ar_name": "المحاكمة",
+      "ar_overview": "تُوجّه أصابع الاتهام لمشتبه به جديد، وتنتشر في قاعة المحكمة ووسائل الإعلام أقاويل عن أزمة زوجية وأموال مشبوهة. وتتكشف تفاصيل جديدة صادمة في عام 2024.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

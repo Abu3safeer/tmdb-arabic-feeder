@@ -1,0 +1,506 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "project-mc2-80058852",
+  "netflix_id": "80058852",
+  "netflix_title_en": "Project Mc²",
+  "netflix_title_ar": "",
+  "tmdb_tv": 63454,
+  "tmdb_name": "Project Mc²",
+  "tmdb_popularity": 7.7996,
+  "tmdb_genres": [
+    "Family",
+    "Comedy"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:04:57+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 26,
+    "disagree": 0,
+    "comparable": 26,
+    "pairs": 26,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 26,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 26,
+    "mapped": 26
+  },
+  "entries": [
+    {
+      "tmdb_tv": 63454,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 80058274,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "The New Girl",
+      "tmdb_name_en": "The New Girl",
+      "tmdb_air_date": "2015-08-07",
+      "ar_name": "الفتاة الجديدة",
+      "ar_overview": "تثير الفتاة الجديدة والجاسوسة \"ماكيلا\" شكوك زملاء فصلها \"أدريان\" و \"برايدن\" و \"كامرين\" فيقررون البحث في الأمر بأنفسهم.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63454,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 80058275,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Secret Agenting",
+      "tmdb_name_en": "Secret Agenting",
+      "tmdb_air_date": "2015-08-07",
+      "ar_name": "التجسس",
+      "ar_overview": "تتحرى \"ماكيلا\" حول تهديد موجّه نحو البعثة الفضائية للأمير بينما \"أدريان\" و \"برايدن\" و \"كامرين\" منهمكات في إثبات مهاراتهن الجاسوسية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63454,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 80058276,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Smart is the New Cool",
+      "tmdb_name_en": "Smart is the New Cool",
+      "tmdb_air_date": "2015-08-07",
+      "ar_name": "الذكاء هو ما يجعلك بديعًا",
+      "ar_overview": "تشترك الفتيات معًا في العلوم والصداقة. هل ستقدرن على إنقاذ عملية الإطلاق الفضائي للأمير في الموعد وتصبحن عميلات رسميات لـ \"المنظمة\"؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63454,
+      "season": 2,
+      "episode": 1,
+      "netflix_episode_id": 80058277,
+      "nf_season": 2,
+      "nf_episode": 1,
+      "nf_title_en": "Back to Basics",
+      "tmdb_name_en": "Back to Basics",
+      "tmdb_air_date": "2016-08-12",
+      "ar_name": "العودة للأساسيات",
+      "ar_overview": "تعيد \"كويل\" الفتيات إلى المدرسة ومعهن أوامر بإحاطة وضعهن كجاسوسات بسياج من السرية التامة، لكن سرعان ما يظهر تهديد جديد غامض.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63454,
+      "season": 2,
+      "episode": 2,
+      "netflix_episode_id": 80058278,
+      "nf_season": 2,
+      "nf_episode": 2,
+      "nf_title_en": "No Laughing Matter",
+      "tmdb_name_en": "No Laughing Matter",
+      "tmdb_air_date": "2016-08-12",
+      "ar_name": "لا مجال للضحك",
+      "ar_overview": "فيما تعيث \"ريترو\" فسادًا في تكنولوجيا \"مايوود غلين\"، تُرسِل الفتيات أنفسهن للاحتجاز ليعرفن المزيد من المعلومات عن المشتبه به الرئيسي.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63454,
+      "season": 2,
+      "episode": 3,
+      "netflix_episode_id": 80058279,
+      "nf_season": 2,
+      "nf_episode": 3,
+      "nf_title_en": "Trashed",
+      "tmdb_name_en": "Trashed",
+      "tmdb_air_date": "2016-08-12",
+      "ar_name": "محطم",
+      "ar_overview": "عندما يشير دليل جديد، يشمل \"هافوك\"، إلى \"كارسن لازاروس\"، تنقّب \"أدريان\" و \"برايدن\" في قمامتها بحثًا عن الأدلة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63454,
+      "season": 2,
+      "episode": 4,
+      "netflix_episode_id": 80095713,
+      "nf_season": 2,
+      "nf_episode": 4,
+      "nf_title_en": "Dam Fine Mess",
+      "tmdb_name_en": "Dam Fine Mess",
+      "tmdb_air_date": "2016-08-12",
+      "ar_name": "فوضى لطيفة",
+      "ar_overview": "يقود تحليل \"برايدن\" للصوت إلى نظرية جديدة بشأن هوية \"ريترو\"، لكن الأمر يتطلب ذكاء أكبر لمواصلة التجسس أثناء انقطاع الكهرباء.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63454,
+      "season": 2,
+      "episode": 5,
+      "netflix_episode_id": 80095714,
+      "nf_season": 2,
+      "nf_episode": 5,
+      "nf_title_en": "Bye Bye Birdie",
+      "tmdb_name_en": "Bye Bye Birdie",
+      "tmdb_air_date": "2016-08-12",
+      "ar_name": "وداعًا أيها الطائر",
+      "ar_overview": "ينصب \"ريترو\" فخًا للفتيات يترك \"إنوفيت\" عرضة للهجوم، بينما تخبر \"كويل\" \"ماكيلا\" أن عليهن مغادرة المدينة حفاظًا على سلامتهن.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63454,
+      "season": 2,
+      "episode": 6,
+      "netflix_episode_id": 80095715,
+      "nf_season": 2,
+      "nf_episode": 6,
+      "nf_title_en": "Mission Totally Possible",
+      "tmdb_name_en": "Mission Totally Possible",
+      "tmdb_air_date": "2016-08-12",
+      "ar_name": "المهمة ممكنة تمامًا",
+      "ar_overview": "حين تعلم الفتيات بشأن خطة \"كويل\" و\"ماكيلا\" السرية بشأن التسلل إلى \"هافوك\"، يسعين إلى تجنيد بعض الأصدقاء الجدد لمساعدتهن في المهمة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63454,
+      "season": 3,
+      "episode": 1,
+      "netflix_episode_id": 80095800,
+      "nf_season": 3,
+      "nf_episode": 1,
+      "nf_title_en": "Finding Maddy",
+      "tmdb_name_en": "Finding Maddy",
+      "tmdb_air_date": "2016-10-14",
+      "ar_name": "العثور على \"مادي\"",
+      "ar_overview": "يُسند \"الصقر\" إلى الفتيات مهمة تحقيق في سلسلة من حوادث السرقة، وتعود فرقة الموسيقى الراقصة \"إيليت\" إلى \"مايوود غلين\" لإقامة حفل مفاجئ.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63454,
+      "season": 3,
+      "episode": 2,
+      "netflix_episode_id": 80095801,
+      "nf_season": 3,
+      "nf_episode": 2,
+      "nf_title_en": "Gummying Up The Works",
+      "tmdb_name_en": "Gummying Up The Works",
+      "tmdb_air_date": "2016-10-14",
+      "ar_name": "الدّب المطاطي",
+      "ar_overview": "حين تقوم \"برايدن\" و \"كامرين\" ببعض أعمال التجسس في جلسة التدريب تبتكر \"أدريان\" و \"إمبر\" جهاز تتبّع على شكل حلوى الدب اللزجة لمساعدة \"ماكيلا\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63454,
+      "season": 3,
+      "episode": 3,
+      "netflix_episode_id": 80095802,
+      "nf_season": 3,
+      "nf_episode": 3,
+      "nf_title_en": "Crate Expectations",
+      "tmdb_name_en": "Crate Expectations",
+      "tmdb_air_date": "2016-10-14",
+      "ar_name": "توقعات",
+      "ar_overview": "تصارح \"ماكيلا\" \"الصقر\" بشكوكها بعدما عانت من كابوس بشأن \"مادي\" وتبرع \"برايدن\" و \"كامرين\" في تجارب الأداء ويضيقان الخناق على مشتبه به.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63454,
+      "season": 3,
+      "episode": 4,
+      "netflix_episode_id": 80095803,
+      "nf_season": 3,
+      "nf_episode": 4,
+      "nf_title_en": "One Track Mind",
+      "tmdb_name_en": "One Track Mind",
+      "tmdb_air_date": "2016-10-14",
+      "ar_name": "انشغال",
+      "ar_overview": "تتسبب جرعة شراب \"إمبر\" في إرسال \"غريدي\" إلى عيادة التمريض، حيث تستجوبه كل من \"أدريان\" و \"ماكيلا\"، وتكتشف \"برايدن\" دليلًا غامضًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63454,
+      "season": 3,
+      "episode": 5,
+      "netflix_episode_id": 80095804,
+      "nf_season": 3,
+      "nf_episode": 5,
+      "nf_title_en": "Simon Sayz",
+      "tmdb_name_en": "Simon Sayz",
+      "tmdb_air_date": "2016-10-14",
+      "ar_name": "اتباع الأوامر",
+      "ar_overview": "تستجوب كل من \"ماكيلا\" و \"كامرين\" \"إيلاي\" في منزل جدته وتتبعانه إلى رصيف الميناء حيث تكتشفان أمر خطة شيطانية يُحاك لها في جنح الظلام.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63454,
+      "season": 3,
+      "episode": 6,
+      "netflix_episode_id": 80095805,
+      "nf_season": 3,
+      "nf_episode": 6,
+      "nf_title_en": "Ear Today. Gone Tomorrow",
+      "tmdb_name_en": "Ear Today, Gone Tomorrow",
+      "tmdb_air_date": "2016-10-14",
+      "ar_name": "تبدّل الأحوال",
+      "ar_overview": "تصل الفتيات إلى حفل افتتاح معرض \"مايوود غلين\" الفني للبحث عن \"فيكس\"... دون أن تكون لديهن أدنى فكرة عن شكل هذا الداهية المراوغ.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63454,
+      "season": 4,
+      "episode": 1,
+      "netflix_episode_id": 80095716,
+      "nf_season": 4,
+      "nf_episode": 1,
+      "nf_title_en": "A Royal Pain",
+      "tmdb_name_en": "A Royal Pain",
+      "tmdb_air_date": "2017-02-14",
+      "ar_name": "ألم مَلكيّ",
+      "ar_overview": "تزور الفتيات المقر الرئيسي الرائع لمنظمة \"إنوفيت\"، حيث تكلفهنّ \"كويل\" بمهمة جديدة تشمل صديقًا قديمًا، لكن أمرًا غريبًا يجري على قدمٍ وساق.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63454,
+      "season": 5,
+      "episode": 1,
+      "netflix_episode_id": 80187011,
+      "nf_season": 5,
+      "nf_episode": 1,
+      "nf_title_en": "If You Fail on Mars Can Anyone Hear You Scream",
+      "tmdb_name_en": "If You Fail on Mars Can Anyone Hear You Scream",
+      "tmdb_air_date": "2017-09-15",
+      "ar_name": "مُواجهة المشاكل على المريخ",
+      "ar_overview": "تحاول الفتيات إيقاف دخيل من سرقة نموذج أولي من شركة \"سبايس إنك\". وعندما تنقلب الأوضاع، تبدأ \"ماكيلا\" في التشكيك في مهاراتها التجسّسية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63454,
+      "season": 5,
+      "episode": 2,
+      "netflix_episode_id": 80187012,
+      "nf_season": 5,
+      "nf_episode": 2,
+      "nf_title_en": "Nanobots, Souffles and Gray Goo, Oh My",
+      "tmdb_name_en": "Nanobots, Souffles and Gray Goo, Oh My",
+      "tmdb_air_date": "2017-09-15",
+      "ar_name": "النانوبوت وحلوى السوفلي",
+      "ar_overview": "تكتشف \"ماكيلا\" و\"برايدن\" و\"أدريان\" جانبًا مخيفًا لنموذج تكنولوجيا النانو الأولي، بينما تتعرف \"كام\" و\"إمبر\" على صديق ذكي في مخيم المريخ.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63454,
+      "season": 5,
+      "episode": 3,
+      "netflix_episode_id": 80187013,
+      "nf_season": 5,
+      "nf_episode": 3,
+      "nf_title_en": "Bad Air Day",
+      "tmdb_name_en": "Bad Air Day",
+      "tmdb_air_date": "2017-09-15",
+      "ar_name": "يوم سيّئ",
+      "ar_overview": "تضيّق \"ماكيلا\" الخناق على مشتبه به مفاجئ جديد: والد \"كامري\"! بينما تتساءل \"إمبر\" و\"كام\" ما إذا كان زميل المخيم \"غوردون\" يخطط لأمرٍ ما.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63454,
+      "season": 5,
+      "episode": 4,
+      "netflix_episode_id": 80187014,
+      "nf_season": 5,
+      "nf_episode": 4,
+      "nf_title_en": "Totally Marble Nailed It",
+      "tmdb_name_en": "Totally Marble Nailed It",
+      "tmdb_air_date": "2017-09-15",
+      "ar_name": "ظفرَت بالأمبولة الزجاجية بالتأكيد",
+      "ar_overview": "تستخدم \"ديفون\" الفن لمساعدة \"برايدن\" و\"أدريان\" في تجاوز خلافاتهما، وتخوض \"ماكيلا\" حديثًا صعبًا مع \"كايل\" بخصوص علاقتهما.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63454,
+      "season": 5,
+      "episode": 5,
+      "netflix_episode_id": 80187015,
+      "nf_season": 5,
+      "nf_episode": 5,
+      "nf_title_en": "Gray Goo on the Loose",
+      "tmdb_name_en": "Gray Goo on the Loose",
+      "tmdb_air_date": "2017-09-15",
+      "ar_name": "المادة اللزجة الرمادية طليقة",
+      "ar_overview": "تعرف الفتيات أخيرًا الشخص المتسبّب في سرقة النموذج الأولي... لكن هل فات أوان إيقاف خطة العقل المدبّر الشريرة؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63454,
+      "season": 6,
+      "episode": 1,
+      "netflix_episode_id": 80186956,
+      "nf_season": 6,
+      "nf_episode": 1,
+      "nf_title_en": "Stone Acres Is the Place to Be",
+      "tmdb_name_en": "Stone Acres Is the Place To Be",
+      "tmdb_air_date": "2017-11-07",
+      "ar_name": "ستون إيكرز هو المكان المثالي",
+      "ar_overview": "تعمل الفتيات على قدم وساق ويستخدمن مهاراتهن في الوصول إلى مشتبه به عندما يهدد شخصٌ ما بتخريب أحد أعمال التطوير الحضرية الحديثة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63454,
+      "season": 6,
+      "episode": 2,
+      "netflix_episode_id": 80186957,
+      "nf_season": 6,
+      "nf_episode": 2,
+      "nf_title_en": "Smoke Gets in Your Eyes",
+      "tmdb_name_en": "Smoke Gets in Your Eyes",
+      "tmdb_air_date": "2017-11-07",
+      "ar_name": "مظاهر خادعة",
+      "ar_overview": "تظهر نظرية جديدة إلى العلن بينما تصبّ الفتيات تركيزهن نحو حفل المدرسة الراقص... ويتناولن العشاء في منزل \"بوبي ستون\" الذكي والمتطور.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63454,
+      "season": 6,
+      "episode": 3,
+      "netflix_episode_id": 80186958,
+      "nf_season": 6,
+      "nf_episode": 3,
+      "nf_title_en": "Zorro Dark Thirty",
+      "tmdb_name_en": "Zorro Dark Thirty",
+      "tmdb_air_date": "2017-11-07",
+      "ar_name": "زورو بعد منتصف الليل",
+      "ar_overview": "يتقدّم وجه مألوف من ماضي \"مكايلا\" للمساعدة فيما تتجلّى صلة عائلتها بالقضية. وماذا عن عرض \"براي-ينس\"؟ حسنًا، فهو أكبر من أي وقتٍ مضى.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63454,
+      "season": 6,
+      "episode": 4,
+      "netflix_episode_id": 80186959,
+      "nf_season": 6,
+      "nf_episode": 4,
+      "nf_title_en": "Water from a Bobby Stone",
+      "tmdb_name_en": "Water from a Bobby Stone",
+      "tmdb_air_date": "2017-11-07",
+      "ar_name": "ماء من بوبي ستون",
+      "ar_overview": "بينما تنقّب الفتيات عن المزيد من المعلومات عن \"بوبي ستون\"، تكتشف \"أدريان\" و\"أمبر\" أمرًا مفاجئًا عن \"ستون واتر\"... وعن مصدرها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 63454,
+      "season": 6,
+      "episode": 5,
+      "netflix_episode_id": 80186960,
+      "nf_season": 6,
+      "nf_episode": 5,
+      "nf_title_en": "Family Affair",
+      "tmdb_name_en": "Family Affair",
+      "tmdb_air_date": "2017-11-07",
+      "ar_name": "مسألة عائلية",
+      "ar_overview": "تتحضّر الفتيات لافتعال مشاجرة في \"حفل جوائز الأصوات الشابة\" المدعوم برعاية \"ستون واتر\"، حيث تتحدث \"مكايلا\" أخيرًا مع \"كايل\" وجهًا لوجه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

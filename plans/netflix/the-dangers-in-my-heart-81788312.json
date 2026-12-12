@@ -1,0 +1,128 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "the-dangers-in-my-heart-81788312",
+  "netflix_id": "81788312",
+  "netflix_title_en": "The Dangers in My Heart",
+  "netflix_title_ar": "",
+  "tmdb_tv": 207250,
+  "tmdb_name": "The Dangers in My Heart",
+  "tmdb_popularity": 28.8045,
+  "tmdb_genres": [
+    "Animation",
+    "Comedy"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:10:41+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 5,
+    "disagree": 0,
+    "comparable": 5,
+    "pairs": 5,
+    "method": "english_title"
+  },
+  "stats": {
+    "to_fill": 5,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 12,
+    "mapped": 5
+  },
+  "entries": [
+    {
+      "tmdb_tv": 207250,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81788315,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "I Died",
+      "tmdb_name_en": "I Died",
+      "tmdb_air_date": "2023-04-09",
+      "ar_name": "فقدت نفسي",
+      "ar_overview": "رغم أنّ عادات \"آنا\" الغريبة في تناول الوجبات الخفيفة تزعج \"كيوتارو\" كثيرًا، إلا أنه يواصل محاولة مساعدتها… ويتضمن ذلك دفع الانتباه غير المرحب به.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 207250,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 81788319,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "I Melted It",
+      "tmdb_name_en": "I Melted It",
+      "tmdb_air_date": "2023-05-07",
+      "ar_name": "أنا قد أذبتها",
+      "ar_overview": "يلقي \"كيوتارو\" باللوم على نفسه عندما يفوته هو و\"آنا\" القطار، لكن سلسلة المانغا التي المفضلة لديها قد تمنحهما طريقة أخرى للتواصل.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 207250,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 81788321,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "I Had a Dream",
+      "tmdb_name_en": "I Had a Dream",
+      "tmdb_air_date": "2023-05-21",
+      "ar_name": "لقد رأيت حلمًا",
+      "ar_overview": "يشعر \"كيوتارو\" بخجل شديد عندما تسمعه \"آنا\" يتحدث هو وأمه عنها في اجتماع أولياء الأمور والمعلمين. ويترتب على لقاء تحت المطر عواقب غير سارة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 207250,
+      "season": 1,
+      "episode": 9,
+      "netflix_episode_id": 81788322,
+      "nf_season": 1,
+      "nf_episode": 9,
+      "nf_title_en": "I Hate Yamada",
+      "tmdb_name_en": "I Hate Yamada",
+      "tmdb_air_date": "2023-05-28",
+      "ar_name": "أكره يامادا",
+      "ar_overview": "تبدو جهود \"آنا\" للحصول على معلومات عن حساب \"كيوتارو\" على موقع تواصل اجتماعي نذير خير له، إلا أنّ سلسلة من مواقف سوء الفهم تهدد بإفساد كل شيء.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 207250,
+      "season": 1,
+      "episode": 17,
+      "netflix_episode_id": 81788325,
+      "nf_season": 1,
+      "nf_episode": 12,
+      "nf_title_en": "I Want to Know Myself",
+      "tmdb_name_en": "I Want to Know",
+      "tmdb_air_date": "2024-02-04",
+      "ar_name": "أريد أن أكتشف حقيقتي",
+      "ar_overview": "تلتقي \"آنا\" و\"كيوتارو\" في المعبد يوم رأس السنة، وتنتهز أخته \"كانا\" الفرصة لمساعدة أخيها بدعوة \"آنا\" إلى منزلهما.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

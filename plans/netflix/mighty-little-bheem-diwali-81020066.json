@@ -1,0 +1,93 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "mighty-little-bheem-diwali-81020066",
+  "netflix_id": "81020066",
+  "netflix_title_en": "Mighty Little Bheem: Diwali",
+  "netflix_title_ar": "",
+  "tmdb_tv": 94661,
+  "tmdb_name": "Mighty Little Bheem: Diwali",
+  "tmdb_popularity": 0.2792,
+  "tmdb_genres": [
+    "Comedy",
+    "Animation",
+    "Kids"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:07:00+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 3,
+    "disagree": 0,
+    "comparable": 3,
+    "pairs": 3,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 3,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 3,
+    "mapped": 3
+  },
+  "entries": [
+    {
+      "tmdb_tv": 94661,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 80998919,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "It's Diwali",
+      "tmdb_name_en": "It's Diwali",
+      "tmdb_air_date": "2019-10-18",
+      "ar_name": "مهرجان النور",
+      "ar_overview": "يرغب \"فهيم\" في المساعدة تحضيرًا للاحتفالات بالمهرجان، ولكن هل يتسبّب هو ورفاقه من الحيوانات في إحداث كارثة أثناء تزيين المنزل؟ لنشاهد معًا!",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 94661,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81020070,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Temple Trouble",
+      "tmdb_name_en": "Temple Trouble",
+      "tmdb_air_date": "2019-10-18",
+      "ar_name": "مشكلة في دار العبادة",
+      "ar_overview": "قد تتّصف هذه الزيارة إلى دار العبادة بأي صفة إلا الهدوء والسلامة! فعندما يقرع \"فهيم\" الأجراس، يحلّ الخطر! فهل من سبيل إلى النجاة؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 94661,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81020071,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Fireworks",
+      "tmdb_name_en": "Fireworks",
+      "tmdb_air_date": "2019-10-18",
+      "ar_name": "الألعاب النارية",
+      "ar_overview": "أثناء تواجد \"فهيم\" في القصر من أجل مشاهدة الألعاب النارية، ينشغل بملاحقة حلوى اللدّو، فيحبو إلى مسرح جريمة! ولكن كيف سيخرج من ذلك المأزق؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

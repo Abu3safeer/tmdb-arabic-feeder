@@ -1,0 +1,399 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "robozuna-80147920",
+  "netflix_id": "80147920",
+  "netflix_title_en": "Robozuna",
+  "netflix_title_ar": "",
+  "tmdb_tv": 83470,
+  "tmdb_name": "Robozuna",
+  "tmdb_popularity": 4.2722,
+  "tmdb_genres": [
+    "Animation",
+    "Sci-Fi & Fantasy",
+    "Kids"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:05:25+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 17,
+    "disagree": 0,
+    "comparable": 20,
+    "pairs": 20,
+    "method": "season_episode"
+  },
+  "stats": {
+    "to_fill": 20,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 20,
+    "mapped": 20
+  },
+  "entries": [
+    {
+      "tmdb_tv": 83470,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 80148348,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Game Changer Part One",
+      "tmdb_name_en": "Game Changer Part One",
+      "tmdb_air_date": "2018-10-25",
+      "ar_name": "مغيِّر اللعبة الجزء الأول",
+      "ar_overview": "يرغب المراهق اللّعوب \"أريستون\" في إثبات أنّ صديقه الآلي \"مانغل\" لديه ما يلزم ليتحوّل إلى آلي مُقاتل وليصبح نجم \"روبوزونا\".",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 83470,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 80148349,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Game Changer Part Two",
+      "tmdb_name_en": "Game Changer Part Two",
+      "tmdb_air_date": "2018-10-25",
+      "ar_name": "مغيِّر اللعبة الجزء الثاني",
+      "ar_overview": "حين يذهب \"أريستون\" و\"مانغل\" إلى أول مباراة \"روبوزونا\"، يبدأ \"مانغل\" القتال! لكنّهما يواجهان قتالًا أشدّ حين يعودان إلى الوطن.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 83470,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 80148350,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Team Natrix",
+      "tmdb_name_en": "Team Natrix",
+      "tmdb_air_date": "2018-10-25",
+      "ar_name": "فريق ناتريكس",
+      "ar_overview": "حين يستعدّ \"فريق فيريدس\" لمواجهة \"فريق ناتريكس\" من \"كورفوس\"، يتشتّت انتباه \"مانغل\" و\"أريستون\" بمهمّة قد تساعدهما، لكنّها تُضرّ بالفريق.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 83470,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 80148351,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Lightning Harvesters",
+      "tmdb_name_en": "Lightening Harvesters",
+      "tmdb_air_date": "2018-10-25",
+      "ar_name": "حاصدات البرق",
+      "ar_overview": "يساعد الفريق حاصدة برق في صدّ هجوم من \"كورفوس\"، ثم يواجه \"فريق كابرا\" لمحاولة الحفاظ على سجل فوزه في \"روبوزونا\".",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 83470,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 80148352,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Breakout",
+      "tmdb_name_en": "Breakout",
+      "tmdb_air_date": "2018-10-25",
+      "ar_name": "هروب",
+      "ar_overview": "يتّضح أنّ روح الفريق هي الأساس، وذلك حين يقتحم فريق \"فيريدس\" سجن \"كورفوس\" في مهمّة خطيرة للعثور على \"فيرونيا\".",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 83470,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 80148353,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "Ariston’s Dream",
+      "tmdb_name_en": "Ariston’s Dream",
+      "tmdb_air_date": "2018-10-25",
+      "ar_name": "حلم أريستون",
+      "ar_overview": "بعد تحمّس \"أريستون\" بسبب حلم مفعم بالأمل، يصطحب \"مانغل\" للعثور على \"نيفين\"، لكنّ ذلك يترك الفريق غير مُكتمل لخوض مباراة \"روبوزونا\" كبرى.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 83470,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 80148354,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "Lightning in a Bottle",
+      "tmdb_name_en": "Lightning in a Bottle",
+      "tmdb_air_date": "2018-10-25",
+      "ar_name": "حاصد طاقة البرق",
+      "ar_overview": "حين يظنّ الفريق أنّ الوقت قد حان لأخذ قسط من الراحة، يُستدعى للمساعدة في الدفاع عن معسكر حاصدي البرق ضدّ القائد \"فيرميس\".",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 83470,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 80148355,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "Rematch",
+      "tmdb_name_en": "Rematch",
+      "tmdb_air_date": "2018-10-25",
+      "ar_name": "مباراة إعادة",
+      "ar_overview": "بعد إطلاق \"فريق ناتريكس\" لآلي \"روبوزونا\" ضخم اسمه \"ميغا باتابوت\"، يترك الحلبة في حالة هياج، وحينها يتعيّن على \"فريق فيريدس\" حماية البلدة.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 83470,
+      "season": 1,
+      "episode": 9,
+      "netflix_episode_id": 80148356,
+      "nf_season": 1,
+      "nf_episode": 9,
+      "nf_title_en": "Free for All Part I",
+      "tmdb_name_en": "Free for All Part I",
+      "tmdb_air_date": "2018-10-25",
+      "ar_name": "دعوة مجانية للجميع الجزء الأول",
+      "ar_overview": "حينما يعمل \"فريق فيريدس\" و\"فريق فيلبس\" معًا في بطولة منتصف الموسم الكبرى، يتّجه \"مقاتلو فريبوت\" الآخرون إلى سجن \"كروفوس\".",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 83470,
+      "season": 1,
+      "episode": 10,
+      "netflix_episode_id": 80148357,
+      "nf_season": 1,
+      "nf_episode": 10,
+      "nf_title_en": "Free for All Part II",
+      "tmdb_name_en": "Free for All Part II",
+      "tmdb_air_date": "2018-10-25",
+      "ar_name": "دعوة مجانية للجميع الجزء الثاني",
+      "ar_overview": "تصل بطولة منتصف الموسم إلى نهاية مُثيرة، لكنّ مُقاتلي \"فريبوت\" ينشغلون بمحاولة إيقاف خطّة \"دانوفيا\" لبناء جيش لا يُقهر.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 83470,
+      "season": 2,
+      "episode": 1,
+      "netflix_episode_id": 80151336,
+      "nf_season": 2,
+      "nf_episode": 1,
+      "nf_title_en": "Dominatus",
+      "tmdb_name_en": "Dominatus",
+      "tmdb_air_date": "2019-03-15",
+      "ar_name": "دوميناتس",
+      "ar_overview": "ينشغل فريق \"فيريدس\" بالتنافس على كأس \"آغبيا\"، لكنّ الأمور تزداد تعقيدًا عندما يهاجمهم رجل آليّ قويّ وجديد.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 83470,
+      "season": 2,
+      "episode": 2,
+      "netflix_episode_id": 80151337,
+      "nf_season": 2,
+      "nf_episode": 2,
+      "nf_title_en": "Hacked",
+      "tmdb_name_en": "Hacked",
+      "tmdb_air_date": "2019-03-15",
+      "ar_name": "مُخترَق",
+      "ar_overview": "عندما يتصرّف \"كلانك\" بغرابة في مباراة \"روبوزونا\"، يدرك مقاتلو \"فريبوت\" أنّه قد تمّت قرصنته وبرمجته ليتولّى مهمّة خطرة.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 83470,
+      "season": 2,
+      "episode": 3,
+      "netflix_episode_id": 80151338,
+      "nf_season": 2,
+      "nf_episode": 3,
+      "nf_title_en": "Rebel Friends Part I",
+      "tmdb_name_en": "Rebel Friends (1)",
+      "tmdb_air_date": "2019-03-15",
+      "ar_name": "الأصدقاء المتمردون الجزء الأول",
+      "ar_overview": "يلتقي مقاتلو \"فريبوت\" بمجموعة متمرّدة جديدة، وتسرّهم معرفة أنّهم قد ألهموا الآخرين. وحين تواجه المجموعة الخطر، يتعيّن على المقاتلين التصرّف.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 83470,
+      "season": 2,
+      "episode": 4,
+      "netflix_episode_id": 80151339,
+      "nf_season": 2,
+      "nf_episode": 4,
+      "nf_title_en": "Rebel Friends Part II",
+      "tmdb_name_en": "Rebel Friends (2)",
+      "tmdb_air_date": "2019-03-15",
+      "ar_name": "الأصدقاء المتمردون الجزء الثاني",
+      "ar_overview": "تساور \"ليفيا\" الشكوك بأن المجموعة المتمرّدة الجديدة ليست في صف مقاتلي \"فريبوت\"، فتهرع لإعلام بقيّة أعضاء الفريق بذلك.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 83470,
+      "season": 2,
+      "episode": 5,
+      "netflix_episode_id": 80151340,
+      "nf_season": 2,
+      "nf_episode": 5,
+      "nf_title_en": "Home",
+      "tmdb_name_en": "Home",
+      "tmdb_air_date": "2019-03-15",
+      "ar_name": "الوطن",
+      "ar_overview": "عندما يتصرّف \"مانغل\" بغرابة، ينطلق ليقود الفريق إلى مكان خاصّ... لكنّ الآلي \"دوميناتوس\" في مطاردتهم!",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 83470,
+      "season": 2,
+      "episode": 6,
+      "netflix_episode_id": 80151341,
+      "nf_season": 2,
+      "nf_episode": 6,
+      "nf_title_en": "Right Thing to Do",
+      "tmdb_name_en": "Right Thing to Do",
+      "tmdb_air_date": "2019-03-15",
+      "ar_name": "فعل الصواب",
+      "ar_overview": "يتعيّن على مقاتلي \"فريبوت\" العمل مع اثنين من صائدي الجوائز للعثور على الهاكرة \"هيتش\" ومنع \"كورفوس\" من سرقة تقنية التحكّم الخاصّة بها.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 83470,
+      "season": 2,
+      "episode": 7,
+      "netflix_episode_id": 80151342,
+      "nf_season": 2,
+      "nf_episode": 7,
+      "nf_title_en": "Reunion",
+      "tmdb_name_en": "Reunion",
+      "tmdb_air_date": "2019-03-15",
+      "ar_name": "لمّ الشمل",
+      "ar_overview": "يلتقي \"تشايك\" بوالده الغائب، \"المُصلح\"، عندما يحتاج \"كلانك\" للإصلاح. ولكن عندما يهدّدهم أحد المجرمين، يحضر مقاتلو \"فريبوت\" للمساعدة.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 83470,
+      "season": 2,
+      "episode": 8,
+      "netflix_episode_id": 80151343,
+      "nf_season": 2,
+      "nf_episode": 8,
+      "nf_title_en": "Unmasked",
+      "tmdb_name_en": "Unmasked",
+      "tmdb_air_date": "2019-03-15",
+      "ar_name": "إسقاط القناع",
+      "ar_overview": "يحاول القائد \"فيرميس\" القبض على فريق \"فيريدس\" بعد أن حسبهم من مقاتلي \"فريبوت\"، لكنّ أصدقاء مقاتلي \"فريبوت\" لديهم خطّتهم الخاصّة.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 83470,
+      "season": 2,
+      "episode": 9,
+      "netflix_episode_id": 80151344,
+      "nf_season": 2,
+      "nf_episode": 9,
+      "nf_title_en": "Endgame Part I",
+      "tmdb_name_en": "Endgame (1)",
+      "tmdb_air_date": "2019-03-15",
+      "ar_name": "نهاية اللعبة: جزء 1",
+      "ar_overview": "يأمل فريق \"فيريدس\" بأن يساعدهم اللعب في مباراة النهائيّات في قصر \"دانوفيا\" على كشف خطّتها، لكنّ فريق \"ناتريكس\" يريد إبقاءهم خارج الحلبة.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 83470,
+      "season": 2,
+      "episode": 10,
+      "netflix_episode_id": 80151345,
+      "nf_season": 2,
+      "nf_episode": 10,
+      "nf_title_en": "Endgame Part II",
+      "tmdb_name_en": "Endgame (2)",
+      "tmdb_air_date": "2019-03-15",
+      "ar_name": "نهاية اللعبة: جزء 2",
+      "ar_overview": "عندما يلعب فريق \"فيريدس\" في \"نهائيّات دوري الحدود\"، يكافح ليحقّق فوزًا كاسحًا في الحلبة... وليمنع \"دانوفيا\" من المضيّ في خطّتها.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,145 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "luna-park-81045006",
+  "netflix_id": "81045006",
+  "netflix_title_en": "Luna Park",
+  "netflix_title_ar": "",
+  "tmdb_tv": 131808,
+  "tmdb_name": "Luna Park",
+  "tmdb_popularity": 2.7589,
+  "tmdb_genres": [
+    "Drama"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:07:13+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 6,
+    "disagree": 0,
+    "comparable": 6,
+    "pairs": 6,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 6,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 6,
+    "mapped": 6
+  },
+  "entries": [
+    {
+      "tmdb_tv": 131808,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81259561,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Butterfly",
+      "tmdb_name_en": "Butterfly",
+      "tmdb_air_date": "2021-09-30",
+      "ar_name": "الفراشة",
+      "ar_overview": "بعد زيارة عفوية لقارئة بطاقات التاروت تدعى \"نورا\"، تعتقد \"روزا\" أنّ أختها التوأم غير المتطابق والمختفية منذ زمن لا تزال حيّة… وقريبة منها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 131808,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81259562,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Mocambo",
+      "tmdb_name_en": "Mocambo",
+      "tmdb_air_date": "2021-09-30",
+      "ar_name": "موكامبو",
+      "ar_overview": "يستضيف والدا \"روزا\" الثريّان والدي \"ماثيو\" و\"سيمون\" الشيوعيين في عشاء كارثي. وفي مدينة الملاهي، تُواجه \"نورا\" الحائرة جدّتها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 131808,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81259563,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Photographs",
+      "tmdb_name_en": "Photographs",
+      "tmdb_air_date": "2021-09-30",
+      "ar_name": "الصور",
+      "ar_overview": "في محاولة منها لفهم الأمور، تعترف \"نورا\" لـ\"روزا\" لكنّها تطلب منها السرّية المطلقة، ويصبح \"سيمون\" مهووسًا باحتمالية أن يكون \"ساندرو\" مجرمًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 131808,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81259564,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Stella",
+      "tmdb_name_en": "Stella",
+      "tmdb_air_date": "2021-09-30",
+      "ar_name": "ستيلا",
+      "ar_overview": "تضغط \"نورا\" على جدّتها لتخبرها بالحقيقة حول كيفيّة دخولها إلى حياتهم في خضمّ الحرب.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 131808,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 81259565,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Blow-up",
+      "tmdb_name_en": "Blow-up",
+      "tmdb_air_date": "2021-09-30",
+      "ar_name": "تكبير الصورة",
+      "ar_overview": "بمساعدة \"نورا\"، يُقدِم \"سيمون\" الخائف على اتّخاذ قرار. وفي مدينة الملاهي، يشتري \"إيتور\" لـ\"أنطونيو\" لعبة أحلامه فيما تشعُر \"ميراندا\" بالقلق.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 131808,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 81259566,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "Volare",
+      "tmdb_name_en": "Volare",
+      "tmdb_air_date": "2021-09-30",
+      "ar_name": "فولاريه",
+      "ar_overview": "تُساعد \"نورا\" \"سيمون\" حين يصبح مُجبرًا على الفرار بعد أن أبلغ عن \"ساندرو\"، ويحاول \"توليو\" إخفاء أسراره بينما ترغب \"لوتشيا\" في اتّباع حدسها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,633 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "sam-and-cat-80027564",
+  "netflix_id": "80027564",
+  "netflix_title_en": "Sam & Cat",
+  "netflix_title_ar": "",
+  "tmdb_tv": 45666,
+  "tmdb_name": "Sam & Cat",
+  "tmdb_popularity": 20.4102,
+  "tmdb_genres": [
+    "Comedy",
+    "Kids",
+    "Family"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:04:42+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 33,
+    "disagree": 0,
+    "comparable": 33,
+    "pairs": 33,
+    "method": "english_title"
+  },
+  "stats": {
+    "to_fill": 33,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 36,
+    "mapped": 33
+  },
+  "entries": [
+    {
+      "tmdb_tv": 45666,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 80027804,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "#Pilot",
+      "tmdb_name_en": "#Pilot",
+      "tmdb_air_date": "2013-06-08",
+      "ar_name": "#الفتاة ذات الخوذة",
+      "ar_overview": "تنشأ صداقة سريعة بين \"سام\" و\"كات\" عقب حادث غريب في سيارة قمامة، وبعدها تقرّر الفتاتان تقديم خدمة مجالسة الأطفال معًا.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 45666,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 80027805,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "#FavoriteShow",
+      "tmdb_name_en": "#FavoriteShow",
+      "tmdb_air_date": "2013-06-15",
+      "ar_name": "#المسلسل المفضل",
+      "ar_overview": "تعتني \"سام\" و\"كات\" بطفل يطرح الكثير من الأسئلة وآخر يريد العناق باستمرار، وتحاول \"سام\" و\"كات\" الحفاظ على استمرار بثّ برنامجهما المفضّل.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 45666,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 80027806,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "#NewGoat",
+      "tmdb_name_en": "#NewGoat",
+      "tmdb_air_date": "2013-06-29",
+      "ar_name": "#الماعز الجديدة",
+      "ar_overview": "تعتني \"سام\" و\"كات\" بماعز وتحاولان مصادقة ابن مالك عقارهما الذي يريد أن يطردهما منه، ويشرع \"دايس\" في توجيه \"غومر\"، لاعب فنون القتال الأخرق.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 45666,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 80027811,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "#TextingCompetition",
+      "tmdb_name_en": "#TextingCompetition",
+      "tmdb_air_date": "2013-07-13",
+      "ar_name": "#مسابقة كتابة الرسائل",
+      "ar_overview": "تكتشف \"كات\" أنّ \"سام\" لديها القدرة على كتابة الرسائل بسرعة كبيرة، وتقنعها بالاشتراك في مسابقة ضدّ فتًى، فيما يحاول \"دايس\" تحاشي صديق قديم.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 45666,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 80027808,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "#BabysitterWar",
+      "tmdb_name_en": "#BabysitterWar",
+      "tmdb_air_date": "2013-07-20",
+      "ar_name": "#حرب مجالسة الأطفال",
+      "ar_overview": "في هذه الحلقة، تتجادل \"سام\" و\"كات\" بشأن أيّهما جليسة الأطفال المفضّلة لدى أحد الفتيان، ويصل الأمر إلى أن تشرعا في التنافس على نيل إعجابه.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 45666,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 80027809,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "#GoomerSitting",
+      "tmdb_name_en": "#GoomerSitting",
+      "tmdb_air_date": "2013-07-27",
+      "ar_name": "#مجالسة غومر",
+      "ar_overview": "تعتني \"سام\" و\"كات\" بـ\"غومر\" في غياب \"دايس\"، لكنّهما تعطيانه دواءً خاطئًا يصيبه بالعمى قبل مباراة مُهمّة في الملاكمة عليه أن يخوضها.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 45666,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 80027810,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "#ToddlerClimbing",
+      "tmdb_name_en": "#ToddlerClimbing",
+      "tmdb_air_date": "2013-08-03",
+      "ar_name": "#مسابقة التسلق للصغار",
+      "ar_overview": "تنشر خدمة مجالسة أطفال مُنافِسة تعليقاتٍ زائفةً سيّئةً عن \"سام\" و\"كات\"، الأمر الذي يدفع بالفتاتين إلى مواجهة خصومهما الجدد.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 45666,
+      "season": 1,
+      "episode": 9,
+      "netflix_episode_id": 80027814,
+      "nf_season": 1,
+      "nf_episode": 11,
+      "nf_title_en": "#MommaGoomer",
+      "tmdb_name_en": "#MommaGoomer",
+      "tmdb_air_date": "2013-08-10",
+      "ar_name": "#والدة غومر",
+      "ar_overview": "ليس لدى والدة \"غومر\" أي معرفة بأنّ ابنها لاعب فنون قتالية مختلطة، لذلك تحاول \"سام\" و\"كات\" إقناعها بأنّ \"غومر\" معلّم في المدرسة الثانوية.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 45666,
+      "season": 1,
+      "episode": 10,
+      "netflix_episode_id": 80027815,
+      "nf_season": 1,
+      "nf_episode": 12,
+      "nf_title_en": "#BabysittingCommercial",
+      "tmdb_name_en": "#BabysittingCommercial",
+      "tmdb_air_date": "2013-09-14",
+      "ar_name": "#إعلان مجالسة الأطفال",
+      "ar_overview": "تصور \"سام\" و\"كات\" إعلانًا تجاريًا يظهر فيه كلب \"دايس\"، فتتعرف إحدى الأسر على الكلب وتطالب بحقوق ملكيته القانونية مدّعية أنه كان كلبها أولًا.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 45666,
+      "season": 1,
+      "episode": 12,
+      "netflix_episode_id": 80027813,
+      "nf_season": 1,
+      "nf_episode": 10,
+      "nf_title_en": "#MotorcycleMystery",
+      "tmdb_name_en": "#MotorcycleMystery",
+      "tmdb_air_date": "2013-09-28",
+      "ar_name": "#لغز الدراجة النارية",
+      "ar_overview": "تشرب \"كات\" كمّية كبيرة من شاي عشبي خاصّ ليساعدها على الدراسة، ولكنّها تستيقظ لاحقًا وهي لا تتذكّر أي شيء، ويتّضح اختفاء دراجة \"سام\" النارية.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 45666,
+      "season": 1,
+      "episode": 13,
+      "netflix_episode_id": 80027816,
+      "nf_season": 1,
+      "nf_episode": 13,
+      "nf_title_en": "#SecretSafe",
+      "tmdb_name_en": "#SecretSafe",
+      "tmdb_air_date": "2013-10-05",
+      "ar_name": "#الخزنة السرّية",
+      "ar_overview": "تفتح \"سام\" الخزنة الموجودة في غرفتها، وتجد نفقًا يؤدي إلى غرفة سرّيّة. أمّا \"كات\"، فتصوّر نشاطات يومها لتشاهدها بعد عشر سنوات مُقبلة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 45666,
+      "season": 1,
+      "episode": 14,
+      "netflix_episode_id": 80027818,
+      "nf_season": 1,
+      "nf_episode": 15,
+      "nf_title_en": "#OscarTheOuch",
+      "tmdb_name_en": "#OscarTheOuch",
+      "tmdb_air_date": "2013-10-12",
+      "ar_name": "#أوسكار الطفل المُعرّض للحوادث",
+      "ar_overview": "تعتني \"سام\" و\"كات\" بـ\"أوسكار\" الطفل المُعرّض دائمًا للحوادث، وتُصمّمان على أن يقضي وقتًا ممتعًا، على الرغم من صعوبة إبقائه آمنًا.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 45666,
+      "season": 1,
+      "episode": 15,
+      "netflix_episode_id": 80027817,
+      "nf_season": 1,
+      "nf_episode": 14,
+      "nf_title_en": "#DollSitting",
+      "tmdb_name_en": "#DollSitting",
+      "tmdb_air_date": "2013-10-19",
+      "ar_name": "#مجالسة الدمية",
+      "ar_overview": "في عيد الهالوين، تُعيَّن \"سام\" و\"كات\" لمُجالسة دمية، ولكن تحدث أشياء غريبة ومرعبة، فيما تظنّ \"كات\" أنّ \"دايس\" قد تحوّل إلى قرد.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 45666,
+      "season": 1,
+      "episode": 16,
+      "netflix_episode_id": 80173667,
+      "nf_season": 1,
+      "nf_episode": 19,
+      "nf_title_en": "#PeezyB",
+      "tmdb_name_en": "#PeezyB",
+      "tmdb_air_date": "2013-11-02",
+      "ar_name": "#بيزي بي",
+      "ar_overview": "لا تسير الأمور على ما يرام في تجربة أداء \"كات\" لمغني الراب \"بيزي بي\"، فتُواجه \"سام\" المغني وتدافع عن صديقتها، فيعرض عليها وظيفة كمساعدة له.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 45666,
+      "season": 1,
+      "episode": 17,
+      "netflix_episode_id": 80027820,
+      "nf_season": 1,
+      "nf_episode": 17,
+      "nf_title_en": "#SalmonCat",
+      "tmdb_name_en": "#SalmonCat",
+      "tmdb_air_date": "2013-11-09",
+      "ar_name": "#برنامج سلمون كات",
+      "ar_overview": "تُغيّر \"سام\" و\"كات\" اسم خدمة مجالسة الأطفال التي تقدّمانها لتفادي وقوع التباس مع برنامج تلفزيوني، وتتعقبان مبدعي ذلك البرنامج لحل خلاف قديم.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 45666,
+      "season": 1,
+      "episode": 18,
+      "netflix_episode_id": 80027819,
+      "nf_season": 1,
+      "nf_episode": 16,
+      "nf_title_en": "#Twinfection",
+      "tmdb_name_en": "#Twinfection",
+      "tmdb_air_date": "2013-11-16",
+      "ar_name": "#العدوى التوأمية",
+      "ar_overview": "تُدبّر \"كات\" مقلبًا لـ\"سام\" مُستعينةً بتوأم تقوم برعايته، فتستدعي \"سام\" شقيقتها التوأم \"ميلاني\" لتُوقع \"كات\" في مقلب أيضًا... فالعين بالعين!",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 45666,
+      "season": 1,
+      "episode": 19,
+      "netflix_episode_id": 80027821,
+      "nf_season": 1,
+      "nf_episode": 18,
+      "nf_title_en": "#MyPoober",
+      "tmdb_name_en": "#MyPoober",
+      "tmdb_air_date": "2013-11-23",
+      "ar_name": "#دبدوبي بوبر",
+      "ar_overview": "يتعيّن على \"سام\" و\"كات\" إقناع الفتاة التي تعتنيان بها أن تتخلّى عن لُعبتها المحشوّة القديمة، ولكن يبدو أنّها لن تكون مهمّة سهلة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 45666,
+      "season": 1,
+      "episode": 20,
+      "netflix_episode_id": 80173668,
+      "nf_season": 1,
+      "nf_episode": 20,
+      "nf_title_en": "#MadAboutShoe",
+      "tmdb_name_en": "#MadAboutShoe",
+      "tmdb_air_date": "2013-11-30",
+      "ar_name": "#الحذاء الوردي",
+      "ar_overview": "عندما تعثر \"كات\" على فردة حذاء ورديّة عالقة على إحدى الشجيرات ومقاسها مناسب لقدمها، تبحث هي وصديقاها عن الفردة الأخرى الضائعة بلا هوادة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 45666,
+      "season": 1,
+      "episode": 21,
+      "netflix_episode_id": 80173671,
+      "nf_season": 1,
+      "nf_episode": 23,
+      "nf_title_en": "#MagicATM",
+      "tmdb_name_en": "#MagicATM",
+      "tmdb_air_date": "2014-01-04",
+      "ar_name": "#ماكينة البنك السحرية",
+      "ar_overview": "يُلقى القبض على الفتاتين بعدما تستغلّ \"كات\" عُطلًا في ماكينة صرّاف آلي لصالحهما، وينتهي المطاف بهما في مطاردة سريعة لمجرم مطلوب للعدالة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 45666,
+      "season": 1,
+      "episode": 22,
+      "netflix_episode_id": 80173670,
+      "nf_season": 1,
+      "nf_episode": 22,
+      "nf_title_en": "#Lumpatious",
+      "tmdb_name_en": "#Lumpatious",
+      "tmdb_air_date": "2014-01-11",
+      "ar_name": "#قليل الذوق",
+      "ar_overview": "بعد التراهن على أن كلمة \"النخوار\" موجودة بالفعل، تتهافت \"سام\" و\"كات\" لإدراج التعبير الذي اخترعتاه ضمن مفردات القاموس... فهل تتمكّنان من ذلك؟",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 45666,
+      "season": 1,
+      "episode": 23,
+      "netflix_episode_id": 80173672,
+      "nf_season": 1,
+      "nf_episode": 34,
+      "nf_title_en": "#TheKillerTunaJump: #Freddie #Jade #Robbie: Part 1",
+      "tmdb_name_en": "#TheKillerTunaJump: #Freddie #Jade #Robbie",
+      "tmdb_air_date": "2014-01-18",
+      "ar_name": "#الغيرة القاتلة #فريدي #جايد #روبي، جزء 1",
+      "ar_overview": "في هذه الحلقة، تقلق \"كات\" من أن يزداد تقرّب صديقتها القديمة \"جايد\" من \"سام\"، فتخطّط للتفريق بينهما، ولكن سرعان ما يفتضح أمر غيرتها.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 45666,
+      "season": 1,
+      "episode": 24,
+      "netflix_episode_id": 80173669,
+      "nf_season": 1,
+      "nf_episode": 21,
+      "nf_title_en": "#YayDay",
+      "tmdb_name_en": "#YayDay",
+      "tmdb_air_date": "2014-01-20",
+      "ar_name": "#يوم المرح",
+      "ar_overview": "تبتكر \"كات\" إجازة جديدة تُطلق عليها اسم \"يوم الروعة\" كذريعة لتبادل الهدايا، لكن فرحتها تنطفئ بعدما تتفقّد خفيةً هديّة \"سام\" لها!",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 45666,
+      "season": 1,
+      "episode": 25,
+      "netflix_episode_id": 80173674,
+      "nf_season": 1,
+      "nf_episode": 24,
+      "nf_title_en": "#BrainCrush",
+      "tmdb_name_en": "#BrainCrush",
+      "tmdb_air_date": "2014-02-08",
+      "ar_name": "#لعبة براين كراش",
+      "ar_overview": "ينشغل الجميع بلعبة هاتف جديدة جذابة إلى حدّ الإدمان، وينغمسون في جوّ من المرح إلى أن تشتّت اللعبة الجمهور فتبوء مسرحية \"كات\" الجديدة بالفشل.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 45666,
+      "season": 1,
+      "episode": 26,
+      "netflix_episode_id": 80173675,
+      "nf_season": 1,
+      "nf_episode": 25,
+      "nf_title_en": "#BlueDogSoda",
+      "tmdb_name_en": "#BlueDogSoda",
+      "tmdb_air_date": "2014-02-15",
+      "ar_name": "#مشروب الصودا الأزرق",
+      "ar_overview": "عندما يُمنع مشروب الصودا المفضل لدى \"سام\" و\"كات\" في الولاية بأكملها، تشرعان في تحضيره منزليًّا... إلى أن تأتي السُّلطات للبحث عنهما.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 45666,
+      "season": 1,
+      "episode": 27,
+      "netflix_episode_id": 80173676,
+      "nf_season": 1,
+      "nf_episode": 26,
+      "nf_title_en": "#BlooperEpisode",
+      "tmdb_name_en": "#BlooperEpisode",
+      "tmdb_air_date": "2014-02-22",
+      "ar_name": "#حلقة الأخطاء المحرجة",
+      "ar_overview": "أثناء راحة الغداء، يتشارك كادر الممثلين لحظاتهم المفضّلة مع الجمهور، مستعرضين أخطاءهم المحرجة وهفواتهم وبعض المقتطفات من العرض.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 45666,
+      "season": 1,
+      "episode": 28,
+      "netflix_episode_id": 80173677,
+      "nf_season": 1,
+      "nf_episode": 27,
+      "nf_title_en": "#FresnoGirl",
+      "tmdb_name_en": "#FresnoGirl",
+      "tmdb_air_date": "2014-03-15",
+      "ar_name": "#دمية فرزنو غيرل",
+      "ar_overview": "تعِد \"كات\" و\"سام\" إحدى الفتيات بشراء دمية \"فرزنو غيرل\" الشهيرة لها إن تفوّقت في اختبار الرياضيات، ولكن هل تملكان المال الكافي للوفاء بالوعد؟",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 45666,
+      "season": 1,
+      "episode": 29,
+      "netflix_episode_id": 80173678,
+      "nf_season": 1,
+      "nf_episode": 28,
+      "nf_title_en": "#StuckInABox",
+      "tmdb_name_en": "#StuckInABox",
+      "tmdb_air_date": "2014-03-22",
+      "ar_name": "#محبوسة داخل صندوق",
+      "ar_overview": "يكافح رفاق \"كات\" لإخراجها عندما تُحتجز داخل إحدى خدع \"دايس\" السحرية، وهو صندوق من المفترض أن يجعل الأشخاص يختفون... فإلى متى ستظلّ داخله؟",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 45666,
+      "season": 1,
+      "episode": 30,
+      "netflix_episode_id": 80173681,
+      "nf_season": 1,
+      "nf_episode": 36,
+      "nf_title_en": "#SuperPsycho",
+      "tmdb_name_en": "#SuperPsycho",
+      "tmdb_air_date": "2014-03-29",
+      "ar_name": "#عادت لتنتقم",
+      "ar_overview": "تعزم \"نورا\" على الانتقام من \"سام\"، فتفرّ من السجن وتخطف \"دايس\". وحين تيأس الفتاتان من العثور عليه، تلجآن إلى خصمهما اللدود \"نيفيل\" للمساعدة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 45666,
+      "season": 1,
+      "episode": 31,
+      "netflix_episode_id": 80097410,
+      "nf_season": 1,
+      "nf_episode": 29,
+      "nf_title_en": "#DroneBabyDrone",
+      "tmdb_name_en": "#DroneBabyDrone",
+      "tmdb_air_date": "2014-04-12",
+      "ar_name": "#الطائرة والرضيع",
+      "ar_overview": "تشتري \"سام\" و\"كات\" سلعًا عبر الإنترنت لمجرّد توصيلها بطائرة مسيّرة، إلى أن تحمل إحدى الطائرات بالخطأ طفلًا تجالسانه.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 45666,
+      "season": 1,
+      "episode": 32,
+      "netflix_episode_id": 80173680,
+      "nf_season": 1,
+      "nf_episode": 30,
+      "nf_title_en": "#FirstClassProblems",
+      "tmdb_name_en": "#FirstClassProblems",
+      "tmdb_air_date": "2014-04-26",
+      "ar_name": "#مشكلات الدرجة الأولى",
+      "ar_overview": "تحصل الفتاتان على وظيفة لمرافقة طفلين مشاكسين إلى جزر \"البهاما\"، ولكنّ تصرفات \"دايس\" و\"غومر\" تتسبّب في مشكلة كبيرة في المطار... فما العمل؟",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 45666,
+      "season": 1,
+      "episode": 33,
+      "netflix_episode_id": 80173682,
+      "nf_season": 1,
+      "nf_episode": 31,
+      "nf_title_en": "#KnockOut",
+      "tmdb_name_en": "#KnockOut",
+      "tmdb_air_date": "2014-06-07",
+      "ar_name": "#الضربة القاضية",
+      "ar_overview": "عقب فوزها بالضربة القاضية على بطلة الفنون القتالية المختلطة في صالة ألعاب \"غومر\"، تُعيَّن \"سام\" لاعبة فنون قتال مختلطة حقيقية. فكيف حدث هذا؟",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 45666,
+      "season": 1,
+      "episode": 34,
+      "netflix_episode_id": 80173683,
+      "nf_season": 1,
+      "nf_episode": 32,
+      "nf_title_en": "#WeStealARockstar",
+      "tmdb_name_en": "#WeStealARockStar",
+      "tmdb_air_date": "2014-07-12",
+      "ar_name": "#اختطاف نجم الروك",
+      "ar_overview": "يفقد أحد نجوم الروك وعيه على يد الفتاتين بالخطأ، فتحتجزانه في شقّتهما وتقدحان زناد أفكارهما للخروج من هذا المأزق... فكيف ستتعاملان مع الأمر؟",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 45666,
+      "season": 1,
+      "episode": 35,
+      "netflix_episode_id": 80097415,
+      "nf_season": 1,
+      "nf_episode": 33,
+      "nf_title_en": "#GettingWiggy",
+      "tmdb_name_en": "#GettinWiggy",
+      "tmdb_air_date": "2014-07-17",
+      "ar_name": "#إنه يرتدي شعرًا مستعارًا!",
+      "ar_overview": "عندما يتنافس \"دايس\" للفوز بوظيفة لعرض تسريحات شعر، تحاول \"كات\" إثبات أن العارض الآخر يرتدي شعرًا مستعارًا، ولكن سرعان ما يُزجّ بها في السجن.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

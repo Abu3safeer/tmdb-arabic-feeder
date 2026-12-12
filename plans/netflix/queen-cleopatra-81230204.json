@@ -1,0 +1,110 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "queen-cleopatra-81230204",
+  "netflix_id": "81230204",
+  "netflix_title_en": "Queen Cleopatra",
+  "netflix_title_ar": "",
+  "tmdb_tv": 224387,
+  "tmdb_name": "Queen Cleopatra",
+  "tmdb_popularity": 3.982,
+  "tmdb_genres": [
+    "Documentary",
+    "Drama"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:08:01+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 4,
+    "disagree": 0,
+    "comparable": 4,
+    "pairs": 4,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 4,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 4,
+    "mapped": 4
+  },
+  "entries": [
+    {
+      "tmdb_tv": 224387,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81459055,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Rivals",
+      "tmdb_name_en": "Rivals",
+      "tmdb_air_date": "2023-05-10",
+      "ar_name": "الخصوم",
+      "ar_overview": "تحقيقًا لأمنية والدها، تعتلي \"كليوباترا\" عرش \"مصر\" وهي في سنّ صغيرة وسط تنافس الأشقاء، وتشكل تحالفًا مع قائد روماني ذائع الصيت.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 224387,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81459056,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "When in Rome",
+      "tmdb_name_en": "When in Rome",
+      "tmdb_air_date": "2023-05-10",
+      "ar_name": "في روما",
+      "ar_overview": "توحد ولادة طفل بين الحضارتين الرومانية والمصرية، وتضيف إلى امتيازات \"كليوباترا\"… إلى أن تهدد جريمة قتل صادمة حياتها وحياة ابنها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 224387,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81459057,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "What Must Be Done",
+      "tmdb_name_en": "What Must Be Done",
+      "tmdb_air_date": "2023-05-10",
+      "ar_name": "ما يجب فعله",
+      "ar_overview": "تقيم \"كليوباترا\" علاقة استراتيجية بهدف المنفعة الشخصية في ظل كفاح الشعب المصري تحت حكمها. ولاحقًا، تتخذ قرارًا جريئًا وسط معركة حامية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 224387,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81459058,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "The Last Pharaoh",
+      "tmdb_name_en": "The Last Pharaoh",
+      "tmdb_air_date": "2023-05-10",
+      "ar_name": "آخر الفراعنة",
+      "ar_overview": "بينما يستهدف \"أوكتافيوس\" والجيش الروماني \"مصر\"، تظهر أزمات داخل ميدان المعركة وخارجه… فهل تستطيع \"كليوباترا\" أن تحمي نفسها وأطفالها وإمبراطوريتها؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

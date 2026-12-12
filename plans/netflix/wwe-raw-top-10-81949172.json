@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "wwe-raw-top-10-81949172",
+  "netflix_id": "81949172",
+  "netflix_title_en": "WWE Raw Top 10",
+  "netflix_title_ar": "",
+  "tmdb_tv": 281397,
+  "tmdb_name": "WWE Raw Top 10",
+  "tmdb_popularity": 3.6073,
+  "tmdb_genres": [
+    "Action & Adventure"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:10:53+00:00",
+  "show_match": {
+    "how": "search",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 5,
+    "disagree": 0,
+    "comparable": 5,
+    "pairs": 5,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 3,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 2,
+    "netflix_episodes": 5,
+    "mapped": 5
+  },
+  "entries": [
+    {
+      "tmdb_tv": 281397,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81949176,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Raw’s Top 10 Women’s Championship Matches",
+      "tmdb_name_en": "Raw's Top 10 Women's Championship Matches",
+      "tmdb_air_date": "2025-01-01",
+      "ar_name": "",
+      "ar_overview": "تتواجه كبرى النجمات داخل حلبة Raw لإثبات جدارتهن بلقب WWE Women's Champion.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 281397,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81949174,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Raw’s Top 10 Cage Matches",
+      "tmdb_name_en": "Raw's Top 10 Cage Matches",
+      "tmdb_air_date": "2025-01-01",
+      "ar_name": "",
+      "ar_overview": "يدخل كبار نجوم WWE مثل John Cena وThe Rock وCody Rhodes في قفص فولاذي لتسوية نزاعاتهم إلى الأبد.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 281397,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 81949178,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Raw’s Top 10 Tag Team Matches",
+      "tmdb_name_en": "Raw's Top 10 Tag Team Matches",
+      "tmdb_air_date": "2025-01-01",
+      "ar_name": "",
+      "ar_overview": "تبذل الأفرقة الثنائية مثل DX وThe New Day وThe Judgment Day قصارى جهدها في ليالي الاثنين ضمن نزالات الأفرقة الثنائية في Raw.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    }
+  ]
+}

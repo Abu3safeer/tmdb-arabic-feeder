@@ -1,0 +1,93 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "super-monsters-80124711",
+  "netflix_id": "80124711",
+  "netflix_title_en": "Super Monsters",
+  "netflix_title_ar": "",
+  "tmdb_tv": 74495,
+  "tmdb_name": "Super Monsters",
+  "tmdb_popularity": 10.0273,
+  "tmdb_genres": [
+    "Animation",
+    "Kids",
+    "Comedy"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:05:20+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 3,
+    "disagree": 0,
+    "comparable": 3,
+    "pairs": 3,
+    "method": "english_title"
+  },
+  "stats": {
+    "to_fill": 3,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 22,
+    "mapped": 3
+  },
+  "entries": [
+    {
+      "tmdb_tv": 74495,
+      "season": 3,
+      "episode": 3,
+      "netflix_episode_id": 80235520,
+      "nf_season": 3,
+      "nf_episode": 2,
+      "nf_title_en": "Monster Heart-Friend Night",
+      "tmdb_name_en": "Monster Heart-Friend Night",
+      "tmdb_air_date": "2019-10-04",
+      "ar_name": "ليلة من القلب مع الوحوش",
+      "ar_overview": "في هذه الحلقة، يساعد \"قمر التنين\" السحريّ \"الوحوش اللطفاء\" في إرسال بطاقات إلى الأشخاص المميّزين لديهم في عيد \"صداقة الوحوش\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 74495,
+      "season": 3,
+      "episode": 6,
+      "netflix_episode_id": 80235522,
+      "nf_season": 3,
+      "nf_episode": 4,
+      "nf_title_en": "Putting on a Show",
+      "tmdb_name_en": "Putting on a Show",
+      "tmdb_air_date": "2019-10-04",
+      "ar_name": "تقديم عرض مسرحيّ",
+      "ar_overview": "تلتزم \"كاتيا\" بأحداث القصّة \"الحقيقية\" لتقديم مسرحية، لكنّ جعبة \"الوحوش اللطفاء\" مليئة بأفكار إبداعية، فهل تتوصّل \"كاتيا\" لفكرة ترضي الجميع؟",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 74495,
+      "season": 3,
+      "episode": 9,
+      "netflix_episode_id": 80235525,
+      "nf_season": 3,
+      "nf_episode": 6,
+      "nf_title_en": "An Ogre in Pitchfork Pines",
+      "tmdb_name_en": "An Ogre in Pitchfork Pines",
+      "tmdb_air_date": "2019-10-04",
+      "ar_name": "غول في بيتشفورك باينز",
+      "ar_overview": "لم يرَ \"الوحوش اللطفاء\" غولًا حقيقيًّا من قبل، ولكن لاحقًا يُفصح \"لويجي\" عن سرّ يفاجئ \"الوحوش\" مفاجأة كبيرة... فما هذا السرّ؟",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

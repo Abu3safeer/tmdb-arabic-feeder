@@ -1,0 +1,956 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "motown-magic-80134440",
+  "netflix_id": "80134440",
+  "netflix_title_en": "Motown Magic",
+  "netflix_title_ar": "",
+  "tmdb_tv": 83689,
+  "tmdb_name": "Motown Magic",
+  "tmdb_popularity": 1.661,
+  "tmdb_genres": [
+    "Animation",
+    "Kids"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:05:21+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 0,
+    "disagree": 0,
+    "comparable": 0,
+    "pairs": 51,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 51,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 51,
+    "mapped": 51
+  },
+  "entries": [
+    {
+      "tmdb_tv": 83689,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 80134457,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "It's Easy as ABC",
+      "tmdb_name_en": "Episode 1",
+      "tmdb_air_date": "2018-11-20",
+      "ar_name": "بسهولة الأبجديّة",
+      "ar_overview": "في مُهمّة لاكتشاف موهبته الخاصّة من أجل مشروع مدرسيّ، يجد الشابّ \"بين\" فرشاة رسم سحريّة مُطلقًا العنان لعالم جديد.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 83689,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 80134458,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Dancing Machine",
+      "tmdb_name_en": "Episode 2",
+      "tmdb_air_date": "2018-11-20",
+      "ar_name": "الآلة الراقصة",
+      "ar_overview": "تأخذ \"إيلا\" فرشاة \"بين\" وتستنهض آليًّا يسير وينطق، وهو مولع بالرقص... ولكنّ حركاته غير التقليديّة تُحدِث فوضًى.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 83689,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 80134459,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Jimmy Mack",
+      "tmdb_name_en": "Episode 3",
+      "tmdb_air_date": "2018-11-20",
+      "ar_name": "جيمي ماك",
+      "ar_overview": "يتحسّر الجدّ على الأيام الخوالي، لذا يصطحب \"بين\" جدّه إلى ساحة خردة لرسم البسمة على وجهه، ويضخّ الحياة في سيّارة كلاسيكيّة ملوّنة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 83689,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 80134460,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "My Girl",
+      "tmdb_name_en": "Episode 4",
+      "tmdb_air_date": "2018-11-20",
+      "ar_name": "فتاتي",
+      "ar_overview": "تتمنّى \"إينجي\" لو أنّ والديها لا يزالان سويّةً، ولكنّ مغامرة ساحرة بصحبة لوح تزلّج ناطق تُمكّنها من رؤية المحبّة التي تغمر عائلتها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 83689,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 80134461,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Mickey's Monkey",
+      "tmdb_name_en": "Episode 5",
+      "tmdb_air_date": "2018-11-20",
+      "ar_name": "قرد ميكي",
+      "ar_overview": "يؤجّج طالب جديد المشاعر برقصة جديدة مُثيرة، لكنّ \"بين\" يجد صعوبة في تعلّم جميع الخطوات. فهل تتمكن \"الآلة الراقصة\" من مساعدته على إتقان ذلك؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 83689,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 80134462,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "Happy Birthday",
+      "tmdb_name_en": "Episode 6",
+      "tmdb_air_date": "2018-11-20",
+      "ar_name": "عيد ميلاد سعيد",
+      "ar_overview": "يضيق \"بين\" المسكين من توافق عيد ميلاده مع يوم \"موتاون\"، لذا يستعين بفرشاته للذهاب إلى مكان لم يسمع به أحد من قبل.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 83689,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 80134463,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "Dancing in the Street",
+      "tmdb_name_en": "Episode 7",
+      "tmdb_air_date": "2018-11-20",
+      "ar_name": "رقصٌ في الشّارع",
+      "ar_overview": "يحشد \"بين\" وأصدقاؤه الجيرانَ لإنقاذ بيت \"الآلة الراقصة\"، عندما يكتشفون أن البيت في طريقه للهدم.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 83689,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 80134464,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "Money (That’s What I Want)",
+      "tmdb_name_en": "Episode 8",
+      "tmdb_air_date": "2018-11-20",
+      "ar_name": "المال (هذا ما أريده)",
+      "ar_overview": "بعد تحطيم \"إيلا\" لحصّالة والديها وشراء لعبة جديدة، تحاول هي و\"بين\" استعادة المال قبل أن يكتشف أحد الأمر.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 83689,
+      "season": 1,
+      "episode": 9,
+      "netflix_episode_id": 80134465,
+      "nf_season": 1,
+      "nf_episode": 9,
+      "nf_title_en": "Master Blaster",
+      "tmdb_name_en": "Episode 9",
+      "tmdb_air_date": "2018-11-20",
+      "ar_name": "المفجّر البارع",
+      "ar_overview": "يتلقّى \"بين\" و\"آنجي\" و\"ميكي\" دعوة لحضور حفل مذهل! ولكن يتعيّن عليهم أولًا مساعدة العائلة في إعداد المربّى... بمساعدة من \"آلة الرقص\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 83689,
+      "season": 1,
+      "episode": 10,
+      "netflix_episode_id": 80134466,
+      "nf_season": 1,
+      "nf_episode": 10,
+      "nf_title_en": "I Can't Help Myself (Sugar Pie, Honey Bunch)",
+      "tmdb_name_en": "Episode 10",
+      "tmdb_air_date": "2018-11-20",
+      "ar_name": "ليس بيدي حيلة (فطيرة محلاة، وبعض العسل)",
+      "ar_overview": "تطلب الآنسة \"هيرنانديز\" من الفصل إعداد فطيرة صحيّة ولذيذة. فوالدة \"بين\" تُقدّم مذاقًا طيّبًا في طعامها، أما فطيرة \"بين\" فكانت الأروع مذاقًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 83689,
+      "season": 1,
+      "episode": 11,
+      "netflix_episode_id": 80134467,
+      "nf_season": 1,
+      "nf_episode": 11,
+      "nf_title_en": "Don't You Worry 'Bout a Thing",
+      "tmdb_name_en": "Episode 11",
+      "tmdb_air_date": "2018-11-20",
+      "ar_name": "لا تقلق أبدًا",
+      "ar_overview": "يحصل \"بين\" على دور في مسرحية المدرسة، لكنّه يشعر بالقلق لكثرة الجمل التي سيقولها. فهل يمكن لـ\"سكايرايتر\" مُساعدته في التغلّب على رهبة المسرح.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 83689,
+      "season": 1,
+      "episode": 12,
+      "netflix_episode_id": 80134468,
+      "nf_season": 1,
+      "nf_episode": 12,
+      "nf_title_en": "Ben",
+      "tmdb_name_en": "Episode 12",
+      "tmdb_air_date": "2018-11-20",
+      "ar_name": "بين",
+      "ar_overview": "لم يستطع \"بين\" و\"إينجي\" الاتفاق على تفاصيل لقائهما الأوّل، لذا يزوران \"نهر الذكريات\" لرؤية التفاصيل بنفسيهما.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 83689,
+      "season": 1,
+      "episode": 13,
+      "netflix_episode_id": 80134469,
+      "nf_season": 1,
+      "nf_episode": 13,
+      "nf_title_en": "(Love Is Like a) Heatwave",
+      "tmdb_name_en": "Episode 13",
+      "tmdb_air_date": "2018-11-20",
+      "ar_name": "موجة (الحبّ) الحارّة",
+      "ar_overview": "يتوجّه \"بين\" وأصدقاؤه إلى المسبح في يوم صيفي حارّ، حيث يخاف \"بين\" من الجزء العميق... في حين تخاف وحش بحر من الجزء السطحي.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 83689,
+      "season": 1,
+      "episode": 14,
+      "netflix_episode_id": 80134666,
+      "nf_season": 1,
+      "nf_episode": 14,
+      "nf_title_en": "War",
+      "tmdb_name_en": "Episode 14",
+      "tmdb_air_date": "2018-11-20",
+      "ar_name": "الحرب",
+      "ar_overview": "يُعلن \"بين\" الحرب على أخته الصغيرة عندما يضطّران لمشاركة غرفة نوم بعد قدوم عمّهما المحبّ للعلوم للإقامة في منزلهم.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 83689,
+      "season": 1,
+      "episode": 15,
+      "netflix_episode_id": 80134471,
+      "nf_season": 1,
+      "nf_episode": 15,
+      "nf_title_en": "The Tracks of My Tears",
+      "tmdb_name_en": "Episode 15",
+      "tmdb_air_date": "2018-11-20",
+      "ar_name": "مجرى دموعي",
+      "ar_overview": "يُعد \"ميكي\" المحبّ للمرح مصدرًا لسعادة من حوله. ولكن عليه أن يحصل على درجات عالية في المدرسة، وإلا فلن يتمكن من لعب كرة السلة مرة أخرى.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 83689,
+      "season": 1,
+      "episode": 16,
+      "netflix_episode_id": 80134472,
+      "nf_season": 1,
+      "nf_episode": 16,
+      "nf_title_en": "Road Runner",
+      "tmdb_name_en": "Episode 16",
+      "tmdb_air_date": "2018-11-20",
+      "ar_name": "العدّاء",
+      "ar_overview": "عندما تصطحب \"إيلا\" \"جيمي ماك\" في نزهة، يعمل \"بين\" وأصدقاؤه معًا لتعقّبها في جميع أنحاء \"موتاون\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 83689,
+      "season": 1,
+      "episode": 17,
+      "netflix_episode_id": 80134473,
+      "nf_season": 1,
+      "nf_episode": 17,
+      "nf_title_en": "Smiling Faces Sometimes",
+      "tmdb_name_en": "Episode 17",
+      "tmdb_air_date": "2018-11-20",
+      "ar_name": "وجوه مبتسمة أحيانًا",
+      "ar_overview": "يتمّ الاستعانة بـ\"الآلة الراقصة\" للعمل على القضيّة، وذلك عندما يفقد \"بين\" \"أفضل كعكة على الإطلاق\" قُبيل مسابقة الكعك المدرسيّة الكبيرة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 83689,
+      "season": 1,
+      "episode": 18,
+      "netflix_episode_id": 80134474,
+      "nf_season": 1,
+      "nf_episode": 18,
+      "nf_title_en": "Twenty-Five Miles",
+      "tmdb_name_en": "Episode 18",
+      "tmdb_air_date": "2018-11-20",
+      "ar_name": "خمسة وعشرون ميلاً",
+      "ar_overview": "عازمًا على الفوز في سباق \"الجري الممتع\" وجعل أمّه فخورة به، يأخذ \"بين\" انعطافة متوجهًا نحو البوابة، لكنّه لا يحبّ اتّباع أساليب الغشّ.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 83689,
+      "season": 1,
+      "episode": 19,
+      "netflix_episode_id": 80134475,
+      "nf_season": 1,
+      "nf_episode": 19,
+      "nf_title_en": "Skywriter",
+      "tmdb_name_en": "Episode 19",
+      "tmdb_air_date": "2018-11-20",
+      "ar_name": "سكايرايتر",
+      "ar_overview": "يُحضر \"بين\" \"سكايرايتر\" إلى \"موتاون\" لمساعدة الجدّة \"روبي\" على تذكّر كلمات الأغنية القديمة التي لم تشدُ بها منذ سنوات.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 83689,
+      "season": 1,
+      "episode": 20,
+      "netflix_episode_id": 80134476,
+      "nf_season": 1,
+      "nf_episode": 20,
+      "nf_title_en": "Runaway Child, Running Wild",
+      "tmdb_name_en": "Episode 20",
+      "tmdb_air_date": "2018-11-20",
+      "ar_name": "الطفلة الهاربة، بلا زمام",
+      "ar_overview": "تهرب \"إيلا\" من المنزل وتعبر خلال البوابة السحرية. ولاحقًا، تفقد دُميتها المفضّلة \"بوني\" في الجانب الآخر من البوابة... فهل تعثر عليها؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 83689,
+      "season": 1,
+      "episode": 21,
+      "netflix_episode_id": 80134477,
+      "nf_season": 1,
+      "nf_episode": 21,
+      "nf_title_en": "Don't Mess with Bill",
+      "tmdb_name_en": "Episode 21",
+      "tmdb_air_date": "2018-11-20",
+      "ar_name": "لا تعبث مع بيل",
+      "ar_overview": "من المفترض أن يكون سباق \"موتاون\" للمركبات الصغيرة سباقًا للأطفال... فلماذا يحاول والد كل مِن \"بين\" و \"ميكي\" جاهدين تحقيق الفوز؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 83689,
+      "season": 1,
+      "episode": 22,
+      "netflix_episode_id": 80134675,
+      "nf_season": 1,
+      "nf_episode": 22,
+      "nf_title_en": "Stop in the Name of Love",
+      "tmdb_name_en": "Episode 22",
+      "tmdb_air_date": "2018-11-20",
+      "ar_name": "توقّف باسم الحبّ",
+      "ar_overview": "عندما يختفي \"ميكي\" بعد المدرسة، يشعر \"بين\" و\"إينجي\" بالقلق من عدم رغبته في صداقتهما... فهل تعقّبهما له بالأمر الجيّد أم سيزيد الأمور سوءًا؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 83689,
+      "season": 1,
+      "episode": 23,
+      "netflix_episode_id": 80134479,
+      "nf_season": 1,
+      "nf_episode": 23,
+      "nf_title_en": "I Wish",
+      "tmdb_name_en": "Episode 23",
+      "tmdb_air_date": "2018-11-20",
+      "ar_name": "كم أتمنى",
+      "ar_overview": "يحتاج \"بين\" إلى هدية عيد الميلاد لجدّته \"روبي\"، لذلك فهو يسعى للعثور على حُلية سحريّة فقدتها عندما كانت فتاة صغيرة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 83689,
+      "season": 1,
+      "episode": 24,
+      "netflix_episode_id": 80134480,
+      "nf_season": 1,
+      "nf_episode": 24,
+      "nf_title_en": "Ain't No Mountain High Enough",
+      "tmdb_name_en": "Episode 24",
+      "tmdb_air_date": "2018-11-20",
+      "ar_name": "لن يعوقني شيء",
+      "ar_overview": "بعد أن أُصيبت في متنزّه التزلّج المُتطرّف، تقرّر \"إينجي\" أن تثبت لوالديها أنّها مُستعدّة للعودة إلى التزلّج مُجدّدًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 83689,
+      "season": 1,
+      "episode": 25,
+      "netflix_episode_id": 80134481,
+      "nf_season": 1,
+      "nf_episode": 25,
+      "nf_title_en": "For Once in My Life",
+      "tmdb_name_en": "Episode 25",
+      "tmdb_air_date": "2018-11-20",
+      "ar_name": "لمرّة واحدة في العمر",
+      "ar_overview": "ترغب \"إينجي\" في إحضار جرو أكثر من أي شيء آخر، لكنّ أمّها تعتقد أنها ليست مسؤولة بالقدر الكافي لتربيته. فهل قليل من السحر سيُغير رأي والدتها؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 83689,
+      "season": 2,
+      "episode": 1,
+      "netflix_episode_id": 80134656,
+      "nf_season": 2,
+      "nf_episode": 1,
+      "nf_title_en": "I Heard It Through The Grapevine",
+      "tmdb_name_en": "Episode 1",
+      "tmdb_air_date": "2019-04-06",
+      "ar_name": "سمعتها من شائعة",
+      "ar_overview": "يعيد \"بين\" وأصدقاؤه ديناصور \"تي ريكس\" للحياة دون قصد لأول مرة منذ ستين مليون سنة أثناء جولتهم في المتحف مع الأستاذ \"لاف\"، فهل ينجون بفعلتهم؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 83689,
+      "season": 2,
+      "episode": 2,
+      "netflix_episode_id": 80134657,
+      "nf_season": 2,
+      "nf_episode": 2,
+      "nf_title_en": "Just My Imagination (Running Away with Me)",
+      "tmdb_name_en": "Episode 2",
+      "tmdb_air_date": "2019-04-13",
+      "ar_name": "إنّها مخيّلتي (اُهرب معي)",
+      "ar_overview": "يشك \"بين\" في مخيلته الإبداعية ومدى واقعية العالم في الجانب الآخر من البوابة السحرية حين يُخبَر بقضائه وقتًا طويلًا غارقًا في أحلام اليقظة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 83689,
+      "season": 2,
+      "episode": 3,
+      "netflix_episode_id": 80134658,
+      "nf_season": 2,
+      "nf_episode": 3,
+      "nf_title_en": "Superstition",
+      "tmdb_name_en": "Episode 3",
+      "tmdb_air_date": "2019-04-20",
+      "ar_name": "خرافة",
+      "ar_overview": "عندما تهرب القطة \"هارموني\"، يتعيّن على \"بين\" و\"جيمي ماك\" المؤمنين بالخرافات مواجهة مخاوفهما لاستعادتها... تُرى هل تنجح مهمّتهما؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 83689,
+      "season": 2,
+      "episode": 4,
+      "netflix_episode_id": 80134659,
+      "nf_season": 2,
+      "nf_episode": 4,
+      "nf_title_en": "How Funky Is Your Chicken",
+      "tmdb_name_en": "Episode 4",
+      "tmdb_air_date": "2019-04-27",
+      "ar_name": "إلي أي درجة دجاجتك موهوبة",
+      "ar_overview": "تعود عائلة \"لاف\" إلى المنزل بدجاجة لا تضع البيض، فيأخذها \"بين\" لمقابلة أصدقائه السحريين، ويكتشف أنّ لديها موهبةً خفيّةً... فما هي؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 83689,
+      "season": 2,
+      "episode": 5,
+      "netflix_episode_id": 80134660,
+      "nf_season": 2,
+      "nf_episode": 5,
+      "nf_title_en": "Skate to the Rhythm",
+      "tmdb_name_en": "Episode 5",
+      "tmdb_air_date": "2019-05-04",
+      "ar_name": "تزلّج على الإيقاع",
+      "ar_overview": "تساعد \"آلة الرقص\" الرفاق على الاستعداد لمباراة هوكي كبيرة ضدّ فريق \"جايفز\"... ولكن هل يمكنهم الفوز على أفضل فريق في \"موتاون\"؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 83689,
+      "season": 2,
+      "episode": 6,
+      "netflix_episode_id": 80134661,
+      "nf_season": 2,
+      "nf_episode": 6,
+      "nf_title_en": "My Guy",
+      "tmdb_name_en": "Episode 6",
+      "tmdb_air_date": "2019-05-11",
+      "ar_name": "صديقي",
+      "ar_overview": "يريد \"بين\" قضاء وقت جيّد مع أمّه في أوّل يوم مخصّص للأمّ وابنها. لكنّ الأقوال أسهل من الأفعال، فهي مشتّتة للغاية... فما الحلّ يا تُرى؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 83689,
+      "season": 2,
+      "episode": 7,
+      "netflix_episode_id": 80134662,
+      "nf_season": 2,
+      "nf_episode": 7,
+      "nf_title_en": "You've Really Got a Hold on Me",
+      "tmdb_name_en": "Episode 7",
+      "tmdb_air_date": "2019-05-18",
+      "ar_name": "لقد أسرتني",
+      "ar_overview": "لا يستطيع \"بين\" و\"إيلا\" فكّ القيد الذي يربطهما معًا بعد استخدامهما اختراع العم \"رود\" للتمرين من أجل السباق ثلاثيّ الأرجل... فهل يفوزان به؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 83689,
+      "season": 2,
+      "episode": 8,
+      "netflix_episode_id": 80134663,
+      "nf_season": 2,
+      "nf_episode": 8,
+      "nf_title_en": "I Wish It Would Rain",
+      "tmdb_name_en": "Episode 8",
+      "tmdb_air_date": "2019-05-25",
+      "ar_name": "آه لو تمطر",
+      "ar_overview": "يحصل والد \"بين\" على يوم إجازة، ويحضّر قائمة بالأنشطة التي يريد القيام بها مع ابنه، ولكنّ \"بين\" يرغب في إنهاء لوحته... فهل يصلان إلى حلّ وسط؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 83689,
+      "season": 2,
+      "episode": 9,
+      "netflix_episode_id": 80134664,
+      "nf_season": 2,
+      "nf_episode": 9,
+      "nf_title_en": "Somebody's Watching Me",
+      "tmdb_name_en": "Episode 9",
+      "tmdb_air_date": "2019-06-01",
+      "ar_name": "شخص يراقبني",
+      "ar_overview": "حين يخاف \"بين\" من الذهاب لجمع الحلوى من منزل تسكنه الأشباح، يستعين بـ\"جيمي ماك\" و\"آلة الرقص\" و\"سكايرايتر\" ليساعدوه في التغلّب على مخاوفه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 83689,
+      "season": 2,
+      "episode": 10,
+      "netflix_episode_id": 80134665,
+      "nf_season": 2,
+      "nf_episode": 10,
+      "nf_title_en": "Signed, Sealed, Delivered, I'm Yours",
+      "tmdb_name_en": "Episode 10",
+      "tmdb_air_date": "2019-06-08",
+      "ar_name": "كلي لك",
+      "ar_overview": "مع اقتراب يوم عيد الحبّ، تملأ نسائم الحبّ الأجواء، ويقع الاختيار على الفنّان \"بين\" كي يصنع بطاقات على شكل قلب لجميع مَن في الصف.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 83689,
+      "season": 2,
+      "episode": 11,
+      "netflix_episode_id": 80134470,
+      "nf_season": 2,
+      "nf_episode": 11,
+      "nf_title_en": "You Are the Sunshine of My Life",
+      "tmdb_name_en": "Episode 11",
+      "tmdb_air_date": "2019-06-15",
+      "ar_name": "أنت نور عيني",
+      "ar_overview": "يروي \"بين\" لشقيقته \"إيلا\" قصّة لقائه الأوّل مع قطته الأليفة، \"هارموني\"، عندما كانت قطّة صغيرة تائهة بلا مأوًى... فلنتعرّف إلى قصّتها؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 83689,
+      "season": 2,
+      "episode": 12,
+      "netflix_episode_id": 80134667,
+      "nf_season": 2,
+      "nf_episode": 12,
+      "nf_title_en": "I'll Be Doggone",
+      "tmdb_name_en": "Episode 12",
+      "tmdb_air_date": "2019-06-22",
+      "ar_name": "أنا بائس",
+      "ar_overview": "عندما لا يطيع كلب \"آنجي\"، \"بوغي\"، أوامر \"بين\"، يعبر به إلى الجانب الآخر من الجدار، وهناك يتحدّثان اللغة ذاتها... فهل يؤدّي ذلك إلى تفاهمهما؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 83689,
+      "season": 2,
+      "episode": 13,
+      "netflix_episode_id": 80134668,
+      "nf_season": 2,
+      "nf_episode": 13,
+      "nf_title_en": "He's Misstra Know-It-All",
+      "tmdb_name_en": "Episode 13",
+      "tmdb_air_date": "2019-06-29",
+      "ar_name": "أبو العريف",
+      "ar_overview": "يجب على \"بين\" و\"ميكي\" التحلّي بروح الفريق للفوز في مسابقة الأسئلة التي ينظمها الصف، لكن \"بين\" ينفرد بالإجابة عن جميع الأسئلة، فيستاء \"ميكي\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 83689,
+      "season": 2,
+      "episode": 14,
+      "netflix_episode_id": 80134669,
+      "nf_season": 2,
+      "nf_episode": 14,
+      "nf_title_en": "You Can't Hurry Love",
+      "tmdb_name_en": "Episode 14",
+      "tmdb_air_date": "2019-07-06",
+      "ar_name": "لا يمكنك التسرع في الحب",
+      "ar_overview": "تستغرق عائلة \"لاف\" وقتًا طويلا للاستعداد، فهل يساعدهم أصدقاء \"بين\" السحريون ليصلوا إلى عرض \"موتاون\" السنوي للألعاب النارية في الوقت المحدّد؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 83689,
+      "season": 2,
+      "episode": 15,
+      "netflix_episode_id": 80134670,
+      "nf_season": 2,
+      "nf_episode": 15,
+      "nf_title_en": "Uptight \"Everything's Alright\"",
+      "tmdb_name_en": "Episode 15",
+      "tmdb_air_date": "2019-07-13",
+      "ar_name": "متوتر (كل شيء بخير)",
+      "ar_overview": "عندما يشعر \"ميكي\" بالتوتّر بسبب تجربة أداء كرة سلّة مهمّة، يستخدم \"بين\" و\"آنجي\" فرشاة طلاء لمساعدته في الاستمتاع والاسترخاء... فهل ينجحان؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 83689,
+      "season": 2,
+      "episode": 16,
+      "netflix_episode_id": 80134671,
+      "nf_season": 2,
+      "nf_episode": 16,
+      "nf_title_en": "Agent Double O Soul",
+      "tmdb_name_en": "Episode 16",
+      "tmdb_air_date": "2019-07-20",
+      "ar_name": "عميل السول المزدوج",
+      "ar_overview": "تفتتح \"ستيفاني\" ووالدتها مخبزًا منافسًا يشبه مخبز عائلة \"لاف\" تمامًا، حتى في الوصفات، فيتخفّى \"بين\" لاكتشاف حقيقة الأمر... تُرى إلامَ يتوصل؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 83689,
+      "season": 2,
+      "episode": 17,
+      "netflix_episode_id": 80134672,
+      "nf_season": 2,
+      "nf_episode": 17,
+      "nf_title_en": "You Haven't Done Nothin'",
+      "tmdb_name_en": "Episode 17",
+      "tmdb_air_date": "2019-07-27",
+      "ar_name": "لم تفعل شيئًا",
+      "ar_overview": "يحاول \"بين\" وأصدقاؤه بناء منزل نادٍ، لكن لا تسير الأمور حسب الخطّة. فهل يتمكن \"جيمي ماك\" و\"سكايرايتر\" و\"آلة الرقص\" من مساعدتهم لإنجازه؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 83689,
+      "season": 2,
+      "episode": 18,
+      "netflix_episode_id": 80134673,
+      "nf_season": 2,
+      "nf_episode": 18,
+      "nf_title_en": "Christmas Everyday",
+      "tmdb_name_en": "Episode 18",
+      "tmdb_air_date": "2019-08-03",
+      "ar_name": "عيد الميلاد كل يوم",
+      "ar_overview": "تستاء \"آنجي\" عندما تكتشف أنها لن تكون في \"موتاون\" أثناء عيد الميلاد. لذلك، يجهّز \"بين\" و\"ميكي\" مفاجأة خاصّة من أجل إسعادها... فهل ينجحان؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 83689,
+      "season": 2,
+      "episode": 19,
+      "netflix_episode_id": 80134674,
+      "nf_season": 2,
+      "nf_episode": 19,
+      "nf_title_en": "Don't Let the Joneses Get You Down",
+      "tmdb_name_en": "Episode 19",
+      "tmdb_air_date": "2019-08-10",
+      "ar_name": "لا تدَعوا آل جونز يُحبطونكم",
+      "ar_overview": "حين تُبالغ عائلة \"لاف\" في إجراء التعديلات والتطويرات لإبهار آل \"جونز\"، يذكّرهم \"بين\" أنّهم يحظون بحياة رائعة فعلًا... لا تفُوتكم هذه الحلقة!",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 83689,
+      "season": 2,
+      "episode": 20,
+      "netflix_episode_id": 80134478,
+      "nf_season": 2,
+      "nf_episode": 20,
+      "nf_title_en": "Keep on Truckin'",
+      "tmdb_name_en": "Episode 20",
+      "tmdb_air_date": "2019-08-17",
+      "ar_name": "واصل الجهد",
+      "ar_overview": "تعتزم \"بيرناديت\" الفوز في مسابقة \"موتاون\" السنوية بإعداد كعكة مثلّجات متقنة، ولكن عليها إيصالها إلى هناك قبل أن تذوب... تُرى هل تنجح؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 83689,
+      "season": 2,
+      "episode": 21,
+      "netflix_episode_id": 80134676,
+      "nf_season": 2,
+      "nf_episode": 21,
+      "nf_title_en": "Easy",
+      "tmdb_name_en": "Episode 21",
+      "tmdb_air_date": "2019-08-24",
+      "ar_name": "سهل",
+      "ar_overview": "يأتي مُدير \"بيل\" في العمل لتناول العشاء، لكنّ المنزل في فوضًى عارمة... فهل يمكن لـ\"آلة الرقص\" مساعدة \"بين\" في تنظيف كلّ شيء في الوقت المناسب؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 83689,
+      "season": 2,
+      "episode": 22,
+      "netflix_episode_id": 80134677,
+      "nf_season": 2,
+      "nf_episode": 22,
+      "nf_title_en": "Reach Out I'll Be There",
+      "tmdb_name_en": "Episode 22",
+      "tmdb_air_date": "2019-08-31",
+      "ar_name": "مد يدك وسأكون هناك",
+      "ar_overview": "يفقد \"بين\" ثقته في نفسه كفنان، ثم يفقد اتصاله بـ\"التحفة الفنية\" السحرية... لكنه الوحيد الذي يعرف كيفية استعادة طاقته الإيجابية وشغفه ثانيةً!",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 83689,
+      "season": 2,
+      "episode": 23,
+      "netflix_episode_id": 80134678,
+      "nf_season": 2,
+      "nf_episode": 23,
+      "nf_title_en": "I Want You Back",
+      "tmdb_name_en": "Episode 23",
+      "tmdb_air_date": "2019-09-07",
+      "ar_name": "أريدك أن تعود",
+      "ar_overview": "حين تبيع \"إيلا\" لعبة رجل \"موتاون\" الخارق والمفضلة لدى \"بين\" في ساحة مزاد، يطلب \"بين\" من أصدقائه السحريين مساعدته لإيجادها... فهل يمكنهم ذلك؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 83689,
+      "season": 2,
+      "episode": 24,
+      "netflix_episode_id": 80134679,
+      "nf_season": 2,
+      "nf_episode": 24,
+      "nf_title_en": "Nowhere to Run",
+      "tmdb_name_en": "Episode 24",
+      "tmdb_air_date": "2019-09-14",
+      "ar_name": "لا مكان للهرب",
+      "ar_overview": "يشعر \"بين\" بالإحراج بشأن إحضار دمية الدبّ خاصته إلى المخيّم، ويُحاول العثور على منزل جديد يكون الدبّ فيه سعيدًا... فهل يجد ما يرغب فيه؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 83689,
+      "season": 2,
+      "episode": 25,
+      "netflix_episode_id": 80134680,
+      "nf_season": 2,
+      "nf_episode": 25,
+      "nf_title_en": "Higher Ground",
+      "tmdb_name_en": "Episode 25",
+      "tmdb_air_date": "2019-09-21",
+      "ar_name": "أرض أعلى",
+      "ar_overview": "يجب على \"بين\" التغلّب على خوفه من المرتفعات لإنقاذ \"سكايرايتر\" حين يعلق جناحاها وتُصبح محاصرة بين مبنيين مرتفعين... تُرى هل يمكنه مساعدتها؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 83689,
+      "season": 2,
+      "episode": 26,
+      "netflix_episode_id": 80134681,
+      "nf_season": 2,
+      "nf_episode": 26,
+      "nf_title_en": "Living for the City",
+      "tmdb_name_en": "Episode 26",
+      "tmdb_air_date": "2019-09-28",
+      "ar_name": "الحياة من أجل المدينة",
+      "ar_overview": "يعتزم \"بين\" الفوز في مسابقة المتحف الفنية، لكنه يواجه ما يعيق قدراته الإبداعية، فيذهب إلى الجانب الآخر من الجدار ليستلهم الأفكار... لنتابعه!",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

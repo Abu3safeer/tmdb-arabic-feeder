@@ -1,0 +1,74 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "catching-killers-81264650",
+  "netflix_id": "81264650",
+  "netflix_title_en": "Catching Killers",
+  "netflix_title_ar": "",
+  "tmdb_tv": 137003,
+  "tmdb_name": "Catching Killers",
+  "tmdb_popularity": 2.5783,
+  "tmdb_genres": [
+    "Documentary",
+    "Crime"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:08:09+00:00",
+  "show_match": {
+    "how": "search",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 12,
+    "disagree": 0,
+    "comparable": 12,
+    "pairs": 12,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 2,
+    "already_on_tmdb": 10,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 12,
+    "mapped": 12
+  },
+  "entries": [
+    {
+      "tmdb_tv": 137003,
+      "season": 2,
+      "episode": 3,
+      "netflix_episode_id": 81291779,
+      "nf_season": 2,
+      "nf_episode": 3,
+      "nf_title_en": "Missing Men Part 1: The Toronto Village Killer",
+      "tmdb_name_en": "Missing Men (1): The Toronto Village Killer",
+      "tmdb_air_date": "2022-02-09",
+      "ar_name": "رجال مفقودون، جزء 1: قاتل حيّ المثليين في تورونتو",
+      "ar_overview": "بعد اختفاء عدّة رجال مثليي الجنس يتشاركون صفات متشابهة في \"تورونتو\"، يتّبع المحققون نصيحة دولية عن مزاعم مروّعة تتعلق بآكلي لحوم البشر.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 137003,
+      "season": 2,
+      "episode": 4,
+      "netflix_episode_id": 81291780,
+      "nf_season": 2,
+      "nf_episode": 4,
+      "nf_title_en": "Missing Men Part 2: The Toronto Village Killer",
+      "tmdb_name_en": "Missing Men (2): The Toronto Village Killer",
+      "tmdb_air_date": "2022-02-09",
+      "ar_name": "رجال مفقودون، جزء 2: قاتل حيّ المثليين في تورونتو",
+      "ar_overview": "يجتمع فريق عمل جديد حين يختفي المزيد من الرجال، وتقدم لقطات حديثة من تسجيلات المراقبة وملفات كمبيوتر استُرجعت فرصة أخيرة لاكتشاف القاتل.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

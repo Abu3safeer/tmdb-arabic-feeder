@@ -1,0 +1,739 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "hello-ninja-80227818",
+  "netflix_id": "80227818",
+  "netflix_title_en": "Hello Ninja",
+  "netflix_title_ar": "",
+  "tmdb_tv": 95071,
+  "tmdb_name": "Hello Ninja",
+  "tmdb_popularity": 3.9629,
+  "tmdb_genres": [
+    "Animation"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:06:21+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 39,
+    "disagree": 0,
+    "comparable": 39,
+    "pairs": 39,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 39,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 39,
+    "mapped": 39
+  },
+  "entries": [
+    {
+      "tmdb_tv": 95071,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 80228007,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Cottontail Ninja",
+      "tmdb_name_en": "Cottontail Ninja",
+      "tmdb_air_date": "2019-11-01",
+      "ar_name": "النينجا قطني الذيل",
+      "ar_overview": "عندما يهرب الأرنب الذي يجالسه والدا \"ويسلي\" إلى الباحة الخلفية، يقع على كاهل ثلاثي أبطال النينجا مهمة الإمساك به. فما خطتهم هذه المرة؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 95071,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81057040,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Lava Leap",
+      "tmdb_name_en": "Lava Leap",
+      "tmdb_air_date": "2019-11-01",
+      "ar_name": "القفز فوق الحمم",
+      "ar_overview": "على \"ويسلي\" و\"جورجي\" العمل معًا لاستعادة الصحن الطائر الخاص بصديقهما الجديد \"رايان\". ولفعل ذلك، سيكون عليهما القفز فوق الحمم البركانية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 95071,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81057039,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Where Eagles Dare",
+      "tmdb_name_en": "Where Eagles Dare",
+      "tmdb_air_date": "2019-11-01",
+      "ar_name": "عش النسر",
+      "ar_overview": "تشاهد \"باتشان\" \"ويسلي\" و\"جورجي\" وهما يسجلان نقاط كرة السلة بمنتهى السهولة، فتقرر أن تتحداهما برفع حلقة الكرة لعلوٍ أكبر.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 95071,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81057041,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Temple of Bingo",
+      "tmdb_name_en": "Temple of Bingo",
+      "tmdb_air_date": "2019-11-01",
+      "ar_name": "معبد بينغو",
+      "ar_overview": "تتوقف ليلة من المرح ولعب البينغو عندما تضيع إحدى الكرات تحت الطاولة، ويتأهب أبطال النينجا لمهمة العثور عليها ولكنهم بحاجة إلى وضع خطة أولًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 95071,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 81057047,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Shadow Ninja",
+      "tmdb_name_en": "Shadow Ninja",
+      "tmdb_air_date": "2019-11-01",
+      "ar_name": "نينجا الظل",
+      "ar_overview": "يرتدي \"ويسلي\" و\"جورجي\" ملابس النينجا بينما يُخيّمان بالباحة الخلفية لاكتشاف مَن الذي يُحدث الضوضاء الغريبة والمخيفة في الخارج.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 95071,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 81057042,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "Proof Is in the Pretzel",
+      "tmdb_name_en": "Proof Is in the Pretzel",
+      "tmdb_air_date": "2019-11-01",
+      "ar_name": "الدليل على براءة القط \"بريتزل\"",
+      "ar_overview": "يُلام القطّ \"بريتزل\" على الفوضى التي تعمّ أستوديو السيد \"موري\"، إلا أنّه لم يفعل ذلك! فهل يتمكن \"ويسلي\" و\"جورجي\" من تبرئته؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 95071,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 81057043,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "Hound of Ninjaville",
+      "tmdb_name_en": "Hound of Ninjaville",
+      "tmdb_air_date": "2019-11-01",
+      "ar_name": "كلب النينجا الكبير",
+      "ar_overview": "يتأهب \"ويسلي\" و\"جورجي\" لحماية القطّ \"بريتزل\" عندما يُحضر جار جديد كلبه الضخم كثيف الشعر لحفل شواء في باحة المنزل الخلفية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 95071,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 81057046,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "The Kitchen Mission",
+      "tmdb_name_en": "The Kitchen Mission",
+      "tmdb_air_date": "2019-11-01",
+      "ar_name": "مهمة بين أرجاء المطبخ",
+      "ar_overview": "يريد \"ويسلي\" خبز كعكة والدته المفضلة في عيد مولدها، ولكن حين يتعلق الأمر باتباع الوصفة المكتوبة بحذافيرها، يكون الكلام أسهل من الفعل.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 95071,
+      "season": 1,
+      "episode": 9,
+      "netflix_episode_id": 81057044,
+      "nf_season": 1,
+      "nf_episode": 9,
+      "nf_title_en": "Coming Clean",
+      "tmdb_name_en": "Coming Clean",
+      "tmdb_air_date": "2019-11-01",
+      "ar_name": "لنطلب المساعدة",
+      "ar_overview": "يُسقِط \"ويسلي\" و\"جورجي\" وعاء المربى على أرضية المطبخ ويحاولان تنظيف الفوضى، ولكن تنتشر كتل المربى اللزجة في كل مكان لدرجة لا يمكن تنظيفها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 95071,
+      "season": 1,
+      "episode": 10,
+      "netflix_episode_id": 81057045,
+      "nf_season": 1,
+      "nf_episode": 10,
+      "nf_title_en": "Bonsai Surprise",
+      "tmdb_name_en": "Bonsai Surprise",
+      "tmdb_air_date": "2019-11-01",
+      "ar_name": "مفاجأة شجرة بونزاي",
+      "ar_overview": "يتعيّن على \"ويسلي\" و\"جورجي\" العثور على يرقة صغيرة عندما تختفي بين أوراق شجرة \"بونزاي\" المميزة الخاصة بالجدة \"باتشان\" قبل أن تتسبب بأي ضرر.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 95071,
+      "season": 2,
+      "episode": 1,
+      "netflix_episode_id": 81057048,
+      "nf_season": 2,
+      "nf_episode": 1,
+      "nf_title_en": "Market of Doom",
+      "tmdb_name_en": "Market of Doom",
+      "tmdb_air_date": "2020-05-24",
+      "ar_name": "السوق المدمّر",
+      "ar_overview": "في متجر البقالة، تنسى والدة \"ويسلي\" شراء الحليب، فيتولّى محاربا النينجا مهمّة إحضار عُلبة دون أن توقفهما الحلوى المغرية في الممرّات.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 95071,
+      "season": 2,
+      "episode": 2,
+      "netflix_episode_id": 81057049,
+      "nf_season": 2,
+      "nf_episode": 2,
+      "nf_title_en": "Treasure Split",
+      "tmdb_name_en": "Treasure Split",
+      "tmdb_air_date": "2020-05-24",
+      "ar_name": "تقاسم الكنز",
+      "ar_overview": "تعرض \"باتشان\" أن تشتري لـ\"جورجي\" و\"ويسلي\" شيئًا واحدًا من \"متجر الكنوز\"، ولكن يتعيّن عليهما البحث عن شيء يستمتع كلاهما به.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 95071,
+      "season": 2,
+      "episode": 3,
+      "netflix_episode_id": 81057050,
+      "nf_season": 2,
+      "nf_episode": 3,
+      "nf_title_en": "Under the Couch",
+      "tmdb_name_en": "Under the Couch",
+      "tmdb_air_date": "2020-05-24",
+      "ar_name": "تحت الأريكة",
+      "ar_overview": "حين يفقد \"ويسلي\" كرة \"جي تشان\" الثمينة دون قصد، يتعيّن على محاربَي النينجا مواجهة قرصان داخل \"كهف الوسائد\" لاستعادتها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 95071,
+      "season": 2,
+      "episode": 4,
+      "netflix_episode_id": 81057053,
+      "nf_season": 2,
+      "nf_episode": 4,
+      "nf_title_en": "Wild, Wild Wesley",
+      "tmdb_name_en": "Wild, Wild Wesley",
+      "tmdb_air_date": "2020-05-24",
+      "ar_name": "ويسلي راعي بقر",
+      "ar_overview": "يجب أن تلحق المأمور\"مارشا\" بقطار معرّض للخطر. ولكن بعد فقدان مهرها الوفي، ينطلق محاربا النينجا في مغامرة إلى الغرب البرّي لإيجاده.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 95071,
+      "season": 2,
+      "episode": 5,
+      "netflix_episode_id": 81057051,
+      "nf_season": 2,
+      "nf_episode": 5,
+      "nf_title_en": "Jungle's End",
+      "tmdb_name_en": "Jungle's End",
+      "tmdb_air_date": "2020-05-24",
+      "ar_name": "الخروج من الغابة",
+      "ar_overview": "إنها ليلة البرغر! وليتمكّن \"ويسلي\" و\"جورجي\" من تناوله، يتعيّن عليهما الهرب من غابتهما المنزلية الصنع ذات الأغصان الكثيفة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 95071,
+      "season": 2,
+      "episode": 6,
+      "netflix_episode_id": 81057052,
+      "nf_season": 2,
+      "nf_episode": 6,
+      "nf_title_en": "The Way to Dreamland",
+      "tmdb_name_en": "The Way to Dreamland",
+      "tmdb_air_date": "2020-05-24",
+      "ar_name": "إلى أرض الأحلام",
+      "ar_overview": "يتحمّس \"ويسلي\" و\"جورجي\" حتى جافاهما النوم. ولكن إن لم يستريحا ويذهبا إلى \"أرض الأحلام\"، فلن يستطيعا الذهاب إلى مهرجان البلدة في الغد.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 95071,
+      "season": 2,
+      "episode": 7,
+      "netflix_episode_id": 81057055,
+      "nf_season": 2,
+      "nf_episode": 7,
+      "nf_title_en": "Lemonade Stand",
+      "tmdb_name_en": "Lemonade Stand",
+      "tmdb_air_date": "2020-05-24",
+      "ar_name": "كشك الليموناضة",
+      "ar_overview": "يقرّر \"ويسلي\" و\"جورجي\" مساعدة \"رايان\" في تجهيز طاولته لبيع الليموناضة أثناء الموكب المحلّي، لكن جارهما الماكر \"زييك\" يستحوذ على كل الليمون.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 95071,
+      "season": 2,
+      "episode": 8,
+      "netflix_episode_id": 81057054,
+      "nf_season": 2,
+      "nf_episode": 8,
+      "nf_title_en": "Beat the Heat",
+      "tmdb_name_en": "Beat the Heat",
+      "tmdb_air_date": "2020-05-24",
+      "ar_name": "التغلّب على الحرّ",
+      "ar_overview": "يُلغى يوم السباحة لعدم تسلّم المسبح في الموعد المحدد. والآن يريد محاربا النينجا بناء ملاهٍ مائية، لكن ساحرًا جشعًا يعترض طريقهما، فما الحلّ؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 95071,
+      "season": 2,
+      "episode": 9,
+      "netflix_episode_id": 81057056,
+      "nf_season": 2,
+      "nf_episode": 9,
+      "nf_title_en": "Stick to It",
+      "tmdb_name_en": "Stick to It",
+      "tmdb_air_date": "2020-05-24",
+      "ar_name": "الاتزام بالمهمّة",
+      "ar_overview": "تريد المجموعة إنقاذ \"الديناصور ماكس\" بالمروحية التي تلقّاها \"ويسلي\" من عمّته الكبرى، ولكن عليهم توظيف مهارات النينجا لديهم لتركيبها أولًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 95071,
+      "season": 2,
+      "episode": 10,
+      "netflix_episode_id": 81057057,
+      "nf_season": 2,
+      "nf_episode": 10,
+      "nf_title_en": "Ninja vs. Ninja",
+      "tmdb_name_en": "Ninja vs. Ninja",
+      "tmdb_air_date": "2020-05-24",
+      "ar_name": "مواجهة بين النينجا",
+      "ar_overview": "لمعرفة مَن النينجا الأعظم، يتسابق \"ويسلي\" و\"جورجي\" لبلوغ قمّة جبل، ولكن \"باتشان\" تذكّرهما بأنّ الفوز ليس كل شيء.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 95071,
+      "season": 3,
+      "episode": 1,
+      "netflix_episode_id": 81057061,
+      "nf_season": 3,
+      "nf_episode": 1,
+      "nf_title_en": "Welcome to Japan",
+      "tmdb_name_en": "Welcome to Japan",
+      "tmdb_air_date": "2020-07-10",
+      "ar_name": "مرحبًا في اليابان",
+      "ar_overview": "مرحبًا في \"اليابان\"! حيث يصل محاربو النينجا برفقة مرشدتهم \"باتشان\" إلى مسقط رأسها \"أوساكا\"، لكنها نسيت إحضار عنوان منزل شقيقتها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 95071,
+      "season": 3,
+      "episode": 2,
+      "netflix_episode_id": 81057058,
+      "nf_season": 3,
+      "nf_episode": 2,
+      "nf_title_en": "Hotaru No Hikari",
+      "tmdb_name_en": "Hotaru No Hikari",
+      "tmdb_air_date": "2020-07-10",
+      "ar_name": "ضوء اليراع",
+      "ar_overview": "يُخطط محاربو النينجا لإطلاق فانوس ليحلّق في السماء، لكن \"غين\"، قريب \"ويسلي\"، يُطلقه دون قصد قبل تَمكّنهم من وضع رسائلهم الشخصية داخله.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 95071,
+      "season": 3,
+      "episode": 3,
+      "netflix_episode_id": 81057059,
+      "nf_season": 3,
+      "nf_episode": 3,
+      "nf_title_en": "Heart of the Dragon",
+      "tmdb_name_en": "Heart of the Dragon",
+      "tmdb_air_date": "2020-07-10",
+      "ar_name": "قلب التنين",
+      "ar_overview": "يزور الرفاق ضريح قمّة الجبل. وحين يأخذ \"غين\" صخرة لامعة من الغابة، تظهر الروح الغاضبة \"كوداما\" لاستعادتها مجدّدًا... فأيّ أهوال تنتظرهم؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 95071,
+      "season": 3,
+      "episode": 4,
+      "netflix_episode_id": 81057060,
+      "nf_season": 3,
+      "nf_episode": 4,
+      "nf_title_en": "Pretzel Goes to Sea",
+      "tmdb_name_en": "Pretzel Goes to Sea",
+      "tmdb_air_date": "2020-07-10",
+      "ar_name": "القرصان بريتزل",
+      "ar_overview": "يا للهول! يصاب \"بريتزل\" بالبراغيث فيحاول \"ويسلي\" و\"جورجي\" تحميمه، لكن القطّ صاحب الحكّة يفضل الإبحار بعيدًا مع \"غريديبيرد\" وأن يصبح قرصانًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 95071,
+      "season": 3,
+      "episode": 5,
+      "netflix_episode_id": 81057062,
+      "nf_season": 3,
+      "nf_episode": 5,
+      "nf_title_en": "Valley of the Giants",
+      "tmdb_name_en": "Valley of the Giants",
+      "tmdb_air_date": "2020-07-10",
+      "ar_name": "وادي العمالقة",
+      "ar_overview": "يتعيّن على محاربي النينجا إثبات قدرتهم على تنفيذ مهامّ صعبة حين يتحدّاهم \"زييك\" للتسابق ضدّ أطفال أكبر سنًّا على مضمار عوائق قابل للنفخ.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 95071,
+      "season": 3,
+      "episode": 6,
+      "netflix_episode_id": 81057063,
+      "nf_season": 3,
+      "nf_episode": 6,
+      "nf_title_en": "Be the Leaves",
+      "tmdb_name_en": "Be the Leaves",
+      "tmdb_air_date": "2020-07-10",
+      "ar_name": "مثل أوراق الشجر",
+      "ar_overview": "يعرض والد \"ويسلي\" على \"جورجي\" وابنه عملًا مقابل دولار فضّي من مجموعته لكل منهما إن جمعا كل أوراق الشجر في الباحة... فهو أوّل عمل حقيقي لهما!",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 95071,
+      "season": 3,
+      "episode": 7,
+      "netflix_episode_id": 81057064,
+      "nf_season": 3,
+      "nf_episode": 7,
+      "nf_title_en": "Sno Fun",
+      "tmdb_name_en": "Sno Fun",
+      "tmdb_air_date": "2020-07-10",
+      "ar_name": "مرح وسط الثلوج",
+      "ar_overview": "تُعدّ والدة \"ويسلي\" مع \"باتشان\" البيتزا، ولكن يجب على محاربي النينجا أولًا مواجهة الثلوج لإحضار حجر البيتزا الذي سُلّم للتوّ في الخارج.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 95071,
+      "season": 3,
+      "episode": 8,
+      "netflix_episode_id": 81057065,
+      "nf_season": 3,
+      "nf_episode": 8,
+      "nf_title_en": "In Cold Pursuit",
+      "tmdb_name_en": "In Cold Pursuit",
+      "tmdb_air_date": "2020-07-10",
+      "ar_name": "مغامرة وصقيع",
+      "ar_overview": "يريد محاربا النينجا الذهاب في جولة أخيرة بزلاجتهما، فيشقّان طريقهما إلى أعلى تلّ رجل الثلج، لكن \"غين\" ينطلق وحده متزلجًا في الطريق الخطأ!",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 95071,
+      "season": 3,
+      "episode": 9,
+      "netflix_episode_id": 81057066,
+      "nf_season": 3,
+      "nf_episode": 9,
+      "nf_title_en": "Sneaky Seed Snatcher",
+      "tmdb_name_en": "Sneaky Seed Snatcher",
+      "tmdb_air_date": "2020-07-10",
+      "ar_name": "نشّال الحبوب المخادع",
+      "ar_overview": "يواصل سنجاب أخذ المكسرات من منصة طعام الطيور، لكن \"باتشان\" متأكدة من وجود سبب وجيه، فتحث محاربي النينجا على فهم الصورة كاملة قبل أي ردّ فعل.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 95071,
+      "season": 4,
+      "episode": 1,
+      "netflix_episode_id": 81057068,
+      "nf_season": 4,
+      "nf_episode": 1,
+      "nf_title_en": "A Bike Story",
+      "tmdb_name_en": "A Bike Story",
+      "tmdb_air_date": "2021-01-19",
+      "ar_name": "حكاية دراجة",
+      "ar_overview": "يتمّ تكليف النينجا بمهمّة إحضار طرد يحمل مفاجأة من أجل \"باتشان\"، لكنّهما لم يركبا درّاجتيهما إلى نهاية الحيّ من قبلُ… فهل يتجاوزان العقبات؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 95071,
+      "season": 4,
+      "episode": 2,
+      "netflix_episode_id": 81057069,
+      "nf_season": 4,
+      "nf_episode": 2,
+      "nf_title_en": "No Cat Left Behind",
+      "tmdb_name_en": "No Cat Left Behind",
+      "tmdb_air_date": "2021-01-19",
+      "ar_name": "لن نتخلّى عن القطّ",
+      "ar_overview": "يتعيّن على \"ويسلي\" و\"جورجي\" تحدّي المطر كالنينجا لإنقاذ صديقهما اللطيف العالق في منزل الشجرة في الفناء الخلفي… إنّهما قادمان يا \"بريتزل\"!",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 95071,
+      "season": 4,
+      "episode": 3,
+      "netflix_episode_id": 81057070,
+      "nf_season": 4,
+      "nf_episode": 3,
+      "nf_title_en": "Dance, Dance Ninja",
+      "tmdb_name_en": "Dance, Dance Ninja",
+      "tmdb_air_date": "2021-01-19",
+      "ar_name": "ارقصا أيّها النينجا",
+      "ar_overview": "يهدف النينجا إلى نيل المركز الأوّل في لعبة رقص النينجا، ولكن يتعيّن عليهما أداء بعض الحركات كفريق إن أرادا تحطيم رقم \"باتشان\" القياسي.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 95071,
+      "season": 4,
+      "episode": 4,
+      "netflix_episode_id": 81057071,
+      "nf_season": 4,
+      "nf_episode": 4,
+      "nf_title_en": "The Great Ninja Train",
+      "tmdb_name_en": "The Great Ninja Train",
+      "tmdb_air_date": "2021-01-19",
+      "ar_name": "قطار النينجا العظيم",
+      "ar_overview": "يعتزم الفريق استقلال قطار تنّين النينجا لتوصيل شطيرة تونة إلى والد \"ويسلي\" المُنشغل في مرسمه، لكنّ الساحر المخادع لديه خطّة خاصّة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 95071,
+      "season": 4,
+      "episode": 5,
+      "netflix_episode_id": 81057072,
+      "nf_season": 4,
+      "nf_episode": 5,
+      "nf_title_en": "The Ballad of Gen",
+      "tmdb_name_en": "The Ballad of Gen",
+      "tmdb_air_date": "2021-01-19",
+      "ar_name": "ألحان غين",
+      "ar_overview": "تشتعل حماسة \"غين\" عندما يحين وقت قيلولة العصر، فيتعيّن على \"جورجي\" و\"ويسلي\" إيجاد سكينة النينجا لمساعدته على الخلود إلى النوم.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 95071,
+      "season": 4,
+      "episode": 6,
+      "netflix_episode_id": 81057073,
+      "nf_season": 4,
+      "nf_episode": 6,
+      "nf_title_en": "Let's Talk Space",
+      "tmdb_name_en": "Let's Talk Space",
+      "tmdb_air_date": "2021-01-19",
+      "ar_name": "هيّا بنا إلى الفضاء!",
+      "ar_overview": "رائدا فضاء ومحاربا نينجا؟ ينطلق \"ويسلي\" و\"جورجي\" في مهمة إنقاذ فضائية حين تطير المأمور \"مارشا\" وتدخل عبر النافذة إلى علّية المدرّب \"مورغان\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 95071,
+      "season": 4,
+      "episode": 7,
+      "netflix_episode_id": 81057074,
+      "nf_season": 4,
+      "nf_episode": 7,
+      "nf_title_en": "Quiet Game",
+      "tmdb_name_en": "Quiet Game",
+      "tmdb_air_date": "2021-01-19",
+      "ar_name": "اِلتزام الهدوء",
+      "ar_overview": "هدوء! أمام \"ويسلي\" و\"جورجي\" مهمّة إيجاد طريقة لمنع \"غين\" من العزف على آلته الموسيقية قبل أن يوقظ المدرّب \"مورغان\" الذي يأخذ قسطًا من الراحة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 95071,
+      "season": 4,
+      "episode": 8,
+      "netflix_episode_id": 81057075,
+      "nf_season": 4,
+      "nf_episode": 8,
+      "nf_title_en": "Golfball Ninjas",
+      "tmdb_name_en": "Golfball Ninjas",
+      "tmdb_air_date": "2021-01-19",
+      "ar_name": "النينجا وكرة الغولف",
+      "ar_overview": "تتحوّل جولة من لعبة غولف مصغّرة إلى مهمّة نينجا لتحريك كرة \"زييك\" التي تعيق لعب الجميع… ولكنّ الأمر سيتطلّب الضربة المثالية!",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 95071,
+      "season": 4,
+      "episode": 9,
+      "netflix_episode_id": 81057076,
+      "nf_season": 4,
+      "nf_episode": 9,
+      "nf_title_en": "Treasure Hunt",
+      "tmdb_name_en": "Treasure Hunt",
+      "tmdb_air_date": "2021-01-19",
+      "ar_name": "البحث عن الكنز",
+      "ar_overview": "ينطلق النينجا في رحلة بحث عن الكنز للعثور على القرط الآخر المفقود والمفضّل لدى \"باتشان\"… ولكنّ \"غريديبيرد\" أصبح يريده لنفسه الآن!",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 95071,
+      "season": 4,
+      "episode": 10,
+      "netflix_episode_id": 81057077,
+      "nf_season": 4,
+      "nf_episode": 10,
+      "nf_title_en": "Enter the Kitten",
+      "tmdb_name_en": "Enter the Kitten",
+      "tmdb_air_date": "2021-01-19",
+      "ar_name": "الاعتناء بالهرّة",
+      "ar_overview": "يتعيّن على محاربي النينجا الاعتناء بهرّة تائهة حتى يأتي مالكها لاصطحابها… ولكن سرعان ما يدركان أنّهما في مهمّة وراء الهرّة \"زيلا\" البرّية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

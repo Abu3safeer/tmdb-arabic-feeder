@@ -1,0 +1,145 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "a-round-of-applause-81642156",
+  "netflix_id": "81642156",
+  "netflix_title_en": "A Round of Applause",
+  "netflix_title_ar": "",
+  "tmdb_tv": 244842,
+  "tmdb_name": "A Round of Applause",
+  "tmdb_popularity": 2.8451,
+  "tmdb_genres": [
+    "Drama",
+    "Comedy"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:09:50+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 5,
+    "disagree": 0,
+    "comparable": 5,
+    "pairs": 6,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 6,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 6,
+    "mapped": 6
+  },
+  "entries": [
+    {
+      "tmdb_tv": 244842,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81648818,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Birth",
+      "tmdb_name_en": "Birth",
+      "tmdb_air_date": "2024-02-29",
+      "ar_name": "ولادة",
+      "ar_overview": "يستقبل الزوجان الشابان اللذان ينتظران مولودهما ضيوفًا مدللين في منزلهما، إلا أن القادم الذي يترقبانه بلهفة، وأكثر من أي شخص آخر، يتردد في الحضور.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 244842,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81648819,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Right at This Moment",
+      "tmdb_name_en": "Right at This Moment",
+      "tmdb_air_date": "2024-02-29",
+      "ar_name": "في هذه اللحظة",
+      "ar_overview": "يولد \"متين\"، فتعاني \"زينب\" و\"محمد\" من متطلبات التربية. غير أن المعاناة الحقيقية تبدأ حينما ينام الطفل.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 244842,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81648820,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "First Breakup",
+      "tmdb_name_en": "First Breakup",
+      "tmdb_air_date": "2024-02-29",
+      "ar_name": "أول انفصال",
+      "ar_overview": "\"متين\" ذو الخمس سنوات محطم القلب، ويريد أن يناقش الأمور مع حبيبته السابقة. وفي المنزل، تعاني علاقة والديه من المشاكل أيضًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 244842,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81648821,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "66",
+      "tmdb_name_en": "66",
+      "tmdb_air_date": "2024-02-29",
+      "ar_name": "",
+      "ar_overview": "يعاني \"متين\" في المدرسة، ويفضّل تأليف الموسيقى منعزلًا في غرفته. فيما تعلن \"زينب\" أنها ليست في مزاج للاحتفال بعيد ميلادها هذا العام.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 244842,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 81648822,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Plants & Friends",
+      "tmdb_name_en": "Plants & Friends",
+      "tmdb_air_date": "2024-02-29",
+      "ar_name": "نباتات وأصدقاء",
+      "ar_overview": "بينما يعمل كمنسق للموسيقى، يصادف \"متين\" حبًا قديمًا. وفي سياق آخر، تستجدي والدته منه جوابًا على سؤال يقضّ مضجعها منذ اليوم الذي ولد فيه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 244842,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 81648823,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "The Return",
+      "tmdb_name_en": "The Return",
+      "tmdb_air_date": "2024-02-29",
+      "ar_name": "العودة",
+      "ar_overview": "تخبر \"زينب\"، المحبطة من زواجها والمخذولة من تجربة الأمومة، كلا الرجلين في حياتها عما تشعر به، لكن لا يبدي أيّ منهما ردّ الفعل الذي تطمح إليه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

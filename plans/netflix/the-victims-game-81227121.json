@@ -1,0 +1,319 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "the-victims-game-81227121",
+  "netflix_id": "81227121",
+  "netflix_title_en": "The Victims' Game",
+  "netflix_title_ar": "",
+  "tmdb_tv": 101146,
+  "tmdb_name": "The Victims' Game",
+  "tmdb_popularity": 7.143,
+  "tmdb_genres": [
+    "Drama",
+    "Crime",
+    "Mystery"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:08:00+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 8,
+    "disagree": 0,
+    "comparable": 8,
+    "pairs": 16,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 16,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 16,
+    "mapped": 16
+  },
+  "entries": [
+    {
+      "tmdb_tv": 101146,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81230884,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Fingerprints",
+      "tmdb_name_en": "Fingerprints",
+      "tmdb_air_date": "2020-04-30",
+      "ar_name": "البصمات",
+      "ar_overview": "يرفع \"فانغ يي جين\" البصمات من مسرح جريمة شنعاء، ويعقد صفقة مع صحفية استقصائية تُدعى \"شو هاي يين\"... فأي صفقة هذه؟ ولمَن تلك البصمات؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 101146,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81230885,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "News Report",
+      "tmdb_name_en": "News Report",
+      "tmdb_air_date": "2020-04-30",
+      "ar_name": "تقرير إخباري",
+      "ar_overview": "يجد \"فانغ يي جين\" دليلًا على جسد ضحية متفحّم يُدين شركة إنشاءات، في حين تنكشف حقيقة موت \"يو تشينغ هاو\"... إنها بالفعل أحداث صادمة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 101146,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81230886,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Candle",
+      "tmdb_name_en": "Candle",
+      "tmdb_air_date": "2020-04-30",
+      "ar_name": "الشمعة",
+      "ar_overview": "بينما تبحث الشرطة عن \"تشانغ تسونغ شين\"، يسترجع \"فانغ\" حادثًا وقع في ماضي \"تشيانغ شياو مينغ\"، ويكشف حقيقة صادمة بشأن الوفيات الأخيرة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 101146,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81230887,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Station",
+      "tmdb_name_en": "Station",
+      "tmdb_air_date": "2020-04-30",
+      "ar_name": "المحطّة",
+      "ar_overview": "وسط التحقيق في موت رجل ظنّ الجميع أنه كان مجرمًا سابقًا، يتتبع \"فانغ\" و\"شو هاي يين\" الحلقة التالية في سلسلة جرائم القتل الانتحارية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 101146,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 81230888,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Tattoo",
+      "tmdb_name_en": "Tattoo",
+      "tmdb_air_date": "2020-04-30",
+      "ar_name": "وشوم",
+      "ar_overview": "بينما يصبح مصير \"ليو كوانغ يونغ\" على المحكّ، يزور \"فانغ\" متجر وشوم له صلة بـ\"شياو مينغ\"، ويقابل الآنسة \"شو\" هناك مصادفةً.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 101146,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 81230889,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "Final Wish",
+      "tmdb_name_en": "Final Wish",
+      "tmdb_air_date": "2020-04-30",
+      "ar_name": "الأمنية الأخيرة",
+      "ar_overview": "يشتبه المحقق \"تشاو\" في محاولة تدمير دليل ويكشف صلة \"فانغ\" الشخصية بالقضايا، فيما تترك \"شياو مينغ\" دليلًا لـ\"فانغ\"... ولكن ما ذلك الدليل؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 101146,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 81230890,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "Pemphis Acidula",
+      "tmdb_name_en": "Pemphis Acidula",
+      "tmdb_air_date": "2020-04-30",
+      "ar_name": "كاسيات البذور",
+      "ar_overview": "يعلم \"فانغ\" و\"شو\" بنهاية \"تشيانغ جو ينغ\" المأساوية. وفيما يصل التحقيق لطريق مسدود، تسلّم \"لي يا تشون\" نفسها للشرطة... فأي مسار تسلكه القضية؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 101146,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 81230891,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "Umbrella",
+      "tmdb_name_en": "Umbrella",
+      "tmdb_air_date": "2020-04-30",
+      "ar_name": "مظلّة",
+      "ar_overview": "تُدلي \"شياو مينغ\" و\"لي يا تشون\" باعترافات قوية حول دوافعهما الشخصية وتورّطهما في جماعة الانتحار، وتجد \"شو\" غاية جديدة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 101146,
+      "season": 2,
+      "episode": 1,
+      "netflix_episode_id": 81318146,
+      "nf_season": 2,
+      "nf_episode": 1,
+      "nf_title_en": "Episode 1",
+      "tmdb_name_en": "Episode 1",
+      "tmdb_air_date": "2024-06-21",
+      "ar_name": "",
+      "ar_overview": "بعد حضور جنازة أحد المعلمين، يعود \"فانغ\" إلى قسم الشرطة فيجد نفسه متورطًا في قضيتي قتل وقعتا بفارق خمسة عشر عامًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 101146,
+      "season": 2,
+      "episode": 2,
+      "netflix_episode_id": 81318147,
+      "nf_season": 2,
+      "nf_episode": 2,
+      "nf_title_en": "Episode 2",
+      "tmdb_name_en": "Episode 2",
+      "tmdb_air_date": "2024-06-21",
+      "ar_name": "",
+      "ar_overview": "بينما يثير تحقيق \"فانغ\" الفردي مزيدًا من الشكوك حوله، تتلقى \"شو\" عرض عمل غير معتاد من مؤسسة \"سيفين ليفز\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 101146,
+      "season": 2,
+      "episode": 3,
+      "netflix_episode_id": 81318148,
+      "nf_season": 2,
+      "nf_episode": 3,
+      "nf_title_en": "Episode 3",
+      "tmdb_name_en": "Episode 3",
+      "tmdb_air_date": "2024-06-21",
+      "ar_name": "",
+      "ar_overview": "بالسير خلف أدلة مستخرجة من صورة قديمة، تتعقب الشرطة رجلًا يُدعى \"تشون لو وو\". ولاحقًا، يلتقي \"فانغ\" بـ\"شو\" عن طريق الصدفة في مؤسسة \"سيفين ليفز\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 101146,
+      "season": 2,
+      "episode": 4,
+      "netflix_episode_id": 81318149,
+      "nf_season": 2,
+      "nf_episode": 4,
+      "nf_title_en": "Episode 4",
+      "tmdb_name_en": "Episode 4",
+      "tmdb_air_date": "2024-06-21",
+      "ar_name": "",
+      "ar_overview": "بينما تبدأ \"شو\" في التساؤل حول مصداقية \"مينغ تشينغ لين\"، يكتشف \"فانغ\" المزيد من الأدلة المؤرّقة التي تشير إلى شخص يكنّ له الإعجاب.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 101146,
+      "season": 2,
+      "episode": 5,
+      "netflix_episode_id": 81318150,
+      "nf_season": 2,
+      "nf_episode": 5,
+      "nf_title_en": "Episode 5",
+      "tmdb_name_en": "Episode 5",
+      "tmdb_air_date": "2024-06-21",
+      "ar_name": "",
+      "ar_overview": "يكشف التحقيق عن صلة بين قضايا القتل المتسلسل وجريمة حدثت في الماضي، ويتجاهل \"فانغ\" جهود \"شياو مينغ\" الرامية إلى المساعدة في حل القضية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 101146,
+      "season": 2,
+      "episode": 6,
+      "netflix_episode_id": 81318151,
+      "nf_season": 2,
+      "nf_episode": 6,
+      "nf_title_en": "Episode 6",
+      "tmdb_name_en": "Episode 6",
+      "tmdb_air_date": "2024-06-21",
+      "ar_name": "",
+      "ar_overview": "تقترب الشرطة خطوة نحو الحقيقة أثناء البحث عن حافلة مهجورة، في حين يتلقى \"مينغ تشينغ\" استجوابًا مشددًا من \"فانغ\" و\"شو\" بشأن ما حدث قبل خمسة عشر عامًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 101146,
+      "season": 2,
+      "episode": 7,
+      "netflix_episode_id": 81318152,
+      "nf_season": 2,
+      "nf_episode": 7,
+      "nf_title_en": "Episode 7",
+      "tmdb_name_en": "Episode 7",
+      "tmdb_air_date": "2024-06-21",
+      "ar_name": "",
+      "ar_overview": "يأخذ التحقيق منحًى مختلفًا تمامًا مع ظهور شخصية متهمة جديدة، وهو ما يجبر \"فانغ\" على السباق مع الزمن لتحديد مكان العقل المدبّر وراء عمليات القتل المتسلسل.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 101146,
+      "season": 2,
+      "episode": 8,
+      "netflix_episode_id": 81318153,
+      "nf_season": 2,
+      "nf_episode": 8,
+      "nf_title_en": "Episode 8",
+      "tmdb_name_en": "Episode 8",
+      "tmdb_air_date": "2024-06-21",
+      "ar_name": "",
+      "ar_overview": "أمام الخطر المحيط بحياته، يحتاج \"فانغ\" إلى النجاة من لقاء مهلك. ومن ناحية أخرى، تضطر \"شياو مينغ\" و\"شو\" إلى المغامرة بكل شيء لإنقاذ الشخص العزيز على قلبيهما.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "felipe-esparza-bad-decisions-81307960",
+  "netflix_id": "81307960",
+  "netflix_title_en": "Felipe Esparza: Bad Decisions",
+  "netflix_title_ar": "",
+  "tmdb_tv": 108824,
+  "tmdb_name": "Felipe Esparza: Bad Decisions",
+  "tmdb_popularity": 0.9391,
+  "tmdb_genres": [
+    "Comedy"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:08:23+00:00",
+  "show_match": {
+    "how": "search",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 2,
+    "disagree": 0,
+    "comparable": 2,
+    "pairs": 2,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 2,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 2,
+    "mapped": 2
+  },
+  "entries": [
+    {
+      "tmdb_tv": 108824,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81073635,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Felipe Esparza in English",
+      "tmdb_name_en": "Felipe Esparza in English",
+      "tmdb_air_date": "2020-09-01",
+      "ar_name": "فيليبي إسبارزا باللغة الإنجليزية",
+      "ar_overview": "يعرض الفنّان الكوميدي \"فيليبي إسبارزا\" وجهة نظر جريئة عن الجنس والمخدّرات والسخافات العائلية في هذا العرض الفردي باللغة الإنجليزية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 108824,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81236698,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Felipe Esparza en español",
+      "tmdb_name_en": "Felipe Esparza en español",
+      "tmdb_air_date": "2020-09-01",
+      "ar_name": "فيليبي إسبارزا باللغة الإسبانية",
+      "ar_overview": "يعرض الفنّان الكوميدي \"فيليبي إسبارزا\" وجهة نظر جريئة عن الجنس والمخدّرات والسخافات العائلية في هذا العرض الفردي باللغة الإسبانية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

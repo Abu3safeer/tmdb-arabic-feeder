@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>نتفلكس — لوحة متابعة تغذية TMDB بالعربي</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="nf">
+<nav class="srcnav" aria-label="المصدر">
+  <a href="index.html">كرانشي رول</a>
+  <a href="netflix.html" class="on" aria-current="page">نتفلكس</a>
+</nav>
+<header class="top">
+  <div>
+    <h1>نتفلكس — تغذية TMDB بالعربي</h1>
+    <div class="sub">آخر تحديث: <b id="updated">…</b> <span class="muted">(توقيت الرياض)</span> <span id="qstate" class="pill"></span></div>
+  </div>
+  <nav class="links">
+    <a href="https://github.com/Abu3safeer/tmdb-arabic-feeder/actions/workflows/run_netflix_queue.yml" target="_blank" rel="noopener">تشغيلات نتفلكس</a>
+    <a href="https://github.com/Abu3safeer/tmdb-arabic-feeder" target="_blank" rel="noopener">المستودع</a>
+    <button id="refresh" type="button">تحديث ↻</button>
+  </nav>
+</header>
+<main>
+  <section class="progress card">
+    <div class="ptitle"><span>تقدم تعبئة حلقات نتفلكس</span><b id="pct">0%</b></div>
+    <div class="bar big"><i id="pbar" style="width:0%"></i></div>
+    <div class="pmeta" id="pmeta"></div>
+  </section>
+  <section class="kpis" id="kpis"></section>
+  <div class="tabs" role="tablist">
+    <button data-tab="shows" class="on">تقدم الأعمال</button>
+    <button data-tab="missing">ناقصها اسم عربي <span id="c-missing" class="badge"></span></button>
+    <button data-tab="unmatched">أعمال غير مطابقة <span id="c-unmatched" class="badge"></span></button>
+    <button data-tab="cr">أولوية كرانشي رول <span id="c-cr" class="badge"></span></button>
+  </div>
+  <section id="tab-shows" class="tab"></section>
+  <section id="tab-missing" class="tab" hidden></section>
+  <section id="tab-unmatched" class="tab" hidden></section>
+  <section id="tab-cr" class="tab" hidden></section>
+</main>
+<div id="toast" class="toast" hidden></div>
+<script src="netflix.js"></script>
+</body>
+</html>

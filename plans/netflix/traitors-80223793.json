@@ -1,0 +1,146 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "traitors-80223793",
+  "netflix_id": "80223793",
+  "netflix_title_en": "Traitors",
+  "netflix_title_ar": "",
+  "tmdb_tv": 86733,
+  "tmdb_name": "Traitors",
+  "tmdb_popularity": 4.9492,
+  "tmdb_genres": [
+    "War & Politics",
+    "Drama"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:06:17+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 6,
+    "disagree": 0,
+    "comparable": 6,
+    "pairs": 6,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 6,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 6,
+    "mapped": 6
+  },
+  "entries": [
+    {
+      "tmdb_tv": 86733,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 80993055,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Feef",
+      "tmdb_name_en": "Feef",
+      "tmdb_air_date": "2019-02-17",
+      "ar_name": "فيف",
+      "ar_overview": "فيما يخبو لهيب الحرب، يُجنّد عملاء الاستخبارات الأمريكية الموظفة الحكومية \"فيف سيموندس\" لكشف الجواسيس الروس داخل الحكومة البريطانية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 86733,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 80993056,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Hugh",
+      "tmdb_name_en": "Hugh",
+      "tmdb_air_date": "2019-02-24",
+      "ar_name": "هيو",
+      "ar_overview": "في غياب \"بيتر\"، يلعب \"روي\" دور مسؤول توجيه \"فيف\" خلال محاولاتها للتسلل إلى مكتب رئاسة الوزراء، في حين يصطدم \"هيو\" ببعض حقائق عالم السياسة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 86733,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 80993057,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Priscilla",
+      "tmdb_name_en": "Priscilla",
+      "tmdb_air_date": "2019-03-03",
+      "ar_name": "بريسكيلا",
+      "ar_overview": "يدفع \"روي\" \"فيف\" لاتباع أساليب خطيرة عندما تتنامى شكوك \"غاريك\" حولها، ويُلقى مزيد من الضوء على الأيام الأخيرة في حياة الراحل \"فيليب جارفيس\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 86733,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 80993058,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Rae",
+      "tmdb_name_en": "Rae",
+      "tmdb_air_date": "2019-03-10",
+      "ar_name": "روي",
+      "ar_overview": "تظهر تحفّظات لدى \"فيف\" على طبيعة عملها، بينما يَعلَق \"هيو\" في جدال حول الشرق الأوسط، ويعتقد روي\" أنّه قد كشف عميلًا روسيًّا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 86733,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 80993059,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Jackson",
+      "tmdb_name_en": "Jackson",
+      "tmdb_air_date": "2019-03-17",
+      "ar_name": "جاكسون",
+      "ar_overview": "تسعى \"فيف\" للوصول إلى معلومات حول \"بيتر\" بينما يبحث \"جاكسون\" عن بعض الأجوبة بنفسه، في حين يُلقي \"روي\" خطابًا مؤثّرًا عن العمليات الموسّعة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 86733,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 80993060,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "It's Me",
+      "tmdb_name_en": "It's me",
+      "tmdb_air_date": "2019-03-24",
+      "ar_name": "هذه أنا",
+      "ar_overview": "تدفع مقابلة عاصفة مع أحد زملاء \"روي\" بكلّ من \"فيف\" و\"جاكسون\" إلى البحث عن مخرج، بينما يتصاعد التوتر بين \"غاريك\" و\"فيف\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

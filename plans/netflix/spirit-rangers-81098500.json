@@ -1,0 +1,742 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "spirit-rangers-81098500",
+  "netflix_id": "81098500",
+  "netflix_title_en": "Spirit Rangers",
+  "netflix_title_ar": "",
+  "tmdb_tv": 119847,
+  "tmdb_name": "Spirit Rangers",
+  "tmdb_popularity": 11.5893,
+  "tmdb_genres": [
+    "Kids",
+    "Animation",
+    "Sci-Fi & Fantasy",
+    "Action & Adventure"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:07:31+00:00",
+  "show_match": {
+    "how": "search",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 39,
+    "disagree": 0,
+    "comparable": 39,
+    "pairs": 39,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 39,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 39,
+    "mapped": 39
+  },
+  "entries": [
+    {
+      "tmdb_tv": 119847,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81185649,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Thunder Mountain / Snoozing Sun",
+      "tmdb_name_en": "Thunder Mountain / Snoozing Sun",
+      "tmdb_air_date": "2022-10-10",
+      "ar_name": "جبل الرعد \\ الشمس النائمة",
+      "ar_overview": "تهدّد عاصفة رعديّة يوم التنزّه في الحديقة، ويقدّم \"كودي\" و\"سمر\" و\"إدي\" المساعدة إلى \"كوندور\" لاستجماع شجاعته من أجل إيقاظ الشمس وإعادتها إلى السماء.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 119847,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81387608,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "The Cuzzin / Totally Eclipsed",
+      "tmdb_name_en": "The Cuzzin / Totally Eclipsed",
+      "tmdb_air_date": "2022-10-10",
+      "ar_name": "القريب \\ كسوف وخسوف",
+      "ar_overview": "يشعر \"كايوتي\" بأنّ الجميع يتجاهله حين تأتي قريبته \"شونكا\" شديدة اللطافة للعب، وتتعلّم \"سمر\" و\"شمس\" خلال لعب \"الغميضة\" أنّ الفوز ليس كلّ شيء.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 119847,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81387610,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Caterpillar Camp  / Coyote's Treasury Treasure",
+      "tmdb_name_en": "Caterpillar Camp / Coyote's Treasury Treasure",
+      "tmdb_air_date": "2022-10-10",
+      "ar_name": "يرقة في معسكر \\ كنز كايوتي الثمين",
+      "ar_overview": "لا تنتظر روح يرقة ظريفة الحماية من جانب \"حرّاس الغابة السحريين\"… شكرًا جزيلًا! بينما يحتاج \"كايوتي\" إلى المساعدة لصيد كنز دفين.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 119847,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81387607,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Rumble Mountain Rumble / Eagle Eye View",
+      "tmdb_name_en": "Rumble Mountain Rumble / Eagle Eye View",
+      "tmdb_air_date": "2022-10-10",
+      "ar_name": "الجبل الغاضب \\ نظرة اهتمام وتركيز",
+      "ar_overview": "يكتشف \"حرّاس الغابة السحريون\" السبب وراء فوران روح البركان \"لاوتلاتلا\" من الغضب. وفي يوم عاصف، تتعلّم \"سمر\" أنّ الوقوف عكس اتّجاه الريح لن ينفع في كلّ مرّة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 119847,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 81387613,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Trout Trouble / Sweet Dreams",
+      "tmdb_name_en": "Trout Trouble / Sweet Dreams",
+      "tmdb_air_date": "2022-10-10",
+      "ar_name": "مشكلة السمك \\ أحلام سعيدة",
+      "ar_overview": "يشجّع \"حرّاس الغابة السحريون\" ثلاثة قنادس مشاكسة على العمل معًا، وما يبدو أنّه شبكة عنكبوت يتّضح لاحقًا أنّه صائد أحلام في غاية الأهمّية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 119847,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 81387611,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "The Three Sisters / The Lacrosse Boss",
+      "tmdb_name_en": "The Three Sisters / The Lacrosse Boss",
+      "tmdb_air_date": "2022-10-10",
+      "ar_name": "الشقيقات الثلاث \\ محترف اللاكروس",
+      "ar_overview": "تختفي \"يقطين\"، وهي واحدة من \"الشقيقات الثلاث\"، فهل يستطيع \"حرّاس الغابة السحريون\" مساعدة \"ذرة\" و\"فاصولياء\" في العثور عليها؟ ويشعر \"إدي\" بالحزن حين يُستبعد من المباراة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 119847,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 81387612,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "Distracted by the Gecko / Belly of the Beast",
+      "tmdb_name_en": "Distracted by the Gecko / Belly of the Beast",
+      "tmdb_air_date": "2022-10-10",
+      "ar_name": "مشتّتة بالبرص \\ في بطن الوحش",
+      "ar_overview": "ينفصل \"حرّاس الغابة السحريون\" خلال بحثهم عن \"البرص العظيم\"، ويتحوّل حفل موسيقيّ إلى مغامرة تحت الماء حين تبتلع روح وحش نهري كلّ الموسيقيّين.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 119847,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 81387609,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "Woe Is Wolf / The Big Bad Buffalo",
+      "tmdb_name_en": "Wor is Wolf / The Big Bad Buffalo",
+      "tmdb_air_date": "2022-10-10",
+      "ar_name": "فنان الرسم الصخري \\ بافلو القوية المستقلّة",
+      "ar_overview": "آووه! تنطلق صائدتا الوحوش \"ميندي\" و\"سيندي\" للبحث عن مستذئبين، ويبدي \"كودي\" استعدادًا لإنقاذ الموقف حين تحتاج روح جاموس إلى المساعدة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 119847,
+      "season": 1,
+      "episode": 9,
+      "netflix_episode_id": 81387614,
+      "nf_season": 1,
+      "nf_episode": 9,
+      "nf_title_en": "Broken Tree-tys / Hoop Dance Off",
+      "tmdb_name_en": "Broken Tree-tys / Hoop Dance Off",
+      "tmdb_air_date": "2022-10-10",
+      "ar_name": "كسر المعاهدة \\ رقصة الطوق",
+      "ar_overview": "تبدو أرواح طيور الحديقة غير سعيدة حين يتجاهل نقّار الخشب اتّفاقها، ويتلقّى \"حرّاس الغابة السحريون\" درسًا عمليًّا في الرقص بالطوق من النسر والأصدقاء.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 119847,
+      "season": 1,
+      "episode": 10,
+      "netflix_episode_id": 81387615,
+      "nf_season": 1,
+      "nf_episode": 10,
+      "nf_title_en": "Not Your Opossum Mascot / Prickly Pride",
+      "tmdb_name_en": "Not Your Opossum Mascot / Prickly Pride",
+      "tmdb_air_date": "2022-10-10",
+      "ar_name": "أنا أبسوم ولست جالبة حظّ \\ كبرياء النيص",
+      "ar_overview": "يقدّم \"حرّاس الغابة السحريون\" المساعدة إلى الأبسوم \"كولوكولو\" بتشجيعها على التعبير عن نفسها، وتخوض روح نيص ذات شخصية شائكة مهمّة لعبور النهر.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 119847,
+      "season": 2,
+      "episode": 1,
+      "netflix_episode_id": 81387616,
+      "nf_season": 2,
+      "nf_episode": 1,
+      "nf_title_en": "Tricksters Steal the Sun / Spirit Kittens",
+      "tmdb_name_en": "Tricksters Steal the Sun / Spirit Kittens",
+      "tmdb_air_date": "2023-05-08",
+      "ar_name": "المخادعون يسرقون الشمس \\ أرواح القطط",
+      "ar_overview": "يتصدّى \"كايوتي\" وأشقاء عائلة \"سكاي سايدر\" لـ\"الثلاثي المخادع\" المكّار. وبالاعتناء بأرواح قطط الأسد الجبلي، يتضح لـ\"إدي\" مدى الجهد المبذول لرعاية الحيوانات الأليفة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 119847,
+      "season": 2,
+      "episode": 2,
+      "netflix_episode_id": 81387617,
+      "nf_season": 2,
+      "nf_episode": 2,
+      "nf_title_en": "River Ruckus / Sailing Stones",
+      "tmdb_name_en": "River Ruckus / Sailing Stones",
+      "tmdb_air_date": "2023-05-08",
+      "ar_name": "جلبة في النهر \\ صخور تحملها الرياح",
+      "ar_overview": "يتعلّم \"كودي\" و\"سمر\" و\"إدي\" الامتثال لقوانين الطبيعة حين يضرب أحد الفيضانات الحديقة، ويخطط الصغار لعملية مراقبة لمعرفة مَن يحرك صخور الصحراء من مكانها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 119847,
+      "season": 2,
+      "episode": 3,
+      "netflix_episode_id": 81387618,
+      "nf_season": 2,
+      "nf_episode": 3,
+      "nf_title_en": "Spirit Rangers Blast Off! / Lizard's Lost and Found",
+      "tmdb_name_en": "Spirit Rangers Blast Off! / Lizard's Lost and Found",
+      "tmdb_air_date": "2023-05-08",
+      "ar_name": "حرّاس الغابة السحريون ينطلقون إلى الفضاء! \\ مفقودات عثرت عليها سحلية",
+      "ar_overview": "ينطلق حرّاس الغابة السحريون محلّقين عاليًا لإنزال \"كايوتي\" العالق في السماء، وتطلب \"ديدي\" من أحفادها الصغار مساعدتها في البحث عن قطعة أثرية مفقودة من المتحف.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 119847,
+      "season": 2,
+      "episode": 4,
+      "netflix_episode_id": 81387619,
+      "nf_season": 2,
+      "nf_episode": 4,
+      "nf_title_en": "Chief of the Day / Vulture Rock",
+      "tmdb_name_en": "Chief of the Day / Vulture Rock",
+      "tmdb_air_date": "2023-05-08",
+      "ar_name": "زعيم تشهد له الأيام \\ صخرة النسر",
+      "ar_overview": "يدرك الأشقاء أنّ الزعامة لا تعرف شكلًا ولا حجمًا بعد مواجهة عفاريت الغبار، ثمّ ينطلقون مسرعين لتحذير روح أنثى النسر من وقوع انفجار.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 119847,
+      "season": 2,
+      "episode": 5,
+      "netflix_episode_id": 81387620,
+      "nf_season": 2,
+      "nf_episode": 5,
+      "nf_title_en": "Moose on the Loose / The Big Stink",
+      "tmdb_name_en": "Moose on the Loose / The Big Stink",
+      "tmdb_air_date": "2023-05-08",
+      "ar_name": "موظ فوضوي \\ الرائحة الكريهة المستشرية",
+      "ar_overview": "سرعان ما يشعر \"دينيغا\" الزائر، المتجسّد في روح الموظ، بافتقاد دياره الواقعة في المنطقة الشمالية. ويقيم \"كودي\" عرضًا فنيًّا مع البق الكريه المبدع، والواثق من نفسه كثيرًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 119847,
+      "season": 2,
+      "episode": 6,
+      "netflix_episode_id": 81387621,
+      "nf_season": 2,
+      "nf_episode": 6,
+      "nf_title_en": "Slow and Steady Eddy / Salmon Where Are You?",
+      "tmdb_name_en": "Slow and Steady Eddy / Salmon Where Are You?",
+      "tmdb_air_date": "2023-05-08",
+      "ar_name": "إدي البطيء ثابت الخطى \\ أين أنت يا سالمون؟",
+      "ar_overview": "خلال سباق غابة الأرواح التتابعي، يشكّ \"إدي\" في قدرته على مواكبة الحدث. وينقاد صغار \"سكاي سايدر\" إلى جولة عبر منحدرات النهر عند بحثهم عن سمك السلمون.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 119847,
+      "season": 2,
+      "episode": 7,
+      "netflix_episode_id": 81387662,
+      "nf_season": 2,
+      "nf_episode": 7,
+      "nf_title_en": "Deuces, Gooses / Frog Concert Chaos",
+      "tmdb_name_en": "Deuces, Gooses / Frog Concert Chaos",
+      "tmdb_air_date": "2023-05-08",
+      "ar_name": "وداعًا أيتها الإوزات \\ فوضى في حفلة موسيقية للضفادع",
+      "ar_overview": "تشجع \"سمر\" و\"إدي\" و\"كودي\" عائلة من الإوز على الهجرة الموسمية شمالًا. ويساعد صديق جديد من الضفادع حرّاس الغابة السحريين على الاستعداد لرحلة تاريخية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 119847,
+      "season": 2,
+      "episode": 8,
+      "netflix_episode_id": 81387663,
+      "nf_season": 2,
+      "nf_episode": 8,
+      "nf_title_en": "A Tale of Tails / Say It Don't Spray It",
+      "tmdb_name_en": "A Tale of Tails / Say It Don't Spray It",
+      "tmdb_air_date": "2023-05-08",
+      "ar_name": "حكاية ذيل \\ افعلوا ما شئتم لكن لا تنشروا الروائح الكريهة",
+      "ar_overview": "يزور الغابة كائن أسطوري من شعب \"الماوري\" متجسد في روح سحلية، وتتحمس \"سمر\" لرؤية صغيرة ظربان تُدعى \"ليلي\"… لكن والدَي \"ليلي\" يتخذان إجراءً صارمًا حفاظًا على خصوصيتها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 119847,
+      "season": 2,
+      "episode": 9,
+      "netflix_episode_id": 81387664,
+      "nf_season": 2,
+      "nf_episode": 9,
+      "nf_title_en": "Rattle Trap / Home Squawk Home",
+      "tmdb_name_en": "Rattle Trap / Home Squawk Home",
+      "tmdb_air_date": "2023-05-08",
+      "ar_name": "فخ للأجراس \\ ما أجمل العودة للديار",
+      "ar_overview": "يحتجز أحدهم الأفاعي الجرسية في الغابة، وهو أمر يتيح للفئران الانطلاق بلا ضابط في حديقة \"ديدي\". وتجلب \"روبي\"، روح الكوندور، من المدينة الكبيرة أجواء موسيقى الروك.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 119847,
+      "season": 2,
+      "episode": 10,
+      "netflix_episode_id": 81387665,
+      "nf_season": 2,
+      "nf_episode": 10,
+      "nf_title_en": "Water Protectors",
+      "tmdb_name_en": "Water Protectors",
+      "tmdb_air_date": "2023-05-08",
+      "ar_name": "حُماة الماء",
+      "ar_overview": "يخوض حرّاس الغابة السحريون معركة ملحمية لحماية الغابة ومياه المحيط القريب عندما يتسبّب \"الثلاثي المخادع\" في تسريب تيار من النفط الضار من أحد أنابيب النفط.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 119847,
+      "season": 3,
+      "episode": 1,
+      "netflix_episode_id": 81387666,
+      "nf_season": 3,
+      "nf_episode": 1,
+      "nf_title_en": "Spirit Park Secrets",
+      "tmdb_name_en": "Spirit Park Secrets",
+      "tmdb_air_date": "2024-04-08",
+      "ar_name": "أسرار غابة الأرواح",
+      "ar_overview": "يعلَق بعض الأصدقاء من المحيط في بِرَك المد والجزر، فهل يستطيع \"حرّاس الغابة السحريون\" إيجاد طريقة لتحريرهم من دون كشف سرهم أمام \"الأم\" و\"الأب\"؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 119847,
+      "season": 3,
+      "episode": 2,
+      "netflix_episode_id": 81387667,
+      "nf_season": 3,
+      "nf_episode": 2,
+      "nf_title_en": "Crabs in a Bucket",
+      "tmdb_name_en": "Crabs in a Bucket",
+      "tmdb_air_date": "2024-04-08",
+      "ar_name": "سلطعونات في حفرة",
+      "ar_overview": "يساعد \"حرّاس الغابة السحريون\" ثلاثة سلطعونات نزقة على بناء تمثال رملي يمثلهم جميعًا، لكن عليهم أولًا أن يوقفوهم عن الشجار.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 119847,
+      "season": 3,
+      "episode": 3,
+      "netflix_episode_id": 81387668,
+      "nf_season": 3,
+      "nf_episode": 3,
+      "nf_title_en": "Surfing Shark",
+      "tmdb_name_en": "Surfing Shark",
+      "tmdb_air_date": "2024-04-08",
+      "ar_name": "سمكة قرش تركب الأمواج",
+      "ar_overview": "تذهب \"سمر\" و\"كودي\" لركوب الأمواج مع أحد أسماك القرش، لكن \"إدي\" خائف! فهل يستطيع تجاوز مخاوفه وعقد صداقات جديدة؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 119847,
+      "season": 3,
+      "episode": 4,
+      "netflix_episode_id": 81387669,
+      "nf_season": 3,
+      "nf_episode": 4,
+      "nf_title_en": "Kodi's Old Shoes",
+      "tmdb_name_en": "Kodi's Old Shoes",
+      "tmdb_air_date": "2024-04-08",
+      "ar_name": "حذاء كودي القديم",
+      "ar_overview": "يساعد \"حرّاس الغابة السحريون\" \"فوكس\" على التدرب لخوض سباق مع \"أرنب\"، ويتخوّف \"كودي\" القلق من أن حذاءه الرياضي القديم قد يعرقل تقدمه في سباق ركض \"جيم ثورب\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 119847,
+      "season": 3,
+      "episode": 5,
+      "netflix_episode_id": 81387670,
+      "nf_season": 3,
+      "nf_episode": 5,
+      "nf_title_en": "Finding True North",
+      "tmdb_name_en": "Finding True North",
+      "tmdb_air_date": "2024-04-08",
+      "ar_name": "البحث عن الشمال الحقيقي",
+      "ar_overview": "حين تُفقَد \"نجمة الشمال\"، يتجول الجميع من دون نورها لإرشادهم... بمن فيهم \"حرّاس الغابة السحريون\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 119847,
+      "season": 3,
+      "episode": 6,
+      "netflix_episode_id": 81387671,
+      "nf_season": 3,
+      "nf_episode": 6,
+      "nf_title_en": "The Great Swordfish",
+      "tmdb_name_en": "The Great Swordfish",
+      "tmdb_air_date": "2024-04-08",
+      "ar_name": "سيّاف البحر العظيم",
+      "ar_overview": "ترغب \"سمر\" في لعب الكرة مع سمك \"سيّاف البحر\" في يوم \"سيّاف البحر\"، لكن ذلك يخالف تقاليدهم التي لا تسمح للغرباء بالمشاركة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 119847,
+      "season": 3,
+      "episode": 7,
+      "netflix_episode_id": 81387672,
+      "nf_season": 3,
+      "nf_episode": 7,
+      "nf_title_en": "Digging Deeper",
+      "tmdb_name_en": "Digging Deeper",
+      "tmdb_air_date": "2024-04-08",
+      "ar_name": "حَفرٌ أعمق",
+      "ar_overview": "تواصل مخلوقة متوحشة كبيرة ومخيفة في حفر أنفاق من شأنها تدمير الغابة، لذا يحتاج \"حرّاس الغابة السحريون\" مساعدة صديقهم روح الخلد لإيقافه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 119847,
+      "season": 3,
+      "episode": 8,
+      "netflix_episode_id": 81387673,
+      "nf_season": 3,
+      "nf_episode": 8,
+      "nf_title_en": "Stuck On You",
+      "tmdb_name_en": "Stuck On You",
+      "tmdb_air_date": "2024-04-08",
+      "ar_name": "معًا نكون",
+      "ar_overview": "يعقد \"كودي\" صداقة مع ضفدعة مبتهجة تحتاج إلى شريك في سباق \"أولمبياد الضفادع\"، لكن حتى أكثر الأصدقاء قربًا يحتاجون مساحة أحيانًا!",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 119847,
+      "season": 3,
+      "episode": 9,
+      "netflix_episode_id": 81387622,
+      "nf_season": 3,
+      "nf_episode": 9,
+      "nf_title_en": "Xutash Harvest",
+      "tmdb_name_en": "Xutash Harvest",
+      "tmdb_air_date": "2024-04-08",
+      "ar_name": "مهرجان الحصاد",
+      "ar_overview": "ها قد أتى \"عيد الأوراق\" حيث يجتمع عشاق الأوراق لوليمة نباتية شهية وكبيرة، لكن \"كايوتي\" محب اللحوم يشعر بالإقصاء.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 119847,
+      "season": 3,
+      "episode": 10,
+      "netflix_episode_id": 81387623,
+      "nf_season": 3,
+      "nf_episode": 10,
+      "nf_title_en": "Tiny But Mighty",
+      "tmdb_name_en": "Tiny But Mighty",
+      "tmdb_air_date": "2024-04-08",
+      "ar_name": "صغيران ولكن قويّان",
+      "ar_overview": "حين تندلع النيران في الغابة، تحتاج المخلوقات لشخص كبير وقوي لإخمادها، لكن ما سبب تطوع عنكبوت صغير للقيام بذلك؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 119847,
+      "season": 3,
+      "episode": 11,
+      "netflix_episode_id": 81387624,
+      "nf_season": 3,
+      "nf_episode": 11,
+      "nf_title_en": "Potlatch Problem",
+      "tmdb_name_en": "Potlatch Problem",
+      "tmdb_air_date": "2024-04-08",
+      "ar_name": "معضلة حفل الهدايا",
+      "ar_overview": "حان وقت الاحتفال... لكن برطمانات مربى التوت تختفي كلها! فهل هذا من فعل \"الثلاثي المخادع\"؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 119847,
+      "season": 3,
+      "episode": 12,
+      "netflix_episode_id": 81387625,
+      "nf_season": 3,
+      "nf_episode": 12,
+      "nf_title_en": "Finding Family",
+      "tmdb_name_en": "Finding Family",
+      "tmdb_air_date": "2024-04-08",
+      "ar_name": "البحث عن العائلة",
+      "ar_overview": "حين يعثر \"حرّاس الغابة السحريون\" على صغيرة سنجاب ضائعة، يجوبون الغابة بحثًا عن والديها وفي أعقابهم يلهث ذئبان مسعوران.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 119847,
+      "season": 3,
+      "episode": 13,
+      "netflix_episode_id": 81387626,
+      "nf_season": 3,
+      "nf_episode": 13,
+      "nf_title_en": "Summer's in Charge",
+      "tmdb_name_en": "Summer's in Charge",
+      "tmdb_air_date": "2024-04-08",
+      "ar_name": "سمر القائدة",
+      "ar_overview": "تتجه مجموعة من القنادس إلى رحلة \"الكانو\" السنوية ويحتاجون مساعدة \"حرّاس الغابة السحريين\"، إلا أن خلافًا ينشب بينهم حول تولي القيادة ويعرقل طريقهم.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 119847,
+      "season": 3,
+      "episode": 14,
+      "netflix_episode_id": 81387627,
+      "nf_season": 3,
+      "nf_episode": 14,
+      "nf_title_en": "Barracuda Brouhaha",
+      "tmdb_name_en": "Barracuda Brouhaha",
+      "tmdb_air_date": "2024-04-08",
+      "ar_name": "ضجيج الباراكودا",
+      "ar_overview": "يقرر \"حرّاس الغابة السحريون\" تنقية غابة الأعشاب البحرية، ويثيرون انزعاج مدرسة \"سمك الباراكودا\" عن طريق الخطأ. فهل يمكن للاعتذار تسوية الأمور؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 119847,
+      "season": 3,
+      "episode": 15,
+      "netflix_episode_id": 81387628,
+      "nf_season": 3,
+      "nf_episode": 15,
+      "nf_title_en": "Wild Flowers",
+      "tmdb_name_en": "Wild Flowers",
+      "tmdb_air_date": "2024-04-08",
+      "ar_name": "أزهار جامحة",
+      "ar_overview": "أثناء فترة الإزهار الكبير، يرغب \"البق الكريه\" في الاستعانة بـ\"حرّاس الغابة السحريين\" كمصدر إلهام للوحاته، شريطة عدم سحق أزهار الخشخاش!",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 119847,
+      "season": 3,
+      "episode": 16,
+      "netflix_episode_id": 81387629,
+      "nf_season": 3,
+      "nf_episode": 16,
+      "nf_title_en": "Sage Advice",
+      "tmdb_name_en": "Sage Advice",
+      "tmdb_air_date": "2024-04-08",
+      "ar_name": "موعظة حسنة",
+      "ar_overview": "يحتاج دب مريض إلى نبتة الميرمية لعلاج سيلان أنفه، لكن أحدهم جمع نباتات الميرمية الموجودة في الحديقة كلها... وتلك هي المشكلة الوحيدة!",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 119847,
+      "season": 3,
+      "episode": 17,
+      "netflix_episode_id": 81387630,
+      "nf_season": 3,
+      "nf_episode": 17,
+      "nf_title_en": "Facing Fears",
+      "tmdb_name_en": "Facing Fears",
+      "tmdb_air_date": "2024-04-08",
+      "ar_name": "مواجهة المخاوف",
+      "ar_overview": "بعد قيام \"فرس بحر\" صغيرة بسرقة سلة \"أوتر\"، ينطلق \"حرّاس الغابة السحريون\" في مهمة للبحث عنها على الرغم من شدة الظلام ورعب المكان.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 119847,
+      "season": 3,
+      "episode": 18,
+      "netflix_episode_id": 81387631,
+      "nf_season": 3,
+      "nf_episode": 18,
+      "nf_title_en": "The Great Oak Tree",
+      "tmdb_name_en": "The Great Oak Tree",
+      "tmdb_air_date": "2024-04-08",
+      "ar_name": "شجرة السنديان العظيمة",
+      "ar_overview": "يرغب \"حرّاس الغابة السحريون\" بدعوة \"شجرة السنديان العظيمة\" لاحتفالهم بـ\"يوم الكبار\" الذي ينظمونه، لكنها لا تبدو ودودة كباقي الكبار في مجتمعهم.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 119847,
+      "season": 3,
+      "episode": 19,
+      "netflix_episode_id": 81387632,
+      "nf_season": 3,
+      "nf_episode": 19,
+      "nf_title_en": "Blizzards and Blankets",
+      "tmdb_name_en": "Blizzards and Blankets",
+      "tmdb_air_date": "2024-04-08",
+      "ar_name": "عواصف وبطانيات",
+      "ar_overview": "عاصفة ثلجية في فصل الصيف؟ دب قطبي في \"كاليفورنيا\"؟ ثمّة شيء غريب يحدث في المناخ وعلى \"حرّاس الغابة السحريين\" اكتشاف المسألة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

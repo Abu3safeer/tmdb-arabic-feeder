@@ -1,0 +1,92 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "elite-short-stories-samuel-omar-81418066",
+  "netflix_id": "81418066",
+  "netflix_title_en": "Elite Short Stories: Samuel Omar",
+  "netflix_title_ar": "",
+  "tmdb_tv": 137570,
+  "tmdb_name": "Elite Short Stories: Samuel Omar",
+  "tmdb_popularity": 3.4084,
+  "tmdb_genres": [
+    "Mystery",
+    "Comedy"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:08:49+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 0,
+    "disagree": 0,
+    "comparable": 0,
+    "pairs": 3,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 3,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 3,
+    "mapped": 3
+  },
+  "entries": [
+    {
+      "tmdb_tv": 137570,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81418068,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Part 1",
+      "tmdb_name_en": "Part 1",
+      "tmdb_air_date": "2021-12-20",
+      "ar_name": "جزء 1",
+      "ar_overview": "بعدما يكتشف \"صامويل\" أنّ والدته تدين بالكثير من المال نظير إيجار الشقّة، يتعيّن عليه إيجاد طريقة لسداد الدين للمالكين كي يتفادى الرحيل منها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 137570,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81418069,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Part 2",
+      "tmdb_name_en": "Part 2",
+      "tmdb_air_date": "2021-12-20",
+      "ar_name": "جزء 2",
+      "ar_overview": "يساعد \"عمر\" \"صامويل\" في التقاط صور مثيرة ليعرضها في حسابه الجديد على الموقع الإلكتروني Only For You، لكنّ خطّتهما تنحرف عن مسارها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 137570,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81418070,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Part 3",
+      "tmdb_name_en": "Part 3",
+      "tmdb_air_date": "2021-12-20",
+      "ar_name": "جزء 3",
+      "ar_overview": "يشعر \"صامويل\" باليأس بسبب عواقب أفعاله، لكنّ أصدقاءه يبثّون فيه الأمل… ويقدّمون له فكرة مثيرة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

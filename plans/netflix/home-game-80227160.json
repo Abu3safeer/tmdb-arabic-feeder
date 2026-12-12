@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "home-game-80227160",
+  "netflix_id": "80227160",
+  "netflix_title_en": "Home Game",
+  "netflix_title_ar": "",
+  "tmdb_tv": 105274,
+  "tmdb_name": "Home Game",
+  "tmdb_popularity": 0.9218,
+  "tmdb_genres": [
+    "Documentary"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:06:19+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 8,
+    "disagree": 0,
+    "comparable": 8,
+    "pairs": 8,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 1,
+    "already_on_tmdb": 7,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 8,
+    "mapped": 8
+  },
+  "entries": [
+    {
+      "tmdb_tv": 105274,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81144084,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Roller Derby",
+      "tmdb_name_en": "Roller Derby",
+      "tmdb_air_date": "2020-06-26",
+      "ar_name": "سباق التزلج",
+      "ar_overview": "في \"أوستن\"، \"تكساس\"، تجد المتزلجات مجتمعًا محتضنًا وداعمًا في رياضة سباق التزلج \"رولر دربي\"، التي تجمع بين السرعة العالية والاشتباك الجسدي.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

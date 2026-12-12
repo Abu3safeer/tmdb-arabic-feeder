@@ -1,0 +1,109 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "we-are-the-brooklyn-saints-81139973",
+  "netflix_id": "81139973",
+  "netflix_title_en": "We Are: The Brooklyn Saints",
+  "netflix_title_ar": "",
+  "tmdb_tv": 115756,
+  "tmdb_name": "We Are: The Brooklyn Saints",
+  "tmdb_popularity": 1.7961,
+  "tmdb_genres": [
+    "Documentary"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:07:38+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 4,
+    "disagree": 0,
+    "comparable": 4,
+    "pairs": 4,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 4,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 4,
+    "mapped": 4
+  },
+  "entries": [
+    {
+      "tmdb_tv": 115756,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81153192,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Welcome to the Saints Young Man",
+      "tmdb_name_en": "Welcome to the Saints Young Man",
+      "tmdb_air_date": "2021-01-29",
+      "ar_name": "أهلًا بك في ساينتس أيّها الشابّ",
+      "ar_overview": "يُهيّئ فريق عمل ومدرّبو \"ساينتس\" اللاعبين للمشاركة في موسم جديد، ويغرسون فيهم قيمتي الاجتهاد في العمل وروح الصداقة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 115756,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81153194,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "My Brother’s Keeper",
+      "tmdb_name_en": "My Brother's Keeper",
+      "tmdb_air_date": "2021-01-29",
+      "ar_name": "حارس أخي",
+      "ar_overview": "يضع المدرّب \"غوالا\" كل شغفه وجهده في فريقه رغم مواجهته للصراعات خارج الملعب، ويتعامل اللاعبون والآباء والمدرّبون مع المخاطر البدنية للرياضة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 115756,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81153195,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Like Son, Like Father",
+      "tmdb_name_en": "Like Son, Like Father",
+      "tmdb_air_date": "2021-01-29",
+      "ar_name": "الابن سرّ أبيه",
+      "ar_overview": "يحاول \"دي لو\" الصمود خلال أي وقت عصيب مؤثّر، ويتطلّع \"كينان\" إلى مستقبل يبعد كلّ البعد عن كرة القدم، ويستعدّ فريق \"9 يو\" لرحلة \"فلوريدا\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 115756,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81153196,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Any Darn Day",
+      "tmdb_name_en": "Any Darn Day",
+      "tmdb_air_date": "2021-01-29",
+      "ar_name": "في السرّاء والضرّاء",
+      "ar_overview": "يتوجّه فريق \"9 يو ساينتس\" إلى \"فلوريدا\" لتوطيد علاقتهم والتنافس على لقب، ويختار \"كينان\" مدرسته الثانوية، ويبدأ \"غوالا\" مرحلة جديدة في حياته.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

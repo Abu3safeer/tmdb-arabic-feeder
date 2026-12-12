@@ -1,0 +1,632 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "3-80074220",
+  "netflix_id": "80074220",
+  "netflix_title_en": "3%",
+  "netflix_title_ar": "",
+  "tmdb_tv": 68467,
+  "tmdb_name": "3%",
+  "tmdb_popularity": 10.4059,
+  "tmdb_genres": [
+    "Drama",
+    "Sci-Fi & Fantasy"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:05:00+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 33,
+    "disagree": 0,
+    "comparable": 33,
+    "pairs": 33,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 33,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 33,
+    "mapped": 33
+  },
+  "entries": [
+    {
+      "tmdb_tv": 68467,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 80074184,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Chapter 01: Cubes",
+      "tmdb_name_en": "Chapter 01: Cubes",
+      "tmdb_air_date": "2016-11-25",
+      "ar_name": "فصل 1: مكعبات",
+      "ar_overview": "في مستقبل مظلم ليس بالبعيد، يتدافع ذوو العشرين ربيعًا نحو مؤسسة اختبارية للتنافس على نيل موطئ قدم في أرض مثالية تعرف بـ \"الخارج\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 68467,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 80074185,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Chapter 02: Coins",
+      "tmdb_name_en": "Chapter 02: Coins",
+      "tmdb_air_date": "2016-11-25",
+      "ar_name": "فصل 2: عملات معدنية",
+      "ar_overview": "يكشف اختبار \"فيرناندو\" الطبي عن أمرٍ مذهل، ويفجر لغزٌ منطقي التوتر بين أفراد المجموعة، بينما تحاول \"ألين\" اكتشاف ما يخفيه \"إيزيكييل\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 68467,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 80074188,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Chapter 03: Corridor",
+      "tmdb_name_en": "Chapter 03: Corridor",
+      "tmdb_air_date": "2016-11-25",
+      "ar_name": "فصل 3: رواق",
+      "ar_overview": "تقضّ رؤيا من الماضي مضجع \"جوانا\" بعد انطلاقها في رحلة مدمرة للأعصاب عبر نفقٍ مظلم، بينما يستقبل \"إيزيكييل\" زائرًا غير متوقع.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 68467,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 80074187,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Chapter 04: Gateway",
+      "tmdb_name_en": "Chapter 04: Gateway",
+      "tmdb_air_date": "2016-11-25",
+      "ar_name": "فصل 4: بوابة",
+      "ar_overview": "يتسابق المرشحون لإيجاد حل بعد احتجازهم داخل المهاجع دون ماء أو طعام، بينما يُظهر تغيّر مفاجئ في الاختبار جانبًا جديدًا من \"ماركو\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 68467,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 80095494,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Chapter 05: Water",
+      "tmdb_name_en": "Chapter 05: Water",
+      "tmdb_air_date": "2016-11-25",
+      "ar_name": "فصل 5: ماء",
+      "ar_overview": "يسترجع \"إيزيكييل\" فيضًا من الذكريات المؤلمة عندما تكشف \"ألين\" عمّا تعرفه وتعرض إبقاءه طيّ الكتمان... مقابل ثمن ما.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 68467,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 80074186,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "Chapter 06: Glass",
+      "tmdb_name_en": "Chapter 06: Glass",
+      "tmdb_air_date": "2016-11-25",
+      "ar_name": "فصل 6: زجاج",
+      "ar_overview": "يجد المرشحون عرضًا مغريًا في انتظارهم داخل مهاجعهم الجديدة... وعلى أولئك الذين يقررون البقاء أن يواجهوا اختبارات فردية شاقة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 68467,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 80074189,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "Chapter 07: Capsule",
+      "tmdb_name_en": "Chapter 07: Capsule",
+      "tmdb_air_date": "2016-11-25",
+      "ar_name": "فصل 7: كبسولة",
+      "ar_overview": "تضرب الفوضى العارمة ليلة احتفالية بعد أن أدرك مسؤولو \"العملية\" وجود خائن بينهم، ويشرعون في استجواب المرشحين.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 68467,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 80074190,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "Chapter 08: Button",
+      "tmdb_name_en": "Chapter 08: Button",
+      "tmdb_air_date": "2016-11-25",
+      "ar_name": "فصل 8: زر",
+      "ar_overview": "في صباح \"طقوس التطهير\"، تترك الاكتشافات المروعة والولاءات المتغيّرة مصير أربعة من المرشحين مُترنّحًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 68467,
+      "season": 2,
+      "episode": 1,
+      "netflix_episode_id": 80167823,
+      "nf_season": 2,
+      "nf_episode": 1,
+      "nf_title_en": "Chapter 01: Mirror",
+      "tmdb_name_en": "Chapter 01: Mirror",
+      "tmdb_air_date": "2018-04-27",
+      "ar_name": "فصل 1: المِرآة",
+      "ar_overview": "قبل أيام من \"العملية\" التالية، تحاول \"جوانا\" إثبات نفسها أمام قائد \"القضية\"، وتواجه \"ميشيل\" قرارًا نهائيًا من \"إيزيكييل\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 68467,
+      "season": 2,
+      "episode": 2,
+      "netflix_episode_id": 80167824,
+      "nf_season": 2,
+      "nf_episode": 2,
+      "nf_title_en": "Chapter 02: Toaster",
+      "tmdb_name_en": "Chapter 02: Toaster",
+      "tmdb_air_date": "2018-04-27",
+      "ar_name": "فصل 2: المحمصة",
+      "ar_overview": "فيما يسارع \"رفاييل\" ليشغل مكانًا في فرقة \"إنلاند\"، تعاوده ذكريات سنته الأولى في \"أوفشور\"، ويدرّب \"فيرناندو\" مترددًا الطامحين في \"العملية\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 68467,
+      "season": 2,
+      "episode": 3,
+      "netflix_episode_id": 80167825,
+      "nf_season": 2,
+      "nf_episode": 3,
+      "nf_title_en": "Chapter 03: Static",
+      "tmdb_name_en": "Chapter 03: Static",
+      "tmdb_air_date": "2018-04-27",
+      "ar_name": "فصل 3: الضوضاء",
+      "ar_overview": "في سعي \"فيرناندو\" الحثيث لإنقاذ \"غلوريا\"، يدرك وجود طريقة أخرى لوقف \"العملية\"، وتحاول \"ميشيل\" و\"رفاييل\" الاتصال بـ\"القضية\" على نحوٍ منفصل.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 68467,
+      "season": 2,
+      "episode": 4,
+      "netflix_episode_id": 80167826,
+      "nf_season": 2,
+      "nf_episode": 4,
+      "nf_title_en": "Chapter 04: Napkin",
+      "tmdb_name_en": "Chapter 04: Napkin",
+      "tmdb_air_date": "2018-04-27",
+      "ar_name": "فصل 4: المنديل",
+      "ar_overview": "تُخضع \"إيفانا\" و\"جوانا\" أسراهما لتحقيقات قاسية لاكتشاف من منهما تقول الحقيقة، وتتواصل \"مارسيلا\" مع أحد أهل \"إنلاند\" التماسًا للمساعدة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 68467,
+      "season": 2,
+      "episode": 5,
+      "netflix_episode_id": 80167827,
+      "nf_season": 2,
+      "nf_episode": 5,
+      "nf_title_en": "Chapter 05: Lamp",
+      "tmdb_name_en": "Chapter 05: Lamp",
+      "tmdb_air_date": "2018-04-27",
+      "ar_name": "فصل 5: المصباح",
+      "ar_overview": "تكتشف \"ميشيل\" والآخرون جانبًا آخر من \"إيزيكييل\" حين يستعيد ذكريات رحلته المضطربة بدءًا من \"العملية 80\" وحتى الوقت الحاضر.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 68467,
+      "season": 2,
+      "episode": 6,
+      "netflix_episode_id": 80167828,
+      "nf_season": 2,
+      "nf_episode": 6,
+      "nf_title_en": "Chapter 06: Bottles",
+      "tmdb_name_en": "Chapter 06: Bottles",
+      "tmdb_air_date": "2018-04-27",
+      "ar_name": "فصل 6: الزجاجات",
+      "ar_overview": "مع اشتداد مطاردة أعضاء \"القضية\"، تصارع \"غلوريا\" شكوكها المزعجة، وتبحث \"ميشيل\" و\"جوانا\" عن القنبلة، ويُقدم \"فيرناندو\" على تصرّف جريء.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 68467,
+      "season": 2,
+      "episode": 7,
+      "netflix_episode_id": 80167829,
+      "nf_season": 2,
+      "nf_episode": 7,
+      "nf_title_en": "Chapter 07: Fog",
+      "tmdb_name_en": "Chapter 07: Fog",
+      "tmdb_air_date": "2018-04-27",
+      "ar_name": "فصل 7: الضباب",
+      "ar_overview": "يجد \"فيرناندو\" حليفًا جديدًا غير متوقع، وتخضع \"ميشيل\" لإجراء غامض، وتترك الأزمة \"رفاييل\" ممزقًا بين \"إليسا\" ومهمته.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 68467,
+      "season": 2,
+      "episode": 8,
+      "netflix_episode_id": 80167830,
+      "nf_season": 2,
+      "nf_episode": 8,
+      "nf_title_en": "Chapter 08: Frogs",
+      "tmdb_name_en": "Chapter 08: Frogs",
+      "tmdb_air_date": "2018-04-27",
+      "ar_name": "فصل 8: الضفادع",
+      "ar_overview": "تجد \"جوانا\" نفسها تحت رحمة شبح من ماضيها، وتُقاد \"ميشيل\" إلى مخبأ ناءٍ، وتستلم \"مارسيلا\" دعوة غير متوقعة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 68467,
+      "season": 2,
+      "episode": 9,
+      "netflix_episode_id": 80167831,
+      "nf_season": 2,
+      "nf_episode": 9,
+      "nf_title_en": "Chapter 09: Necklace",
+      "tmdb_name_en": "Chapter 09: Necklace",
+      "tmdb_air_date": "2018-04-27",
+      "ar_name": "فصل 9: العِقد",
+      "ar_overview": "بينما يمضي \"رفاييل\" و\"فيرناندو\" و\"جوانا\" في خطتهم، تكتشف \"ميشيل\" سرًّا صادمًا عن ماضي \"أوفشور\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 68467,
+      "season": 2,
+      "episode": 10,
+      "netflix_episode_id": 80167832,
+      "nf_season": 2,
+      "nf_episode": 10,
+      "nf_title_en": "Chapter 10: Blood",
+      "tmdb_name_en": "Chapter 10: Blood",
+      "tmdb_air_date": "2018-04-27",
+      "ar_name": "فصل 10: الدماء",
+      "ar_overview": "تُجبر العقبات التي ظهرت في اللحظة الأخيرة \"فيرناندو\" و\"جوانا\" على الارتجال، وبينما تعمّ الفوضى في يوم \"العملية\"، تُعدّ \"ميشيل\" خطتها الخاصة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 68467,
+      "season": 3,
+      "episode": 1,
+      "netflix_episode_id": 80221685,
+      "nf_season": 3,
+      "nf_episode": 1,
+      "nf_title_en": "Chapter 01: Sand",
+      "tmdb_name_en": "Chapter 01: Sand",
+      "tmdb_air_date": "2019-06-07",
+      "ar_name": "فصل 1: الرّمال",
+      "ar_overview": "بينما تجوب \"جوانا\" ملاذ \"ميشيل\" الصحراوي الجديد المعروف بـ\"شيل\"، تهبّ عاصفة رمليّة هائلة تجتاح كلّ شيء... فهل تبيدهم العاصفة أو ينجون منها؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 68467,
+      "season": 3,
+      "episode": 2,
+      "netflix_episode_id": 81037926,
+      "nf_season": 3,
+      "nf_episode": 2,
+      "nf_title_en": "Chapter 02: Scalpel",
+      "tmdb_name_en": "Chapter 02: Scalpel",
+      "tmdb_air_date": "2019-06-07",
+      "ar_name": "فصل 2: المِشرَط",
+      "ar_overview": "فيما يستعدّ ساكنو \"شيل\" للمرحلة التالية من \"الاختيار\"، تستدعي \"جوانا\" حلفاء من \"القضية\" وتكشف عن خطّتها المُتقنة... فهل يتغيّر مجرى الأحداث؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 68467,
+      "season": 3,
+      "episode": 3,
+      "netflix_episode_id": 81037927,
+      "nf_season": 3,
+      "nf_episode": 3,
+      "nf_title_en": "Chapter 03: Medicine",
+      "tmdb_name_en": "Chapter 03: Medicine",
+      "tmdb_air_date": "2019-06-07",
+      "ar_name": "فصل 3: الدّواء",
+      "ar_overview": "تُجبَر \"إليسا\" على أن تحلّ محلّ \"ميشيل\" في الاختبار التالي، وتجد نفسها تتُوق لـ\"أوفشور\"، فيما يواجه \"آرثر\" صعوبة في إخفاء حالته عن \"رفاييل\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 68467,
+      "season": 3,
+      "episode": 4,
+      "netflix_episode_id": 81037928,
+      "nf_season": 3,
+      "nf_episode": 4,
+      "nf_title_en": "Chapter 04: Duck",
+      "tmdb_name_en": "Chapter 04: Duck",
+      "tmdb_air_date": "2019-06-07",
+      "ar_name": "فصل 4: البطّة",
+      "ar_overview": "تسارع \"ميشيل\" لخفض ما بقي من سكان \"شيل\" إلى النصف بسبب تناقص الإمدادات، وتُظهر ذكريات من الماضي \"الزوجين المؤسسين\" وهما يواجهان معضلة موجعة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 68467,
+      "season": 3,
+      "episode": 5,
+      "netflix_episode_id": 81037929,
+      "nf_season": 3,
+      "nf_episode": 5,
+      "nf_title_en": "Chapter 05: Lever",
+      "tmdb_name_en": "Chapter 05: Lever",
+      "tmdb_air_date": "2019-06-07",
+      "ar_name": "فصل 5: ذراع التّشغيل",
+      "ar_overview": "تحشد \"غلوريا\" الدعم لحملتها، مما يتسبّب في حدوث فوضًى في \"شيل\". ولأجل ابنه، يلجأ \"ماركو\" لاتّخاذ تدابير متطرفة حين ينفد الطعام، فماذا سيفعل؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 68467,
+      "season": 3,
+      "episode": 6,
+      "netflix_episode_id": 81037930,
+      "nf_season": 3,
+      "nf_episode": 6,
+      "nf_title_en": "Chapter 06: Trapdoor",
+      "tmdb_name_en": "Chapter 06: Trapdoor",
+      "tmdb_air_date": "2019-06-07",
+      "ar_name": "فصل 6: طريق الهروب",
+      "ar_overview": "مع تحرّك \"أوفشور\" نحو \"شيل\"، يُمشّط سكان \"شيل\" الجدد الصحراء بحثًا عن الهاربين. وتصارع \"إليسا\" ذكرياتٍ أليمةً... فأيّ الذكريات تلك؟!",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 68467,
+      "season": 3,
+      "episode": 7,
+      "netflix_episode_id": 81037931,
+      "nf_season": 3,
+      "nf_episode": 7,
+      "nf_title_en": "Chapter 07: Gardrone",
+      "tmdb_name_en": "Chapter 07: Gardrone",
+      "tmdb_air_date": "2019-06-07",
+      "ar_name": "فصل 7: الخِزانة",
+      "ar_overview": "بينما تهرع \"جوانا\" و\"رفاييل\" لإيجاد دليل على من سبّب التخريب، تواجه \"ميشيل\" جموع الغاضبين، وتظهر تفاصيل جديدة عن وقت \"غلوريا\" في \"العملية\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 68467,
+      "season": 3,
+      "episode": 8,
+      "netflix_episode_id": 81037932,
+      "nf_season": 3,
+      "nf_episode": 8,
+      "nf_title_en": "Chapter 08: Wave",
+      "tmdb_name_en": "Chapter 08: Wave",
+      "tmdb_air_date": "2019-06-07",
+      "ar_name": "فصل 8: الموجة الدّماغيّة",
+      "ar_overview": "يُزاح الستار أخيرًا عن حقيقة التخريب، بينما تستعدّ \"مارسيلا\" لتولّي إدارة \"شيل\"، وتنفّذ مهمّة شخصيّة وسرّيّة. فما هي هذه المهمّة؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 68467,
+      "season": 4,
+      "episode": 1,
+      "netflix_episode_id": 81036056,
+      "nf_season": 4,
+      "nf_episode": 1,
+      "nf_title_en": "Chapter 01: Moon",
+      "tmdb_name_en": "Chapter 01: Moon",
+      "tmdb_air_date": "2020-08-14",
+      "ar_name": "فصل 1: القمر",
+      "ar_overview": "عندما تُدعى مجموعة من \"شيل\" إلى \"أوفشور\"، ترى \"جوانا\" فرصة للانتقام، ولكن سرعان ما ينصرف انتباهها عن ذلك بسبب ذكريات مزعجة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 68467,
+      "season": 4,
+      "episode": 2,
+      "netflix_episode_id": 81036094,
+      "nf_season": 4,
+      "nf_episode": 2,
+      "nf_title_en": "Chapter 02: Shock",
+      "tmdb_name_en": "Chapter 02: Shock",
+      "tmdb_air_date": "2020-08-14",
+      "ar_name": "فصل 2: الصدمة",
+      "ar_overview": "بعد أن يعلن \"آندريه\" عن خبر مفاجئ، تبدأ \"ميشيل\" في تدريب \"شافيير\" على مهمة من نوع مختلف، وترافق \"فيرونيكا\" \"جوانا\" قاصدتين اجتماعًا سرّيًّا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 68467,
+      "season": 4,
+      "episode": 3,
+      "netflix_episode_id": 81036095,
+      "nf_season": 4,
+      "nf_episode": 3,
+      "nf_title_en": "Chapter 03: Fire",
+      "tmdb_name_en": "Chapter 03: Fire",
+      "tmdb_air_date": "2020-08-14",
+      "ar_name": "فصل 3: الحريق",
+      "ar_overview": "بينما تستعدّ المجموعة للإغارة على مركز الإنعاش والعلاج، تأخذ \"غلوريا\" خطوة مصيرية، وتُحاصَر \"ميشيل\"، ويتواصل \"رفاييل\" مجدّدًا مع شخص يعرفه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 68467,
+      "season": 4,
+      "episode": 4,
+      "netflix_episode_id": 81036098,
+      "nf_season": 4,
+      "nf_episode": 4,
+      "nf_title_en": "Chapter 04: Submarine",
+      "tmdb_name_en": "Chapter 04: Submarine",
+      "tmdb_air_date": "2020-08-14",
+      "ar_name": "فصل 4: الغواصة",
+      "ar_overview": "تضطرّ \"جوانا\" والآخرون إلى اللجوء للخطّة البديلة، فيهربون إلى مخبأ تحت الأرض، بينما تواجه \"ناتاليا\" قرارًا صعبًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 68467,
+      "season": 4,
+      "episode": 5,
+      "netflix_episode_id": 81036099,
+      "nf_season": 4,
+      "nf_episode": 5,
+      "nf_title_en": "Chapter 05: Painting",
+      "tmdb_name_en": "Chapter 05: Painting",
+      "tmdb_air_date": "2020-08-14",
+      "ar_name": "فصل 5: اللوحة",
+      "ar_overview": "عندما يجتاح الفزع \"أوفشور\"، تُجاهد \"مارسيلا\" لاستعادة النظام، ويكتشف \"ماركو\" أنّ أمّه ليست الفرد الوحيد من عائلته الموجود على الجزيرة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 68467,
+      "season": 4,
+      "episode": 6,
+      "netflix_episode_id": 81036100,
+      "nf_season": 4,
+      "nf_episode": 6,
+      "nf_title_en": "Chapter 06: Buttons",
+      "tmdb_name_en": "Chapter 06: Buttons",
+      "tmdb_air_date": "2020-08-14",
+      "ar_name": "فصل 6: الأزرار",
+      "ar_overview": "مع تصاعد حدّة التوتر وانتشار الشائعات سريعًا، يغلق \"آندريه\" مبنى \"العملية\" ويضع أربعة مرشّحين في اختبار أخير مروّع.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 68467,
+      "season": 4,
+      "episode": 7,
+      "netflix_episode_id": 81036101,
+      "nf_season": 4,
+      "nf_episode": 7,
+      "nf_title_en": "Chapter 07: Sun",
+      "tmdb_name_en": "Chapter 07: Sun",
+      "tmdb_air_date": "2020-08-14",
+      "ar_name": "فصل 7: الشمس",
+      "ar_overview": "يستيقظ الجميع على واقع جديد توشك فيه الحرب على الاندلاع بين \"إنلاند\" و\"أوفشور\"... حتى يظهر في الأفق بصيص أمل تقدّمه أداة فُقدت منذ زمن طويل.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

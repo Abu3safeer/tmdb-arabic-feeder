@@ -1,0 +1,163 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "lovesick-81262893",
+  "netflix_id": "81262893",
+  "netflix_title_en": "Lovesick",
+  "netflix_title_ar": "",
+  "tmdb_tv": 290234,
+  "tmdb_name": "Lovesick",
+  "tmdb_popularity": 4.2135,
+  "tmdb_genres": [
+    "Drama"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:08:08+00:00",
+  "show_match": {
+    "how": "search",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 7,
+    "disagree": 0,
+    "comparable": 7,
+    "pairs": 7,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 7,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 7,
+    "mapped": 7
+  },
+  "entries": [
+    {
+      "tmdb_tv": 290234,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81312269,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Two Weddings",
+      "tmdb_name_en": "Two Weddings",
+      "tmdb_air_date": "2026-09-02",
+      "ar_name": "حفلتا زفاف",
+      "ar_overview": "بينما يخيّم شبح التمرد على البلاد في \"المكسيك\" عام 1910، تجتمع \"إميليا\" مجددًا بصديق طفولتها \"دانييل\" وتتعرف إلى الطبيب \"زافالزا\"، الذي وصل حديثًا إلى مدينة \"بويبلا\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 290234,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81312270,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Farewells",
+      "tmdb_name_en": "Farewells",
+      "tmdb_air_date": "2026-09-02",
+      "ar_name": "لحظات الوداع",
+      "ar_overview": "مع احتدام الصراع السياسي، يقدم \"دانييل\" على خطوة تغيّر كل شيء، فتجد \"إميليا\" أحلامها الطبية أمام اختبار قاسٍ... فماذا سيكلفها الوقوف إلى جانب من تحب؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 290234,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81592138,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "The War",
+      "tmdb_name_en": "The War",
+      "tmdb_air_date": "2026-09-02",
+      "ar_name": "الحرب",
+      "ar_overview": "في خضم اضطراب \"المكسيك\" وسعيها نحو التغيير، تواجه \"إميليا\" حدود حبها الأول، وتجد بصيص أمل لمستقبل أفضل برفقة الدكتور \"زافالزا\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 290234,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81592139,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Honeymoon",
+      "tmdb_name_en": "Honeymoon",
+      "tmdb_air_date": "2026-09-02",
+      "ar_name": "شهر العسل",
+      "ar_overview": "تمضي \"إميليا\" خلف \"دانييل\" إلى غمار الثورة، وهناك تكتشف معنى حياة تزخر بالشغف والغاية والتفاني من أجل خدمة الآخرين.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 290234,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 81592140,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "The Passing",
+      "tmdb_name_en": "The Passing",
+      "tmdb_air_date": "2026-09-02",
+      "ar_name": "الرحيل",
+      "ar_overview": "بينما تبني \"إميليا\" حياة جديدة في \"شيكاغو\"، تقودها حقيقة صادمة إلى البحث عن \"دانييل\"... لكن هل يستطيعان البدء مجددًا رغم كل شيء؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 290234,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 81592141,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "Homecoming",
+      "tmdb_name_en": "Homecoming",
+      "tmdb_air_date": "2026-09-02",
+      "ar_name": "العودة إلى الديار",
+      "ar_overview": "بعد أن يجمع القدر \"إميليا\" و\"دانييل\" من جديد، يتشاركان حلمًا بمستقبل واحد... لكن كليهما يخشى أن تعصف بهما الاضطرابات وتفرق بينهما مرة أخرى.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 290234,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 81592142,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "Doctor Sauri",
+      "tmdb_name_en": "Doctor Sauri",
+      "tmdb_air_date": "2026-09-02",
+      "ar_name": "الدكتور ساوري",
+      "ar_overview": "تستقبل المكسيك عصرها الجديد بينما تطارد \"إيميليا\" طموحاتها الطبية، وتواجه خيارات عصيبة ستشكل مستقبلها... ومستقبل البلاد.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1387 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "animal-kingdom-80104434",
+  "netflix_id": "80104434",
+  "netflix_title_en": "Animal Kingdom",
+  "netflix_title_ar": "",
+  "tmdb_tv": 66025,
+  "tmdb_name": "Animal Kingdom",
+  "tmdb_popularity": 56.4666,
+  "tmdb_genres": [
+    "Crime",
+    "Drama"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:05:10+00:00",
+  "show_match": {
+    "how": "search",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 75,
+    "disagree": 0,
+    "comparable": 75,
+    "pairs": 75,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 75,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 75,
+    "mapped": 75
+  },
+  "entries": [
+    {
+      "tmdb_tv": 66025,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 80138386,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Pilot",
+      "tmdb_name_en": "Pilot",
+      "tmdb_air_date": "2016-06-14",
+      "ar_name": "حلقة تجريبية",
+      "ar_overview": "يعيد المراهق الحزين \"جوشوا كودي\"، الملقب بـ\"جاي\"، التواصل مع عائلة والدته المجافية له، ليجد نفسه وسط عالم من الخداع والسرقة والعلاقات المزعجة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 66025,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 80138387,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "We Don't Hurt People",
+      "tmdb_name_en": "We Don't Hurt People",
+      "tmdb_air_date": "2016-06-14",
+      "ar_name": "نحن لا نؤذي البشر",
+      "ar_overview": "تأمر \"سميرف\" أبناءها بمحو آثارهم بعد عملية الهروب الفاشلة وتبادل إطلاق النار، بينما تتصاعد التوترات بين \"جاي\" و\"بوب\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 66025,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 80138388,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Stay Close, Stick Together",
+      "tmdb_name_en": "Stay Close, Stick Together",
+      "tmdb_air_date": "2016-06-21",
+      "ar_name": "تقاربوا وتلاحموا",
+      "ar_overview": "يُشرك \"بوب\" كلًا من \"جاي\" و\"ديران\" الغيور في عمل جانبي دون إذن من \"سميرف\"، بينما يغضب \"باز\" عندما يهرّب \"كريغ\" المخدرات عبر الحدود.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 66025,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 80138389,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Dead to Me",
+      "tmdb_name_en": "Dead to Me",
+      "tmdb_air_date": "2016-06-28",
+      "ar_name": "أمر مضى وانقضى",
+      "ar_overview": "تبدأ \"سميرف\" بالشك في أنّ أبناءها لم يعودوا يلتزمون بالقواعد، بينما تحاول العائلة بنجاح لا يخلو من الإخفاقات الاحتفال بعيد ميلاد \"بوب\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 66025,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 80138395,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Flesh Is Weak",
+      "tmdb_name_en": "Flesh Is Weak",
+      "tmdb_air_date": "2016-07-05",
+      "ar_name": "ضعف الإنسان أمام رغباته",
+      "ar_overview": "يحضر \"جاي\" معرض تصوير مع معلمته \"أليكسا\"، بينما تتعرف \"سميرف\" إلى وجه مألوف، ويرفض \"ديران\" العودة إلى المنزل ما لم يقدّم \"بوب\" خدمة له.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 66025,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 80138390,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "Child Care",
+      "tmdb_name_en": "Child Care",
+      "tmdb_air_date": "2016-07-12",
+      "ar_name": "رعاية الأطفال",
+      "ar_overview": "يواجه \"جاي\" معضلة أخلاقية بعد اكتشافه خطة \"باز\" الكبرى، بينما تكشف نتائج اختبار المخدرات لـ\"بوب\" عن نتيجة إيجابية، وتتعرض \"أليكسا\" لضغوط لتصبح مُخبِرة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 66025,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 80138391,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "Goddamn Animals",
+      "tmdb_name_en": "Goddamn Animals",
+      "tmdb_air_date": "2016-07-19",
+      "ar_name": "حيوانات لعينة",
+      "ar_overview": "تسافر \"سميرف\" إلى \"لاس فيغاس\" طلبًا للانتقام، بينما يُقيم \"كريغ\" و\"ديران\" حفلة، وتفشي \"أليكسا\" سرًّا، ويُسرّع \"باز\" وتيرة تنفيذ خطته الكبرى.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 66025,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 80138392,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "Man In",
+      "tmdb_name_en": "Man In",
+      "tmdb_air_date": "2016-07-26",
+      "ar_name": "رجل تابع",
+      "ar_overview": "بينما تستعدّ عائلة \"كودي\" لعملية السطو المعقدة على القاعدة العسكرية، يكشف المحقق \"ييتس\" سرًّا صادمًا لـ\"كاثرين\"، وتوثّق \"نيكي\" علاقتها بـ\"كريغ\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 66025,
+      "season": 1,
+      "episode": 9,
+      "netflix_episode_id": 80138393,
+      "nf_season": 1,
+      "nf_episode": 9,
+      "nf_title_en": "Judas Kiss",
+      "tmdb_name_en": "Judas Kiss",
+      "tmdb_air_date": "2016-08-02",
+      "ar_name": "قُبلة الخيانة",
+      "ar_overview": "تنفّذ \"عائلة كودي\" المرحلة الأولى من العملية الكبرى، لكن \"كاثرين\" تثير شكوك \"سميرف\" عندما تسرق بعض المال، بينما يتعرض \"جاي\" لضغط من الشرطة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 66025,
+      "season": 1,
+      "episode": 10,
+      "netflix_episode_id": 80138394,
+      "nf_season": 1,
+      "nf_episode": 10,
+      "nf_title_en": "What Have You Done?",
+      "tmdb_name_en": "What Have You Done",
+      "tmdb_air_date": "2016-08-09",
+      "ar_name": "ماذا فعلتم؟",
+      "ar_overview": "بينما يبحث \"باز\" بجنون عن \"كاثرين\"، يتخذ كل من \"بوب\" و\"سميرف\" خطوات لإخفاء الحقيقة عنه. ويزداد \"بول\" جشعًا، ويقود \"جاي\" الشرطة إلى \"عائلة كودي\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 66025,
+      "season": 2,
+      "episode": 1,
+      "netflix_episode_id": 80187895,
+      "nf_season": 2,
+      "nf_episode": 1,
+      "nf_title_en": "Eat What You Kill",
+      "tmdb_name_en": "Eat What You Kill",
+      "tmdb_air_date": "2017-05-30",
+      "ar_name": "أخطاء قاسية",
+      "ar_overview": "يبدأ الأولاد بتنفيذ خططهم الخاصة بعد فشل عملية السطو الخطيرة التي دبّرتها \"سميرف\"، ويتولى \"بوب\" رعاية \"لينا\" بينما يحاول \"باز\" التأقلم مع حياة العزوبية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 66025,
+      "season": 2,
+      "episode": 2,
+      "netflix_episode_id": 80187896,
+      "nf_season": 2,
+      "nf_episode": 2,
+      "nf_title_en": "Karma",
+      "tmdb_name_en": "Karma",
+      "tmdb_air_date": "2017-06-06",
+      "ar_name": "العاقبة",
+      "ar_overview": "بينما يخطط أبناء عائلة \"كودي\" لعمليتهم التالية بمفردهم، يحاول \"بوب\" و\"كريغ\" مساعدة \"ديران\" الذي يمرّ بضائقة مالية. وفي الوقت نفسه، يحقق \"باز\" في اختفاء \"كاثرين\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 66025,
+      "season": 2,
+      "episode": 3,
+      "netflix_episode_id": 80187897,
+      "nf_season": 2,
+      "nf_episode": 3,
+      "nf_title_en": "Bleed for It",
+      "tmdb_name_en": "Bleed For It",
+      "tmdb_air_date": "2017-06-13",
+      "ar_name": "التضحية القصوى",
+      "ar_overview": "تحضر \"سميرف\" و\"جاي\" جنازة في الصحراء مع طاقم \"ماني\"، ما يثير ذكريات قديمة. ويواجه \"ديران\" قرارًا مصيريًا أثناء استعداده لافتتاح حانته الخاصة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 66025,
+      "season": 2,
+      "episode": 4,
+      "netflix_episode_id": 80187898,
+      "nf_season": 2,
+      "nf_episode": 4,
+      "nf_title_en": "Broken Boards",
+      "tmdb_name_en": "Broken Boards",
+      "tmdb_air_date": "2017-06-20",
+      "ar_name": "ألواح مكسورة",
+      "ar_overview": "في موعده الأول مع \"آمي\"، يجد \"بوب\" صعوبة في إظهار حقيقته. وتقدّم \"سميرف\" نصيحة إلى \"نيكي\" حول كيفية التعامل مع \"كريغ\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 66025,
+      "season": 2,
+      "episode": 5,
+      "netflix_episode_id": 80187899,
+      "nf_season": 2,
+      "nf_episode": 5,
+      "nf_title_en": "Forgive Us Our Trespasses",
+      "tmdb_name_en": "Forgive Us Our Trespasses",
+      "tmdb_air_date": "2017-06-27",
+      "ar_name": "اغفر لنا خطايانا",
+      "ar_overview": "ينفّذ الفتية عملية السطو على الكنيسة الكبرى، ويتساءل \"كريغ\" إن كان رفضه المشاركة قد فُهم على نحو صحيح، ويرتّب \"هافي\" لقاءً مع \"سميرف\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 66025,
+      "season": 2,
+      "episode": 6,
+      "netflix_episode_id": 80188100,
+      "nf_season": 2,
+      "nf_episode": 6,
+      "nf_title_en": "Cry Havoc",
+      "tmdb_name_en": "Cry Havoc",
+      "tmdb_air_date": "2017-07-11",
+      "ar_name": "استدعاء الفوضى",
+      "ar_overview": "تبحث \"سميرف\" عن دعم بعد موافقتها على الدفع شخصيًا لـ\"هافي\"، ويستكشف \"باز\" و\"بوب\" خيارات لغسل الأموال، بينما يخطط \"كريغ\" لعملية سرقة جديدة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 66025,
+      "season": 2,
+      "episode": 7,
+      "netflix_episode_id": 80188101,
+      "nf_season": 2,
+      "nf_episode": 7,
+      "nf_title_en": "Dig",
+      "tmdb_name_en": "Dig",
+      "tmdb_air_date": "2017-07-18",
+      "ar_name": "الحفر",
+      "ar_overview": "يجب على الفتية أن يقرروا ما إذا كانوا مستعدين لاتخاذ إجراءات متطرفة لمساعدة \"سميرف\"، وثير \"باز\" قلق شقيقه \"بوب\" بمعلومات جديدة عن \"كاثرين\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 66025,
+      "season": 2,
+      "episode": 8,
+      "netflix_episode_id": 80188102,
+      "nf_season": 2,
+      "nf_episode": 8,
+      "nf_title_en": "Grace",
+      "tmdb_name_en": "Grace",
+      "tmdb_air_date": "2017-07-25",
+      "ar_name": "النعمة",
+      "ar_overview": "يلجأ \"بوب\" إلى التخفي حين تشكّ الشرطة في وجود شخص من الداخل وراء عملية السطو على الكنيسة. ويجمع \"كريغ\" المعلومات لعملية سطو على يخت، بينما يحاول \"باز\" تعقّب \"سميرف\" بحذر.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 66025,
+      "season": 2,
+      "episode": 9,
+      "netflix_episode_id": 80188103,
+      "nf_season": 2,
+      "nf_episode": 9,
+      "nf_title_en": "Custody",
+      "tmdb_name_en": "Custody",
+      "tmdb_air_date": "2017-08-01",
+      "ar_name": "الحماية",
+      "ar_overview": "ينطلق \"كريغ\" و\"ديران\" لتجنيد شريك جديد لعمليات السطو بعد أن ينشغل \"باز\" بتصفية حساباته الخاصة. وفي المقابل، تسعى \"سميرف\" للانتقام على طريقتها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 66025,
+      "season": 2,
+      "episode": 10,
+      "netflix_episode_id": 80188104,
+      "nf_season": 2,
+      "nf_episode": 10,
+      "nf_title_en": "Treasure",
+      "tmdb_name_en": "Treasure",
+      "tmdb_air_date": "2017-08-08",
+      "ar_name": "الكنز",
+      "ar_overview": "ينفذ \"كريغ\" وطاقمه غير المألوف عملية سطو بَحريّة محفوفة بالمخاطر، بينما يجد \"جاي\" نفسه عالقًا في خضم الصراع المتصاعد بين \"باز\" و\"سميرف\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 66025,
+      "season": 2,
+      "episode": 11,
+      "netflix_episode_id": 80188105,
+      "nf_season": 2,
+      "nf_episode": 11,
+      "nf_title_en": "The Leopard",
+      "tmdb_name_en": "The Leopard",
+      "tmdb_air_date": "2017-08-15",
+      "ar_name": "الفهد",
+      "ar_overview": "يطرق \"ماركو\" باب \"كريغ\" ليطالبه بسداد دينه، بينما يتعمق \"بوب\" في كشف حقيقة \"كاثرين\"، ويقدّم \"باز\" إنذارًا أخيرًا شديد اللهجة إلى \"سميرف\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 66025,
+      "season": 2,
+      "episode": 12,
+      "netflix_episode_id": 80188106,
+      "nf_season": 2,
+      "nf_episode": 12,
+      "nf_title_en": "You Will Be Gutted",
+      "tmdb_name_en": "You Will Be Gutted",
+      "tmdb_air_date": "2017-08-22",
+      "ar_name": "ستُحبط مساعيك",
+      "ar_overview": "ينتهز \"باز\" فرصة لإنهاء سيطرة \"سميرف\"، ويُقدم \"بوب\" على خطوة جريئة لتأمين مستقبل \"لينا\"، بينما يتعامل \"جاي\" مع سُلطات أكبر ممّا كان يتمنى.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 66025,
+      "season": 2,
+      "episode": 13,
+      "netflix_episode_id": 80188107,
+      "nf_season": 2,
+      "nf_episode": 13,
+      "nf_title_en": "Betrayal",
+      "tmdb_name_en": "Betrayal",
+      "tmdb_air_date": "2017-08-29",
+      "ar_name": "الخيانة",
+      "ar_overview": "بعد أن تضيق خياراتها، تكشف \"سميرف\" أسرارًا دفنتها طويلًا لتزرع الفتنة بين أبنائها. وتتخذ \"نيكي\" قرارًا متهورًا لتصفية حساباتها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 66025,
+      "season": 3,
+      "episode": 1,
+      "netflix_episode_id": 80997035,
+      "nf_season": 3,
+      "nf_episode": 1,
+      "nf_title_en": "The Killing",
+      "tmdb_name_en": "The Killing",
+      "tmdb_air_date": "2018-05-29",
+      "ar_name": "القتل",
+      "ar_overview": "عقب حادثة إطلاق النار، يكافح \"باز\" للبقاء على قيد الحياة، بينما تحاول \"عائلة كودي\" تحديد خطوتها التالية. وفي السجن، تتلقى \"سميرف\" خبرًا صادمًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 66025,
+      "season": 3,
+      "episode": 2,
+      "netflix_episode_id": 80997036,
+      "nf_season": 3,
+      "nf_episode": 2,
+      "nf_title_en": "In the Red",
+      "tmdb_name_en": "In The Red",
+      "tmdb_air_date": "2018-06-05",
+      "ar_name": "أزمة مالية",
+      "ar_overview": "يحاول \"جاي\" الحفاظ على استقرار \"عائلة كودي\" بأوامر من \"سميرف\"، بينما يبتعد \"ديران\" عن العائلة، ويسعى \"بوب\" لتولي مسؤولية تربية \"لينا\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 66025,
+      "season": 3,
+      "episode": 3,
+      "netflix_episode_id": 80997037,
+      "nf_season": 3,
+      "nf_episode": 3,
+      "nf_title_en": "The Center Will Hold",
+      "tmdb_name_en": "The Center Will Hold",
+      "tmdb_air_date": "2018-06-12",
+      "ar_name": "الأساس قادر على التحمل",
+      "ar_overview": "تصطدم \"سميرف\" بسياسات السجن المعقدة، بينما يجمع \"جاي\" شمل \"عائلة كودي\" وأعمالهم، وتقع \"نيكي\" في ورطة أثناء محاولتها إثارة انطباع صديقة قديمة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 66025,
+      "season": 3,
+      "episode": 4,
+      "netflix_episode_id": 80997038,
+      "nf_season": 3,
+      "nf_episode": 4,
+      "nf_title_en": "Wolves",
+      "tmdb_name_en": "Wolves",
+      "tmdb_air_date": "2018-06-19",
+      "ar_name": "الذئاب",
+      "ar_overview": "تحاول \"عائلة كودي\" تنفيذ أول عملية سطو من دون \"سميرف\" أو \"باز\". ولكن عند عودتهم إلى المنزل، يُفاجأ الجميع بوجود ضيوف غير متوقعين في انتظارهم.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 66025,
+      "season": 3,
+      "episode": 5,
+      "netflix_episode_id": 80997039,
+      "nf_season": 3,
+      "nf_episode": 5,
+      "nf_title_en": "Prey",
+      "tmdb_name_en": "Prey",
+      "tmdb_air_date": "2018-06-26",
+      "ar_name": "الفريسة",
+      "ar_overview": "يتعرّف \"بوب\" إلى \"ميا\"، بينما تشعر \"نيكي\" بالعزلة المتزايدة. ويُضطر \"جاي\" إلى التعامل مع مستأجر مزعج ومدفوعات متأخرة تلاحقه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 66025,
+      "season": 3,
+      "episode": 6,
+      "netflix_episode_id": 80997040,
+      "nf_season": 3,
+      "nf_episode": 6,
+      "nf_title_en": "Broke from the Box",
+      "tmdb_name_en": "Broke from the Box",
+      "tmdb_air_date": "2018-07-03",
+      "ar_name": "الصندوق يحمل مفاجآت",
+      "ar_overview": "يحث \"كريغ\" عائلة \"كودي\" على الدفاع عن سمعتهم عندما يتعدّى الغرباء على منطقتهم، وتضغط \"سميرف\" على \"جاي\" لإنهاء ما تبقى من آثار جريمة قتل \"هافي\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 66025,
+      "season": 3,
+      "episode": 7,
+      "netflix_episode_id": 80997041,
+      "nf_season": 3,
+      "nf_episode": 7,
+      "nf_title_en": "Low Man",
+      "tmdb_name_en": "Low Man",
+      "tmdb_air_date": "2018-07-10",
+      "ar_name": "في أسفل السلّم",
+      "ar_overview": "تحاول \"لوسي\" استدعاء \"بوب\" إلى \"المكسيك\"، بينما تصل العلاقة بين \"جاي\" و\"سميرف\" إلى نقطة الانفجار، ويتولى \"ديران\" قيادة عملية سطو جديدة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 66025,
+      "season": 3,
+      "episode": 8,
+      "netflix_episode_id": 80997043,
+      "nf_season": 3,
+      "nf_episode": 8,
+      "nf_title_en": "Incoming",
+      "tmdb_name_en": "Incoming",
+      "tmdb_air_date": "2018-07-17",
+      "ar_name": "المُرتقب",
+      "ar_overview": "يجد كل من \"جاي\" و\"ديران\" نفسيهما في مأزق، بينما يتوسط \"كريغ\" لإحلال السلام بين \"بوب\" و\"بيلي\"، وتكتشف \"سميرف\" ما كان \"جاي\" يخفيه عنها أثناء غيابها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 66025,
+      "season": 3,
+      "episode": 9,
+      "netflix_episode_id": 80997044,
+      "nf_season": 3,
+      "nf_episode": 9,
+      "nf_title_en": "Libertad",
+      "tmdb_name_en": "Libertad",
+      "tmdb_air_date": "2018-07-24",
+      "ar_name": "الحرّية",
+      "ar_overview": "يحاول \"جاي\" استعادة ثقة \"سميرف\" رغم خططها لعزله عن إدارة أعمال العائلة، بينما يعود ماضي \"ديران\" لمطاردته.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 66025,
+      "season": 3,
+      "episode": 10,
+      "netflix_episode_id": 80997042,
+      "nf_season": 3,
+      "nf_episode": 10,
+      "nf_title_en": "Off the T*t",
+      "tmdb_name_en": "Off the Tit",
+      "tmdb_air_date": "2018-07-31",
+      "ar_name": "السخط",
+      "ar_overview": "تُغيّر ظروف \"سميرف\" الجديدة توازنات عائلة \"كودي\"، ويطالب \"بيلي\" بحقوقه، ويفكر \"كريغ\" في مستقبل مختلف عمّا كان يخطط له سابقًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 66025,
+      "season": 3,
+      "episode": 11,
+      "netflix_episode_id": 80997045,
+      "nf_season": 3,
+      "nf_episode": 11,
+      "nf_title_en": "Jackpot",
+      "tmdb_name_en": "Jackpot",
+      "tmdb_air_date": "2018-08-07",
+      "ar_name": "لعبة الخيانة والمال",
+      "ar_overview": "ترسل \"سميرف\" الفريق في مهمة تنتهي بعواقب كارثية، ويضطرّ \"بوب\" إلى مواجهة الحقيقة بشأن \"باز\"، ويُفاجئ \"جاي\" الجميع بتوليه زمام أمور عائلة \"كودي\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 66025,
+      "season": 3,
+      "episode": 12,
+      "netflix_episode_id": 80997046,
+      "nf_season": 3,
+      "nf_episode": 12,
+      "nf_title_en": "Homecoming",
+      "tmdb_name_en": "Homecoming",
+      "tmdb_air_date": "2018-08-14",
+      "ar_name": "عودة إلى الديار",
+      "ar_overview": "بعد المواجهة مع \"لوسي\"، تحاول عائلة \"كودي\" لملمة شتاتها. وتسعى \"سميرف\" لإعادة \"بوب\" إلى صفها، بينما يحمي \"جاي\" سرًّا خطيرًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 66025,
+      "season": 3,
+      "episode": 13,
+      "netflix_episode_id": 80997047,
+      "nf_season": 3,
+      "nf_episode": 13,
+      "nf_title_en": "The Hyenas",
+      "tmdb_name_en": "The Hyenas",
+      "tmdb_air_date": "2018-08-21",
+      "ar_name": "الضباع",
+      "ar_overview": "يدرك \"جاي\" خطر تعارض طموحاته الشخصية مع دوره داخل عائلة \"كودي\"، بينما تعرض \"سميرف\" على أولادها الاستقلال... لكن مقابل ثمن باهظ.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 66025,
+      "season": 4,
+      "episode": 1,
+      "netflix_episode_id": 81111735,
+      "nf_season": 4,
+      "nf_episode": 1,
+      "nf_title_en": "Janine",
+      "tmdb_name_en": "Janine",
+      "tmdb_air_date": "2019-05-28",
+      "ar_name": "جانين",
+      "ar_overview": "يثير سلوك \"بوب\" المتهور قلق العائلة، وتكلّف \"سميرف\" أبناءها بعملية سطو خطيرة على أحد البنوك، بينما يورّط \"ديران\" بتهوره \"أدريان\" في أعمال العائلة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 66025,
+      "season": 4,
+      "episode": 2,
+      "netflix_episode_id": 81111736,
+      "nf_season": 4,
+      "nf_episode": 2,
+      "nf_title_en": "Angela",
+      "tmdb_name_en": "Angela",
+      "tmdb_air_date": "2019-06-04",
+      "ar_name": "آنجيلا",
+      "ar_overview": "تسهّل \"فرانكي\" التواصل بين \"كريغ\" ورجل ثريّ يقدّم صفقة مغرية، بينما يستجوب أحد المحققين \"جاي\" بشأن \"مورغان\". وتعود \"أنجيلا\"، صديقة \"جوليا\" القديمة إلى الظهور.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 66025,
+      "season": 4,
+      "episode": 3,
+      "netflix_episode_id": 81111737,
+      "nf_season": 4,
+      "nf_episode": 3,
+      "nf_title_en": "Man vs. Rock",
+      "tmdb_name_en": "Man vs. Rock",
+      "tmdb_air_date": "2019-06-11",
+      "ar_name": "رجل في وجه المصاعب",
+      "ar_overview": "يبتكر \"كريغ\" خطة جريئة كي يسرق تمثالًا ضخمًا، وينزعج \"جاي\" من ظهور \"أنجيلا\"، بينما تنتظر \"سميرف\" نتائج فحوصها الطبية، ويُكشف ماضيها عبر لقطات من الماضي.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 66025,
+      "season": 4,
+      "episode": 4,
+      "netflix_episode_id": 81111738,
+      "nf_season": 4,
+      "nf_episode": 4,
+      "nf_title_en": "Tank",
+      "tmdb_name_en": "Tank",
+      "tmdb_air_date": "2019-06-18",
+      "ar_name": "تانك",
+      "ar_overview": "تتم عملية سرقة التمثال، لكن \"فرانكي\" تؤخّر دفع المبلغ. وبينما تسوء حالة \"سميرف\" الصحية، يتعرض منزل \"جاي\" للتخريب، ويتلقى \"ديران\" تحذيرًا بشأن \"أدريان\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 66025,
+      "season": 4,
+      "episode": 5,
+      "netflix_episode_id": 81111739,
+      "nf_season": 4,
+      "nf_episode": 5,
+      "nf_title_en": "Reap",
+      "tmdb_name_en": "Reap",
+      "tmdb_air_date": "2019-06-25",
+      "ar_name": "الحصاد",
+      "ar_overview": "تكتشف \"سميرف\" الغاضبة أنّ العائلة لم تتلقّ كامل أجرها مقابل عملية التمثال، بينما يشهد الماضي صراعًا على السُلطة داخل فريق \"سميرف\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 66025,
+      "season": 4,
+      "episode": 6,
+      "netflix_episode_id": 81111740,
+      "nf_season": 4,
+      "nf_episode": 6,
+      "nf_title_en": "Into the Black",
+      "tmdb_name_en": "Into the Black",
+      "tmdb_air_date": "2019-07-02",
+      "ar_name": "نحو الظلام",
+      "ar_overview": "تتزايد شكوك \"ديران\" تجاه \"أدريان\"، ويكتشف \"جاي\" حقيقة حالة \"سميرف\" الصحية، بينما يشعر \"كريغ\" بالقلق على مستقبل جنين \"رين\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 66025,
+      "season": 4,
+      "episode": 7,
+      "netflix_episode_id": 81111741,
+      "nf_season": 4,
+      "nf_episode": 7,
+      "nf_title_en": "Know Thy Enemy",
+      "tmdb_name_en": "Know Thy Enemy",
+      "tmdb_air_date": "2019-07-09",
+      "ar_name": "اعرف عدوك",
+      "ar_overview": "يقترح \"جاي\" على عائلة \"كودي\" سرقة معدّات ثمينة من مهرجان موسيقى الروك، ويعترف \"أدريان\" لـ\"ديران\"، وتشعر \"رين\" بالانزعاج من ميل \"كريغ\" إلى حياة عائلية مستقرة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 66025,
+      "season": 4,
+      "episode": 8,
+      "netflix_episode_id": 81111742,
+      "nf_season": 4,
+      "nf_episode": 8,
+      "nf_title_en": "Ambo",
+      "tmdb_name_en": "Ambo",
+      "tmdb_air_date": "2019-07-16",
+      "ar_name": "سيارة الإسعاف",
+      "ar_overview": "تنفّذ عائلة \"كودي\" عملية المهرجان، لكن اختفاء \"سميرف\" المفاجئ يتسبب في عقبة غير متوقعة. ويواجه \"جاي\" خيانة مؤلمة، بينما تتعقب \"جانين\" الشابة لصًّا في الماضي.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 66025,
+      "season": 4,
+      "episode": 9,
+      "netflix_episode_id": 81111743,
+      "nf_season": 4,
+      "nf_episode": 9,
+      "nf_title_en": "SHTF",
+      "tmdb_name_en": "SHTF",
+      "tmdb_air_date": "2019-07-23",
+      "ar_name": "اندلاع الفوضى",
+      "ar_overview": "بينما يسعى \"جاي\" لوضع \"أنجيلا\" على طريق الإغراء، يكافح \"ديران\" لمساعدة \"أدريان\"، ويتلقى \"كريغ\" أخبارًا غير متوقعة من \"رين\". وفي الحاضر والماضي، تلتقي \"سميرف\" بـ\"جيد\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 66025,
+      "season": 4,
+      "episode": 10,
+      "netflix_episode_id": 81111744,
+      "nf_season": 4,
+      "nf_episode": 10,
+      "nf_title_en": "Exit Strategy",
+      "tmdb_name_en": "Exit Strategy",
+      "tmdb_air_date": "2019-07-30",
+      "ar_name": "خطة هروب",
+      "ar_overview": "تقيم \"سميرف\" حفلة، وفي الماضي تكتشف أنها حبلى بطفلها الأول. وبينما يتعرض \"جاي\" للابتزاز، يلتقي \"كريغ\" بابنه حديث الولادة، وتنتكس حالة \"أنجيلا\" مجددًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 66025,
+      "season": 4,
+      "episode": 11,
+      "netflix_episode_id": 81111745,
+      "nf_season": 4,
+      "nf_episode": 11,
+      "nf_title_en": "Julia",
+      "tmdb_name_en": "Julia",
+      "tmdb_air_date": "2019-08-06",
+      "ar_name": "جوليا",
+      "ar_overview": "تفشل خطط \"جانين\" الشابة في السير كما توقعت. وفي الحاضر، يثير خداع \"جاي\" مع \"أنجيلا\" غضب \"بوب\"، بينما يلجأ \"ديران\" إلى \"كريغ\" طلبًا للمساعدة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 66025,
+      "season": 4,
+      "episode": 12,
+      "netflix_episode_id": 81111746,
+      "nf_season": 4,
+      "nf_episode": 12,
+      "nf_title_en": "Ghosts",
+      "tmdb_name_en": "Ghosts",
+      "tmdb_air_date": "2019-08-13",
+      "ar_name": "الأشباح",
+      "ar_overview": "تستعدّ \"جانين\" الشابة للولادة وهي في خضم حزنها على خسارة غير متوقعة، بينما تخطط \"سميرف\" وأبناؤها في الوقت الحاضر لعملية سطو انتقامية على مخبأ \"جيد\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 66025,
+      "season": 4,
+      "episode": 13,
+      "netflix_episode_id": 81111747,
+      "nf_season": 4,
+      "nf_episode": 13,
+      "nf_title_en": "Smurf",
+      "tmdb_name_en": "Smurf",
+      "tmdb_air_date": "2019-08-20",
+      "ar_name": "سميرف",
+      "ar_overview": "بينما تعاني عائلة \"كودي\" من خسارة مدمرة، يظهر أصدقاء وأفراد عائلة قدامى، ويودّع \"ديران\" الجميع، في حين تلجأ \"جانين\" الشابة إلى مصدر غير متوقع طلبًا للمساعدة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 66025,
+      "season": 5,
+      "episode": 1,
+      "netflix_episode_id": 81478800,
+      "nf_season": 5,
+      "nf_episode": 1,
+      "nf_title_en": "Red Handed",
+      "tmdb_name_en": "Red Handed",
+      "tmdb_air_date": "2021-07-11",
+      "ar_name": "في وضع تلبّس",
+      "ar_overview": "يثبت أبناء العمومة أنهم أطراف غير جديرة بالثقة يجب التخلص منها، بينما يحاول الجميع بناء مستقبل جديد بعد غياب \"سميرف\"، العقل المدبّر لعائلة \"كودي\" وزعيمتها الإجرامية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 66025,
+      "season": 5,
+      "episode": 2,
+      "netflix_episode_id": 81478801,
+      "nf_season": 5,
+      "nf_episode": 2,
+      "nf_title_en": "What Remains",
+      "tmdb_name_en": "What Remains",
+      "tmdb_air_date": "2021-07-18",
+      "ar_name": "البقايا",
+      "ar_overview": "مع انتهاء فصول حياة شخصية مهمة، يبدأ فصل جديد في حياة عائلة \"كودي\". فبينما يجد \"جاي\" عملًا جديدًا، يعود ماضي \"ديران\" مع \"أدريان\" ليطارده من جديد.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 66025,
+      "season": 5,
+      "episode": 3,
+      "netflix_episode_id": 81478802,
+      "nf_season": 5,
+      "nf_episode": 3,
+      "nf_title_en": "Freeride",
+      "tmdb_name_en": "Freeride",
+      "tmdb_air_date": "2021-07-25",
+      "ar_name": "ركوب مجاني",
+      "ar_overview": "يحاول \"بوب\" و\"ديران\" التأقلم مع مشاعر الحزن والوحدة. وبينما تبدأ أسرار \"جاي\" بالانكشاف، يكافح \"كريغ\" و\"رين\" للموازنة بين العمل ومتطلبات الأبوة والأمومة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 66025,
+      "season": 5,
+      "episode": 4,
+      "netflix_episode_id": 81478803,
+      "nf_season": 5,
+      "nf_episode": 4,
+      "nf_title_en": "Power",
+      "tmdb_name_en": "Power",
+      "tmdb_air_date": "2021-08-01",
+      "ar_name": "السُلطة",
+      "ar_overview": "يفقد \"ديران\" ثقته في طريقة \"جاي\" بإدارة تركة \"سميرف\"، وتتدهور حالة \"بوب\" النفسية، بينما يواجه \"كريغ\" وضعًا جديدًا في حياته المنزلية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 66025,
+      "season": 5,
+      "episode": 5,
+      "netflix_episode_id": 81478804,
+      "nf_season": 5,
+      "nf_episode": 5,
+      "nf_title_en": "Family Business",
+      "tmdb_name_en": "Family Business",
+      "tmdb_air_date": "2021-08-08",
+      "ar_name": "أعمال العائلة",
+      "ar_overview": "تقدّم \"باميلا\" عرضًا محفوفًا بالمخاطر وتفرض إنذارًا نهائيًا، ويلجأ \"بوب\" إلى العنف، في حين يتصارع \"جاي\" و\"ديران\" على مكانتيهما في هرم العائلة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 66025,
+      "season": 5,
+      "episode": 6,
+      "netflix_episode_id": 81478805,
+      "nf_season": 5,
+      "nf_episode": 6,
+      "nf_title_en": "Home Sweet Home",
+      "tmdb_name_en": "Home Sweet Home",
+      "tmdb_air_date": "2021-08-15",
+      "ar_name": "لا أرض مثل الوطن",
+      "ar_overview": "يهرب \"بوب\" إلى الصحراء محاولًا مواجهة هواجسه، بينما يخاطر \"كريغ\" و\"جاي\" و\"ديران\" بكل شيء لتنفيذ عملية خطيرة لصالح \"باميلا\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 66025,
+      "season": 5,
+      "episode": 7,
+      "netflix_episode_id": 81478806,
+      "nf_season": 5,
+      "nf_episode": 7,
+      "nf_title_en": "Splinter",
+      "tmdb_name_en": "Splinter",
+      "tmdb_air_date": "2021-08-22",
+      "ar_name": "الانقسام",
+      "ar_overview": "تحاول \"رين\" العودة إلى عالم الجريمة فيعبّر \"كريغ\" عن إحباطه تجاه هذا التصرف المتهور، ويواجه \"ديران\" منافسًا جديدًا، بينما يقف \"بوب\" عند مفترق طرق في الصحراء.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 66025,
+      "season": 5,
+      "episode": 8,
+      "netflix_episode_id": 81478807,
+      "nf_season": 5,
+      "nf_episode": 8,
+      "nf_title_en": "Gladiators",
+      "tmdb_name_en": "Gladiators",
+      "tmdb_air_date": "2021-08-29",
+      "ar_name": "المصارعون",
+      "ar_overview": "يتقاطع الماضي مع المستقبل عندما يحاول \"كريغ\" و\"ديران\" مواجهة \"جاي\" بالمتاعب التي سببها للعائلة. وفي الوقت نفسه، ينخرط \"بوب\" أكثر في علاقة صداقة جديدة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 66025,
+      "season": 5,
+      "episode": 9,
+      "netflix_episode_id": 81478808,
+      "nf_season": 5,
+      "nf_episode": 9,
+      "nf_title_en": "Let It Ride",
+      "tmdb_name_en": "Let It Ride",
+      "tmdb_air_date": "2021-09-05",
+      "ar_name": "دعها تمرّ",
+      "ar_overview": "تضيّق جهات إنفاذ القانون الخناق على عائلة \"كودي\"، بينما تهدد الأسرار، ومنها سرّ يتعلق بـ\"رين\"، بتفكيك ما تبقّى من وحدة العائلة الهشة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 66025,
+      "season": 5,
+      "episode": 10,
+      "netflix_episode_id": 81478809,
+      "nf_season": 5,
+      "nf_episode": 10,
+      "nf_title_en": "Relentless",
+      "tmdb_name_en": "Relentless",
+      "tmdb_air_date": "2021-09-12",
+      "ar_name": "بلا هوادة",
+      "ar_overview": "بينما يشتد ضغط السُلطات ويزداد الوضع المالي سوءًا، تكتشف عائلة \"كودي\" ما تعتقد أنه الحل لجميع مشكلاتها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 66025,
+      "season": 5,
+      "episode": 11,
+      "netflix_episode_id": 81478810,
+      "nf_season": 5,
+      "nf_episode": 11,
+      "nf_title_en": "Trust the Process",
+      "tmdb_name_en": "Trust the Process",
+      "tmdb_air_date": "2021-09-19",
+      "ar_name": "ثقة في سير الأمور",
+      "ar_overview": "يتولى \"جاي\" و\"بوب\" تنظيف الفوضى التي خلّفها قرار العائلة برشوة أحد رجال الشرطة، بينما يراقب \"كريغ\" و\"ديران\" مع \"فرانكي\" هدفًا محتملًا للسطو.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 66025,
+      "season": 5,
+      "episode": 12,
+      "netflix_episode_id": 81478811,
+      "nf_season": 5,
+      "nf_episode": 12,
+      "nf_title_en": "Loose Ends",
+      "tmdb_name_en": "Loose Ends",
+      "tmdb_air_date": "2021-09-26",
+      "ar_name": "مسائل عالقة",
+      "ar_overview": "في محاولة يائسة للحصول على المال وإعادة بناء إمبراطوريتهم دون قيادة \"سميرف\"، تسعى عائلة \"كودي\" لتنفيذ عملية سطو كبيرة مع تصفية بعض الحسابات القديمة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 66025,
+      "season": 5,
+      "episode": 13,
+      "netflix_episode_id": 81478812,
+      "nf_season": 5,
+      "nf_episode": 13,
+      "nf_title_en": "Launch",
+      "tmdb_name_en": "Launch",
+      "tmdb_air_date": "2021-10-03",
+      "ar_name": "بداية المهمة",
+      "ar_overview": "مع الشعور بتراجع ضغوط السُلطات عن الملاحقة، يواصل \"ديران\" و\"جاي\" تنفيذ عملية الميناء، بينما يتعامل \"بوب\" مع شخص مقرّب خان ثقة العائلة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 66025,
+      "season": 6,
+      "episode": 1,
+      "netflix_episode_id": 81607676,
+      "nf_season": 6,
+      "nf_episode": 1,
+      "nf_title_en": "1992",
+      "tmdb_name_en": "1992",
+      "tmdb_air_date": "2022-06-19",
+      "ar_name": "",
+      "ar_overview": "تزور \"جيا\" عائلة \"كودي\" لتعرض عليها فرصة عمل جديدة، في حين يدبّر \"جاي\" أمور المال، ويكتشف \"ديران\" أنّ المستأجرين الجدد يثيرون الفوضى في الحي.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 66025,
+      "season": 6,
+      "episode": 2,
+      "netflix_episode_id": 81607677,
+      "nf_season": 6,
+      "nf_episode": 2,
+      "nf_title_en": "Rise",
+      "tmdb_name_en": "Rise",
+      "tmdb_air_date": "2022-06-19",
+      "ar_name": "النهوض",
+      "ar_overview": "يتعرّض \"كريغ\" لانتكاسة تهدّد التزامه بالإقلاع عن الإدمان، بينما يبحث \"جاي\" عن وكيل قانوني جديد ويدعو العائلة لاجتماع عاجل. وفي عام 1992، تلتقي \"سميرف\" و\"أندرو\" بمحامٍ.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 66025,
+      "season": 6,
+      "episode": 3,
+      "netflix_episode_id": 81607678,
+      "nf_season": 6,
+      "nf_episode": 3,
+      "nf_title_en": "Pressure and Time",
+      "tmdb_name_en": "Pressure and Time",
+      "tmdb_air_date": "2022-06-26",
+      "ar_name": "تحت وطأة الضغط والزمن",
+      "ar_overview": "يبدأ \"ديران\" و\"بوب\" بالبحث عن \"كريغ\"، بينما يحاول \"جاي\" بيع ألماس \"جيا\". وعلى خلاف رغبة \"سميرف\"، تحصل \"جوليا\" على وظيفة في مركز تجاري، ويعتنق \"أندرو\" أفكار الكنيسة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 66025,
+      "season": 6,
+      "episode": 4,
+      "netflix_episode_id": 81607679,
+      "nf_season": 6,
+      "nf_episode": 4,
+      "nf_title_en": "Inside Man",
+      "tmdb_name_en": "Inside Man",
+      "tmdb_air_date": "2022-06-26",
+      "ar_name": "رجل من الداخل",
+      "ar_overview": "يتعرّف \"جاي\" إلى الوكيل القانوني الجديد بينما يستطلع \"كريغ\" هدفًا جديدًا لعملية محتملة، ويساعد \"بوب\" طفلًا في حديقة التزلج. وفي عام 1992، يزور \"باز\" كنيسة \"أندرو\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 66025,
+      "season": 6,
+      "episode": 5,
+      "netflix_episode_id": 81607680,
+      "nf_season": 6,
+      "nf_episode": 5,
+      "nf_title_en": "Covet",
+      "tmdb_name_en": "Covet",
+      "tmdb_air_date": "2022-07-03",
+      "ar_name": "الجشع",
+      "ar_overview": "يشعر \"بوب\" بالقلق حول علاقة \"جاي\" بـ\"بيني\"، بينما تستعدّ عائلة \"كودي\" لعمليتها التالية. وفي عام 1992، ينفّذ \"أندرو\" و\"باز\" و\"جوليا\" مهمة لصالح \"سميرف\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 66025,
+      "season": 6,
+      "episode": 6,
+      "netflix_episode_id": 81607681,
+      "nf_season": 6,
+      "nf_episode": 6,
+      "nf_title_en": "Diamonds Are Forever",
+      "tmdb_name_en": "Diamonds Are Forever",
+      "tmdb_air_date": "2022-07-10",
+      "ar_name": "بريق الألماس لا ينطفئ",
+      "ar_overview": "تُقدِم عائلة \"كودي\" على تنفيذ عملية سطو جديدة، بينما تتصاعد الخلافات بين \"كريغ\" و\"ديران\"، وتقضي \"جوليا\" و\"باز\" بعض الوقت معًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 66025,
+      "season": 6,
+      "episode": 7,
+      "netflix_episode_id": 81607682,
+      "nf_season": 6,
+      "nf_episode": 7,
+      "nf_title_en": "Incognito",
+      "tmdb_name_en": "Incognito",
+      "tmdb_air_date": "2022-07-17",
+      "ar_name": "في وضع التخفي",
+      "ar_overview": "يستعدّ \"بوب\" للقاء صديق قديم، بينما يلجأ \"كريغ\" إلى \"ديران\" للمساعدة بعد تعرض \"نيك\" للخطر، ويسعى \"جاي\" لكسب قلب \"بيني\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 66025,
+      "season": 6,
+      "episode": 8,
+      "netflix_episode_id": 81607683,
+      "nf_season": 6,
+      "nf_episode": 8,
+      "nf_title_en": "Revelation",
+      "tmdb_name_en": "Revelation",
+      "tmdb_air_date": "2022-07-24",
+      "ar_name": "تنبؤ بالنهاية",
+      "ar_overview": "يطلب \"تومي\" من \"ديران\" تنفيذ مهمة صغيرة، بينما يقضي \"كريغ\" اليوم مع \"رين\" و\"نيك\"، وتتزايد شكوك \"بوب\"، ويكتشف \"أندرو\" أمر \"جوليا\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 66025,
+      "season": 6,
+      "episode": 9,
+      "netflix_episode_id": 81607684,
+      "nf_season": 6,
+      "nf_episode": 9,
+      "nf_title_en": "Gethsemane",
+      "tmdb_name_en": "Gethsemane",
+      "tmdb_air_date": "2022-07-31",
+      "ar_name": "لحظة المواجهة",
+      "ar_overview": "تبحث عائلة \"كودي\" عن \"بوب\" المفقود وتتعامل مع اكتشافه الكبير. وفي الماضي، تحاول \"جوليا\" تصحيح العلاقة مع \"أندرو\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 66025,
+      "season": 6,
+      "episode": 10,
+      "netflix_episode_id": 81607685,
+      "nf_season": 6,
+      "nf_episode": 10,
+      "nf_title_en": "Clink",
+      "tmdb_name_en": "Clink",
+      "tmdb_air_date": "2022-08-07",
+      "ar_name": "الزنزانة",
+      "ar_overview": "يتعين على \"كريغ\" و\"جاي\" و\"ديران\" اتخاذ قرار محفوف بالمخاطر لمواجهة سلوك \"بوب\" المدمّر لنفسه، بينما تعمل \"جوليا\" و\"أندرو\" على مهمة مشتركة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 66025,
+      "season": 6,
+      "episode": 11,
+      "netflix_episode_id": 81607686,
+      "nf_season": 6,
+      "nf_episode": 11,
+      "nf_title_en": "Hit and Run",
+      "tmdb_name_en": "Hit and Run",
+      "tmdb_air_date": "2022-08-14",
+      "ar_name": "صدم وهروب",
+      "ar_overview": "مع تدهور مستقبل \"بوب\"، يواجه \"جاي\" و\"كريغ\" و\"ديران\" ما ينتظرهم جميعًا، ويستقبل \"ديران\" زائرًا، وتدخل \"جوليا\" في مواجهة مع \"باز\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 66025,
+      "season": 6,
+      "episode": 12,
+      "netflix_episode_id": 81607687,
+      "nf_season": 6,
+      "nf_episode": 12,
+      "nf_title_en": "Exodus",
+      "tmdb_name_en": "Exodus",
+      "tmdb_air_date": "2022-08-21",
+      "ar_name": "الخروج",
+      "ar_overview": "على أمل نقله من السجن، يعرض \"بوب\" صفقة على السُلطات، ويودّع \"ديران\" حياة النوادي الليلية، ويطلب \"جاي\" من \"بيني\" اتخاذ خطوة كبيرة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 66025,
+      "season": 6,
+      "episode": 13,
+      "netflix_episode_id": 81607688,
+      "nf_season": 6,
+      "nf_episode": 13,
+      "nf_title_en": "Fubar",
+      "tmdb_name_en": "Fubar",
+      "tmdb_air_date": "2022-08-28",
+      "ar_name": "دمار شامل",
+      "ar_overview": "ينطلق فتية عائلة \"كودي\" في أخطر مهمة قاموا بها على الإطلاق، بينما يعود بنا الماضي لنشهد \"أندرو\" وهو يرتكب الخطيئة الأصلية التي دمرت العائلة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

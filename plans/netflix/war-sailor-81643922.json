@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "war-sailor-81643922",
+  "netflix_id": "81643922",
+  "netflix_title_en": "War Sailor",
+  "netflix_title_ar": "",
+  "tmdb_tv": 220538,
+  "tmdb_name": "War Sailor",
+  "tmdb_popularity": 12.3388,
+  "tmdb_genres": [
+    "Drama"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:09:51+00:00",
+  "show_match": {
+    "how": "search",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 0,
+    "disagree": 0,
+    "comparable": 0,
+    "pairs": 3,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 3,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 3,
+    "mapped": 3
+  },
+  "entries": [
+    {
+      "tmdb_tv": 220538,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81645786,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Episode 1",
+      "tmdb_name_en": "Episode 1",
+      "tmdb_air_date": "2023-04-02",
+      "ar_name": "",
+      "ar_overview": "رغم توسّل ابنته إليه باستماتة ليبقى، ينطلق \"ألفريد\" وصديقه \"سيغبيورن\" في مهمة تدوم ثمانية عشر شهرًا على متن سفينة تجارية متّجهة إلى \"نيويورك\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 220538,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81645787,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Episode 2",
+      "tmdb_name_en": "Episode 2",
+      "tmdb_air_date": "2023-04-02",
+      "ar_name": "",
+      "ar_overview": "بينما تغرق السفن ويَلقى الحلفاء حتفهم، يواجه \"ألفريد\" و\"سيغبيورن\" بشجاعة تهديد البحرية الألمانية الوشيك حيث تطول مدة مشاركتهما القسرية في الحرب.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 220538,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81645788,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Episode 3",
+      "tmdb_name_en": "Episode 3",
+      "tmdb_air_date": "2023-04-02",
+      "ar_name": "",
+      "ar_overview": "في أعقاب الحرب، يحاول \"سيغبيورن\" إعادة بناء حياته في \"النرويج\" إلى أن تدفعه رسالة صادمة إلى اتخاذ قرار مصيري.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    }
+  ]
+}

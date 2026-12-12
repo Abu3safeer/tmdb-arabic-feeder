@@ -1,0 +1,452 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "suburra-blood-on-rome-80081537",
+  "netflix_id": "80081537",
+  "netflix_title_en": "Suburra: Blood on Rome",
+  "netflix_title_ar": "",
+  "tmdb_tv": 73671,
+  "tmdb_name": "Suburra: Blood on Rome",
+  "tmdb_popularity": 11.4605,
+  "tmdb_genres": [
+    "Crime",
+    "Drama"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:05:01+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 21,
+    "disagree": 1,
+    "comparable": 24,
+    "pairs": 24,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 23,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 24,
+    "mapped": 23
+  },
+  "entries": [
+    {
+      "tmdb_tv": 73671,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 80081606,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "21 Days",
+      "tmdb_name_en": "21 Days",
+      "tmdb_air_date": "2017-10-06",
+      "ar_name": "21 يومًا",
+      "ar_overview": "تتصاعد حدة التوتر بين العصابات المتناحرة بينما يسيطر زعيم الجريمة \"ساموراي\" على أصوات السياسيين، ويتحالف ثلاثة محتالين للفوز بفرصة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 73671,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 80081607,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Plebes and Patricians",
+      "tmdb_name_en": "Patricians and Plebes",
+      "tmdb_air_date": "2017-10-06",
+      "ar_name": "أرستقراطيون وعوام",
+      "ar_overview": "يغرز \"ساموراي\" براثنه في \"سيناليا\" المثالي، ويحاول مبتزّو \"ثيودوسيو\" إسكات أحد الشهود، وينزعج \"سبادينو\" بسبب زيجته المدبّرة الوشيكة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 73671,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 80081608,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Rabid Dogs",
+      "tmdb_name_en": "Angry Dogs",
+      "tmdb_air_date": "2017-10-06",
+      "ar_name": "كلاب مسعورة",
+      "ar_overview": "يواجه \"ساموراي\" \"سبادينو\" بسبب \"ثيودوسيو\" ويثير حفيظة \"سارة\"، ويجد \"سيناليا\" نفسه محاصرًا، ويقرّر \"مانفريدي\" الانتقام من \"أوريليانو\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 73671,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 80081609,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Enjoy Your Meal",
+      "tmdb_name_en": "Enjoy Your Meal",
+      "tmdb_air_date": "2017-10-06",
+      "ar_name": "استمتعا بوجبتكما",
+      "ar_overview": "يُجبِر \"ساموراي\" \"ليلي\" على اتخاذ قرار صعب نتيجة الحرب المستعرة بين عائلتيّ \"أناكليتي\" و\"أدامي\" والتي تهدد سيطرته على صفقة الأرض.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 73671,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 80081610,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "She Wolf",
+      "tmdb_name_en": "She Wolf",
+      "tmdb_air_date": "2017-10-06",
+      "ar_name": "أنثى ذئب",
+      "ar_overview": "تتنافس \"ليفيا\" و\"أوريليانو\" على السلطة، ويواجه \"ساموراي\" \"سارة\" بخصوص مخططها، بينما يعقّد سرّ \"سبادينو\" ليلة زواجه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 73671,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 80081611,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "Garlic, Oil, and Chili Pepper",
+      "tmdb_name_en": "Garlic, Oil, and Chili Pepper",
+      "tmdb_air_date": "2017-10-06",
+      "ar_name": "ثوم وزيت وفلفل",
+      "ar_overview": "يُرغم \"أوريليانو\" \"سارة\" على قبول صفقة لكنها تخطط لقلب الأوضاع، ويفرض \"سيناليا\" سياساته بالقوة، بينما يتخذ \"ثيودوسيو\" قرارًا يائسًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 73671,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 80081612,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "Last Customer",
+      "tmdb_name_en": "Last Customer",
+      "tmdb_air_date": "2017-10-06",
+      "ar_name": "آخر عميل",
+      "ar_overview": "يقترب \"ساموراي\" بينما تحاول \"سارة\" تجنّب فضيحة في الفاتيكان مقابل أصوات اللجنة، وتنفعل \"ليفيا\" على إثر تعدي \"مانفريدي\" على موطن نفوذها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 73671,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 80081613,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "A New Man",
+      "tmdb_name_en": "A New Man",
+      "tmdb_air_date": "2017-10-06",
+      "ar_name": "رجل جديد",
+      "ar_overview": "يستدعي \"ساموراي\" \"ليفيا\" و\"مانفريدي\" إلى اجتماع سريع لإنقاذ الصفقة، وتواجه \"سارة\" عملية خداع، بينما تكتشف \"أنجيليكا\" سر \"سبادينو\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 73671,
+      "season": 1,
+      "episode": 10,
+      "netflix_episode_id": 80081615,
+      "nf_season": 1,
+      "nf_episode": 10,
+      "nf_title_en": "Call It Sleep",
+      "tmdb_name_en": "Call It Sleep",
+      "tmdb_air_date": "2017-10-06",
+      "ar_name": "سمِّه نومًا",
+      "ar_overview": "يحسم \"ساموراي\" الأمور ويُجابَه بمقاومة \"أوريليانو\" و\"ليفيا\". ويفرض \"سبادينو\" سيطرته ويخطط \"شيناليا\" لمستقبله و\"ليلي\" يأكله الشعور بالذنب.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 73671,
+      "season": 2,
+      "episode": 1,
+      "netflix_episode_id": 80197416,
+      "nf_season": 2,
+      "nf_episode": 1,
+      "nf_title_en": "Find Her",
+      "tmdb_name_en": "Find Her",
+      "tmdb_air_date": "2019-02-22",
+      "ar_name": "اُعثر عليها",
+      "ar_overview": "بينما ينتظر \"شيناليا\" نتائج حملته السياسية، يُعيد \"ساموراي\" إحكام سيطرته على \"أوريليانو\" و\"ليلي\"، ويحوك \"سبادينو\" خطّة ماكرة لبلوغ السُّلطة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 73671,
+      "season": 2,
+      "episode": 2,
+      "netflix_episode_id": 80197417,
+      "nf_season": 2,
+      "nf_episode": 2,
+      "nf_title_en": "Consequences",
+      "tmdb_name_en": "Consequences",
+      "tmdb_air_date": "2019-02-22",
+      "ar_name": "عواقب وخيمة",
+      "ar_overview": "تصبح \"ليفيا\" ألعوبةً وهدفًا في الصدام بين \"سبادينو\" وأمّه، وتبحث \"سارة\" عن حليف جديد في \"الفاتيكان\"، ويخاطر \"شيناليا\" بعصيان \"ساموراي\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 73671,
+      "season": 2,
+      "episode": 3,
+      "netflix_episode_id": 80197418,
+      "nf_season": 2,
+      "nf_episode": 3,
+      "nf_title_en": "Closer",
+      "tmdb_name_en": "Closer",
+      "tmdb_air_date": "2019-02-22",
+      "ar_name": "هدف على وشك التحقّق",
+      "ar_overview": "يتوعّد \"أوريليانو\" بالانتقام وتحوك \"أنجيليكا\" خطة لمساعد \"سبادينو\" وتزيد شكوك \"كريستيانا\" في \"ليلي\" ويضغط \"ساموراي\" على \"سارة\" لنقل اللاجئين.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 73671,
+      "season": 2,
+      "episode": 4,
+      "netflix_episode_id": 80197419,
+      "nf_season": 2,
+      "nf_episode": 4,
+      "nf_title_en": "Upside Down",
+      "tmdb_name_en": "Upside Down",
+      "tmdb_air_date": "2019-02-22",
+      "ar_name": "رأسًا على عقب",
+      "ar_overview": "يواجه \"شيناليا\" و\"ساموراي\" عواقب انشقاقه، وينتقل \"أديلايدي\" لـ\"أوستيا\" ليتحكّم بتجارة المخدرات، ويطلب \"ليلي\" مساعدة \"سارة\" لهزيمة \"ساموراي\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 73671,
+      "season": 2,
+      "episode": 5,
+      "netflix_episode_id": 80197420,
+      "nf_season": 2,
+      "nf_episode": 5,
+      "nf_title_en": "The Crib",
+      "tmdb_name_en": "The Crib",
+      "tmdb_air_date": "2019-02-22",
+      "ar_name": "المهد",
+      "ar_overview": "بينما يخطط \"شيناليا\"، يسعى \"ساموراي\" لكسب حليفة جديدة وإسكات آخر قديم، ويمارس \"أوريليانو\" القسوة ليسيطر مجددًا على عالم الجريمة في \"أوستيا\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 73671,
+      "season": 2,
+      "episode": 6,
+      "netflix_episode_id": 80197421,
+      "nf_season": 2,
+      "nf_episode": 6,
+      "nf_title_en": "It's War",
+      "tmdb_name_en": "It's War",
+      "tmdb_air_date": "2019-02-22",
+      "ar_name": "إنّها الحرب",
+      "ar_overview": "تتشكّل تحالفات جديدة، وتنهار أخرى قديمة، وتُراق الدّماء حين تقود التوترات في أماكن تجارة المخدّرات \"أوستيا\" نحو طريق الحرب.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 73671,
+      "season": 2,
+      "episode": 7,
+      "netflix_episode_id": 80197422,
+      "nf_season": 2,
+      "nf_episode": 7,
+      "nf_title_en": "Saints Peter and Paul",
+      "tmdb_name_en": "Saints Peter and Paul",
+      "tmdb_air_date": "2019-02-22",
+      "ar_name": "القدّيس بيتر والقدّيس بول",
+      "ar_overview": "عقب أحداث العنف، يشتدّ إصرار \"شيناليا\" على تنفيذ خطّته الهمجيّة، ويعقد \"أوريليانو\" و\"سبادينو\" اتّفاقًا، ويواجه \"ليلي\" غضب \"ساموراي\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 73671,
+      "season": 2,
+      "episode": 8,
+      "netflix_episode_id": 80197423,
+      "nf_season": 2,
+      "nf_episode": 8,
+      "nf_title_en": "Tell Me the Truth",
+      "tmdb_name_en": "Tell Me the Truth",
+      "tmdb_air_date": "2019-02-22",
+      "ar_name": "أخبرني بالحقيقة",
+      "ar_overview": "تقترب الانتخابات ويفقد \"ساموراي\" زمام السلطة، ويلجأ \"أوريليانو\" إلى \"نادية\" للمساعدة، ويتعرض \"سبادينو\" للابتزاز ويتخذ \"ليلي\" قرارًا مصيريًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 73671,
+      "season": 3,
+      "episode": 1,
+      "netflix_episode_id": 81104938,
+      "nf_season": 3,
+      "nf_episode": 1,
+      "nf_title_en": "Jubilee",
+      "tmdb_name_en": "Jubilee",
+      "tmdb_air_date": "2020-10-30",
+      "ar_name": "اليوبيل",
+      "ar_overview": "يخطط \"ساموراي\" و\"شيناليا\" و\"بادالي\" للتربّح من احتفال اليوبيل المقام في \"الفاتيكان\"، ويحوك \"سبادينو\" خطة مريعة لإحكام سيطرته على \"شيناليا\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 73671,
+      "season": 3,
+      "episode": 2,
+      "netflix_episode_id": 81104939,
+      "nf_season": 3,
+      "nf_episode": 2,
+      "nf_title_en": "Torture",
+      "tmdb_name_en": "Torture",
+      "tmdb_air_date": "2020-10-30",
+      "ar_name": "العذاب المرير",
+      "ar_overview": "تعطّشًا لمزيد من السلطة، تشتدّ قوى \"أوريليانو\" و\"سبادينو\" بتحالفهما، ويحوّلان أنظارهما إلى مكان جديد لبَسط نفوذهما: شمال \"روما\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 73671,
+      "season": 3,
+      "episode": 3,
+      "netflix_episode_id": 81104940,
+      "nf_season": 3,
+      "nf_episode": 3,
+      "nf_title_en": "The Party",
+      "tmdb_name_en": "The Party",
+      "tmdb_air_date": "2020-10-30",
+      "ar_name": "الحفل",
+      "ar_overview": "يواجه \"سبادينو\" تهديدًا جديدًا لنفوذه ويحاول \"شيناليا\" وضع كاردينال \"ناسكاري\" في مأزق وتتعلّم \"نادية\" و\"أنجيليكا\" خبايا العمل في شمال \"روما\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 73671,
+      "season": 3,
+      "episode": 4,
+      "netflix_episode_id": 81104941,
+      "nf_season": 3,
+      "nf_episode": 4,
+      "nf_title_en": "The Trial",
+      "tmdb_name_en": "The Trial",
+      "tmdb_air_date": "2020-10-30",
+      "ar_name": "المحاكمة",
+      "ar_overview": "في أعقاب إطلاق النار، يسعى \"أوريليانو\" و\"سبادينو\" لإنقاذ تحالفهما، ويحاول كاردينال \"ناسكاري\" الإفلات من قبضة \"شيناليا\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 73671,
+      "season": 3,
+      "episode": 5,
+      "netflix_episode_id": 81104942,
+      "nf_season": 3,
+      "nf_episode": 5,
+      "nf_title_en": "Brothers",
+      "tmdb_name_en": "Brothers",
+      "tmdb_air_date": "2020-10-30",
+      "ar_name": "شقيقان",
+      "ar_overview": "يكتشف \"سبادينو\" الحقيقة، ممّا يُشعل شرارة تصادم بينه وبين \"مانفريدي\"، فيما تتّخذ \"أليس\" قرارًا محفوفًا بالمخاطر يتعلّق بـ\"شيناليا\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 73671,
+      "season": 3,
+      "episode": 6,
+      "netflix_episode_id": 81104943,
+      "nf_season": 3,
+      "nf_episode": 6,
+      "nf_title_en": "Awakenings",
+      "tmdb_name_en": "Awakenings",
+      "tmdb_air_date": "2020-10-30",
+      "ar_name": "الصحوة",
+      "ar_overview": "يتصاعد العنف بشكل خارج عن السيطرة وتهلك أنفس في حين يضيق الخناق على \"أوريليانو\" و\"سبادينو\" ومن يحبّان.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

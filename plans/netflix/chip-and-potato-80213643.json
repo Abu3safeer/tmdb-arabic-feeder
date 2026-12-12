@@ -1,0 +1,110 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "chip-and-potato-80213643",
+  "netflix_id": "80213643",
+  "netflix_title_en": "Chip and Potato",
+  "netflix_title_ar": "",
+  "tmdb_tv": 89504,
+  "tmdb_name": "Chip and Potato",
+  "tmdb_popularity": 9.4807,
+  "tmdb_genres": [
+    "Kids",
+    "Animation"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:06:05+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 4,
+    "disagree": 0,
+    "comparable": 4,
+    "pairs": 4,
+    "method": "english_title"
+  },
+  "stats": {
+    "to_fill": 4,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 32,
+    "mapped": 4
+  },
+  "entries": [
+    {
+      "tmdb_tv": 89504,
+      "season": 2,
+      "episode": 3,
+      "netflix_episode_id": 81259463,
+      "nf_season": 3,
+      "nf_episode": 2,
+      "nf_title_en": "Chip and Glenda / Chip, the Picnic Entertainer",
+      "tmdb_name_en": "Chip and Glenda",
+      "tmdb_air_date": "2022-03-08",
+      "ar_name": "شيبس وغليندا \\ شيبس موسيقية النزهة",
+      "ar_overview": "تشعر \"شيبس\" بالحزن عندما يبدو أن حفيدة \"غوردي\" ستسرق الأضواء. وعلى صعيد آخر، تعمل \"شيبس\" مع \"باندينو\" على صنع أدوات من أجل مشروع مدرسي.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 89504,
+      "season": 2,
+      "episode": 11,
+      "netflix_episode_id": 81236196,
+      "nf_season": 3,
+      "nf_episode": 6,
+      "nf_title_en": "Chip and Potato: Flying Chip",
+      "tmdb_name_en": "Chip and Potato: Flying Chip",
+      "tmdb_air_date": "2022-03-08",
+      "ar_name": "شيبس وبطاطا: شيبس الطائرة",
+      "ar_overview": "تركب \"شيبس\" الطائرة لأول مرة عندما يذهب آل \"بج\" في عطلة... ولحسن الحظ، تتذكّر \"شيبس\" إحضار أكثر الأشياء أهمية: \"بطاطا\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 89504,
+      "season": 3,
+      "episode": 6,
+      "netflix_episode_id": 81259469,
+      "nf_season": 4,
+      "nf_episode": 3,
+      "nf_title_en": "Flingos' Show / Boo-bam's School Visit",
+      "tmdb_name_en": "Boo-bam's School Visit",
+      "tmdb_air_date": "2022-10-03",
+      "ar_name": "عرض الزوجين فلينغو \\ زيارة بو بام للمدرسة",
+      "ar_overview": "تعرض \"شيبس\" أن تلتقط الصور في عرض عائلة \"فلينغو\" للسباحة المتزامنة، ولكن يتّضح أنّ الأمر أصعب ممّا يبدو! ويجلب \"باندينو\" لعبته المحشوة المفضّلة إلى المدرسة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 89504,
+      "season": 3,
+      "episode": 11,
+      "netflix_episode_id": 81236195,
+      "nf_season": 4,
+      "nf_episode": 6,
+      "nf_title_en": "Chip’s Thanksgiving",
+      "tmdb_name_en": "Chip's Thanksgiving",
+      "tmdb_air_date": "2022-10-03",
+      "ar_name": "شيبس وعيد الشكر",
+      "ar_overview": "تعمل عائلتا \"بج\" و\"باندا\" معًا لإطعام الحيّ بالكامل في عيد الشكر، والجميع مرحّب به… فكلّما كثر العدد، ازدادت المتعة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

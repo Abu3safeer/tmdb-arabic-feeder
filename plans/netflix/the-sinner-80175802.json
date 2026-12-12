@@ -1,0 +1,614 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "the-sinner-80175802",
+  "netflix_id": "80175802",
+  "netflix_title_en": "The Sinner",
+  "netflix_title_ar": "",
+  "tmdb_tv": 39852,
+  "tmdb_name": "The Sinner",
+  "tmdb_popularity": 27.6606,
+  "tmdb_genres": [
+    "Crime",
+    "Drama"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:05:34+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 0,
+    "disagree": 0,
+    "comparable": 0,
+    "pairs": 32,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 32,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 32,
+    "mapped": 32
+  },
+  "entries": [
+    {
+      "tmdb_tv": 39852,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 80177422,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Part I",
+      "tmdb_name_en": "Part I",
+      "tmdb_air_date": "2017-08-02",
+      "ar_name": "الجزء الأول",
+      "ar_overview": "أثناء فترة الظهيرة على شاطئ البحر، تطعن سيدة تحت تأثير نوبة غضب عارم رجلًا غريبًا حتى الموت، مثيرة موجة من الفزع اكتسحت بلدتها الصغيرة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 39852,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 80192588,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Part II",
+      "tmdb_name_en": "Part II",
+      "tmdb_air_date": "2017-08-09",
+      "ar_name": "الجزء الثاني",
+      "ar_overview": "تأمر المحكمة بجلسة تحديد أهليّة، ويضغط المحقق \"أمبروس\" على \"كورا\" للإدلاء بتفسيرها بينما يحاول التخلّص من مشاكل علاقاته المتشابكة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 39852,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 80192589,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Part III",
+      "tmdb_name_en": "Part III",
+      "tmdb_air_date": "2017-08-16",
+      "ar_name": "الجزء الثالث",
+      "ar_overview": "تستجدي \"كورا\" شفقة \"مايسون\" لإحضار \"لاين\" للزيارة، بينما يأخذ تحقيق \"أمبروس\" منعطفًا مفاجئًا بعد ظهور معلومات جديدة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 39852,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 80192590,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Part IV",
+      "tmdb_name_en": "Part IV",
+      "tmdb_air_date": "2017-08-23",
+      "ar_name": "الجزء الرابع",
+      "ar_overview": "تبدأ ذكريات \"كورا\" في الظهور تحت تأثير التنويم المغناطيسي متسببًا في إرسالها إلى مكانٍ مظلم، بينما يتولّى \"مايسون\" زمام الأمور بنفسه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 39852,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 80192591,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Part V",
+      "tmdb_name_en": "Part V",
+      "tmdb_air_date": "2017-08-30",
+      "ar_name": "الجزء الخامس",
+      "ar_overview": "يقود أحد الاكتشافات \"أمبروس\" إلى نادٍ ريفي يرتاده أعضاء من أصحاب النفوذ، بينما تؤرّق رؤًى متفرقة من صدام مشؤوم مضجع \"كورا\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 39852,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 80192592,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "Part VI",
+      "tmdb_name_en": "Part VI",
+      "tmdb_air_date": "2017-09-06",
+      "ar_name": "الجزء السادس",
+      "ar_overview": "يخاطر \"أمبروس\" بوظيفته ليساعد \"كورا\"، بينما تتذكر \"كورا\" كيف اختبر افتتانها بـ\"جاي دي\" ولاءها لأختها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 39852,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 80192593,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "Part VII",
+      "tmdb_name_en": "Part VII",
+      "tmdb_air_date": "2017-09-13",
+      "ar_name": "الجزء السابع",
+      "ar_overview": "بينما تذهب \"كورا\" في رحلة إلى ماضيها، تظهر أخيرًا القصة المؤلمة وراء فقدانها للذاكرة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 39852,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 80192594,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "Part VIII",
+      "tmdb_name_en": "Part VIII",
+      "tmdb_air_date": "2017-09-20",
+      "ar_name": "الجزء الثامن",
+      "ar_overview": "يطارد \"أمبروس\" أحد المشتبه بهم بعد ربط الأحداث ببعضها البعض، بينما تستقبل \"كورا\" زائرًا مفاجئًا قبل العودة إلى المحكمة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 39852,
+      "season": 2,
+      "episode": 1,
+      "netflix_episode_id": 80225212,
+      "nf_season": 2,
+      "nf_episode": 1,
+      "nf_title_en": "Part I",
+      "tmdb_name_en": "Part I",
+      "tmdb_air_date": "2018-08-01",
+      "ar_name": "جزء 1",
+      "ar_overview": "عندما يعترف صبي يافع بقتله والديه، يعود المحقّق \"هاري أمبروس\" إلى مسقط رأسه لمساعدة الشرطة المحلية على حلّ لغز القضية المحيِّرة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 39852,
+      "season": 2,
+      "episode": 2,
+      "netflix_episode_id": 80988755,
+      "nf_season": 2,
+      "nf_episode": 2,
+      "nf_title_en": "Part II",
+      "tmdb_name_en": "Part II",
+      "tmdb_air_date": "2018-08-08",
+      "ar_name": "جزء 2",
+      "ar_overview": "يستجوب \"أمبروس\" و\"هيذر\" \"فيرا\" ويعلمان أنها تعيش في \"موسوود غروف\"، وهو مجتمع مثير للجدل، بينما تراود \"جوليان\" مشاهدات مرعبة في منزل الرعاية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 39852,
+      "season": 2,
+      "episode": 3,
+      "netflix_episode_id": 80988756,
+      "nf_season": 2,
+      "nf_episode": 3,
+      "nf_title_en": "Part III",
+      "tmdb_name_en": "Part III",
+      "tmdb_air_date": "2018-08-15",
+      "ar_name": "جزء 3",
+      "ar_overview": "يخضع \"جوليان\" لتقييم نفسي، بينما تؤدي ذكريات \"هيذر\" عن \"مارين\" بها إلى اكتشافٍ مقلق. وفي الحفل، تُطارد ذكريات الماضي \"أمبروس\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 39852,
+      "season": 2,
+      "episode": 4,
+      "netflix_episode_id": 80988757,
+      "nf_season": 2,
+      "nf_episode": 4,
+      "nf_title_en": "Part IV",
+      "tmdb_name_en": "Part IV",
+      "tmdb_air_date": "2018-08-22",
+      "ar_name": "جزء 4",
+      "ar_overview": "مدفوعة بقصة مريض نفسي، تنطلق \"هيذر\" للبحث عن \"مارين\"، بينما يزور \"أمبروس\" \"فيرا\" في \"موسوود\" ويرى عينةً من \"عمل\" المجموعة المكثّف.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 39852,
+      "season": 2,
+      "episode": 5,
+      "netflix_episode_id": 80988758,
+      "nf_season": 2,
+      "nf_episode": 5,
+      "nf_title_en": "Part V",
+      "tmdb_name_en": "Part V",
+      "tmdb_air_date": "2018-08-29",
+      "ar_name": "جزء 5",
+      "ar_overview": "تُواجِه \"هيذر\" \"فيرا\" بشأن \"جوليان\"، وفي ظل انكشاف أسرار مجتمع \"موسوود\"، يتخطّى \"أمبروس\" الحدود للاقتراب من الحقيقة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 39852,
+      "season": 2,
+      "episode": 6,
+      "netflix_episode_id": 80988759,
+      "nf_season": 2,
+      "nf_episode": 6,
+      "nf_title_en": "Part VI",
+      "tmdb_name_en": "Part VI",
+      "tmdb_air_date": "2018-09-05",
+      "ar_name": "جزء 6",
+      "ar_overview": "يذهب \"أمبروس\" إلى \"فيرا\" على إثر اكتشافٍ صادم، فتصارحه بماضي \"موسوود\"، ومتسلّحًا بمعلوماتٍ جديدة، يتربص \"أمبروس\" بشخصية ذات نفوذ.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 39852,
+      "season": 2,
+      "episode": 7,
+      "netflix_episode_id": 80988760,
+      "nf_season": 2,
+      "nf_episode": 7,
+      "nf_title_en": "Part VII",
+      "tmdb_name_en": "Part VII",
+      "tmdb_air_date": "2018-09-12",
+      "ar_name": "جزء 7",
+      "ar_overview": "تَثُور \"فيرا\" عندما تشنّ الشرطة هجومًا على \"موسوود\"، بينما تُخالف \"هيذر\" و\"أمبروس\" القواعد ويقودهما بحثهما المحموم إلى مفاجأة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 39852,
+      "season": 2,
+      "episode": 8,
+      "netflix_episode_id": 80988761,
+      "nf_season": 2,
+      "nf_episode": 8,
+      "nf_title_en": "Part VIII",
+      "tmdb_name_en": "Part VIII",
+      "tmdb_air_date": "2018-09-19",
+      "ar_name": "جزء 8",
+      "ar_overview": "مضطرًّا إلى الاختيار، يطلب \"جوليان\" نصيحة \"أمبروس\"، بينما ينكشف الستار أخيرًا عن الحقيقة المؤلمة بشأن ماضي \"مارين\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 39852,
+      "season": 3,
+      "episode": 1,
+      "netflix_episode_id": 80226703,
+      "nf_season": 3,
+      "nf_episode": 1,
+      "nf_title_en": "Part I",
+      "tmdb_name_en": "Part I",
+      "tmdb_air_date": "2020-02-06",
+      "ar_name": "جزء 1",
+      "ar_overview": "ينجو \"جايمي بيرنز\" من حادث سيارة ناجم عن تجاوز السرعة يتسبّب في مقتل أحد معارفه القدامى، ويُستدعَى المحقّق \"هاري أمبروس\" إلى موقع الحادث.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 39852,
+      "season": 3,
+      "episode": 2,
+      "netflix_episode_id": 81062068,
+      "nf_season": 3,
+      "nf_episode": 2,
+      "nf_title_en": "Part II",
+      "tmdb_name_en": "Part II",
+      "tmdb_air_date": "2020-02-13",
+      "ar_name": "جزء 2",
+      "ar_overview": "يعاني \"جايمي\" من ذكريات مزعجة، وتبلّغ \"سونيا\" عن عودة \"جايمي\" إلى ملكيتها، بينما يعمل \"أمبروس\" على كسب ثقة \"جايمي\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 39852,
+      "season": 3,
+      "episode": 3,
+      "netflix_episode_id": 81062069,
+      "nf_season": 3,
+      "nf_episode": 3,
+      "nf_title_en": "Part III",
+      "tmdb_name_en": "Part III",
+      "tmdb_air_date": "2020-02-20",
+      "ar_name": "جزء 3",
+      "ar_overview": "يتعقّب \"أمبروس\" زميل \"جايمي\" السابق في السكن والذي يروي له قصة غريبة عن أيام دراستهما الجامعية، ويصل توتّر \"جايمي\" إلى ذروته حين تلد \"ليلا\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 39852,
+      "season": 3,
+      "episode": 4,
+      "netflix_episode_id": 81062070,
+      "nf_season": 3,
+      "nf_episode": 4,
+      "nf_title_en": "Part IV",
+      "tmdb_name_en": "Part IV",
+      "tmdb_air_date": "2020-02-27",
+      "ar_name": "جزء 4",
+      "ar_overview": "بعد هروب \"جايمي\" من المستشفى، يتتبّعه \"أمبروس\" في أنحاء مدينة \"نيويورك\"، حيث يحاول منعه من فقدان صوابه وارتكاب أي حماقات.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 39852,
+      "season": 3,
+      "episode": 5,
+      "netflix_episode_id": 81062071,
+      "nf_season": 3,
+      "nf_episode": 5,
+      "nf_title_en": "Part V",
+      "tmdb_name_en": "Part V",
+      "tmdb_air_date": "2020-03-05",
+      "ar_name": "جزء 5",
+      "ar_overview": "يذهب \"أمبروس\" إلى شرطة \"نيويورك\" عندما يرفض \"جايمي\" تسليم نفسه، بينما تواجه \"ليلا\" \"جايمي\" بعد زيارة \"سونيا\" لها في المتجر.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 39852,
+      "season": 3,
+      "episode": 6,
+      "netflix_episode_id": 81062072,
+      "nf_season": 3,
+      "nf_episode": 6,
+      "nf_title_en": "Part VI",
+      "tmdb_name_en": "Part VI",
+      "tmdb_air_date": "2020-03-12",
+      "ar_name": "جزء 6",
+      "ar_overview": "ترى \"سونيا\" جانبًا جديدًا في \"جايمي\"، بينما تبحث \"ليلا\" مذعورةً عن أجوبة، ويأخذ \"أمبروس\" المهووس بالكشف عن الحقيقة خطوة خطيرة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 39852,
+      "season": 3,
+      "episode": 7,
+      "netflix_episode_id": 81062073,
+      "nf_season": 3,
+      "nf_episode": 7,
+      "nf_title_en": "Part VII",
+      "tmdb_name_en": "Part VII",
+      "tmdb_air_date": "2020-03-19",
+      "ar_name": "جزء 7",
+      "ar_overview": "يطرأ تغيير على التحقيق عندما يظهر دليل جديد، لكن أساليب \"أمبروس\" غير التقليدية تهدّد بإفساد القضية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 39852,
+      "season": 3,
+      "episode": 8,
+      "netflix_episode_id": 81062074,
+      "nf_season": 3,
+      "nf_episode": 8,
+      "nf_title_en": "Part VIII",
+      "tmdb_name_en": "Part VIII",
+      "tmdb_air_date": "2020-03-26",
+      "ar_name": "جزء 8",
+      "ar_overview": "عندما يدرك \"أمبروس\" أن \"جايمي\" يسعى للانتقام، يهرع للوصول إلى أحبّائه لتحذيرهم من الخطر المحدق بهم.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 39852,
+      "season": 4,
+      "episode": 1,
+      "netflix_episode_id": 80226546,
+      "nf_season": 4,
+      "nf_episode": 1,
+      "nf_title_en": "Part I",
+      "tmdb_name_en": "Part I",
+      "tmdb_air_date": "2021-10-13",
+      "ar_name": "جزء 1",
+      "ar_overview": "خلال رحلة يخوضها \"أمبروس\" بصحبة \"سونيا\" في ولاية \"ماين\"، تنتابه نوبات من الأرق، ويشهد سقوط شابّة يافعة من أعلى جرف أثناء سيره في عتمة الليل.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 39852,
+      "season": 4,
+      "episode": 2,
+      "netflix_episode_id": 81498060,
+      "nf_season": 4,
+      "nf_episode": 2,
+      "nf_title_en": "Part II",
+      "tmdb_name_en": "Part II",
+      "tmdb_air_date": "2021-10-20",
+      "ar_name": "جزء 2",
+      "ar_overview": "يقترب \"أمبروس\" و\"لو\" من مشتبه به محتمل مستخدمين بصمات عُثر عليها في سيّارة \"بيرسي\"، ما يزيد من العداوة طويلة الأمد بين عائلتين على الجزيرة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 39852,
+      "season": 4,
+      "episode": 3,
+      "netflix_episode_id": 81498061,
+      "nf_season": 4,
+      "nf_episode": 3,
+      "nf_title_en": "Part III",
+      "tmdb_name_en": "Part III",
+      "tmdb_air_date": "2021-10-27",
+      "ar_name": "جزء 3",
+      "ar_overview": "أثناء زيارة البرّ الرئيسي، يكتشف \"هاري\" المزيد حول ماضي \"بيرسي\"، وتزداد حدّة التوتّر حين ينضمّ \"أمبروس\" و\"سونيا\" لعائلة \"مالدون\" على العشاء.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 39852,
+      "season": 4,
+      "episode": 4,
+      "netflix_episode_id": 81498062,
+      "nf_season": 4,
+      "nf_episode": 4,
+      "nf_title_en": "Part IV",
+      "tmdb_name_en": "Part IV",
+      "tmdb_air_date": "2021-11-03",
+      "ar_name": "جزء 4",
+      "ar_overview": "تصرّ \"سونيا\" على مغادرة الجزيرة، لكنّ \"أمبروس\" يعقد العزم على التوصّل إلى إجابات… وتثير معلومة من \"مايك لام\" شكوكه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 39852,
+      "season": 4,
+      "episode": 5,
+      "netflix_episode_id": 81498063,
+      "nf_season": 4,
+      "nf_episode": 5,
+      "nf_title_en": "Part V",
+      "tmdb_name_en": "Part V",
+      "tmdb_air_date": "2021-11-10",
+      "ar_name": "جزء 5",
+      "ar_overview": "يواجه \"أمبروس\" شخصية دخيلةً تُصارحه بممارسات \"بيرسي\" الغامضة وعلاقاتها المضطربة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 39852,
+      "season": 4,
+      "episode": 6,
+      "netflix_episode_id": 81498064,
+      "nf_season": 4,
+      "nf_episode": 6,
+      "nf_title_en": "Part VI",
+      "tmdb_name_en": "Part VI",
+      "tmdb_air_date": "2021-11-17",
+      "ar_name": "جزء 6",
+      "ar_overview": "تزلزل جريمة جديدة صادمة البلدة بأكملها، فيما يتّحد \"أمبروس\" مع \"ميغ مالدون\" بحثًا عن الحقيقة بعدما أبعده \"لو\" عن القضيّة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 39852,
+      "season": 4,
+      "episode": 7,
+      "netflix_episode_id": 81498065,
+      "nf_season": 4,
+      "nf_episode": 7,
+      "nf_title_en": "Part VII",
+      "tmdb_name_en": "Part VII",
+      "tmdb_air_date": "2021-11-24",
+      "ar_name": "جزء 7",
+      "ar_overview": "تعتقل الشرطة مشتبهًا به، لكنّ \"أمبروس\" يشكّ في الأمر، ويُجري تحقيقاته الخاصّة… فيكتشف دليلًا يبعث على القلق.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 39852,
+      "season": 4,
+      "episode": 8,
+      "netflix_episode_id": 81498066,
+      "nf_season": 4,
+      "nf_episode": 8,
+      "nf_title_en": "Part VIII",
+      "tmdb_name_en": "Part VIII",
+      "tmdb_air_date": "2021-12-01",
+      "ar_name": "جزء 8",
+      "ar_overview": "بينما تشعر \"ميغ\" بالقلق بشأن مستقبل أسرتها، يكتشف \"أمبروس\" أخيرًا الحقيقة الكاملة حول \"بيرسي\" وأسرارها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

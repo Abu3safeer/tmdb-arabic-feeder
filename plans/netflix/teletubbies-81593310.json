@@ -1,0 +1,92 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "teletubbies-81593310",
+  "netflix_id": "81593310",
+  "netflix_title_en": "Teletubbies",
+  "netflix_title_ar": "",
+  "tmdb_tv": 1682,
+  "tmdb_name": "Teletubbies",
+  "tmdb_popularity": 29.7006,
+  "tmdb_genres": [
+    "Kids",
+    "Sci-Fi & Fantasy"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:09:35+00:00",
+  "show_match": {
+    "how": "search",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 3,
+    "disagree": 0,
+    "comparable": 3,
+    "pairs": 3,
+    "method": "english_title"
+  },
+  "stats": {
+    "to_fill": 3,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 26,
+    "mapped": 3
+  },
+  "entries": [
+    {
+      "tmdb_tv": 1682,
+      "season": 1,
+      "episode": 16,
+      "netflix_episode_id": 81607806,
+      "nf_season": 1,
+      "nf_episode": 17,
+      "nf_title_en": "Packing",
+      "tmdb_name_en": "Delilah Packing",
+      "tmdb_air_date": "1997-04-21",
+      "ar_name": "حزم الأمتعة",
+      "ar_overview": "يضع \"تينكي وينكي\" قبعة \"ديبسي\" داخل الحقيبة الحمراء، ثمّ تلتقط المكنسة \"نو نو\" الحقيبة. ولاحقًا، يؤدي \"التيليتابيز\" رقصة الحقيبة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1682,
+      "season": 2,
+      "episode": 73,
+      "netflix_episode_id": 81607804,
+      "nf_season": 1,
+      "nf_episode": 13,
+      "nf_title_en": "Purple",
+      "tmdb_name_en": "Colours – Purple",
+      "tmdb_air_date": "1998-08-31",
+      "ar_name": "بنفسجي",
+      "ar_overview": "عندما يومض هاتف \"التيليتابيز\" باللون الأرجواني، يردّ \"تينكي وينكي\" ويقود رقصة \"التيليتابيز\". ولاحقًا، يشاهد الأصدقاء \"التيدليتابيز\" وهم يخلدون إلى النوم.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1682,
+      "season": 4,
+      "episode": 4,
+      "netflix_episode_id": 81607801,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "Running Race",
+      "tmdb_name_en": "Running",
+      "tmdb_air_date": "2000-08-03",
+      "ar_name": "سباق الجري",
+      "ar_overview": "يتسابق \"التيليتابيز\" ركضًا، ولكلّ منهم الفرصة في الفوز. وعندما يرّن \"هاتف التيليتابيز\" لاحقًا، يتسابقون للوصول إليه أيضًا.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

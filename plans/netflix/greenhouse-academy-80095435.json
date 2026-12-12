@@ -1,0 +1,757 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "greenhouse-academy-80095435",
+  "netflix_id": "80095435",
+  "netflix_title_en": "Greenhouse Academy",
+  "netflix_title_ar": "",
+  "tmdb_tv": 73602,
+  "tmdb_name": "Greenhouse Academy",
+  "tmdb_popularity": 11.0212,
+  "tmdb_genres": [
+    "Drama"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:05:05+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 40,
+    "disagree": 0,
+    "comparable": 40,
+    "pairs": 40,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 40,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 40,
+    "mapped": 40
+  },
+  "entries": [
+    {
+      "tmdb_tv": 73602,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 80095436,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Pilot",
+      "tmdb_name_en": "Pilot",
+      "tmdb_air_date": "2017-09-08",
+      "ar_name": "حلقة تجريبية",
+      "ar_overview": "يخضع \"أليكس\" لاختبارات قبول صارمة بعد ثمانية أشهر من الخسارة المفاجئة لوالته رائدة الفضاء، ليلتحق بذات المدرسة الثانوية التي درست فيها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 73602,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 80095437,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "The Opening Challenge",
+      "tmdb_name_en": "The Opening Challenge",
+      "tmdb_air_date": "2017-09-08",
+      "ar_name": "التحدي الافتتاحي",
+      "ar_overview": "في تحديهما الأول، يتنافس الـ\"إيغلز\" والـ\"ريفينز\" لحل أحجية، بينما يُبعد \"أليكس\" نفسه عن شقيقته الكبرى ليحظى بقبول فريقه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 73602,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 80095438,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Breaking and Entering",
+      "tmdb_name_en": "Breaking and Entering",
+      "tmdb_air_date": "2017-09-08",
+      "ar_name": "الاقتحام",
+      "ar_overview": "يضغط الـ\"إيغلز\" على \"أليكس\" ليساعدهم في الثأر من الـ\"ريفينز\"، ويبحث عميلا المباحث الفدرالية عن سلاح ضائع بالقرب من الحرم الجامعي.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 73602,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 80095439,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Private Screening",
+      "tmdb_name_en": "Private Screening",
+      "tmdb_air_date": "2017-09-08",
+      "ar_name": "اختبار كشف الكذب",
+      "ar_overview": "ترصد \"بروك\" حبيبها \"دانيال\"وهو يقوم بأمر مريب على الشاطئ، بينما تلمس \"جاكي\" جانب \"ماكس\" اللطيف عندما يساعدها في مُهمّة ما.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 73602,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 80095440,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Black Smoke",
+      "tmdb_name_en": "Black Smoke",
+      "tmdb_air_date": "2017-09-08",
+      "ar_name": "دخان أسود",
+      "ar_overview": "ينكشف السر الذي كان يخفيه \"دانيال\" بشكلٍ مفاجئ، ويقابل محترف الشطرنج \"ماكس\" غريمه اللدود، وتأخذ علاقة \"هايلي\" و\"ليو\" منعطفًا مفاجئًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 73602,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 80095441,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "Captain Material",
+      "tmdb_name_en": "Captain Material",
+      "tmdb_air_date": "2017-09-08",
+      "ar_name": "قائد صالح",
+      "ar_overview": "تشعر \"هايلي\" بالغضب عندما يتفادى \"ليو\" الحديث عمّا حدث بينهما، بينما يحاول \"ماكس\" إثارة إعجاب حبيبته \"إيما\" في صفّ التربية الرياضية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 73602,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 80095442,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "Swimming Lessons",
+      "tmdb_name_en": "Swimming Lessons",
+      "tmdb_air_date": "2017-09-08",
+      "ar_name": "دروس في السباحة",
+      "ar_overview": "يواجه مرشحا قيادة الـ\"إيغلز\" بعضهما البعض في مناظرة حامية، بينما يناقش الطلاب في الصفّ فرضية معضلة أخلاقية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 73602,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 80095443,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "The Outsider",
+      "tmdb_name_en": "The Outsider",
+      "tmdb_air_date": "2017-09-08",
+      "ar_name": "الدخيلة",
+      "ar_overview": "تدرّب \"جاكي\" \"ماكس\" على الطلب من \"إيما\" الخروج في موعد معه، ويُكلّف \"جيسون\" بمهمة خطيرة عليه أن ينفذها عند موعد إطلاق القمر الاصطناعي.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 73602,
+      "season": 1,
+      "episode": 9,
+      "netflix_episode_id": 80095445,
+      "nf_season": 1,
+      "nf_episode": 9,
+      "nf_title_en": "Steph",
+      "tmdb_name_en": "Steph",
+      "tmdb_air_date": "2017-09-08",
+      "ar_name": "الأرنب \"ستيف\"",
+      "ar_overview": "تتسبب تحريات \"بروك\" في موقف خطر واكتشاف أمر ما. وحين تُجبر \"صوفي\" فتيان الـ\"إيغلز\" على تنظيف غرفة خزائنهم لرائحتها الكريهة، ينكشف سر ما.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 73602,
+      "season": 1,
+      "episode": 10,
+      "netflix_episode_id": 80095446,
+      "nf_season": 1,
+      "nf_episode": 10,
+      "nf_title_en": "Guilt-Free Cupcakes",
+      "tmdb_name_en": "Guilt-Free Cupcakes",
+      "tmdb_air_date": "2017-09-08",
+      "ar_name": "معرض مخبوزات",
+      "ar_overview": "يتنافس الـ\"إيغلز\" والـ\"ريفينز\" لمعرفة أي منهما سيجمع أموال منح دراسية أكثر عن طريق تسويق وبيع الكعك المكوّب في \"مهرجان الحصاد\" المدرسي.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 73602,
+      "season": 1,
+      "episode": 11,
+      "netflix_episode_id": 80095447,
+      "nf_season": 1,
+      "nf_episode": 11,
+      "nf_title_en": "Great Scott",
+      "tmdb_name_en": "Great Scott",
+      "tmdb_air_date": "2017-09-08",
+      "ar_name": "\"سكوت\" العظيم",
+      "ar_overview": "يكشف خطاب \"رايان\" سرًا أخفته عن زوجها لأعوام. وعندما ترفض \"إيما\" عرضه، يصطحب \"ماكس\" \"جاكي\" بدلًا منها إلى حفلة رقص الـ \"هالووين\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 73602,
+      "season": 1,
+      "episode": 12,
+      "netflix_episode_id": 80095448,
+      "nf_season": 1,
+      "nf_episode": 12,
+      "nf_title_en": "L.D.R.",
+      "tmdb_name_en": "L.D.R.",
+      "tmdb_air_date": "2017-09-08",
+      "ar_name": "علاقة عن بُعد",
+      "ar_overview": "تعرف \"هايلي\" هوية زائر \"ليو\" المفاجئ، وتواجه \"إيما\" عواقب اتصالها بـ\"ناسا\"، ويفقد \"دانيال\" أعصابه بسبب الغيرة في الحفل الراقص.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 73602,
+      "season": 2,
+      "episode": 1,
+      "netflix_episode_id": 80095449,
+      "nf_season": 2,
+      "nf_episode": 1,
+      "nf_title_en": "Escape Mechanism",
+      "tmdb_name_en": "Escape Mechanism",
+      "tmdb_air_date": "2018-02-14",
+      "ar_name": "آلية هروب",
+      "ar_overview": "تكشف ذكريات الماضي عن اكتشاف قامت به \"رايان\" المراهقة في \"غرين هاوس\" وعن أمر وُجه قبل إطلاق المكوك \"أثينا\" بقليل، وتُستدرج \"بروك\" نحو فخ.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 73602,
+      "season": 2,
+      "episode": 2,
+      "netflix_episode_id": 80095450,
+      "nf_season": 2,
+      "nf_episode": 2,
+      "nf_title_en": "The Client",
+      "tmdb_name_en": "The Client",
+      "tmdb_air_date": "2018-02-14",
+      "ar_name": "العميل",
+      "ar_overview": "خلال اختبار أسئلة، تلعب \"آسبن\" العالمة بكل شيء على أعصاب \"هايلي\" وتعاني \"بروك\" من فقدان في الذاكرة، ويفتقد \"ماكس\" \"إيما\" ويحاول الاتصال بها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 73602,
+      "season": 2,
+      "episode": 3,
+      "netflix_episode_id": 80095451,
+      "nf_season": 2,
+      "nf_episode": 3,
+      "nf_title_en": "A Day Off",
+      "tmdb_name_en": "A Day Off",
+      "tmdb_air_date": "2018-02-14",
+      "ar_name": "يوم عطلة",
+      "ar_overview": "عندما تتغلّب الغيرة على \"آسبن\"، يخبرها \"ليو\" أن عليهما التحدث، ويُطلق كل من \"جودي\" و \"ماركوس\" زلزالًا اختباريًا ذي نتائج غير متوقعة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 73602,
+      "season": 2,
+      "episode": 4,
+      "netflix_episode_id": 80095452,
+      "nf_season": 2,
+      "nf_episode": 4,
+      "nf_title_en": "Meant to Be",
+      "tmdb_name_en": "Meant to Be",
+      "tmdb_air_date": "2018-02-14",
+      "ar_name": "قدر",
+      "ar_overview": "تختبر \"هايلي\" وهي تحت الماء شيئًا يُغيّر من طريقة تفكيرها في أمها، ويُفشي \"باركر\" بأمر ما دون تفكيرٍ ظنًا منه أن العالم مُقدم على نهايته.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 73602,
+      "season": 2,
+      "episode": 5,
+      "netflix_episode_id": 80095453,
+      "nf_season": 2,
+      "nf_episode": 5,
+      "nf_title_en": "Surfing Lessons",
+      "tmdb_name_en": "Surfing Lessons",
+      "tmdb_air_date": "2018-02-14",
+      "ar_name": "دروس في ركوب الأمواج",
+      "ar_overview": "يتجنّب كل أعضاء الـ\"إيغلز\" \"صوفي\" عدا واحدة، ويعتقد \"دانيال\" وفق حدسه أنه عرف هوية الشخص المتسبب في تصرفات \"بروك\" الغريبة مؤخرًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 73602,
+      "season": 2,
+      "episode": 6,
+      "netflix_episode_id": 80095454,
+      "nf_season": 2,
+      "nf_episode": 6,
+      "nf_title_en": "The Workshop",
+      "tmdb_name_en": "The Workshop",
+      "tmdb_air_date": "2018-02-14",
+      "ar_name": "الاعتراف",
+      "ar_overview": "بعد اكتشاف كذب أمه، يتناقش \"دانيال\" و\"هايلي\" فيما حدث، ويزل لسان \"آسبن\" بحقيقة تصدم \"ليو\" وتقع \"جاكي\" ضحية خدعة تدفعها للاعتراف بذنب قديم.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 73602,
+      "season": 2,
+      "episode": 7,
+      "netflix_episode_id": 80095455,
+      "nf_season": 2,
+      "nf_episode": 7,
+      "nf_title_en": "The Spiral",
+      "tmdb_name_en": "The Spiral",
+      "tmdb_air_date": "2018-02-14",
+      "ar_name": "الحلزون",
+      "ar_overview": "تحاول \"هايلي\" مع \"دانيال\" تخليص \"بروك\" من التنويم المغناطيسي، ويبدأ \"ماكس\" و\"جاكي\" في رؤية أمر ما يربط كل الأمور الغريبة التي تحيط بـ\"إيما\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 73602,
+      "season": 2,
+      "episode": 8,
+      "netflix_episode_id": 80095456,
+      "nf_season": 2,
+      "nf_episode": 8,
+      "nf_title_en": "More Than a Hunch",
+      "tmdb_name_en": "More Than a Hunch",
+      "tmdb_air_date": "2018-02-14",
+      "ar_name": "أكثر من مجرد حدس",
+      "ar_overview": "تُخبر \"بروك\" كلًا من \"دانيال\" و\"هايلي\" بآخر شيء تتذكره قبل تعرضها للتنويم المغناطيسي، ويُقرر \"ماركوس\" أمرًا يصعق \"لويس\" ويُغضب \"جودي\" بشدة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 73602,
+      "season": 2,
+      "episode": 9,
+      "netflix_episode_id": 80095457,
+      "nf_season": 2,
+      "nf_episode": 9,
+      "nf_title_en": "A Born Leader",
+      "tmdb_name_en": "A Born Leader",
+      "tmdb_air_date": "2018-02-14",
+      "ar_name": "قائد بالفطرة",
+      "ar_overview": "يستيقظ \"ليو\" في كهف. وخلال العشاء مع والديهما، تُخطط \"بروك\" مع \"دانيال\" للحصول على الحصانين الأبيضين اللذين في طاقم شطرنج \"إيما\" من \"جيسون\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 73602,
+      "season": 2,
+      "episode": 10,
+      "netflix_episode_id": 80095458,
+      "nf_season": 2,
+      "nf_episode": 10,
+      "nf_title_en": "Kyle",
+      "tmdb_name_en": "Kyle",
+      "tmdb_air_date": "2018-02-14",
+      "ar_name": "\"كايل\"",
+      "ar_overview": "حين تفجر \"هايلي\" المفاجأة لأخيها وأصدقائها، يتجادلون فيما إذا كانوا سيفعلون شيئًا، ويُقبض على \"ماكس\" و\"جاكي\" وهما يحاولان الاتصال بـ\"إيما\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 73602,
+      "season": 2,
+      "episode": 11,
+      "netflix_episode_id": 80095459,
+      "nf_season": 2,
+      "nf_episode": 11,
+      "nf_title_en": "Bad Decisions",
+      "tmdb_name_en": "Bad Decisions",
+      "tmdb_air_date": "2018-02-14",
+      "ar_name": "خيارات صعبة",
+      "ar_overview": "أثناء مماطلة \"دانيال\" و\"أليكس\" للحصول على وقت إضافي في مباراة كرة السلة، تتسلل \"هايلي\" إلى الكهف ويتلقى \"ماكس\" المساعدة من حليف غير متوقع.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 73602,
+      "season": 2,
+      "episode": 12,
+      "netflix_episode_id": 80095460,
+      "nf_season": 2,
+      "nf_episode": 12,
+      "nf_title_en": "Home",
+      "tmdb_name_en": "Home",
+      "tmdb_air_date": "2018-02-14",
+      "ar_name": "وطن",
+      "ar_overview": "فيما يمر الوقت وتوشك القنبلة على الانفجار وتدمير الكهف وبقية أكاديمية \"غرين هاوس\"، على الطلاب في الصالة الرياضية تجاوز الشرطة لإنقاذ شخص ما.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 73602,
+      "season": 3,
+      "episode": 1,
+      "netflix_episode_id": 81037972,
+      "nf_season": 3,
+      "nf_episode": 1,
+      "nf_title_en": "The Hike",
+      "tmdb_name_en": "The Hike",
+      "tmdb_air_date": "2019-10-25",
+      "ar_name": "التنزه سيرًا",
+      "ar_overview": "عندما يبدأ فريقا الـ\"إيغلز\" والـ\"ريفينز\" في إظهار الودّ المتبادل، يرسلهما مدير المدرسة في رحلة شاقة تستمر ليومين بهدف إشعال نيران المنافسة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 73602,
+      "season": 3,
+      "episode": 2,
+      "netflix_episode_id": 81037973,
+      "nf_season": 3,
+      "nf_episode": 2,
+      "nf_title_en": "The Interrogation",
+      "tmdb_name_en": "The Interrogation",
+      "tmdb_air_date": "2019-10-25",
+      "ar_name": "التحقيقات",
+      "ar_overview": "تتردّد أصداء عواقب رحلة المسير داخل المدرسة وخارجها، مما يؤدي إلى تساؤلات صعبة... وتقود إلى قرارٍ أصعب.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 73602,
+      "season": 3,
+      "episode": 3,
+      "netflix_episode_id": 81037974,
+      "nf_season": 3,
+      "nf_episode": 3,
+      "nf_title_en": "The Perfect Solution",
+      "tmdb_name_en": "The Perfect Solution",
+      "tmdb_air_date": "2019-10-25",
+      "ar_name": "الحل المثالي",
+      "ar_overview": "تصارع \"بروك\" لإخفاء سرّ عن \"أليكس\" خلال اضطرابات في مدرسة \"غرين هاوس\"، بينما تهدّد اختيارات \"صوفي\" السابقة وضعها الحالي في المدرسة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 73602,
+      "season": 3,
+      "episode": 4,
+      "netflix_episode_id": 81037975,
+      "nf_season": 3,
+      "nf_episode": 4,
+      "nf_title_en": "Your New Best Friend",
+      "tmdb_name_en": "Your New Best Friend",
+      "tmdb_air_date": "2019-10-25",
+      "ar_name": "صديقك المقرّب الجديد",
+      "ar_overview": "عندما تتكشف مؤامرة شريرة تستهدف المدرسة، تتبنى \"هايلي\" نمطَ حياة جديدًا، وهو إزعاج \"ليو\"، بينما تتجادل \"بروك\" مع \"أليكس\" حول شقيقها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 73602,
+      "season": 3,
+      "episode": 5,
+      "netflix_episode_id": 81037976,
+      "nf_season": 3,
+      "nf_episode": 5,
+      "nf_title_en": "Old Trophies",
+      "tmdb_name_en": "Old Trophies",
+      "tmdb_air_date": "2019-10-25",
+      "ar_name": "الجوائز القديمة",
+      "ar_overview": "تعزز هدية رائعة من \"رايان\" الروح المعنوية لفريق \"ريفينز\". وتضيّق \"بيكا\" الخناق على \"ليو\" باهتمامها، وتتخذ \"بروك\" قرارًا متهورًا في غير وقته.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 73602,
+      "season": 3,
+      "episode": 6,
+      "netflix_episode_id": 81037977,
+      "nf_season": 3,
+      "nf_episode": 6,
+      "nf_title_en": "A Piece of Moon Rock",
+      "tmdb_name_en": "A Piece of Moon Rock",
+      "tmdb_air_date": "2019-10-25",
+      "ar_name": "حجر قمري",
+      "ar_overview": "يتحدّ أعضاء فريقي \"إيغلز\" و\"ريفينز\" في مهمة محفوفة بالمخاطر لإيجاد كتلة ثمينة من حجر \"الماغناتيت\". وتتطلّع \"بروك\" المحبطة إلى بداية جديدة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 73602,
+      "season": 3,
+      "episode": 7,
+      "netflix_episode_id": 81037978,
+      "nf_season": 3,
+      "nf_episode": 7,
+      "nf_title_en": "The Hidden Flag",
+      "tmdb_name_en": "The Hidden Flag",
+      "tmdb_air_date": "2019-10-25",
+      "ar_name": "العَلم المخفي",
+      "ar_overview": "فيما يتنافس فريقا \"إيغلز\" و\"ريفينز\" في تحدي الاستيلاء على العلم السنوي، يتلقى \"إنزو\" عرضًا غامضًا ولكنه مربح للغاية لدرجة أنه لا يمكنه رفضه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 73602,
+      "season": 3,
+      "episode": 8,
+      "netflix_episode_id": 81037979,
+      "nf_season": 3,
+      "nf_episode": 8,
+      "nf_title_en": "The Beeps",
+      "tmdb_name_en": "The Beeps",
+      "tmdb_air_date": "2019-10-25",
+      "ar_name": "الطنين",
+      "ar_overview": "تؤدي عزيمة \"هايلي\" على الوصول إلى مصدر صوت الطنين المزعج إلى وقوع سلسلة من الأحداث المميتة عن غير قصد منها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 73602,
+      "season": 4,
+      "episode": 1,
+      "netflix_episode_id": 81037980,
+      "nf_season": 4,
+      "nf_episode": 1,
+      "nf_title_en": "Rock by Rock",
+      "tmdb_name_en": "Rock by Rock",
+      "tmdb_air_date": "2020-03-20",
+      "ar_name": "صخرة تلو الأخرى",
+      "ar_overview": "بعد أن يهزّ انفجار أرجاء المدرسة، يتعلّق أحد الطلّاب بحبال النجاة بينما تتعرّض طالبة لخطر الإصابة بفيروس غامض.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 73602,
+      "season": 4,
+      "episode": 2,
+      "netflix_episode_id": 81037981,
+      "nf_season": 4,
+      "nf_episode": 2,
+      "nf_title_en": "The Quick One",
+      "tmdb_name_en": "The Quick One",
+      "tmdb_air_date": "2020-03-20",
+      "ar_name": "الطريقة السريعة",
+      "ar_overview": "بينما تفكّر \"هايلي\" في طريقة محفوفة بالمخاطر لإنقاذ زميلها، يتوصّل فريقا \"إيغلز\" و\"ريفينز\" إلى نظرية حول هذا الفيروس الغامض.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 73602,
+      "season": 4,
+      "episode": 3,
+      "netflix_episode_id": 81037982,
+      "nf_season": 4,
+      "nf_episode": 3,
+      "nf_title_en": "A Not Totally Bad Person",
+      "tmdb_name_en": "A Not Totally Bad Person",
+      "tmdb_air_date": "2020-03-20",
+      "ar_name": "شخص ليس سيئًا بالكامل",
+      "ar_overview": "تؤدّي انتكاسة \"ليو\" الصحّية إلى توتّر العلاقة بين \"هايلي\" و\"دانيال\"، بينما يكشف تحقيق الشرطة الفيدرالية الستار عن الكثير من الأمور المهمّة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 73602,
+      "season": 4,
+      "episode": 4,
+      "netflix_episode_id": 81037983,
+      "nf_season": 4,
+      "nf_episode": 4,
+      "nf_title_en": "Gummy Bears",
+      "tmdb_name_en": "Gummy Bears",
+      "tmdb_air_date": "2020-03-20",
+      "ar_name": "حلوى الهلام",
+      "ar_overview": "بعد ائتمان \"بيكا\" و\"دانيال\" على معلومات شخصية، يصارع كلّ منهما مشاعره الصادقة، فيما يسفر تغيير أحد المواعيد عن مشكلة خطيرة لعدوّ خفي.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 73602,
+      "season": 4,
+      "episode": 5,
+      "netflix_episode_id": 81038173,
+      "nf_season": 4,
+      "nf_episode": 5,
+      "nf_title_en": "Cortinarius Orellanus",
+      "tmdb_name_en": "Cortinarius Orellanus",
+      "tmdb_air_date": "2020-03-20",
+      "ar_name": "كورتيناريوس أورلينوس",
+      "ar_overview": "يحوك العدوّ الخفي خطّة شريرة، فيما تحقّق \"صوفي\" لاحقًا في خبر مثير للشكوك، ويفكّر \"دانيال\" في الاعتراف بأمر ما.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 73602,
+      "season": 4,
+      "episode": 6,
+      "netflix_episode_id": 81038174,
+      "nf_season": 4,
+      "nf_episode": 6,
+      "nf_title_en": "Hundred Percent",
+      "tmdb_name_en": "Hundred Percent",
+      "tmdb_air_date": "2020-03-20",
+      "ar_name": "100 بالمئة",
+      "ar_overview": "يفحص فريقا \"إيغلز\" و\"ريفينز\" الأدلّة المتعلّقة بهجوم ما، بينما تكشف رسالة مريبة من \"ليو\" عن أمر يصدم الجميع... فما هو؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 73602,
+      "season": 4,
+      "episode": 7,
+      "netflix_episode_id": 81038175,
+      "nf_season": 4,
+      "nf_episode": 7,
+      "nf_title_en": "Room 205",
+      "tmdb_name_en": "Room 205",
+      "tmdb_air_date": "2020-03-20",
+      "ar_name": "غرفة 205",
+      "ar_overview": "بينما تقترب \"هايلي\" و\"دانيال\" و\"ليو\" من معرفة الحقيقة وراء الفيروس الغامض، تنكشف أخيرًا مشاعرهم الحقيقية تجاه بعضهم.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 73602,
+      "season": 4,
+      "episode": 8,
+      "netflix_episode_id": 81038176,
+      "nf_season": 4,
+      "nf_episode": 8,
+      "nf_title_en": "The Client",
+      "tmdb_name_en": "The Client",
+      "tmdb_air_date": "2020-03-20",
+      "ar_name": "العميل",
+      "ar_overview": "يمضي الوقت سريعًا عندما يصدر العدوّ الخفي تهديدًا مخيفًا. فهل يتمكّن فريقا \"إيغلز\" و\"ريفينز\" من التدخّل في الوقت المناسب لإنقاذ العالم؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

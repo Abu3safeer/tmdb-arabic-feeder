@@ -1,0 +1,71 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "soju-rhapsody-81983316",
+  "netflix_id": "81983316",
+  "netflix_title_en": "Soju Rhapsody",
+  "netflix_title_ar": "",
+  "tmdb_tv": 281794,
+  "tmdb_name": "Soju Rhapsody",
+  "tmdb_popularity": 1.1158,
+  "tmdb_genres": [
+    "Documentary"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:10:57+00:00",
+  "show_match": {
+    "how": "search",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 0,
+    "disagree": 0,
+    "comparable": 0,
+    "pairs": 2,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 2,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 2,
+    "mapped": 2
+  },
+  "entries": [
+    {
+      "tmdb_tv": 281794,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81983318,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Episode 1",
+      "tmdb_name_en": "Episode 1",
+      "tmdb_air_date": "2025-01-23",
+      "ar_name": "",
+      "ar_overview": "في أيامنا الحالية، يتمتع السوجو المخفف بشعبية كبيرة… فمتى ابتعدت \"كوريا\" عن السوجو المقطّر؟ غوصوا معنا داخل عالم البوكتانجو الجنوني والأحسية المتنوعة التي لها آثار ثمل قوية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 281794,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81983319,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Episode 2",
+      "tmdb_name_en": "Episode 2",
+      "tmdb_air_date": "2025-01-30",
+      "ar_name": "",
+      "ar_overview": "يختلف \"السوجو المقطّر\" التقليدي عن نظيره المخفّف في الطعم ونسبة الكحول والمكونات وطريقة التحضير. تعرّف على مشروب الـ\"سوجو\" الشهير في \"أندونغ\" والوجبات الخفيفة التي تكمّل مذاقه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    }
+  ]
+}

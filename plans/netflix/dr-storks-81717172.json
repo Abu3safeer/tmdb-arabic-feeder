@@ -1,0 +1,394 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "dr-storks-81717172",
+  "netflix_id": "81717172",
+  "netflix_title_en": "Dr. Storks",
+  "netflix_title_ar": "",
+  "tmdb_tv": 64649,
+  "tmdb_name": "Dr.STOЯKS",
+  "tmdb_popularity": 11.1596,
+  "tmdb_genres": [
+    "Drama"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:10:20+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 0.89
+  },
+  "episode_match": {
+    "agree": 0,
+    "disagree": 0,
+    "comparable": 0,
+    "pairs": 21,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 21,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 21,
+    "mapped": 21
+  },
+  "entries": [
+    {
+      "tmdb_tv": 64649,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81717174,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Episode 1",
+      "tmdb_name_en": "Episode 1",
+      "tmdb_air_date": "2015-10-16",
+      "ar_name": "",
+      "ar_overview": "رغم اعتراض طاقمه، يقبل طبيب التوليد \"ساكورا كونوتوري\" بامرأة حبلى لم يسبق لها أن تلقّت رعاية ما قبل الولادة، موضحًا أنّ الطفلة ليس لها ذنب في ذلك.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 64649,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81717175,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Episode 2",
+      "tmdb_name_en": "Episode 2",
+      "tmdb_air_date": "2015-10-23",
+      "ar_name": "",
+      "ar_overview": "تتعرض امرأة في شهرها الأخير من الحمل لحادثة سير وتُنقل إلى المستشفى فورًا، ويقترح \"ساكورا\" إخضاعها لعملية قيصرية لكن \"كاسي\" يرفض.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 64649,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81717176,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Episode 3",
+      "tmdb_name_en": "Episode 3",
+      "tmdb_air_date": "2015-10-30",
+      "ar_name": "",
+      "ar_overview": "يلتقي \"ساكورا\" مجددًا بفتاة وُلدت وهي فاقدة لحاسة البصر بسبب إصابة والدتها بالحصبة الألمانية أثناء فترة الحمل، وتنهار قوى امرأة حبلى وهي على قارعة الطريق.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 64649,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81717177,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Episode 4",
+      "tmdb_name_en": "Episode 4",
+      "tmdb_air_date": "2015-11-06",
+      "ar_name": "",
+      "ar_overview": "يواجه زوجان خيارًا صعبًا عندما تظهر على الزوجة بعض الأعراض المثيرة للقلق، وينتاب \"شيمويا\" شعور بعدم كفاءتها كطبيبة بسبب الطريقة التي تعاملت بها مع هذه الحالة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 64649,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 81717178,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Episode 5",
+      "tmdb_name_en": "Episode 5",
+      "tmdb_air_date": "2015-11-13",
+      "ar_name": "",
+      "ar_overview": "يتخذ \"ساكورا\" الإجراء اللازم مع حالة فتاة في مرحلة الدراسة الإعدادية تنتمي إلى أسرة مكافحة وكانت تجهل أنها في شهر حملها الثامن، حتى فقدت وعيها داخل المدرسة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 64649,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 81717179,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "Episode 6",
+      "tmdb_name_en": "Episode 6",
+      "tmdb_air_date": "2015-11-20",
+      "ar_name": "",
+      "ar_overview": "تحمل امرأة في أحشائها جنينًا بعد أن خضعت لعلاج الخصوبة لسنوات وتتمكن من بلوغ شهرها الأخير من الحمل، ويهرع والد أعزب بطفلته المريضة إلى المستشفى.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 64649,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 81717180,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "Episode 7",
+      "tmdb_name_en": "Episode 7",
+      "tmdb_air_date": "2015-11-27",
+      "ar_name": "",
+      "ar_overview": "بعدما تتلقى \"كوماتسو\" عرضًا للعمل في عيادة للتوليد، تشعر بالإهانة حين يوجه الطبيب \"شينوميا\" انتقادات لتلك الأماكن واصفًا إياها بأنها غير آمنة لعمليات الولادة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 64649,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 81717181,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "Episode 8",
+      "tmdb_name_en": "Episode 8",
+      "tmdb_air_date": "2015-12-04",
+      "ar_name": "",
+      "ar_overview": "لا تزال امرأة في مراحل الحمل الأخيرة تتحسر على طفل لها وُلد ميتًا، ويخبر الطبيب \"شينوميا\" إحدى مريضاته أنّ جنينها يعاني من تشوه خلقي.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 64649,
+      "season": 1,
+      "episode": 9,
+      "netflix_episode_id": 81717182,
+      "nf_season": 1,
+      "nf_episode": 9,
+      "nf_title_en": "Episode 9",
+      "tmdb_name_en": "Episode 9",
+      "tmdb_air_date": "2015-12-11",
+      "ar_name": "",
+      "ar_overview": "تفارق الفتاة التي تولى الطبيب \"شينوميا\" رعايتها منذ ولادتها الحياة فجأةً، ويواجه زوجان أنجبا طفلًا قبل فترة اكتمال أشهر الحمل صعوبة في تقبُّل حقائق مؤلمة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 64649,
+      "season": 1,
+      "episode": 10,
+      "netflix_episode_id": 81717183,
+      "nf_season": 1,
+      "nf_episode": 10,
+      "nf_title_en": "Episode 10",
+      "tmdb_name_en": "Episode 10",
+      "tmdb_air_date": "2015-12-18",
+      "ar_name": "",
+      "ar_overview": "تعدّ \"أيزاوا\" تقريرًا عن الرعاية في الفترة المحيطة بالولادة ضمن المركز لأجل مقالة صحفية، ثم يستمع \"ساكورا\" للمرة الأولى إلى تفاصيل عن مولده من امرأة كانت تعرف والدته.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 64649,
+      "season": 2,
+      "episode": 1,
+      "netflix_episode_id": 81717185,
+      "nf_season": 2,
+      "nf_episode": 1,
+      "nf_title_en": "Episode 1",
+      "tmdb_name_en": "Episode 1",
+      "tmdb_air_date": "2017-10-13",
+      "ar_name": "",
+      "ar_overview": "بعد أن أصبح طبيب نساء وتوليد متمرسًا، يقدّم \"ساكورا\" المساعدة في مشفًى صغير على جزيرة \"أوكونوشيما\"، ثم يعود إلى مركز \"بيرسونا\" ويعاين امرأة حبلى صمّاء.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 64649,
+      "season": 2,
+      "episode": 2,
+      "netflix_episode_id": 81717186,
+      "nf_season": 2,
+      "nf_episode": 2,
+      "nf_title_en": "Episode 2",
+      "tmdb_name_en": "Episode 2",
+      "tmdb_air_date": "2017-10-20",
+      "ar_name": "",
+      "ar_overview": "عندما يتم تشخيص حالة امرأة حبلى بسرطان عنق الرحم، يتعين على الزوجين اتخاذ قرار بإعطاء الأولوية للعلاج أو ولادة الطفل.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 64649,
+      "season": 2,
+      "episode": 3,
+      "netflix_episode_id": 81717187,
+      "nf_season": 2,
+      "nf_episode": 3,
+      "nf_title_en": "Episode 3",
+      "tmdb_name_en": "Episode 3",
+      "tmdb_air_date": "2017-10-27",
+      "ar_name": "",
+      "ar_overview": "ينصح \"ساكورا\" بالولادة عن طريق التخدير فوق الجافية لامرأة حامل تعاني مرضًا في القلب، بينما يخشى الأطباء أن تكون \"سانو\" مصابة باكتئاب ما بعد الولادة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 64649,
+      "season": 2,
+      "episode": 4,
+      "netflix_episode_id": 81717188,
+      "nf_season": 2,
+      "nf_episode": 4,
+      "nf_title_en": "Episode 4",
+      "tmdb_name_en": "Episode 4",
+      "tmdb_air_date": "2017-11-03",
+      "ar_name": "",
+      "ar_overview": "ترغب المرأة التي خضعت لعملية قيصرية في ولادة طبيعية لطفلها الثاني رغم المخاطر المحيطة بالأمر، ويقدّم \"ساكورا\" الدعم لها لكن \"شينوميا\" يعارض الأمر بشدة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 64649,
+      "season": 2,
+      "episode": 5,
+      "netflix_episode_id": 81717189,
+      "nf_season": 2,
+      "nf_episode": 5,
+      "nf_title_en": "Episode 5",
+      "tmdb_name_en": "Episode 5",
+      "tmdb_air_date": "2017-11-10",
+      "ar_name": "",
+      "ar_overview": "بعد النصيحة التي تلقتها امرأة من الأطباء بالبقاء في المشفى بسبب احتمال تعرّضها للولادة المبكرة، تكوّن رابطًا مع امرأة حامل تعاني من الأمر نفسه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 64649,
+      "season": 2,
+      "episode": 6,
+      "netflix_episode_id": 81717190,
+      "nf_season": 2,
+      "nf_episode": 6,
+      "nf_title_en": "Episode 6",
+      "tmdb_name_en": "Episode 6",
+      "tmdb_air_date": "2017-11-17",
+      "ar_name": "",
+      "ar_overview": "تنشأ صداقة بين \"شيمويا\" وسيدة حبلى يتم علاجها في عيادة \"كوهارو\" للنساء والتوليد، لكن المرأة تصاب بسكتة قلبية أثناء نقلها إلى مركز \"بيرسونا\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 64649,
+      "season": 2,
+      "episode": 7,
+      "netflix_episode_id": 81717191,
+      "nf_season": 2,
+      "nf_episode": 7,
+      "nf_title_en": "Episode 7",
+      "tmdb_name_en": "Episode 7",
+      "tmdb_air_date": "2017-11-24",
+      "ar_name": "",
+      "ar_overview": "يشخّص \"ساكورا\" حالة \"كوماتسو\" بأنها مرض رحمي خطير، وينصحها بالتفكير في الخضوع لجراحة استئصال الرحم لمنع إصابتها بسرطان المبيضين.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 64649,
+      "season": 2,
+      "episode": 8,
+      "netflix_episode_id": 81717192,
+      "nf_season": 2,
+      "nf_episode": 8,
+      "nf_title_en": "Episode 8",
+      "tmdb_name_en": "Episode 8",
+      "tmdb_air_date": "2017-12-01",
+      "ar_name": "",
+      "ar_overview": "يمتحن العلاج غير الفعال الذي يقدّمه \"شيراكاوا\" لطفلة حديثة الولادة ثقته المتنامية بنفسه، ويعود \"شينوميا\" إلى مسقط رأسه بعد انهيار والده.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 64649,
+      "season": 2,
+      "episode": 9,
+      "netflix_episode_id": 81717193,
+      "nf_season": 2,
+      "nf_episode": 9,
+      "nf_title_en": "Episode 9",
+      "tmdb_name_en": "Episode 9",
+      "tmdb_air_date": "2017-12-08",
+      "ar_name": "",
+      "ar_overview": "بعد تعرضها للإجهاض للمرة الثالثة، تطلب امرأة علاجها من ضعف الخصوبة. ويُجري \"شينوميا\" عملية قيصرية طارئة نيابةً عن والده.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 64649,
+      "season": 2,
+      "episode": 10,
+      "netflix_episode_id": 81717194,
+      "nf_season": 2,
+      "nf_episode": 10,
+      "nf_title_en": "Episode 10",
+      "tmdb_name_en": "Episode 10",
+      "tmdb_air_date": "2017-12-15",
+      "ar_name": "",
+      "ar_overview": "يتعين على عائلتين اتخاذ قرار بشأن ما يجب فعله حين تُظهر فحوص ما قبل الولادة احتمالية إصابة جنين كل منهما بمتلازمة \"داون\". أمّا آراء الأطباء، فتختلف في ما بينهم.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 64649,
+      "season": 2,
+      "episode": 11,
+      "netflix_episode_id": 81717195,
+      "nf_season": 2,
+      "nf_episode": 11,
+      "nf_title_en": "Episode 11",
+      "tmdb_name_en": "Episode 11",
+      "tmdb_air_date": "2017-12-22",
+      "ar_name": "",
+      "ar_overview": "يتخذ أعضاء فريق مركز \"بيرسونا\" قرارات بشأن مستقبلهم. وتضع صديقة \"كوماتسو\" القديمة مولودها، لكن حالتها تتدهور فجأة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "bumping-mics-with-jeff-ross-and-dave-attell-80216094",
+  "netflix_id": "80216094",
+  "netflix_title_en": "Bumping Mics with Jeff Ross & Dave Attell",
+  "netflix_title_ar": "",
+  "tmdb_tv": 84451,
+  "tmdb_name": "Bumping Mics with Jeff Ross & Dave Attell",
+  "tmdb_popularity": 0.6844,
+  "tmdb_genres": [
+    "Comedy",
+    "Talk"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:06:07+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 3,
+    "disagree": 0,
+    "comparable": 3,
+    "pairs": 3,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 3,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 3,
+    "mapped": 3
+  },
+  "entries": [
+    {
+      "tmdb_tv": 84451,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 80216225,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Friday",
+      "tmdb_name_en": "Friday",
+      "tmdb_air_date": "2018-11-27",
+      "ar_name": "الجمعة",
+      "ar_overview": "يذهب \"جيف\" و\"ديف\" إلى نادي الكوميديا ليسخر كلّ منهما من مظهر الآخر، كما ينتقدان بسخرية المتوفّين مؤخرًا، ويتحدّثان عن آثار تناول الحمّص.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 84451,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 80216226,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Saturday",
+      "tmdb_name_en": "Saturday",
+      "tmdb_air_date": "2018-11-27",
+      "ar_name": "السّبت",
+      "ar_overview": "إنّها ليلة السبت في مدينة نيويورك، لذا فقد حان الوقت لـ\"جيف\" و\"ديف\" أن يفسحا المجال للجرأة مع سيّد البذاءة شخصيًّا، \"غيلبرت غوتفريد\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 84451,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 80216227,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Sunday",
+      "tmdb_name_en": "Sunday",
+      "tmdb_air_date": "2018-11-27",
+      "ar_name": "الأحد",
+      "ar_overview": "بعد رشوة ضيوفهم بالمثلّجات المجانيّة، ينطلق \"جيف\" و\"ديف\" إلى عرضهما الأخير في عطلة نهاية الأسبوع، إذ تُشرف جولتهما التصادميّة على الانتهاء.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

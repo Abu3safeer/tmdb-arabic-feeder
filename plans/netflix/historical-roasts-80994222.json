@@ -1,0 +1,145 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "historical-roasts-80994222",
+  "netflix_id": "80994222",
+  "netflix_title_en": "Historical Roasts",
+  "netflix_title_ar": "",
+  "tmdb_tv": 89755,
+  "tmdb_name": "Historical Roasts",
+  "tmdb_popularity": 1.1155,
+  "tmdb_genres": [
+    "Comedy"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:06:41+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 6,
+    "disagree": 0,
+    "comparable": 6,
+    "pairs": 6,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 6,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 6,
+    "mapped": 6
+  },
+  "entries": [
+    {
+      "tmdb_tv": 89755,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 80994226,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Abraham Lincoln",
+      "tmdb_name_en": "Abraham Lincoln",
+      "tmdb_air_date": "2019-05-27",
+      "ar_name": "أبراهام لينكون",
+      "ar_overview": "يُعدّ \"أبراهام لينكون\" أعظم رؤساء الولايات المتحدة، لذا لا عجب في أن يقرّر \"جيف روس\" السخرية منه بطرق بعيدة كل البعد عن التحضّر، تكريمًا له!",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 89755,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 80994227,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Freddie Mercury",
+      "tmdb_name_en": "Freddie Mercury",
+      "tmdb_air_date": "2019-05-27",
+      "ar_name": "فريدي ميركوري",
+      "ar_overview": "لو كان أسطورة الروك وأيقونة الموسيقى \"فريدي ميركوري\" حيًّا بيننا، لقال: أليس في مقدور أحدكم أن يقتل \"جيف روس\" ويُريحنا من سخريته اللاذعة؟!",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 89755,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 80994228,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Anne Frank",
+      "tmdb_name_en": "Anne Frank",
+      "tmdb_air_date": "2019-05-27",
+      "ar_name": "آن فرانك",
+      "ar_overview": "شاهدوا \"ريتشيل فاينستاين\" وهي تؤدي دور إحدى أكثر الشخصيات التاريخية وقارًا، وتصدّ إهانات عابثة تتلقاها من بعض شخصيات الحرب العالمية الثانية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 89755,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 80994229,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Martin Luther King Jr.",
+      "tmdb_name_en": "Martin Luther King Jr.",
+      "tmdb_air_date": "2019-05-27",
+      "ar_name": "مارتن لوثر كينغ الابن",
+      "ar_overview": "رغم انتصارات \"مارتن لوثر كينغ\"، لكنه لن ينجو من السخرية! يُجسّد أعضاء اللجنة شخصيات أمريكية من أصل أفريقي شهيرة ويسخرون من هذا الرمز الخالد.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 89755,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 80994230,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Cleopatra",
+      "tmdb_name_en": "Cleopatra",
+      "tmdb_air_date": "2019-05-27",
+      "ar_name": "كليوباترا",
+      "ar_overview": "كانت \"كليوباترا\" ملكة من التاريخ الغابر، ولا تزال أسطورتها حية حتى يومنا... يرحب \"جيف\" بشخصيات تاريخية للسخرية من هذه الشخصية الأكثر غموضًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 89755,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 80994231,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "Muhammad Ali",
+      "tmdb_name_en": "Muhammad Ali",
+      "tmdb_air_date": "2019-05-27",
+      "ar_name": "محمد علي",
+      "ar_overview": "تعلّم بطلنا أن يطير كفراشة، ويلسع كنحلة! يتناوب \"جيف\" وأصدقاؤه بلا رحمة على واحد من أعظم الملاكمين على الإطلاق أثناء نزال في أدغال السخرية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

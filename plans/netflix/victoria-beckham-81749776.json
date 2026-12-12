@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "victoria-beckham-81749776",
+  "netflix_id": "81749776",
+  "netflix_title_en": "Victoria Beckham",
+  "netflix_title_ar": "",
+  "tmdb_tv": 262281,
+  "tmdb_name": "Victoria Beckham",
+  "tmdb_popularity": 2.6073,
+  "tmdb_genres": [
+    "Documentary"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:10:31+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 3,
+    "disagree": 0,
+    "comparable": 3,
+    "pairs": 3,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 3,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 3,
+    "mapped": 3
+  },
+  "entries": [
+    {
+      "tmdb_tv": 262281,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81949113,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Who Does She Think She Is?",
+      "tmdb_name_en": "Episode One: Who Does She Think She Is?",
+      "tmdb_air_date": "2025-10-09",
+      "ar_name": "من تظن نفسها؟",
+      "ar_overview": "من مشغلها اللندني، تتأمل \"فيكتوريا\" في صعودها إلى النجومية في عالم البوب، وتتذكّر بداياتها مع \"ديفيد\"... حين كان مصوّرو المشاهير لا ينفكون عن مطاردتهما.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 262281,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81949114,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Kill The WAG",
+      "tmdb_name_en": "Episode Two: Kill the Wag",
+      "tmdb_air_date": "2025-10-09",
+      "ar_name": "اقتلوا زوجة الرياضي",
+      "ar_overview": "حين يلتئم شمل عضوات فرقة \"سبايس غيرلز\" عام 2008، تقرر \"فيكتوريا\" أن مستقبلها يكمن في عالم الأزياء، وأن عليها تغيير صورتها على نحو يمكنها من خلاله ترك بصمتها في هذا المجال.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 262281,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81949115,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Show Day",
+      "tmdb_name_en": "Episode Three: Show Day",
+      "tmdb_air_date": "2025-10-09",
+      "ar_name": "يوم العرض",
+      "ar_overview": "تروي \"فيكتوريا\" كيف أنقذت علامتها التجارية من حافة الانهيار، ومع بدء الشخصيات البارزة في عالم الموضة بالتوافد، هل سيستمر العرض ويخرج إلى النور في ظل أجواء المدينة الملبدة بالغيوم؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

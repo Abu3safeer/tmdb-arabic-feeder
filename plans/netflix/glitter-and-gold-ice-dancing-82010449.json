@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "glitter-and-gold-ice-dancing-82010449",
+  "netflix_id": "82010449",
+  "netflix_title_en": "Glitter & Gold: Ice Dancing",
+  "netflix_title_ar": "",
+  "tmdb_tv": 312046,
+  "tmdb_name": "Glitter & Gold: Ice Dancing",
+  "tmdb_popularity": 2.0427,
+  "tmdb_genres": [
+    "Documentary",
+    "Reality"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:11:00+00:00",
+  "show_match": {
+    "how": "search",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 0,
+    "disagree": 0,
+    "comparable": 0,
+    "pairs": 3,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 3,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 3,
+    "mapped": 3
+  },
+  "entries": [
+    {
+      "tmdb_tv": 312046,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 82040157,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Episode 1",
+      "tmdb_name_en": "Episode 1",
+      "tmdb_air_date": "2026-02-01",
+      "ar_name": "",
+      "ar_overview": "تشتد المنافسة بين \"مادي\" وإيفان\" من جهة، و\"بايبر\" و\"بول\" من جهة أخرى، فيما يفاجئ ثنائي غير متوقع عالم الرقص على الجليد بطموحه لخوض المنافسة في الألعاب الأولمبية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 312046,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 82040158,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Episode 2",
+      "tmdb_name_en": "Episode 2",
+      "tmdb_air_date": "2026-02-01",
+      "ar_name": "",
+      "ar_overview": "يبتكر المتزلجون فقرات مبهرة لمنافسات \"الجائزة الكبرى\". وبعد أن يقدّم \"لورنس\" و\"غيوم\" أداءً جديرًا بالذهبية في \"فرنسا\"، يبقى السؤال: كيف سيكون رد \"مادي\" و\"إيفان\"؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 312046,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 82040159,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Episode 3",
+      "tmdb_name_en": "Episode 3",
+      "tmdb_air_date": "2026-02-01",
+      "ar_name": "",
+      "ar_overview": "يتواجه المرشحون الأفضل في نهائيات \"الجائزة الكبرى\" في \"اليابان\". ومع اقتراب موعد الألعاب الأولمبية الشتوية، مَن سيكون الثنائي المفضّل للفوز بالميدالية الذهبية؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    }
+  ]
+}

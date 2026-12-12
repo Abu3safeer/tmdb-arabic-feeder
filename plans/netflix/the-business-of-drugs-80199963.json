@@ -1,0 +1,146 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "the-business-of-drugs-80199963",
+  "netflix_id": "80199963",
+  "netflix_title_en": "The Business of Drugs",
+  "netflix_title_ar": "",
+  "tmdb_tv": 105305,
+  "tmdb_name": "The Business of Drugs",
+  "tmdb_popularity": 1.7608,
+  "tmdb_genres": [
+    "Documentary",
+    "Crime"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:05:52+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 6,
+    "disagree": 0,
+    "comparable": 6,
+    "pairs": 6,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 6,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 6,
+    "mapped": 6
+  },
+  "entries": [
+    {
+      "tmdb_tv": 105305,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 80199966,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Cocaine",
+      "tmdb_name_en": "Cocaine",
+      "tmdb_air_date": "2020-07-14",
+      "ar_name": "رحلة الكوكايين",
+      "ar_overview": "من الزراعة للتهريب ثم البيع، تتقصّى \"أماريليس فوكس\"، محلّلة استخبارات مركزية سابقة، دورة تجارة الكوكايين الهائلة الربح والمُهلكة بشكل مُقلق.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 105305,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 80199967,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Synthetics",
+      "tmdb_name_en": "Synthetics",
+      "tmdb_air_date": "2020-07-14",
+      "ar_name": "المخدّرات الصناعية",
+      "ar_overview": "رغم الفوائد العلاجية المحتملة لـ\"إم دي إم إيه\"، أحاطت به الشبهات وأصبح غير شرعي، وانضمّ إلى نظائره الصناعية من المخدّرات الشائعة في الحفلات.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 105305,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 80199965,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Heroin",
+      "tmdb_name_en": "Heroin",
+      "tmdb_air_date": "2020-07-14",
+      "ar_name": "طريق الهيروين",
+      "ar_overview": "تسافر \"فوكس\" إلى \"كينيا\"، وتتحدّث إلى أشخاص يرتزقون من العمل في الخطوط الأمامية لأحد أحدث مسارات تهريب الهيروين وأكثرها ربحًا في العالم.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 105305,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 80199968,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Meth",
+      "tmdb_name_en": "Meth",
+      "tmdb_air_date": "2020-07-14",
+      "ar_name": "مخدّر الميثامفيتامين",
+      "ar_overview": "يصل خطر الـ\"ميث\" العالمي إلى \"ميانمار\"، حيث ساهم التاريخ، مع التعقيدات السياسية، في جعلها منطقة أساسية في \"جنوب شرق آسيا\" للإنتاج والتوزيع.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 105305,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 80199964,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Cannabis",
+      "tmdb_name_en": "Cannabis",
+      "tmdb_air_date": "2020-07-14",
+      "ar_name": "الحشيش",
+      "ar_overview": "رغم تقنين بيع الحشيش في \"كاليفورنيا\"، لا تزال ثمانون بالمئة تقريبًا من مبيعات ما تنتجه الولاية تتمّ في السوق السوداء، وتتقصى \"فوكس\" سبب ذلك.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 105305,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 80199969,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "Opioids",
+      "tmdb_name_en": "Opioids",
+      "tmdb_air_date": "2020-07-14",
+      "ar_name": "أزمة المسكّنات الأفيونية",
+      "ar_overview": "تتقصّى \"فوكس\" حول استمرار الأوكسيكودون المسبب للإدمان بشدة في إحداث آثار مدمرة في \"أمريكا\" بشكل غير مسبوق، بل ودفع المدمنين لتعاطي الهيروين.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

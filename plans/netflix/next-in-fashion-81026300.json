@@ -1,0 +1,397 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "next-in-fashion-81026300",
+  "netflix_id": "81026300",
+  "netflix_title_en": "Next in Fashion",
+  "netflix_title_ar": "",
+  "tmdb_tv": 98805,
+  "tmdb_name": "Next in Fashion",
+  "tmdb_popularity": 5.6744,
+  "tmdb_genres": [
+    "Reality"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:07:03+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 20,
+    "disagree": 0,
+    "comparable": 20,
+    "pairs": 20,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 20,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 20,
+    "mapped": 20
+  },
+  "entries": [
+    {
+      "tmdb_tv": 98805,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81053089,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Red Carpet",
+      "tmdb_name_en": "Red Carpet",
+      "tmdb_air_date": "2020-01-29",
+      "ar_name": "السجادة الحمراء",
+      "ar_overview": "أبدِع لتتميّز! يتنافس ثمانية عشر مصممًا لتنسيق إطلالة مبهرة للسجادة الحمراء، فهل يقدّمون لـ\"مونيك لولييه\" و\"إيفا تشن\" أزياء ساحرة أم مبتذلة؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 98805,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81053090,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Prints & Patterns",
+      "tmdb_name_en": "Prints & Patterns",
+      "tmdb_air_date": "2020-01-29",
+      "ar_name": "الألوان والأنماط",
+      "ar_overview": "هل يحلّق بك إبداعك إلى عالم الشهرة أم يعود بك إلى بداياتك؟ يبدع المصمّمون في دمج ألوان وأنماط تعبّر عن تراثهم أمام المُحكّم \"برابل غرانغ\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 98805,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81053091,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "The Suit",
+      "tmdb_name_en": "The Suit",
+      "tmdb_air_date": "2020-01-29",
+      "ar_name": "البدلة",
+      "ar_overview": "بعد تكليفهم بمهمة تصميم بدلة أنيقة في يوم ونصف، يسارع المتسابقون للتميّز بأفكارهم لإبهار المُحكّم \"فيليب ليم\"... رغم الحادث الدامي الذي وقع!",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 98805,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81053092,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Streetwear",
+      "tmdb_name_en": "Streetwear",
+      "tmdb_air_date": "2020-01-29",
+      "ar_name": "أزياء الشارع",
+      "ar_overview": "جولة تلتقي فيها التصاميم الحضرية بمستوًى مبتكر من أزياء الشارع، ولكن إياك وأن تخيّب ظنّ التوقّعات الكبيرة أمام المحكّمة \"كيربي جين رايموند\"!",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 98805,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 81053093,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Underwear",
+      "tmdb_name_en": "Underwear",
+      "tmdb_air_date": "2020-01-29",
+      "ar_name": "ملابس داخلية",
+      "ar_overview": "بعد إنهاء حلقة مؤثرة، يعود المتسابقون ويبدعون في تصميم الملابس المثيرة والملابس الداخلية لتقديمها أمام المحكّمة العارضة \"أدريانا ليما\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 98805,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 81053094,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "Rock",
+      "tmdb_name_en": "Rock",
+      "tmdb_air_date": "2020-01-29",
+      "ar_name": "أزياء روك آند رول",
+      "ar_overview": "يحدّد أسلوب \"الثقافة القوطية\" و\"غرانج\" و\"البانك\" في تصميم الجلد والفراء الصناعي الفاخر مدى التميّز والإبداع أمام \"كريستوفر كين\" و\"بيث ديتو\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 98805,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 81053095,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "Activewear",
+      "tmdb_name_en": "Activewear",
+      "tmdb_air_date": "2020-01-29",
+      "ar_name": "أزياء رياضية",
+      "ar_overview": "يستدعي تغيير كبير اتخاذ خطوات هامة حين يصمم المتسابقون أزياء رياضية مناسبة للتمارين والحياة اليومية أمام المحكّمة \"جوزفين أبرغ\" من \"أديداس\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 98805,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 81053096,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "Military",
+      "tmdb_name_en": "Military",
+      "tmdb_air_date": "2020-01-29",
+      "ar_name": "أزياء عسكرية",
+      "ar_overview": "تتسارع عقارب الساعة والكل منخرط في عمله، إذ يصمم المتسابقون إطلالة بالزي العسكري للضيفين \"ماكسويل أوزبورن\" و\"دا وي تشاو\" من \"بابليك سكول\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 98805,
+      "season": 1,
+      "episode": 9,
+      "netflix_episode_id": 81053097,
+      "nf_season": 1,
+      "nf_episode": 9,
+      "nf_title_en": "Denim",
+      "tmdb_name_en": "Denim",
+      "tmdb_air_date": "2020-01-29",
+      "ar_name": "من أقمشة الدنيم",
+      "ar_overview": "تتبنّى المسابقة في النصف النهائي خطًا كلاسيكيًا لتصميم أقمشة الدنيم، ويتعيّن على آخر أربعة متسابقين بذل قصارى جهدهم لإبهار \"تومي هيلفيغر\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 98805,
+      "season": 1,
+      "episode": 10,
+      "netflix_episode_id": 81127427,
+      "nf_season": 1,
+      "nf_episode": 10,
+      "nf_title_en": "The Finale",
+      "tmdb_name_en": "The Finale",
+      "tmdb_air_date": "2020-01-29",
+      "ar_name": "المرحلة النهائية",
+      "ar_overview": "يصمم المتسابقان في المرحلة النهائية مجموعة تضم عشر إطلالات في ثلاثة أيام فقط، لكن بعد كل تلك التحديات والانفعالات، من يحمل لقب \"نجم الموضة\"؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 98805,
+      "season": 2,
+      "episode": 1,
+      "netflix_episode_id": 81567044,
+      "nf_season": 2,
+      "nf_episode": 1,
+      "nf_title_en": "Royalty",
+      "tmdb_name_en": "Royalty",
+      "tmdb_air_date": "2023-03-03",
+      "ar_name": "الملكية",
+      "ar_overview": "يتخذ اثنا عشر مصممًا مواقعهم في غرفة العمل ليبتكروا تصاميمَ تحمل طابعًا ملكيًا، أملًا في الفوز والتتويج من قبل أيقونة الموضة \"دوناتيلا فيرساتشي\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 98805,
+      "season": 2,
+      "episode": 2,
+      "netflix_episode_id": 81567045,
+      "nf_season": 2,
+      "nf_episode": 2,
+      "nf_title_en": "Wear the Earth",
+      "tmdb_name_en": "Wear The Earth",
+      "tmdb_air_date": "2023-03-03",
+      "ar_name": "ارتداء الأرض",
+      "ar_overview": "يتفتح خيال الفرق فتبدع تصاميمَ حية تزخر بالأزهار والنباتات، لتعرضها أمام الحَكَمة والعارضة الشهيرة \"هيلينا كريستينسين\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 98805,
+      "season": 2,
+      "episode": 3,
+      "netflix_episode_id": 81567046,
+      "nf_season": 2,
+      "nf_episode": 3,
+      "nf_title_en": "Thrift",
+      "tmdb_name_en": "Thrift",
+      "tmdb_air_date": "2023-03-03",
+      "ar_name": "ملابس مستعملة",
+      "ar_overview": "في هذا التحدي العاصف، ليس أمام المصممين سوى أربع ساعات ليقدموا تصاميم جديدة شُكّلت من ملابس قديمة، أمام ضيفة لجنة التحكيم، والمؤثرة على وسائل التواصل الاجتماعي، \"إيما تشامبرلين\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 98805,
+      "season": 2,
+      "episode": 4,
+      "netflix_episode_id": 81567047,
+      "nf_season": 2,
+      "nf_episode": 4,
+      "nf_title_en": "Childhood",
+      "tmdb_name_en": "Childhood",
+      "tmdb_air_date": "2023-03-03",
+      "ar_name": "الطفولة",
+      "ar_overview": "خلال تحدٍّ تتولى تحكيمه المصممة \"إيزابيل مارانت\"، يتبين أن ابتكار إطلالات للبالغين، يتم استلهامها من صور طفولتهم، يعد عملًا مهيّجًا للعواطف بالنسبة لبعض المتسابقين.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 98805,
+      "season": 2,
+      "episode": 5,
+      "netflix_episode_id": 81567048,
+      "nf_season": 2,
+      "nf_episode": 5,
+      "nf_title_en": "Collaboration",
+      "tmdb_name_en": "Collaboration",
+      "tmdb_air_date": "2023-03-03",
+      "ar_name": "التعاون",
+      "ar_overview": "ينقسم المصممون إلى ثنائيات ليبهروا بتصاميمهم \"أوليفيير روستانغ\"، الرجل من وراء علامة \"بالمين\"، وليدركوا أن من شأن الانسجام الإبداعي إنجاح أو إفشال أي عمل مشترك.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 98805,
+      "season": 2,
+      "episode": 6,
+      "netflix_episode_id": 81567049,
+      "nf_season": 2,
+      "nf_episode": 6,
+      "nf_title_en": "Met Gala",
+      "tmdb_name_en": "Met Gala",
+      "tmdb_air_date": "2023-03-03",
+      "ar_name": "ميت غالا",
+      "ar_overview": "عزفًا على أوتار التكلف، يعرض المصممون أزياء يغلب عليها طابع المبالغة، وتليق بسجادة حفل \"ميت غالا\" الحمراء، أمام ضيفة لجنة التحكيم \"بيلا حديد\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 98805,
+      "season": 2,
+      "episode": 7,
+      "netflix_episode_id": 81567050,
+      "nf_season": 2,
+      "nf_episode": 7,
+      "nf_title_en": "Swimwear",
+      "tmdb_name_en": "Swimwear",
+      "tmdb_air_date": "2023-03-03",
+      "ar_name": "ملابس السباحة",
+      "ar_overview": "تغوص مجموعات ثنائية من المتسابقين في تحدٍّ سريع يتمحور حول ملابس السباحة، حيث تصنع كل مجموعة بدلتين لإبهار العارضة والمصممة \"كانديس سوانابول\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 98805,
+      "season": 2,
+      "episode": 8,
+      "netflix_episode_id": 81567051,
+      "nf_season": 2,
+      "nf_episode": 8,
+      "nf_title_en": "Everything Old Is New",
+      "tmdb_name_en": "Everything Old Is New",
+      "tmdb_air_date": "2023-03-03",
+      "ar_name": "كل شيء قديم هو جديد",
+      "ar_overview": "يطلق \"تان\" و\"جيجي\" العنان لآلة الزمن خاصتهما، فيرسلان المصممين إلى العقود السابقة، ليستلهموا إطلالات حديثة من الماضي... وتتولى \"هيلي بيبر\" مهمة التحكيم.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 98805,
+      "season": 2,
+      "episode": 9,
+      "netflix_episode_id": 81617386,
+      "nf_season": 2,
+      "nf_episode": 9,
+      "nf_title_en": "Transformation",
+      "tmdb_name_en": "Transformation",
+      "tmdb_air_date": "2023-03-03",
+      "ar_name": "التحوّل",
+      "ar_overview": "يبذل المتأهلون الأربعة قصارى جهدهم لتصميم أزياء اثنين في واحد، والتي يمكن أن تتحول إلى تصميم مختلف في لمح البصر، بتحكيم من الممثلة \"آشلي بارك\" من مسلسل \"إميلي في باريس\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 98805,
+      "season": 2,
+      "episode": 10,
+      "netflix_episode_id": 81617387,
+      "nf_season": 2,
+      "nf_episode": 10,
+      "nf_title_en": "The Finale",
+      "tmdb_name_en": "The Finale",
+      "tmdb_air_date": "2023-03-03",
+      "ar_name": "المرحلة النهائية",
+      "ar_overview": "يحظى الثلاثة المتأهلون بفرصة استعراض مواهبهم وقدراتهم الفنية بمجموعة كاملة من التصاميم الجديدة… لكنّ أحدهم فقط سيكون الفائز.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

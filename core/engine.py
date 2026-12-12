@@ -132,8 +132,9 @@ class Editor:
     """Wraps a logged-in Playwright context; pacing = fixed pause AFTER each finished save."""
 
     def __init__(self, ctx, synced, lang="ar-SA", min_delay=3.0, max_delay=3.0, deadline=None,
-                 on_save=None, max_episodes=0):
+                 on_save=None, max_episodes=0, synced_path=None):
         self.ctx, self.synced, self.lang = ctx, synced, lang
+        self.synced_path = synced_path  # None -> state/synced.json (Crunchyroll); Netflix uses its own file
         self.min_delay, self.max_delay = min_delay, max(max_delay, min_delay)
         self.deadline, self.on_save, self.max_episodes = deadline, on_save, max_episodes
         self.rate_limited = False
@@ -183,7 +184,10 @@ class Editor:
                 self.consecutive += 1
                 log.error("FAILED S%sE%s: %s", p["s"], p["n"], (res or {}).get("error"))
             self.synced["episodes"][p["key"]] = rec
-            save_synced(self.synced)
+            if self.synced_path:
+                save_json(self.synced_path, self.synced)
+            else:
+                save_synced(self.synced)
             if self.on_save:
                 self.on_save(p, rec)
             if self.consecutive >= 3:

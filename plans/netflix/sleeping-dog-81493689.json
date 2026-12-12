@@ -1,0 +1,147 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "sleeping-dog-81493689",
+  "netflix_id": "81493689",
+  "netflix_title_en": "Sleeping Dog",
+  "netflix_title_ar": "",
+  "tmdb_tv": 226772,
+  "tmdb_name": "Sleeping Dog",
+  "tmdb_popularity": 4.2584,
+  "tmdb_genres": [
+    "Crime",
+    "Mystery",
+    "Drama"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:09:12+00:00",
+  "show_match": {
+    "how": "search",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 6,
+    "disagree": 0,
+    "comparable": 6,
+    "pairs": 6,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 6,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 6,
+    "mapped": 6
+  },
+  "entries": [
+    {
+      "tmdb_tv": 226772,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81577948,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Startled",
+      "tmdb_name_en": "Startled",
+      "tmdb_air_date": "2023-06-22",
+      "ar_name": "حالة ذهول",
+      "ar_overview": "يثير موت سجين تساؤلات مرتبطة بقضية قتل مغلقة، مما يدفع المحقق السابق \"مايك أطلس\" والمدّعية العامة \"يولي أندرغاست\" إلى البحث عن الإجابات.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 226772,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81577949,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Surprise!",
+      "tmdb_name_en": "Surprise!",
+      "tmdb_air_date": "2023-06-22",
+      "ar_name": "مفاجأة!",
+      "ar_overview": "بينما يحقق \"توم\" في قضية قتل جديدة تثير القلق، تحاول \"يولي\" و\"مايك\" جمع الأدلة التي بحوزة كل منهما. ويتواصل \"يواكيم\" مع \"تينكا\" في محاولة للوصول إلى \"مايك\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 226772,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81577950,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Connecting",
+      "tmdb_name_en": "Connecting",
+      "tmdb_air_date": "2023-06-22",
+      "ar_name": "التواصل",
+      "ar_overview": "تضع مناورة يائسة شخصية عزيزة على \"مايك\" في طريق الأذى. وتواجه \"يولي\" و\"مايك\" شكوكًا في سعيهما إلى معرفة حقيقة مقتل القاضي \"هيرس\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 226772,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81577951,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Chez Amis",
+      "tmdb_name_en": "Chez Amis",
+      "tmdb_air_date": "2023-06-22",
+      "ar_name": "بيت الصداقة",
+      "ar_overview": "بعد التعرض لصدمة مروعة تهز كيانها، تثق \"يولي\" بصديق وتكتشف صلة رئيسية. ويجد \"لوك\" نفسه محل شك، في حين تتخيل \"بريتني\" حياة جديدة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 226772,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 81577952,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Digging Deep",
+      "tmdb_name_en": "Digging Deep",
+      "tmdb_air_date": "2023-06-22",
+      "ar_name": "التوغّل في الأعماق",
+      "ar_overview": "يتمرّد \"توم\" و\"يولي\" على قرار \"كورينا\". ويدفع تغيير مفاجئ \"مايك\" إلى التفكير في مستقبله، بينما يستحضر تحقيقه أشباحًا من الماضي.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 226772,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 81577953,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "Confessions",
+      "tmdb_name_en": "Confessions",
+      "tmdb_air_date": "2023-06-22",
+      "ar_name": "الاعترافات",
+      "ar_overview": "يوجّه اعتراف صادم \"مايك\" و\"يولي\" نحو الحقيقة، لكن هل لديهما ما يكفي من الوقت لإيقاف قاتل يحركه هدف واحد عن الإيقاع بضحية أخرى؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

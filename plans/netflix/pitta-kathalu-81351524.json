@@ -1,0 +1,109 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "pitta-kathalu-81351524",
+  "netflix_id": "81351524",
+  "netflix_title_en": "Pitta Kathalu",
+  "netflix_title_ar": "",
+  "tmdb_tv": 119237,
+  "tmdb_name": "Pitta Kathalu",
+  "tmdb_popularity": 2.482,
+  "tmdb_genres": [
+    "Drama"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:08:35+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 4,
+    "disagree": 0,
+    "comparable": 4,
+    "pairs": 4,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 4,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 4,
+    "mapped": 4
+  },
+  "entries": [
+    {
+      "tmdb_tv": 119237,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81351718,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Ramula",
+      "tmdb_name_en": "Ramula",
+      "tmdb_air_date": "2021-02-19",
+      "ar_name": "رامولا",
+      "ar_overview": "يجنّ جنون امرأة شابّة بسبب إحجام حبيبها عن الالتزام بوعوده تجاهها، فتَقبل المساعدة من سياسية لديها مخطّط خطير… ولُعبة السياسة لا قلب لها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 119237,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81351719,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Meera",
+      "tmdb_name_en": "Meera",
+      "tmdb_air_date": "2021-02-19",
+      "ar_name": "ميرا",
+      "ar_overview": "بعد قراءة مقتطفات من كتابات زوجته الروائية، تزداد شكوك الزوج المتحكّم حول خيانتها المحتملة… فهل كتبت قدرها بيدها؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 119237,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81351720,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "xLife",
+      "tmdb_name_en": "xLife",
+      "tmdb_air_date": "2021-02-19",
+      "ar_name": "منصة إكس لايف",
+      "ar_overview": "يتجاهل مؤسس متحجّر القلب لشركة واقع افتراضي التحذيرات التي تفيد بأنّ منتجه يدمّر الحبّ… إلى أن يأتي اليوم وتأسر إحدى الموظّفات قلبه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 119237,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81351717,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Pinky",
+      "tmdb_name_en": "Pinky",
+      "tmdb_air_date": "2021-02-19",
+      "ar_name": "بينكي",
+      "ar_overview": "سرعان ما تنكشف الخبايا المعقّدة لعلاقة عاطفية خارج إطار الزواج حين يتداخل واقع كلا الطرفين مع علاقتهما السرّية… فما مصيرهما؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

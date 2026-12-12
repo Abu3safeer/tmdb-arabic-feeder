@@ -1,0 +1,326 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "toon-81064730",
+  "netflix_id": "81064730",
+  "netflix_title_en": "Toon",
+  "netflix_title_ar": "",
+  "tmdb_tv": 81679,
+  "tmdb_name": "Toon",
+  "tmdb_popularity": 4.7625,
+  "tmdb_genres": [
+    "Comedy",
+    "Drama"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:07:20+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 16,
+    "disagree": 0,
+    "comparable": 16,
+    "pairs": 16,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 16,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 16,
+    "mapped": 16
+  },
+  "entries": [
+    {
+      "tmdb_tv": 81679,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81065344,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Party",
+      "tmdb_name_en": "Party",
+      "tmdb_air_date": "2016-04-22",
+      "ar_name": "حفل",
+      "ar_overview": "يصادف اليوم عيد ميلاد \"تون\"، وكلّ ما يريد القيام به هوالاستمتاع بلعبة فيديو جديدة، ولكن يبدو أن أخته تعدّ مفاجأة كبيرة للاحتفال بهذا اليوم.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 81679,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81065345,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Talk",
+      "tmdb_name_en": "Talk",
+      "tmdb_air_date": "2016-04-22",
+      "ar_name": "حوار",
+      "ar_overview": "بعد انتشار أغنيته المرتجلة، يُدعى \"تون\" ليحلّ ضيفًا على برنامج حواري، وتلتقي \"إيليز\"، مديرة أعماله الحاليّة، صدفةً بإحدى منافساتها السابقات.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 81679,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81065346,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Deadline",
+      "tmdb_name_en": "Deadline",
+      "tmdb_air_date": "2016-04-22",
+      "ar_name": "الموعد النهائي",
+      "ar_overview": "يوشك الوقت على الانتهاء، ولم يتبقَ أمام \"تون\" و\"نينا\" إلا يوم واحد فقط لإقناع شركة تسجيل بعملهما من خلال كتابة وتلحين أغنية جديدة كليًّا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 81679,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81065347,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Music Video",
+      "tmdb_name_en": "Music Video",
+      "tmdb_air_date": "2016-04-22",
+      "ar_name": "فيديو موسيقي",
+      "ar_overview": "يحصل سوء فهم كبير حول رؤية \"تون\" للمقطع الموسيقي المصوّر، ويُحبَط الجميع بسبب ذلك... ولا يزيد طلاء الجسم الأبيض الأمور إلا سوءًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 81679,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 81065348,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Nieuwegein",
+      "tmdb_name_en": "Nieuwegein",
+      "tmdb_air_date": "2016-04-22",
+      "ar_name": "يوم في نيوخاين",
+      "ar_overview": "يشعر \"تون\" بحرج شديد حين تظنّ امرأة أنّه الرجل المرتقب لموعدها الغرامي الأوّل، وتتحرّى \"نينا\" سبب اهتمام حبيبها السابق بصورها على الإنترنت.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 81679,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 81065349,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "Condolences",
+      "tmdb_name_en": "Condolences",
+      "tmdb_air_date": "2016-04-22",
+      "ar_name": "تعازي",
+      "ar_overview": "يشترك \"تون\" و\"نينا\" في فيديو خاصّ من أجل جمع التبرّعات. وفي وقت لاحق، يحضران جنازة لأحد معجبيه لا تخلو من المواقف المُحرجة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 81679,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 81065350,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "Jury",
+      "tmdb_name_en": "Jury",
+      "tmdb_air_date": "2016-04-22",
+      "ar_name": "لجنة الحكام",
+      "ar_overview": "يُطلَب من \"تون\" المشاركة كحكم ضيف في برنامج عرض لمواهب الـ\"دي جيه\". ورغم أنّها فرصة رائعة للشهرة، لكنه ليس خبيرًا بموسيقى الرقص الإلكترونية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 81679,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 81065351,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "Finale",
+      "tmdb_name_en": "Finale",
+      "tmdb_air_date": "2016-04-22",
+      "ar_name": "في الختام",
+      "ar_overview": "من المقرّر أن يؤدي \"تون\" عرضًا قد يجعل منه ومن أخته \"نينا\" نجمين عالميين، إلّا أنّ حقيقةً واحدةً تقضّ مضجعه، فهو لا يسعى للشهرة إطلاقًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 81679,
+      "season": 2,
+      "episode": 1,
+      "netflix_episode_id": 81065352,
+      "nf_season": 2,
+      "nf_episode": 1,
+      "nf_title_en": "A Palace of Mold",
+      "tmdb_name_en": "A Palace of Mold",
+      "tmdb_air_date": "2017-05-26",
+      "ar_name": "قصر وهمي",
+      "ar_overview": "تطلب \"إيليز\" من \"تون\" وضع ألعاب الفيديو جانبًا والسفر إلى \"برلين\" للتحدث إلى \"نينا\" التي أصبحت مشهورة وطائشة في تصرفاتها الخارجة عن السيطرة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 81679,
+      "season": 2,
+      "episode": 2,
+      "netflix_episode_id": 81065353,
+      "nf_season": 2,
+      "nf_episode": 2,
+      "nf_title_en": "Fishtank Manager Legends",
+      "tmdb_name_en": "Fishtank Manager Legends",
+      "tmdb_air_date": "2017-05-26",
+      "ar_name": "أساطير لعبة مدير حوض السمك",
+      "ar_overview": "طمعًا للاستفادة من شعبية شقيقها بين لاعبي ألعاب الحاسوب، تأخذ \"إيليز\" \"تون\" إلى واحد من نشاطاتهم، حيث يكوّن علاقات غير متوقّعة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 81679,
+      "season": 2,
+      "episode": 3,
+      "netflix_episode_id": 81065354,
+      "nf_season": 2,
+      "nf_episode": 3,
+      "nf_title_en": "Dinner With Friends",
+      "tmdb_name_en": "Dinner With Friends",
+      "tmdb_air_date": "2017-05-26",
+      "ar_name": "عشاء مع الأصدقاء",
+      "ar_overview": "رُغم أنه لا يعرف الطهي ولا يملك أيّ أصدقاء، يقيم \"تون\" حفل عشاء في محاولة منه لخداع \"بيكي\"، وليوهمها أنّه يستمتع بحياة رائعة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 81679,
+      "season": 2,
+      "episode": 4,
+      "netflix_episode_id": 81065355,
+      "nf_season": 2,
+      "nf_episode": 4,
+      "nf_title_en": "Open Your Potential",
+      "tmdb_name_en": "Open Your Potential",
+      "tmdb_air_date": "2017-05-26",
+      "ar_name": "طور قدراتك",
+      "ar_overview": "يتشوّق \"روبي\" كثيرًا للتحدث في ندوة تحفيزية، فيما يتوق \"تون\" و\"بيكي\" إلى الهرب، ويشعر عازف الغيتار في فرقة \"نينا\" بالسوء حيال توجّه الفرقة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 81679,
+      "season": 2,
+      "episode": 5,
+      "netflix_episode_id": 81065356,
+      "nf_season": 2,
+      "nf_episode": 5,
+      "nf_title_en": "Eighty",
+      "tmdb_name_en": "Eighty",
+      "tmdb_air_date": "2017-05-26",
+      "ar_name": "80 سنة",
+      "ar_overview": "يجني \"تون\" ثمار النجاح، بعد انتشار مدوّنة فيديو \"بيكي\" بشكل واسع، و يمرّ \"تون\" لحضور حفل عيد ميلاد إحدى جاراته، وتنهار فرقة \"نينا\" وتتفكّك.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 81679,
+      "season": 2,
+      "episode": 6,
+      "netflix_episode_id": 81065357,
+      "nf_season": 2,
+      "nf_episode": 6,
+      "nf_title_en": "Bachelor party",
+      "tmdb_name_en": "Bachelor Party",
+      "tmdb_air_date": "2017-05-26",
+      "ar_name": "حفل توديع العزوبيّة",
+      "ar_overview": "يجد \"تون\" صعوبة بالغة في إضفاء جوّ من الإثارة والمتعة على حياته كونه نجم تلفزيون الواقع، فيما يُنظّم \"روبي\" حفل توديع العزوبية لـ\"ديلن\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 81679,
+      "season": 2,
+      "episode": 7,
+      "netflix_episode_id": 81065358,
+      "nf_season": 2,
+      "nf_episode": 7,
+      "nf_title_en": "Premiere",
+      "tmdb_name_en": "Premiere",
+      "tmdb_air_date": "2017-05-26",
+      "ar_name": "العرض الأول",
+      "ar_overview": "تحدث مواجهة مُربكة وغير مريحة بين \"تون\" و\"نينا\" أثناء اختلاطهما مع الآخرين في العرض الأوّل لفيلم \"الترحيل\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 81679,
+      "season": 2,
+      "episode": 8,
+      "netflix_episode_id": 81065359,
+      "nf_season": 2,
+      "nf_episode": 8,
+      "nf_title_en": "Bunnik",
+      "tmdb_name_en": "Bunnik",
+      "tmdb_air_date": "2017-05-26",
+      "ar_name": "بونيك",
+      "ar_overview": "ينزوي \"تون\" و\"نينا\" في \"بونيك\" غافلين عن الأحداث الخارجية، فيما يناقش العامّة في كل أرجاء البلاد نوايا \"تون\" وما إذا كان معتلًّا اجتماعيًّا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

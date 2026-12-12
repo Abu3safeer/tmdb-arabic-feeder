@@ -1,0 +1,128 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "akka-the-protectors-81772075",
+  "netflix_id": "81772075",
+  "netflix_title_en": "Akka: The Protectors",
+  "netflix_title_ar": "",
+  "tmdb_tv": 243555,
+  "tmdb_name": "Akka",
+  "tmdb_popularity": 7.1163,
+  "tmdb_genres": [
+    "Drama",
+    "Crime"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:10:39+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 0.35
+  },
+  "episode_match": {
+    "agree": 5,
+    "disagree": 0,
+    "comparable": 5,
+    "pairs": 5,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 5,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 5,
+    "mapped": 5
+  },
+  "entries": [
+    {
+      "tmdb_tv": 243555,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 82006998,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "The Sisterhood",
+      "tmdb_name_en": "The Sisterhood",
+      "tmdb_air_date": "2026-10-30",
+      "ar_name": "الأُخوَّة النسائية",
+      "ar_overview": "بعد أن أجّجت غضب أمهات العشائر في \"بيرنورو\"، تبحث \"رودرا\" الجسورة عن أحد معارفها القدامى، وتشرع في تنفيذ خطة للسيطرة على العشيرة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 243555,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 82006999,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Wounds and Scars",
+      "tmdb_name_en": "Wounds and Scars",
+      "tmdb_air_date": "2026-10-30",
+      "ar_name": "جروح وندوب",
+      "ar_overview": "تتعرّض \"بافاني\" لضربة قاصمة تدفعها إلى الانتقام، فيما تحشد \"رودرا\" مهمّشي \"بيرنورو\" وترسّخ حراكها الذي يشكل تحدّيًا متناميًا لحكّامها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 243555,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 82007000,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "A Challenge Wrapped in Blood",
+      "tmdb_name_en": "A Challenge Wrapped in Blood",
+      "tmdb_air_date": "2026-10-30",
+      "ar_name": "تحد مغلّف بالدماء",
+      "ar_overview": "بينما تكسب \"رودرا\" تأييد القرويين المحليين وتوسّع نطاق نفوذها، يثير موطئ القدم الذي ثبّتته لنفسها قلق عشيرة الأم الحاكمة \"بافاني\"... التي تبدأ بكشف صلتها بـ\"بيرنورو\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 243555,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 82007001,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "A Heart Turned",
+      "tmdb_name_en": "A Heart Turned",
+      "tmdb_air_date": "2026-10-30",
+      "ar_name": "قلب تغيّر",
+      "ar_overview": "بينما تعلن \"بافاني\" نصرها المبكر، تقلب استراتيجية \"رودرا\" الموازين رأسًا على عقب... ممّا يغرق العشيرة في حمام دم وخيانة تضعف نفوذها على نحو ممنهج.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 243555,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 82007002,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "A Queen for All",
+      "tmdb_name_en": "A Queen for All",
+      "tmdb_air_date": "2026-10-30",
+      "ar_name": "ملكة للجميع",
+      "ar_overview": "بينما يطفو ماضي \"بيرنورو\" الدفين على السطح، يندلع صِدام مدوٍّ حين تتحالف \"رودرا\" مع رجال متمرّدين لتقويض سلطة \"بافاني\" وتدمير إرثها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

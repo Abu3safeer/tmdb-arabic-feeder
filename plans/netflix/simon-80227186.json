@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "simon-80227186",
+  "netflix_id": "80227186",
+  "netflix_title_en": "Simon",
+  "netflix_title_ar": "",
+  "tmdb_tv": 79888,
+  "tmdb_name": "Simon",
+  "tmdb_popularity": 7.4072,
+  "tmdb_genres": [
+    "Animation",
+    "Kids",
+    "Family",
+    "Comedy"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:06:20+00:00",
+  "show_match": {
+    "how": "search",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 3,
+    "disagree": 0,
+    "comparable": 3,
+    "pairs": 3,
+    "method": "english_title"
+  },
+  "stats": {
+    "to_fill": 3,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 26,
+    "mapped": 3
+  },
+  "entries": [
+    {
+      "tmdb_tv": 79888,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 80227189,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "In The Aeroplane / Tomatoes",
+      "tmdb_name_en": "Tomatoes",
+      "tmdb_air_date": "2016-12-20",
+      "ar_name": "في الطائرة \\ الطماطم",
+      "ar_overview": "يستقلّ \"سايمون\" وأخوه الصغير طائرة في أوّل رحلة لهما، ويخبر الجدُّ \"سايمون\" و\"غاسبارد\" كلّ شيء عن جنِّيّ الطماطم.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 79888,
+      "season": 1,
+      "episode": 48,
+      "netflix_episode_id": 80227191,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Nits / Snowballs",
+      "tmdb_name_en": "Snowballs",
+      "tmdb_air_date": "2017-09-05",
+      "ar_name": "القمل \\ كرات الثلج",
+      "ar_overview": "يا للهول! لقد أصيب صديق \"سايمون\" بالحكاك في فروة رأسه في المدرسة، كما يبني \"سايمون\" و\"لو\" رجل ثلج في الباحة الخلفيّة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 79888,
+      "season": 1,
+      "episode": 50,
+      "netflix_episode_id": 80227198,
+      "nf_season": 1,
+      "nf_episode": 11,
+      "nf_title_en": "I'm The Champion / Mr. Sticky Glue",
+      "tmdb_name_en": "The Champ!",
+      "tmdb_air_date": "2017-09-06",
+      "ar_name": "أنا البطل \\ السيّد مُلتصق",
+      "ar_overview": "يتنافس \"سايمون\" و\"غاسبارد\" في مجموعة من الألعاب المتنوّعة، ويرغب \"غاسبارد\" في ملازمة أخيه الكبير طوال الوقت.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

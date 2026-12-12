@@ -1,0 +1,722 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "atypical-80117540",
+  "netflix_id": "80117540",
+  "netflix_title_en": "Atypical",
+  "netflix_title_ar": "",
+  "tmdb_tv": 71578,
+  "tmdb_name": "Atypical",
+  "tmdb_popularity": 24.6335,
+  "tmdb_genres": [
+    "Drama",
+    "Comedy"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:05:16+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 38,
+    "disagree": 0,
+    "comparable": 38,
+    "pairs": 38,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 38,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 38,
+    "mapped": 38
+  },
+  "entries": [
+    {
+      "tmdb_tv": 71578,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 80117462,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Antarctica",
+      "tmdb_name_en": "Antarctica",
+      "tmdb_air_date": "2017-08-11",
+      "ar_name": "أنتاركتيكا",
+      "ar_overview": "يبحث \"سام\" عن نصائح للمواعدة ويختبرها عمليًا لرغبته في الحصول على حبيبة، بينما يتعين على والدته \"إلسا\" المُحافِظة أن تتعلّم غضّ النظر.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71578,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 80117463,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "A Human Female",
+      "tmdb_name_en": "A Human Female",
+      "tmdb_air_date": "2017-08-11",
+      "ar_name": "أنثى بشرية",
+      "ar_overview": "حين يعرف \"سام\" بارتباط فتاته، يساعده \"دوغ\" في التودد إليها، وتعود \"إلسا\" إلى الحانة بسبب بطاقة ائتمان، وتسمع \"كيسي\" شائعات عن \"إيفان\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71578,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 80117464,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Julia Says",
+      "tmdb_name_en": "Julia Says",
+      "tmdb_air_date": "2017-08-11",
+      "ar_name": "هذا ما تقوله \"جوليا\"",
+      "ar_overview": "يقرّر \"سام\" تغيير مظهره، وتعرف \"كيسي\" سرًا عائليًا، وتبحث \"إلسا\" عن الاهتمام في مكانٍ آخر بعد شعورها بأن عائلتها لم تعد بحاجة إليها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71578,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 80117465,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "A Nice Neutral Smell",
+      "tmdb_name_en": "A Nice Neutral Smell",
+      "tmdb_air_date": "2017-08-11",
+      "ar_name": "رائحة طبيعية جميلة",
+      "ar_overview": "يعدّ \"سام\" لائحة بالإيجابيات والسلبيات حين تُبدي إحدى زميلاته اهتمامًا به ليرى إن كانت تصلح كحبيبة له، وتحصل \"كيسي\" على عرضٍ رائعٍ.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71578,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 80117466,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "That’s My Sweatshirt",
+      "tmdb_name_en": "That’s My Sweatshirt",
+      "tmdb_air_date": "2017-08-11",
+      "ar_name": "هذا قميصي",
+      "ar_overview": "ينزعج \"سام\" بعد اقتحام \"بيج\" لِغرفة نومه، بينما تزور \"كيسي\" إعدادية \"كلايتون\"، وترى كيف ستكون الحياة بعيدًا عن أخيها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71578,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 80117467,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "The D-Train to Bone Town",
+      "tmdb_name_en": "The D-Train to Bone Town",
+      "tmdb_air_date": "2017-08-11",
+      "ar_name": "الطريق إلى الحميمية",
+      "ar_overview": "تقترح \"بيج\" على رابطة المعلّمين والآباء تحضير حفل راقص مناسب للمتوحدين، ويستعد \"سام\" لفقدان عذريته، ويساعد \"دوغ\" و\"جوليا\" بعضهما البعض.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71578,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 80117468,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "I Lost My Poor Meatball",
+      "tmdb_name_en": "I Lost My Poor Meatball",
+      "tmdb_air_date": "2017-08-11",
+      "ar_name": "فقدت صديقي الأحمق المسكين",
+      "ar_overview": "عندما تدلي \"بيج\" باعتراف لـ \"سام\"، يقوم الأخير بإعداد قائمة ليكتشف حقيقة شعوره، وتصبح أمور \"نيك\" أكثر جدية بالنسبة إلى \"إلسا\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71578,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 80117469,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "The Silencing Properties of Snow",
+      "tmdb_name_en": "The Silencing Properties of Snow",
+      "tmdb_air_date": "2017-08-11",
+      "ar_name": "خصائص الجليد الكاتمة للصوت",
+      "ar_overview": "بعد عشاء كارثي مع عائلة \"بيج\"، يحاول \"سام\" تقديم اعتذار في حفل المدرسة الراقص، ويؤثر غضب \"كيسي\" من أمها على علاقتها بـ \"إيفان\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71578,
+      "season": 2,
+      "episode": 1,
+      "netflix_episode_id": 80195739,
+      "nf_season": 2,
+      "nf_episode": 1,
+      "nf_title_en": "Juiced!",
+      "tmdb_name_en": "Juiced!",
+      "tmdb_air_date": "2018-09-07",
+      "ar_name": "جُنّ جُنونه!",
+      "ar_overview": "يشعر \"سام\" بالإحباط لأنّه لا يستطيع العثور على طبيب نفسيّ، بينما تشعر \"كيسي\" بالقلق من الذّهاب إلى مدرسة جديدة، فيندلع بينهما شجار.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71578,
+      "season": 2,
+      "episode": 2,
+      "netflix_episode_id": 80215119,
+      "nf_season": 2,
+      "nf_episode": 2,
+      "nf_title_en": "Penguin Cam and Chill",
+      "tmdb_name_en": "Penguin Cam and Chill",
+      "tmdb_air_date": "2018-09-07",
+      "ar_name": "لنُشاهد كاميرا البطريق",
+      "ar_overview": "لا تشعر \"كيسي\" بالراحة في مدرسة \"كلايتون\". ويطلب \"سام\" من \"بيج\" أن توضّح قواعد \"علاقتهما غير الرسمية\"، بينما يضع \"دوغ\" بعض الحدود لـ\"إلسا\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71578,
+      "season": 2,
+      "episode": 3,
+      "netflix_episode_id": 80215120,
+      "nf_season": 2,
+      "nf_episode": 3,
+      "nf_title_en": "Little Dude and the Lion",
+      "tmdb_name_en": "Little Dude and the Lion",
+      "tmdb_air_date": "2018-09-07",
+      "ar_name": "الصبيّ والأسد",
+      "ar_overview": "ينتهي اجتماع مجموعة أقران \"سام\" باتخاذه لقرار مهمّ. وحين تُحتجز \"كيسي\" مع \"إيزي\" في المدرسة، تكتشف أنّ بينهما أشياء مُشتركة أكثر ممّا ظنّت.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71578,
+      "season": 2,
+      "episode": 4,
+      "netflix_episode_id": 80215121,
+      "nf_season": 2,
+      "nf_episode": 4,
+      "nf_title_en": "Pants on Fire",
+      "tmdb_name_en": "Pants on Fire",
+      "tmdb_air_date": "2018-09-07",
+      "ar_name": "ثياب الكاذب تحترق",
+      "ar_overview": "يعلّم \"زاهد\" \"سام\" الكذب وتتدرّب \"إلسا\" على الصدق. ويساعد \"إيفان\" \"كيسي\" لتتجاوز إحراجًا، أما \"جوليا\" فتقنعها زيارة طبيبة بترك حالة الإنكار.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71578,
+      "season": 2,
+      "episode": 5,
+      "netflix_episode_id": 80215122,
+      "nf_season": 2,
+      "nf_episode": 5,
+      "nf_title_en": "The Egg Is Pipping",
+      "tmdb_name_en": "The Egg Is Pipping",
+      "tmdb_air_date": "2018-09-07",
+      "ar_name": "البيضة تتشقّق",
+      "ar_overview": "في مجموعة الأقران، يُدرك \"سام\" حاجته لإدارة أمواله. وتسدي \"ميغان\" نصيحة لـ\"دوغ\" حول التعامل مع \"إلسا\"، ويقابل \"إيفان\" أصدقاء \"كيسي\" الجدد.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71578,
+      "season": 2,
+      "episode": 6,
+      "netflix_episode_id": 80215123,
+      "nf_season": 2,
+      "nf_episode": 6,
+      "nf_title_en": "In the Dragon's Lair",
+      "tmdb_name_en": "In the Dragon's Lair",
+      "tmdb_air_date": "2018-09-07",
+      "ar_name": "في عرين التنّين",
+      "ar_overview": "يذهب \"سام\" للمبيت في منزل\" زاهد\" استعدادًا للحياة الجامعيّة. وتجمع خسارة \"سام\" للنقود شمل \"دوغ\" و\"إلسا\" بوالدَي \"آرلو\"، صديقيهما القديمين.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71578,
+      "season": 2,
+      "episode": 7,
+      "netflix_episode_id": 80215124,
+      "nf_season": 2,
+      "nf_episode": 7,
+      "nf_title_en": "The Smudging",
+      "tmdb_name_en": "The Smudging",
+      "tmdb_air_date": "2018-09-07",
+      "ar_name": "على المقعد",
+      "ar_overview": "تخبر \"كيسي\" \"إيزي\" بما فعله \"نيت\"، ويحاول \"سام\" تحديد أيّ جامعة سيلتحق بها، كما يكتشف \"دوغ\" الحاجة إلى تثقيف المستجيبين الأوائل حول التوحّد.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71578,
+      "season": 2,
+      "episode": 8,
+      "netflix_episode_id": 80215125,
+      "nf_season": 2,
+      "nf_episode": 8,
+      "nf_title_en": "Living at an Angle",
+      "tmdb_name_en": "Living at an Angle",
+      "tmdb_air_date": "2018-09-07",
+      "ar_name": "العيش على زاوية",
+      "ar_overview": "يفقد \"سام\" ملفّ التحاقه بكليّة الفنون فيُصاب بالذّعر. وتُغازل \"ميغان\" \"دوغ\" الّذي يتّخذ قرارًا بشأن \"إلسا\"، وتتّصل \"جوليا\" بـ\"مايلز\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71578,
+      "season": 2,
+      "episode": 9,
+      "netflix_episode_id": 80215126,
+      "nf_season": 2,
+      "nf_episode": 9,
+      "nf_title_en": "Ritual-licious",
+      "tmdb_name_en": "Ritual-licious",
+      "tmdb_air_date": "2018-09-07",
+      "ar_name": "طقس شهيّ",
+      "ar_overview": "تُقيم \"إلسا\" حفل عيد ميلاد كبيرًا متجاهلةً رغبات \"كيسي\"، ويصرّ \"سام\" على اتّباع طقس أعياد ميلاد قديم، ويستحوذ ما فعله النّادل على فكر \"دوغ\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71578,
+      "season": 2,
+      "episode": 10,
+      "netflix_episode_id": 80215127,
+      "nf_season": 2,
+      "nf_episode": 10,
+      "nf_title_en": "Ernest Shackleton's Rules for Survival",
+      "tmdb_name_en": "Ernest Shackleton's Rules for Survival",
+      "tmdb_air_date": "2018-09-07",
+      "ar_name": "قواعد إرنست شاكلتون للنجاة",
+      "ar_overview": "يتّضح حليف \"سام\" من تعليقات كتابه السنوي الحادّة فيرد الصنيع في حفل التخرج. وتربك \"كيسي\" المشاعر نحو \"إيزي\" وتسأل \"إلسا\" \"دوغ\" سؤالًا مهمّا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71578,
+      "season": 3,
+      "episode": 1,
+      "netflix_episode_id": 81044230,
+      "nf_season": 3,
+      "nf_episode": 1,
+      "nf_title_en": "Best Laid Plans",
+      "tmdb_name_en": "Best Laid Plans",
+      "tmdb_air_date": "2019-11-01",
+      "ar_name": "أفضل الخطط المرسومة",
+      "ar_overview": "تدعو \"بيج\" \"سام\" لتعميق علاقتهما الرومانسية، وتُعاني \"كيسي\" من مشاعرَ معقدةٍ، وتُحاول \"إلسا\" الوصول إلى وضع طبيعيّ جديد مع \"دوغ\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71578,
+      "season": 3,
+      "episode": 2,
+      "netflix_episode_id": 81044231,
+      "nf_season": 3,
+      "nf_episode": 2,
+      "nf_title_en": "Standing Sam",
+      "tmdb_name_en": "Standing Sam",
+      "tmdb_air_date": "2019-11-01",
+      "ar_name": "سام الواقف",
+      "ar_overview": "يُقْدِم \"سام\" على فعلٍ جريء وسط ضجة يوم التوجيه، وتلتقي \"كيسي\" بـ\"نات\"، ويكشف \"دوغ\" و\"إلسا\" مخاطر أنصاف حقائق ما يكمن في صدورهما.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71578,
+      "season": 3,
+      "episode": 3,
+      "netflix_episode_id": 81044232,
+      "nf_season": 3,
+      "nf_episode": 3,
+      "nf_title_en": "Cocaine Pills and Pony Meat",
+      "tmdb_name_en": "Cocaine Pills and Pony Meat",
+      "tmdb_air_date": "2019-11-01",
+      "ar_name": "أقراص الكوكايين ولحوم الخيل",
+      "ar_overview": "تدفع أستاذة في الأخلاق \"سام\" لأقصى حدود تحمله. وتضع \"إلسا\" نصب عينيها \"دوغ\"... و\"ميغان\". وتفكر \"كيسي\" بمستقبلها وتحثّ \"إيفان\" على فعل المثل.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71578,
+      "season": 3,
+      "episode": 4,
+      "netflix_episode_id": 81044233,
+      "nf_season": 3,
+      "nf_episode": 4,
+      "nf_title_en": "Y.G.A.G.G.",
+      "tmdb_name_en": "Y.G.A.G.G.",
+      "tmdb_air_date": "2019-11-01",
+      "ar_name": "لديك شبح فتاة",
+      "ar_overview": "يتوجه \"إيفان\" و\"كيسي\" للقاء عائلي يشوبه التوتر بين الأب والابن. وفي البيت، يستعد \"سام\" و\"زاهد\" للاحتفال، وتُودّع \"إلسا\" ذكريات الماضي.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71578,
+      "season": 3,
+      "episode": 5,
+      "netflix_episode_id": 81044234,
+      "nf_season": 3,
+      "nf_episode": 5,
+      "nf_title_en": "Only Tweed",
+      "tmdb_name_en": "Only Tweed",
+      "tmdb_air_date": "2019-11-01",
+      "ar_name": "سترات صوفية فقط",
+      "ar_overview": "بينما تجهز \"بيج\" خطة لمواجهة المصاعب، ينتظر \"سام\" خبرًا مهمًا خاصًا بدرجاته الأكاديمية. وتعاني \"إلسا\" بسبب لقاء مفاجئ ومزعج.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71578,
+      "season": 3,
+      "episode": 6,
+      "netflix_episode_id": 81044235,
+      "nf_season": 3,
+      "nf_episode": 6,
+      "nf_title_en": "The Essence of a Penguin",
+      "tmdb_name_en": "The Essence of a Penguin",
+      "tmdb_air_date": "2019-11-01",
+      "ar_name": "جوهر البطاريق",
+      "ar_overview": "يُلهم واجب درس الرسم \"سام\" بالقيام برحلة ميدانية عفوية. وتخوض \"كيسي\" شجارًا مع \"إيزي\". ويعمل \"إيفان\" جاهدًا لنيل فرصة جديدة مع \"دوغ\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71578,
+      "season": 3,
+      "episode": 7,
+      "netflix_episode_id": 81044236,
+      "nf_season": 3,
+      "nf_episode": 7,
+      "nf_title_en": "Shrinkage",
+      "tmdb_name_en": "Shrinkage",
+      "tmdb_air_date": "2019-11-01",
+      "ar_name": "التقلّص",
+      "ar_overview": "فيما يواجه كل من \"سام\" و\"كيسي\" مشكلات عويصة بصداقاتهما، تكتشف \"إلسا\" مفاجأة سارة، ويتخذ \"دوغ\" قرارًا غير متوقع.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71578,
+      "season": 3,
+      "episode": 8,
+      "netflix_episode_id": 81044237,
+      "nf_season": 3,
+      "nf_episode": 8,
+      "nf_title_en": "Road Rage Paige",
+      "tmdb_name_en": "Road Rage Paige",
+      "tmdb_air_date": "2019-11-01",
+      "ar_name": "بيج السائقة المتعصبة",
+      "ar_overview": "تؤرِّق حقيقةٌ مُرّةٌ مضجع \"كيسي\" طوال الليل، ويمر \"سام\" بموسمٍ صعب مع \"زاهد\" ومع \"بيج\" أيضًا. وتستعد \"إلسا\" و\"دوغ\" لبدء فصل جديد في حياتهما.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71578,
+      "season": 3,
+      "episode": 9,
+      "netflix_episode_id": 81044238,
+      "nf_season": 3,
+      "nf_episode": 9,
+      "nf_title_en": "Sam Takes a Walk",
+      "tmdb_name_en": "Sam Takes a Walk",
+      "tmdb_air_date": "2019-11-01",
+      "ar_name": "جولة سام",
+      "ar_overview": "فيما يُضفي \"سام\" نزعة سياسية على أعماله الفنية، تمرّ \"إلسا\" و\"دوغ\" بعطلة نهاية أسبوع غير طبيعية. وتعيد \"كيسي\" و\"إيزي\" النظر بعلاقتهما.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71578,
+      "season": 3,
+      "episode": 10,
+      "netflix_episode_id": 81044239,
+      "nf_season": 3,
+      "nf_episode": 10,
+      "nf_title_en": "Searching for Brown Sugar Man",
+      "tmdb_name_en": "Searching for Brown Sugar Man",
+      "tmdb_air_date": "2019-11-01",
+      "ar_name": "البحث عن رجل السكر البني",
+      "ar_overview": "تؤدي خطة \"زاهد\" المدبرة إلى قيام \"سام\" و\"كيسي\" و\"بيج\" و\"آبي\" بمهمة في اللحظات الأخيرة. ويواجه \"دوغ\" اختبارًا كبيرًا ويتخذ خيارًا مصيريًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71578,
+      "season": 4,
+      "episode": 1,
+      "netflix_episode_id": 81064070,
+      "nf_season": 4,
+      "nf_episode": 1,
+      "nf_title_en": "Magical Bird #1",
+      "tmdb_name_en": "Magical Bird #1",
+      "tmdb_air_date": "2021-07-09",
+      "ar_name": "الطائر السحري #1",
+      "ar_overview": "يحظى وضع \"سام\" المعيشي الجديد مع \"زاهد\" ببداية غير موفّقة، فيما تواجه \"إلسا\" صعوبة بعد رحيل ابنها، وتفكّر \"كيسي\" في إخبار \"دوغ\" بشأن \"إيزي\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71578,
+      "season": 4,
+      "episode": 2,
+      "netflix_episode_id": 81252055,
+      "nf_season": 4,
+      "nf_episode": 2,
+      "nf_title_en": "Master of Penguins",
+      "tmdb_name_en": "Master of Penguins",
+      "tmdb_air_date": "2021-07-09",
+      "ar_name": "خبير البطاريق",
+      "ar_overview": "يؤثّر جدول \"كيسي\" المزدحم سلبًا في نتائجها الدراسية، فيما يسعى \"سام\" لتحسين وضعه الأكاديمي، وتثير مقابلة بالصدفة شكوك \"إلسا\" القديمة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71578,
+      "season": 4,
+      "episode": 3,
+      "netflix_episode_id": 81252056,
+      "nf_season": 4,
+      "nf_episode": 3,
+      "nf_title_en": "You Say You Want a Revolution",
+      "tmdb_name_en": "You Say You Want a Revolution",
+      "tmdb_air_date": "2021-07-09",
+      "ar_name": "أتقولين إنّكِ تريدين إشعال ثورة؟",
+      "ar_overview": "يؤدّي تغيير في العمل إلى سعي \"سام\" جاهدًا لجني المال. وحين تعارض \"إيزي\" قواعد الزيّ، تشعر \"كيسي\" بالحيرة، وتكتشف \"بيج\" أنّها تجيد الإدارة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71578,
+      "season": 4,
+      "episode": 4,
+      "netflix_episode_id": 81252057,
+      "nf_season": 4,
+      "nf_episode": 4,
+      "nf_title_en": "Starters and Endings",
+      "tmdb_name_en": "Starters and Endings",
+      "tmdb_air_date": "2021-07-09",
+      "ar_name": "وداعًا أيّتها الخميرة",
+      "ar_overview": "تواجه \"كيسي\" و\"إيزي\" تبعات المظاهرة الاحتجاجية، وتحاول \"بيج\" إثبات قدراتها لـ\"كيسي\" بأداء مهامّ غريبة، ويتفادى \"دوغ\" التعامل مع خسارة مؤلمة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71578,
+      "season": 4,
+      "episode": 5,
+      "netflix_episode_id": 81252058,
+      "nf_season": 4,
+      "nf_episode": 5,
+      "nf_title_en": "Dead Dreams",
+      "tmdb_name_en": "Dead Dreams",
+      "tmdb_air_date": "2021-07-09",
+      "ar_name": "أحلام ولّت",
+      "ar_overview": "بينما يستعدّ \"سام\" لخوض مغامرة، تفكّر \"إلسا\" في طرق لتثبيط عزيمته، وتلقي \"كيسي\" نظرة عن كثب على حياة \"إيزي\" المنزلية المليئة بالتوتّر.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71578,
+      "season": 4,
+      "episode": 6,
+      "netflix_episode_id": 81252059,
+      "nf_season": 4,
+      "nf_episode": 6,
+      "nf_title_en": "Are You in Fair Health?",
+      "tmdb_name_en": "Are You in Fair Health?",
+      "tmdb_air_date": "2021-07-09",
+      "ar_name": "هل صحّتك جيدة؟",
+      "ar_overview": "يبحث \"سام\" عن شخصٍ موثوقٍ ليعتني بـ\"إديسون\"، وتحاول \"كيسي\" دعم \"إيزي\"، لكنّ خطّتها تأتي بنتائج عكسية، ويشارك \"زاهد\" أنباءً مزعجةً مع \"سام\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71578,
+      "season": 4,
+      "episode": 7,
+      "netflix_episode_id": 81252060,
+      "nf_season": 4,
+      "nf_episode": 7,
+      "nf_title_en": "Channel the Cat",
+      "tmdb_name_en": "Channel the Cat",
+      "tmdb_air_date": "2021-07-09",
+      "ar_name": "التركيز على القطّ",
+      "ar_overview": "تُعيد \"إلسا\" التواصل مع شخصيّة من ماضيها، وتخطّط \"بيج\" لقضاء ليلة رومانسية مع \"سام\"، فيما يسيطر التوتّر على \"كيسي\" قبل موعد سباقٍ كبيرٍ.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71578,
+      "season": 4,
+      "episode": 8,
+      "netflix_episode_id": 81252061,
+      "nf_season": 4,
+      "nf_episode": 8,
+      "nf_title_en": "Magical Bird #2",
+      "tmdb_name_en": "Magical Bird #2",
+      "tmdb_air_date": "2021-07-09",
+      "ar_name": "الطائر السحري #2",
+      "ar_overview": "عندما تصل \"كيسي\" إلى مفترق طرق، تجد نفسها تتساءل عن أمور عديدة. وفي غضون ذلك، تساعد \"سام\" في تخطّي عقبة تواجهه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71578,
+      "season": 4,
+      "episode": 9,
+      "netflix_episode_id": 81252062,
+      "nf_season": 4,
+      "nf_episode": 9,
+      "nf_title_en": "Player's Ball",
+      "tmdb_name_en": "Player's Ball",
+      "tmdb_air_date": "2021-07-09",
+      "ar_name": "حفلة المُشاغب",
+      "ar_overview": "يستشيط \"سام\" و\"كيسي\" من الغضب بسبب تدخّل الوالدين في حياة كلّ منهما، ويقيم \"زاهد\" حفلة كبيرة لتوديع شيء له أهمّية خاصّة عنده.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71578,
+      "season": 4,
+      "episode": 10,
+      "netflix_episode_id": 81252063,
+      "nf_season": 4,
+      "nf_episode": 10,
+      "nf_title_en": "Dessert at Olive Garden",
+      "tmdb_name_en": "Dessert at Olive Garden",
+      "tmdb_air_date": "2021-07-09",
+      "ar_name": "تناول الحلوى في أوليف غاردن",
+      "ar_overview": "يتعامل \"سام\" مع موقف مثير للإحباط الشديد، وتدخل \"كيسي\" في صدام مع \"إلسا\" بشأن خطط الدراسة الجامعية، وينزعج \"دوغ\" من حلم متكرّر.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

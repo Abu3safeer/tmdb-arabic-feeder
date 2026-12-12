@@ -1,0 +1,105 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "schulz-saves-america-81383020",
+  "netflix_id": "81383020",
+  "netflix_title_en": "Schulz Saves America",
+  "netflix_title_ar": "",
+  "tmdb_tv": 114604,
+  "tmdb_name": "Schulz Saves America",
+  "tmdb_popularity": 1.5207,
+  "tmdb_genres": [
+    "Comedy"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:08:38+00:00",
+  "show_match": {
+    "how": "search",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 4,
+    "disagree": 0,
+    "comparable": 4,
+    "pairs": 4,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 4,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 4,
+    "mapped": 4
+  },
+  "entries": [
+    {
+      "tmdb_tv": 114604,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81383021,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Coronavirus: The Pandemic Unmasked Our Pitiful Politicians",
+      "tmdb_name_en": "Coronavirus: The Pandemic Unmasked Our Pitiful Politicians",
+      "tmdb_air_date": "2020-12-17",
+      "ar_name": "فيروس كورونا: الجائحة تكشف سياسيينا البائسين",
+      "ar_overview": "",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name"
+      ]
+    },
+    {
+      "tmdb_tv": 114604,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81383022,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Conspiracy Theories: Predators, Presidents, and Epstein’s “Suicide\"",
+      "tmdb_name_en": "Conspiracy Theories: Predators, Presidents, and Epstein’s “Suicide\"",
+      "tmdb_air_date": "2020-12-17",
+      "ar_name": "نظريات المؤامرة: مغتصبو الأطفال والرؤساء و\"انتحار\" إبستين",
+      "ar_overview": "",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name"
+      ]
+    },
+    {
+      "tmdb_tv": 114604,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81383023,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Black Lives Matter: Protests, Police, and Hollywood Hypocrites",
+      "tmdb_name_en": "Black Lives Matter: Protests, Police, and Hollywood Hypocrites",
+      "tmdb_air_date": "2020-12-17",
+      "ar_name": "حياة السود مُهمّة: الاحتجاجات والشرطة ومنافقو هوليوود",
+      "ar_overview": "",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name"
+      ]
+    },
+    {
+      "tmdb_tv": 114604,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81383024,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "A Nation Divided: Crybaby Cooper and Tantruming Tucker are Tearing the Country in Two",
+      "tmdb_name_en": "A Nation Divided: Crybaby Cooper and Tantruming Tucker are Tearing the Country in Two",
+      "tmdb_air_date": "2020-12-17",
+      "ar_name": "انقسام الأمّة: تنقسم البلاد على يد كوبر البكّاء وتاكر الغاصب",
+      "ar_overview": "",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name"
+      ]
+    }
+  ]
+}

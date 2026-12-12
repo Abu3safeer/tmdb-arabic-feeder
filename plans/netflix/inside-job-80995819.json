@@ -1,0 +1,362 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "inside-job-80995819",
+  "netflix_id": "80995819",
+  "netflix_title_en": "Inside Job",
+  "netflix_title_ar": "",
+  "tmdb_tv": 97727,
+  "tmdb_name": "Inside Job",
+  "tmdb_popularity": 20.0257,
+  "tmdb_genres": [
+    "Comedy",
+    "Animation"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:06:42+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 18,
+    "disagree": 0,
+    "comparable": 18,
+    "pairs": 18,
+    "method": "absolute_exact"
+  },
+  "stats": {
+    "to_fill": 18,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 18,
+    "mapped": 18
+  },
+  "entries": [
+    {
+      "tmdb_tv": 97727,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81050646,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Unpresidented",
+      "tmdb_name_en": "Unpresidented",
+      "tmdb_air_date": "2021-10-22",
+      "ar_name": "الرئيس الآلي",
+      "ar_overview": "بينما تستعدّ \"ريغان\" لاستبدال الرئيس برجل آلي، تُفاجأ بشخص يهدّد ترقيتها القادمة التي عملت بجدّ كي تنالها… زميل جديد أبله، لكنّه محبوب.",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 97727,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81120865,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Clone Gunman",
+      "tmdb_name_en": "Clone Gunman",
+      "tmdb_air_date": "2021-10-22",
+      "ar_name": "مُسلّح مُستنسَخ",
+      "ar_overview": "عندما يقع خطأ مكلف يجبر شركة \"كوغنيتو\" على خفض النفقات، يأمر \"جيه آر\" \"ريغان\" و\"بريت\" بأن يقرّرا مَن سيُطرد من زملائهما.",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 97727,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81120866,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Blue Bloods",
+      "tmdb_name_en": "Blue Bloods",
+      "tmdb_air_date": "2021-10-22",
+      "ar_name": "دماء زرقاء",
+      "ar_overview": "بعد كارثة علاقات عامّة متعلّقة بالبشر الزواحف، يجب على الفريق احتواء الضرر في حفلهم الكبير… فتشعر \"ريغان\" بالاستياء حين يتطلّب الأمر عناقًا.",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 97727,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81120867,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Sex Machina",
+      "tmdb_name_en": "Sex Machina",
+      "tmdb_air_date": "2021-10-22",
+      "ar_name": "موعد مع الروبوت",
+      "ar_overview": "تستحوذ شركة \"كوغنيتو\" على تطبيق مواعدة، فتراهن \"ريغان\" فريقها أنّ بإمكانها العثور على حبيب… وتتدرّب على ذلك بصنع نسخة آلية من فارس أحلامها.",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 97727,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 81120868,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "The Brettfast Club",
+      "tmdb_name_en": "The Brettfast Club",
+      "tmdb_air_date": "2021-10-22",
+      "ar_name": "بريت والحنين إلى الثمانينيات",
+      "ar_overview": "يأمل \"بريت\" أن يحظى بتجربة ممتعة في الماضي حين يخوض الفريق مهمّة تثير الحنين، متّجهين إلى بلدة صغيرة عالقة للأبد في حقبة الثمانينيّات.",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 97727,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 81120869,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "My Big Flat Earth Wedding",
+      "tmdb_name_en": "My Big Flat Earth Wedding",
+      "tmdb_air_date": "2021-10-22",
+      "ar_name": "زفاف ضخم على أرض مسطّحة",
+      "ar_overview": "تخطّط \"ريغان\" لإخفاء أمر زفاف أمّها عن أبيها، بينما يستغلّ \"جيه آر\" \"بريت\" لتنفيذ مهمّة شخصية تتلخّص في مساعدته في التخلّص من يخته الضخم.",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 97727,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 81120870,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "Ghost Protocol",
+      "tmdb_name_en": "Ghost Protocol",
+      "tmdb_air_date": "2021-10-22",
+      "ar_name": "التواري الشبحي",
+      "ar_overview": "تجهّز \"ريغان\" خطّة مدروسة للتواري عن أنظار عميل سرّي بريطاني متأنّق تعلّق بها بشدّة بعد علاقة عاطفية عابرة.",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 97727,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 81120871,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "Buzzkill",
+      "tmdb_name_en": "Buzzkill",
+      "tmdb_air_date": "2021-10-22",
+      "ar_name": "قاتل المتعة",
+      "ar_overview": "في محاولة يائسة لتحظى ببعض الوقت بعيدًا عن والدها، تتطوّع \"ريغان\" للذهاب في مهمّة خطيرة إلى القمر للتواصل مع المستعمرة المتمرّدة.",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 97727,
+      "season": 1,
+      "episode": 9,
+      "netflix_episode_id": 81120872,
+      "nf_season": 1,
+      "nf_episode": 9,
+      "nf_title_en": "Mole Hunt",
+      "tmdb_name_en": "Mole Hunt",
+      "tmdb_air_date": "2021-10-22",
+      "ar_name": "مطاردة الجاسوس",
+      "ar_overview": "تغييرات مشوّقة في طريقها إلى شركة \"كوغنيتو\"… ولكن قبل ذلك، على \"ريغان\" وفريقها أن يعثروا على جاسوس سبّب خرقًا أمنيًا قد يطيح بالشركة.",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 97727,
+      "season": 1,
+      "episode": 10,
+      "netflix_episode_id": 81120873,
+      "nf_season": 1,
+      "nf_episode": 10,
+      "nf_title_en": "Inside Reagan",
+      "tmdb_name_en": "Inside Reagan",
+      "tmdb_air_date": "2021-10-22",
+      "ar_name": "داخل ريغان",
+      "ar_overview": "لأجل العثور على كلمة سرّ منسيّة وإنقاذ شركة \"كوغنيتو\"، تغوص \"ريغان\" في أعماق عقلها وتدخل في ذكريات طفولتها المضطربة.",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 97727,
+      "season": 1,
+      "episode": 11,
+      "netflix_episode_id": 81148959,
+      "nf_season": 2,
+      "nf_episode": 1,
+      "nf_title_en": "How Reagan Got Her Grove Back",
+      "tmdb_name_en": "How Reagan Got Her Grove Back",
+      "tmdb_air_date": "2022-11-18",
+      "ar_name": "كيف استعادت ريغان شغفها",
+      "ar_overview": "مع عودة \"راند\" للإمساك بزمام الأمور في شركة \"كوغنيتو\"، تثأر \"ريغان\" لنفسها فتخوض علاقة عابرة... خلال تجمع لمنظمات سرّية شبيه بمهرجان \"الرجل المحترق\".",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 97727,
+      "season": 1,
+      "episode": 12,
+      "netflix_episode_id": 81148960,
+      "nf_season": 2,
+      "nf_episode": 2,
+      "nf_title_en": "Whoas-Feratu",
+      "tmdb_name_en": "Whoas-Feratu",
+      "tmdb_air_date": "2022-11-18",
+      "ar_name": "مصاصو الدماء المشاهير",
+      "ar_overview": "رغم أن حبيب \"تاميكو\" الجديد من صفوة مشاهير \"هوليوود\"، وتفتح شهيته رائحة الدماء، إلا أن ذلك لا يمنع \"راند\" الغيور من محاولة التفريق بين الشريكين المتحابين.",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 97727,
+      "season": 1,
+      "episode": 13,
+      "netflix_episode_id": 81148961,
+      "nf_season": 2,
+      "nf_episode": 3,
+      "nf_title_en": "Reagan & Mychelle's Hive School Reunion",
+      "tmdb_name_en": "Reagan & Mychelle's Hive School Reunion",
+      "tmdb_air_date": "2022-11-18",
+      "ar_name": "ريغان وميشيل في مدرسة هايف مجدّدًا",
+      "ar_overview": "يساير فريق \"كوغنيتو\" \"مايك\" السحري في أكاذيبه الكبيرة خلال لم شمل لزملاء الدراسة... إلى أن يتمادى أكثر من اللازم. وفي الأثناء، يعثر \"راند\" على \"هدية\" مثيرة للاشمئزاز على مكتبه.",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 97727,
+      "season": 1,
+      "episode": 14,
+      "netflix_episode_id": 81148962,
+      "nf_season": 2,
+      "nf_episode": 4,
+      "nf_title_en": "We Found Love in a Popeless Place",
+      "tmdb_name_en": "We Found Love in a Popeless Place",
+      "tmdb_air_date": "2022-11-18",
+      "ar_name": "وجدنا الحبّ في الفاتيكان",
+      "ar_overview": "يتعين على \"ريغان\" تحويل البابا الجديد، المناصر للعدالة الاجتماعية، إلى كبير كهنة لا يعرف غير الكبريت والنار، فتنطلق إلى إيطاليا برفقة صديق… وتحظى ببعض الرومانسية على هامش الأحداث.",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 97727,
+      "season": 1,
+      "episode": 15,
+      "netflix_episode_id": 81148963,
+      "nf_season": 2,
+      "nf_episode": 5,
+      "nf_title_en": "Brettwork",
+      "tmdb_name_en": "Brettwork",
+      "tmdb_air_date": "2022-11-18",
+      "ar_name": "بريت يصبح مذيعًا",
+      "ar_overview": "يُحدث \"بريت\" ضجة بين عشية وضحاها عندما يقف أمام الكاميرا كمقدم لبرنامج تلفزيوني يميني، لكنه سرعان ما يصبح دمية سياسية مبتهجة بتحكّم \"راند\" بها.",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 97727,
+      "season": 1,
+      "episode": 16,
+      "netflix_episode_id": 81148964,
+      "nf_season": 2,
+      "nf_episode": 6,
+      "nf_title_en": "Rontagion",
+      "tmdb_name_en": "Rontagion",
+      "tmdb_air_date": "2022-11-18",
+      "ar_name": "فيروس الصداقة",
+      "ar_overview": "بما أنها الآن في علاقة غرامية مع \"المتنوّرين\"، تقرر \"ريغان\" أن الوقت قد حان ليجتمع فريق شركة \"كوغنيتو مع \"رون\"، وليتم إقناعه بترك وظيفته الحالية والانضمام إليهم.",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 97727,
+      "season": 1,
+      "episode": 17,
+      "netflix_episode_id": 81148965,
+      "nf_season": 2,
+      "nf_episode": 7,
+      "nf_title_en": "Project Reboot",
+      "tmdb_name_en": "Project Reboot",
+      "tmdb_air_date": "2022-11-18",
+      "ar_name": "آلة بروجكت ريبوت",
+      "ar_overview": "يطلق \"راند\" \"آلة بروجكت ريبوت\" في الوقت الذي يتعلم فيه زملاؤه في \"كوغنيتو\" عن حيواتهم البديلة... وكيف يمكن لقبعة مصنوعة من ورق القصدير أن تكون مفيدة فعلًا.",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 97727,
+      "season": 1,
+      "episode": 18,
+      "netflix_episode_id": 81148966,
+      "nf_season": 2,
+      "nf_episode": 8,
+      "nf_title_en": "Appleton",
+      "tmdb_name_en": "Appleton",
+      "tmdb_air_date": "2022-11-18",
+      "ar_name": "أبلتون",
+      "ar_overview": "في ظل قيادة \"كوغنيتو\" الجديدة، تجتمع \"ريغان\" مع \"أصحاب الأردية\" الذين يرغبون في عقد شراكة، غير أنها بحاجة إلى اتخاذ قرار مهم يتعلق بمستقبلها.",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

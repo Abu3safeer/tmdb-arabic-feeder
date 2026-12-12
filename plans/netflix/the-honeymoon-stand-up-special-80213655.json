@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "the-honeymoon-stand-up-special-80213655",
+  "netflix_id": "80213655",
+  "netflix_title_en": "The Honeymoon Stand Up Special",
+  "netflix_title_ar": "",
+  "tmdb_tv": 78827,
+  "tmdb_name": "The Honeymoon Stand Up Special",
+  "tmdb_popularity": 1.5028,
+  "tmdb_genres": [
+    "Comedy"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:06:04+00:00",
+  "show_match": {
+    "how": "search",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 3,
+    "disagree": 0,
+    "comparable": 3,
+    "pairs": 3,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 3,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 3,
+    "mapped": 3
+  },
+  "entries": [
+    {
+      "tmdb_tv": 78827,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 80213717,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Natasha",
+      "tmdb_name_en": "Natasha",
+      "tmdb_air_date": "2018-04-17",
+      "ar_name": "ناتاشا",
+      "ar_overview": "تعيد \"ناتاشا ليجيرو\" الحبلى تعريف الضحك من القلب وهي تُوجّه دعاباتها اللاسعة والساخرة إلى طفلها الذي لم يولد بعد، والأمومة وغير ذلك الكثير.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 78827,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 80213718,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Moshe",
+      "tmdb_name_en": "Moshe",
+      "tmdb_air_date": "2018-04-17",
+      "ar_name": "موشي",
+      "ar_overview": "راوي القصص \"موشي كاشر\" الطلق يسرد قصصًا هزلية لا تبعث على الراحة عن النشأة في كنف أم صماء مؤمنة بالنسوية، وعن فقره، وسنّ البلوغ وأكثر.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 78827,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 80213719,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "The Couples Roast",
+      "tmdb_name_en": "The Couples Roast",
+      "tmdb_air_date": "2018-04-17",
+      "ar_name": "السخرية من الأزواج",
+      "ar_overview": "بعد أن تزوجا، أصبح \"موشي\" و\"ناتاشا\" خبيرين في العلاقات، وهما يقدمان استشارات ساخرة للأزواج الذين تحلوا بشجاعة كافية بمثولهم على خشبة المسرح.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

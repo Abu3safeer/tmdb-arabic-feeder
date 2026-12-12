@@ -1,0 +1,105 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "you-don-t-know-me-81349458",
+  "netflix_id": "81349458",
+  "netflix_title_en": "You Don't Know Me",
+  "netflix_title_ar": "",
+  "tmdb_tv": 139686,
+  "tmdb_name": "You Don't Know Me",
+  "tmdb_popularity": 2.5912,
+  "tmdb_genres": [
+    "Drama"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:08:34+00:00",
+  "show_match": {
+    "how": "search",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 0,
+    "disagree": 0,
+    "comparable": 0,
+    "pairs": 4,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 4,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 4,
+    "mapped": 4
+  },
+  "entries": [
+    {
+      "tmdb_tv": 139686,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81417553,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Episode 1",
+      "tmdb_name_en": "Episode 1",
+      "tmdb_air_date": "2021-12-05",
+      "ar_name": "",
+      "ar_overview": "عندما يطرد \"هيرو\" محاميه ويُدلي شخصيًّا بإفادته أمام أعضاء هيئة المحلّفين، يصف علاقته بحبيبته \"كايرا\" وما طرأ فيها من تحوّل كبير.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 139686,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81417554,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Episode 2",
+      "tmdb_name_en": "Episode 2",
+      "tmdb_air_date": "2021-12-06",
+      "ar_name": "",
+      "ar_overview": "بعد أن يحدّد مكان \"كايرا\"، يكتشف \"هيرو\" الحقيقة المروّعة وراء اختفائها الغامض، ويتورّط في نزاع مع \"جميل\" في خضمّ ذلك.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 139686,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81417555,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Episode 3",
+      "tmdb_name_en": "Episode 3",
+      "tmdb_air_date": "2021-12-12",
+      "ar_name": "",
+      "ar_overview": "يدين \"هيرو\" بمبلغ ضخم لـ\"جميل\" وليس لديه متّسع من الوقت لسداده، فيلتمس المساعدة من صديق قديم قد تنقذ خطّته المحفوفة بالمخاطر الموقف.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 139686,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81417556,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Episode 4",
+      "tmdb_name_en": "Episode 4",
+      "tmdb_air_date": "2021-12-13",
+      "ar_name": "",
+      "ar_overview": "بينما يتعافى \"جميل\" في المستشفى ويخطّط للانتقام، يصارع \"هيرو\" ورفاقه للعثور على سبيل للخروج من المأزق الذي وقعوا فيه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    }
+  ]
+}

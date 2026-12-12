@@ -1,0 +1,578 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "sneaky-pete-80095702",
+  "netflix_id": "80095702",
+  "netflix_title_en": "Sneaky Pete",
+  "netflix_title_ar": "",
+  "tmdb_tv": 64199,
+  "tmdb_name": "Sneaky Pete",
+  "tmdb_popularity": 30.2829,
+  "tmdb_genres": [
+    "Drama",
+    "Crime"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:05:05+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 30,
+    "disagree": 0,
+    "comparable": 30,
+    "pairs": 30,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 30,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 30,
+    "mapped": 30
+  },
+  "entries": [
+    {
+      "tmdb_tv": 64199,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 82078657,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Pilot",
+      "tmdb_name_en": "Pilot",
+      "tmdb_air_date": "2015-08-07",
+      "ar_name": "حلقة تجريبية",
+      "ar_overview": "بعد إطلاق سراحه من السجن، يتقمّص \"ماريوس\" هوية زميله في الزنزانة هربًا من أحد رجال العصابات، لكن عشاءً مع عائلته المزيفة الجديدة يهدد بفضح حقيقته.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 64199,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 82078658,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Safe",
+      "tmdb_name_en": "Safe",
+      "tmdb_air_date": "2017-01-13",
+      "ar_name": "خزنة",
+      "ar_overview": "يلجأ \"ماريوس\" إلى حبيبتيه السابقتين طلبًا للمساعدة بينما يحاول التوصل إلى طريقة يسدد بها دينه لـ\"فينس\"، في حين تتفاقم شكوك \"أودري\" حوله.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 64199,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 82078659,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Mr. Success",
+      "tmdb_name_en": "Mr. Success",
+      "tmdb_air_date": "2017-01-13",
+      "ar_name": "السيد نجاح",
+      "ar_overview": "يحاول \"ماريوس\" الموازنة بين لقائه مع الضابط المسؤول عن إطلاق سراحه المشروط والتهرب من محقق والمساعدة في أعمال مكتب سندات الكفالة، لكن \"أودري\" تضرب بخططه عرض الحائط.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 64199,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 82078660,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "The Fury",
+      "tmdb_name_en": "The Fury",
+      "tmdb_air_date": "2017-01-13",
+      "ar_name": "الغضب",
+      "ar_overview": "يسعى \"ماريوس\" إلى إصلاح الأمور بينه وبين قريب \"بيت\"، لكن محاولته تبوء بالفشل حين يعتدي \"تايلور\" بالضرب على شابّ خارج حانة، ويستدعي ذلك انتباه الشرطة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 64199,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 82078661,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Sam",
+      "tmdb_name_en": "Sam",
+      "tmdb_air_date": "2017-01-13",
+      "ar_name": "سام",
+      "ar_overview": "بينما تقرر حبيبته السابقة مساعدته بالتحدث إلى زميلة قديمة، يتعاون \"ماريوس\" مع \"أوتو\" لتعقب تحركات \"أودري\" حين تتصرف بغرابة بخصوص خزنة سندات الكفالة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 64199,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 82078662,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "Coyote Is Always Hungry",
+      "tmdb_name_en": "Coyote Is Always Hungry",
+      "tmdb_air_date": "2017-01-13",
+      "ar_name": "القيوط لا يشبع",
+      "ar_overview": "بينما تحاول \"أودري\" و\"أوتو\" اكتشاف طريقة لاستبدال مال قضية \"دوكري\"، يستعين \"ماريوس\" بثنائي من محترفي النشل لمساعدتهما.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 64199,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 82078663,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "Lieutenant Bernhardt",
+      "tmdb_name_en": "Lieutenant Bernhardt",
+      "tmdb_air_date": "2017-01-13",
+      "ar_name": "الملازم بيرنهارت",
+      "ar_overview": "عندما تنكشف الحقيقة بشأن أموال سندات الكفالة المفقودة، يزور \"ماريوس\" معلّمه القديم لوضع خطة احتيال مُحكمة. وفي تلك الأثناء، يطلب \"أوتو\" معروفًا من صديق.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 64199,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 82078664,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "The Roll Over",
+      "tmdb_name_en": "The Roll Over",
+      "tmdb_air_date": "2017-01-13",
+      "ar_name": "الانقلاب",
+      "ar_overview": "يحاول \"ماريوس\" ضم بقية أفراد عائلة \"بيت\" إلى مخططه لاستعادة أموال \"دوكري\"، في حين يرسل \"تشيتون\" شخصًا ما لمراقبة \"أوتو\" عن كثب.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 64199,
+      "season": 1,
+      "episode": 9,
+      "netflix_episode_id": 82078665,
+      "nf_season": 1,
+      "nf_episode": 9,
+      "nf_title_en": "The Turn",
+      "tmdb_name_en": "The Turn",
+      "tmdb_air_date": "2017-01-13",
+      "ar_name": "التحوّل",
+      "ar_overview": "بينما يتورط \"ماريوس\" و\"أوتو\" وحبيب \"جوليا\" السابق في موقف يضع حياتهم على المحك، تواجه \"كارلي\" محققًا جاء لتفتيش منزل عائلة \"بيرنهارت\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 64199,
+      "season": 1,
+      "episode": 10,
+      "netflix_episode_id": 82078666,
+      "nf_season": 1,
+      "nf_episode": 10,
+      "nf_title_en": "The Longest Day",
+      "tmdb_name_en": "The Longest Day",
+      "tmdb_air_date": "2017-01-13",
+      "ar_name": "اليوم الأطول",
+      "ar_overview": "تطلب \"أودري\"، تحت تأثير الدوار والصدمة، المساعدة من \"أوتو\" و\"تايلور\" بعدما تجد نفسها متورطة في مسرح جريمة مروعة، ويعقد \"ماريوس\" اتفاقًا أخيرًا مع \"فينس\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 64199,
+      "season": 2,
+      "episode": 1,
+      "netflix_episode_id": 82078668,
+      "nf_season": 2,
+      "nf_episode": 1,
+      "nf_title_en": "The Sinister Hotel Room Mystery",
+      "tmdb_name_en": "The Sinister Hotel Room Mystery",
+      "tmdb_air_date": "2018-03-08",
+      "ar_name": "لغز غرفة الفندق المشؤومة",
+      "ar_overview": "عقب مواجهة مع اثنين من المرتزقة، يهرع \"ماريوس\" لدفع 11 مليون دولار على مضض. وفي الأثناء، تعاني \"جوليا\" من مشكلاتها الخاصة حين يطالبها \"تشيتون\" بالإيفاء بصفقته معها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 64199,
+      "season": 2,
+      "episode": 2,
+      "netflix_episode_id": 82078669,
+      "nf_season": 2,
+      "nf_episode": 2,
+      "nf_title_en": "Inside Out",
+      "tmdb_name_en": "Inside Out",
+      "tmdb_air_date": "2018-03-08",
+      "ar_name": "من الداخل إلى الخارج",
+      "ar_overview": "بينما تحاول \"مارجوري\" و\"ماريوس\" تخليص \"بيت\" من السجن كي يبحث عن والدته، يساعد \"تايلور\" \"أودري\" لتجنب التوقيف بسبب جثة الرجل التي وُجدت في سيارتها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 64199,
+      "season": 2,
+      "episode": 3,
+      "netflix_episode_id": 82078670,
+      "nf_season": 2,
+      "nf_episode": 3,
+      "nf_title_en": "Man on the Run",
+      "tmdb_name_en": "Man on the Run",
+      "tmdb_air_date": "2018-03-08",
+      "ar_name": "رجل هارب",
+      "ar_overview": "يخفي \"ماريوس\" \"بيت\" في نُزل حفاظًا على هويته السرّية، ويسعى لاستدراج المزيد من المعلومات منه. وعلى صعيد آخر، يحاول \"تايلور\" تضليل محققة تتعقب أثر \"أودري\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 64199,
+      "season": 2,
+      "episode": 4,
+      "netflix_episode_id": 82078671,
+      "nf_season": 2,
+      "nf_episode": 4,
+      "nf_title_en": "Maggie",
+      "tmdb_name_en": "Maggie",
+      "tmdb_air_date": "2018-03-08",
+      "ar_name": "ماغي",
+      "ar_overview": "توشك تحقيقات \"كارلي\" على إحباط خطّة \"ماريوس\"، لكنّه ينجح في إعادة جهود البحث عن والدة \"بيت\" إلى مسارها الصحيح. ومن جهة أخرى، يُكره \"أوتو\" على مساعدة ابن أحد القتلة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 64199,
+      "season": 2,
+      "episode": 5,
+      "netflix_episode_id": 82078672,
+      "nf_season": 2,
+      "nf_episode": 5,
+      "nf_title_en": "The Tower",
+      "tmdb_name_en": "The Tower",
+      "tmdb_air_date": "2018-03-08",
+      "ar_name": "البرج",
+      "ar_overview": "يطلب \"تشيتون\" من \"جوليا\" تولّي مهمة أخرى لصالحه. أمّا \"ماريوس\" فيحاول الإفلات من خاطفيه، ليصادف ضابط الإفراج المشروط المسؤول عنه، والذي يسعى لتفنيد حجّة غيابه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 64199,
+      "season": 2,
+      "episode": 6,
+      "netflix_episode_id": 82078673,
+      "nf_season": 2,
+      "nf_episode": 6,
+      "nf_title_en": "11 Million Reasons You Can't Go Home Again",
+      "tmdb_name_en": "11 Million Reasons You Can't Go Home Again",
+      "tmdb_air_date": "2018-03-08",
+      "ar_name": "11 مليون سبب يمنع من العودة إلى الديار مجددًا",
+      "ar_overview": "بينما يلتمّ شمل \"ماغي\" بآل \"بيرنهارت\"، يضغط زعيم \"فرانك\" و\"جو\" عليهما لاستعادة أمواله. أمّا \"ماريوس\" فيكتشف تفاصيل جديدة حول عملية السطو على المخزن.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 64199,
+      "season": 2,
+      "episode": 7,
+      "netflix_episode_id": 82078674,
+      "nf_season": 2,
+      "nf_episode": 7,
+      "nf_title_en": "The Reluctant Taxidermist",
+      "tmdb_name_en": "The Reluctant Taxidermist",
+      "tmdb_air_date": "2018-03-08",
+      "ar_name": "محنط الحيوانات المتردد",
+      "ar_overview": "يعقد \"ماريوس\" صفقة مع \"لوكا\" تسمح له ولشريكته بالبحث عن الأموال المفقودة. وفي الأثناء، تساعد \"جوليا\" إحدى عميلاتها على التواري عن أنظار رجل عصابة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 64199,
+      "season": 2,
+      "episode": 8,
+      "netflix_episode_id": 82078675,
+      "nf_season": 2,
+      "nf_episode": 8,
+      "nf_title_en": "Marius Josipovic",
+      "tmdb_name_en": "Marius Josipovic",
+      "tmdb_air_date": "2018-03-08",
+      "ar_name": "ماريوس جوزيبوفيك",
+      "ar_overview": "هادفًا لاستعادة أموال \"لوكا\"، يستعين \"ماريوس\" بـ\"بورتر\" في عملية السطو. وعلى صعيد آخر، تحاول \"أودري\" و\"أوتو\" و\"سام\" مساعدة \"جوليا\" على الخروج من مأزق حرج.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 64199,
+      "season": 2,
+      "episode": 9,
+      "netflix_episode_id": 82078676,
+      "nf_season": 2,
+      "nf_episode": 9,
+      "nf_title_en": "Buffalo Soldiers",
+      "tmdb_name_en": "Buffalo Soldiers",
+      "tmdb_air_date": "2018-03-08",
+      "ar_name": "جاموسة روزفلت",
+      "ar_overview": "يلفق \"تايلور\" التهمة لـ\"كولين\" لإبعاد الشبهات عن \"أودري\". وبينما يستعد فريق \"ماريوس\" للاستيلاء على الغنيمة، يدفعهم تطور غير متوقع إلى التحرك بسرعة أكبر.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 64199,
+      "season": 2,
+      "episode": 10,
+      "netflix_episode_id": 82078677,
+      "nf_season": 2,
+      "nf_episode": 10,
+      "nf_title_en": "Switch",
+      "tmdb_name_en": "Switch",
+      "tmdb_air_date": "2018-03-08",
+      "ar_name": "خداع",
+      "ar_overview": "بعد أن يضللوا \"لوكا\"، يجتمع \"ماريوس\" و\"جوليا\" و\"أوتو\" و\"فاليري\" مع \"كولين\" وأحد رجال \"تشيتون\" في منشأة التخزين، لتنشب بينهم مواجهة متوترة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 64199,
+      "season": 3,
+      "episode": 1,
+      "netflix_episode_id": 82078679,
+      "nf_season": 3,
+      "nf_episode": 1,
+      "nf_title_en": "The Double Up and Back",
+      "tmdb_name_en": "The Double Up & Back",
+      "tmdb_air_date": "2019-05-10",
+      "ar_name": "العودة إلى نقطة البداية",
+      "ar_overview": "يتصادم \"ماريوس\" مع \"جوليا\" بسبب هويته الحقيقية عندما يحاول العودة إلى آل \"بيرنهارت\". وعلى صعيد آخر، تشعل تساؤلات \"كارلي\" عن والديها شجارًا عائليًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 64199,
+      "season": 3,
+      "episode": 2,
+      "netflix_episode_id": 82078680,
+      "nf_season": 3,
+      "nf_episode": 2,
+      "nf_title_en": "The Huckleberry Jones",
+      "tmdb_name_en": "The Huckleberry Jones",
+      "tmdb_air_date": "2019-05-10",
+      "ar_name": "خدعة هاكلبيري جونز",
+      "ar_overview": "يلتقي \"ماريوس\" بحبيبة سابقة سرعان ما تجرّه إلى حياته القديمة. وفي الأثناء، تسعى \"أودري\" إلى دفع \"جوليا\" للإقرار بالذنب في الاتهامات الموجهة إليها لإنقاذ أعمال العائلة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 64199,
+      "season": 3,
+      "episode": 3,
+      "netflix_episode_id": 82078681,
+      "nf_season": 3,
+      "nf_episode": 3,
+      "nf_title_en": "The Stamford Trust Fall",
+      "tmdb_name_en": "The Stamford Trust Fall",
+      "tmdb_air_date": "2019-05-10",
+      "ar_name": "اختبار الثقة في ستامفورد",
+      "ar_overview": "بينما ينفذ \"ماريوس\" عملية احتيال مع \"ليزي\"، يجد \"جوليا\" أمامه لتطلب مساعدته في أحدث مخططات قريبها. أمّا \"كارلي\"، فتواصل البحث في ماضي والديها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 64199,
+      "season": 3,
+      "episode": 4,
+      "netflix_episode_id": 82078682,
+      "nf_season": 3,
+      "nf_episode": 4,
+      "nf_title_en": "The Vermont Victim and the Bakersfield Hustle",
+      "tmdb_name_en": "The Vermont Victim & The Bakersfield Hustle",
+      "tmdb_air_date": "2019-05-10",
+      "ar_name": "ضحية فيرمونت واحتيال في بيكرسفيلد",
+      "ar_overview": "يحاول \"ماريوس\" و\"جوليا\" استدراج مزوّرة أعمال فنية للعودة إلى العمل. ومن جهة أخرى، يدفع بحث \"كارلي\" عن إجابات لأسئلتها \"أودري\" إلى مواجهة والدها بعد طول قطيعة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 64199,
+      "season": 3,
+      "episode": 5,
+      "netflix_episode_id": 82078683,
+      "nf_season": 3,
+      "nf_episode": 5,
+      "nf_title_en": "The Invisible Man",
+      "tmdb_name_en": "The Invisible Man",
+      "tmdb_air_date": "2019-05-10",
+      "ar_name": "الرجل الخفي",
+      "ar_overview": "بينما تكشف \"كارلي\" لـ\"جوليا\" معلومات صادمة عرفتها عن والدتهما، تزور \"ليزي\" مقرّ عمل آل \"بيرنهارت\" لابتزاز \"ماريوس\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 64199,
+      "season": 3,
+      "episode": 6,
+      "netflix_episode_id": 82078684,
+      "nf_season": 3,
+      "nf_episode": 6,
+      "nf_title_en": "The California Split",
+      "tmdb_name_en": "The California Split",
+      "tmdb_air_date": "2019-05-10",
+      "ar_name": "كاليفورنيا ومفترق الطرق",
+      "ar_overview": "بينما يستمر البحث عن \"ليلا\"، تكتشف \"كارلي\" و\"أودري\" و\"تكس\" المزيد عن حياتها. وفي الأثناء، يتعين على \"أوتو\" و\"تايلور\" تفادي دفع تعويض ضخم قد يتسبب في انهيار أعمالهما.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 64199,
+      "season": 3,
+      "episode": 7,
+      "netflix_episode_id": 82078685,
+      "nf_season": 3,
+      "nf_episode": 7,
+      "nf_title_en": "The Little Sister",
+      "tmdb_name_en": "The Little Sister",
+      "tmdb_air_date": "2019-05-10",
+      "ar_name": "الأخت الصغيرة",
+      "ar_overview": "في خضم وقت عصيب تمرّ به العائلة، تشكّ \"أودري\" في أن \"تكس\" يخفي معلومات مهمة تتعلق بـ\"ليلا\". وعلى صعيد آخر، يضطرّ \"ماريوس\" و\"جوليا\" إلى المضي قدمًا في خطتهما.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 64199,
+      "season": 3,
+      "episode": 8,
+      "netflix_episode_id": 82078686,
+      "nf_season": 3,
+      "nf_episode": 8,
+      "nf_title_en": "The Sunshine Switcheroo",
+      "tmdb_name_en": "The Sunshine Switcheroo",
+      "tmdb_air_date": "2019-05-10",
+      "ar_name": "تغييرات مفاجئة",
+      "ar_overview": "يقع \"ماريوس\" في مأزق عندما تُختطف \"جوليا\" على يد غريم لآل \"بيرنهارت\"، ويهدده محتال منافس بإنذار أخير يحمل عواقب وخيمة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 64199,
+      "season": 3,
+      "episode": 9,
+      "netflix_episode_id": 82078687,
+      "nf_season": 3,
+      "nf_episode": 9,
+      "nf_title_en": "The Mask Drop",
+      "tmdb_name_en": "The Mask Drop",
+      "tmdb_air_date": "2019-05-10",
+      "ar_name": "وسقط القناع",
+      "ar_overview": "بعد أن يكتشف \"ماريوس\" صلة بين شريكته القديمة والرجل الذي يدين له \"تكس\"، يستعين بـ\"تايلور\" و\"أوتو\" في مسعاه لتأمين المال اللازم لإنقاذ \"جوليا\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 64199,
+      "season": 3,
+      "episode": 10,
+      "netflix_episode_id": 82078688,
+      "nf_season": 3,
+      "nf_episode": 10,
+      "nf_title_en": "The Brooklyn Potash",
+      "tmdb_name_en": "The Brooklyn Potash",
+      "tmdb_air_date": "2019-05-10",
+      "ar_name": "نجم من بروكلين",
+      "ar_overview": "في ظلّ الخطر المحدق بـ\"جوليا\"، يُشرك \"ماريوس\" كلًّا من \"تايلور\" و\"أوتو\" و\"كارلي\" في عملية الاحتيال الفني لدفع الفدية لخاطفها. أمّا \"أودري\"، فتحاول إسقاط \"تشاك\" بالطرق القانونية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

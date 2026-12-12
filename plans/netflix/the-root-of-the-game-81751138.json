@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "the-root-of-the-game-81751138",
+  "netflix_id": "81751138",
+  "netflix_title_en": "The Root Of The Game",
+  "netflix_title_ar": "",
+  "tmdb_tv": 323842,
+  "tmdb_name": "The Root of the Game",
+  "tmdb_popularity": 0.6633,
+  "tmdb_genres": [
+    "Documentary"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:10:32+00:00",
+  "show_match": {
+    "how": "search",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 3,
+    "disagree": 0,
+    "comparable": 3,
+    "pairs": 3,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 3,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 3,
+    "mapped": 3
+  },
+  "entries": [
+    {
+      "tmdb_tv": 323842,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 82178934,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "The Dream",
+      "tmdb_name_en": "The Dream",
+      "tmdb_air_date": "2026-06-20",
+      "ar_name": "الحلم",
+      "ar_overview": "كرة قدم \"الفارزيا\" أكبر من مجرد لعبة بالنسبة إلى هذه الفرق… إنها مساحة للفرص ومنصة للظهور وطريق محتمل نحو حياة أفضل، والبعض منها بات مستعدًا تمامًا لخوض هذا التحدي.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 323842,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 82178935,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Life or Death",
+      "tmdb_name_en": "Life or Death",
+      "tmdb_air_date": "2026-06-20",
+      "ar_name": "الحياة أو الموت",
+      "ar_overview": "في \"الفارزيا\"، كل شيء يُصنع بالشغف والمهارة وحبّ المستطيل الأخضر. لكن خلف الأضواء، قد تتحول اللعبة الجميلة إلى لعبة خطرة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 323842,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 82178936,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "The Cup is Ours",
+      "tmdb_name_en": "The Cup is Ours",
+      "tmdb_air_date": "2026-06-20",
+      "ar_name": "الكأس لنا",
+      "ar_overview": "مع اقتراب المباراة النهائية، تحتدم الأجواء وتبلغ الدراما ذروتها وتصل الرهانات إلى أقصى مستوياتها... لكن فريقًا واحدًا فقط سيحمل كأس \"سوبر كوبا بيونير\" إلى الديار.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

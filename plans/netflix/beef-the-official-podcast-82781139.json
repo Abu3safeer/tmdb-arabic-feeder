@@ -1,0 +1,109 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "beef-the-official-podcast-82781139",
+  "netflix_id": "82781139",
+  "netflix_title_en": "BEEF: The Official Podcast",
+  "netflix_title_ar": "",
+  "tmdb_tv": 320255,
+  "tmdb_name": "BEEF: The Official Podcast",
+  "tmdb_popularity": 2.4678,
+  "tmdb_genres": [
+    "Talk"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:11:16+00:00",
+  "show_match": {
+    "how": "search",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 4,
+    "disagree": 0,
+    "comparable": 4,
+    "pairs": 4,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 4,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 4,
+    "mapped": 4
+  },
+  "entries": [
+    {
+      "tmdb_tv": 320255,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 82782334,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "\"I'm The Only Guy with Headphones On\" ft. Oscar Isaac & Carey Mulligan",
+      "tmdb_name_en": "\"I'm the Only Guy with Headphones On\" ft. Oscar Isaac & Carey Mulligan",
+      "tmdb_air_date": "2026-04-16",
+      "ar_name": "\"أنا الوحيد الذي يرتدي سماعة رأس\" بمشاركة \"أوسكار آيزاك\" و\"كاري موليغان\"",
+      "ar_overview": "يتحدّث \"أوسكار آيزك\" و\"كاري موليغان\" عن الكوميديا والدراما، وقائمتهما للأغاني في موقع التصوير، والنهاية المفجعة بين \"جوش\" و\"ليندسي\"، كما يعرضان مشهدًا كمفاجأة للمعجبين.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 320255,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 82782335,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "\"I Got a Couple Notes\" ft. Charles Melton & Cailee Spaeny",
+      "tmdb_name_en": "\"I Got a Couple Notes\" ft. Charles Melton & Cailee Spaeny",
+      "tmdb_air_date": "2026-04-16",
+      "ar_name": "\"لديّ بعض الملاحظات\" بمشاركة \"تشارلز ميلتون\" و\"كايلي سبيني\"",
+      "ar_overview": "يتحدّث \"تشارلز ميلتون\" و\"كايلي سبيني\" بالتفصيل عن تطوّر شخصيّتَي \"أوستن\" و\"آشلي\" وتجربتهما مع التصوير في \"كوريا\"، ثم يكشفان عن مشهد يُعرض لأول مرة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 320255,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 82782336,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "\"These Apps are Killing Us\" ft. William Fichtner & Mikaela Hoover",
+      "tmdb_name_en": "\"These Apps Are Killing Us\" ft. William Fichtner & Mikaela Hoover",
+      "tmdb_air_date": "2026-04-16",
+      "ar_name": "\"هذه التطبيقات تقضي علينا\" بمشاركة ويليام فيكنر\" و\"ميكايلا هوفر\"",
+      "ar_overview": "ينضم \"ويليام فيكتنر\" و\"ميكايلا هوفر\" إلى \"لي سونغ جين\" لمناقشة العلاقة بين \"تروي\" و\"آفا\"، ونادي \"مونتي فيستا بوينت\" الريفي، وموضوع المجازفة التي يقدم عليها الممثّلون.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 320255,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 82782337,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "\"Millennial Cringe\" ft. Finneas O'Connell & Jake Schreier",
+      "tmdb_name_en": "\"Millennial Cringe\" ft. Finneas O'Connell & Jake Schreier",
+      "tmdb_air_date": "2026-04-16",
+      "ar_name": "\"مواقف جيل الألفية المحرجة\" بمشاركة \"فينياس أوكونيل\" و\"جايك شراير\"",
+      "ar_overview": "يناقش الموسيقي \"فينياس أوكونيل\" والمخرج \"جايك شراير\" و\"لي سونغ جين\" الموسيقى التصويرية، ومولّد الأصوات الموسيقية الخاص بـ\"جوش\" الذي تبلغ قيمته 25 ألف دولار، وفكرة اللقطة النهائية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

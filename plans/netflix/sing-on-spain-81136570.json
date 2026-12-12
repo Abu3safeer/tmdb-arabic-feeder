@@ -1,0 +1,182 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "sing-on-spain-81136570",
+  "netflix_id": "81136570",
+  "netflix_title_en": "Sing On! Spain",
+  "netflix_title_ar": "",
+  "tmdb_tv": 105844,
+  "tmdb_name": "Sing On! Spain",
+  "tmdb_popularity": 1.6631,
+  "tmdb_genres": [
+    "Reality",
+    "Family"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:07:37+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 8,
+    "disagree": 0,
+    "comparable": 8,
+    "pairs": 8,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 8,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 8,
+    "mapped": 8
+  },
+  "entries": [
+    {
+      "tmdb_tv": 105844,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81161349,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Summer Party",
+      "tmdb_name_en": "Summer Party",
+      "tmdb_air_date": "2020-07-24",
+      "ar_name": "حفل صيفي",
+      "ar_overview": "لا يوجد أحد أكثر حماسةً للاحتفال من المضيف \"ريكي مورينو\" الذي يفتتح البرنامج بغناء مثير لأغنية فرقة \"بلاك آيد بيز\" I Gotta Feeling الشهيرة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 105844,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81161351,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Chart-toppers",
+      "tmdb_name_en": "Chart-toppers",
+      "tmdb_air_date": "2020-07-24",
+      "ar_name": "قائمة أشهر الأغاني",
+      "ar_overview": "ينافس معلّم يغني الرّاب موظفًا يطبّل متحمّسًا ونادلة بصوت عذب في أداء قائمة لأشهر الأغاني، فمن سيبرع في أغنية Wrecking Ball لـ\"مايلي سايرس\"؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 105844,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81234762,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Love Songs",
+      "tmdb_name_en": "Love Songs",
+      "tmdb_air_date": "2020-07-24",
+      "ar_name": "أغاني الحبّ",
+      "ar_overview": "مع وجود جائزة قدرها ثلاثون ألف يورو ومتسابقين يسعون لتحقيق أحلام كبيرة، تشتدّ المنافسة أثناء أداء أغاني الحبّ مثل Bad Romance لـ\"ليدي غاغا\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 105844,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81161350,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Latin Vibe",
+      "tmdb_name_en": "Latin Vibe",
+      "tmdb_air_date": "2020-07-24",
+      "ar_name": "إيقاع لاتيني",
+      "ar_overview": "رغم نجاح النسخة الإنجليزية لأغنية Livin' La Vida Loca لـ\"ريكي مارتن\"، يتنافس المتسابقون بنسختها الإسبانية في هذه الحلقة اللاتينية الإيقاع.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 105844,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 81161347,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Movies",
+      "tmdb_name_en": "Movies",
+      "tmdb_air_date": "2020-07-24",
+      "ar_name": "أغاني الأفلام",
+      "ar_overview": "حان وقت التنافس بأداء أغانٍ شهيرة من أفلام إسبانية وأمريكية... ترقّبوا من يستطيع الحفاظ على التناغم لأطول وقت ويظفر بجائزة \"النغمة الذهبية\"!",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 105844,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 81161348,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "80s",
+      "tmdb_name_en": "80s",
+      "tmdb_air_date": "2020-07-24",
+      "ar_name": "الثمانينيّات",
+      "ar_overview": "يسعى كل مغنٍّ للفوز بالجائزة المالية ليتمكّن من تحقيق حلمه، وأداء أغنية Never Gonna Give You Up لـ\"ريك أستلي\" هو أوّل خطوة على هذا الطريق.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 105844,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 81234761,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "Rock",
+      "tmdb_name_en": "Rock",
+      "tmdb_air_date": "2020-07-24",
+      "ar_name": "أغاني الروك",
+      "ar_overview": "ما بين مضيفة طيران ومنزّهة كلاب ومعالج فيزيائي، تصدح أصوات المتنافسين بأداء أغانٍ لـ\"ميغيل ريوس\" و\"إيروسميث\" و\"بون جوفي\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 105844,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 81161346,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "Divas",
+      "tmdb_name_en": "Divas",
+      "tmdb_air_date": "2020-07-24",
+      "ar_name": "أشهر المغنيات",
+      "ar_overview": "سيهتف عشّاق أغاني البوب الرومانسية وغيرها من الأغاني الناجحة بشكل حماسي للمتسابقين حين يطلقون العنان لأصواتهم بالغناء في هذا التحدّي المثير.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

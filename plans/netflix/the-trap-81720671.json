@@ -1,0 +1,146 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "the-trap-81720671",
+  "netflix_id": "81720671",
+  "netflix_title_en": "The Trap",
+  "netflix_title_ar": "",
+  "tmdb_tv": 283371,
+  "tmdb_name": "The Trap",
+  "tmdb_popularity": 5.3216,
+  "tmdb_genres": [
+    "Drama",
+    "Mystery"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:10:20+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 6,
+    "disagree": 0,
+    "comparable": 6,
+    "pairs": 6,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 6,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 6,
+    "mapped": 6
+  },
+  "entries": [
+    {
+      "tmdb_tv": 283371,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81767060,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "The Monster",
+      "tmdb_name_en": "The Monster",
+      "tmdb_air_date": "2026-10-13",
+      "ar_name": "الوحش",
+      "ar_overview": "عندما تظن الكاتبة المنعزلة \"ليزا كونراد\" أنها تعرّفت إلى قاتل شقيقتها على شاشة التلفزيون، تضع خطة محفوفة بالمخاطر للإيقاع به وتقديمه إلى العدالة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 283371,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81767061,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "The Novel",
+      "tmdb_name_en": "The Novel",
+      "tmdb_air_date": "2026-10-13",
+      "ar_name": "الرواية",
+      "ar_overview": "على الرغم من مخاوف ناشر أعمالها، تتعمق \"ليزا\" أكثر في كتابة روايتها وذكرياتها. وفي الوقت نفسه، يبحث \"روبرت لينتسن\" عن معلومات حول الشخص الذي سيجري معه مقابلته.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 283371,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81767062,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "The Training",
+      "tmdb_name_en": "The Training",
+      "tmdb_air_date": "2026-10-13",
+      "ar_name": "التدريب",
+      "ar_overview": "تستعدّ \"ليزا\" للقاء \"روبرت\"، من دون أن تعلم أنه يستعدّ بدوره لهذا اللقاء. وفي الوقت نفسه، يستشير \"نوربرت\" معالج \"ليزا\" بشأن سلوكها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 283371,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81767063,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "The Interview",
+      "tmdb_name_en": "The Interview",
+      "tmdb_air_date": "2026-10-13",
+      "ar_name": "المقابلة",
+      "ar_overview": "عندما يصل \"روبرت\" لإجراء المقابلة، تستعين \"ليزا\" بخبرتها للحفاظ على زمام الموقف... لكن الأمور تستمر في الانقلاب ضدها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 283371,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 82033354,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "The Confession",
+      "tmdb_name_en": "The Confession",
+      "tmdb_air_date": "2026-10-13",
+      "ar_name": "الاعتراف",
+      "ar_overview": "في خضم انهيارها، تسعى \"ليزا\" بيأس لكشف الحقيقة، بينما يشير اعتراف \"نوربرت\" إلى أنّ قاتل \"آنا\" يقف على مقربة منها أكثر ممّا تظن.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 283371,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 82033355,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "The Truth",
+      "tmdb_name_en": "The Truth",
+      "tmdb_air_date": "2026-10-13",
+      "ar_name": "الحقيقة",
+      "ar_overview": "مع تزايد ضبابية الخط الفاصل بين الواقع والخيال، تحاول \"ليزا\" مواجهة أكبر مخاوفها للوصول إلى الإجابات التي طالما انتظرتها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

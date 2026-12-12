@@ -1,0 +1,308 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "fastest-car-80190009",
+  "netflix_id": "80190009",
+  "netflix_title_en": "Fastest Car",
+  "netflix_title_ar": "",
+  "tmdb_tv": 78412,
+  "tmdb_name": "Fastest Car",
+  "tmdb_popularity": 1.9525,
+  "tmdb_genres": [
+    "Reality",
+    "Action & Adventure"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:05:44+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 15,
+    "disagree": 0,
+    "comparable": 15,
+    "pairs": 15,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 15,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 15,
+    "mapped": 15
+  },
+  "entries": [
+    {
+      "tmdb_tv": 78412,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 80194571,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "David vs. Goliath",
+      "tmdb_name_en": "David vs. Goliath",
+      "tmdb_air_date": "2018-04-06",
+      "ar_name": "ديفيد ضد غولايث",
+      "ar_overview": "تتسابق شاحنات \"دودج 1927\" و\"شيفروليه 1964\" و\"هوندا أوديسي 2014\" المُعدّلة جميعها بشكل كبير، ضدّ سيارة \"فورد جي تي 2006\" الخارقة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 78412,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 80189953,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Built Not Bought",
+      "tmdb_name_en": "Built Not Bought",
+      "tmdb_air_date": "2018-04-06",
+      "ar_name": "السيارات المُصممة يدويًا",
+      "ar_overview": "تخاطر \"لامبورغيني هوراكان 2016\" بسمعتها ضدّ السيارات القديمة الماكرة، مثل \"بليموث كوبيه 1946\" و\"مونت كارلو إس إس 1987\" و\"فورد بينتو 1971\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 78412,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 80194575,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Revenge",
+      "tmdb_name_en": "Revenge",
+      "tmdb_air_date": "2018-04-06",
+      "ar_name": "الانتقام",
+      "ar_overview": "يتحدى مالك \"دودج فايبر إيه سي آر 2016\" ثلاث سيارات خاسرة هي \"شيفروليه إس 10 طراز 1992\" و\"فورد ثندربيرد 1987\" و\"كاديلاك كوبيه ديفيل 1979\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 78412,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 80194574,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "King of the World",
+      "tmdb_name_en": "King of the World",
+      "tmdb_air_date": "2018-04-06",
+      "ar_name": "ملك العالم",
+      "ar_overview": "يدخل محامٍ متحمس يقود سيارته الخارقة من طراز \"لامبورغيني أفينتادور\" في تحدٍ ضدّ ثلاث سيارات ماكرة مُعدّلة يدويًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 78412,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 80194572,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Racing Is My Drug",
+      "tmdb_name_en": "Racing Is My Drug",
+      "tmdb_air_date": "2018-04-06",
+      "ar_name": "السباق هو إدماني",
+      "ar_overview": "تُحاول ثلاث سيارات ماكرة منها \"أولدزموبيل 1984\"، والتي كانت ملجأً لأسرة من القطط، تحقيق فوز مثير في سباق ضدّ \"فيراري 488 جي تي بي 2016\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 78412,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 80194573,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "Motor City Mayhem",
+      "tmdb_name_en": "Motor City Mayhem",
+      "tmdb_air_date": "2018-04-06",
+      "ar_name": "صخب في موتور سيتي",
+      "ar_overview": "أشعل جدل حول تسخين الإطارات مواجهة عنيفة بين \"مكلارين إم بي 4 2013\" و\"جي إم سي سونوما 1994\" و\"غراند ناشيونال 1984\" و\"شاحنة شيفروليه 1978\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 78412,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 80194576,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "Electric vs. Gas",
+      "tmdb_name_en": "Electric vs. Gas",
+      "tmdb_air_date": "2018-04-06",
+      "ar_name": "السيارات الكهربائية ضد سيارات الوقود",
+      "ar_overview": "تتنافس \"لامبورغيني أفينتادور إس في\" ضدّ \"مازدا آر إكس-2 1972\" بمحرك دوار و\"داتسون 1200 1972\" الكهربائية و\"دودج رام ديزل 3500 2005\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 78412,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 80194577,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "Showdown at El Mirage",
+      "tmdb_name_en": "Showdown at El Mirage",
+      "tmdb_air_date": "2018-04-06",
+      "ar_name": "السباق النهائي في إل ميراج",
+      "ar_overview": "تتواجه السياران الخارقتان مع السيارات الماكرة لتحديد الفائز في السباق الطويل على قاع بحيرة \"إل ميراج\" الجافة في جنوب ولاية \"كاليفورنيا\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 78412,
+      "season": 2,
+      "episode": 1,
+      "netflix_episode_id": 81030966,
+      "nf_season": 2,
+      "nf_episode": 1,
+      "nf_title_en": "Honda Power",
+      "tmdb_name_en": "Honda Power",
+      "tmdb_air_date": "2019-09-20",
+      "ar_name": "قوة الهوندا",
+      "ar_overview": "يتسابق ثري يملك سيارة \"لامبورغيني هوراكان 2018\" مع ثلاث سيارات متواضعة تتعطش للفوز: \"كابريس 1972\" و\" إيغل تالون 1992\" و\"هوندا سيفيك 1992\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 78412,
+      "season": 2,
+      "episode": 2,
+      "netflix_episode_id": 81030964,
+      "nf_season": 2,
+      "nf_episode": 2,
+      "nf_title_en": "We Created a Monster",
+      "tmdb_name_en": "We Created a Monster",
+      "tmdb_air_date": "2019-09-20",
+      "ar_name": "صنعنا وحشًا",
+      "ar_overview": "ما المشترك بين سائق \"بيل إير موديل 66\" وسائق \"سيفيك موديل 98\" وسائقة \"موستانغ 2001\"؟... الرغبة العارمة في هزيمة سائق \"ماكلارين 650 إس\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 78412,
+      "season": 2,
+      "episode": 3,
+      "netflix_episode_id": 81030967,
+      "nf_season": 2,
+      "nf_episode": 3,
+      "nf_title_en": "Not Your Typical Supercar Driver",
+      "tmdb_name_en": "Not Your Typical Supercar Driver",
+      "tmdb_air_date": "2019-09-20",
+      "ar_name": "سائق السيارة الخارقة",
+      "ar_overview": "للمركز الأول، يتنافس سائقو \"أولدز موبيل ستيشن واغون موديل 80\" و\"فورد توروس موديل 95\" و\"أولدز موبيل كوتلاس موديل 84\" و\"ماكلارين 720 إس 2018\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 78412,
+      "season": 2,
+      "episode": 4,
+      "netflix_episode_id": 81030965,
+      "nf_season": 2,
+      "nf_episode": 4,
+      "nf_title_en": "Hell and Back",
+      "tmdb_name_en": "Hell and Back",
+      "tmdb_air_date": "2019-09-20",
+      "ar_name": "مصاعب كثيرة",
+      "ar_overview": "السيارات المعدّلة تعديلًا هائلًا \"ميني كوبر 74\" و\"بونتياك جي تي أو 2005\" و\"نيسان 240 إس إكس موديل 95\" تنافس \"ماكلارين 675 إل تي موديل 2016\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 78412,
+      "season": 2,
+      "episode": 5,
+      "netflix_episode_id": 81030963,
+      "nf_season": 2,
+      "nf_episode": 5,
+      "nf_title_en": "Saved by Speed",
+      "tmdb_name_en": "Saved by Speed",
+      "tmdb_air_date": "2019-09-20",
+      "ar_name": "حياة السيارات... يا منقذتي!",
+      "ar_overview": "يُجازف مالك \"فيراري 458 سبيشيالي أبيرتا 2015\" بشعبيته حين ينافس \"موستانغ موديل 89\"، و\"بويك ريغال موديل 86\"، و\"شيفروليه فيغا واغون موديل 73\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 78412,
+      "season": 2,
+      "episode": 6,
+      "netflix_episode_id": 81030968,
+      "nf_season": 2,
+      "nf_episode": 6,
+      "nf_title_en": "Ludicrous Speed",
+      "tmdb_name_en": "Ludicrous Speed",
+      "tmdb_air_date": "2019-09-20",
+      "ar_name": "وضع لوديكروس",
+      "ar_overview": "هل حان الوقت كي تتألق \"تيسلا\"؟ تنافس الكهربائية جنونية السرعة \"نيسان 300 زد إكس موديل 90\" و\"فورد موستانغ موديل 89\" وشاحنة \"تويوتا موديل 77\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 78412,
+      "season": 2,
+      "episode": 7,
+      "netflix_episode_id": 81030969,
+      "nf_season": 2,
+      "nf_episode": 7,
+      "nf_title_en": "Race of Champions",
+      "tmdb_name_en": "Race of Champions",
+      "tmdb_air_date": "2019-09-20",
+      "ar_name": "سباق الأبطال",
+      "ar_overview": "يسافر ستّة متأهلين للنهائيات إلى \"كاليفورنيا\"، وكل واحد منهم واثق من العودة إلى دياره حاملًا اللقب، لكن في النهاية لن يحظى به سوى واحد.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

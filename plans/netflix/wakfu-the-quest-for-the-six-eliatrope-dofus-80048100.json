@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "wakfu-the-quest-for-the-six-eliatrope-dofus-80048100",
+  "netflix_id": "80048100",
+  "netflix_title_en": "Wakfu: The Quest for the Six Eliatrope Dofus",
+  "netflix_title_ar": "",
+  "tmdb_tv": 224231,
+  "tmdb_name": "Wakfu: The Quest for the Six Eliatrope Dofus",
+  "tmdb_popularity": 2.6732,
+  "tmdb_genres": [
+    "Animation",
+    "Kids",
+    "Action & Adventure",
+    "Sci-Fi & Fantasy"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:04:49+00:00",
+  "show_match": {
+    "how": "search",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 3,
+    "disagree": 0,
+    "comparable": 3,
+    "pairs": 3,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 3,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 3,
+    "mapped": 3
+  },
+  "entries": [
+    {
+      "tmdb_tv": 224231,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 80048102,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Book I : The Throne of Ice",
+      "tmdb_name_en": "Book I: The Trone of Ice",
+      "tmdb_air_date": "2014-11-15",
+      "ar_name": "عرش الجليد",
+      "ar_overview": "لقد مرّت ستة أعوام على إنقاذ عالم الاثني عشر من \"كيلبي\"، ولكن ها هو \"أوغريست\" يبكي الآن من جديد وتملأ دموعه أرجاء مملكة \"ساديدا\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 224231,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 80048103,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Book II : Ush",
+      "tmdb_name_en": "Book II : Ush",
+      "tmdb_air_date": "2014-11-22",
+      "ar_name": "اش",
+      "ar_overview": "يقع \"يوغو\" ورفاقه أسرى في سجن الكونت \"هاربر\" الجليدي حيث يكتشفون وجود ثلاثة سجناء في كتلة من الجليد.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 224231,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 80048104,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Book III : Dragon Mountain",
+      "tmdb_name_en": "Book III : Dragon Mountain",
+      "tmdb_air_date": "2014-11-29",
+      "ar_name": "جبل التنين",
+      "ar_overview": "عندما يقرر \"برسيدال\" أن يهاجم \"أوغريست\" المرعب، يصبح مصير عالم الاثني عشر مرة أخرى في أيدي \"يوغو\" وفريقه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

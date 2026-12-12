@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "nevenka-breaking-the-silence-81405211",
+  "netflix_id": "81405211",
+  "netflix_title_en": "Nevenka: Breaking the Silence",
+  "netflix_title_ar": "",
+  "tmdb_tv": 120040,
+  "tmdb_name": "Nevenka, Breaking the Silence",
+  "tmdb_popularity": 0.928,
+  "tmdb_genres": [
+    "Documentary"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:08:44+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 0,
+    "disagree": 0,
+    "comparable": 0,
+    "pairs": 3,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 3,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 3,
+    "mapped": 3
+  },
+  "entries": [
+    {
+      "tmdb_tv": 120040,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81412736,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Episode 1",
+      "tmdb_name_en": "Episode 1",
+      "tmdb_air_date": "2021-03-05",
+      "ar_name": "",
+      "ar_overview": "بعد انتخاب الشابّة \"نيفينكا فيرنانديز\" لعضوية مجلس المدينة في مسقط رأسها، تجد نفسها هدفًا لعمدة المدينة ذي الشخصية الجذابة والمحافظة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 120040,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81412737,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Episode 2",
+      "tmdb_name_en": "Episode 2",
+      "tmdb_air_date": "2021-03-05",
+      "ar_name": "",
+      "ar_overview": "تتعرّض \"نيفينكا\" للمضايقة من العمدة في المنزل والعمل باتّصاله بها لثلاثين مرّة يوميًّا، فتهرب إلى \"مدريد\" منهارةً ثمّ تتّخذ قرارًا بالتبليغ.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 120040,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81412738,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Episode 3",
+      "tmdb_name_en": "Episode 3",
+      "tmdb_air_date": "2021-03-05",
+      "ar_name": "",
+      "ar_overview": "تُحدث محاكمة \"إسماعيل ألفاريز\" انقسامًا في بلدة \"بونفيرادا\". ورغم فوزها بقضية هي الأولى من نوعها في \"إسبانيا\"، تدفع \"نيفينكا\" الثمن غاليًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    }
+  ]
+}

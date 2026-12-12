@@ -1,0 +1,722 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "the-tudors-70136129",
+  "netflix_id": "70136129",
+  "netflix_title_en": "The Tudors",
+  "netflix_title_ar": "",
+  "tmdb_tv": 2942,
+  "tmdb_name": "The Tudors",
+  "tmdb_popularity": 47.8574,
+  "tmdb_genres": [
+    "Drama",
+    "Romance"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:03:46+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 38,
+    "disagree": 0,
+    "comparable": 38,
+    "pairs": 38,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 38,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 38,
+    "mapped": 38
+  },
+  "entries": [
+    {
+      "tmdb_tv": 2942,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 70065061,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "In Cold Blood",
+      "tmdb_name_en": "In Cold Blood",
+      "tmdb_air_date": "2007-04-01",
+      "ar_name": "بدم بارد",
+      "ar_overview": "يتوق \"هنري\" للغزو والمجد، ويرغب في شن حربٍ ضد فرنسا، إلا أن الكاردينال \"وولسي\" ينصحه بالحرص على السلام.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 2942,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 70065062,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Simply Henry",
+      "tmdb_name_en": "Simply Henry",
+      "tmdb_air_date": "2007-04-08",
+      "ar_name": "ببساطة، إنه \"هنري\"",
+      "ar_overview": "يفكر \"هنري\" بالرغم من تعهده بالولاء لفرنسا، - وبرغم اعتراضات \"وولسي\" - في مزايا التحالف مع الملك \"تشارلز\" الخامس ملك إسبانيا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 2942,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 70119594,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Wolsey, Wolsey, Wolsey!",
+      "tmdb_name_en": "Wolsey, Wolsey, Wolsey!",
+      "tmdb_air_date": "2007-04-15",
+      "ar_name": "\"وولسي\"، \"وولسي\"، \"وولسي\"!",
+      "ar_overview": "يحاول \"هنري\" إخفاء صعوبات زواجه عن الإمبراطور \"تشارلز\" الخامس ابن شقيق الملكة \"كاثرين\". بينما يفتتن \"هنري\" بالجميلة \"آن بولين\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 2942,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 70119595,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "His Majesty, the King",
+      "tmdb_name_en": "His Majesty, The King",
+      "tmdb_air_date": "2007-04-22",
+      "ar_name": "جلالة الملك",
+      "ar_overview": "يتم منح \"هنري\" لقب \"المدافع عن العقيدة\" بعد إدانته لـ \"مارتن لوثر\"، لكنه يواجه متاعب لعدم قدرة زوجته على إنجاب وريث شرعي له.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 2942,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 70119596,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Arise, My Lord",
+      "tmdb_name_en": "Arise, My Lord",
+      "tmdb_air_date": "2007-04-29",
+      "ar_name": "انهض، يا سيدي!",
+      "ar_overview": "تهب الرياح السياسية على \"هنري\" بعكس ما يشتهي عندما يطلق حليفه المفترض \"شارل الخامس\" سراح ملك فرنسا. ويزداد حب \"هنري\" لـ \"آن\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 2942,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 70119597,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "True Love",
+      "tmdb_name_en": "True Love",
+      "tmdb_air_date": "2007-05-06",
+      "ar_name": "الحب الحقيقي",
+      "ar_overview": "تزداد خيبة أمل \"هنري\" في الكنيسة الكاثوليكية عندما تتباطأ في إبطال زواجه من \"كاثرين\" في \"أراغون\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 2942,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 70119598,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "Message to the Emperor",
+      "tmdb_name_en": "Message to the Emperor",
+      "tmdb_air_date": "2007-05-13",
+      "ar_name": "رسالة إلى الإمبراطور",
+      "ar_overview": "تقع \"إنجلترا\" فريسة لتفشي وباء فتاك ونقصٍ حاد في الغذاء، فيغدو \"هنري\" مثقلًا بمشاعر اليأس والإحباط ويشكّ في قدرته على قيادة البلاد.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 2942,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 70119599,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "Truth and Justice",
+      "tmdb_name_en": "Truth and Justice",
+      "tmdb_air_date": "2007-05-20",
+      "ar_name": "الحقّ والعدالة",
+      "ar_overview": "يرسل البابا \"كليمنت\" في النهاية مبعوثًا ليسلم الحكم بناءً على التماس \"هنري\" بفسخ زواجه من \"كاثرين\" لانعدام الشرعية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 2942,
+      "season": 1,
+      "episode": 9,
+      "netflix_episode_id": 70119600,
+      "nf_season": 1,
+      "nf_episode": 9,
+      "nf_title_en": "Look to God First",
+      "tmdb_name_en": "Look to God First",
+      "tmdb_air_date": "2007-05-27",
+      "ar_name": "توكل على الربّ أولًا",
+      "ar_overview": "لم يحالف الكاردينال \"وولسي\" الحظ ويتم تجريده من لقبه وسلطته ويُطرد من المحكمة. يستبدله الملك \"هنري\" بالسير \"توماس مور\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 2942,
+      "season": 1,
+      "episode": 10,
+      "netflix_episode_id": 70119601,
+      "nf_season": 1,
+      "nf_episode": 10,
+      "nf_title_en": "The Death of Wolsey",
+      "tmdb_name_en": "The Death of Wolsey",
+      "tmdb_air_date": "2007-06-03",
+      "ar_name": "وفاة \"وولسي\"",
+      "ar_overview": "في محاولة أخيرة يائسة لتحسين الظروف، يقوم الكاردينال المستضعف \"وولسي\" بعقد تحالف مع عدوه القديم.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 2942,
+      "season": 2,
+      "episode": 1,
+      "netflix_episode_id": 70095621,
+      "nf_season": 2,
+      "nf_episode": 1,
+      "nf_title_en": "Everything Is Beautiful",
+      "tmdb_name_en": "Everything is Beautiful",
+      "tmdb_air_date": "2008-03-30",
+      "ar_name": "كل شيء جميل",
+      "ar_overview": "حتى \"البابا\" لا يمكنه منع الملك \"هنري\" الثامن من الانفصال عن الملكة \"كاثرين\" وتنصيب نفسه رئيسًا لكنيسة إنجلترا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 2942,
+      "season": 2,
+      "episode": 2,
+      "netflix_episode_id": 70119602,
+      "nf_season": 2,
+      "nf_episode": 2,
+      "nf_title_en": "Tears of Blood",
+      "tmdb_name_en": "Tears of Blood",
+      "tmdb_air_date": "2008-04-06",
+      "ar_name": "دموع من الدم",
+      "ar_overview": "يحل عيد الميلاد على بلاط الملك \"تيودور\"، حيث يتم نفي الملكة \"كاثرين\"، وتخشى \"آن بولين\" من ازدياد قوة \"هنري\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 2942,
+      "season": 2,
+      "episode": 3,
+      "netflix_episode_id": 70119603,
+      "nf_season": 2,
+      "nf_episode": 3,
+      "nf_title_en": "Checkmate",
+      "tmdb_name_en": "Checkmate",
+      "tmdb_air_date": "2008-04-13",
+      "ar_name": "استباق النصر",
+      "ar_overview": "بعد عجزه عن انتزاع بطلان زواجه من الكنيسة الكاثوليكية، يعقد \"هنري\" زواجًا سرّيًا مع \"آن\" قبل أن ينتهي زواجه من \"كاثرين\" رسميًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 2942,
+      "season": 2,
+      "episode": 4,
+      "netflix_episode_id": 70119604,
+      "nf_season": 2,
+      "nf_episode": 4,
+      "nf_title_en": "The Act of Succession",
+      "tmdb_name_en": "The Act of Succession",
+      "tmdb_air_date": "2008-04-20",
+      "ar_name": "قانون خلافة العرش",
+      "ar_overview": "يسن \"هنري\" قانون الخلافة، بما يسمح لأولاده من \"آن\" فقط بوراثة العرش ويعلن سيطرته على مقاليد الأمور.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 2942,
+      "season": 2,
+      "episode": 5,
+      "netflix_episode_id": 70119605,
+      "nf_season": 2,
+      "nf_episode": 5,
+      "nf_title_en": "His Majesty's Pleasure",
+      "tmdb_name_en": "His Majesty's Pleasure",
+      "tmdb_air_date": "2008-04-27",
+      "ar_name": "متعة جلالته",
+      "ar_overview": "يتم سجن السيد \"توماس مور\" والأسقف \"فيشر\" في برج لندن لرفضهما الاعتراف بـ \"هنري\" كرئيس لكنيسة إنجلترا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 2942,
+      "season": 2,
+      "episode": 6,
+      "netflix_episode_id": 70119606,
+      "nf_season": 2,
+      "nf_episode": 6,
+      "nf_title_en": "The Definition of Love",
+      "tmdb_name_en": "The Definition of Love",
+      "tmdb_air_date": "2008-05-04",
+      "ar_name": "تعريف الحبّ",
+      "ar_overview": "على الرغم من عزل الكنيسة الكاثوليكية لـ \"هنري\" إلا أن وتيرة الإصلاحات تكتسب زخمًا، حيث يثبت السير \"توماس كرومويل\" أنه داعية ماهر.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 2942,
+      "season": 2,
+      "episode": 7,
+      "netflix_episode_id": 70119607,
+      "nf_season": 2,
+      "nf_episode": 7,
+      "nf_title_en": "Matters of State",
+      "tmdb_name_en": "Matters of State",
+      "tmdb_air_date": "2008-05-11",
+      "ar_name": "شؤون الدولة",
+      "ar_overview": "تتواصل إصلاحات السير \"توماس كرومويل\" دون رادع، وتروع الكنيسة الكاثوليكية الضعيفة. يُفتتن \"هنري\" بـ \"جاين\" ابنة السير \"جون سيمور\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 2942,
+      "season": 2,
+      "episode": 8,
+      "netflix_episode_id": 70119608,
+      "nf_season": 2,
+      "nf_episode": 8,
+      "nf_title_en": "Lady in Waiting",
+      "tmdb_name_en": "Lady in Waiting",
+      "tmdb_air_date": "2008-05-18",
+      "ar_name": "وصيفة",
+      "ar_overview": "يُصاب \"هنري\" بجرح خطير أثناء مبارزة، ما يؤدي إلى الحديث عن خليفة له. الملكة \"آن\" الحامل مقتنعة بخيانة \"هنري\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 2942,
+      "season": 2,
+      "episode": 9,
+      "netflix_episode_id": 70119609,
+      "nf_season": 2,
+      "nf_episode": 9,
+      "nf_title_en": "The Act of Treason",
+      "tmdb_name_en": "The Act of Treason",
+      "tmdb_air_date": "2008-05-25",
+      "ar_name": "الخيانة",
+      "ar_overview": "يستبدل \"هنري\" عائلة \"بولين\" بعائلة \"سيمور\" وهم المفضلون الجدد لدى الطبقة الحاكمة. تُتهم \"آن\" وآخرون بالزنا ويُحكم عليهم بالإعدام.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 2942,
+      "season": 2,
+      "episode": 10,
+      "netflix_episode_id": 70119610,
+      "nf_season": 2,
+      "nf_episode": 10,
+      "nf_title_en": "Destiny and Fortune",
+      "tmdb_name_en": "Destiny and Fortune",
+      "tmdb_air_date": "2008-06-01",
+      "ar_name": "قضاء وقدر",
+      "ar_overview": "\"آن\" مسجونة وفي انتظار تنفيذ حكم الإعدام. بإعلان بطلان زواج \"آن\" و\"هنري\"، لم تعد \"إليزابيث\" الوريثة الشرعية للعرش.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 2942,
+      "season": 3,
+      "episode": 1,
+      "netflix_episode_id": 70117116,
+      "nf_season": 3,
+      "nf_episode": 1,
+      "nf_title_en": "Civil Unrest",
+      "tmdb_name_en": "Civil Unrest",
+      "tmdb_air_date": "2009-04-05",
+      "ar_name": "اضطرابات مدنيّة",
+      "ar_overview": "عقب إعدام \"آن بولين\"، يتزوج \"هنري\" من \"جاين سيمور\". وفي الأثناء، تواجه حملته ضد الكاثوليكية مقاومة متصاعدة في شتى أنحاء البلاد.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 2942,
+      "season": 3,
+      "episode": 2,
+      "netflix_episode_id": 70159695,
+      "nf_season": 3,
+      "nf_episode": 2,
+      "nf_title_en": "The Northern Uprising",
+      "tmdb_name_en": "The Northern Uprising",
+      "tmdb_air_date": "2009-04-12",
+      "ar_name": "ثورة الشمال",
+      "ar_overview": "تبدأ رحلة الثورة المباركة بحماس، بينما يوفد \"هنري\" \"براندون\" لقمع الانتفاضة. يتخذ \"هنري\" عشيقة جديدة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 2942,
+      "season": 3,
+      "episode": 3,
+      "netflix_episode_id": 70159696,
+      "nf_season": 3,
+      "nf_episode": 3,
+      "nf_title_en": "Dissension and Punishment",
+      "tmdb_name_en": "Dissention and Punishment",
+      "tmdb_air_date": "2009-04-19",
+      "ar_name": "خصومة وعقوبة",
+      "ar_overview": "يتصالح \"هنري\" مع ابنتيه \"ماري\" و \"إليزابيث\" في وقت عطلة الميلاد، ولكنه يخون التمرد ضده ويقمعه بصورة وحشية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 2942,
+      "season": 3,
+      "episode": 4,
+      "netflix_episode_id": 70159697,
+      "nf_season": 3,
+      "nf_episode": 4,
+      "nf_title_en": "The Death of a Queen",
+      "tmdb_name_en": "The Death of a Queen",
+      "tmdb_air_date": "2009-04-26",
+      "ar_name": "وفاة ملكة",
+      "ar_overview": "يحتفل \"هنري\" بولادة ابنه، لكن فرحته لم تدم طويلاً حيث تموت الملكة \"جاين\". ويتم إعدام قادة انتفاضة \"غريس\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 2942,
+      "season": 3,
+      "episode": 5,
+      "netflix_episode_id": 70159698,
+      "nf_season": 3,
+      "nf_episode": 5,
+      "nf_title_en": "Problems in the Reformation",
+      "tmdb_name_en": "Problems in the Reformation",
+      "tmdb_air_date": "2009-05-03",
+      "ar_name": "مشاكل في الإصلاح",
+      "ar_overview": "يبقى \"هنري\" في عزلة أثناء الحداد على وفاة الملكة وهي فرصة يغتنمها أعداء التاج لقتل العديد من أصدقاء الديوان الملكي.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 2942,
+      "season": 3,
+      "episode": 6,
+      "netflix_episode_id": 70159699,
+      "nf_season": 3,
+      "nf_episode": 6,
+      "nf_title_en": "Search for a New Queen",
+      "tmdb_name_en": "Search for a New Queen",
+      "tmdb_air_date": "2009-05-10",
+      "ar_name": "البحث عن ملكة جديدة",
+      "ar_overview": "تبدأ الوساطة بجد حيث يخطط \"كرومويل\" لتوفير زوجة بروتستانتية لـ \"هنري\"، ولكن علاقات الملك الزوجية تنتشر في أوروبا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 2942,
+      "season": 3,
+      "episode": 7,
+      "netflix_episode_id": 70159700,
+      "nf_season": 3,
+      "nf_episode": 7,
+      "nf_title_en": "Protestant Anne of Cleves",
+      "tmdb_name_en": "Protestant Anne of Cleves",
+      "tmdb_air_date": "2009-05-17",
+      "ar_name": "\"آن\" من \"كليفز\" البروتستانتية",
+      "ar_overview": "بينما تصطف روما وفرنسا وأسبانيا ضد إنجلترا حيث تلوح الحرب في الأفق، يوافق \"هنري\" على الزواج السياسي من \"آن كليفي\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 2942,
+      "season": 3,
+      "episode": 8,
+      "netflix_episode_id": 70159701,
+      "nf_season": 3,
+      "nf_episode": 8,
+      "nf_title_en": "The Undoing of Cromwell",
+      "tmdb_name_en": "The Undoing of Cromwell",
+      "tmdb_air_date": "2009-05-24",
+      "ar_name": "القضاء على \"كرومويل\"",
+      "ar_overview": "بينما يصوّب أنظاره نحو عشيقة جديدة، يتحرك \"هنري\" سريعًا لإبطال زواجه من \"آن كليفي\". وعلى صعيد آخر، تأخذ حظوة \"كرومويل\" في البلاط بالتلاشي على نحو متسارع.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 2942,
+      "season": 4,
+      "episode": 1,
+      "netflix_episode_id": 70159702,
+      "nf_season": 4,
+      "nf_episode": 1,
+      "nf_title_en": "Moment of Nostalgia",
+      "tmdb_name_en": "Moment of Nostalgia",
+      "tmdb_air_date": "2010-04-11",
+      "ar_name": "لحظة حنين",
+      "ar_overview": "تأسر \"كاثرين\" قلب \"هنري\"، وتدعو إحدى معارفها القدامى للانضمام إلى البلاط الملكي أملًا في إبقاء ماضيها سرًّا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 2942,
+      "season": 4,
+      "episode": 2,
+      "netflix_episode_id": 70159703,
+      "nf_season": 4,
+      "nf_episode": 2,
+      "nf_title_en": "Sister",
+      "tmdb_name_en": "Sister",
+      "tmdb_air_date": "2010-04-18",
+      "ar_name": "أُخت",
+      "ar_overview": "تكشف \"جون بولمر\" ماضي الملكة الجنسي إلى السيدة \"روتشفورد\"، التي بدورها تخبر \"كالبيبر\" بالأمر وترتب له لإقامة علاقة مع \"كاثرين\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 2942,
+      "season": 4,
+      "episode": 3,
+      "netflix_episode_id": 70159704,
+      "nf_season": 4,
+      "nf_episode": 3,
+      "nf_title_en": "Something for You",
+      "tmdb_name_en": "Something For You",
+      "tmdb_air_date": "2010-04-25",
+      "ar_name": "شيء لك",
+      "ar_overview": "في حين يستعدّ \"هنري\" للتفاوض مع قادة الانتفاضة في الشمال، تدخل الملكة \"كاثرين\" في علاقة غرامية مع \"كالبيبر\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 2942,
+      "season": 4,
+      "episode": 4,
+      "netflix_episode_id": 70159705,
+      "nf_season": 4,
+      "nf_episode": 4,
+      "nf_title_en": "Natural Ally",
+      "tmdb_name_en": "Natural Ally",
+      "tmdb_air_date": "2010-05-02",
+      "ar_name": "حليف طبيعيّ",
+      "ar_overview": "تتعرض الملكة \"كاثرين\" للابتزاز. يتلقّى \"هنري\" خطاباً من مجهول يتهم فيه زوجته بممارسة علاقة جنسية، فيصدر أمراً بالتحقيق في ذلك.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 2942,
+      "season": 4,
+      "episode": 5,
+      "netflix_episode_id": 70159706,
+      "nf_season": 4,
+      "nf_episode": 5,
+      "nf_title_en": "Bottom of the Pot",
+      "tmdb_name_en": "Bottom Of The Pot",
+      "tmdb_air_date": "2010-05-09",
+      "ar_name": "كشف الأسرار",
+      "ar_overview": "ينتهي التحقيق في ماضي الملكة \"كاثرين\" بسرعة. وعند إخبار \"هنري\" بالاكتشافات، يكون رده سريعًا وغير متعاطف.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 2942,
+      "season": 4,
+      "episode": 6,
+      "netflix_episode_id": 70159707,
+      "nf_season": 4,
+      "nf_episode": 6,
+      "nf_title_en": "You Have My Permission",
+      "tmdb_name_en": "You Have My Permission",
+      "tmdb_air_date": "2010-05-16",
+      "ar_name": "أمنحك إذني",
+      "ar_overview": "يعيد الملك حقوق الوراثة لابنتيه ويرسل \"هارتفورد\" وعدوه اللدود \"إيرل ساري\" لتحذير ملك أسكتلندا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 2942,
+      "season": 4,
+      "episode": 7,
+      "netflix_episode_id": 70159708,
+      "nf_season": 4,
+      "nf_episode": 7,
+      "nf_title_en": "Sixth and the Final Wife",
+      "tmdb_name_en": "Sixth And The Final Wife",
+      "tmdb_air_date": "2010-05-23",
+      "ar_name": "الزوجة السادسة والأخيرة",
+      "ar_overview": "يتزوج \"هنري\" \"كاثرين بار\". يتم التخطيط لغزو فرنسا، ويتم تعيين \"تشارلز براندون\" قائدًا للقوات الإنجليزية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 2942,
+      "season": 4,
+      "episode": 8,
+      "netflix_episode_id": 70159709,
+      "nf_season": 4,
+      "nf_episode": 8,
+      "nf_title_en": "As It Should Be",
+      "tmdb_name_en": "As It Should Be",
+      "tmdb_air_date": "2010-06-06",
+      "ar_name": "كما يجب أن يكون",
+      "ar_overview": "أكثر من 2000 رجل يموتون من المرض والجوع وهم في طريقهم إلى القلعة الفرنسية في بولونيا. ويستسلم الفرنسيون لـ \"هنري\" المتفاخر بنفسه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 2942,
+      "season": 4,
+      "episode": 9,
+      "netflix_episode_id": 70159710,
+      "nf_season": 4,
+      "nf_episode": 9,
+      "nf_title_en": "Secrets of the Heart",
+      "tmdb_name_en": "Secrets of the Heart",
+      "tmdb_air_date": "2010-06-13",
+      "ar_name": "أسرار القلب",
+      "ar_overview": "مع تدهور صحة \"هنري\"، يعرّض الإيرل \"ساري\" نفوذ \"إنجلترا\" في \"بولونيا\" للخطر ويفقد رتبته.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 2942,
+      "season": 4,
+      "episode": 10,
+      "netflix_episode_id": 70159711,
+      "nf_season": 4,
+      "nf_episode": 10,
+      "nf_title_en": "Death of a Monarchy",
+      "tmdb_name_en": "Death of a Monarchy",
+      "tmdb_air_date": "2010-06-20",
+      "ar_name": "موت الملكية",
+      "ar_overview": "مع تدهور صحته وتزايد الشكوك حول وريث العرش، يتنازل \"هنري\" عن \"بولونيا\"، بينما يحتضر صديق عمره الملك \"فرانسيس\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

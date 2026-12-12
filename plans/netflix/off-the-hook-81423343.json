@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "off-the-hook-81423343",
+  "netflix_id": "81423343",
+  "netflix_title_en": "Off the Hook",
+  "netflix_title_ar": "",
+  "tmdb_tv": 30964,
+  "tmdb_name": "Off the Hook",
+  "tmdb_popularity": 2.6122,
+  "tmdb_genres": [
+    "Comedy"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:08:50+00:00",
+  "show_match": {
+    "how": "search",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 1,
+    "disagree": 0,
+    "comparable": 1,
+    "pairs": 1,
+    "method": "english_title"
+  },
+  "stats": {
+    "to_fill": 1,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 6,
+    "mapped": 1
+  },
+  "entries": [
+    {
+      "tmdb_tv": 30964,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81427555,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Seal the Deal",
+      "tmdb_name_en": "Seal the Deal",
+      "tmdb_air_date": "2009-10-04",
+      "ar_name": "عقد الصفقة",
+      "ar_overview": "تندلع شرارة الحُبّ خلال سهرة مصيرية في الخارج بينما تستعد \"مانون\" للعودة إلى المسرح، وتخرج \"ليا\" في موعد مزدوج مع \"غاغان\"، أمّا \"ميراي\" فتختار العفوية عوضًا عن الرتابة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

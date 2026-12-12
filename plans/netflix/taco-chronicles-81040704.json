@@ -1,0 +1,415 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "taco-chronicles-81040704",
+  "netflix_id": "81040704",
+  "netflix_title_en": "Taco Chronicles",
+  "netflix_title_ar": "",
+  "tmdb_tv": 91065,
+  "tmdb_name": "Taco Chronicles",
+  "tmdb_popularity": 1.5939,
+  "tmdb_genres": [
+    "Documentary"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:07:12+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 21,
+    "disagree": 0,
+    "comparable": 21,
+    "pairs": 21,
+    "method": "english_title"
+  },
+  "stats": {
+    "to_fill": 21,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 21,
+    "mapped": 21
+  },
+  "entries": [
+    {
+      "tmdb_tv": 91065,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81040717,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Pastor",
+      "tmdb_name_en": "Pastor",
+      "tmdb_air_date": "2019-07-11",
+      "ar_name": "تاكو الباستور",
+      "ar_overview": "يُعد تاكو الـ\"باستور\" الشهي وجبة أساسية في شوارع \"مكسيكو سيتي\"، إلا أنَّه يُنسَب في الأصل إلى أقليّة آسيويّة قديمة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 91065,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81040718,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Carnitas",
+      "tmdb_name_en": "Carnitas",
+      "tmdb_air_date": "2019-07-11",
+      "ar_name": "تاكو الكارنيتاس",
+      "ar_overview": "إذا كنت تحب التاكو، فلعلك تعرف الـ\"كارنيتاس\" ولكن أتعرف أنّ منشأه هو \"الأزتيك\"؟ انطلق في رحلة إلى \"ميتشوكان\"، عاصمة الـ\"كارنيتاس\" في العالم.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 91065,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81040719,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Canasta",
+      "tmdb_name_en": "Canasta",
+      "tmdb_air_date": "2019-07-11",
+      "ar_name": "تاكو الكاناستا",
+      "ar_overview": "أيَّا كان الحشو، تاكو الـ\"كاناستا\" محبوب للغاية. اكتشف وجبة الشارع المفضلة هذه وتعرّف على واحدٍ من أكثر البائعين نشاطًا: \"سيدة سلة التاكو\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 91065,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81040720,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Asada",
+      "tmdb_name_en": "Asada",
+      "tmdb_air_date": "2019-07-11",
+      "ar_name": "تاكو الآسادا",
+      "ar_overview": "من \"تيهوانا\" و\"هيرموسيلو\" و\"سونورا\" إلى وسط \"لوس أنجلوس\"، تاكو الـ\"آسادا\" ملك بلا منازع، وليس لأشهى اللحوم معنى دون خبز \"التورتيلا\" الممتاز.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 91065,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 81040721,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Barbacoa",
+      "tmdb_name_en": "Barbacoa",
+      "tmdb_air_date": "2019-07-11",
+      "ar_name": "تاكو البارباكوا",
+      "ar_overview": "في كل مرة يتم إعداد تاكو الـ\"بارباكوا\"، يبدأ الأمر من نفس المكان: حفرة كبيرة في الأرض. ولا يمكن أن يكون الأمر أكثر تواضعًا أو لذةً من ذلك.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 91065,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 81040722,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "Guisado",
+      "tmdb_name_en": "Guisado",
+      "tmdb_air_date": "2019-07-11",
+      "ar_name": "تاكو الغيسادو",
+      "ar_overview": "مع تاكو الـ\"غيسادو\"، لا يقتصر الأمر على اللحم فقط، فهناك الحساء أيضًا. يشاركنا الزيارةَ أبرزُ طهاة \"حساء التاكو\" في المكسيك وفي لوس أنجلوس.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 91065,
+      "season": 2,
+      "episode": 1,
+      "netflix_episode_id": 81143303,
+      "nf_season": 2,
+      "nf_episode": 1,
+      "nf_title_en": "Suadero",
+      "tmdb_name_en": "Suadero",
+      "tmdb_air_date": "2020-09-15",
+      "ar_name": "سواديرو",
+      "ar_overview": "تاكو \"سواديرو\" هو العلاج الأمثل لآثار الثمالة في ليالي المدن الصاخبة، فهو يشبه لحم الصدر الأمريكي ولكن مع لمسة مكسيكية أكثر حِدّة وحرارة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 91065,
+      "season": 2,
+      "episode": 2,
+      "netflix_episode_id": 81143304,
+      "nf_season": 2,
+      "nf_episode": 2,
+      "nf_title_en": "Cochinita",
+      "tmdb_name_en": "Cochinita",
+      "tmdb_air_date": "2020-09-15",
+      "ar_name": "كوشينيتا",
+      "ar_overview": "تناقلت أجيال المايا لقرون تاكو \"كوشينيتا بيبيل\" الشهي المُعَدّ من لحم خنزير مشوي في فرن أرضي، وقد حافظوا عليه كطقس مقدّس حتى بعد الاستعمار.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 91065,
+      "season": 2,
+      "episode": 3,
+      "netflix_episode_id": 81143307,
+      "nf_season": 2,
+      "nf_episode": 3,
+      "nf_title_en": "Cabrito",
+      "tmdb_name_en": "Cabrito",
+      "tmdb_air_date": "2020-09-15",
+      "ar_name": "كابريتو",
+      "ar_overview": "يرتبط الـ\"كابريتو\"، أو تاكو الماعز الصغير، بتقليد رعي الماعز الذي ترجع أصوله إلى \"إيران\" و\"لبنان\"... وها هو قد أصبح رمزًا لشمال \"المكسيك\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 91065,
+      "season": 2,
+      "episode": 4,
+      "netflix_episode_id": 81143309,
+      "nf_season": 2,
+      "nf_episode": 4,
+      "nf_title_en": "American Taco",
+      "tmdb_name_en": "American Taco",
+      "tmdb_air_date": "2020-09-15",
+      "ar_name": "التاكو الأمريكي",
+      "ar_overview": "التاكو الأمريكي مستورد بالطبع، لكن الكثير من التغييرات أُدخلت عليه منذ دخوله البلاد. ولا يزال شهيًّا بفضل ما يميّزه من قشرة صلبة أو منتفخة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 91065,
+      "season": 2,
+      "episode": 5,
+      "netflix_episode_id": 81143305,
+      "nf_season": 2,
+      "nf_episode": 5,
+      "nf_title_en": "Burrito",
+      "tmdb_name_en": "Burrito",
+      "tmdb_air_date": "2020-09-15",
+      "ar_name": "بوريتو",
+      "ar_overview": "يرجع الفضل إلى ولايات \"المكسيك\" الشمالية في الـ\"بوريتو\" الشهي الذي يُعَدّ من تورتيللا ذرة جيدة الحجم ومغلقة من كلّ جانب كي لا يسقط الحشو.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 91065,
+      "season": 2,
+      "episode": 6,
+      "netflix_episode_id": 81143308,
+      "nf_season": 2,
+      "nf_episode": 6,
+      "nf_title_en": "Birria",
+      "tmdb_name_en": "Birria",
+      "tmdb_air_date": "2020-09-15",
+      "ar_name": "بيريا",
+      "ar_overview": "أهمّ ما يميّز تاكو الـ\"بيريا\" هو المرق، فهو مزيج غنيّ من عصائر اللحم والتوابل... وسيتركك حائرًا ما بين تغميسه أو أكله بالملعقة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 91065,
+      "season": 2,
+      "episode": 7,
+      "netflix_episode_id": 81143306,
+      "nf_season": 2,
+      "nf_episode": 7,
+      "nf_title_en": "Pescado",
+      "tmdb_name_en": "Pescado",
+      "tmdb_air_date": "2020-09-15",
+      "ar_name": "تاكو السمك",
+      "ar_overview": "ساحل المحيط الهادئ المكسيكي هو موطن أفضل أنواع تاكو السمك الذي يدين بخلطته المقرمشة التي تشبه \"التيمبورا\" ومكوّناته الطازجة لـ\"اليابان\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 91065,
+      "season": 3,
+      "episode": 1,
+      "netflix_episode_id": 81351314,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Chicago",
+      "tmdb_name_en": "Chicago",
+      "tmdb_air_date": "2022-11-23",
+      "ar_name": "شيكاغو",
+      "ar_overview": "لقد وصل المكسيكيّون إلى \"شيكاغو\" في بداية القرن العشرين واستحوذوا على قلوب سكّان \"مدينة الرياح\" بشطائر التاكو اللذيذة… من الكارنيتاس إلى صلصة الخلد والبيريا.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 91065,
+      "season": 3,
+      "episode": 2,
+      "netflix_episode_id": 81351315,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Las Vegas",
+      "tmdb_name_en": "Las Vegas",
+      "tmdb_air_date": "2022-11-23",
+      "ar_name": "لاس فيغاس",
+      "ar_overview": "كلّ شيء في \"لاس فيغاس\" مذهل… بدءًا من العروض والفنادق والكازينوهات، إلى شطائر التاكو على مختلف أنواعها، مثل \"الباستور\" و\"بيريا\" و\"كارنيتاس\" وحتى \"الشيتوس\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 91065,
+      "season": 3,
+      "episode": 3,
+      "netflix_episode_id": 81351316,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "New York",
+      "tmdb_name_en": "New York",
+      "tmdb_air_date": "2022-11-23",
+      "ar_name": "نيويورك",
+      "ar_overview": "بالنسبة للمهاجرين، فإنّ مدينة \"نيويورك\" ليست مكانًا سهلًا للتكيّف، لكنّها تستحقّ العناء… ويغزوها أشخاص من \"بويبلا\" و\"أواكساكا\" وفي جعبتهم أصول نكهات التاكو.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 91065,
+      "season": 3,
+      "episode": 4,
+      "netflix_episode_id": 81351317,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "San Antonio",
+      "tmdb_name_en": "San Antonio",
+      "tmdb_air_date": "2022-11-23",
+      "ar_name": "سان أنطونيو",
+      "ar_overview": "ترتبط \"سان أنطونيو\" بجذورها المكسيكية بشدّة، ويؤدّي مزيج التأثيرات الثقافية هذا إلى الاستمتاع بشطائر تاكو \"بارباكوا\" من لحم البقر، و\"الباستور\" من لحم الخاصرة، وأخرى للفطور.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 91065,
+      "season": 3,
+      "episode": 5,
+      "netflix_episode_id": 81351318,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Los Angeles",
+      "tmdb_name_en": "Los Angeles",
+      "tmdb_air_date": "2022-11-23",
+      "ar_name": "لوس أنجلوس",
+      "ar_overview": "تضمّ \"لوس أنجلوس\" أكبر عدد من المكسيكيين خارج بلدهم الأم، \"المكسيك\"… ولهذا السبب نجد شطائر التاكو من جميع الأنواع والأحجام تقريبًا في كلّ زاوية.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 91065,
+      "season": 3,
+      "episode": 6,
+      "netflix_episode_id": 81351319,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "Dallas",
+      "tmdb_name_en": "Dallas",
+      "tmdb_air_date": "2022-11-23",
+      "ar_name": "دالاس",
+      "ar_overview": "لا تتوقّف \"دالاس\" عن تجديد ذاتها أبدًا، وطعامها خير مثال على ذلك… فشطائر التاكو هي جزء من قائمة الطعام المميّز لهذه المدينة، من كارنيتاس الأخطبوط والكركند إلى لحم الصدر.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 91065,
+      "season": 3,
+      "episode": 7,
+      "netflix_episode_id": 81351320,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "Phoenix",
+      "tmdb_name_en": "Phoenix",
+      "tmdb_air_date": "2022-11-23",
+      "ar_name": "فينيكس",
+      "ar_overview": "تُعد العلاقة بين \"فينيكس\" و\"سونورا\" قوية بقدر حرارة الصحراء… وتجعل عناصر هذه الأرض، مثل حطب \"المسكيت\" وفلفل \"تشلتبين\"، مذاق شطائر التاكو مثالية.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 91065,
+      "season": 3,
+      "episode": 8,
+      "netflix_episode_id": 81351321,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "San Diego",
+      "tmdb_name_en": "San Diego",
+      "tmdb_air_date": "2022-11-23",
+      "ar_name": "سان دييغو",
+      "ar_overview": "لا يهمّ في أي جانب من الحدود بين \"المكسيك\" و\"الولايات المتحدة\" أنت تعيش… فشطائر التاكو هي وسيلة قادرة على نقلك إلى الديار أو استحضار رفقة العائلة أو جلب ذكريات دافئة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

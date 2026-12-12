@@ -1,0 +1,560 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "ultimate-beastmaster-80095299",
+  "netflix_id": "80095299",
+  "netflix_title_en": "Ultimate Beastmaster",
+  "netflix_title_ar": "",
+  "tmdb_tv": 69886,
+  "tmdb_name": "Ultimate Beastmaster",
+  "tmdb_popularity": 5.3905,
+  "tmdb_genres": [
+    "Action & Adventure",
+    "Reality"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:05:04+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 29,
+    "disagree": 0,
+    "comparable": 29,
+    "pairs": 29,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 29,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 29,
+    "mapped": 29
+  },
+  "entries": [
+    {
+      "tmdb_tv": 69886,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 80145058,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Beast Nation",
+      "tmdb_name_en": "Beast Nation",
+      "tmdb_air_date": "2017-02-24",
+      "ar_name": "مسابقة الوحش",
+      "ar_overview": "يواجه أوّل اثني عشر متسابقًا مضمار \"الوحش\"، ومن يجمع أكبر عدد من النقاط سيربح عشرة آلاف دولار، ومركزًا في الجولة النهائية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 69886,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 80155923,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Going for Gold",
+      "tmdb_name_en": "Going for Gold",
+      "tmdb_air_date": "2017-02-24",
+      "ar_name": "رحلة الفوز بالذهبية",
+      "ar_overview": "يتنافس أحد الفائزين بالميدالية الأولمبية الذهبية في المسابقة، بينما يخسر متسابق آخر شعره بالفعل أثناء التنافس لتخطّي مضمار \"الوحش\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 69886,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 80155924,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "The Beast Evolves",
+      "tmdb_name_en": "The Beast Evolves",
+      "tmdb_air_date": "2017-02-24",
+      "ar_name": "الوحش يتطور",
+      "ar_overview": "تواجه آخر مجموعة من المتسابقين عقبات جديدة في المستوى الأول، ومَن يتخطاها إلى المستوى الثاني يواجه عقبة \"سباينال دسنت\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 69886,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 80155925,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "The Legend Vs. The Beast",
+      "tmdb_name_en": "The Legend vs. The Beast",
+      "tmdb_air_date": "2017-02-24",
+      "ar_name": "الوحش يواجه الأسطورة",
+      "ar_overview": "يؤدي تعديل جديد إلى جعل تحدّي \"فايسبلانت\" أكثر صعوبة، ويصبح متسابق واحد أول من ينهي المستوى الثاني، ويواجه بطل في \"الساسكي\" مضمار الوحش.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 69886,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 80155926,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "The Battle of Wills",
+      "tmdb_name_en": "The Battle of Wills",
+      "tmdb_air_date": "2017-02-24",
+      "ar_name": "صراع الإرادات",
+      "ar_overview": "يهيمن أحد المتسابقين على المسابقة في المستوى الثالث، لكن المستوى الرابع يقف حائلًا دون فوزه بالعشرة آلاف دولار.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 69886,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 80155927,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "Beauty Meets the Beast",
+      "tmdb_name_en": "Beauty Meet the Beast",
+      "tmdb_air_date": "2017-02-24",
+      "ar_name": "الجميلة والوحش",
+      "ar_overview": "تظن طالبة في الثامنة عشرة أنها تمتلك من القدرات ما يمكّنها من التفوق على أية امرأة أخرى، ويفشل المزيد من المتسابقين في تحدّي \"فايسبلانت\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 69886,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 80155928,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "Beast Mode",
+      "tmdb_name_en": "Beast Mode",
+      "tmdb_air_date": "2017-02-24",
+      "ar_name": "الاستعداد التام",
+      "ar_overview": "يزيد أحد المتسابقين من سخونة التنافس من خلال أدائه المحطّم للأرقام القياسية، بينما يتنافس آخر بكل جدّ على الرغم من إصابة ذراعه وساقه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 69886,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 80155929,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "Brother Vs. Brother",
+      "tmdb_name_en": "Brother vs. Brother",
+      "tmdb_air_date": "2017-02-24",
+      "ar_name": "صراع الأشقاء",
+      "ar_overview": "يتنافس شقيقان كوريان ضدّ بعضهما البعض في \"بطن الوحش\"، بينما يكلّف خطأ جسيم أحد من وصلوا إلى النهائيات فرصة الفوز بالعشرة آلاف دولار.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 69886,
+      "season": 1,
+      "episode": 9,
+      "netflix_episode_id": 80155930,
+      "nf_season": 1,
+      "nf_episode": 9,
+      "nf_title_en": "The Last Call",
+      "tmdb_name_en": "The Last Call",
+      "tmdb_air_date": "2017-02-24",
+      "ar_name": "النداء الأخير",
+      "ar_overview": "في آخر جولة للتأهل، يخوض المتسابقون في الدماء في \"دايجزتيف تراك\"، بينما يتجاوز آخرون عقبات إضافية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 69886,
+      "season": 1,
+      "episode": 10,
+      "netflix_episode_id": 80155931,
+      "nf_season": 1,
+      "nf_episode": 10,
+      "nf_title_en": "Season One Finale",
+      "tmdb_name_en": "Finale",
+      "tmdb_air_date": "2017-02-24",
+      "ar_name": "الحلقة الأخيرة للموسم الأول",
+      "ar_overview": "في جولة البطولة الحاسمة، تختبرعوائق أشد قسوة ودوافع نقاط جديدة عزيمة وإصرار تسعة متسابقين يسعون للفوز بلقب \"أولتيمت بيستماستر\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 69886,
+      "season": 2,
+      "episode": 1,
+      "netflix_episode_id": 80160638,
+      "nf_season": 2,
+      "nf_episode": 1,
+      "nf_title_en": "The Beast Within",
+      "tmdb_name_en": "The Beast Within",
+      "tmdb_air_date": "2017-12-15",
+      "ar_name": "الوحش داخلك",
+      "ar_overview": "ينضم للمرة الأولى رياضيون من الصين وفرنسا والهند وإيطاليا وإسبانيا إلى الأمريكيين لمواجهة \"الوحش\" من أجل الفوز بجائزة قيمتها 10 آلاف دولار.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 69886,
+      "season": 2,
+      "episode": 2,
+      "netflix_episode_id": 80160639,
+      "nf_season": 2,
+      "nf_episode": 2,
+      "nf_title_en": "Out for Blood",
+      "tmdb_name_en": "Out for Blood",
+      "tmdb_air_date": "2017-12-15",
+      "ar_name": "سعيًا للانتقام",
+      "ar_overview": "تصارع متسابقة للوصول إثر سقطة قوية، مع بعض الغرز الجراحية، إلى نهاية المستوى الأول، بينما تضم كوكبة المتنافسين قائدًا للشباب وراقصة سارية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 69886,
+      "season": 2,
+      "episode": 3,
+      "netflix_episode_id": 80160640,
+      "nf_season": 2,
+      "nf_episode": 3,
+      "nf_title_en": "Taming the Beast",
+      "tmdb_name_en": "Taming the Beast",
+      "tmdb_air_date": "2017-12-15",
+      "ar_name": "ترويض الوحش",
+      "ar_overview": "يبتلع \"الوحش\" فوجًا جديدًا من الرياضيين والذي يضم طبيب طوارئ ومدرب رقص وعدّاء سباقات محترفًا وميكانيكيًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 69886,
+      "season": 2,
+      "episode": 4,
+      "netflix_episode_id": 80160641,
+      "nf_season": 2,
+      "nf_episode": 4,
+      "nf_title_en": "The Heart of the Beast",
+      "tmdb_name_en": "The Heart of the Beast",
+      "tmdb_air_date": "2017-12-15",
+      "ar_name": "قلب الوحش",
+      "ar_overview": "تختبر عقبات جديدة في المستوى الأول فوجًا من مروضي \"الوحش\" الواعدين مثل متسلّقي الجبال ومعالجين طبيعيين ومدرب مصارعة ومهندس معماري.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 69886,
+      "season": 2,
+      "episode": 5,
+      "netflix_episode_id": 80160642,
+      "nf_season": 2,
+      "nf_episode": 5,
+      "nf_title_en": "The Beast Gets Schooled",
+      "tmdb_name_en": "The Beast Gets Schooled",
+      "tmdb_air_date": "2017-12-15",
+      "ar_name": "الوحش يُلقَّن درسًا",
+      "ar_overview": "تضم كوكبة المتنافسين رسام وشوم من إيطاليا وصاحب مطعم للمعكرونة من الصين وملاكمًا هنديَا ومدرب مُشجعاتٍ أمريكيًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 69886,
+      "season": 2,
+      "episode": 6,
+      "netflix_episode_id": 80160643,
+      "nf_season": 2,
+      "nf_episode": 6,
+      "nf_title_en": "The Battle Rages On",
+      "tmdb_name_en": "The Battle Rages On",
+      "tmdb_air_date": "2017-12-15",
+      "ar_name": "المعركة مُحتدمة",
+      "ar_overview": "يتنافس مصارع وراقصة سارية وصاحب مطعم ولاعب فنون قتال مختلطة ضمن العديد ممن يواجهون \"الوحش\"، وتزلزل حركة استراتيجية إبداعية المستوى الرابع.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 69886,
+      "season": 2,
+      "episode": 7,
+      "netflix_episode_id": 80160644,
+      "nf_season": 2,
+      "nf_episode": 7,
+      "nf_title_en": "Scaling the Beast",
+      "tmdb_name_en": "Scaling the beast",
+      "tmdb_air_date": "2017-12-15",
+      "ar_name": "تسلّق الوحش",
+      "ar_overview": "يفتح \"الوحش\" نيرانه على زوج وزوجته من الصين يتنافسان إلى جانب سبّاح ومصمم أزياء ورئيس جماعة كنسية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 69886,
+      "season": 2,
+      "episode": 8,
+      "netflix_episode_id": 80160645,
+      "nf_season": 2,
+      "nf_episode": 8,
+      "nf_title_en": "Trapping the Beast",
+      "tmdb_name_en": "Trapping the Beast",
+      "tmdb_air_date": "2017-12-15",
+      "ar_name": "نصب فخّ للوحش",
+      "ar_overview": "تصل نهاية المستوى الرابع إلى لعبة الـ\"هانغ مان\"، ومن ضمن الرياضيين راقص ومتزلجة سرعة ومصمم حيل للسينما ومسعف قوات جوية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 69886,
+      "season": 2,
+      "episode": 9,
+      "netflix_episode_id": 80160646,
+      "nf_season": 2,
+      "nf_episode": 9,
+      "nf_title_en": "Making the Cut",
+      "tmdb_name_en": "Making the Cut",
+      "tmdb_air_date": "2017-12-15",
+      "ar_name": "الوصول إلى الهدف",
+      "ar_overview": "يأمل توأم من فرنسا في هزيمة \"الوحش\"، إلى جانب ملاكمة وطالب هندسة وعارضة لياقة جسدية ومتحدث تحفيزي.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 69886,
+      "season": 2,
+      "episode": 10,
+      "netflix_episode_id": 80160647,
+      "nf_season": 2,
+      "nf_episode": 10,
+      "nf_title_en": "A Beastmaster Is Crowned",
+      "tmdb_name_en": "A beastmaster is Crowned",
+      "tmdb_air_date": "2017-12-15",
+      "ar_name": "تتويج بيستماستر",
+      "ar_overview": "يجتمع الفائزون التسعة من جديد لخوض آخر جولة داخل مضمار \"الوحش\"، مع جائزة كبرى قيمتها 50 ألف دولار ولقب \"أولتيميت بيستماستر\" على المحك.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 69886,
+      "season": 3,
+      "episode": 1,
+      "netflix_episode_id": 80198652,
+      "nf_season": 3,
+      "nf_episode": 1,
+      "nf_title_en": "The Beast Evolves",
+      "tmdb_name_en": "The Beast Evolves",
+      "tmdb_air_date": "2018-08-31",
+      "ar_name": "الوحش يزداد شراسة",
+      "ar_overview": "يواجه تسعة متسابقين جدد \"الوحش\" الأكثر شراسة من ذي قبل، ولكنّ اثنين منهم فقط سيتأهلان لأوّل جولة في الدور نصف النهائي في تاريخ \"بيستماستر\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 69886,
+      "season": 3,
+      "episode": 2,
+      "netflix_episode_id": 80235879,
+      "nf_season": 3,
+      "nf_episode": 2,
+      "nf_title_en": "Champions Collide",
+      "tmdb_name_en": "Champions Collide",
+      "tmdb_air_date": "2018-08-31",
+      "ar_name": "تصادم الأبطال",
+      "ar_overview": "للتنافس على حجز مقعدين في جولات الدور نصف النهائي، ينضمّ اثنان من أبطال التسلق إلى ملاكم ولاعبة رياضة القوة ومعلّم للرقص وراكب أمواج وآخرين.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 69886,
+      "season": 3,
+      "episode": 3,
+      "netflix_episode_id": 80235880,
+      "nf_season": 3,
+      "nf_episode": 3,
+      "nf_title_en": "Strive for Greatness",
+      "tmdb_name_en": "Strive for Greatness",
+      "tmdb_air_date": "2018-08-31",
+      "ar_name": "السعي للعظمة",
+      "ar_overview": "يتحدّى عائق جديد يطلق عليه اسم \"روب برن\" المجموعة الثالثة من الرياضيين، ويصبح اثنان من المتسابقين هما آخر ثنائيّ يتأهّل لأوّل دور نصف نهائي.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 69886,
+      "season": 3,
+      "episode": 4,
+      "netflix_episode_id": 80235881,
+      "nf_season": 3,
+      "nf_episode": 4,
+      "nf_title_en": "Semifinal #1",
+      "tmdb_name_en": "Semifinal #1",
+      "tmdb_air_date": "2018-08-31",
+      "ar_name": "منافسة نصف النهائي #1",
+      "ar_overview": "يتنافس ستة مُتأهلين على ثلاثة مقاعد في الدور النهائي بالبطولة، مع وجود حيلة جديدة ستشعل التوتر، ويأمل كلّ رياضي منهم أن تؤتي مغامرته ثمارها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 69886,
+      "season": 3,
+      "episode": 5,
+      "netflix_episode_id": 80235882,
+      "nf_season": 3,
+      "nf_episode": 5,
+      "nf_title_en": "A New Battle Begins",
+      "tmdb_name_en": "A New Battle Begins",
+      "tmdb_air_date": "2018-08-31",
+      "ar_name": "وتبدأ معركة جديدة",
+      "ar_overview": "يشهد \"الوحش\" تطورًا مرّة أخرى مع عائق جديد يُطلق عليه \"ريب كيدج رو\"، وسيحجز اثنان من المتنافسين التسعة أوّل مقعدين في ثاني دور نصف نهائي.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 69886,
+      "season": 3,
+      "episode": 6,
+      "netflix_episode_id": 80235883,
+      "nf_season": 3,
+      "nf_episode": 6,
+      "nf_title_en": "Overcoming the Odds",
+      "tmdb_name_en": "Overcoming the Odds",
+      "tmdb_air_date": "2018-08-31",
+      "ar_name": "التغلّب على الصعاب",
+      "ar_overview": "تعود \"كراش باد\" من جديد، ويرحّب عائق جديد ملتوٍ بمجموعة تضمّ أصغر رياضيّة في المسابقة وأحد الناجين من مرض السرطان.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 69886,
+      "season": 3,
+      "episode": 7,
+      "netflix_episode_id": 80235884,
+      "nf_season": 3,
+      "nf_episode": 7,
+      "nf_title_en": "For the Glory",
+      "tmdb_name_en": "For the Glory",
+      "tmdb_air_date": "2018-08-31",
+      "ar_name": "لأجل المجد",
+      "ar_overview": "تواجه مجموعة، تضمّ بطل حرب وناجيًا من الإبادة الجماعية في \"روندا\"، \"الوحش\" الجائع للتنافس المحموم على آخر مقعدين في دور نصف النهائي.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 69886,
+      "season": 3,
+      "episode": 8,
+      "netflix_episode_id": 80235885,
+      "nf_season": 3,
+      "nf_episode": 8,
+      "nf_title_en": "Semifinal #2",
+      "tmdb_name_en": "Semifinal #2",
+      "tmdb_air_date": "2018-08-31",
+      "ar_name": "منافسة نصف النهائي #2",
+      "ar_overview": "مع تبقي ثلاثة مقاعد في نهائي البطولة، تواجه المجموعة الثانية من المتأهلين لنصف النهائي أقسى مهمة لاجتياز مسابقات \"الوحش\" كلها بمحاولة واحدة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 69886,
+      "season": 3,
+      "episode": 9,
+      "netflix_episode_id": 80235886,
+      "nf_season": 3,
+      "nf_episode": 9,
+      "nf_title_en": "The Ultimate Beastmaster Championship",
+      "tmdb_name_en": "The Ultimate Beastmaster",
+      "tmdb_air_date": "2018-08-31",
+      "ar_name": "بطولة \"سيّد الوحش الأكبر\"",
+      "ar_overview": "من بين 54 متسابقًا تجرّأ على مواجهة \"الوحش\"، تبقّى ستة. وواحد منهم فقط هو الذي سيفوز بالمسابقة ويحظى بـ 50,000 $ وتاج \"أولتيمت بيستماستر\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

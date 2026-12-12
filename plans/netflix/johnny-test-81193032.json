@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "johnny-test-81193032",
+  "netflix_id": "81193032",
+  "netflix_title_en": "Johnny Test",
+  "netflix_title_ar": "",
+  "tmdb_tv": 1769,
+  "tmdb_name": "Johnny Test",
+  "tmdb_popularity": 43.3726,
+  "tmdb_genres": [
+    "Animation",
+    "Comedy",
+    "Action & Adventure",
+    "Sci-Fi & Fantasy",
+    "Kids"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:07:51+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 2,
+    "disagree": 0,
+    "comparable": 2,
+    "pairs": 2,
+    "method": "english_title"
+  },
+  "stats": {
+    "to_fill": 2,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 40,
+    "mapped": 2
+  },
+  "entries": [
+    {
+      "tmdb_tv": 1769,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81289415,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Johnny's Bling Bling Buddy",
+      "tmdb_name_en": "Johnny vs. Bling-Bling Boy",
+      "tmdb_air_date": "2005-09-24",
+      "ar_name": "بلينغ بلينغ رفيق جوني",
+      "ar_overview": "تُجري \"سوزن\" و\"ماري\" عملية جراحية صغيرة في دماغ \"جوني\" لإعادة ضبط شهيّته تجاه تناول الخضراوات.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1769,
+      "season": 3,
+      "episode": 7,
+      "netflix_episode_id": 81289418,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "Johnny'Mon Go!",
+      "tmdb_name_en": "Johnny'mon",
+      "tmdb_air_date": "2007-09-23",
+      "ar_name": "جوني ولعبة الوحوش!",
+      "ar_overview": "تحقّق لعبة هاتف جديدة لصيد الوحوش نجاحًا كبيرًا مع كلّ شخص في البلدة، إلى أن تعبر المخلوقات إلى العالم الحقيقي وتهدّد بالسيطرة عليه.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

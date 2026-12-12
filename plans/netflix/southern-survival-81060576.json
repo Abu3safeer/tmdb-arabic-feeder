@@ -1,0 +1,181 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "southern-survival-81060576",
+  "netflix_id": "81060576",
+  "netflix_title_en": "Southern Survival",
+  "netflix_title_ar": "",
+  "tmdb_tv": 105304,
+  "tmdb_name": "Southern Survival",
+  "tmdb_popularity": 0.4205,
+  "tmdb_genres": [
+    "Reality"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:07:18+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 8,
+    "disagree": 0,
+    "comparable": 8,
+    "pairs": 8,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 8,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 8,
+    "mapped": 8
+  },
+  "entries": [
+    {
+      "tmdb_tv": 105304,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81083833,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Fire",
+      "tmdb_name_en": "Fire",
+      "tmdb_air_date": "2020-07-03",
+      "ar_name": "النار",
+      "ar_overview": "يختبر طاقم \"باتلبوكس\" منتجات تتعلّق بالنار، ومن بينها أعواد الثقاب التي لا سبيل لإطفائها، والأنسجة المضادّة للنيران، وسلالم النجاة منها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 105304,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81083835,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Escape",
+      "tmdb_name_en": "Escape",
+      "tmdb_air_date": "2020-07-03",
+      "ar_name": "الإفلات",
+      "ar_overview": "يبذل أعضاء الفريق قصارى جهدم ويغوصون في الأعماق لفحص المنتجات التي من شأنها إنقاذ حياة المرء بينما هم عالقون ومقيّدون في سيارة تحت الماء.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 105304,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81083838,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Rescue",
+      "tmdb_name_en": "Rescue",
+      "tmdb_air_date": "2020-07-03",
+      "ar_name": "مهمّة إنقاذ",
+      "ar_overview": "استعدّوا لرحلة استجمامية خاصّة بالشركة لا مثيل لها، إذ يتوجّه \"دانييل\" وفريقه إلى البرّية في مهمّة إنقاذ للعثور على دُمية عرضٍ \"مُصابة\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 105304,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81083834,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Cutting Edges",
+      "tmdb_name_en": "Cutting Edges",
+      "tmdb_air_date": "2020-07-03",
+      "ar_name": "أدوات التقطيع",
+      "ar_overview": "يتحدّى \"براندون\" أسطورة رياضة النصال المصمّمة خصيصًا، ويختبر \"ستيف\" قوة اللهب في صهر السلاسل، ويصمّم \"دانييل\" و\"ميكي\" نصلًا جديدًا ويطورانه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 105304,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 81083839,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Fear",
+      "tmdb_name_en": "Fear",
+      "tmdb_air_date": "2020-07-03",
+      "ar_name": "مواجهة المخاوف",
+      "ar_overview": "تخاف \"ميكي\" من الأفاعي، ويخشى \"دانييل\" الغرق، ويسيطر على \"براندون\" هاجس حماية عائلته. وهذه المرّة، يتعيّن على أفراد الفريق مواجهة مخاوفهم.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 105304,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 81083836,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "Hurricane",
+      "tmdb_name_en": "Hurricane",
+      "tmdb_air_date": "2020-07-03",
+      "ar_name": "الإعصار",
+      "ar_overview": "يوشك إعصار حقيقي على الاقتراب منهم، فتشتعل الحماسة لدى \"دانييل\" و\"براندون\" و\"ميكي\" و\"ستيف\" لإيجاد أفضل المعدّات لمواجهة الرياح والفيضانات.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 105304,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 81083837,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "Vacation Survival",
+      "tmdb_name_en": "Vacation Survival",
+      "tmdb_air_date": "2020-07-03",
+      "ar_name": "النجاة في العطلة",
+      "ar_overview": "حتى وإن كانوا في عطلة، فهذا لا يعني أنهم ليسوا مُستعدّين. وفي هذه الحلقة، يختبر الطاقم فرنًا شمسيًا وموقد تخييم وسنارة صيد قاذفة على الشاطئ.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 105304,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 81083840,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "Disaster Strikes",
+      "tmdb_name_en": "Disaster Strikes",
+      "tmdb_air_date": "2020-07-03",
+      "ar_name": "حين تحلّ الكارثة",
+      "ar_overview": "هل فكرتم يومًا كيف تواجهون الزلازل والانهيارات الثلجية والطينية؟ تجرّب المجموعة منتجات مصمّمة لمساعدتها في النجاة من عدّة كوارث طبيعية خطرة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

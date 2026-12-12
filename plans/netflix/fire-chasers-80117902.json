@@ -1,0 +1,109 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "fire-chasers-80117902",
+  "netflix_id": "80117902",
+  "netflix_title_en": "Fire Chasers",
+  "netflix_title_ar": "",
+  "tmdb_tv": 73807,
+  "tmdb_name": "Fire Chasers",
+  "tmdb_popularity": 1.7017,
+  "tmdb_genres": [
+    "Documentary"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:05:17+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 4,
+    "disagree": 0,
+    "comparable": 4,
+    "pairs": 4,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 4,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 4,
+    "mapped": 4
+  },
+  "entries": [
+    {
+      "tmdb_tv": 73807,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 80117903,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "The New Normal",
+      "tmdb_name_en": "The New Normal",
+      "tmdb_air_date": "2017-09-08",
+      "ar_name": "الأمر الطبيعي الجديد",
+      "ar_overview": "تدرس السلطات التغيّرات البيئية في \"كاليفورنيا\" التي تزيد من حدّة حرائق الغابات، كما يتدرب مجموعة من السجناء ليصبحوا رجال إطفاء.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 73807,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 80124236,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "After Burn",
+      "tmdb_name_en": "After Burn",
+      "tmdb_air_date": "2017-09-08",
+      "ar_name": "بعد الاحتراق",
+      "ar_overview": "يدخل رجال الإطفاء واديًا مملوءًا بالدخان لمكافحة حريق فتّاك، بينما ينضم سجينان لطواقم إطفاء الحرائق في محاولة لتغيير مجرى حياتهما.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 73807,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 80124237,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Keep These Jackasses Wet",
+      "tmdb_name_en": "Keep These Jackasses Wet",
+      "tmdb_air_date": "2017-09-08",
+      "ar_name": "إبقاء هذه البغال مبللة",
+      "ar_overview": "يتفحّص أصحاب المنازل الحُطام الذي خلّفته الحرائق، ويواجه المُجندون الجُدد تحديات التدريب القاسية، ويتذكر رجل إطفاء مُتمرّس مأساة مؤلمة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 73807,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 80124238,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "The Art of Destruction",
+      "tmdb_name_en": "The Art of Destruction",
+      "tmdb_air_date": "2017-09-08",
+      "ar_name": "فن الدمار",
+      "ar_overview": "يخوض المُجندون الجُدد أول تجربة مباشرة مع النيران، وتبدأ سجينة تحولت إلى إطفائية حياتها الجديدة، بينما تصبح مخلفات الحرائق عملًا فنيًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

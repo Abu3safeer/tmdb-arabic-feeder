@@ -1,0 +1,795 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "good-witch-80036416",
+  "netflix_id": "80036416",
+  "netflix_title_en": "Good Witch",
+  "netflix_title_ar": "",
+  "tmdb_tv": 61864,
+  "tmdb_name": "Good Witch",
+  "tmdb_popularity": 30.3009,
+  "tmdb_genres": [
+    "Comedy",
+    "Drama",
+    "Sci-Fi & Fantasy"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:04:47+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 42,
+    "disagree": 0,
+    "comparable": 42,
+    "pairs": 42,
+    "method": "english_title"
+  },
+  "stats": {
+    "to_fill": 42,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 58,
+    "mapped": 42
+  },
+  "entries": [
+    {
+      "tmdb_tv": 61864,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 80109135,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Starting Over … Again",
+      "tmdb_name_en": "Starting Over… Again",
+      "tmdb_air_date": "2015-02-28",
+      "ar_name": "البدء من جديد... مرّة أخرى",
+      "ar_overview": "عندما يصبح الطبيب \"سام\"، المطّلق حديثًا، وابنه \"نيك\" جيران الـ \"غراي هاوس\"، تُسرع كلٌ من \"كاسي\" و\"غرايس\" للترحيب بهما.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 61864,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 80109137,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Running Scared",
+      "tmdb_name_en": "Running Scared",
+      "tmdb_air_date": "2015-03-07",
+      "ar_name": "هاربة خوفًا",
+      "ar_overview": "تحاول \"كاسي\" مساعدة امرأة شابة خائفة تسعى لإيجاد ملاذ في الـ \"غراي هاوس\"، ويستعد أهل \"ميدلتون\" لسباق الـ 10 كيلومترات ضمن مهرجان التراث.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 61864,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 80109138,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Do the Right Thing",
+      "tmdb_name_en": "Do the Right Thing",
+      "tmdb_air_date": "2015-03-14",
+      "ar_name": "قُم بالأمر الصائب",
+      "ar_overview": "بدأ التنقيب عن الماضي الغامض لضيف \"كاسي\" المغادر. يولي \"نيك\" \"غرايس\" ثقته، وتحضر طليقة \"ريان\" حفل المهرجان، مما يؤدي إلى مواجهة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 61864,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 80109139,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "All in the Family",
+      "tmdb_name_en": "All in the Family",
+      "tmdb_air_date": "2015-03-21",
+      "ar_name": "كل هذا يحدث ضمن العائلة",
+      "ar_overview": "حين تظهر \"أبيغيل\" مثيرة المتاعب وقريبة \"كاسي\"، يتوجب على \"كاسي\" توخّي الحذر عندما تتودد \"أبيغيل\" لـ \"سام\" وتُخرج جانب \"غرايس\" المتمرد.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 61864,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 80109140,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "The Truth About Lies",
+      "tmdb_name_en": "The Truth About Lies",
+      "tmdb_air_date": "2015-03-28",
+      "ar_name": "حقيقة الأكاذيب",
+      "ar_overview": "\"كاسي\" متوترة للغاية من نشاطات \"أبيغيل\" في \"ميدلتون\"، وتخشى من أن تثير قريبتها المشاكل، ويبدأ \"نيك\" و \"غرايس\" في إيجاد أرضية مشتركة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 61864,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 80109141,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "The Storm",
+      "tmdb_name_en": "The Storm",
+      "tmdb_air_date": "2015-04-04",
+      "ar_name": "العاصفة",
+      "ar_overview": "توشك عاصفة ثلجية أن تضرب \"ميدلتون\"، وتقلق \"كاسي\" بشأن رجل وزوجته التي توشك على الولادة والمقيمين في الـ \"غراي هاوس\"، وتستشعر مشكلة في الحمل.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 61864,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 80109142,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "Together We Stand …",
+      "tmdb_name_en": "Together We Stand...",
+      "tmdb_air_date": "2015-04-11",
+      "ar_name": "متّحدون معًا",
+      "ar_overview": "يرعى \"سام\" و \"كاسي\" \"بريان\" - زوج \"إيف\" - الذي أصابه المرض فجأة، بينما تضرب عاصفة البلدة، ويُحتجز \"نيك\" و\"غرايس\" و \"أنتوني\" في المكتبة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 61864,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 80109144,
+      "nf_season": 1,
+      "nf_episode": 10,
+      "nf_title_en": "True Colors",
+      "tmdb_name_en": "True Colors",
+      "tmdb_air_date": "2015-04-18",
+      "ar_name": "ألوان حقيقية",
+      "ar_overview": "بينما كانت تكافح للحفاظ على متجرها، تتلقى \"كاسي\" دعمًا غير مُتوقع. كما تساعد \"سام\" في التودد إلى \"ليندا\" مُدركة تبدّل مشاعرها نحوه.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 61864,
+      "season": 2,
+      "episode": 1,
+      "netflix_episode_id": 80113134,
+      "nf_season": 2,
+      "nf_episode": 3,
+      "nf_title_en": "Second Time Around",
+      "tmdb_name_en": "Second Time Around",
+      "tmdb_air_date": "2016-04-17",
+      "ar_name": "ثاني مرة على التوالي",
+      "ar_overview": "عندما ترغب \"كاسي\" فيما هو أكثر من مجرد علاقة صداقة مع \"سام\"، تحاول \"ليندا\" التصالح معه، بينما تستعد \"غريس\" بقلق لخوض اختبار القيادة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 61864,
+      "season": 2,
+      "episode": 2,
+      "netflix_episode_id": 80113135,
+      "nf_season": 2,
+      "nf_episode": 4,
+      "nf_title_en": "Driven",
+      "tmdb_name_en": "Driven",
+      "tmdb_air_date": "2016-04-24",
+      "ar_name": "دافع",
+      "ar_overview": "تهدد زميلة قديمة لـ \"كاسي\" في الجامعة بتدمير علاقتها بـ \"سام\"، وتتدخل \"ليندا\" عندما تطلب \"غريس\" من \"سام\" أن يعلّمها القيادة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 61864,
+      "season": 2,
+      "episode": 3,
+      "netflix_episode_id": 80113136,
+      "nf_season": 2,
+      "nf_episode": 5,
+      "nf_title_en": "Out of the Past",
+      "tmdb_name_en": "Out of the Past",
+      "tmdb_air_date": "2016-05-01",
+      "ar_name": "من الماضي",
+      "ar_overview": "تتشاجر \"ليندا\" و \"سام\" على \"نيك\"، ويعود \"رايان\" فجأة إلى البلدة، مما يدفع \"كاسي\" للتساؤل ما إذا كانت الرومانسية مناسبة لها.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 61864,
+      "season": 2,
+      "episode": 4,
+      "netflix_episode_id": 80113137,
+      "nf_season": 2,
+      "nf_episode": 6,
+      "nf_title_en": "Trouble with Love",
+      "tmdb_name_en": "The Trouble with Love",
+      "tmdb_air_date": "2016-05-08",
+      "ar_name": "مشكلة مع الحب",
+      "ar_overview": "يساعد \"سام\" \"غريس\" على تجاوز حزنها على والدها، وتنتقل \"ليندا\" إلى المنزل وتتسبب في تشتيت انتباه \"نيك\"، وتكتشف \"كاسي\" حقيقة \"جون\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 61864,
+      "season": 2,
+      "episode": 5,
+      "netflix_episode_id": 80113138,
+      "nf_season": 2,
+      "nf_episode": 7,
+      "nf_title_en": "Surprise Me",
+      "tmdb_name_en": "Surprise Me",
+      "tmdb_air_date": "2016-05-15",
+      "ar_name": "مفاجأة",
+      "ar_overview": "تشعر \"كاسي\" بمشاعر متضاربة حيال \"سام\" و \"جون\"، بينما يسير تدريب \"غريس\" بشكلٍ جيد أكثر من اللازم، ويختار \"نيك\" نشاطًا غريبًا مفاجئًا.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 61864,
+      "season": 2,
+      "episode": 6,
+      "netflix_episode_id": 80113139,
+      "nf_season": 2,
+      "nf_episode": 8,
+      "nf_title_en": "Risk",
+      "tmdb_name_en": "Risk",
+      "tmdb_air_date": "2016-05-22",
+      "ar_name": "مخاطرة",
+      "ar_overview": "تساعد \"غريس\" زميلة لها لاستعادة ثقتها، ويفكر \"سام\" بالسماح لـ \"نيك\" بالدراسة في الخارج، وتتأرجح \"كاسي\" بين مشاعرها لـ \"سام\" و \"جون\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 61864,
+      "season": 2,
+      "episode": 7,
+      "netflix_episode_id": 80113140,
+      "nf_season": 2,
+      "nf_episode": 9,
+      "nf_title_en": "What's Your Secret",
+      "tmdb_name_en": "What's Your Secret?",
+      "tmdb_air_date": "2016-05-29",
+      "ar_name": "ما سرّك",
+      "ar_overview": "تخطط \"كاسي\" لإقامة حفل مفاجئ لـ \"مارثا\"، لكن لا يستطيع أهل البلدة كتمان السر، بينما يفكر \"سام\" مليًا في عرض عمل تلقاه من المستشفى.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 61864,
+      "season": 2,
+      "episode": 8,
+      "netflix_episode_id": 80113141,
+      "nf_season": 2,
+      "nf_episode": 10,
+      "nf_title_en": "Truth",
+      "tmdb_name_en": "Truth",
+      "tmdb_air_date": "2016-06-05",
+      "ar_name": "حقيقة",
+      "ar_overview": "تقع \"كاسي\" في ورطة عندما تصل \"جون\" شائعة أنها تجهّز عشاءً رومانسيًا من أجله، بينما تساعد \"كاسي\" \"سام\" في اتخاذ قرار مهم.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 61864,
+      "season": 3,
+      "episode": 1,
+      "netflix_episode_id": 80189794,
+      "nf_season": 3,
+      "nf_episode": 3,
+      "nf_title_en": "A Budding Romance",
+      "tmdb_name_en": "A Budding Romance",
+      "tmdb_air_date": "2017-04-30",
+      "ar_name": "قصة حبّ ناشئة",
+      "ar_overview": "بينما يتنظر الجميع تفتّحها، تترك زهرة \"ميدلتون مريويك\" تأثيرًا غريبًا على نساء المدينة، وتشعر \"غرايس\" ببعض الاهتمام من \"نيك\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 61864,
+      "season": 3,
+      "episode": 2,
+      "netflix_episode_id": 80189795,
+      "nf_season": 3,
+      "nf_episode": 4,
+      "nf_title_en": "Without Magic for a Spell",
+      "tmdb_name_en": "Without Magic for a Spell",
+      "tmdb_air_date": "2017-05-07",
+      "ar_name": "بِلا تعويذة سحريّة",
+      "ar_overview": "يصل صديق من ماضي \"أبيغيل\" إلى \"غراي هاوس\"، بينما يلبّي \"بن\" حاجته الملحة لتشغيل مسرح \"ميدلتون\" القديم مجددًا.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 61864,
+      "season": 3,
+      "episode": 3,
+      "netflix_episode_id": 80189796,
+      "nf_season": 3,
+      "nf_episode": 5,
+      "nf_title_en": "Day After Day",
+      "tmdb_name_en": "Day After Day",
+      "tmdb_air_date": "2017-05-14",
+      "ar_name": "يومٌ تِلو الآخر",
+      "ar_overview": "تقرر \"كاسي\" أن السحر هو الحل الأفضل عندما يحدث شجار بين نزيلين في \"غراي هاوس\"، بينما يواجه \"سام\" مشكلة في تخطيط الموعد الغرامي المثالي.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 61864,
+      "season": 3,
+      "episode": 4,
+      "netflix_episode_id": 80189797,
+      "nf_season": 3,
+      "nf_episode": 6,
+      "nf_title_en": "How to Say, 'I Love You!'",
+      "tmdb_name_en": "How to Say 'I Love You!'",
+      "tmdb_air_date": "2017-05-21",
+      "ar_name": "كيف تقول \"أحبك!\"",
+      "ar_overview": "ترشّح \"كاسي\" فيلمًا رومانسيًا قديمًا إلى \"بن\" من أجل ليلة افتتاح مسرح \"ميدلتون\"، بينما تخوض \"مارثا\" مشكلة مع ميزانية المدينة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 61864,
+      "season": 3,
+      "episode": 5,
+      "netflix_episode_id": 80189798,
+      "nf_season": 3,
+      "nf_episode": 7,
+      "nf_title_en": "A Birthday Wish",
+      "tmdb_name_en": "A Birthday Wish",
+      "tmdb_air_date": "2017-05-28",
+      "ar_name": "أُمنية عيد الميلاد",
+      "ar_overview": "عندما تصل طاهية مُتوترة إلى المدينة، تقترح \"كاسي\" وصفة مُعدّة للتقليل من توترها، بينما تتلقى \"غرايس\" هدية مميزة من أجل عيد ميلادها.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 61864,
+      "season": 3,
+      "episode": 6,
+      "netflix_episode_id": 80189799,
+      "nf_season": 3,
+      "nf_episode": 8,
+      "nf_title_en": "Say It with Candy",
+      "tmdb_name_en": "Say It With Candy",
+      "tmdb_air_date": "2017-06-04",
+      "ar_name": "كوني لطيفة مع الزبائن",
+      "ar_overview": "تعتقد \"أبيغيل\" التي تشعر بالغيرة أن بيع الشوكولاتة الفنزويلية هو المفتاح لمنافسة شعبية \"كاسي\"، بينما يدخل \"نيك\" في شجار مع \"نوا\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 61864,
+      "season": 3,
+      "episode": 7,
+      "netflix_episode_id": 80189800,
+      "nf_season": 3,
+      "nf_episode": 9,
+      "nf_title_en": "In Sickness and in Health",
+      "tmdb_name_en": "In Sickness and in Health",
+      "tmdb_air_date": "2017-06-11",
+      "ar_name": "في السرّاء والضرّاء",
+      "ar_overview": "تُقدم فرشاة رسم جديدة الإلهام لفنان رحّال كتوم يقوم بزيارة \"ميدلتون\"، بينما تُشرِك \"كاسي\" \"سام\" في تخطيطها السنوي لمهرجان الصحة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 61864,
+      "season": 3,
+      "episode": 8,
+      "netflix_episode_id": 80189801,
+      "nf_season": 3,
+      "nf_episode": 10,
+      "nf_title_en": "Somewhat Surprising",
+      "tmdb_name_en": "Somewhat Surprising",
+      "tmdb_air_date": "2017-06-18",
+      "ar_name": "مفاجئ إلى حدٍ ما",
+      "ar_overview": "تخطط \"كاسي\" لمفاجأة من أجل الاحتفال بالذكرى السنوية لأول زيارة لـ\"سام\"، وبينما لا تمرّ اجتماعات \"غرايس\" المدبرة بشكل سحري مع \"نوا\" كما توقعت.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 61864,
+      "season": 4,
+      "episode": 1,
+      "netflix_episode_id": 80990939,
+      "nf_season": 4,
+      "nf_episode": 3,
+      "nf_title_en": "With This Ring",
+      "tmdb_name_en": "With This Ring",
+      "tmdb_air_date": "2018-04-29",
+      "ar_name": "مع هذا الخاتم",
+      "ar_overview": "يبحث \"سام\" عن الخاتم المثالي ليقدمه إلى \"كاسي\" بمناسبة خطوبتهما، على الرغم من أنها قد وافقت بالفعل على عرض الزواج منه.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 61864,
+      "season": 4,
+      "episode": 2,
+      "netflix_episode_id": 80990940,
+      "nf_season": 4,
+      "nf_episode": 4,
+      "nf_title_en": "In 4/4, with Emotion",
+      "tmdb_name_en": "In 4/4, With Emotion",
+      "tmdb_air_date": "2018-05-06",
+      "ar_name": "في 4/4 بكل ود",
+      "ar_overview": "يتم العثور على نوتة موسيقية مفقودة داخل مقعد بيانو قديم في \"غراي هاوس\".. وهذه النوتة ألّفها \"جاكوب هايورد\"، كاتب أغانٍ مشهور في الثلاثينيات.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 61864,
+      "season": 4,
+      "episode": 3,
+      "netflix_episode_id": 80990941,
+      "nf_season": 4,
+      "nf_episode": 5,
+      "nf_title_en": "Daddy's Home",
+      "tmdb_name_en": "Daddy's Home",
+      "tmdb_air_date": "2018-05-13",
+      "ar_name": "لقد عاد والدي",
+      "ar_overview": "يظهر والد \"أبيغيل\" في \"ميدلتون\" أملًا في الصُّلح، وتقدم \"كاسي\" نصائح لزوجين ينتظران مولودًا، وتراود \"غرايس\" الشكوك حول حبها لمادة الرياضيات.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 61864,
+      "season": 4,
+      "episode": 4,
+      "netflix_episode_id": 80990942,
+      "nf_season": 4,
+      "nf_episode": 6,
+      "nf_title_en": "Family Time",
+      "tmdb_name_en": "Family Time",
+      "tmdb_air_date": "2018-05-20",
+      "ar_name": "وقت العائلة",
+      "ar_overview": "تواجه \"كاسي\" و\"سام\" بعض العقبات عندما يأخذان \"غرايس\" و\"نيك\" إلى منزل البحيرة لقضاء عطلة نهاية الأسبوع معًا كأسرة واحدة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 61864,
+      "season": 4,
+      "episode": 5,
+      "netflix_episode_id": 80990943,
+      "nf_season": 4,
+      "nf_episode": 7,
+      "nf_title_en": "Written Like a Merriwick",
+      "tmdb_name_en": "Written Like a Merriwick",
+      "tmdb_air_date": "2018-05-27",
+      "ar_name": "مكتوبة على طريقة ميريويك",
+      "ar_overview": "مستلهمةً قصّتها من حقيبة مليئة بالثياب القديمة التي تعود لجدّة \"كاسي\"، \"إليزابيث ميري ويك\"؛ تكتشف \"غرايس\" حبّها لسرد القصص.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 61864,
+      "season": 4,
+      "episode": 6,
+      "netflix_episode_id": 80990944,
+      "nf_season": 4,
+      "nf_episode": 8,
+      "nf_title_en": "Match Game",
+      "tmdb_name_en": "Match Game",
+      "tmdb_air_date": "2018-06-03",
+      "ar_name": "لعبة التوافق",
+      "ar_overview": "تُخطّط \"غرايس\" لأن تجمع بين \"نيك\" وصديقتها \"كايتي\" معًا في رقصة في وقت المناسب، بينما ينزل مُطوّر أحد مواقع المواعدة للإقامة في \"غري هاوس\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 61864,
+      "season": 4,
+      "episode": 7,
+      "netflix_episode_id": 80990945,
+      "nf_season": 4,
+      "nf_episode": 9,
+      "nf_title_en": "Til Death Do Us Part",
+      "tmdb_name_en": "Til Death Do Us Part",
+      "tmdb_air_date": "2018-06-10",
+      "ar_name": "حتى يُفرّقنا الموت",
+      "ar_overview": "يسافر \"سام\" إلى \"كولومبيا\" للمساعدة في أثناء الكارثة، مما يجعل \"كاسي\" تقلق حيال موتهما... وتكشف \"غرايس\" المزيد عن تاريخ \"ميدلتون\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 61864,
+      "season": 4,
+      "episode": 8,
+      "netflix_episode_id": 80990946,
+      "nf_season": 4,
+      "nf_episode": 10,
+      "nf_title_en": "All Dressed Up",
+      "tmdb_name_en": "All Dressed Up",
+      "tmdb_air_date": "2018-06-17",
+      "ar_name": "تامة التأنق",
+      "ar_overview": "تهمّ \"كاسي\" بإيجاد فستان جدّتها الجميل العتيق، وذلك بعد اكتشاف \"غرايس\" خطابًا يصف فستان زفاف \"إليزابيث ميري ويك\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 61864,
+      "season": 4,
+      "episode": 9,
+      "netflix_episode_id": 80990947,
+      "nf_season": 4,
+      "nf_episode": 11,
+      "nf_title_en": "How to Make a Middleton Quilt",
+      "tmdb_name_en": "How to Make a Middleton Quilt",
+      "tmdb_air_date": "2018-06-24",
+      "ar_name": "كيف نصنع لحاف ميدلتون",
+      "ar_overview": "تحضر \"كاسي\" و\"سام\" حفلين مدهشين لتوديع عزوبيّتهما، وتجمع \"غرايس\" سيّدات \"ميدلتون\" لصنع لحاف مُميّز.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 61864,
+      "season": 4,
+      "episode": 10,
+      "netflix_episode_id": 80990948,
+      "nf_season": 4,
+      "nf_episode": 12,
+      "nf_title_en": "Tossing the Bouquet",
+      "tmdb_name_en": "Tossing the Bouquet",
+      "tmdb_air_date": "2018-07-01",
+      "ar_name": "رمي باقة الزهور",
+      "ar_overview": "رغم فشل علاقة \"أبيغيل\" الرومانسيّة، تحصل على وظيفة جديدة كعمدة، بينما يستعدّ الجميع لحفل زفاف \"كاسي\" و\"سام\" الذي يُقام بعد ستة أيام فقط.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 61864,
+      "season": 5,
+      "episode": 3,
+      "netflix_episode_id": 81204949,
+      "nf_season": 5,
+      "nf_episode": 5,
+      "nf_title_en": "The Honeymoon",
+      "tmdb_name_en": "The Honeymoon",
+      "tmdb_air_date": "2019-06-16",
+      "ar_name": "شهر العسل",
+      "ar_overview": "في شهر العسل، تساعد \"كاسي\" و\"سام\" في إنقاذ حقل عنب، وتؤدي \"مارثا\" تجارب أداء لدور تلفزيوني، ويذهب \"نيك\" مع صديق لمطاردة أشباح في \"غري هاوس\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 61864,
+      "season": 5,
+      "episode": 4,
+      "netflix_episode_id": 81204950,
+      "nf_season": 5,
+      "nf_episode": 6,
+      "nf_title_en": "The Prince",
+      "tmdb_name_en": "The Prince",
+      "tmdb_air_date": "2019-06-23",
+      "ar_name": "الأمير",
+      "ar_overview": "يأتي إلى \"غري هاوس\" ضيف ملكي، ويزور \"سام\" صديقٌ متوعكٌ، فيما تبدأ \"غريس\" التدرب في مجلس المدينة، وتفكر \"ستيفاني\" مليًا في خياراتها العاطفية.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 61864,
+      "season": 5,
+      "episode": 5,
+      "netflix_episode_id": 81204951,
+      "nf_season": 5,
+      "nf_episode": 7,
+      "nf_title_en": "The Tea",
+      "tmdb_name_en": "The Tea",
+      "tmdb_air_date": "2019-06-30",
+      "ar_name": "كأس الشاي",
+      "ar_overview": "يمثل وقت القبول في الجامعة تحدّيًا لـ\"غريس\" و\"نيك\"، ويحاول \"سام\" تعليم طبيب مقيم كيف يعامل المرضى بشكل أفضل، وتواعد \"أبيغيل\" عدوًّا قديمًا.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 61864,
+      "season": 5,
+      "episode": 6,
+      "netflix_episode_id": 81204952,
+      "nf_season": 5,
+      "nf_episode": 8,
+      "nf_title_en": "The Road Trip",
+      "tmdb_name_en": "The Road Trip",
+      "tmdb_air_date": "2019-07-07",
+      "ar_name": "رحلة على الطريق",
+      "ar_overview": "تزور \"كاسي\" و\"غريس\" إحدى الجامعات حيث تتلقّى \"كاسي\" تكريمًا وتدعم \"غريس\" مضيفتها التي تشتاق لأهلها، وتبدأ \"مارثا\" في بثّ مادة مثيرة للجدل.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 61864,
+      "season": 5,
+      "episode": 7,
+      "netflix_episode_id": 81204953,
+      "nf_season": 5,
+      "nf_episode": 9,
+      "nf_title_en": "The Grey-cation",
+      "tmdb_name_en": "The Grey-cation",
+      "tmdb_air_date": "2019-07-28",
+      "ar_name": "الإجازة",
+      "ar_overview": "يقضي ثنائي \"تينزدايل\" عطلة في \"غري هاوس\"، وتقابل \"أبيغيل\" أمّ \"دونوفان\" فتظنّ أن الثنائي ملعون، وتأتي خطيبة حبيب \"ستيفاني\" السابقة لزيارته.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 61864,
+      "season": 5,
+      "episode": 8,
+      "netflix_episode_id": 81204954,
+      "nf_season": 5,
+      "nf_episode": 10,
+      "nf_title_en": "The Treasure",
+      "tmdb_name_en": "The Treasure",
+      "tmdb_air_date": "2019-08-04",
+      "ar_name": "الكنز",
+      "ar_overview": "تجد \"مارثا\" ميثاق البلدة المفقود منذ زمن وخريطة الكنز، فيما تكتشف \"غريس\" أجندة \"لوك\" السرّية، ويساعد \"آدم\" \"ستيفاني\" في افتتاح شاحنة الطعام.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 61864,
+      "season": 5,
+      "episode": 9,
+      "netflix_episode_id": 81204955,
+      "nf_season": 5,
+      "nf_episode": 11,
+      "nf_title_en": "The Comet",
+      "tmdb_name_en": "The Comet",
+      "tmdb_air_date": "2019-08-11",
+      "ar_name": "المُذنّب",
+      "ar_overview": "يتمنّى سكّان \"ميدلتون\" أمانيهم عند رؤية نيزك، ويتلقّى \"سام\" عرض عمل مغريًا، وتحضّر \"غريس\" كلمة التخرج، ويحاول \"دونوفان\" استمالة \"أبيغيل\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 61864,
+      "season": 5,
+      "episode": 10,
+      "netflix_episode_id": 81204956,
+      "nf_season": 5,
+      "nf_episode": 12,
+      "nf_title_en": "The Graduation",
+      "tmdb_name_en": "The Graduation",
+      "tmdb_air_date": "2019-08-18",
+      "ar_name": "التخرّج",
+      "ar_overview": "يواصل \"سام\" و\"مارثا\" البحث عن الكنز ويصلان لاكتشاف غير متوقع، فيما تكتشف \"غريس\" شغفها بتصميم الأزياء، ويستعد \"نيك\" للمغادرة ليلتحق بالجامعة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "neon-genesis-evangelion-81033445",
+  "netflix_id": "81033445",
+  "netflix_title_en": "Neon Genesis Evangelion",
+  "netflix_title_ar": "",
+  "tmdb_tv": 890,
+  "tmdb_name": "Neon Genesis Evangelion",
+  "tmdb_popularity": 43.4423,
+  "tmdb_genres": [
+    "Sci-Fi & Fantasy",
+    "Animation",
+    "Drama"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:07:06+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 3,
+    "disagree": 0,
+    "comparable": 3,
+    "pairs": 3,
+    "method": "english_title"
+  },
+  "stats": {
+    "to_fill": 3,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 26,
+    "mapped": 3
+  },
+  "entries": [
+    {
+      "tmdb_tv": 890,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81033447,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Angel Attack",
+      "tmdb_name_en": "Angel Attack",
+      "tmdb_air_date": "1995-10-04",
+      "ar_name": "هجوم الملاك",
+      "ar_overview": "في العام 2015، يعود ملاك لمهاجمة \"طوكيو 3\"، وتقوم \"ميساتو كاتسوراغي\" بنقل \"شينجي\" إلى قاعدة \"نيرف\" التي يشرف عليها والده المستبعَد \"غيندو\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 890,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81033472,
+      "nf_season": 1,
+      "nf_episode": 26,
+      "nf_title_en": "The Beast That Shouted 'I' at the Heart of the World",
+      "tmdb_name_en": "The Beast",
+      "tmdb_air_date": "1995-10-11",
+      "ar_name": "صدى زئير في قلب العالم",
+      "ar_overview": "يستمرّ مشروع الوسائل البشريّة، ويجد \"شينجي\" نفسه أمام خيارين: إمّا قبول العالم بمفرده، أو قبول الاندماج مع الآخرين... تُرى ماذا يقرّر؟",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 890,
+      "season": 1,
+      "episode": 10,
+      "netflix_episode_id": 81033456,
+      "nf_season": 1,
+      "nf_episode": 10,
+      "nf_title_en": "The Magma Diver",
+      "tmdb_name_en": "Magma Diver",
+      "tmdb_air_date": "1995-12-06",
+      "ar_name": "غوّاص الماغما",
+      "ar_overview": "تكتشف منظمة \"نيرف\" وجود ملاك على هيئة جنين خامد داخل بركان، فتُرسل \"أسكا\" لمواجهته بقيادة \"الوحدة رقم 2\" عبر معدات صممت لمقاومة الـ\"ماغما\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "my-sad-dead-81776737",
+  "netflix_id": "81776737",
+  "netflix_title_en": "My Sad Dead",
+  "netflix_title_ar": "",
+  "tmdb_tv": 310290,
+  "tmdb_name": "My Sad Dead",
+  "tmdb_popularity": 3.5926,
+  "tmdb_genres": [
+    "Drama",
+    "Sci-Fi & Fantasy"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:10:40+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 0,
+    "disagree": 0,
+    "comparable": 0,
+    "pairs": 4,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 4,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 4,
+    "mapped": 4
+  },
+  "entries": [
+    {
+      "tmdb_tv": 310290,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81971327,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Episode 1",
+      "tmdb_name_en": "Episode 1",
+      "tmdb_air_date": "2026-09-24",
+      "ar_name": "",
+      "ar_overview": "بعد تقاعدها، تحاول \"إيما\" تجاوز خسارة والدتها وتفتح منزلها لشقيقتها وزوجها وابنتهما \"جولي\" الغارقة في اضطراب غامض... لكن \"جولي\" تتحرر من قيودها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 310290,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81971328,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Episode 2",
+      "tmdb_name_en": "Episode 2",
+      "tmdb_air_date": "2026-09-24",
+      "ar_name": "",
+      "ar_overview": "تُصاب \"كارولينا\" بحالة غامضة. وعندما تهزّ جريمة قتل ثلاثية مدينة \"بوينس آيرس\"، تجد \"إيما\" نفسها مدعوة إلى قلب الأحداث، بينما يلوح خزّان المياه في الأفق.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 310290,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81971329,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Episode 3",
+      "tmdb_name_en": "Episode 3",
+      "tmdb_air_date": "2026-09-24",
+      "ar_name": "",
+      "ar_overview": "مع شروع موتى المدينة في مطاردة الأحياء، تطلب \"كارولينا\" من \"إيما\" مساعدة تأتي بعواقب غير متوقعة. ويعود \"ليديا\" و\"توماس\"، بينما تظهر \"جولي\" من جديد.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 310290,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81971330,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Episode 4",
+      "tmdb_name_en": "Episode 4",
+      "tmdb_air_date": "2026-09-24",
+      "ar_name": "",
+      "ar_overview": "يترك قرار \"جولي\" أثرًا طويل الأمد في الجميع، وبينما تواجه \"ليديا\" حاضرها وأعباء ماضيها، تتأقلم \"كارولينا\" و\"إيما\" مع واقعهما الجديد.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    }
+  ]
+}

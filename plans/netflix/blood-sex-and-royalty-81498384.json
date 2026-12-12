@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "blood-sex-and-royalty-81498384",
+  "netflix_id": "81498384",
+  "netflix_title_en": "Blood, Sex & Royalty",
+  "netflix_title_ar": "",
+  "tmdb_tv": 214257,
+  "tmdb_name": "Blood, Sex & Royalty",
+  "tmdb_popularity": 3.1707,
+  "tmdb_genres": [
+    "Drama"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:09:13+00:00",
+  "show_match": {
+    "how": "search",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 3,
+    "disagree": 0,
+    "comparable": 3,
+    "pairs": 3,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 3,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 3,
+    "mapped": 3
+  },
+  "entries": [
+    {
+      "tmdb_tv": 214257,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81564309,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Boleyns For The Win",
+      "tmdb_name_en": "Boleyns for the Win",
+      "tmdb_air_date": "2022-11-23",
+      "ar_name": "آل بولين نحو القمّة",
+      "ar_overview": "تنمو الصغيرة \"آن بولين\" لتصبح مفكّرة حرّة بعد أن قضت وقتًا في البلاط الفرنسي… وسرعان ما تجذب أساليبها الجريئة اهتمام خاطب ذي نفوذ.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 214257,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81564310,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Never Let Them See You Cry",
+      "tmdb_name_en": "Never Let Them See You Cry",
+      "tmdb_air_date": "2022-11-23",
+      "ar_name": "لا تبكي أمامهم أبدًا",
+      "ar_overview": "بينما يحاول \"هنري\" العثور على مخرج للتحرّر من زواجه، تعرّفه \"آن\" على المؤلّفات المتطرّفة والمتمرّدة للمُصلح الديني \"ويليام تنديل\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 214257,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81564311,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Somebody Wants Me Dead",
+      "tmdb_name_en": "Somebody Wants Me Dead",
+      "tmdb_air_date": "2022-11-23",
+      "ar_name": "أحدهم يريدني أن أموت",
+      "ar_overview": "بعد سلسلة من الانتفاضات السياسية والمآسي الشخصية، يتدهور زواج \"آن\" و\"هنري\"… ويصبح موقفها في البلاط محفوفًا بالمخاطر وبشكل متزايد.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

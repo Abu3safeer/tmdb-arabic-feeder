@@ -1,0 +1,92 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "tiger-king-the-doc-antle-story-81464793",
+  "netflix_id": "81464793",
+  "netflix_title_en": "Tiger King: The Doc Antle Story",
+  "netflix_title_ar": "",
+  "tmdb_tv": 152336,
+  "tmdb_name": "Tiger King: The Doc Antle Story",
+  "tmdb_popularity": 3.561,
+  "tmdb_genres": [
+    "Documentary",
+    "Crime"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:09:03+00:00",
+  "show_match": {
+    "how": "search",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 3,
+    "disagree": 0,
+    "comparable": 3,
+    "pairs": 3,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 3,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 3,
+    "mapped": 3
+  },
+  "entries": [
+    {
+      "tmdb_tv": 152336,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81281290,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "What's Up, Doc?",
+      "tmdb_name_en": "What's Up, Doc?",
+      "tmdb_air_date": "2021-12-10",
+      "ar_name": "كيف الحال يا دوك؟",
+      "ar_overview": "يتحدّث أشخاص من ماضي \"دوك أنتل\" عن طريقة صقله لشخصيته الجذّابة والمتسلّطة في أوائل الثمانينيّات عبر مركز لليوغا يقع في ريف \"فيرجينيا\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 152336,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81453006,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "The Great Escape",
+      "tmdb_name_en": "The Great Escape",
+      "tmdb_air_date": "2021-12-10",
+      "ar_name": "الهروب الكبير",
+      "ar_overview": "تتذكّر الزوجة السابقة \"رادا هيرش\" خوضها علاقة مع \"أنتل\" في سنّ الرابعة عشرة، وتكشف محاولة لكسب المال والشهرة عبر عمليات احتيال مالية مزعومة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 152336,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81453007,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Don't Trust Bhagavan",
+      "tmdb_name_en": "Don't Trust Bhagavan",
+      "tmdb_air_date": "2021-12-10",
+      "ar_name": "لا تثق في باغافان",
+      "ar_overview": "نتيجة لتورّط \"أنتل\" المزعوم في تهريب المخدّرات وأعمال مشبوهة أخرى، تُصبح ردّة فعله على موت الموظّف \"مارك توبينغ\" عام 1989 عُرضة للشكوك.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

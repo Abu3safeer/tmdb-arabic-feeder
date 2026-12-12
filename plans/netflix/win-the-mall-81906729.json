@@ -1,0 +1,181 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "win-the-mall-81906729",
+  "netflix_id": "81906729",
+  "netflix_title_en": "Win the Mall",
+  "netflix_title_ar": "",
+  "tmdb_tv": 336592,
+  "tmdb_name": "Win the Mall",
+  "tmdb_popularity": 2.7749,
+  "tmdb_genres": [
+    "Reality"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:10:44+00:00",
+  "show_match": {
+    "how": "search",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 0,
+    "disagree": 0,
+    "comparable": 0,
+    "pairs": 8,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 8,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 8,
+    "mapped": 8
+  },
+  "entries": [
+    {
+      "tmdb_tv": 336592,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 82705701,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "We All Live Here Now",
+      "tmdb_name_en": "Episode 1",
+      "tmdb_air_date": "2026-11-18",
+      "ar_name": "كلنا نعيش هنا الآن",
+      "ar_overview": "تخوض عشرة فِرق سباقًا تسوّقيًا محمومًا داخل المركز التجاري للفوز بأولى متاجرها، ثم تتواجه لتكديس أكبر قدر من المشتريات في سيارة واحدة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 336592,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 82705702,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "More Is More",
+      "tmdb_name_en": "Episode 2",
+      "tmdb_air_date": "2026-11-18",
+      "ar_name": "الكثرة في الكثرة",
+      "ar_overview": "تحاول الفِرق حسم النتيجة في عرض أزياء متعددة الطبقات يقدّمه ضيف شهير، لتأتي بعدها جولة تصفية جديدة تترك اثنين من المتسابقين معلّقَين في انتظار مصيرهما.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 336592,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 82705703,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Stores Matter",
+      "tmdb_name_en": "Episode 3",
+      "tmdb_air_date": "2026-11-18",
+      "ar_name": "المتاجر مهمة",
+      "ar_overview": "بينما يحصد أحد الفِرق الانتصارات والامتيازات والنفوذ، يتسابق الآخرون لتأمين مزيد من المتاجر، بينما يشتعل الغضب بسبب تبادل هدايا مجهولة ونفي بعض المتسابقين إلى السطح.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 336592,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 82705704,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Hate Us Cause You Ain't Us",
+      "tmdb_name_en": "Episode 4",
+      "tmdb_air_date": "2026-11-18",
+      "ar_name": "تغار منا لأنك لست منا",
+      "ar_overview": "يُقصي سباق محموم عبر نظام التهوية أحد الفِرق، بينما يُمنَح فريقان آخران حماية قوية، وذلك قبل أن يواجه الجميع اختبار ذاكرة يدور حول الطعام.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 336592,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 82705705,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Closeout Chaos",
+      "tmdb_name_en": "Episode 5",
+      "tmdb_air_date": "2026-11-18",
+      "ar_name": "فوضى التصفية",
+      "ar_overview": "توقِع لعبة غميضة حاسمة مع صانعة محتوى مشهورة أحد الفرق في ورطة، بينما تكشف مبادلة في تحدي التصفية عن دوافع خفية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 336592,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 82705706,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "Purse or Power",
+      "tmdb_name_en": "Episode 6",
+      "tmdb_air_date": "2026-11-18",
+      "ar_name": "حقيبة أم سُلطة؟",
+      "ar_overview": "تواجه الأفرقة تحدّي الصندوق الغامض، وتتنافس على جمع المال والإطاحة بالمنافسين. ولاحقًا، يتسبّب لغز معقّد حول الخط الزمني في انقسام أحد أقوى التحالفات.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 336592,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 82705707,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "The Devil's Bargain",
+      "tmdb_name_en": "Episode 7",
+      "tmdb_air_date": "2026-11-18",
+      "ar_name": "صفقة الشيطان",
+      "ar_overview": "مع تبقّي أربعة أفرقة فقط، تقدّم ضيفة مفاجئة تحديًا لتحطيم الدمى والفوز بالحصانة. وبعدها، تقلب بطاقة سُلطة موازين المنافسة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 336592,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 82705708,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "Win Them All",
+      "tmdb_name_en": "Episode 8",
+      "tmdb_air_date": "2026-11-18",
+      "ar_name": "جمع المجمّع",
+      "ar_overview": "بعد المجازفة بكل شيء في تحدي بوكر، تخوض المتأهلات للنهائي معركة أسئلة عامة قبل أن تحسم مواجهة تسوّق بقيمة مليون دولار هوية الفريق الفائز بالمجمع التجاري.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

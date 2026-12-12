@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "love-is-blind-habibi-81622654",
+  "netflix_id": "81622654",
+  "netflix_title_en": "Love Is Blind, Habibi",
+  "netflix_title_ar": "",
+  "tmdb_tv": 247634,
+  "tmdb_name": "Love Is Blind, Habibi",
+  "tmdb_popularity": 6.6606,
+  "tmdb_genres": [
+    "Reality"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:09:44+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 20,
+    "disagree": 0,
+    "comparable": 21,
+    "pairs": 21,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 1,
+    "already_on_tmdb": 20,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 21,
+    "mapped": 21
+  },
+  "entries": [
+    {
+      "tmdb_tv": 247634,
+      "season": 2,
+      "episode": 11,
+      "netflix_episode_id": 83131064,
+      "nf_season": 2,
+      "nf_episode": 11,
+      "nf_title_en": "The Reunion",
+      "tmdb_name_en": "Reunification",
+      "tmdb_air_date": "2026-12-03",
+      "ar_name": "لم الشمل",
+      "ar_overview": "يجمع مقدّما البرنامج الشهيران \"وسام بريدي\" و\"ريم السعيدي\" الثنائيات في حلقة لمّ شمل مشحونة، حيث تتكشف حقائق قاسية وتلوح فرص ثانية، وتأتي إجابات طال انتظارها. فهل كان حبًا حقيقيًا؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

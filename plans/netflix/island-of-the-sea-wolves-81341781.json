@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "island-of-the-sea-wolves-81341781",
+  "netflix_id": "81341781",
+  "netflix_title_en": "Island of the Sea Wolves",
+  "netflix_title_ar": "",
+  "tmdb_tv": 211694,
+  "tmdb_name": "Island of the Sea Wolves",
+  "tmdb_popularity": 3.4967,
+  "tmdb_genres": [
+    "Documentary"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:08:32+00:00",
+  "show_match": {
+    "how": "search",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 3,
+    "disagree": 0,
+    "comparable": 3,
+    "pairs": 3,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 3,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 3,
+    "mapped": 3
+  },
+  "entries": [
+    {
+      "tmdb_tv": 211694,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81592867,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Spring",
+      "tmdb_name_en": "Spring",
+      "tmdb_air_date": "2022-10-11",
+      "ar_name": "الربيع",
+      "ar_overview": "يبث المحيط حياة جديدة في جزيرة \"فانكوفر\" خلال فصل الربيع… ولكن بالنسبة إلى الذئبة البحرية الحبلى \"سيدار\" التي نبذها قطيعها، يصعب الحصول على الطعام.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 211694,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81592868,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Summer",
+      "tmdb_name_en": "Summer",
+      "tmdb_air_date": "2022-10-11",
+      "ar_name": "الصيف",
+      "ar_overview": "يحلّ فصل الصيف وتواجه كائنات الجزيرة نقصًا في الموارد. ولكن حين تقترب \"سيدار\" من عرين القائدة، يحدث شيء استثنائي.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 211694,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81592869,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Fall",
+      "tmdb_name_en": "Fall",
+      "tmdb_air_date": "2022-10-11",
+      "ar_name": "الخريف",
+      "ar_overview": "بعد أسبوع من تركه على الشاطئ، ينطلق الذئب الصغير \"بلايز\" في رحلة بحث عن القطيع، وتقضي الحيوانات فصل الخريف في التزوّد بالطعام استعدادًا لشتاء قارص على الأبواب.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

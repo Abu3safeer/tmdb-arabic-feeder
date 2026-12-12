@@ -1,0 +1,110 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "ladies-up-81146335",
+  "netflix_id": "81146335",
+  "netflix_title_en": "Ladies Up",
+  "netflix_title_ar": "",
+  "tmdb_tv": 101090,
+  "tmdb_name": "Ladies Up",
+  "tmdb_popularity": 0.781,
+  "tmdb_genres": [
+    "Reality",
+    "Comedy"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:07:39+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 1,
+    "disagree": 0,
+    "comparable": 1,
+    "pairs": 4,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 4,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 4,
+    "mapped": 4
+  },
+  "entries": [
+    {
+      "tmdb_tv": 101090,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81146388,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Prashasti Singh",
+      "tmdb_name_en": "Prashasti Singh",
+      "tmdb_air_date": "2020-03-27",
+      "ar_name": "براشاستي سينغ",
+      "ar_overview": "تتأمل \"براشاستي سينغ\" من ولاية \"أوتار براديش\" حياتها كامرأة مستقلة في \"مومباي\". فما حكاية دعم والدتها لها وما قصة محاولات المواعدة الكارثية؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 101090,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81146389,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Kaneez Surka",
+      "tmdb_name_en": "Episode 2",
+      "tmdb_air_date": "2020-03-27",
+      "ar_name": "كانيز سوركا",
+      "ar_overview": "هندية مغتربة ومطلّقة وامرأة. لا تخيف هذه الصفات \"كانيز سوركا\"، بل إنّها تُبرز كل صفة منها لتجد مكانًا لأكثر ما تجيد فعله: أن تكون نفسها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 101090,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81146390,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Supriya Joshi",
+      "tmdb_name_en": "Episode 3",
+      "tmdb_air_date": "2020-03-27",
+      "ar_name": "سوبريا جوشي",
+      "ar_overview": "تُثرثر \"سوبريا جوشي\" المتردّدة والمقيمة في \"مالاد\" عن جسد الانتقام المثالي والأحباء النادمين... وما هي أكثر وظيفة عشوائية في العالم بنظرها؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 101090,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81146391,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Niveditha Prakasam",
+      "tmdb_name_en": "Episode 4",
+      "tmdb_air_date": "2020-03-27",
+      "ar_name": "نيفديثا براكاسام",
+      "ar_overview": "تتحدّث \"نيفديثا براكاسام\" المولودة في \"كوامباتوري\" عن حبّ المراهقة المثير للجدل، والتمييز حسب اللون، وعدم جدوى الأفلام التاميليّة لمجتمعها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

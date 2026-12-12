@@ -1,0 +1,146 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "santo-81178688",
+  "netflix_id": "81178688",
+  "netflix_title_en": "Santo",
+  "netflix_title_ar": "",
+  "tmdb_tv": 128013,
+  "tmdb_name": "Santo",
+  "tmdb_popularity": 3.5046,
+  "tmdb_genres": [
+    "Crime",
+    "Drama"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:07:47+00:00",
+  "show_match": {
+    "how": "search",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 6,
+    "disagree": 0,
+    "comparable": 6,
+    "pairs": 6,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 6,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 6,
+    "mapped": 6
+  },
+  "entries": [
+    {
+      "tmdb_tv": 128013,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81288554,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Invisible",
+      "tmdb_name_en": "Invisible",
+      "tmdb_air_date": "2022-09-16",
+      "ar_name": "غير مرئيّ",
+      "ar_overview": "في مدينة \"سلفادور\" عاصمة ولاية \"باهيا\"، يأمل العميل \"كاردونا\" أن تكشف عشيقة \"سانتو\" مكان تاجر المخدرات، فيما يتعقّب المحقق \"ميلان\" مشتبهًا به في \"مدريد\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 128013,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81288555,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Eyelids",
+      "tmdb_name_en": "Eyelids",
+      "tmdb_air_date": "2022-09-16",
+      "ar_name": "الجفنان",
+      "ar_overview": "بعد إنقاذه في \"مدريد\"، يحاول \"كاردونا\" تذكّر ما حدث له هو و\"باربرا\" أثناء تعرّضهما للاختطاف، ويتقصّى \"ميلان\" أمر النرويجيين.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 128013,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81288556,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "O Pai",
+      "tmdb_name_en": "O Pai",
+      "tmdb_air_date": "2022-09-16",
+      "ar_name": "أو باي",
+      "ar_overview": "فيما يتذكّر \"كاردونا\" المزيد عن الظروف المرعبة التي خاضها خلال احتجازه كرهينة، يحقق \"ميلان\" في أمر أحد رجال \"سانتو\" الذي كان يعمل في \"إسبانيا\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 128013,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81288557,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Os Filhos",
+      "tmdb_name_en": "Os Filhos",
+      "tmdb_air_date": "2022-09-16",
+      "ar_name": "الأبناء",
+      "ar_overview": "في الماضي، يسافر \"كاردونا\" إلى أعماق الجحيم بينما كان يعمل متخفّيًا وسط العصابة. وفي الوقت الحاضر، ينتهي به المطاف في مرمى \"ميلان\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 128013,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 81288558,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Guilt",
+      "tmdb_name_en": "Guilt",
+      "tmdb_air_date": "2022-09-16",
+      "ar_name": "الشعور بالذنب",
+      "ar_overview": "يحاول \"كاردونا\" و\"باربرا\" التهرّب من حجز الشرطة، بينما يتعامل \"ميلان\" مع تحقيق من قسم الشؤون الداخلية حول سلوكه السابق.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 128013,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 81288559,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "The Lair",
+      "tmdb_name_en": "The Lair",
+      "tmdb_air_date": "2022-09-16",
+      "ar_name": "الوكر",
+      "ar_overview": "مع اقتراب \"ميلان\" و\"كاردونا\" أخيرًا من موقع \"سانتو\"، يعرّضان كلّ من حولهما إلى الخطر… بمن فيهم أحباء لهما.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

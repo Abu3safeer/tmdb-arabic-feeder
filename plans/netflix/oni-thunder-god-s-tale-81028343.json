@@ -1,0 +1,111 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "oni-thunder-god-s-tale-81028343",
+  "netflix_id": "81028343",
+  "netflix_title_en": "ONI: Thunder God's Tale",
+  "netflix_title_ar": "",
+  "tmdb_tv": 201213,
+  "tmdb_name": "ONI: Thunder God's Tale",
+  "tmdb_popularity": 6.7193,
+  "tmdb_genres": [
+    "Animation",
+    "Action & Adventure",
+    "Sci-Fi & Fantasy"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:07:03+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 4,
+    "disagree": 0,
+    "comparable": 4,
+    "pairs": 4,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 4,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 4,
+    "mapped": 4
+  },
+  "entries": [
+    {
+      "tmdb_tv": 201213,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81297214,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Onari's Kushi Power",
+      "tmdb_name_en": "Onari's Kushi Power",
+      "tmdb_air_date": "2022-10-21",
+      "ar_name": "قوّة الكوشي لدى أوناري",
+      "ar_overview": "يحلّ صباح جديد على \"جبل كاميغامي\" حيث تستعدّ \"أوناري\" المشاكسة والمفعمة بالحيوية لأول يوم في المدرسة، وهناك ستكتشف قواها لمواجهة تحدّيات مُقبلة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 201213,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81297215,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "The Mighty Storm Gods",
+      "tmdb_name_en": "The Mighty Storm Gods",
+      "tmdb_air_date": "2022-10-21",
+      "ar_name": "آلهة العواصف العظيمة",
+      "ar_overview": "تعثر \"أوناري\" على مغزًى جديد في الحياة، وتخبر زملاءها في الصف كيف ستهزم وحوش الـ\"أوني\". وفي هذه الأثناء، يصل ضيف غير متوقع إلى \"جبل كاميغامي\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 201213,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81297216,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "The Truth",
+      "tmdb_name_en": "The Truth",
+      "tmdb_air_date": "2022-10-21",
+      "ar_name": "الحقيقة",
+      "ar_overview": "بعدما تضيع \"أوناري\" في قرية الـ\"أوني\"، تستجمع شجاعتها للبحث عن أدلة حول قوّة \"الكوشي\" خاصتها. وفي الجبل، تستعدّ آلهة \"كامي\" لمواجهة \"القمر الشيطاني\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 201213,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81297217,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "The Demon Moon Rises",
+      "tmdb_name_en": "The Demon Moon Rises",
+      "tmdb_air_date": "2022-10-21",
+      "ar_name": "ظهور القمر الشيطاني",
+      "ar_overview": "حين ينكشف سرّ \"ناريدون\"، تعمّ الفوضى العارمة \"جبل كاميغامي\". وبينما تغرق \"أوناري\" في الحزن واليأس، تجد شخصًا غير متوقع يشبهها في كل شيء.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

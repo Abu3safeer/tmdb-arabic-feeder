@@ -1,0 +1,776 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "starbeam-80215155",
+  "netflix_id": "80215155",
+  "netflix_title_en": "StarBeam",
+  "netflix_title_ar": "",
+  "tmdb_tv": 101396,
+  "tmdb_name": "StarBeam",
+  "tmdb_popularity": 7.1626,
+  "tmdb_genres": [
+    "Animation",
+    "Kids"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:06:08+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 41,
+    "disagree": 0,
+    "comparable": 41,
+    "pairs": 41,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 41,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 41,
+    "mapped": 41
+  },
+  "entries": [
+    {
+      "tmdb_tv": 101396,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 80224958,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Something's Fishy",
+      "tmdb_name_en": "Something's Fishy",
+      "tmdb_air_date": "2020-04-03",
+      "ar_name": "شيء مُريب",
+      "ar_overview": "ينطلق \"القبطان سمكمك\" الطمّاع في مهمّة لسرقة جرس لامع من مبنى البلدية، وهنا تدرك \"زوي\" أن علينا ألا نأخذ متعلّقات لا تخصّنا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 101396,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 80224960,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Gotcha Goop",
+      "tmdb_name_en": "Gotcha Goop",
+      "tmdb_air_date": "2020-04-03",
+      "ar_name": "أمسكت بك، يا غوب!",
+      "ar_overview": "يأتي ضيف غير مدعوّ إلى حفل عيد ميلاد الجدّ المفاجئ، وهو الشرّير المخادع المتغيّر الشكل \"غوب\"... فهل تستطيع \"زوي\" ووالدتها معًا التخلّص منه؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 101396,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 80224962,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Picture Day",
+      "tmdb_name_en": "Picture Day",
+      "tmdb_air_date": "2020-04-03",
+      "ar_name": "يوم صورة الفصل",
+      "ar_overview": "تهبّ \"ستار بيم\" للإنقاذ عندما ترسل \"مارلا\" الكئيبة عاصفة كهربائية ساكنة إلى المدرسة تجعل الشعر يقف لتفسد يوم صورة الفصل... فهل تنجح؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 101396,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 80224964,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Spaced Out",
+      "tmdb_name_en": "Spaced Out",
+      "tmdb_air_date": "2020-04-03",
+      "ar_name": "مغامرة فضائية",
+      "ar_overview": "تسافر \"ستار بيم\" إلى الفضاء لإنقاذ رائدة فضاء شهيرة عندما يدمّر وابل نيازك سفينتها الفضائية ويرسلها في مسار دائري باتجاه القمر.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 101396,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 81035308,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Dancing Shoes",
+      "tmdb_name_en": "Dancing Shoes",
+      "tmdb_air_date": "2020-04-03",
+      "ar_name": "حذاء الرقص الآلي",
+      "ar_overview": "يبتكر \"هنري\" حذاءً لمساعدة \"زوي\" في تعلّم الرقص، حتى تتمكّن من إتقان الحركات دون مساعدة، ولكن عندما يحين وقت العرض الراقص لا تتمكّن من خلعه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 101396,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 81009555,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "Delores in Distress",
+      "tmdb_name_en": "Delores in Distress",
+      "tmdb_air_date": "2020-04-03",
+      "ar_name": "سفينة ديلوريس تستغيث!",
+      "ar_overview": "حين يسرق \"القبطان سمكمك\" \"جوهرة النار\" من جزيرة \"لافا لافا\"، تهاجمه الجزيرة نفسها، فيصبح بحاجة إلى مساعدة \"ستار بيم\"... فكيف ستتصرف؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 101396,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 80224965,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "Critter Sitter",
+      "tmdb_name_en": "Critter Sitter",
+      "tmdb_air_date": "2020-04-03",
+      "ar_name": "مُجالسة يرقة",
+      "ar_overview": "حان دور \"زوي\" لأخذ \"يروقة\"، يرقة الفصل، إلى المنزل والحفاظ على سلامته، ولكن خططها تتغيّر حين يتحوّل إلى فراشة... فإلامَ سينتهي به المطاف؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 101396,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 80224959,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "Super Sniffles",
+      "tmdb_name_en": "Super Sniffles",
+      "tmdb_air_date": "2020-04-03",
+      "ar_name": "زكام الأم",
+      "ar_overview": "تُصاب والدة \"زوي\" بمرض \"زكام الأم\"، ممّا يجعل قواها تخرج عن السيطرة... فهل تستطيع \"ستار بيم\" إنقاذ الموقف وإقناع والدتها بأخذ قسط من الراحة؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 101396,
+      "season": 2,
+      "episode": 1,
+      "netflix_episode_id": 81035307,
+      "nf_season": 2,
+      "nf_episode": 1,
+      "nf_title_en": "Friendsnatcher from Outer Space",
+      "tmdb_name_en": "Friendsnatcher from Outer Space",
+      "tmdb_air_date": "2020-09-08",
+      "ar_name": "صديق فضائي",
+      "ar_overview": "حين تحاول كائنات الـ\"ميرب\" الشقيّة اختطاف نيزك أزرق غامض من المتحف، تهرع \"ستار بيم\" لمعرفة لماذا تسعى تلك الكائنات جاهدة لأخذه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 101396,
+      "season": 2,
+      "episode": 2,
+      "netflix_episode_id": 81035311,
+      "nf_season": 2,
+      "nf_episode": 2,
+      "nf_title_en": "Superfan",
+      "tmdb_name_en": "Superfan",
+      "tmdb_air_date": "2020-09-08",
+      "ar_name": "المعجبة رقم واحد",
+      "ar_overview": "تكنّ \"ستيلا\"، زميلة \"زوي\" في الفصل، أشدّ الإعجاب لـ\"ستار بيم\"... فهل تنقذها بطلتها الخارقة المفضّلة حين يظهر \"كرشر الأنيق\" فجأة في المدرسة؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 101396,
+      "season": 2,
+      "episode": 3,
+      "netflix_episode_id": 81035305,
+      "nf_season": 2,
+      "nf_episode": 3,
+      "nf_title_en": "Clean Machine",
+      "tmdb_name_en": "Clean Machine",
+      "tmdb_air_date": "2020-09-08",
+      "ar_name": "تنظيف آلي",
+      "ar_overview": "يستطيع الآلي \"بليب بلوب\" الكنس وقت التنظيف، يا للروعة! لكن على \"ستار بيم\" إيقاف اختراع \"هنري\" الجديد حين يتسبّب عطل فيه في شفط كلّ ما حوله.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 101396,
+      "season": 2,
+      "episode": 4,
+      "netflix_episode_id": 80224963,
+      "nf_season": 2,
+      "nf_episode": 4,
+      "nf_title_en": "Mother's Day Mayhem",
+      "tmdb_name_en": "Mother's Day Mayhem",
+      "tmdb_air_date": "2020-09-08",
+      "ar_name": "زهور عيد الأم",
+      "ar_overview": "لضمان حصول كلّ الأمهات على زهور متفتّحة في \"عيد الأم\"، يتعيّن على \"ستار بيم\" التصدّي لـ\"مارلا\" الكئيبة التي تجلب أمطارًا غزيرة لتُفسد الخطط.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 101396,
+      "season": 2,
+      "episode": 5,
+      "netflix_episode_id": 81035312,
+      "nf_season": 2,
+      "nf_episode": 5,
+      "nf_title_en": "Whale Tale",
+      "tmdb_name_en": "Whale Tale",
+      "tmdb_air_date": "2020-09-08",
+      "ar_name": "حكاية الحوت الصغير",
+      "ar_overview": "إنه وقت السطوع... تحت الماء! تغوص \"ستار بيم\" في أعماق المحيط لإنقاذ حوت صغير يشعر بالقلق لوجود شبكة عالقة في ذيله، فكيف ذلك؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 101396,
+      "season": 2,
+      "episode": 6,
+      "netflix_episode_id": 81035315,
+      "nf_season": 2,
+      "nf_episode": 6,
+      "nf_title_en": "Fishstick Fiasco",
+      "tmdb_name_en": "Fishstick Fiasco",
+      "tmdb_air_date": "2020-09-08",
+      "ar_name": "أين أصابع السمك؟",
+      "ar_overview": "تختفي فجأة جميع أصابع السمك من البلدة، فيقع على عاتق \"ستار بيم\" تعليم القبطان \"سمكمك\" الأناني أن التهذيب والمشاركة دائمًا ما يُثمران خيرًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 101396,
+      "season": 2,
+      "episode": 7,
+      "netflix_episode_id": 80224961,
+      "nf_season": 2,
+      "nf_episode": 7,
+      "nf_title_en": "Snacktime for Stewart",
+      "tmdb_name_en": "Snacktime for Stewart",
+      "tmdb_air_date": "2020-09-08",
+      "ar_name": "وجبة خفيقة لستيوارت",
+      "ar_overview": "ترى \"زوي\" أن حيوانات الحلزون لزجة ومقززة! ولكن هل تتعلم أن تحبها حين تحتاج حديقة الأسماك إلى مساعدة \"ستار بيم\" للبحث عن حلزون البحر المفقود؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 101396,
+      "season": 2,
+      "episode": 8,
+      "netflix_episode_id": 81035306,
+      "nf_season": 2,
+      "nf_episode": 8,
+      "nf_title_en": "Super Playdate",
+      "tmdb_name_en": "Super Playdate",
+      "tmdb_air_date": "2020-09-08",
+      "ar_name": "يوم لعب خارق",
+      "ar_overview": "تأتي \"غريتا\" و\"غانثر\" إلى المنارة لقضاء اليوم باللعب. وحين يتسلّل \"غوب\" الماكر للبلدة، يجب على \"ستار بيم\" حماية صديقيها التوأم من المتاعب.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 101396,
+      "season": 3,
+      "episode": 1,
+      "netflix_episode_id": 81035472,
+      "nf_season": 3,
+      "nf_episode": 1,
+      "nf_title_en": "Springing StarBeam",
+      "tmdb_name_en": "Springing StarBeam",
+      "tmdb_air_date": "2021-03-10",
+      "ar_name": "ستار بيم والهروب في الربيع",
+      "ar_overview": "يتّحد الشريران \"غضبان\" و\"غوب\" لإفساد عيد الفصح في البلدة، فتنطلق \"ستار بيم\" لإيقافهما بمساعدة بعض الحلفاء فيما يبحث الجميع عن البيض.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 101396,
+      "season": 3,
+      "episode": 2,
+      "netflix_episode_id": 81129615,
+      "nf_season": 3,
+      "nf_episode": 2,
+      "nf_title_en": "Tricky Trails",
+      "tmdb_name_en": "Tricky Trails",
+      "tmdb_air_date": "2021-03-10",
+      "ar_name": "دروب صعبة",
+      "ar_overview": "لا تكفّ \"تريكسي\" الجنّية عن تبديل لوحتي طريق التنزه أثناء رحلة تخييم… فهل تتمكّن \"ستار بيم\" و\"بووست\" من إيقاف خدعها الخطيرة؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 101396,
+      "season": 3,
+      "episode": 3,
+      "netflix_episode_id": 81035316,
+      "nf_season": 3,
+      "nf_episode": 3,
+      "nf_title_en": "SnowFoot",
+      "tmdb_name_en": "SnowFoot",
+      "tmdb_air_date": "2021-03-10",
+      "ar_name": "سنوفوت",
+      "ar_overview": "بصوته الأعلى من صوت الأسد، يواجه الوحش الأسطوري الذي يعيش في جبال جزيرة البرد \"ستار بيم\" بعدما رصدته وهو يأخذ أرنب الثلج إلى كهفه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 101396,
+      "season": 3,
+      "episode": 4,
+      "netflix_episode_id": 81035309,
+      "nf_season": 3,
+      "nf_episode": 4,
+      "nf_title_en": "Goopy Lunch",
+      "tmdb_name_en": "Goopy Lunch",
+      "tmdb_air_date": "2021-03-10",
+      "ar_name": "مغامرة غوب السرّية",
+      "ar_overview": "ينجح \"غوب\" بأسلوبه المراوغ في الاستيلاء على مفتاح \"بيم\" الخارق بعد التسلّل إلى مدرسة \"زوي\"… فهل تستطيع \"ستار بيم\" استعادته قبل أن يلحظ أحد؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 101396,
+      "season": 3,
+      "episode": 5,
+      "netflix_episode_id": 81035319,
+      "nf_season": 3,
+      "nf_episode": 5,
+      "nf_title_en": "Fishy Treasure",
+      "tmdb_name_en": "Fishy Treasure",
+      "tmdb_air_date": "2021-03-10",
+      "ar_name": "الكنز يؤتي ثماره",
+      "ar_overview": "ينضمّ \"سمكمك\" و\"ستار بيم\" إلى الفريق نفسه، إذ يتعيّن عليهما التعاون للبحث عن الكنز وإنقاذ حيوانيهما العالقَين داخل كهف في جزيرة \"لافا لافا\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 101396,
+      "season": 3,
+      "episode": 6,
+      "netflix_episode_id": 81129617,
+      "nf_season": 3,
+      "nf_episode": 6,
+      "nf_title_en": "Wonder Wheels",
+      "tmdb_name_en": "Wonder Wheels",
+      "tmdb_air_date": "2021-03-10",
+      "ar_name": "المركبات العجيبة",
+      "ar_overview": "تعود \"تريكسي\" الجنّية لممارسة خدعها وإفساد يوم المركبات، لكنّ \"بووست\" يمتلك الحلّ المطلوب لمساعدة \"ستار بيم\" في وضع حدّ لجميع المشاكل.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 101396,
+      "season": 3,
+      "episode": 7,
+      "netflix_episode_id": 81035313,
+      "nf_season": 3,
+      "nf_episode": 7,
+      "nf_title_en": "You Can Crush This",
+      "tmdb_name_en": "You Can Crush This",
+      "tmdb_air_date": "2021-03-10",
+      "ar_name": "كراشر في المتنزّه",
+      "ar_overview": "يُثير \"كرشر\" الأنيق الفوضى في ألعاب الملاهي على جزيرة \"لوب دي لوب\"، وتحاول \"ستار بيم\" إقناعه أن ليس عليه الغشّ وتحطيم اللعب كي يحقّق الفوز.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 101396,
+      "season": 3,
+      "episode": 8,
+      "netflix_episode_id": 81035314,
+      "nf_season": 3,
+      "nf_episode": 8,
+      "nf_title_en": "Blue Moon",
+      "tmdb_name_en": "Blue Moon",
+      "tmdb_air_date": "2021-03-10",
+      "ar_name": "القمر الأزرق",
+      "ar_overview": "يرغب جميع سكّان البلدة في مشاهدة خسوف القمر، لكن تحاول \"مارلا\" الكئيبة وسحُبها القاتمة حجب الرؤية عنهم… فهل تنجح \"ستار بيم\" في إنقاذ الموقف؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 101396,
+      "season": 3,
+      "episode": 9,
+      "netflix_episode_id": 81129616,
+      "nf_season": 3,
+      "nf_episode": 9,
+      "nf_title_en": "Puppy Panic",
+      "tmdb_name_en": "Puppy Panic",
+      "tmdb_air_date": "2021-03-10",
+      "ar_name": "ذعر الجرو",
+      "ar_overview": "تتطوّع \"زوي\" لمجالسة \"ريكس\" جرو السيّدة \"وينكلمان\" اللطيف في غيابها، لكن \"تريكسي\" المشاغبة تقوم بخدعة تحويل، و\"ستار بيم\" وحدها مَن سيُبطلها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 101396,
+      "season": 4,
+      "episode": 1,
+      "netflix_episode_id": 81129619,
+      "nf_season": 4,
+      "nf_episode": 1,
+      "nf_title_en": "Beachy Blunder",
+      "tmdb_name_en": "Beachy Blunder",
+      "tmdb_air_date": "2021-06-29",
+      "ar_name": "صخب الشاطئ",
+      "ar_overview": "تعود \"تريكسي\" للمقالب القديمة فتحوّل \"جدي\" إلى حلزون… وها هما \"ستار بيم\" و\"بووست\" سيهزمان الجنّية اللعوب بحيلتها ذاتها فيعود \"جدي\" لطبيعته.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 101396,
+      "season": 4,
+      "episode": 2,
+      "netflix_episode_id": 81035318,
+      "nf_season": 4,
+      "nf_episode": 2,
+      "nf_title_en": "Tag Along",
+      "tmdb_name_en": "Tag Along",
+      "tmdb_air_date": "2021-06-29",
+      "ar_name": "من يطارني؟",
+      "ar_overview": "يعود \"ميرب\" إلى الأرض هربًا من شيء غامض… فهل تستطيع \"ستار بيم\" و\"بووست\" و\"كيبر\" معرفة الشيء الذي يهرب منه صديقهم الصغير؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 101396,
+      "season": 4,
+      "episode": 3,
+      "netflix_episode_id": 81129618,
+      "nf_season": 4,
+      "nf_episode": 3,
+      "nf_title_en": "Clean Up Crush",
+      "tmdb_name_en": "Clean Up Crush",
+      "tmdb_air_date": "2021-06-29",
+      "ar_name": "فوضى النظافة",
+      "ar_overview": "يحوّل \"كرشر الأنيق\" يوم النظافة إلى فوضًى، لكنّه يعتقد أنّه يمدّ يد المساعدة… فتقع مسؤولية إقناعه بعدم تدمير المدينة على عاتق \"ستار بيم\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 101396,
+      "season": 4,
+      "episode": 4,
+      "netflix_episode_id": 81035310,
+      "nf_season": 4,
+      "nf_episode": 4,
+      "nf_title_en": "Beam BubblyLicious",
+      "tmdb_name_en": "Beam BubblyLicious",
+      "tmdb_air_date": "2021-06-29",
+      "ar_name": "المشروب الغازي الخارق",
+      "ar_overview": "يحاول \"جدي\" و\"هنري\" إيجاد علاج لحازوقة \"زوي\" المستمرّة والتي تقف حجر عثرة في طريقها… لا سيما وقد حان وقت تألّق \"ستار بيم\"!",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 101396,
+      "season": 4,
+      "episode": 5,
+      "netflix_episode_id": 81129620,
+      "nf_season": 4,
+      "nf_episode": 5,
+      "nf_title_en": "Summersette Spectacular",
+      "tmdb_name_en": "Summersette Spectacular",
+      "tmdb_air_date": "2021-06-29",
+      "ar_name": "عرض سومرسيت المذهل",
+      "ar_overview": "يبدأ عزف موسيقى السير مع لحظة انطلاق موكب عرض \"سومرسيت\" السنوي المذهل… ولكن يتعيّن على \"ستار بيم\" منع \"تريكسي\" من إفساد متعة الجميع.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 101396,
+      "season": 4,
+      "episode": 6,
+      "netflix_episode_id": 81035317,
+      "nf_season": 4,
+      "nf_episode": 6,
+      "nf_title_en": "Freeze!",
+      "tmdb_name_en": "Freeze!",
+      "tmdb_air_date": "2021-06-29",
+      "ar_name": "تجمّد!",
+      "ar_overview": "تتدخّل \"ستار بيم\" حين يستولي القرصان \"سمكمك\" المشاغب على بخّاخ \"بووست\" الجديد للتجميد... فيستخدمه لتجميد الجميع في أماكنهم وهو ينهب المدينة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 101396,
+      "season": 4,
+      "episode": 7,
+      "netflix_episode_id": 81129614,
+      "nf_season": 4,
+      "nf_episode": 7,
+      "nf_title_en": "Saving Kipper",
+      "tmdb_name_en": "Saving Kipper",
+      "tmdb_air_date": "2021-06-29",
+      "ar_name": "إنقاذ كيبر",
+      "ar_overview": "يتّخذ طائر نادر على جزيرة \"لافا لافا\" \"كيبر\" كصديق أبديّ له ولا يدعه يذهب، وتتمكّن \"ستار بيم\" من إنقاذ صديقها المكسو بالريش رغم صعوبة ذلك.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 101396,
+      "season": 4,
+      "episode": 8,
+      "netflix_episode_id": 81129621,
+      "nf_season": 4,
+      "nf_episode": 8,
+      "nf_title_en": "Critter Chaos",
+      "tmdb_name_en": "Critter Chaos",
+      "tmdb_air_date": "2021-06-29",
+      "ar_name": "شغب الحيوانات",
+      "ar_overview": "تعزف فرقة \"زوي\" خلال حفل للتبنّي في ملجأ الحيوانات، لكنّ \"تريكسي\" تبدّل أصوات جميع الآلات… و\"ستار بيم\" هي الوحيدة التي يمكنها إنقاذ العرض.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 101396,
+      "season": 4,
+      "episode": 9,
+      "netflix_episode_id": 81035477,
+      "nf_season": 4,
+      "nf_episode": 9,
+      "nf_title_en": "Gonzo for Gadgets",
+      "tmdb_name_en": "Gonzo for Gadgets",
+      "tmdb_air_date": "2021-06-29",
+      "ar_name": "هوس بالمعدّات",
+      "ar_overview": "تذهب \"ستيلا\"، أكبر معجبي \"ستار بيم\"، في جولة إلى مقرّ \"مركز بيم\" السرّي حيث يحتفظ \"بووست\" بالأدوات التي تساعد \"ستار بيم\" في هزيمة الأشرار.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 101396,
+      "season": 4,
+      "episode": 10,
+      "netflix_episode_id": 81035478,
+      "nf_season": 4,
+      "nf_episode": 10,
+      "nf_title_en": "Meeting Marla",
+      "tmdb_name_en": "Meeting Marla",
+      "tmdb_air_date": "2021-06-29",
+      "ar_name": "مقابلة مارلا",
+      "ar_overview": "إذا لمع البرق، فمن المحتمل أن تكون \"مارلا\" الكئيبة هي السبب… وعندما تقابل \"ستيلا\"، تحظيان ببعض المرح مع مختلف أحوال الطقس التي تفتعلها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 101396,
+      "season": 4,
+      "episode": 11,
+      "netflix_episode_id": 81035481,
+      "nf_season": 4,
+      "nf_episode": 11,
+      "nf_title_en": "A Day on the Delores",
+      "tmdb_name_en": "A Day on the Delores",
+      "tmdb_air_date": "2021-06-29",
+      "ar_name": "يوم على سفينة ديلوريس",
+      "ar_overview": "تقضي \"ستيلا\" اليوم على متن سفينة القراصنة التابعة للقبطان \"سمكمك\" ذات الرائحة الكريهة… لكنّ الشغب الذي تثيره يفوق قدرته على التحمّل.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 101396,
+      "season": 4,
+      "episode": 12,
+      "netflix_episode_id": 81035483,
+      "nf_season": 4,
+      "nf_episode": 12,
+      "nf_title_en": "Tricking Like Tricksy",
+      "tmdb_name_en": "Tricking Like Tricksy",
+      "tmdb_air_date": "2021-06-29",
+      "ar_name": "خداع بأسلوب تريكسي",
+      "ar_overview": "ينقلب السحر على الساحر حين تنفّذ \"ستيلا\" و\"غريتا\" حيلة على الجنيّة \"تريكسي\" التي دومًا ما تسبّب الإزعاج… إنّه خداع بأسلوبها!",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 101396,
+      "season": 4,
+      "episode": 13,
+      "netflix_episode_id": 81035484,
+      "nf_season": 4,
+      "nf_episode": 13,
+      "nf_title_en": "StarBeam Style",
+      "tmdb_name_en": "StarBeam Style",
+      "tmdb_air_date": "2021-06-29",
+      "ar_name": "أناقة ستار بيم",
+      "ar_overview": "تمتلئ بدلة \"ستار بيم\" الخارقة بقوة النجوم، فلا تستطيع \"ستيلا\" مقاومة رغبتها في استعراض زيّها المشابه أمام جميع أصدقائها من معجبي \"ستار بيم\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 101396,
+      "season": 4,
+      "episode": 14,
+      "netflix_episode_id": 81035479,
+      "nf_season": 4,
+      "nf_episode": 14,
+      "nf_title_en": "Kipper Cam",
+      "tmdb_name_en": "Kipper Cam",
+      "tmdb_air_date": "2021-06-29",
+      "ar_name": "كاميرا كيبر",
+      "ar_overview": "هل تساءلت يومًا عن شكل خليج \"سومرسيت\" من الأعلى بعيني أحد الطيور؟ ستعلّق \"ستيلا\" كاميرا على \"كيبر\"، صديق \"ستار بيم\"، لاكتشاف الأمر.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 101396,
+      "season": 4,
+      "episode": 15,
+      "netflix_episode_id": 81035480,
+      "nf_season": 4,
+      "nf_episode": 15,
+      "nf_title_en": "Family Pictures",
+      "tmdb_name_en": "Family Pictures",
+      "tmdb_air_date": "2021-06-29",
+      "ar_name": "صور العائلة",
+      "ar_overview": "تتوارث عائلة \"ستار بيم\" القوّة الخارقة والسرعة الفائقة وفقاعات الطاقة الرائعة… وها هي \"ستيلا\" تكتشف المزيد عن \"وندر بيم\"، والدة \"ستار بيم\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 101396,
+      "season": 4,
+      "episode": 16,
+      "netflix_episode_id": 81035482,
+      "nf_season": 4,
+      "nf_episode": 16,
+      "nf_title_en": "Time to Shine",
+      "tmdb_name_en": "Time to Shine",
+      "tmdb_air_date": "2021-06-29",
+      "ar_name": "حان وقت التألّق",
+      "ar_overview": "حين يحتاج العالم إلى إنقاذ، يأتي دور \"ستار بيم\" للتألّق. فهذه البطلة الصغيرة شُجاعة، ولن يقف أحد في طريقها… استمتعوا بهذه الأغنية القصيرة!",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

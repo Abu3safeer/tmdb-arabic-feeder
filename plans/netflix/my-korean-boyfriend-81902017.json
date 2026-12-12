@@ -1,0 +1,109 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "my-korean-boyfriend-81902017",
+  "netflix_id": "81902017",
+  "netflix_title_en": "My Korean Boyfriend",
+  "netflix_title_ar": "",
+  "tmdb_tv": 292493,
+  "tmdb_name": "My Korean Boyfriend",
+  "tmdb_popularity": 1.287,
+  "tmdb_genres": [
+    "Reality"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:10:43+00:00",
+  "show_match": {
+    "how": "search",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 4,
+    "disagree": 0,
+    "comparable": 4,
+    "pairs": 4,
+    "method": "english_title"
+  },
+  "stats": {
+    "to_fill": 4,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 8,
+    "mapped": 4
+  },
+  "entries": [
+    {
+      "tmdb_tv": 292493,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 82016578,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Five Brazilians, Five Love Stories in Korea",
+      "tmdb_name_en": "Five Brazilians, Five Love Stories in Korea",
+      "tmdb_air_date": "2026-01-01",
+      "ar_name": "خمس برازيليات بخمس قصص حب في كوريا",
+      "ar_overview": "تصل \"كاميلا\" و\"كايتي\" و\"لواني\" و\"ماري\" و\"مورينا\" إلى \"سول\". وبينما تتذوق بعضهن حلاوة الحبّ مع الاستمتاع بمشروبات حلوة، تشعر اثنتان أنّ علاقتهما قد ساءت.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 292493,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 82016579,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "When the Unexpected Meets the Unforgettable",
+      "tmdb_name_en": "When the Unexpected Meets the Unforgettable",
+      "tmdb_air_date": "2026-01-01",
+      "ar_name": "لقاء بين ما لا يُتوقع وما لا يُنسى",
+      "ar_overview": "بينما تذهب بعض الفتيات للرقص في الملهى الليلي، تتجه أخرى إلى موعد غرامي طال انتظاره… لكن الحفلة والعشاء الفاخر ينتهيان بأحداث غير متوقعة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 292493,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 82016580,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "My Korean Ex",
+      "tmdb_name_en": "My Korean Ex",
+      "tmdb_air_date": "2026-01-01",
+      "ar_name": "حبيبي الكوري السابق",
+      "ar_overview": "ما هي الطريقة المثلى لتضميد جراح قلب منفطر؟ أهي زيارة سريعة لمتجر \"هانوك فيلدج\" أم رحلة مؤثرة إلى الماضي؟ تعتقد الرفيقات أن الأمرين معًا يفيان بالغرض.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 292493,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 82193703,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "React 1: The Start of a Dream",
+      "tmdb_name_en": "React 1: The Start of a Dream",
+      "tmdb_air_date": "2026-01-01",
+      "ar_name": "ردود الفعل 1: بداية حلم",
+      "ar_overview": "البس حذاءك المنزلي المريح وشاهد المشاهير والمؤثرين بينما يبدون ردود أفعالهم على الدراما التي تحدث بين هؤلاء النساء الخمس البرازيليات وعشاقهنّ الكوريين.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

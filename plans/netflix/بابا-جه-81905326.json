@@ -1,0 +1,122 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "بابا-جه-81905326",
+  "netflix_id": "81905326",
+  "netflix_title_en": "بابا جه",
+  "netflix_title_ar": "",
+  "tmdb_tv": 246049,
+  "tmdb_name": "Daddy came",
+  "tmdb_popularity": 2.8198,
+  "tmdb_genres": [
+    "Comedy"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:10:43+00:00",
+  "show_match": {
+    "how": "search",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 0,
+    "disagree": 0,
+    "comparable": 0,
+    "pairs": 15,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 5,
+    "already_on_tmdb": 10,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 15,
+    "mapped": 15
+  },
+  "entries": [
+    {
+      "tmdb_tv": 246049,
+      "season": 1,
+      "episode": 11,
+      "netflix_episode_id": 81905339,
+      "nf_season": 1,
+      "nf_episode": 11,
+      "nf_title_en": "Episode 11",
+      "tmdb_name_en": "Boudi’s Return",
+      "tmdb_air_date": "2024-03-21",
+      "ar_name": "",
+      "ar_overview": "يتحدث \"ياسر\" و\"هشام\" باستفاضة عن كيفية التعامل مع واقعة الاختطاف، في حين تثير التحريات التي تجريها \"ولاء\" الكثير من الأسئلة… ولكن دون إجابات.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 246049,
+      "season": 1,
+      "episode": 12,
+      "netflix_episode_id": 81905340,
+      "nf_season": 1,
+      "nf_episode": 12,
+      "nf_title_en": "Episode 12",
+      "tmdb_name_en": "Husband And Wife",
+      "tmdb_air_date": "2024-03-22",
+      "ar_name": "",
+      "ar_overview": "عندما ينتهي الأمر بوالد عروس على وشك الزواج في السجن، تلجأ إلى \"بابا جه\" للحصول على بديل يحل محله في حفل زفافها. وتصبّ \"ولاء\" و\"أشرف\" تركيزهما على \"هشام\" وملاحقته.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 246049,
+      "season": 1,
+      "episode": 13,
+      "netflix_episode_id": 81905341,
+      "nf_season": 1,
+      "nf_episode": 13,
+      "nf_title_en": "Episode 13",
+      "tmdb_name_en": "The Lying Shepherd",
+      "tmdb_air_date": "2024-03-23",
+      "ar_name": "",
+      "ar_overview": "مواجهة محتدمة مع \"ولاء\" تدفع \"هشام\" إلى طرق كل الأبواب باحثًا باستماتة عن المساعدة حتى يتمكن من البوح بحقيقة الأمر وإنقاذ زواجه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 246049,
+      "season": 1,
+      "episode": 14,
+      "netflix_episode_id": 81905342,
+      "nf_season": 1,
+      "nf_episode": 14,
+      "nf_title_en": "Episode 14",
+      "tmdb_name_en": "Baba Didn't Show Up",
+      "tmdb_air_date": "2024-03-24",
+      "ar_name": "",
+      "ar_overview": "يقود مقطع فيديو سريع الانتشار \"بابا جه\" إلى عالم الشهرة ويساهم في ازدهار العمل، لكن هذا النجاح يأتي على حساب مناسبة عزيزة على قلبه… وهو أمر يثير الحزن في أعماق \"جودي\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 246049,
+      "season": 1,
+      "episode": 15,
+      "netflix_episode_id": 81905343,
+      "nf_season": 1,
+      "nf_episode": 15,
+      "nf_title_en": "Episode 15",
+      "tmdb_name_en": "Abu Hisham",
+      "tmdb_air_date": "2024-03-25",
+      "ar_name": "",
+      "ar_overview": "بسبب عرض استثماري ضخم، يقف \"هشام\" حائرًا بين تطوير العمل وازدهاره أو البقاء مخلصًا لجذوره وعدم نسيان أصله… وهو أمر يدفعه إلى التفكير في إرث والده.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    }
+  ]
+}

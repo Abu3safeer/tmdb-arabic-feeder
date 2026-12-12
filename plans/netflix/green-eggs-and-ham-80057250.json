@@ -1,0 +1,455 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "green-eggs-and-ham-80057250",
+  "netflix_id": "80057250",
+  "netflix_title_en": "Green Eggs and Ham",
+  "netflix_title_ar": "",
+  "tmdb_tv": 86957,
+  "tmdb_name": "Green Eggs and Ham",
+  "tmdb_popularity": 20.5271,
+  "tmdb_genres": [
+    "Kids",
+    "Family",
+    "Animation",
+    "Comedy",
+    "Action & Adventure"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:04:52+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 23,
+    "disagree": 0,
+    "comparable": 23,
+    "pairs": 23,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 23,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 23,
+    "mapped": 23
+  },
+  "entries": [
+    {
+      "tmdb_tv": 86957,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 80057846,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Here",
+      "tmdb_name_en": "Here",
+      "tmdb_air_date": "2019-11-08",
+      "ar_name": "هنا",
+      "ar_overview": "يلتقي \"غاي\" و\"سام\" صُدفةً على العشاء بعد اختفاء فرخ الزرافة من \"حديقة حيوان غليرفسبرغ\"، مما يُثير سلسلة من الأحداث غير العادية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 86957,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 80057847,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Car",
+      "tmdb_name_en": "Car",
+      "tmdb_air_date": "2019-11-08",
+      "ar_name": "السيارة",
+      "ar_overview": "يحضر \"غاي\" لإعادة حقيبة \"سام\"، ولكنّه يتفاجأ بوجود رفقة لديه. وعلى صعيد آخر، تنطلق والدة وابنتها عبر الصحراء وتقودان بحذر وبطء شديدين.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 86957,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 80057848,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Train",
+      "tmdb_name_en": "Train",
+      "tmdb_air_date": "2019-11-08",
+      "ar_name": "القطار",
+      "ar_overview": "يركب \"سام\" و\"غاي\" القطار إلى \"ميبفيل\" للهروب من الأشرار ويقابلان \"ميشيلي\"، عدادة الفاصوليا الحذرة، وابنتها \"إي بي\"، عاشقة المغامرة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 86957,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 80057849,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Fox",
+      "tmdb_name_en": "Fox",
+      "tmdb_air_date": "2019-11-08",
+      "ar_name": "الثعلب",
+      "ar_overview": "أثناء تغييرهما لمسارهما لإيجاد بعض الطعام لفرخ الزرافة، يصادف \"غاي\" و\"سام\" بالطريق ثعلبًا محبًا للبيض يسعى جاهدًا للتحكم في شهيته.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 86957,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 80057850,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Dark",
+      "tmdb_name_en": "Dark",
+      "tmdb_air_date": "2019-11-08",
+      "ar_name": "الظّلام",
+      "ar_overview": "يعلق الثلاثي في ساحة خردة فيما يبحثون عن مكان يبيتون فيه، ولكن هل هناك جانب إيجابي لمخترع مثل \"غاي\"؟ نعم، فالمكان يزخر بالمواد الخام.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 86957,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 80057851,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "Box",
+      "tmdb_name_en": "Box",
+      "tmdb_air_date": "2019-11-08",
+      "ar_name": "الصندوق",
+      "ar_overview": "ينتاب الذعر شوارع \"برينز بازوكل\" عندما يعلم السكان بوجود فرخ الزرافة في المدينة، ولكن يُساعد احتفال مبهج على لمّ شمل الجميع.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 86957,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 80057852,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "Mouse",
+      "tmdb_name_en": "Mouse",
+      "tmdb_air_date": "2019-11-08",
+      "ar_name": "الفأر",
+      "ar_overview": "يهبُّ فأر قارض ومُغنٍ للنجدة في \"شمال شفيزلتون\" عندما ينتهي المطاف بـ\"سام\" و\"غاي\" في السجن دون أن يكون لديهما خطة حقيقية للخروج منه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 86957,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 80057853,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "Rain",
+      "tmdb_name_en": "Rain",
+      "tmdb_air_date": "2019-11-08",
+      "ar_name": "الأمطار",
+      "ar_overview": "يقضي \"سام\" وأصدقاؤه الليلة بكوخ \"ميشيلي\" للهروب من الأشرار - ومن الطقس العاصف أيضًا - ولكن تُلاحقهم المتاعب، ويستعين \"سنيرز\" بمساعدة خارجية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 86957,
+      "season": 1,
+      "episode": 9,
+      "netflix_episode_id": 80057854,
+      "nf_season": 1,
+      "nf_episode": 9,
+      "nf_title_en": "Goat",
+      "tmdb_name_en": "Goat",
+      "tmdb_air_date": "2019-11-08",
+      "ar_name": "الماعز",
+      "ar_overview": "يحتاج \"غاي\" و\"سام\" لوضع خطة مبتكرة حين يطاردهما تيْس \"سنيرز\" لأعلى المنحدر. وبالنسبة للأشرار، فهما محبطان تمامًا ولكنهما ما زالا صامدين.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 86957,
+      "season": 1,
+      "episode": 10,
+      "netflix_episode_id": 80057855,
+      "nf_season": 1,
+      "nf_episode": 10,
+      "nf_title_en": "House",
+      "tmdb_name_en": "House",
+      "tmdb_air_date": "2019-11-08",
+      "ar_name": "المنزل",
+      "ar_overview": "يتوقف الصديقان الهاربان في \"تقاطع ستوفبايب\"، وهناك يلتقي \"سام\" بعائلة \"غاي\"... وينكشف سرٌّ صادم.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 86957,
+      "season": 1,
+      "episode": 11,
+      "netflix_episode_id": 80057856,
+      "nf_season": 1,
+      "nf_episode": 11,
+      "nf_title_en": "Boat",
+      "tmdb_name_en": "Boat",
+      "tmdb_air_date": "2019-11-08",
+      "ar_name": "القارب",
+      "ar_overview": "ما إنْ يبدأ \"غاي\" في تناول قضمة من فطوره، حتى يُباغته الأشرار ويفصحان عن حقيقة مهمّتهما. وتحت سطح الماء، تزداد الأمور تعقيدًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 86957,
+      "season": 1,
+      "episode": 12,
+      "netflix_episode_id": 80057857,
+      "nf_season": 1,
+      "nf_episode": 12,
+      "nf_title_en": "There",
+      "tmdb_name_en": "There",
+      "tmdb_air_date": "2019-11-08",
+      "ar_name": "هناك",
+      "ar_overview": "يَقعُ \"غاي\" بالأسر بعد وصوله بشق الأنفس إلى سطح المرسى، ويكتشف أنّه تم خداعه. وتصطحب \"ميشيلي\" ابنتها في جولة في \"ميبفيل\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 86957,
+      "season": 1,
+      "episode": 13,
+      "netflix_episode_id": 80057858,
+      "nf_season": 1,
+      "nf_episode": 13,
+      "nf_title_en": "Anywhere",
+      "tmdb_name_en": "Anywhere",
+      "tmdb_air_date": "2019-11-08",
+      "ar_name": "أي مكان",
+      "ar_overview": "يُمهِّد \"حفل يوم سنيرز\" الطريق لنهاية مفاجئة مليئة بالتقلبات والتغيُّرات - وتصرّف مؤثِّر يدل على صداقة حقيقية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 86957,
+      "season": 2,
+      "episode": 1,
+      "netflix_episode_id": 80186834,
+      "nf_season": 2,
+      "nf_episode": 1,
+      "nf_title_en": "The Mom Identity",
+      "tmdb_name_en": "The Mom Identity",
+      "tmdb_air_date": "2022-04-08",
+      "ar_name": "البحث عن ماما",
+      "ar_overview": "يرسل مذاقٌ يذكّر بالمنزل \"سام\" في مهمة للبحث عن والدته برفقة \"غاي\" و\"إي بي\"، ولكنّ تغييرًا في مجرى الأحداث يأخذ قصتهم إلى منحًى مختلف كليًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 86957,
+      "season": 2,
+      "episode": 2,
+      "netflix_episode_id": 80186835,
+      "nf_season": 2,
+      "nf_episode": 2,
+      "nf_title_en": "Tinker Tailor Mother Spy",
+      "tmdb_name_en": "Tinker Tailor Mother Spy",
+      "tmdb_air_date": "2022-04-08",
+      "ar_name": "الأمّ الجاسوسة ومساعدوها الثلاثة",
+      "ar_overview": "يستمع الأصدقاء إلى تاريخ \"يوكيا\" و\"زوكيا\"، ويحاول \"سام\" جاهدًا التواصل مع \"بام\"، لكنّ \"غاي\" المرتاب لا يثق بها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 86957,
+      "season": 2,
+      "episode": 3,
+      "netflix_episode_id": 80186836,
+      "nf_season": 2,
+      "nf_episode": 3,
+      "nf_title_en": "Goldenguy",
+      "tmdb_name_en": "Goldenguy",
+      "tmdb_air_date": "2022-04-08",
+      "ar_name": "الرجل وسلاحه الذهبي",
+      "ar_overview": "يشرف \"سام\" على \"بام\" خلال مهمّة سرّية للغاية، بالرغم من أنها تفضّل العمل لوحدها... ويجد \"غاي\" جنّة للمخترعين في \"زوكيا\" المحبّة للتقنية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 86957,
+      "season": 2,
+      "episode": 4,
+      "netflix_episode_id": 80186837,
+      "nf_season": 2,
+      "nf_episode": 4,
+      "nf_title_en": "Three Days of the Mom-dor",
+      "tmdb_name_en": "Three Days of the Mom-dor",
+      "tmdb_air_date": "2022-04-08",
+      "ar_name": "ثلاثة أيّام من رعاية الأمّ",
+      "ar_overview": "تتحدّ \"بام\" مع \"سام\" للمضي في مهمة سرية، ويقود \"سمّان السنجاب\"، سريع الخطى، \"إي بي\" إلى قمّة جدار الحدود، وهناك تتعرف على صديق غامض.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 86957,
+      "season": 2,
+      "episode": 5,
+      "netflix_episode_id": 80186838,
+      "nf_season": 2,
+      "nf_episode": 5,
+      "nf_title_en": "To Yookia With Love",
+      "tmdb_name_en": "To Yookia With Love",
+      "tmdb_air_date": "2022-04-08",
+      "ar_name": "إلى يوكيا بكلّ حبّ",
+      "ar_overview": "تهرب \"إي بي\" لتقضي اليوم برفقة \"لوكا\"، وتبدو الأمور كلّها على ما يرام... إلى أن يكشف أثرٌ خفيٌّ حقيقة تاريخ الجدار.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 86957,
+      "season": 2,
+      "episode": 6,
+      "netflix_episode_id": 80186839,
+      "nf_season": 2,
+      "nf_episode": 6,
+      "nf_title_en": "You Only Mom Twice",
+      "tmdb_name_en": "You Only Mom Twice",
+      "tmdb_air_date": "2022-04-08",
+      "ar_name": "تجربة الأمومة",
+      "ar_overview": "يقتفي \"سام\" ووالدته أثر الـ\"مو لاكا مو\" إلى جزيرة استوائية تزخر بالمفاجآت. ومن جهته، يستلم \"غاي\" رسالة من \"ميشيلي\" تجعله لا يصدّق عينيه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 86957,
+      "season": 2,
+      "episode": 7,
+      "netflix_episode_id": 80186840,
+      "nf_season": 2,
+      "nf_episode": 7,
+      "nf_title_en": "Guyfall",
+      "tmdb_name_en": "Guyfall",
+      "tmdb_air_date": "2022-04-08",
+      "ar_name": "سقوط غاي",
+      "ar_overview": "ينقذ \"غاي\"، حسن النية، \"إي بي\" من الخطر، ويفصح عن شكوكه حول \"بام\" إلى \"سام\"... ولكن يبدو أن ذلك يبعدهما عنه أكثر.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 86957,
+      "season": 2,
+      "episode": 8,
+      "netflix_episode_id": 80186841,
+      "nf_season": 2,
+      "nf_episode": 8,
+      "nf_title_en": "The Sam Who Came in From the Cold",
+      "tmdb_name_en": "The Sam Who Came in From the Cold",
+      "tmdb_air_date": "2022-04-08",
+      "ar_name": "سام القادم من الحرب الباردة",
+      "ar_overview": "إذًا من سيحصل على الـ\"مو لاكا مو\"؟ على الأصدقاء أن يقرّروا من يوالون فيما يقع مصير \"يوكيا\" و\"زوكيا\" على المحك.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 86957,
+      "season": 2,
+      "episode": 9,
+      "netflix_episode_id": 80186842,
+      "nf_season": 2,
+      "nf_episode": 9,
+      "nf_title_en": "On Her Dookess' Secret Service",
+      "tmdb_name_en": "On Her Dookess' Secret Service",
+      "tmdb_air_date": "2022-04-08",
+      "ar_name": "في خدمة دوكيس السرّية",
+      "ar_overview": "بينما يستعدّ أهل \"زوكيا\" وأهل \"يوكيا\" لحرب شاملة، تُجبَر \"بام\" على الانحياز إلى جانب... ويجد \"غاي\" في \"ميشيلي\"، سريعة التفكير، سلاحه السري.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 86957,
+      "season": 2,
+      "episode": 10,
+      "netflix_episode_id": 80186843,
+      "nf_season": 2,
+      "nf_episode": 10,
+      "nf_title_en": "The Mom Who Loved Me",
+      "tmdb_name_en": "The Mom Who Loved Me",
+      "tmdb_air_date": "2022-04-08",
+      "ar_name": "الأمّ التي أحبّتني",
+      "ar_overview": "الزبد على الجانب العلوي والزبد على الجانب السفلي... توشك معركة الزبد العظيمة على الاندلاع! فهل يستطيع أبطالنا إيقافها في الوقت المناسب معًا؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

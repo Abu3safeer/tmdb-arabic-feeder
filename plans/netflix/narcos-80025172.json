@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "narcos-80025172",
+  "netflix_id": "80025172",
+  "netflix_title_en": "Narcos",
+  "netflix_title_ar": "",
+  "tmdb_tv": 63351,
+  "tmdb_name": "Narcos",
+  "tmdb_popularity": 33.8824,
+  "tmdb_genres": [
+    "Crime",
+    "Drama"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:04:40+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 30,
+    "disagree": 0,
+    "comparable": 30,
+    "pairs": 30,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 1,
+    "already_on_tmdb": 29,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 30,
+    "mapped": 30
+  },
+  "entries": [
+    {
+      "tmdb_tv": 63351,
+      "season": 3,
+      "episode": 8,
+      "netflix_episode_id": 80126679,
+      "nf_season": 3,
+      "nf_episode": 8,
+      "nf_title_en": "Convivir",
+      "tmdb_name_en": "Convivir",
+      "tmdb_air_date": "2017-09-01",
+      "ar_name": "برنامج كونفيفير الحكومي",
+      "ar_overview": "",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name"
+      ]
+    }
+  ]
+}

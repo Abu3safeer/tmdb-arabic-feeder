@@ -1,0 +1,272 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "brainchild-80215086",
+  "netflix_id": "80215086",
+  "netflix_title_en": "Brainchild",
+  "netflix_title_ar": "",
+  "tmdb_tv": 83673,
+  "tmdb_name": "Brainchild",
+  "tmdb_popularity": 2.5357,
+  "tmdb_genres": [
+    "Documentary",
+    "Kids"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:06:06+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 13,
+    "disagree": 0,
+    "comparable": 13,
+    "pairs": 13,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 13,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 13,
+    "mapped": 13
+  },
+  "entries": [
+    {
+      "tmdb_tv": 83673,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 80215230,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Social Media",
+      "tmdb_name_en": "Social Media",
+      "tmdb_air_date": "2018-11-02",
+      "ar_name": "وسائل التواصل الاجتماعي",
+      "ar_overview": "لمَ يُدمن المرء وسائل التواصل الاجتماعي؟ إنّها مصمّمة لذلك. كما سنتعرّف إلى السرّ العلمي وراء صور الـ\"سيلفي\" وسبب حدّة الأشخاص على الإنترنت.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 83673,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 80215229,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Germs",
+      "tmdb_name_en": "Germs",
+      "tmdb_air_date": "2018-11-02",
+      "ar_name": "الجراثيم",
+      "ar_overview": "ما الفرق بين الجراثيم المفيدة والضارة؟ وما مدى مصداقيّة \"قاعدة الـ 5 ثوانٍ\"؟ إنّه موضوع مُثير للاشمئزاز بعض الشيء، ولكن لا بدّ من اسكتشافه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 83673,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 80215231,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Superheroes",
+      "tmdb_name_en": "Superheroes",
+      "tmdb_air_date": "2018-11-02",
+      "ar_name": "أبطال خارقون",
+      "ar_overview": "الرؤية الخارقة والسمع الخارق والقوة البدنيّة الخارقة ليست للأبطال الأسطوريين فقط. صدق أو لا تصدق! هذه القوى الهائلة حقيقية، وأنتم تمتلكونها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 83673,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 80215236,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Dreams",
+      "tmdb_name_en": "Dreams",
+      "tmdb_air_date": "2018-11-02",
+      "ar_name": "الأحلام",
+      "ar_overview": "سواء أكانت مفيدة أم سيّئة، فهي تراودنا جميعًا... ولكن ماذا تعني الأحلام؟ وهل يُمكن التحكّم فيها؟ لنغطّ في سُبات عالم الأحلام لمعرفة الإجابة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 83673,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 80215240,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Space",
+      "tmdb_name_en": "Space",
+      "tmdb_air_date": "2018-11-02",
+      "ar_name": "الفضاء",
+      "ar_overview": "لنسافر إلى أبعد نقطة في المجرّة كي نكتشف ممّا تتكوّن النجوم، وما إذا كان هناك فضائيّون، وكيف يؤثّر الفضاء في جسم الإنسان.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 83673,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 80215232,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "Emotions",
+      "tmdb_name_en": "Emotions",
+      "tmdb_air_date": "2018-11-02",
+      "ar_name": "المشاعر",
+      "ar_overview": "عندما يتعلّق الأمر بالمشاعر، فمَن المُسيطر: أنتم أم مشاعركم؟ سنستكشف المشاعر: ما الذي قد يُثير اشمئزازكم؟ وهل الضحك مُعدٍ حقًّا أم لا؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 83673,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 80215241,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "Motivation",
+      "tmdb_name_en": "Motivation",
+      "tmdb_air_date": "2018-11-02",
+      "ar_name": "التحفيز",
+      "ar_overview": "أتحتاجون إلى حافز؟ اكتشفوا كيف يُثار التّحفيز، وكيفية إتقانه، بتعلُّم سرّ إنجاز الأشياء بدلًا من تفويتها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 83673,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 80215235,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "Oceans",
+      "tmdb_name_en": "Oceans",
+      "tmdb_air_date": "2018-11-02",
+      "ar_name": "المحيطات",
+      "ar_overview": "انضمّ إلى \"ساهانا\" في رحلة تحت البحر للتعرُّف إلى طبقات المحيط، وكيف يمكن لسمكة أن تغرق، وبعضٍ من أغرب الكائنات في الكوكب!",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 83673,
+      "season": 1,
+      "episode": 9,
+      "netflix_episode_id": 80215234,
+      "nf_season": 1,
+      "nf_episode": 9,
+      "nf_title_en": "Thinking",
+      "tmdb_name_en": "Thinking",
+      "tmdb_air_date": "2018-11-02",
+      "ar_name": "التفكير",
+      "ar_overview": "هل تساءلت يومًا عن مصدر الأفكار؟ وكيف تفكّر بشكل أسرع؟ أو كيف تتغلب على الأفكار غير المنطقية؟ إليك أخبارًا سارّة: نعتقد أنّنا نملك الإجابات.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 83673,
+      "season": 1,
+      "episode": 10,
+      "netflix_episode_id": 80215233,
+      "nf_season": 1,
+      "nf_episode": 10,
+      "nf_title_en": "Hidden Forces",
+      "tmdb_name_en": "Hidden Forces",
+      "tmdb_air_date": "2018-11-02",
+      "ar_name": "قوى خفية",
+      "ar_overview": "أنتم لا تستطيعون رؤيتها... لكنّها موجودة. تعرّف على دور القوى الخفيّة، مثل الجاذبية والمغناطيسية والكهرباء، في سير العالم بالشكل الذي نعرفه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 83673,
+      "season": 1,
+      "episode": 11,
+      "netflix_episode_id": 80215238,
+      "nf_season": 1,
+      "nf_episode": 11,
+      "nf_title_en": "Creativity",
+      "tmdb_name_en": "Creativity",
+      "tmdb_air_date": "2018-11-02",
+      "ar_name": "الإبداع",
+      "ar_overview": "الإبداع هو صديقكم... ولكن ماذا تفعلون حين تشعرون بعدم القدرة على الإبداع؟ تعرّف إلى كيفيّة فهم الأسرار التي تجعلك أكثر إبداعًا... أيًّا كنت.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 83673,
+      "season": 1,
+      "episode": 12,
+      "netflix_episode_id": 80215239,
+      "nf_season": 1,
+      "nf_episode": 12,
+      "nf_title_en": "Memories",
+      "tmdb_name_en": "Memories",
+      "tmdb_air_date": "2018-11-02",
+      "ar_name": "ذكريات",
+      "ar_overview": "أتريدون تحسين القدرة على التذكّر؟ سنتعرّف إلى ماهية الذاكرة، وكيفية تكوّن الذكريات، وتحسين قدرتكم على التذكّر ببعض الحيل الرائعة جدًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 83673,
+      "season": 1,
+      "episode": 13,
+      "netflix_episode_id": 80215237,
+      "nf_season": 1,
+      "nf_episode": 13,
+      "nf_title_en": "Beat the Parents",
+      "tmdb_name_en": "Beat the Parents",
+      "tmdb_air_date": "2018-11-02",
+      "ar_name": "هزيمة الوالدين",
+      "ar_overview": "في هذه الحلقة، نضع الأطفال في مواجهة مع آبائهم في معركة أعمار ملحميّة مليئة بالتحدّيات الذهنيّة والبدنيّة... تُرى مَن سيفوز؟ لا أحد يعلم.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

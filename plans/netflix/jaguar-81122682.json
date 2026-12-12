@@ -1,0 +1,146 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "jaguar-81122682",
+  "netflix_id": "81122682",
+  "netflix_title_en": "Jaguar",
+  "netflix_title_ar": "",
+  "tmdb_tv": 127425,
+  "tmdb_name": "Jaguar",
+  "tmdb_popularity": 3.894,
+  "tmdb_genres": [
+    "Drama",
+    "War & Politics"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:07:34+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 6,
+    "disagree": 0,
+    "comparable": 6,
+    "pairs": 6,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 6,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 6,
+    "mapped": 6
+  },
+  "entries": [
+    {
+      "tmdb_tv": 127425,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81214843,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Haus",
+      "tmdb_name_en": "Haus",
+      "tmdb_air_date": "2021-09-22",
+      "ar_name": "هاوس",
+      "ar_overview": "تسعى امرأة نجت من معسكر اعتقال وهي فتاة إلى انتقام مدمّر يشفي غليلها من النازيّين… لكنّ أولئك الذين يراقبون تحرّكاتها لديهم خطط أخرى.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 127425,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81214844,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "The Hotel",
+      "tmdb_name_en": "The Hotel",
+      "tmdb_air_date": "2021-09-22",
+      "ar_name": "الفندق",
+      "ar_overview": "يتعيّن على \"إيزابيل\" و\"لوسينا\" التودّد إلى \"أوتو\" وزوجته \"إلسي\" في الوقت الذي يعمل فيه الفريق على وضع خطّته حيّز التنفيذ قبل وصول \"خايم\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 127425,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81214845,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "The Gran Club",
+      "tmdb_name_en": "The Gran Club",
+      "tmdb_air_date": "2021-09-22",
+      "ar_name": "نادي غران",
+      "ar_overview": "بمجرّد أن ينال \"لوسينا\" ثقة \"باخمان\"، تأخذ الأمور منعطفًا عسيرًا وخطرًا، ويصارح \"مارسيه\" \"إيزابيل\" بشأن ماضيه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 127425,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81214846,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Almería",
+      "tmdb_name_en": "Almería",
+      "tmdb_air_date": "2021-09-22",
+      "ar_name": "ألمرية",
+      "ar_overview": "يسافر الفريق إلى \"ألمرية\" في محاولة لتعقّب \"أوتو\" و\"إلسي\" لكي يتمكّن من القبض على \"خايم\"، ويكشف \"كاسترو\" عن سرّ شخصي.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 127425,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 81214847,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "The Hospital",
+      "tmdb_name_en": "The Hospital",
+      "tmdb_air_date": "2021-09-22",
+      "ar_name": "المستشفى",
+      "ar_overview": "بينما يضيّق الجيش الخناق عليهم، يضع العملاء حياتهم في خطر لإخراج \"خايم\" من المستشفى، ويُدلي أحدهم باعتراف صادم.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 127425,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 81214848,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "The Mill",
+      "tmdb_name_en": "The Mill",
+      "tmdb_air_date": "2021-09-22",
+      "ar_name": "الطاحونة",
+      "ar_overview": "بينما يتعرّض \"خايم\" للاحتجاز على يد \"إيزابيل\"، يستفزّها بقصص التعذيب التي مارسها، ثمّ تسترجع الذكريات الأخيرة التي عاشتها مع أصدقائها الجدد.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

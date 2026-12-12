@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "garnachas-glorious-street-food-81706965",
+  "netflix_id": "81706965",
+  "netflix_title_en": "Garnachas: Glorious Street Food!",
+  "netflix_title_ar": "",
+  "tmdb_tv": 285911,
+  "tmdb_name": "Garnachas: Glorious Street Food!",
+  "tmdb_popularity": 1.0335,
+  "tmdb_genres": [
+    "Documentary"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:10:15+00:00",
+  "show_match": {
+    "how": "search",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 3,
+    "disagree": 0,
+    "comparable": 3,
+    "pairs": 3,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 3,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 3,
+    "mapped": 3
+  },
+  "entries": [
+    {
+      "tmdb_tv": 285911,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81715741,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Flavor in Abundance",
+      "tmdb_name_en": "Flavor in Abundance",
+      "tmdb_air_date": "2025-04-02",
+      "ar_name": "وفرة النكهات",
+      "ar_overview": "تُضفي الذرة والصلصة والطبقات الإضافية المقلية بحب مع الكثير من الشحم نكهة لذيذة وسائغة على هذه الوجبات المكسيكية الشهيرة، لكن أتُراها تُضاهي الـ\"غارناتشا\"؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 285911,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81715742,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Blessed Art Thou Among All the Garnachas",
+      "tmdb_name_en": "Blessed Art Thou Among All the Garnachas",
+      "tmdb_air_date": "2025-04-02",
+      "ar_name": "محظوظ بتنوّع أطباق الغارناتشا",
+      "ar_overview": "تتصدّر \"التشالوبا\" الحارة و\"التلايودا\" المحمّصة القائمة في رحلة \"بيلوتشي\" الشهية عبر \"بويبلا\" و\"واهاكا\"، في الوقت الذي يشتد فيه الجدل حول الـ\"غارناتشا\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 285911,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81715743,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Hallowed Be Thy Craving",
+      "tmdb_name_en": "Hallowed Be Thy Craving",
+      "tmdb_air_date": "2025-04-02",
+      "ar_name": "هيبة التشوّق",
+      "ar_overview": "يُفسح عالم الـ\"غارناتشا\" المتوسع باستمرار، المجال لـ\"التاكو\" المدمّر والـ\"كيساديناصورات\" والنقانق… ولكن بلمسة غير متوقعة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

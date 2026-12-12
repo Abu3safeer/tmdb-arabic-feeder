@@ -1,0 +1,920 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "somebody-feed-phil-80146601",
+  "netflix_id": "80146601",
+  "netflix_title_en": "Somebody Feed Phil",
+  "netflix_title_ar": "",
+  "tmdb_tv": 76305,
+  "tmdb_name": "Somebody Feed Phil",
+  "tmdb_popularity": 9.6069,
+  "tmdb_genres": [
+    "Documentary",
+    "Reality"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:05:27+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 49,
+    "disagree": 0,
+    "comparable": 49,
+    "pairs": 49,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 49,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 49,
+    "mapped": 49
+  },
+  "entries": [
+    {
+      "tmdb_tv": 76305,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 80149710,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Bangkok",
+      "tmdb_name_en": "Bangkok",
+      "tmdb_air_date": "2018-01-12",
+      "ar_name": "بانكوك",
+      "ar_overview": "يجوب \"فيل\" سوقًا عائمًا على متن قارب ويجرّب أفضل منصات الطعام في العالم في \"الحي الصيني\"، كما يجرّب 25 صنفًا ذات طابع مستقبلي.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 76305,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 80149711,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Saigon",
+      "tmdb_name_en": "Saigon",
+      "tmdb_air_date": "2018-01-12",
+      "ar_name": "سايغون",
+      "ar_overview": "تبدأ رحلة شهية إلى \"سايغون\" مع الـ\"فو\" والـ\"بان مي\"، ويستيقظ \"فيل\" فجرًا ليحصد سيقان اللوتس ويتعلّم كيف تُعدّ القهوة الفيتنامية الحقيقية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 76305,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 80149712,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Tel Aviv",
+      "tmdb_name_en": "Tel Aviv",
+      "tmdb_air_date": "2018-01-12",
+      "ar_name": "تل أبيب",
+      "ar_overview": "يجتمع \"فيل\" مع أصدقاء قدامى في مدينة \"تل أبيب\" الحيوية لتناول الشكشوكة، كما يزور مطعمًا للحمص ذا طابع كنسي ويقابل \"أميرة الحساء\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 76305,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 80149713,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Lisbon",
+      "tmdb_name_en": "Lisbon",
+      "tmdb_air_date": "2018-01-12",
+      "ar_name": "لشبونة",
+      "ar_overview": "يتذوق \"فيل\" فطائر لشبونة الشهيرة \"باستيش دي ناتا\"، ويجوب المدينة في دراجة نارية، ويتناول العشاء في مطعم طاهٍ حائز على نجمة \"ميشلين\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 76305,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 80149714,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "New Orleans",
+      "tmdb_name_en": "New Orleans",
+      "tmdb_air_date": "2018-01-12",
+      "ar_name": "نيو أورلينز",
+      "ar_overview": "يتعلّم \"فيل\" كيف يأكل جراد البحر، ويتحمس للغاية في محل جزار ويلتقي بعض الأصدقاء لتأدية طقوس ليلة الإثنين: تناول الفاصولياء الحمراء والأرز.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 76305,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 80149715,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "Mexico City",
+      "tmdb_name_en": "Mexico City",
+      "tmdb_air_date": "2018-01-12",
+      "ar_name": "مدينة مكسيكو",
+      "ar_overview": "بعد تناوله وجبة مشبّعة بخمر المزكال، يجرب \"فيل\" إعداد \"التورتيا\"، كما يُعرف غريبًا على عجائب شطائر \"تاكوس آل باستور\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 76305,
+      "season": 2,
+      "episode": 1,
+      "netflix_episode_id": 80149719,
+      "nf_season": 2,
+      "nf_episode": 1,
+      "nf_title_en": "Venice",
+      "tmdb_name_en": "Venice",
+      "tmdb_air_date": "2018-07-06",
+      "ar_name": "البندقية",
+      "ar_overview": "يلتهم \"فيل\" شريحة لحم خنزير راقية، ويقود جندولًا ويتناول العشاء مع طاهٍ مشهور، وتبهره المثلجات والجبن القديم والخلّ البلسمي، في إيطاليا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 76305,
+      "season": 2,
+      "episode": 2,
+      "netflix_episode_id": 80149717,
+      "nf_season": 2,
+      "nf_episode": 2,
+      "nf_title_en": "Dublin",
+      "tmdb_name_en": "Dublin",
+      "tmdb_air_date": "2018-07-06",
+      "ar_name": "دبلن",
+      "ar_overview": "يتناول \"فيل\" \"بوكستي\" وأعشاب البحرية ويلعب دور مربي نحل بحذر ويتعلم كيف يصب الـ\"غينيس\" ويشربه، بصحبة زوجته \"مونيكا\" لتتبع جذورها الأيرلندية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 76305,
+      "season": 2,
+      "episode": 3,
+      "netflix_episode_id": 80149721,
+      "nf_season": 2,
+      "nf_episode": 3,
+      "nf_title_en": "Buenos Aires",
+      "tmdb_name_en": "Buenos Aires",
+      "tmdb_air_date": "2018-07-06",
+      "ar_name": "بوينس آيرس",
+      "ar_overview": "تُسعد الأرجنتين \"فيل\"، حيث تبهره فطيرة \"دولسي دي ليشي\" و\"شوريبان\" بلحم الخنزير البري وشرائح لحم البقر الشهيّة، كما يرقص التانغو ويركب الخيل.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 76305,
+      "season": 2,
+      "episode": 4,
+      "netflix_episode_id": 80149716,
+      "nf_season": 2,
+      "nf_episode": 4,
+      "nf_title_en": "Copenhagen",
+      "tmdb_name_en": "Copenhagen",
+      "tmdb_air_date": "2018-07-06",
+      "ar_name": "كوبنهاغن",
+      "ar_overview": "يستمتع \"فيل\" بإبداعات جديدة من الأطعمة الكلاسيكية الشمالية مثل \"سميربرد\" و\"فريكادلر\"، قبل الانضمام إلى عائلته ليمرح ويلعب في \"حدائق تيفولي\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 76305,
+      "season": 2,
+      "episode": 5,
+      "netflix_episode_id": 80149718,
+      "nf_season": 2,
+      "nf_episode": 5,
+      "nf_title_en": "Cape Town",
+      "tmdb_name_en": "Cape Town",
+      "tmdb_air_date": "2018-07-06",
+      "ar_name": "كيب تاون",
+      "ar_overview": "تأخذ \"فيل\" الحماسة ليجرب لحم النعام والظباء ويأكل مع حفيد \"نيلسون مانديلا\" ويبدأ في تناول مَشاوٍ ووجبة عائلية، ثم يختبر تذوق القهوة والزهور.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 76305,
+      "season": 2,
+      "episode": 6,
+      "netflix_episode_id": 80149720,
+      "nf_season": 2,
+      "nf_episode": 6,
+      "nf_title_en": "New York City",
+      "tmdb_name_en": "New York City",
+      "tmdb_air_date": "2018-07-06",
+      "ar_name": "مدينة نيويورك",
+      "ar_overview": "ستعشق \"نيويورك\" مع \"فيل\" وهو يأكل شرائح اللحم والبيتزا والنقانق وقشدة البيض مع أصدقائه: \"آل روكر\" و\"جودي غولد\" و\"إيلين ماي\" و\"تريسي مورغان\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 76305,
+      "season": 3,
+      "episode": 1,
+      "netflix_episode_id": 81144308,
+      "nf_season": 3,
+      "nf_episode": 1,
+      "nf_title_en": "Marrakesh",
+      "tmdb_name_en": "Marrakesh",
+      "tmdb_air_date": "2020-05-29",
+      "ar_name": "مراكش",
+      "ar_overview": "يتلقّى \"فيل\" أحّر الترحيب في \"المغرب\"، حيث يتذوّق لحم الضأن ويخضع لاختبار مفاجئ عن التوابل ويرتكب خطأً متعلّقًا بتناول الكسكس في عشاء عائلي.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 76305,
+      "season": 3,
+      "episode": 2,
+      "netflix_episode_id": 81144306,
+      "nf_season": 3,
+      "nf_episode": 2,
+      "nf_title_en": "Chicago",
+      "tmdb_name_en": "Chicago",
+      "tmdb_air_date": "2020-05-29",
+      "ar_name": "شيكاغو",
+      "ar_overview": "بصحبة ابنته \"ليلي\" في \"شيكاغو\"، يُدرّب \"فيل\" شرايينه بالتهام النقانق المقلية جيدًا وفطيرة شهيّة وبيتزا مخبوزة في طبق عميق.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 76305,
+      "season": 3,
+      "episode": 3,
+      "netflix_episode_id": 81144307,
+      "nf_season": 3,
+      "nf_episode": 3,
+      "nf_title_en": "London",
+      "tmdb_name_en": "London",
+      "tmdb_air_date": "2020-05-29",
+      "ar_name": "لندن",
+      "ar_overview": "يتناول \"فيل\" الطعام مع الأصدقاء القدامى والجدد، ويخوض في مغامرات شهيّة تبدأ بوجبة سمك وبطاطا تقليدية وتنتهي بمتعة تذوّق لحم الغزلان الفاخر.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 76305,
+      "season": 3,
+      "episode": 4,
+      "netflix_episode_id": 81144312,
+      "nf_season": 3,
+      "nf_episode": 4,
+      "nf_title_en": "Seoul",
+      "tmdb_name_en": "Seoul",
+      "tmdb_air_date": "2020-05-29",
+      "ar_name": "سول",
+      "ar_overview": "يتجه \"فيل\" المحب للطعام الكوري في \"لوس أنجلوس\" إلى موطن التيوكبوكي لتجربته، فيتناول سلطعونًا ودجاجًا مقليًا مع نجم البوب الكوري \"إيريك نام\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 76305,
+      "season": 3,
+      "episode": 5,
+      "netflix_episode_id": 81144305,
+      "nf_season": 3,
+      "nf_episode": 5,
+      "nf_title_en": "Montreal",
+      "tmdb_name_en": "Montreal",
+      "tmdb_air_date": "2020-05-29",
+      "ar_name": "مونتريال",
+      "ar_overview": "يستكشف \"فيل\" المدينة المتنوعة مجربًا البايغل المذهل والدجاج، ويتناول العشاء مع طاهٍ محبّ للخدود ثم يأكل كميات كبيرة من وجبة شهية غير مألوفة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 76305,
+      "season": 4,
+      "episode": 1,
+      "netflix_episode_id": 81144309,
+      "nf_season": 4,
+      "nf_episode": 1,
+      "nf_title_en": "Rio de Janeiro",
+      "tmdb_name_en": "Rio de Janeiro",
+      "tmdb_air_date": "2020-10-30",
+      "ar_name": "ريو دي جانيرو",
+      "ar_overview": "ينسجم \"فيل\" مع الإيقاع ويصهد وهو يرقص في مهرجان، ويتذوق فاكهة و\"فيجوادا\"، ويحتسي نكهات \"كايبرينيا\" قوية، ويأكل بنهم في \"بيت شرائح اللحم\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 76305,
+      "season": 4,
+      "episode": 2,
+      "netflix_episode_id": 81144304,
+      "nf_season": 4,
+      "nf_episode": 2,
+      "nf_title_en": "San Francisco",
+      "tmdb_name_en": "San Francisco",
+      "tmdb_air_date": "2020-10-30",
+      "ar_name": "سان فرانسيسكو",
+      "ar_overview": "في إحدى مدنه المفضّلة، يتلذّذ \"فيل\" بمذاق كرواسون الشوكولاتة ويبحر في الخليج مضطرب المعدة، ويلتقي بأيقونتي الطهي \"أليس واترس\" و\"توماس كيلر\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 76305,
+      "season": 4,
+      "episode": 3,
+      "netflix_episode_id": 81144313,
+      "nf_season": 4,
+      "nf_episode": 3,
+      "nf_title_en": "Singapore",
+      "tmdb_name_en": "Singapore",
+      "tmdb_air_date": "2020-10-30",
+      "ar_name": "سنغافورة",
+      "ar_overview": "يثير طبق شهيّ في سوق الباعة الجائلين سعادة \"فيل\"، الذي يبحث أيضًا عن وجبة بيرانيكية يشتهيها، ويُعجب بالعمارة المذهلة في المنطقة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 76305,
+      "season": 4,
+      "episode": 4,
+      "netflix_episode_id": 81144310,
+      "nf_season": 4,
+      "nf_episode": 4,
+      "nf_title_en": "The Mississippi Delta",
+      "tmdb_name_en": "The Mississippi Delta",
+      "tmdb_air_date": "2020-10-30",
+      "ar_name": "دلتا المسيسيبي",
+      "ar_overview": "ينغمس \"فيل\" في معالم الجنوب، والكثير من صلصلة الشواء أثناء تناول الأضلع والكركند المقلي والتامالي الحارّ ولحم التمساح وشريحة لحم عملاقة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 76305,
+      "season": 4,
+      "episode": 5,
+      "netflix_episode_id": 81144311,
+      "nf_season": 4,
+      "nf_episode": 5,
+      "nf_title_en": "Hawaii",
+      "tmdb_name_en": "Hawaii",
+      "tmdb_air_date": "2020-10-30",
+      "ar_name": "هاواي",
+      "ar_overview": "يستكشف \"فيل\" روح \"ألوها\" على الشواطئ وخارجها، فيتلذذ بالـ\"بوكي\" و\"جرش الثلج\" ودجاج \"هولي هولي\" والـ\"بوي\"، ويخوض بضع مغامرات في الهواء الطلق.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 76305,
+      "season": 5,
+      "episode": 1,
+      "netflix_episode_id": 81486397,
+      "nf_season": 5,
+      "nf_episode": 1,
+      "nf_title_en": "Oaxaca",
+      "tmdb_name_en": "Oaxaca",
+      "tmdb_air_date": "2022-05-25",
+      "ar_name": "واهاكا",
+      "ar_overview": "يستمتع \"فيل\" بصلصة \"مولي\" والـ\"ميميلا\" و\"الميزكال\" وسلطة الديدان في رحلته لعاصمة الطعام، حيث يتشارك الـ\"تشيتشارون\" مع الممثل \"جيمي سيمبسون\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 76305,
+      "season": 5,
+      "episode": 2,
+      "netflix_episode_id": 81486394,
+      "nf_season": 5,
+      "nf_episode": 2,
+      "nf_title_en": "Maine",
+      "tmdb_name_en": "Maine",
+      "tmdb_air_date": "2022-05-25",
+      "ar_name": "ماين",
+      "ar_overview": "سببان رئيسيان يجعلان \"فيل\" يعشق هذه الرحلة... الكركند والعائلة. فها هو يلتهم لفائف الكركند المشبعة بالزبدة قبل أن يزور مزرعة أبناء عمومته.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 76305,
+      "season": 5,
+      "episode": 3,
+      "netflix_episode_id": 81486395,
+      "nf_season": 5,
+      "nf_episode": 3,
+      "nf_title_en": "Helsinki",
+      "tmdb_name_en": "Helsinki",
+      "tmdb_air_date": "2022-05-25",
+      "ar_name": "هلسنكي",
+      "ar_overview": "يُستقبل \"فيل\" بحرارة في \"فنلندا\"، ويتناول وجبة داخل \"الساونا\"، ويصيد السمك، ويتذوّق الـ\"مويكو\" ولحم غزال الرّنة الـ\"فورشماك\" والقهوة بالجبن.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 76305,
+      "season": 5,
+      "episode": 4,
+      "netflix_episode_id": 81486393,
+      "nf_season": 5,
+      "nf_episode": 4,
+      "nf_title_en": "Portland",
+      "tmdb_name_en": "Portland",
+      "tmdb_air_date": "2022-05-25",
+      "ar_name": "بورتلاند",
+      "ar_overview": "يلتهم \"فيل\" أطعمة منتقاة من مشهد عربات الطعام الصاخب لمدن شمال غرب المحيط الهادئ، ويتعرّف على الملح مع \"شوتا ناكاجيما\" من \"توب شيف\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 76305,
+      "season": 5,
+      "episode": 5,
+      "netflix_episode_id": 81486396,
+      "nf_season": 5,
+      "nf_episode": 5,
+      "nf_title_en": "Madrid",
+      "tmdb_name_en": "Madrid",
+      "tmdb_air_date": "2022-05-25",
+      "ar_name": "مدريد",
+      "ar_overview": "\"التورتيا\" و\"التابا\" وأكوام لحم \"الخامون\" ورحلة جانبية إلى \"طليطلة\" الخلابة... علامات فارقة لزيارة \"فيل\" الأولى والرائعة إلى عاصمة إسبانيا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 76305,
+      "season": 6,
+      "episode": 1,
+      "netflix_episode_id": 81486415,
+      "nf_season": 6,
+      "nf_episode": 1,
+      "nf_title_en": "Philadelphia",
+      "tmdb_name_en": "Philadelphia",
+      "tmdb_air_date": "2022-10-18",
+      "ar_name": "فيلادلفيا",
+      "ar_overview": "تستقبل مدينة الحبّ الأخوي \"فيل\" بالترحاب، فيتلذذ بالشطائر الشهيرة، ويتقاسم الخبز مع صديقه \"باتون أوزوالت\"، كما يجرّب عيّنات من أطعمة \"فيلادلفيا\" الكلاسيكية الجديدة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 76305,
+      "season": 6,
+      "episode": 2,
+      "netflix_episode_id": 81486414,
+      "nf_season": 6,
+      "nf_episode": 2,
+      "nf_title_en": "Croatia",
+      "tmdb_name_en": "Croatia",
+      "tmdb_air_date": "2022-10-18",
+      "ar_name": "كرواتيا",
+      "ar_overview": "يتنقّل \"فيل\" بين جزر \"كرواتيا\"، حيث يرتدي عدّة الغوص، ويواجه قنافذ البحر، ويلتهم المأكولات البحرية الطازجة، ويستمتع بالمثلجات التي تجعله يرقص فرحًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 76305,
+      "season": 6,
+      "episode": 3,
+      "netflix_episode_id": 81486417,
+      "nf_season": 6,
+      "nf_episode": 3,
+      "nf_title_en": "Austin",
+      "tmdb_name_en": "Austin",
+      "tmdb_air_date": "2022-10-18",
+      "ar_name": "أوستن",
+      "ar_overview": "يُعدّ الشواء ضربًا من الفنون في \"أوستن\"… و\"فيل\" سعيد بتذوّق أصناف جديدة مختلفة. ولاحقًا، يتناول الطعام مع \"مافيا التاكو\"، كما يأخذ جولة في سيارة سباق \"فورمولا 1\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 76305,
+      "season": 6,
+      "episode": 4,
+      "netflix_episode_id": 81486418,
+      "nf_season": 6,
+      "nf_episode": 4,
+      "nf_title_en": "Santiago",
+      "tmdb_name_en": "Santiago",
+      "tmdb_air_date": "2022-10-18",
+      "ar_name": "سانتياغو",
+      "ar_overview": "مع جبال \"الأنديز\" في الخلفية، ينطلق \"فيل\" في رحلة لتناول طبق \"سانغويتش\" عبر \"سانتياغو\" و\"تشيلي\"، حيث تؤكل الشطائر بأسلوب راقٍ باستخدام الشوكة والسكين.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 76305,
+      "season": 6,
+      "episode": 5,
+      "netflix_episode_id": 81486416,
+      "nf_season": 6,
+      "nf_episode": 5,
+      "nf_title_en": "Nashville",
+      "tmdb_name_en": "Nashville",
+      "tmdb_air_date": "2022-10-18",
+      "ar_name": "ناشفيل",
+      "ar_overview": "يتناول \"فيل\" الطعام على أنغام \"ناشفيل\"، وهو يستكشف \"المرق الأحمر\"، ويتحدّى ابنه \"بن\" في مسابقة أكل الدجاج الحار، كما يزور شخصيات محلية أسطورية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 76305,
+      "season": 6,
+      "episode": 6,
+      "netflix_episode_id": 81612080,
+      "nf_season": 6,
+      "nf_episode": 6,
+      "nf_title_en": "Tribute to Helen and Max",
+      "tmdb_name_en": "Tribute to Helen and Max",
+      "tmdb_air_date": "2022-10-18",
+      "ar_name": "تكريمًا لـ هيلين وماكس",
+      "ar_overview": "يحتفي \"فيل\" بوالديه المحبوبين \"هيلين\" و\"ماكس\"، اللذين أضفيا البهجة على العرض بفكاهتهما الرقيقة وكانا مصدر إلهام له شخصيًّا عندما أبدع مسلسل Everybody Loves Raymond.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 76305,
+      "season": 7,
+      "episode": 1,
+      "netflix_episode_id": 81682882,
+      "nf_season": 7,
+      "nf_episode": 1,
+      "nf_title_en": "Mumbai",
+      "tmdb_name_en": "Mumbai",
+      "tmdb_air_date": "2024-03-01",
+      "ar_name": "مومباي",
+      "ar_overview": "بعد جولة لذيذة عبر ساحة صاخبة في \"مومباي\" يُقدّم فيها طعام الشارع، ينضم \"فيل\" إلى خدمة الـ\"داباوالا\" لتوصيل الوجبات، ويشارك في تكريم طاهٍ أسطوري في مطعم \"بومباي كانتين\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 76305,
+      "season": 7,
+      "episode": 2,
+      "netflix_episode_id": 81682885,
+      "nf_season": 7,
+      "nf_episode": 2,
+      "nf_title_en": "Washington, D.C.",
+      "tmdb_name_en": "Washington, D.C.",
+      "tmdb_air_date": "2024-03-01",
+      "ar_name": "واشنطن العاصمة",
+      "ar_overview": "بعد الاستمتاع بنقانق رائعة حارّة، يجرب \"فيل\" تمرين تجديف مكثفًا ويقابل أعضاء من مجتمع الصمّ في \"واشنطن\" العاصمة يديرون مطعم بيتزا شهيرًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 76305,
+      "season": 7,
+      "episode": 3,
+      "netflix_episode_id": 81682883,
+      "nf_season": 7,
+      "nf_episode": 3,
+      "nf_title_en": "Kyoto",
+      "tmdb_name_en": "Kyoto",
+      "tmdb_air_date": "2024-03-01",
+      "ar_name": "كيوتو",
+      "ar_overview": "يجعل أسلوب أهل \"كيوتو\" المتقن في إعداد الطعام \"فيل\" متعطشًا لتجربة المزيد، فيلتهم شعرية \"سوبا\"، ويقابل رجلًا موهوبًا في إعداد \"أوموريس\"، ويتجول في سوق يحبها عشاق الطعام.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 76305,
+      "season": 7,
+      "episode": 4,
+      "netflix_episode_id": 81684476,
+      "nf_season": 7,
+      "nf_episode": 4,
+      "nf_title_en": "Iceland",
+      "tmdb_name_en": "Iceland",
+      "tmdb_air_date": "2024-03-01",
+      "ar_name": "أيسلندا",
+      "ar_overview": "جمال الطبيعة في \"أيسلندا\" يبهر \"فيل\" الذي يزور أحد المخابز الشهيرة ويستمتع بالتهام نقانق الشارع، لكنه لا يتوق بشدة إلى الغوص في المياه الجليدية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 76305,
+      "season": 7,
+      "episode": 5,
+      "netflix_episode_id": 81682881,
+      "nf_season": 7,
+      "nf_episode": 5,
+      "nf_title_en": "Dubai",
+      "tmdb_name_en": "Dubai",
+      "tmdb_air_date": "2024-03-01",
+      "ar_name": "دبي",
+      "ar_overview": "تتلاقى الثقافات في \"دبي\"، موطن ما يسميه \"فيل\" بـ\"أفضل شطيرة هامبرغر على الإطلاق\". ويزور أيضًا مقهًى تقليديًا ويجلس لتناول إفطار رمضان.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 76305,
+      "season": 7,
+      "episode": 6,
+      "netflix_episode_id": 81682886,
+      "nf_season": 7,
+      "nf_episode": 6,
+      "nf_title_en": "\"The Real\" Orlando",
+      "tmdb_name_en": "\"The Real\" Orlando",
+      "tmdb_air_date": "2024-03-01",
+      "ar_name": "أورلاندو الحقيقية",
+      "ar_overview": "ابحث عما هو أبعد من المتنزهات الترفيهية لتجد أجواء طعام متنوعة في \"أورلاندو\"، حيث يستمتع \"فيل\" بتناول لحم الخنزير المشوي والمثلجات الفلبينية والباييا، وقطعة بسكويت ضخمة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 76305,
+      "season": 7,
+      "episode": 7,
+      "netflix_episode_id": 81682884,
+      "nf_season": 7,
+      "nf_episode": 7,
+      "nf_title_en": "Taipei",
+      "tmdb_name_en": "Taipei",
+      "tmdb_air_date": "2024-03-01",
+      "ar_name": "تايبيه",
+      "ar_overview": "يلعق \"فيل\" طبقه بعد وجبة رائعة في \"تايبيه\"، ويتذوق النكهات المثيرة لطعام شارع \"جوفين\" القديم، ويتناول الطعام مع نجم الدوري الأمريكي للمحترفين \"دوايت هوارد\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 76305,
+      "season": 7,
+      "episode": 8,
+      "netflix_episode_id": 81684475,
+      "nf_season": 7,
+      "nf_episode": 8,
+      "nf_title_en": "Scotland",
+      "tmdb_name_en": "Scotland",
+      "tmdb_air_date": "2024-03-01",
+      "ar_name": "اسكتلندا",
+      "ar_overview": "يحتسي \"فيل\" مشروب \"سكوتش\" الشهير في جزيرة \"سكاي\". وفي \"إدنبرة\"، يستمتع بتذوق الحلويات، ويأكل طبق \"هاغيس\" بنهم، ويتناول الطعام مع الممثلة \"كيلي ماكدونالد\" الفائزة بجوائز.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 76305,
+      "season": 8,
+      "episode": 1,
+      "netflix_episode_id": 81916986,
+      "nf_season": 8,
+      "nf_episode": 1,
+      "nf_title_en": "Amsterdam",
+      "tmdb_name_en": "Amsterdam",
+      "tmdb_air_date": "2025-06-18",
+      "ar_name": "أمستردام",
+      "ar_overview": "من سمك الرنجة و\"الأنقليس\" المدخن إلى \"ستروبوافل\" والفطائر المحلاة، يستمتع \"فيل\" بأجواء الأطعمة الشهية في \"أمستردام\"، ويتناول العشاء مع نجمة مسلسل \"بريدجرتون\"، \"كلوديا جيسي\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 76305,
+      "season": 8,
+      "episode": 2,
+      "netflix_episode_id": 81916987,
+      "nf_season": 8,
+      "nf_episode": 2,
+      "nf_title_en": "Basque Country of Spain",
+      "tmdb_name_en": "Basque Country of Spain",
+      "tmdb_air_date": "2025-06-18",
+      "ar_name": "إقليم الباسك في إسبانيا",
+      "ar_overview": "يتجوّل \"فيل\" بين أطباق مدينة \"سان سيباستيان\"، عاصمة فنون الطعام، ويستمتع خلالها بتجربة ألذّ أنواع \"البنتشو\" والمأكولات البحرية المشهورة عالميًا ونبيذ \"التشاكولي\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 76305,
+      "season": 8,
+      "episode": 3,
+      "netflix_episode_id": 81916988,
+      "nf_season": 8,
+      "nf_episode": 3,
+      "nf_title_en": "Boston",
+      "tmdb_name_en": "Boston",
+      "tmdb_air_date": "2025-06-18",
+      "ar_name": "بوسطن",
+      "ar_overview": "من مطاعم الفطور في الجنوب إلى حلوى \"الكانولي\" في حيّ \"نورث إند\" وأطباق المطبخ البيروفي في \"كامبريدج\"، يتجوّل \"فيل\" عبر \"درب الحرية\" وسط عالم الأطعمة متعدد الثقافات في \"بوسطن\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 76305,
+      "season": 8,
+      "episode": 4,
+      "netflix_episode_id": 81916989,
+      "nf_season": 8,
+      "nf_episode": 4,
+      "nf_title_en": "Tbilisi",
+      "tmdb_name_en": "Tbilisi",
+      "tmdb_air_date": "2025-06-18",
+      "ar_name": "تبليسي",
+      "ar_overview": "في مهد صناعة النبيذ، يشارك \"فيل\" في قطف العنب، ويتناول فطيرة \"الخشبوري\" على طريقة رجال الجبال، ويستمتع بتجربة التدليك في حمّام جورجي تقليدي.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 76305,
+      "season": 8,
+      "episode": 5,
+      "netflix_episode_id": 81916990,
+      "nf_season": 8,
+      "nf_episode": 5,
+      "nf_title_en": "Sydney & Adelaide",
+      "tmdb_name_en": "Sydney & Adelaide",
+      "tmdb_air_date": "2025-06-18",
+      "ar_name": "سيدني وأديلايد",
+      "ar_overview": "يتناول \"فيل\" وجبة إفطار لا تُنسى على شاطئ \"بونداي\"، ويستمتع بوجبات خفيفة ومشاهد خلابة خلال إبحاره في ميناء \"سيدني\"، ويزور مزرعة عنب تعود إلى سكان \"أديلايد\" الأصليين.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 76305,
+      "season": 8,
+      "episode": 6,
+      "netflix_episode_id": 81916991,
+      "nf_season": 8,
+      "nf_episode": 6,
+      "nf_title_en": "Las Vegas",
+      "tmdb_name_en": "Las Vegas",
+      "tmdb_air_date": "2025-06-18",
+      "ar_name": "لاس فيغاس",
+      "ar_overview": "بعد تجربة مطاعم شرائح اللحم في \"لاس فيغاس\" برفقة \"راي رومانو\" و\"براد غاريت\"، يغادر \"فيل\" شارع \"ستريب\" لاستكشاف نكهات غير تقليدية وسط حيّ الفنون في المدينة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 76305,
+      "season": 8,
+      "episode": 7,
+      "netflix_episode_id": 81916992,
+      "nf_season": 8,
+      "nf_episode": 7,
+      "nf_title_en": "Manila",
+      "tmdb_name_en": "Manila",
+      "tmdb_air_date": "2025-06-18",
+      "ar_name": "مانيلا",
+      "ar_overview": "يستمتع \"فيل\" بطبق \"سيسغ\" من لحم الخنزير، ويتشارك الغداء على الطريق مع سائقي حافلات \"جيبني\"، ويخوض تجربته الأولى في \"قتال الطعام\" ضمن جولة ممتعة عبر المطبخ الفلبيني.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 76305,
+      "season": 8,
+      "episode": 8,
+      "netflix_episode_id": 81916993,
+      "nf_season": 8,
+      "nf_episode": 8,
+      "nf_title_en": "Guatemala",
+      "tmdb_name_en": "Guatemala",
+      "tmdb_air_date": "2025-06-18",
+      "ar_name": "غواتيمالا",
+      "ar_overview": "تشكّل التربة البركانية والثقافة النابضة بالحياة تجربة لن ينساها \"فيل\" خلال زيارته لمدينة \"غواتيمالا\" بصحبة \"كلوديا\"، مربية العائلة القديمة وصديقتهم العزيزة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

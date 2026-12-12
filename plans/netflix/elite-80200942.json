@@ -1,0 +1,759 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "elite-80200942",
+  "netflix_id": "80200942",
+  "netflix_title_en": "Elite",
+  "netflix_title_ar": "",
+  "tmdb_tv": 76669,
+  "tmdb_name": "Elite",
+  "tmdb_popularity": 42.8752,
+  "tmdb_genres": [
+    "Crime",
+    "Mystery",
+    "Drama"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:05:56+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 61,
+    "disagree": 0,
+    "comparable": 63,
+    "pairs": 64,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 40,
+    "already_on_tmdb": 24,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 64,
+    "mapped": 64
+  },
+  "entries": [
+    {
+      "tmdb_tv": 76669,
+      "season": 4,
+      "episode": 1,
+      "netflix_episode_id": 81093771,
+      "nf_season": 4,
+      "nf_episode": 1,
+      "nf_title_en": "The New Order",
+      "tmdb_name_en": "The New Order",
+      "tmdb_air_date": "2021-06-18",
+      "ar_name": "النظام الجديد",
+      "ar_overview": "يبدأ فصل جديد في \"لاس إنسيناس\" مع مدير صارم وثلاثة طلاب جدد، ويتعيّن على \"عمر\" و\"صامويل\" إثبات جدارتهما أكاديميًا ويحاول الأصدقاء مساعدتهما.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 76669,
+      "season": 4,
+      "episode": 2,
+      "netflix_episode_id": 81093772,
+      "nf_season": 4,
+      "nf_episode": 2,
+      "nf_title_en": "Five Seconds",
+      "tmdb_name_en": "Five Seconds",
+      "tmdb_air_date": "2021-06-18",
+      "ar_name": "الثواني الخمس",
+      "ar_overview": "يستدعي حضور الأمير \"فيليب\" إلى المدرسة إجراءات أمنية مشدّدة ممّا يثير الجدل، وتولد علاقات رومانسية عابرة جديدة في حفل مناشف \"صامويل\" و\"عمر\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 76669,
+      "season": 4,
+      "episode": 3,
+      "netflix_episode_id": 81093773,
+      "nf_season": 4,
+      "nf_episode": 3,
+      "nf_title_en": "When Lies Dance with Temptation",
+      "tmdb_name_en": "When Lies Dance with Temptation",
+      "tmdb_air_date": "2021-06-18",
+      "ar_name": "حين تتراقص الأكاذيب على نغمات الإغراء",
+      "ar_overview": "تتولّد الخيانات على إثر حفل الأمير \"فيليب\" الشهير \"لو بال\"، فيما تحتدم أجواء الغيرة بين \"غوزمان\" و\"صامويل\"، ويُشعل \"باتريك\" شرارة الخلافات.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 76669,
+      "season": 4,
+      "episode": 4,
+      "netflix_episode_id": 81093774,
+      "nf_season": 4,
+      "nf_episode": 4,
+      "nf_title_en": "I'm a...",
+      "tmdb_name_en": "I'm a...",
+      "tmdb_air_date": "2021-06-18",
+      "ar_name": "أنا…",
+      "ar_overview": "ترتبك \"ريبي\" من سلوك \"مينسيا\" المريب وتشعر بالأذى منه، ويقترح \"بينخامين\" على \"صامويل\" أن ينضمّ إلى فريق المناظرة، ممّا يثير حنق \"آري\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 76669,
+      "season": 4,
+      "episode": 5,
+      "netflix_episode_id": 81093775,
+      "nf_season": 4,
+      "nf_episode": 5,
+      "nf_title_en": "Reintegration",
+      "tmdb_name_en": "Reintegration",
+      "tmdb_air_date": "2021-06-18",
+      "ar_name": "إعادة الدمج",
+      "ar_overview": "يتواجه \"صامويل\" و\"آري\" في مناظرة عامّة مهمّة، ويعاني \"عمر\" من تداعيات عاطفية مؤلمة بعد حديثه إلى \"أندر\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 76669,
+      "season": 4,
+      "episode": 6,
+      "netflix_episode_id": 81093776,
+      "nf_season": 4,
+      "nf_episode": 6,
+      "nf_title_en": "I Love You All Wrong",
+      "tmdb_name_en": "I Love You All Wrong",
+      "tmdb_air_date": "2021-06-18",
+      "ar_name": "أحببتك بطريقة خاطئة",
+      "ar_overview": "يشعر \"فيليب\" بالقلق من أنّ أصدقاءه يستغلّونه لشراء تذاكر حفل \"أمبار لوسيد\"، وتحذّر \"ريبي\" \"مينسيا\" لتشكّكها بشأن مساعدة \"أرماندو\" لهما.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 76669,
+      "season": 4,
+      "episode": 7,
+      "netflix_episode_id": 81093777,
+      "nf_season": 4,
+      "nf_episode": 7,
+      "nf_title_en": "Before I Go (Part I)",
+      "tmdb_name_en": "Before I Go (1)",
+      "tmdb_air_date": "2021-06-18",
+      "ar_name": "قبل أن أرحل، جزء 1",
+      "ar_overview": "يطلب \"صامويل\" من \"آري\" أن تتّخذ قرارها، بينما يخطّط \"غوزمان\" لموعد رومانسي، وتندهش \"كايتانا\" ممّا تكتشفه، وتقع \"مينسيا\" في مأزق.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 76669,
+      "season": 4,
+      "episode": 8,
+      "netflix_episode_id": 81093778,
+      "nf_season": 4,
+      "nf_episode": 8,
+      "nf_title_en": "Before I Go (Part II)",
+      "tmdb_name_en": "Before I Go (2)",
+      "tmdb_air_date": "2021-06-18",
+      "ar_name": "قبل أن أرحل، جزء 2",
+      "ar_overview": "تتكشّف تفاصيل الهجوم على \"آري\"، لكنّ طلّاب \"لاس إنسيناس\" يثبتون مجدّدًا أنّه دائمًا ما يحمل الظاهر بين طيّاته حقيقة أخرى.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 76669,
+      "season": 5,
+      "episode": 1,
+      "netflix_episode_id": 81250672,
+      "nf_season": 5,
+      "nf_episode": 1,
+      "nf_title_en": "I Killed Him",
+      "tmdb_name_en": "I Killed Him",
+      "tmdb_air_date": "2022-04-08",
+      "ar_name": "أنا قتلته",
+      "ar_overview": "يلفت طالب جديد نظر \"باتريك\"، بينما تتفاجأ \"كايتانا\" بدفاع إحدى الطالبات عن \"فيليب\"... ويطبّق \"بينخامين\" تدابير أكثر صرامة في المدرسة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 76669,
+      "season": 5,
+      "episode": 2,
+      "netflix_episode_id": 81250673,
+      "nf_season": 5,
+      "nf_episode": 2,
+      "nf_title_en": "Anything Goes",
+      "tmdb_name_en": "Anything Goes",
+      "tmdb_air_date": "2022-04-08",
+      "ar_name": "كل شيء مباح",
+      "ar_overview": "يصبّ \"باتريك\" جام غضبه على والده عبر إقامة حفلة جامحة لكلّ من في المدرسة، ويعاني \"صامويل\" في إرضاء كلّ من \"آري\" و\"بنخامين\" في نفس الوقت.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 76669,
+      "season": 5,
+      "episode": 3,
+      "netflix_episode_id": 81250674,
+      "nf_season": 5,
+      "nf_episode": 3,
+      "nf_title_en": "Tie Me Up",
+      "tmdb_name_en": "Tie Me Up",
+      "tmdb_air_date": "2022-04-08",
+      "ar_name": "قيِّدني",
+      "ar_overview": "تزداد حدة التوتر بين \"عمر\" و\"صامويل\" بينما يصوّت الطلاب على طرد أحدهم من المدرسة، وتحاول \"إيزادورا\" إقناع \"فيليب\" بأنّها تعرف ما هو خيرٌ له.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 76669,
+      "season": 5,
+      "episode": 4,
+      "netflix_episode_id": 81250675,
+      "nf_season": 5,
+      "nf_episode": 4,
+      "nf_title_en": "The Body",
+      "tmdb_name_en": "The Body",
+      "tmdb_air_date": "2022-04-08",
+      "ar_name": "الجثّة",
+      "ar_overview": "أثناء مساعدة \"مينسيا\" لوالدها في مزاد، تكتشف شيئًا صادمًا. وخارج الحدث، يتفاجأ \"عمر\" بما يجده في الماء.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 76669,
+      "season": 5,
+      "episode": 5,
+      "netflix_episode_id": 81250676,
+      "nf_season": 5,
+      "nf_episode": 5,
+      "nf_title_en": "Please, Tell the Truth",
+      "tmdb_name_en": "Please, Tell the Truth",
+      "tmdb_air_date": "2022-04-08",
+      "ar_name": "رجاءً، قُل الحقيقة",
+      "ar_overview": "يُسلّط تحقيق الشرطة الأضواء على \"بنخامين\"، ويجد \"باتريك\" نفسه في موقف صعب مع \"إيفان\" و\"كروز\"... فيما تُعيد \"كايا\" التواصل مع صديق.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 76669,
+      "season": 5,
+      "episode": 6,
+      "netflix_episode_id": 81250677,
+      "nf_season": 5,
+      "nf_episode": 6,
+      "nf_title_en": "Can't Buy My Love",
+      "tmdb_name_en": "Can't Buy My Love",
+      "tmdb_air_date": "2022-04-08",
+      "ar_name": "الحب لا يُشترى",
+      "ar_overview": "يعرض الطلاب المواعدة مقابل المال لجمع مبلغ كفالة \"صامويل\"، لكن نتائج المزايدة تتسبّب في جرح أكثر من قلب.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 76669,
+      "season": 5,
+      "episode": 7,
+      "netflix_episode_id": 81250678,
+      "nf_season": 5,
+      "nf_episode": 7,
+      "nf_title_en": "Toxic",
+      "tmdb_name_en": "Toxic",
+      "tmdb_air_date": "2022-04-08",
+      "ar_name": "علاقات سامّة",
+      "ar_overview": "يبحث \"صامويل\" و\"ريبي\" و\"كايتانا\" عن دليل يُدين \"بنخامين\"، وتذهب \"إيزادورا\" التي انفطر قلبها إثر كلمات \"فيليب\" الجارحة في رحلة إلى \"إيبيزا\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 76669,
+      "season": 5,
+      "episode": 8,
+      "netflix_episode_id": 81250679,
+      "nf_season": 5,
+      "nf_episode": 8,
+      "nf_title_en": "Your Side of the World and Mine",
+      "tmdb_name_en": "Your Side of the World and Mine",
+      "tmdb_air_date": "2022-04-08",
+      "ar_name": "عالَمي يختلف عن عالَمك",
+      "ar_overview": "يفكّر \"صامو\" في خطوته التالية بشأن شريحة الهاتف، ويقدّم \"كروز\" نصيحة عن العلاقات لـ\"إيفان\"، وتحاول \"كايا\" تقديم الدعم لـ\"إيزادورا\" المفجوعة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 76669,
+      "season": 6,
+      "episode": 1,
+      "netflix_episode_id": 81572773,
+      "nf_season": 6,
+      "nf_episode": 1,
+      "nf_title_en": "Anxiety",
+      "tmdb_name_en": "Anxiety",
+      "tmdb_air_date": "2022-11-18",
+      "ar_name": "قلق",
+      "ar_overview": "تعود \"آري\" و\"مينسيا\" و\"باتريك\" إلى المدرسة عاقدين العزم على ألّا يسمحوا لأخطاء عائلتهم بالتأثير عليهم سلبًا، وتفتتح \"إيزا\" ملهاها الليلي الجديد في أمسية حافلة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 76669,
+      "season": 6,
+      "episode": 2,
+      "netflix_episode_id": 81572774,
+      "nf_season": 6,
+      "nf_episode": 2,
+      "nf_title_en": "Selfies",
+      "tmdb_name_en": "Selfies",
+      "tmdb_air_date": "2022-11-18",
+      "ar_name": "صور سيلفي",
+      "ar_overview": "بعد حدوث تطوّرات جديدة في قضية \"إيزا\" ضدّ مغتصبيها، يعبّر الجميع عن آرائهم في الأمر. وتطلب \"آري\" من \"نيكو\" الخروج معًا لتناول الشراب، في حين يبذل \"باتريك\" تضحية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 76669,
+      "season": 6,
+      "episode": 3,
+      "netflix_episode_id": 81572775,
+      "nf_season": 6,
+      "nf_episode": 3,
+      "nf_title_en": "Naked",
+      "tmdb_name_en": "Naked",
+      "tmdb_air_date": "2022-11-18",
+      "ar_name": "عراة",
+      "ar_overview": "يحتشد أصدقاء \"إيزا\"، ويحتفلون على طريقتهم الخاصة، من أجل دعمها. وتمارس \"روسيو\" هوايتها الجديدة، في حين تتساءل \"مينسيا\" حول طبيعة العلاقة بين \"سارة\" و\"راؤول\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 76669,
+      "season": 6,
+      "episode": 4,
+      "netflix_episode_id": 81572776,
+      "nf_season": 6,
+      "nf_episode": 4,
+      "nf_title_en": "War",
+      "tmdb_name_en": "War",
+      "tmdb_air_date": "2022-11-18",
+      "ar_name": "حرب",
+      "ar_overview": "تذهب المجموعة لمشاهدة مباراة بطولة كرة القدم الخاصة بـ\"كروز\"، لكنّ الجدل في المدرّجات يتسبّب في حدوث فوضًى وأحداث عنيفة صادمة. أمّا \"سارة\"، فتتّخذ قرارًا مؤلمًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 76669,
+      "season": 6,
+      "episode": 5,
+      "netflix_episode_id": 81572777,
+      "nf_season": 6,
+      "nf_episode": 5,
+      "nf_title_en": "Mourning",
+      "tmdb_name_en": "Mourning",
+      "tmdb_air_date": "2022-11-18",
+      "ar_name": "حِداد",
+      "ar_overview": "يلقي \"خافي\" بفكرة ما في عقل \"إيزا\" لا تستطيع التخلّص منها، بينما يعاني \"باتريك\" لمساعدة \"إيفان\" في تقبّل خسارة مؤلمة، ولا يزال \"راؤول\" غير مستعدّ لنسيان \"ساراؤول. غولز\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 76669,
+      "season": 6,
+      "episode": 6,
+      "netflix_episode_id": 81572778,
+      "nf_season": 6,
+      "nf_episode": 6,
+      "nf_title_en": "Tina",
+      "tmdb_name_en": "Tina",
+      "tmdb_air_date": "2022-11-18",
+      "ar_name": "تينا",
+      "ar_overview": "يسعى \"إيفان\" للتنفيس عن مشاعره المكبوتة، في حين تعود \"سارة\" إلى حياتها القديمة، وتبحث \"آري\" عن خاتمة لأحزانها. وتقترح \"إيزا\" التعاون مع \"نيكو\"، لكنّ الشكوك تساوره.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 76669,
+      "season": 6,
+      "episode": 7,
+      "netflix_episode_id": 81572779,
+      "nf_season": 6,
+      "nf_episode": 7,
+      "nf_title_en": "Masks",
+      "tmdb_name_en": "Masks",
+      "tmdb_air_date": "2022-11-18",
+      "ar_name": "أقنعة",
+      "ar_overview": "في ليلة كرنفال \"البندقية\" المقامة في ملهى \"إيزادورا هاوس\"، ترى \"إيزا\" جانبًا مختلفًا من شخصية \"ديداك\"، وتضع طلّاب مدرسة \"لاس إنسيناس\" في مسار تصادمي ينتهي بالأسى.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 76669,
+      "season": 6,
+      "episode": 8,
+      "netflix_episode_id": 81572780,
+      "nf_season": 6,
+      "nf_episode": 8,
+      "nf_title_en": "Separation",
+      "tmdb_name_en": "Separation",
+      "tmdb_air_date": "2022-11-18",
+      "ar_name": "الانفصال",
+      "ar_overview": "تحمل \"آري\"، التي لا تزال تترنّح جراء أحداث الليلة الماضية، على عاتقها مسؤولية حماية شقيقيها الثقيلة… ويدفع \"هوغو\" أخيرًا ثمن أخطائه في الماضي.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 76669,
+      "season": 7,
+      "episode": 1,
+      "netflix_episode_id": 81588714,
+      "nf_season": 7,
+      "nf_episode": 1,
+      "nf_title_en": "Las Encinas",
+      "tmdb_name_en": "Las Encinas",
+      "tmdb_air_date": "2023-10-20",
+      "ar_name": "مدرسة \"لاس إنسيناس\"",
+      "ar_overview": "تراود طالب قديم رغبة في العودة إلى مدرسة \"لاس إنسيناس\" بينما تصارع \"إيزادورا\" مشاعرها تجاه \"ديداك\". أما \"إيفان\"، فيشعر بالوحدة، ولكن قد يتغير ذلك قريبًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 76669,
+      "season": 7,
+      "episode": 2,
+      "netflix_episode_id": 81588715,
+      "nf_season": 7,
+      "nf_episode": 2,
+      "nf_title_en": "Protocol",
+      "tmdb_name_en": "Protocol",
+      "tmdb_air_date": "2023-10-20",
+      "ar_name": "البروتوكول",
+      "ar_overview": "تصبح كل من \"كلوي\" و\"كارمن\" مهووسة بـ\"إيفان\" لكن لأسباب مختلفة، فيما تسدي المدربة \"جيسيكا\" نصيحة لـ\"سارة\"، ويصبّ المدير الأكاديمي الغامض تركيزه على \"ديداك\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 76669,
+      "season": 7,
+      "episode": 3,
+      "netflix_episode_id": 81588716,
+      "nf_season": 7,
+      "nf_episode": 3,
+      "nf_title_en": "Bling-Bling",
+      "tmdb_name_en": "Bling-Bling",
+      "tmdb_air_date": "2023-10-20",
+      "ar_name": "الحُلي المبهرجة",
+      "ar_overview": "تقيم \"سارة\" حفلًا إغرائيًّا مليئاً بالألق، فيما تفرّق التوترات العائلية بين \"ديداك\" و\"إيزادورا\". وتخرج الليلة التي يقضيها \"روسيو\" و\"إريك\" في منزل المتطفلين عن السيطرة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 76669,
+      "season": 7,
+      "episode": 4,
+      "netflix_episode_id": 81588717,
+      "nf_season": 7,
+      "nf_episode": 4,
+      "nf_title_en": "Semicolon",
+      "tmdb_name_en": "Semicolon",
+      "tmdb_air_date": "2023-10-20",
+      "ar_name": "وشم الفصلة المنقوطة",
+      "ar_overview": "تفكر \"كلوي\" في مصارحة \"إريك\"، بينما يعتري \"نيكو\" القلق بشأن تصرّف قريبه. ويواجه \"عمر\" عواقب ماضيه في مدرسة \"لاس إنسيناس\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 76669,
+      "season": 7,
+      "episode": 5,
+      "netflix_episode_id": 81588718,
+      "nf_season": 7,
+      "nf_episode": 5,
+      "nf_title_en": "The Family",
+      "tmdb_name_en": "The Family",
+      "tmdb_air_date": "2023-10-20",
+      "ar_name": "العائلة",
+      "ar_overview": "تحصل \"سارة\" على مساعدة \"كلوي\" بينما تدبّر مخططًا ضد \"راؤول\"، فيما يمسك \"عمر\" بـ\"جويل\" و\"إيفان\" وهما في وضع غريب، وتتخذ \"كارمن\" خطوة جريئة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 76669,
+      "season": 7,
+      "episode": 6,
+      "netflix_episode_id": 81588719,
+      "nf_season": 7,
+      "nf_episode": 6,
+      "nf_title_en": "At Rock Bottom",
+      "tmdb_name_en": "At Rock Bottom",
+      "tmdb_air_date": "2023-10-20",
+      "ar_name": "الوصول إلى الحضيض",
+      "ar_overview": "تتخذ \"إيزادورا\" قرارات صعبة بشأن أعمال العائلة، ويواجه تحقيق \"لويس\" تهديدًا. وتصبح \"كلوي\" في وضع حسّاس بسبب الخداع الذي تُحاط به.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 76669,
+      "season": 7,
+      "episode": 7,
+      "netflix_episode_id": 81588720,
+      "nf_season": 7,
+      "nf_episode": 7,
+      "nf_title_en": "Just Hug Me",
+      "tmdb_name_en": "Just Hug Me",
+      "tmdb_air_date": "2023-10-20",
+      "ar_name": "عانقني",
+      "ar_overview": "يتلاعب \"راؤول\" بانتقام \"سارة\" ويستغل الموقف لصالحه، بينما يتسبب وجود \"إيفان\" في إرباك العلاقة بين \"عمر\" و\"جويل\" بشكل كبير.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 76669,
+      "season": 7,
+      "episode": 8,
+      "netflix_episode_id": 81588721,
+      "nf_season": 7,
+      "nf_episode": 8,
+      "nf_title_en": "I'm Gonna End This Forever",
+      "tmdb_name_en": "I'm Gonna End This Forever",
+      "tmdb_air_date": "2023-10-20",
+      "ar_name": "سأنهي كل هذا إلى الأبد",
+      "ar_overview": "تتسبب واقعة موت جديدة بصدمة لطلاب مدرسة \"لاس إنسيناس\"، ويتقدم \"إيفان\" بعرض للزواج من \"جويل\" في آخر لحظة، بينما يتعين على \"إيزادورا\" اتخاذ القرار بشأن ما ستفعله مع والديها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 76669,
+      "season": 8,
+      "episode": 1,
+      "netflix_episode_id": 81692309,
+      "nf_season": 8,
+      "nf_episode": 1,
+      "nf_title_en": "Alumni",
+      "tmdb_name_en": "Alumni",
+      "tmdb_air_date": "2024-07-26",
+      "ar_name": "الخريجون",
+      "ar_overview": "تشكل عودة \"نادية\" مفاجأة لـ\"عمر\"، وتتنافس \"إيزادورا\" و\"كلوي\" لدخول \"رابطة الخرّيجين\" الحصرية المحاطة بالألغاز والتي يستحوذ فيها \"جويل\" على انتباه \"هيكتور\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 76669,
+      "season": 8,
+      "episode": 2,
+      "netflix_episode_id": 81692310,
+      "nf_season": 8,
+      "nf_episode": 2,
+      "nf_title_en": "To the Edge",
+      "tmdb_name_en": "To the Edge",
+      "tmdb_air_date": "2024-07-26",
+      "ar_name": "على الحافة",
+      "ar_overview": "يتسع الصدع بين \"جويل\" و\"إيفان\" مع تدخّل \"هيكتور\" بينهما، وتتخذ \"كلوي\" خيارًا يفطر الفؤاد، وتتلقى \"كارمن\" رسالة مرعبة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 76669,
+      "season": 8,
+      "episode": 3,
+      "netflix_episode_id": 81692311,
+      "nf_season": 8,
+      "nf_episode": 3,
+      "nf_title_en": "Combustion",
+      "tmdb_name_en": "Combustion",
+      "tmdb_air_date": "2024-07-26",
+      "ar_name": "الاحتراق",
+      "ar_overview": "ترفع مناسبة خطرة مستوى المجازفة أمام \"جويل\" و\"إيزادورا\"، اللذين لا يمكنهما تحمل خسارة الجائزة الكبرى. ويواجه \"دالمار\" مأزقًا بسبب تماديه في مخططه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 76669,
+      "season": 8,
+      "episode": 4,
+      "netflix_episode_id": 81692312,
+      "nf_season": 8,
+      "nf_episode": 4,
+      "nf_title_en": "I Belong to No One",
+      "tmdb_name_en": "I Belong to No One",
+      "tmdb_air_date": "2024-07-26",
+      "ar_name": "لست ملكًا لأحد",
+      "ar_overview": "تفتح مواجهة متقدة طريقًا جديدًا مربحًا أمام \"جويل\"، وتنصب \"كلوي\" فخًّا، في حين يعرّض عدو جديد حياة \"عمر\" للخطر، ويحدث تقارب في علاقة \"سارة\" و\"نيكو\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 76669,
+      "season": 8,
+      "episode": 5,
+      "netflix_episode_id": 81692313,
+      "nf_season": 8,
+      "nf_episode": 5,
+      "nf_title_en": "The Last Night",
+      "tmdb_name_en": "The Last Night",
+      "tmdb_air_date": "2024-07-26",
+      "ar_name": "الليلة الماضية",
+      "ar_overview": "يدفع اليأس \"دالمار\" إلى التفكير في استراتيجية جديدة بينما يبتكر \"إريك\" و\"كلوي\" خطتهما الخاصة، ويبوح \"جويل\" بسرّه لـ\"إيفان\"، ويتنامى هوس \"لويس\" بـ\"إيزادورا\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 76669,
+      "season": 8,
+      "episode": 6,
+      "netflix_episode_id": 81692314,
+      "nf_season": 8,
+      "nf_episode": 6,
+      "nf_title_en": "Guilty",
+      "tmdb_name_en": "Guilty",
+      "tmdb_air_date": "2024-07-26",
+      "ar_name": "مذنب",
+      "ar_overview": "تقع جريمة قتل صادمة يعقبها اعتقال شخصين. ويتوصل \"هيكتور\" و\"إميليا\" إلى خطة بينما يُجري \"عمر\" تحقيقه الخاص، وتكتشف \"سارة\" المزيد حول موت \"راؤول\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 76669,
+      "season": 8,
+      "episode": 7,
+      "netflix_episode_id": 81692315,
+      "nf_season": 8,
+      "nf_episode": 7,
+      "nf_title_en": "Like Siblings",
+      "tmdb_name_en": "Like Siblings",
+      "tmdb_air_date": "2024-07-26",
+      "ar_name": "كالأشقاء",
+      "ar_overview": "تنفصم الرابطة بين \"هيكتور\" و\"إميليا\"، وتحاول \"نادية\" حث \"عمر\" على الإبلاغ عن مهاجميه. وبينما يستمر التحقيق في جريمة القتل، يشك \"إيفان\" و\"إيزادورا\" و\"سارة\" في \"كلوي\" و\"إريك\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 76669,
+      "season": 8,
+      "episode": 8,
+      "netflix_episode_id": 81692316,
+      "nf_season": 8,
+      "nf_episode": 8,
+      "nf_title_en": "End of Term",
+      "tmdb_name_en": "End of Term",
+      "tmdb_air_date": "2024-07-26",
+      "ar_name": "نهاية الفصل الدراسي",
+      "ar_overview": "تسعى \"إيزادورا\" إلى انتزاع العدالة بيدها، وتقدِم \"كلوي\" و\"كارمن\" على خطوتهما الأخيرة. ومع انتشار مقطع مُدين، تتلقّى مدرسة \"لاس إنسيناس\" ضربة أخيرة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

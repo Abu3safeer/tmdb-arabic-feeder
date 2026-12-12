@@ -1,0 +1,326 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "forecasting-love-and-weather-81572781",
+  "netflix_id": "81572781",
+  "netflix_title_en": "Forecasting Love and Weather",
+  "netflix_title_ar": "",
+  "tmdb_tv": 152511,
+  "tmdb_name": "Forecasting Love and Weather",
+  "tmdb_popularity": 11.2105,
+  "tmdb_genres": [
+    "Drama",
+    "Comedy"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:09:28+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 16,
+    "disagree": 0,
+    "comparable": 16,
+    "pairs": 16,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 16,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 16,
+    "mapped": 16
+  },
+  "entries": [
+    {
+      "tmdb_tv": 152511,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81572785,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Signal",
+      "tmdb_name_en": "Signal",
+      "tmdb_air_date": "2022-02-12",
+      "ar_name": "إشارة",
+      "ar_overview": "في خضمّ استعداد \"جين ها كيونغ\" لحفل زفافها، تواجه متاعب على مستوى العمل حين يرفض \"لي سي وو\" تجاهل الإشارات التي تتوقّع هبوب عاصفة مرتقبة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 152511,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81572786,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Sensible Temperature",
+      "tmdb_name_en": "Sensible Temperature",
+      "tmdb_air_date": "2022-02-13",
+      "ar_name": "درجة الحرارة المُحسّة",
+      "ar_overview": "تثير طلبات \"هان كي جون\" المخزية غضب \"ها كيونغ\" التي تفكّر في فرصة عمل في الخارج، بينما يحضر \"سي وو\" إلى المكتب في مهمّة عمل لمدّة أسبوعين.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 152511,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81572787,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "In Between Seasons",
+      "tmdb_name_en": "In Between Seasons",
+      "tmdb_air_date": "2022-02-19",
+      "ar_name": "تغيّر المواسم",
+      "ar_overview": "على عكس طبيعتها، ترتبك \"ها كيونغ\" بعد لقاء جمعها بـ\"سي وو\" وهما مخموران. وفي مقرّ العمل، تواصل نزاعاتها مع \"كي جون\" على مرأى ومسمع الجميع.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 152511,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81572788,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Visibility",
+      "tmdb_name_en": "Visibility",
+      "tmdb_air_date": "2022-02-20",
+      "ar_name": "انقشاع",
+      "ar_overview": "يلاحظ زملاء \"سي وو\" في العمل بأنّه يعاني من معاملة \"ها كيونغ\" السيئة، فيما تكتب \"تشاي يو جين\" مقالًا صحفيًا تنتقد فيه خدمة الطقس.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 152511,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 81572789,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Localized Heavy Rain",
+      "tmdb_name_en": "Localized Heavy Rain",
+      "tmdb_air_date": "2022-02-26",
+      "ar_name": "مطر محلي غزير",
+      "ar_overview": "يجد \"كي جون\" صعوبةً في التغاضي عن كذبة \"يو جين\"، فيما يعتري فريق \"ها كيونغ\" شعور من عدم الارتياح ويعاني \"دونغ هان أوم\" في التركيز على العمل.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 152511,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 81572790,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "Heat Island Phenomenon",
+      "tmdb_name_en": "Heat Island Phenomenon",
+      "tmdb_air_date": "2022-02-27",
+      "ar_name": "جزيرة الحرارة الحضرية",
+      "ar_overview": "يزداد قلق \"ها كيونغ\" من أسرار \"سي وو\" بعد أن التقته صدفةً في نُزُل... فيما يدفعها خبر يتعلّق بأمها للإسراع إلى المستشفى.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 152511,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 81572791,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "Ozone Warning",
+      "tmdb_name_en": "Ozone Warning",
+      "tmdb_air_date": "2022-03-05",
+      "ar_name": "تحذير الأوزون",
+      "ar_overview": "بعد محادثة مريرة مع \"يو جين\"، يلتمس \"كي جون\" نصيحة حكيمة. وبينما يبحث \"سي وو\" عن مكان يمكث فيه مؤقتًا، يعثر على شخص آخر بحاجة لمأوى.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 152511,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 81572792,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "Discomfort Index",
+      "tmdb_name_en": "Discomfort Index",
+      "tmdb_air_date": "2022-03-06",
+      "ar_name": "مؤشر الإزعاج",
+      "ar_overview": "يشتدّ لهيب حرارة الأجواء والمشاعر، إذ يدفع انكشاف حقيقة أخرى العداء بين \"سي وو\" و\"كي جون\" إلى مستوًى غير مسبوق.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 152511,
+      "season": 1,
+      "episode": 9,
+      "netflix_episode_id": 81572793,
+      "nf_season": 1,
+      "nf_episode": 9,
+      "nf_title_en": "Dry Changma(Rainy Season)",
+      "tmdb_name_en": "Dry Changma (Rainy Season)",
+      "tmdb_air_date": "2022-03-12",
+      "ar_name": "الشانغما الجافّ (موسم الأمطار)",
+      "ar_overview": "يتضايق \"كي جون\" لدرجة كبيرة عند رؤية \"ها كيونغ\" و\"سي وو\" معًا، فيتعقّبهما في يوم عطلتهما. وفي تلك الأثناء، يتزايد إحباط \"يو جين\" وانزعاجها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 152511,
+      "season": 1,
+      "episode": 10,
+      "netflix_episode_id": 81572794,
+      "nf_season": 1,
+      "nf_episode": 10,
+      "nf_title_en": "Tropical Night",
+      "tmdb_name_en": "Tropical Night",
+      "tmdb_air_date": "2022-03-13",
+      "ar_name": "ليلة مدارية",
+      "ar_overview": "تواجه \"ها كيونغ\" ضغوطًا متزايدة من والدتها بشأن فكرة الزواج، فيما يحوم مُراسل مزعج حول المكتب باحثًا عن قصّة جيّدة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 152511,
+      "season": 1,
+      "episode": 11,
+      "netflix_episode_id": 81572795,
+      "nf_season": 1,
+      "nf_episode": 11,
+      "nf_title_en": "1℃",
+      "tmdb_name_en": "1℃",
+      "tmdb_air_date": "2022-03-19",
+      "ar_name": "درجة مئوية واحدة",
+      "ar_overview": "يُظهر \"سي وو\" استياءه عندما تقرر \"ها كيونغ\" إرساله في مهمة إلى مكان بعيد، بينما يبتهج \"دونغ هان\" حين تعود ابنته لرؤيته.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 152511,
+      "season": 1,
+      "episode": 12,
+      "netflix_episode_id": 81572796,
+      "nf_season": 1,
+      "nf_episode": 12,
+      "nf_title_en": "Variation Area",
+      "tmdb_name_en": "Variation Area",
+      "tmdb_air_date": "2022-03-20",
+      "ar_name": "الإعصار العابر",
+      "ar_overview": "يُحدث والد \"سي وو\" جلبة في المكتب حين يعلم أن ابنه أُصيب خلال العمل. ومن جهته، لا يستطيع \"كي جون\" التواصل مع \"يو جين\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 152511,
+      "season": 1,
+      "episode": 13,
+      "netflix_episode_id": 81572797,
+      "nf_season": 1,
+      "nf_episode": 13,
+      "nf_title_en": "Scenario 1, 2, 3",
+      "tmdb_name_en": "Scenario 1, 2, 3",
+      "tmdb_air_date": "2022-03-26",
+      "ar_name": "سيناريو واحد، اثنان، ثلاثة",
+      "ar_overview": "تتزايد مشكلات العلاقات حين تحاول \"ها كيونغ\" استيعاب ما يريده \"سي وو\". أمّا \"كي جون\" و\"دونغ هان\"، فينطلقان لإنقاذ زواج كلّ منهما.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 152511,
+      "season": 1,
+      "episode": 14,
+      "netflix_episode_id": 81572798,
+      "nf_season": 1,
+      "nf_episode": 14,
+      "nf_title_en": "Migratory Anticyclone",
+      "tmdb_name_en": "Migratory Anticyclone",
+      "tmdb_air_date": "2022-03-27",
+      "ar_name": "الإعصار العكسي",
+      "ar_overview": "تثير شائعات عن مواعدة \"ها كيونغ\" و\"سي وو\" ضجّة كبيرة في المكتب فيشعران باستياء شديد، وتعجز \"يو جين\" عن الاحتفال بسبب تكليفها بمهمّة منشودة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 152511,
+      "season": 1,
+      "episode": 15,
+      "netflix_episode_id": 81572799,
+      "nf_season": 1,
+      "nf_episode": 15,
+      "nf_title_en": "Ensemble",
+      "tmdb_name_en": "Ensemble",
+      "tmdb_air_date": "2022-04-02",
+      "ar_name": "مجموعة التوقعات",
+      "ar_overview": "يُطلَب من \"ها كيونغ\" أن تحفظ سرًّا، وتصارع \"يو جين\" لاتّخاذ قرار يغيّر مجرى الحياة، ويحاول \"دونغ هان\" أن يحضر عشاء عيد ميلاد ابنته.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 152511,
+      "season": 1,
+      "episode": 16,
+      "netflix_episode_id": 81572800,
+      "nf_season": 1,
+      "nf_episode": 16,
+      "nf_title_en": "Tomorrow's Answers",
+      "tmdb_name_en": "Tomorrow's Answers",
+      "tmdb_air_date": "2022-04-03",
+      "ar_name": "أجوبة الغد",
+      "ar_overview": "مع انتشار موجة ثانية من الشائعات عن \"ها كيونغ\" و\"سي وو\" في العمل، يحثّهما المحيطون بهما على إعادة النظر بشأن وضع علاقتهما.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

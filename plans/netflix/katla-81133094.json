@@ -1,0 +1,183 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "katla-81133094",
+  "netflix_id": "81133094",
+  "netflix_title_en": "Katla",
+  "netflix_title_ar": "",
+  "tmdb_tv": 104157,
+  "tmdb_name": "Katla",
+  "tmdb_popularity": 5.622,
+  "tmdb_genres": [
+    "Drama",
+    "Mystery",
+    "Sci-Fi & Fantasy"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:07:36+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 8,
+    "disagree": 0,
+    "comparable": 8,
+    "pairs": 8,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 8,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 8,
+    "mapped": 8
+  },
+  "entries": [
+    {
+      "tmdb_tv": 104157,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81183629,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "From Under the Glacier",
+      "tmdb_name_en": "From Under the Glacier",
+      "tmdb_air_date": "2021-06-17",
+      "ar_name": "من قاع النهر الجليدي",
+      "ar_overview": "بعد مرور عام على ثوران بركان \"كاتلا\"، لا يزال الناجون المتفرّقون يواجهون عواقبه. وفجأةً، تظهر امرأة مغطاة بالرماد في النهر الجليدي.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 104157,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81183630,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Ása",
+      "tmdb_name_en": "Ása",
+      "tmdb_air_date": "2021-06-17",
+      "ar_name": "أوسا",
+      "ar_overview": "يخرج زائر مفاجئ إلى النور ويستحوذ تمامًا على انتباه \"غريما\"، فيما يُلبّي \"داري\" و\"غونهيلد\" نداء \"كاتلا\" حين تتغيّر الأوضاع من حولهما.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 104157,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81183631,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "The Mother",
+      "tmdb_name_en": "The Mother",
+      "tmdb_air_date": "2021-06-17",
+      "ar_name": "الأمّ",
+      "ar_overview": "تدرك \"غريما\" الواقع البارد والقاسي للحياة في بلدة \"فيك\"، ويدرس \"داري\" اكتشافه الغريب بشكل سرّيّ، وتواجه \"غونهيلد\" الوافدة الجديدة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 104157,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81183632,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "This Is Not Him",
+      "tmdb_name_en": "This Is Not Him",
+      "tmdb_air_date": "2021-06-17",
+      "ar_name": "إنّه ليس هو",
+      "ar_overview": "حلم أم كابوس؟ تعود \"غريما\" المضطربة إلى المخيّم للحصول على إجابات، فيما يتّجه \"داري\" إلى \"فيك\" من أجل لمّ شمل، وتثير الذكريات مشاعر \"ثور\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 104157,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 81183633,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Northerly Winds",
+      "tmdb_name_en": "Northerly Winds",
+      "tmdb_air_date": "2021-06-17",
+      "ar_name": "رياح شمالية",
+      "ar_overview": "يُتوقّع أن يؤدّي اكتشاف صادم إلى نهاية الأمر، لكنّه يفتح هوّة من الأسئلة عوضًا عن ذلك، ويعيد التاريخ نفسه حين تهبّ عاصفة رمادية مميتة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 104157,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 81183634,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "Gríma",
+      "tmdb_name_en": "Grima",
+      "tmdb_air_date": "2021-06-17",
+      "ar_name": "غريما",
+      "ar_overview": "في مواجهة لغز كبير وجهًا لوجه، تحاول \"غريما\" فهم اكتشافها الغامض، وتُغيّر \"راكيل\" رأيها، فيما يتعامل \"غيسلي\" مع زيارة غير متوقّعة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 104157,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 81183635,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "The Rock",
+      "tmdb_name_en": "The Rock",
+      "tmdb_air_date": "2021-06-17",
+      "ar_name": "الصخرة",
+      "ar_overview": "تسير الظلال أحيانًا وفق إرادتها… وفي موقع الحادث، تفصح \"راكيل\" عن مكنون قلبها إلى \"غريما\"، ويتقصّى \"داري\" أمر الصدع سعيًا وراء إجابات.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 104157,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 81183636,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "I Am You",
+      "tmdb_name_en": "I Am You",
+      "tmdb_air_date": "2021-06-17",
+      "ar_name": "أنا أنت",
+      "ar_overview": "هل لا يزال من المهمّ معرفة ما هو واقعيّ وما هو وهم؟ فمع تكشّف الحقيقة تتزايد المخاوف، فيما يهدّد اللغز بمحو كلّ شيء في طريقه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

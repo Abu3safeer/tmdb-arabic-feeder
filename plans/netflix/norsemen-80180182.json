@@ -1,0 +1,362 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "norsemen-80180182",
+  "netflix_id": "80180182",
+  "netflix_title_en": "Norsemen",
+  "netflix_title_ar": "",
+  "tmdb_tv": 68126,
+  "tmdb_name": "Norsemen",
+  "tmdb_popularity": 10.0058,
+  "tmdb_genres": [
+    "Comedy",
+    "Drama"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:05:39+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 18,
+    "disagree": 0,
+    "comparable": 18,
+    "pairs": 18,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 18,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 18,
+    "mapped": 18
+  },
+  "entries": [
+    {
+      "tmdb_tv": 68126,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 80180271,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "The Homecoming",
+      "tmdb_name_en": "The Homecoming",
+      "tmdb_air_date": "2016-10-21",
+      "ar_name": "العودة إلى الديار",
+      "ar_overview": "يسلّم \"أورم\" القائم بأعمال الزعيم صلاحياته إلى أخيه \"أولاف\"، الذي يعود من غزوة، ولكنه لم يُدعَ حتى لحضور احتفالية مساء \"لقاء النهب\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 68126,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 80180272,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "The Escape",
+      "tmdb_name_en": "The Escape",
+      "tmdb_air_date": "2016-10-28",
+      "ar_name": "الهروب",
+      "ar_overview": "لم يستطع الممثل الروماني \"روفوس\" تحمّل ظروف العبودية... أما الحياة كمزارع وزوج خانع لزوجته أمور لا تليق بالمحارب القوي \"آرفيد\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 68126,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 80180273,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "The Funeral",
+      "tmdb_name_en": "The Funeral",
+      "tmdb_air_date": "2016-11-04",
+      "ar_name": "الجنازة",
+      "ar_overview": "يعيّن \"أولاف\" أثناء احتضاره \"آرفيد\" كخلف له لكن \"أورم\" يتطلع لدور الزعيم بدلًا منه، ويوافق \"روفوس\" على منصب \"مخرج مبدع\" لـ \"نورهايم\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 68126,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 80180274,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "The Raid",
+      "tmdb_name_en": "The Raid",
+      "tmdb_air_date": "2016-11-11",
+      "ar_name": "الغزوة",
+      "ar_overview": "تبدأ علاقة رومانسية بين \"آرفيد\" و\"فريا\" أثناء غزوة إنجلترا. وبالعودة إلى \"نورهايم\"، يتلقى \"روفوس\" ردّ فعل سلبي على طريقته في إدارة المشروع.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 68126,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 80180275,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "The Siege",
+      "tmdb_name_en": "The Siege",
+      "tmdb_air_date": "2016-11-18",
+      "ar_name": "الحصار",
+      "ar_overview": "عقب تلقي أمر بتسليم الأسلحة والدروع والبدل الواقية لأجل مبادرات \"نورهايم\" الفنية، يصبح المواطنون بلا حماية حين يشن \"جارل فارغ\" الغاضب هجومًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 68126,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 80180276,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "The Duel",
+      "tmdb_name_en": "The Duel",
+      "tmdb_air_date": "2016-11-25",
+      "ar_name": "المبارزة",
+      "ar_overview": "ما من مقارنة بين \"أورم\" عديم الفائدة و\"جارل فارغ\"، الذي يكتشف وجوب قيامه بكل شيء بنفسه، لكن \"آرفيد\" ينظّم هجمة مضادة مع حلفاء غير متوقعين.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 68126,
+      "season": 2,
+      "episode": 1,
+      "netflix_episode_id": 80997077,
+      "nf_season": 2,
+      "nf_episode": 1,
+      "nf_title_en": "East vs West",
+      "tmdb_name_en": "East vs West",
+      "tmdb_air_date": "2017-11-03",
+      "ar_name": "الشّرق مقابل الغرب",
+      "ar_overview": "يحصد \"آرفيد\" و\"فريا\" غنائم كثيرة في \"إنجلترا\"، بينما تفشل غزوات \"جارل فارغ\" في الشرق. ويقود \"روفوس\" ثلاثة منبوذين إلى \"روما\"، أو هكذا يعتقد.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 68126,
+      "season": 2,
+      "episode": 2,
+      "netflix_episode_id": 80997078,
+      "nf_season": 2,
+      "nf_episode": 2,
+      "nf_title_en": "Slavebound",
+      "tmdb_name_en": "Slavebound",
+      "tmdb_air_date": "2017-11-03",
+      "ar_name": "مصير العبيد",
+      "ar_overview": "يبدأ \"أورم\" و\"روفوس\" التعرّف على رفاقهما المقيّدين، ويستأجر \"جارل فارغ\" مرتزقًا صينيًا لأداء مهمّة خاصّة، وتعود \"ليف\" مُحدثةً تغييرات كبيرة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 68126,
+      "season": 2,
+      "episode": 3,
+      "netflix_episode_id": 80997079,
+      "nf_season": 2,
+      "nf_episode": 3,
+      "nf_title_en": "Hand Job",
+      "tmdb_name_en": "Hand Job",
+      "tmdb_air_date": "2017-11-03",
+      "ar_name": "اليد الحديديّة",
+      "ar_overview": "يُطالب \"جارل فارغ\" بيدين جديدتين، لكنّه يكتشف أنّ مهنة الحدادة لم تتقدّم إلّا لحدّ مُعيّن عام 791، ويؤذي العبيد الآخرون مشاعر \"أورم\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 68126,
+      "season": 2,
+      "episode": 4,
+      "netflix_episode_id": 80997080,
+      "nf_season": 2,
+      "nf_episode": 4,
+      "nf_title_en": "Vengeance",
+      "tmdb_name_en": "Vengeance",
+      "tmdb_air_date": "2017-11-03",
+      "ar_name": "الثّأر",
+      "ar_overview": "يتصدّر \"أورم\" و\"روفوس\" المشهد في \"نورهايم\" بعد إحاكة خطّة شريرة ضدّ المتحدّث باسم القانون، ويرفض المزارعون ضريبة \"جزية\" جديدة فرضها \"آرفيد\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 68126,
+      "season": 2,
+      "episode": 5,
+      "netflix_episode_id": 80997081,
+      "nf_season": 2,
+      "nf_episode": 5,
+      "nf_title_en": "The Thing",
+      "tmdb_name_en": "The Thing",
+      "tmdb_air_date": "2017-11-03",
+      "ar_name": "الاتّفاقيّة",
+      "ar_overview": "لا تدوم الثورة الريفيّة طويلًا، ويهرب \"آرفيد\" بعد خرق \"اتّفاقية السلام\"، كما تُراود \"فريا\" الشكوك بشأن تآمر \"أورم\" و\"روفوس\" مع \"جارل فارغ\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 68126,
+      "season": 2,
+      "episode": 6,
+      "netflix_episode_id": 80997082,
+      "nf_season": 2,
+      "nf_episode": 6,
+      "nf_title_en": "The Last Domino",
+      "tmdb_name_en": "The Last Domino",
+      "tmdb_air_date": "2017-11-03",
+      "ar_name": "قطعة الدّومينو الأخيرة",
+      "ar_overview": "بعد انتقام \"جارل فارغ\" ومصادرة الخريطة نحو الغرب، تبتكر \"نورهايم\" خطّة للمستقبل لا تتضمّن \"أورم\" و\"ليف\" و\"روفوس\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 68126,
+      "season": 3,
+      "episode": 1,
+      "netflix_episode_id": 81092058,
+      "nf_season": 3,
+      "nf_episode": 1,
+      "nf_title_en": "Thin Up Top",
+      "tmdb_name_en": "Thin Up Top",
+      "tmdb_air_date": "2020-02-21",
+      "ar_name": "الصلع يطول قمّة رأسك",
+      "ar_overview": "يشعر \"فارغ\" بحساسية تجاه فقدان شعره، فيسيئ التصرف حين يتعرض لإهانة. وفي \"نورهايم\"، يخطب \"أولاف\" شقيقه \"أورم\" لـ\"فريا\" كي يجعل منه رجلًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 68126,
+      "season": 3,
+      "episode": 2,
+      "netflix_episode_id": 81092059,
+      "nf_season": 3,
+      "nf_episode": 2,
+      "nf_title_en": "Bachelor Party",
+      "tmdb_name_en": "Bachelor Party",
+      "tmdb_air_date": "2020-02-21",
+      "ar_name": "حفل توديع العزوبية",
+      "ar_overview": "تبرم \"فريا\" صفقة، فيبحث \"أورم\" عن إشبين. وتقلق \"هيلدر\" حين يجد \"كارك\" صلة تربطه بمن قد تكون عائلته المفقودة، ويعلو شأن \"ليف\" بين \"الفايكنغ\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 68126,
+      "season": 3,
+      "episode": 3,
+      "netflix_episode_id": 81092060,
+      "nf_season": 3,
+      "nf_episode": 3,
+      "nf_title_en": "Wedding and Sacrifice",
+      "tmdb_name_en": "Wedding and Sacrifice",
+      "tmdb_air_date": "2020-02-28",
+      "ar_name": "زفاف وتضحية",
+      "ar_overview": "يحين يوم زفاف \"أورم\" و\"فريا\"، لكن العريس الذي يفتقر إلى الخبرة يحتاج لبعض التثقف قبل الزواج... ويكتشف \"فارغ\" أن عدوًا قديمًا لا يزال حيًّا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 68126,
+      "season": 3,
+      "episode": 4,
+      "netflix_episode_id": 81092061,
+      "nf_season": 3,
+      "nf_episode": 4,
+      "nf_title_en": "War Table",
+      "tmdb_name_en": "War Table",
+      "tmdb_air_date": "2020-03-06",
+      "ar_name": "طاولة الحرب",
+      "ar_overview": "تقوّض مشكلات تقنية جلسة تخطيط مجلس الحرب التي يعقدها \"فارغ\". وتخطط \"ليف\" للهروب إلى \"آيسلندا\" مع حبيبها السابق، لكن هدية مجوهرات تغير رأيها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 68126,
+      "season": 3,
+      "episode": 5,
+      "netflix_episode_id": 81092062,
+      "nf_season": 3,
+      "nf_episode": 5,
+      "nf_title_en": "Do You Believe in Dragons?",
+      "tmdb_name_en": "Do You Believe in Dragons?",
+      "tmdb_air_date": "2020-03-06",
+      "ar_name": "هل تؤمن بوجود التنانين؟",
+      "ar_overview": "تتعرض المواجهة الحاسمة الأخيرة بين جيشي \"فارغ\" و\"بيورن\" إلى بعض العراقيل بسبب أنثى تنين لا تستطيع تحديد الوقت وضعف شعور \"أورم\" بالاتجاهات.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 68126,
+      "season": 3,
+      "episode": 6,
+      "netflix_episode_id": 81092063,
+      "nf_season": 3,
+      "nf_episode": 6,
+      "nf_title_en": "Scrotum Whipping",
+      "tmdb_name_en": "Scrotum Whipping",
+      "tmdb_air_date": "2020-03-13",
+      "ar_name": "الجَلد",
+      "ar_overview": "يُستدرَج \"أورم\" بحيلة تقوده إلى تحرير \"بيورن\" ويدفع جرّاء ذلك ثمنًا مهينًا، لكنه ينجو بحياته بإفشاء معلومات عن خريطة لأرضٍ ما تقع غربًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

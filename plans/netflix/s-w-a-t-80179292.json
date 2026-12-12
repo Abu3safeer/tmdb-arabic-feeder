@@ -1,0 +1,2757 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "s-w-a-t-80179292",
+  "netflix_id": "80179292",
+  "netflix_title_en": "S.W.A.T.",
+  "netflix_title_ar": "",
+  "tmdb_tv": 71790,
+  "tmdb_name": "S.W.A.T.",
+  "tmdb_popularity": 132.6365,
+  "tmdb_genres": [
+    "Crime",
+    "Action & Adventure",
+    "Drama"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:05:40+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 157,
+    "disagree": 0,
+    "comparable": 157,
+    "pairs": 157,
+    "method": "english_title"
+  },
+  "stats": {
+    "to_fill": 151,
+    "already_on_tmdb": 6,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 163,
+    "mapped": 157
+  },
+  "entries": [
+    {
+      "tmdb_tv": 71790,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 80179293,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Pilot",
+      "tmdb_name_en": "Pilot",
+      "tmdb_air_date": "2017-11-02",
+      "ar_name": "حلقة تجريبية",
+      "ar_overview": "بعد اشتعال أزمة حادة تشمل رجال الشرطة، يتولى الرقيب \"دانيال هارلسون\" الملقّب بـ\"هوندو\" زمام الأمور، ليُعيّن لاحقًا قائدًا لوحدة قوات الأمن الخاص.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81450944,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Cuchillo",
+      "tmdb_name_en": "Cuchillo",
+      "tmdb_air_date": "2017-11-09",
+      "ar_name": "كوتشيو",
+      "ar_overview": "يؤدي صدام مع أحد المتدربين إلى عرقلة جهود \"هوندو\" للاستقرار في دوره القيادي، في حين تفرض علاقته بضابطة شرطة مزيدًا من التحديات.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81450946,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Pamilya",
+      "tmdb_name_en": "Pamilya",
+      "tmdb_air_date": "2017-11-16",
+      "ar_name": "العائلة",
+      "ar_overview": "تسفر مداهمة مخدرات عن أدلة تقود إلى شبكة للاتّجار بالبشر، بينما تثير تصرفات \"ستريت\" المتهورة تساؤلات حول مدى التزامه تجاه الوحدة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81450945,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Radical",
+      "tmdb_name_en": "Radical",
+      "tmdb_air_date": "2017-11-23",
+      "ar_name": "المتطرّف",
+      "ar_overview": "عقب مقتل إرهابي انتحاري في انفجار في \"هايلاند بارك\"، تسابق الوحدة الزمن لمعرفة ما إذا كانت ثمة تفجيرات أخرى وشيكة في أنحاء المدينة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 81450948,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "Imposters",
+      "tmdb_name_en": "Imposters",
+      "tmdb_air_date": "2017-11-30",
+      "ar_name": "المحتالون",
+      "ar_overview": "تطارد الوحدة عصابة لصوص ينتحلون صفة قوات الأمن الخاص، بينما يتولى \"لوكا\" و\"ديكون\" حماية نجم هوكي مثير للمتاعب جراء تلقيه تهديدات بالقتل.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 81450947,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Octane",
+      "tmdb_name_en": "Octane",
+      "tmdb_air_date": "2017-12-07",
+      "ar_name": "سباقات غير قانونية",
+      "ar_overview": "يتخفى \"ستريت\" في مهمة سرّية لاختراق عصابة لسرقة السيارات الفارهة. وفي الأثناء، يصادق \"هوندو\" الفتى \"رايمونت\"، الذي أصيب برصاص عضو سابق في قوات الأمن الخاص.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 81450949,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "Homecoming",
+      "tmdb_name_en": "Homecoming",
+      "tmdb_air_date": "2017-12-14",
+      "ar_name": "تسوية الأمور",
+      "ar_overview": "ينتبه \"هوندو\" إلى وجود عصابة جديدة خطيرة بعد تلقيه طلبًا لمساعدة ابن صديق قديم، بينما يتعامل \"لوكا\" مع فاجعة فقدان جدهّ، أسطورة قوات الأمن الخاص.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 81450950,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "Miracle",
+      "tmdb_name_en": "Miracle",
+      "tmdb_air_date": "2017-12-21",
+      "ar_name": "المعجزة",
+      "ar_overview": "تقع عملية سطو ليلة عيد الميلاد تُجبر الفريق على تغيير خطط إجازتهم، بينما تواجه \"جيسيكا\" تعقيدات سياسية في مساعيها لتطوير القطاع.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 1,
+      "episode": 9,
+      "netflix_episode_id": 81450951,
+      "nf_season": 1,
+      "nf_episode": 9,
+      "nf_title_en": "Blindspots",
+      "tmdb_name_en": "Blindspots",
+      "tmdb_air_date": "2018-01-04",
+      "ar_name": "النقاط المخفية",
+      "ar_overview": "تطارد الفرقة عصابة تستهدف منافذ بيع المخدرات، بينما يؤدي اتهام كيدي بسوء السلوك إلى تهديد العلاقة بين \"هوندو\" و\"جيسيكا\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 1,
+      "episode": 10,
+      "netflix_episode_id": 81450952,
+      "nf_season": 1,
+      "nf_episode": 10,
+      "nf_title_en": "Seizure",
+      "tmdb_name_en": "Seizure",
+      "tmdb_air_date": "2018-01-11",
+      "ar_name": "الأزمات الحرجة",
+      "ar_overview": "تسعى الفرقة إلى إنهاء أزمة رهائن محتدمة في سجن شديد الحراسة، ما يكشف عن مشكلات أعمق داخل هذه المنشأة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 1,
+      "episode": 11,
+      "netflix_episode_id": 81450953,
+      "nf_season": 1,
+      "nf_episode": 11,
+      "nf_title_en": "K-town",
+      "tmdb_name_en": "K-Town",
+      "tmdb_air_date": "2018-01-18",
+      "ar_name": "الحيّ الكوري",
+      "ar_overview": "تتحول المهمة إلى قضية شخصية بالنسبة إلى \"هوندو\" عندما تنضم الوحدة إلى فرقة عمل خاصة بإدارة مكافحة المخدرات لمطاردة مهربين أصحاب نفوذ واسع.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 1,
+      "episode": 12,
+      "netflix_episode_id": 81450954,
+      "nf_season": 1,
+      "nf_episode": 12,
+      "nf_title_en": "Contamination",
+      "tmdb_name_en": "Contamination",
+      "tmdb_air_date": "2018-02-01",
+      "ar_name": "التلوث",
+      "ar_overview": "سعيًا إلى إحباط هجوم غاز كارثي يخطط له إرهابيون محليون، يحاول \"هوندو\" الحصول على معلومات من زوجة أحد الجناة المحتملين، رغم ولائها الشديد له.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 1,
+      "episode": 13,
+      "netflix_episode_id": 81450955,
+      "nf_season": 1,
+      "nf_episode": 13,
+      "nf_title_en": "Fences",
+      "tmdb_name_en": "Fences",
+      "tmdb_air_date": "2018-03-01",
+      "ar_name": "الحواجز",
+      "ar_overview": "تصبح مقترحات \"جيسيكا\" المهنية مهددة عندما يكتشف \"بلانك\" علاقتها مع \"هوندو\"، بينما تُوقع مداهمة مع شرطة الهجرة \"ستريت\" في أزمة حادة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 1,
+      "episode": 14,
+      "netflix_episode_id": 81450956,
+      "nf_season": 1,
+      "nf_episode": 14,
+      "nf_title_en": "Ghosts",
+      "tmdb_name_en": "Ghosts",
+      "tmdb_air_date": "2018-03-08",
+      "ar_name": "الأشباح",
+      "ar_overview": "بينما تطارد الفرقة قاتلًا متسلسلًا، يكتشف \"لوكا\" رابطًا شخصيًا بالقضية، في حين يشعر \"هوندو\" بالقلق من تدهور حالة \"باك\" النفسية منذ طرده.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 1,
+      "episode": 15,
+      "netflix_episode_id": 81450957,
+      "nf_season": 1,
+      "nf_episode": 15,
+      "nf_title_en": "Crews",
+      "tmdb_name_en": "Crews",
+      "tmdb_air_date": "2018-03-29",
+      "ar_name": "الفِرق",
+      "ar_overview": "بينما تتصادم \"جيسيكا\" مع مكتب التحقيقات الفيدرالي، تطارد الفرقة عصابة سرقة سيارات مصفحة، لكن الأمور تأخذ منحى مأساويًا يمسّ \"هوندو\" شخصيًا.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 1,
+      "episode": 16,
+      "netflix_episode_id": 81450958,
+      "nf_season": 1,
+      "nf_episode": 16,
+      "nf_title_en": "Payback",
+      "tmdb_name_en": "Payback",
+      "tmdb_air_date": "2018-04-05",
+      "ar_name": "الانتقام",
+      "ar_overview": "تكشف الفرقة أنّ اختطاف وريثةٍ شابة يتجاوز مجرد طلب فدية، بينما يثير خبر خطط زواج \"مامفورد\" القلق بين زملائه.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 1,
+      "episode": 17,
+      "netflix_episode_id": 81450959,
+      "nf_season": 1,
+      "nf_episode": 17,
+      "nf_title_en": "Armory",
+      "tmdb_name_en": "Armory",
+      "tmdb_air_date": "2018-04-12",
+      "ar_name": "مخزن الأسلحة",
+      "ar_overview": "يتعين على \"هوندو\" التحرّك بسرعة لإنهاء موقف حرج، إذ يبحث عضو عصابة سابق عن شقيقته باستماتة، ما يفضي إلى نشوب أزمة داخل مخزن سلاح قوات الأمن الخاص.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 1,
+      "episode": 18,
+      "netflix_episode_id": 81450960,
+      "nf_season": 1,
+      "nf_episode": 18,
+      "nf_title_en": "Patrol",
+      "tmdb_name_en": "Patrol",
+      "tmdb_air_date": "2018-04-19",
+      "ar_name": "الدورية",
+      "ar_overview": "خلال قضائهما يومًا كضابطي دورية، تواجه \"كريس\" و\"مامفورد\" شخصًا مسلحًا، بينما يسافر \"هوندو\" إلى \"أوكلاند\" لإقناع والده المريض بالانتقال إلى \"لوس أنجلوس\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 1,
+      "episode": 19,
+      "netflix_episode_id": 81450961,
+      "nf_season": 1,
+      "nf_episode": 19,
+      "nf_title_en": "Source",
+      "tmdb_name_en": "Source",
+      "tmdb_air_date": "2018-04-26",
+      "ar_name": "المصدر",
+      "ar_overview": "تتولى الفرقة حماية صحفية روسية استهدفها قتلة مأجورون، بينما يحاول \"ستريت\" العثور على مسكن لوالدته مع اقتراب موعد خروجها من السجن.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 1,
+      "episode": 20,
+      "netflix_episode_id": 81450962,
+      "nf_season": 1,
+      "nf_episode": 20,
+      "nf_title_en": "Vendetta",
+      "tmdb_name_en": "Vendetta",
+      "tmdb_air_date": "2018-05-03",
+      "ar_name": "الأخذ بالثأر",
+      "ar_overview": "أثناء مراقبته السرّية لأحد أباطرة العقارات المتورط في اختطاف ابنه الروحي، يكتشف \"هوندو\" أسرارًا خطيرة داخل قسمه الشرطي.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 1,
+      "episode": 21,
+      "netflix_episode_id": 81450963,
+      "nf_season": 1,
+      "nf_episode": 21,
+      "nf_title_en": "Hunted",
+      "tmdb_name_en": "Hunted",
+      "tmdb_air_date": "2018-05-10",
+      "ar_name": "تحت المطاردة",
+      "ar_overview": "بعد وقوعهما في كمين عصابة دراجات نارية شرسة وفرارهما نحو الغابة، يتعين على \"هوندو\" و\"ديكون\" مواجهة خلافاتهما الشخصية من أجل البقاء.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 1,
+      "episode": 22,
+      "netflix_episode_id": 81450964,
+      "nf_season": 1,
+      "nf_episode": 22,
+      "nf_title_en": "Hoax",
+      "tmdb_name_en": "Hoax",
+      "tmdb_air_date": "2018-05-17",
+      "ar_name": "الخدعة",
+      "ar_overview": "تواجه الفرقة تهديدات حقيقية بعد استجابتها لبلاغ طوارئ كاذب، بينما تهدد مشكلات \"ستريت\" العائلية مستقبله المهني مع الوحدة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 2,
+      "episode": 1,
+      "netflix_episode_id": 81450965,
+      "nf_season": 2,
+      "nf_episode": 1,
+      "nf_title_en": "Shaky Town",
+      "tmdb_name_en": "Shaky Town",
+      "tmdb_air_date": "2018-09-27",
+      "ar_name": "مدينة الزلازل",
+      "ar_overview": "يكافح الفريق وسط حالة من الفوضى لتحرير أولاد اختطفتهم عصابة للاتّجار بالبشر. وعلى صعيد آخر، يستمر الخلاف بين \"هوندو\" و\"ستريت\" في أعقاب صدامهما الأخير.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 2,
+      "episode": 2,
+      "netflix_episode_id": 81450966,
+      "nf_season": 2,
+      "nf_episode": 2,
+      "nf_title_en": "Gasoline Drum",
+      "tmdb_name_en": "Gasoline Drum",
+      "tmdb_air_date": "2018-10-04",
+      "ar_name": "برميل وقود",
+      "ar_overview": "يواجه فريق \"سوات\" للتدخل السريع عصابة مخدرات في منتهى الشراسة، بينما تفرّ عائلة صغيرة هربًا من التداعيات. وفي سياق آخر، يتدخل \"هوندو\" لمنع دخول ابن صديق قديم إلى السجن.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 2,
+      "episode": 3,
+      "netflix_episode_id": 81450967,
+      "nf_season": 2,
+      "nf_episode": 3,
+      "nf_title_en": "Fire and Smoke",
+      "tmdb_name_en": "Fire and Smoke",
+      "tmdb_air_date": "2018-10-11",
+      "ar_name": "نار ودخان",
+      "ar_overview": "عندما تتعرض هيئة المحلفين في محاكمة زعيم منظمة إجرامية للتهديد، يعرض \"هوندو\" على نائبة المدعي العام المساعدة في تأمين سلامتهم.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 2,
+      "episode": 4,
+      "netflix_episode_id": 81450968,
+      "nf_season": 2,
+      "nf_episode": 4,
+      "nf_title_en": "Saving Face",
+      "tmdb_name_en": "Saving Face",
+      "tmdb_air_date": "2018-10-18",
+      "ar_name": "الاحتفاظ بالسمعة",
+      "ar_overview": "يطلب مارشال أمريكي المساعدة في الإيقاع بفارٍّ خطير، لكن \"هوندو\" يشكّ في أنّ الدافع الحقيقي وراء طلبه يكمن في رغبته في الرجوع إلى زوجته \"نيا\" المنفصلة عنه.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 2,
+      "episode": 5,
+      "netflix_episode_id": 81450969,
+      "nf_season": 2,
+      "nf_episode": 5,
+      "nf_title_en": "S.O.S.",
+      "tmdb_name_en": "S.O.S.",
+      "tmdb_air_date": "2018-10-25",
+      "ar_name": "إشارة استغاثة",
+      "ar_overview": "يتسلل \"هوندو\" و\"كريس\" إلى صفوف أفراد عصابة من مهربي المخدرات بعد اختطافهم سفينة سياحية. وعلى صعيد آخر، يواجه \"ستريت\" منافسة شرسة أثناء سعيه للعودة إلى فريق التدخل السريع.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 2,
+      "episode": 6,
+      "netflix_episode_id": 81450970,
+      "nf_season": 2,
+      "nf_episode": 6,
+      "nf_title_en": "Never Again",
+      "tmdb_name_en": "Never Again",
+      "tmdb_air_date": "2018-11-01",
+      "ar_name": "ليس مجددًا",
+      "ar_overview": "بينما تستهدف عصابة من اللصوص تجّار الألماس في \"لوس أنجلوس\"، يدفع مسار التحقيق \"جيسيكا\" إلى التواصل مجددًا مع مخبر سابق.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 2,
+      "episode": 7,
+      "netflix_episode_id": 81450971,
+      "nf_season": 2,
+      "nf_episode": 7,
+      "nf_title_en": "Inheritance",
+      "tmdb_name_en": "Inheritance",
+      "tmdb_air_date": "2018-11-08",
+      "ar_name": "الإرث",
+      "ar_overview": "عندما تقلّد جماعة مسلّحة متطرفة عملية اختطاف شهيرة، يستعين \"لوكا\" بصلته العائلية بالجريمة الأصلية لتجميع خيوط القضية.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 2,
+      "episode": 8,
+      "netflix_episode_id": 81450972,
+      "nf_season": 2,
+      "nf_episode": 8,
+      "nf_title_en": "The Tiffany Experience",
+      "tmdb_name_en": "The Tiffany Experience",
+      "tmdb_air_date": "2018-11-15",
+      "ar_name": "تجربة تيفاني",
+      "ar_overview": "بعد أن يطلق مهووس بإحدى نجمات وسائل التواصل الاجتماعي النار خلال فعالية للمعجبين، يواجه الفريق صعوبة بالغة في حمايتها مع استمرارها في بثّ تفاصيل تجربتها عبر حساباتها.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 2,
+      "episode": 9,
+      "netflix_episode_id": 81450973,
+      "nf_season": 2,
+      "nf_episode": 9,
+      "nf_title_en": "Day Off",
+      "tmdb_name_en": "Day Off",
+      "tmdb_air_date": "2018-11-29",
+      "ar_name": "يوم العطلة",
+      "ar_overview": "يهرع \"هوندو\" لمساعدة شقيقته بعد أن دُسّت لها مادة مخدرة في أحد النوادي الليلية، ثم ينطلق لملاحقة الجاني. وفي الأثناء، يتعامل بقية أعضاء الفريق مع أزمة رهائن معقدة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 2,
+      "episode": 10,
+      "netflix_episode_id": 81450974,
+      "nf_season": 2,
+      "nf_episode": 10,
+      "nf_title_en": "1000 Joules",
+      "tmdb_name_en": "1000 Joules",
+      "tmdb_air_date": "2018-12-06",
+      "ar_name": "1000 جول",
+      "ar_overview": "يسطو لصوص مسلحون على أدلة مهمة من المختبر الجنائي التابع لشرطة \"لوس أنجلوس\"، ويواجه \"ديكون\" ضائقة مالية بالتزامن مع إشرافه على حملة فريق التدخل السريع الخيرية لجمع هدايا العيد.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 2,
+      "episode": 12,
+      "netflix_episode_id": 81450976,
+      "nf_season": 2,
+      "nf_episode": 12,
+      "nf_title_en": "Los Huesos",
+      "tmdb_name_en": "Los Huesos",
+      "tmdb_air_date": "2019-01-10",
+      "ar_name": "لوس ويسوس",
+      "ar_overview": "تعمل \"جيسيكا\" و\"كريس\" متخفيتين في \"مكسيكو سيتي\" لإنقاذ عميل فيدرالي من قبضة عصابة نافذة، بينما يواجه \"هوندو\" انتقادات والدته أثناء عمله على ترميم منزلها.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 2,
+      "episode": 13,
+      "netflix_episode_id": 81450977,
+      "nf_season": 2,
+      "nf_episode": 13,
+      "nf_title_en": "Encore",
+      "tmdb_name_en": "Encore",
+      "tmdb_air_date": "2019-01-31",
+      "ar_name": "العودة",
+      "ar_overview": "بعد أن نجحت في الإفلات من قبضة القانون سابقًا، تخرج جماعة مسلحة من الظل لاختطاف موظفين يعملون في كبرى شركات \"لوس أنجلوس\"، للمساومة بهم على ما يعتبرونه تعويضات سياسية.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 2,
+      "episode": 14,
+      "netflix_episode_id": 81450978,
+      "nf_season": 2,
+      "nf_episode": 14,
+      "nf_title_en": "The B-Team",
+      "tmdb_name_en": "The B-Team",
+      "tmdb_air_date": "2019-02-07",
+      "ar_name": "الفريق الثاني",
+      "ar_overview": "يتواصل \"هوندو\" مع حبيبة سابقة ساعيًا للتصدي لمؤامرة إرهابية قد تفضي إلى عواقب كارثية. وفي الأثناء، يساور الفريق القلق بشأن قوة منافسيهم في البطولة الخيرية السنوية.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 2,
+      "episode": 15,
+      "netflix_episode_id": 81450979,
+      "nf_season": 2,
+      "nf_episode": 15,
+      "nf_title_en": "Fallen",
+      "tmdb_name_en": "Fallen",
+      "tmdb_air_date": "2019-02-14",
+      "ar_name": "الفقيد",
+      "ar_overview": "تُفجع \"كريس\" بمقتل ضابط من معارفها، بينما يشرع الفريق في مطاردة الجناة. وفي سياق آخر، يترقب \"ديكون\" وزوجته استقبال طفلتهما القادمة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 2,
+      "episode": 16,
+      "netflix_episode_id": 81450980,
+      "nf_season": 2,
+      "nf_episode": 16,
+      "nf_title_en": "Pride",
+      "tmdb_name_en": "Pride",
+      "tmdb_air_date": "2019-02-21",
+      "ar_name": "الفخر",
+      "ar_overview": "تتصاعد حدّة التوترات عندما تهدد جريمة كراهية أمان أحد المجتمعات قُبيل انطلاق مسيرة للمثليين، لتمسّ تداعياتها أفراد فريق التدخل السريع على صعيد شخصي.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 2,
+      "episode": 17,
+      "netflix_episode_id": 81450981,
+      "nf_season": 2,
+      "nf_episode": 17,
+      "nf_title_en": "Jack",
+      "tmdb_name_en": "Jack",
+      "tmdb_air_date": "2019-03-07",
+      "ar_name": "جاك",
+      "ar_overview": "مع ارتفاع حصيلة القتلى على يد عصابة تستخدم تقنيات متطورة في سرقة السيارات، يطلب \"ستريت\" المساعدة من أحد معارفه القدامى، بينما يسهم \"هوندو\" في لمّ شمل طليقة صديق قديم وابنها.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 2,
+      "episode": 18,
+      "netflix_episode_id": 81450982,
+      "nf_season": 2,
+      "nf_episode": 18,
+      "nf_title_en": "Cash Flow",
+      "tmdb_name_en": "Cash Flow",
+      "tmdb_air_date": "2019-04-04",
+      "ar_name": "التدفق النقدي",
+      "ar_overview": "عندما تُستخدم أسلحة عسكرية مسروقة في الهجوم على حافلة لنقل السجناء، يواجه \"هوندو\" تحديات في العمل مع عنصر من وحدته السابقة في مشاة البحرية أثناء التحقيق.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 2,
+      "episode": 19,
+      "netflix_episode_id": 81450983,
+      "nf_season": 2,
+      "nf_episode": 19,
+      "nf_title_en": "Invisible",
+      "tmdb_name_en": "Invisible",
+      "tmdb_air_date": "2019-04-18",
+      "ar_name": "غير مرئي",
+      "ar_overview": "يطارد فريق التدخل السريع عصابة تستغلّ العمال المهاجرين غير الشرعيين لابتزازهم وتنفيذ عمليات سطو على منازل أصحاب العمل الأثرياء.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 2,
+      "episode": 20,
+      "netflix_episode_id": 81450984,
+      "nf_season": 2,
+      "nf_episode": 20,
+      "nf_title_en": "Rocket Fuel",
+      "tmdb_name_en": "Rocket Fuel",
+      "tmdb_air_date": "2019-04-25",
+      "ar_name": "وقود الصواريخ",
+      "ar_overview": "بينما تقترب \"لوس أنجلوس\" من الوقوع في موجة إدمان جديدة، يسارع الفريق لتعقب مصدر عقار \"بي سي بي\" الذي يغزو شوارعها. أمّا \"كريس\"، فتحتاج إلى حسم قرارها بشأن علاقتها العاطفية المعقدة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 2,
+      "episode": 21,
+      "netflix_episode_id": 81450985,
+      "nf_season": 2,
+      "nf_episode": 21,
+      "nf_title_en": "Day of Dread",
+      "tmdb_name_en": "Day of Dread",
+      "tmdb_air_date": "2019-05-02",
+      "ar_name": "اليوم المشؤوم",
+      "ar_overview": "يصبح \"هوندو\" تحت المجهر عندما تسفر مهمة حساسة للقبض على مطلوب للعدالة عن مصرع أحد المدنيين.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 2,
+      "episode": 22,
+      "netflix_episode_id": 81450986,
+      "nf_season": 2,
+      "nf_episode": 22,
+      "nf_title_en": "Trigger Creep",
+      "tmdb_name_en": "Trigger Creep",
+      "tmdb_air_date": "2019-05-09",
+      "ar_name": "حافة الزناد",
+      "ar_overview": "بينما يبث مطلق نار منفرد الرعب في أنحاء \"لوس أنجلوس\"، يحاول الفريق توقع خطوته التالية. وفي الأثناء، ينفصل \"هوندو\" عن الفريق سعيًا لإنجاز مهمة تحمل بعدًا شخصيًا.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 2,
+      "episode": 23,
+      "netflix_episode_id": 81450987,
+      "nf_season": 2,
+      "nf_episode": 23,
+      "nf_title_en": "Kangaroo",
+      "tmdb_name_en": "Kangaroo",
+      "tmdb_air_date": "2019-05-16",
+      "ar_name": "محاكمة صورية",
+      "ar_overview": "يصطدم الفريق مجددًا بجماعة متطرفة مألوفة، تخطط هذه المرّة لعقد محاكمة صورية لسياسيين محليين وتنفيذ إعدامهم في بثّ مباشر.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 3,
+      "episode": 1,
+      "netflix_episode_id": 81450988,
+      "nf_season": 3,
+      "nf_episode": 1,
+      "nf_title_en": "Fire in the Sky",
+      "tmdb_name_en": "Fire in the Sky",
+      "tmdb_air_date": "2019-10-02",
+      "ar_name": "جحيم من السماء",
+      "ar_overview": "يتعين على الفريق التصدّي لمفجّر يستخدم الطائرات الآلية في نشر الدمار. وفي سياق آخر، يعرقل ضيف غير متوقع مساعي \"هوندو\" لتوفير بيئة منزلية مستقرة للفتى \"داريل\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 3,
+      "episode": 2,
+      "netflix_episode_id": 81450989,
+      "nf_season": 3,
+      "nf_episode": 2,
+      "nf_title_en": "Bad Faith",
+      "tmdb_name_en": "Bad Faith",
+      "tmdb_air_date": "2019-10-09",
+      "ar_name": "سوء نية",
+      "ar_overview": "تهدد مراجعة إدارية للقسم جهود الفرقة في ملاحقة زعيم طائفة خطير، بينما يسعى \"لوكا\" لتأمين الدعم لمشروعه الجديد الذي يتطلّع إليه بشغف... والمتمثل في إطلاق عربة طعام.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 3,
+      "episode": 3,
+      "netflix_episode_id": 81450990,
+      "nf_season": 3,
+      "nf_episode": 3,
+      "nf_title_en": "Funny Money",
+      "tmdb_name_en": "Funny Money",
+      "tmdb_air_date": "2019-10-16",
+      "ar_name": "نقود مزورة",
+      "ar_overview": "تكلّف \"لينش\" الفريق بمهمة سرّية محفوفة بالمخاطر لاختراق شبكة لتزوير العملات، بينما تُلقي الخلافات بين والدي \"هوندو\" بظلالها على أجواء المنزل.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 3,
+      "episode": 4,
+      "netflix_episode_id": 81450991,
+      "nf_season": 3,
+      "nf_episode": 4,
+      "nf_title_en": "Immunity",
+      "tmdb_name_en": "Immunity",
+      "tmdb_air_date": "2019-10-23",
+      "ar_name": "الحصانة",
+      "ar_overview": "تضع طبيعة عمل \"ديكون\" عائلته في دائرة الخطر عندما يحاول الإيقاع بزعيم عصابة، بينما يختبر خبر مقلق قوة العلاقة بين \"هوندو\" ووالده.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 3,
+      "episode": 5,
+      "netflix_episode_id": 81450992,
+      "nf_season": 3,
+      "nf_episode": 5,
+      "nf_title_en": "The LBC",
+      "tmdb_name_en": "The LBC",
+      "tmdb_air_date": "2019-10-30",
+      "ar_name": "شرطة لونغ بيتش",
+      "ar_overview": "يقود تحقيق الفرقة في عملية سطو على أسلحة إلى لقاء مؤثر يجمع بين \"ستريت\" ووجه مألوف. وفي الأثناء، يتعايش \"هوندو\" مع الواقع الجديد لوالده.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 3,
+      "episode": 6,
+      "netflix_episode_id": 81450993,
+      "nf_season": 3,
+      "nf_episode": 6,
+      "nf_title_en": "Kingdom",
+      "tmdb_name_en": "Kingdom",
+      "tmdb_air_date": "2019-11-06",
+      "ar_name": "المملكة",
+      "ar_overview": "تضع مهمة تأمين فعالية سياسية \"كريس\" و\"فيك\" في قلب عملية اختطاف، بينما يواجه \"لوكا\" تحديًا كبيرًا يتعلق بعربة الطعام الخاصة به.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 3,
+      "episode": 7,
+      "netflix_episode_id": 81450994,
+      "nf_season": 3,
+      "nf_episode": 7,
+      "nf_title_en": "Track",
+      "tmdb_name_en": "Track",
+      "tmdb_air_date": "2019-11-13",
+      "ar_name": "المضمار",
+      "ar_overview": "في أعقاب عملية سطو جريئة، تسابق الفرقة الزمن لتوقّع الخطوة التالية التي يخطط لها اللصوص. وفي المقابل، يتردد \"ستريت\" في إخبار \"هيكس\" بهوية الفتاة التي يواعدها.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 3,
+      "episode": 8,
+      "netflix_episode_id": 81450995,
+      "nf_season": 3,
+      "nf_episode": 8,
+      "nf_title_en": "Lion's Den",
+      "tmdb_name_en": "Lion's Den",
+      "tmdb_air_date": "2019-11-20",
+      "ar_name": "عرين الأسد",
+      "ar_overview": "يخاطر \"هيكس\" بحياته للمساعدة في نزع فتيل أزمة رهائن. أمّا \"هوندو\"، فيتأمل في مدى تأثير علاقته بوالده على خياراته في الحياة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 3,
+      "episode": 9,
+      "netflix_episode_id": 81450996,
+      "nf_season": 3,
+      "nf_episode": 9,
+      "nf_title_en": "Sea Legs",
+      "tmdb_name_en": "Sea Legs",
+      "tmdb_air_date": "2019-11-27",
+      "ar_name": "استعادة التوازن",
+      "ar_overview": "تجد الفرقة نفسها في وضع حرج عندما تختفي ضابطة من شرطة \"لوس أنجلوس\" أثناء أدائها مهمة سرّية لتفكيك شبكة للاتّجار بالجنس.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 3,
+      "episode": 10,
+      "netflix_episode_id": 81450997,
+      "nf_season": 3,
+      "nf_episode": 10,
+      "nf_title_en": "Monster",
+      "tmdb_name_en": "Monster",
+      "tmdb_air_date": "2019-12-11",
+      "ar_name": "الوحش",
+      "ar_overview": "يتعين على أفراد الفريق إحباط محاولة اغتيال أمير حرب صومالي قبل تسليمه إلى المحكمة الجنائية الدولية لمحاسبته على جرائمه، بينما يسعى والد \"هوندو\" لنيل الصفح من \"شاريس\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 3,
+      "episode": 11,
+      "netflix_episode_id": 81450998,
+      "nf_season": 3,
+      "nf_episode": 11,
+      "nf_title_en": "Bad Cop",
+      "tmdb_name_en": "Bad Cop",
+      "tmdb_air_date": "2020-01-15",
+      "ar_name": "الشرطي الشرير",
+      "ar_overview": "تخلق متاعب \"ستريت\" مع شقيقه فجوة بينه وبين زملائه في الفريق، بينما يكشف التحقيق عن هوية العقل المدبر وراء سلسلة من عمليات السطو على ملاهي القمار.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 3,
+      "episode": 12,
+      "netflix_episode_id": 81450999,
+      "nf_season": 3,
+      "nf_episode": 12,
+      "nf_title_en": "Good Cop",
+      "tmdb_name_en": "Good Cop",
+      "tmdb_air_date": "2020-01-22",
+      "ar_name": "الشرطي الطيب",
+      "ar_overview": "بينما يسعى لاستعادة ثقة زملائه والظفر بدعمهم من جديد، يعمل \"ستريت\" متخفيًا لاختراق صفوف عصابة مخدرات أوقعت شقيقه في شباكها.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 3,
+      "episode": 13,
+      "netflix_episode_id": 81451000,
+      "nf_season": 3,
+      "nf_episode": 13,
+      "nf_title_en": "Ekitai Rashku",
+      "tmdb_name_en": "Ekitai Rashku",
+      "tmdb_air_date": "2020-01-29",
+      "ar_name": "ابقوا مرنين",
+      "ar_overview": "تتحول مهمة ترحيل سجين إلى \"طوكيو\" لمطاردة على مستوى المدينة عندما يتمكّن المشتبه به من الفرار. وفي \"لوس أنجلوس\"، يواجه \"ستريت\" مشاكله العائلية.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 3,
+      "episode": 14,
+      "netflix_episode_id": 81451001,
+      "nf_season": 3,
+      "nf_episode": 14,
+      "nf_title_en": "Animus",
+      "tmdb_name_en": "Animus",
+      "tmdb_air_date": "2020-03-04",
+      "ar_name": "العداء الدفين",
+      "ar_overview": "يكتشف الفريق خيطًا مشتركًا يربط بين سلسلة من حوادث إطلاق النار التي استهدفت عددًا من النساء. وفي المقابل، يشارك \"لوكا\" في التحقيق بجريمة قتل وقعت في الحيّ الذي يعيش فيه.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 3,
+      "episode": 15,
+      "netflix_episode_id": 81451002,
+      "nf_season": 3,
+      "nf_episode": 15,
+      "nf_title_en": "Knockout",
+      "tmdb_name_en": "Knockout",
+      "tmdb_air_date": "2020-03-11",
+      "ar_name": "الضربة القاضية",
+      "ar_overview": "يتورط \"ديكون\" في قضية اختطاف أثناء عمله الخاص كحارس أمن خلال مباراة ملاكمة، بينما تصيب المسائل العائلية كلًا من \"داريل\" و\"تان\" بالتوتر.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 3,
+      "episode": 16,
+      "netflix_episode_id": 81451003,
+      "nf_season": 3,
+      "nf_episode": 16,
+      "nf_title_en": "Gunpowder Treason",
+      "tmdb_name_en": "Gunpowder Treason",
+      "tmdb_air_date": "2020-03-18",
+      "ar_name": "خيانة البارود",
+      "ar_overview": "يتخذ التحقيق في حادثة اختطاف منعطفًا مفاجئًا، بينما يحتدم الخلاف بين \"هوندو\" و\"نيشيل\" عندما يلقي ضيف مثير للجدل كلمة خلال فعالية في مركزها الاجتماعي.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 3,
+      "episode": 17,
+      "netflix_episode_id": 81451004,
+      "nf_season": 3,
+      "nf_episode": 17,
+      "nf_title_en": "Hotel L.A.",
+      "tmdb_name_en": "Hotel L.A.",
+      "tmdb_air_date": "2020-03-25",
+      "ar_name": "فندق لوس أنجلوس",
+      "ar_overview": "يقع على عاتق الفريق مسؤولية إنقاذ المدنيين عندما تبتلع الفوضى فندقًا يستضيف اجتماعًا سرّيًا لكبار قادة العصابات في المدينة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 3,
+      "episode": 18,
+      "netflix_episode_id": 81451005,
+      "nf_season": 3,
+      "nf_episode": 18,
+      "nf_title_en": "Stigma",
+      "tmdb_name_en": "Stigma",
+      "tmdb_air_date": "2020-04-08",
+      "ar_name": "الوصمة",
+      "ar_overview": "يستنفر أعضاء الفرقة بحثًا عن قائدهم السابق \"باك\" عندما يختفي وهو مثقل بأزماته، وتدفعهم هذه العملية العاجلة للتأمل في مدى تأثير طبيعة عملهم على صحتهم النفسية.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 3,
+      "episode": 19,
+      "netflix_episode_id": 81451006,
+      "nf_season": 3,
+      "nf_episode": 19,
+      "nf_title_en": "Vice",
+      "tmdb_name_en": "Vice",
+      "tmdb_air_date": "2020-04-22",
+      "ar_name": "قسم الآداب",
+      "ar_overview": "يسعى سجين هارب للانتقام من \"تان\" بسبب دوره في إيداعه السجن، بينما يؤدي استقبال \"هوندو\" لشقيقته إلى توتر علاقته بـ\"نيشيل\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 3,
+      "episode": 20,
+      "netflix_episode_id": 81451007,
+      "nf_season": 3,
+      "nf_episode": 20,
+      "nf_title_en": "Wild Ones",
+      "tmdb_name_en": "Wild Ones",
+      "tmdb_air_date": "2020-04-29",
+      "ar_name": "خارجون عن القانون",
+      "ar_overview": "يدخل الفريق في مواجهة مع مجموعة من صائدي الجوائز أثناء تنافسهم على مطاردة ثنائي خطير، بينما يواجه \"لوكا\" مخاوفه خلال محاولته العودة إلى العمل الميداني.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 3,
+      "episode": 21,
+      "netflix_episode_id": 81451008,
+      "nf_season": 3,
+      "nf_episode": 21,
+      "nf_title_en": "Diablo",
+      "tmdb_name_en": "Diablo",
+      "tmdb_air_date": "2020-05-20",
+      "ar_name": "الشيطان",
+      "ar_overview": "تتحول مهمة مشتركة مع إدارة مكافحة المخدرات إلى مواجهة واسعة مع عصابات المدينة، بينما يحاول \"هوندو\" ترميم علاقته بـ\"نيشيل\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 4,
+      "episode": 1,
+      "netflix_episode_id": 81451009,
+      "nf_season": 4,
+      "nf_episode": 1,
+      "nf_title_en": "3 Seventeen Year Olds",
+      "tmdb_name_en": "3 Seventeen Year Olds (1)",
+      "tmdb_air_date": "2020-11-11",
+      "ar_name": "ثلاثة في عمر السابعة عشرة",
+      "ar_overview": "بينما تفرض جائحة فيروس \"كورونا\" والاحتجاجات السياسية حالة من الإغلاق على المدينة، تواصل الفرقة ملاحقة \"إل ديابلو\" وعصابة المخدرات التي يقودها.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 4,
+      "episode": 2,
+      "netflix_episode_id": 81451010,
+      "nf_season": 4,
+      "nf_episode": 2,
+      "nf_title_en": "Stakeout",
+      "tmdb_name_en": "Stakeout (2)",
+      "tmdb_air_date": "2020-11-11",
+      "ar_name": "عملية المراقبة",
+      "ar_overview": "تتزايد المؤشرات على عودة زعيم جريمة شيشاني إلى المدينة بعد اختفائه لفترة طويلة، بينما تدفع حادثة الاعتداء على والدة \"تان\" إلى انطلاقه في مهمة للعثور على الجاني.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 4,
+      "episode": 3,
+      "netflix_episode_id": 81451011,
+      "nf_season": 4,
+      "nf_episode": 3,
+      "nf_title_en": "The Black Hand Man",
+      "tmdb_name_en": "The Black Hand Man",
+      "tmdb_air_date": "2020-11-18",
+      "ar_name": "أعمال غير قانونية",
+      "ar_overview": "تضع جلسة إطلاق سراح مشروط \"هوندو\" أمام معضلة صعبة بين واجبه وولائه لصديق طفولته، بينما يتنافس \"كريس\" و\"ستريت\" و\"تان\" على مقعد في برنامج نخبوي.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 4,
+      "episode": 4,
+      "netflix_episode_id": 81451012,
+      "nf_season": 4,
+      "nf_episode": 4,
+      "nf_title_en": "Memento Mori",
+      "tmdb_name_en": "Memento Mori",
+      "tmdb_air_date": "2020-11-25",
+      "ar_name": "تذكار الموت",
+      "ar_overview": "يخشى \"هوندو\" أن يؤثر الإفراج المبكر عن \"ليروي\" سلبًا على \"داريل\"، بينما تواجه جنازة شخصية شهيرة عُرفت بمواقفها الجريئة تهديدات خطيرة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 4,
+      "episode": 5,
+      "netflix_episode_id": 81451013,
+      "nf_season": 4,
+      "nf_episode": 5,
+      "nf_title_en": "Fracture",
+      "tmdb_name_en": "Fracture",
+      "tmdb_air_date": "2020-12-09",
+      "ar_name": "انكسار",
+      "ar_overview": "تنتاب \"هوندو\" مشاعر متضاربة تجاه حملة تحسين العلاقات التي تقودها شرطة \"لوس أنجلوس\" مع مجتمعات السود، بينما تعيد قضية جديدة إلى \"تان\" ذكريات مؤلمة من ماضيه.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 4,
+      "episode": 6,
+      "netflix_episode_id": 81451014,
+      "nf_season": 4,
+      "nf_episode": 6,
+      "nf_title_en": "Hopeless Sinners",
+      "tmdb_name_en": "Hopeless Sinners",
+      "tmdb_air_date": "2020-12-16",
+      "ar_name": "المذنبون الميؤوس منهم",
+      "ar_overview": "يساعد الفريق \"كريس\" في انتشال مراهقة من براثن طائفة خطيرة، بينما يكتشف \"هوندو\" أنّ \"داريل\" يقضي وقته برفقة أحد أفراد العصابات المعروفين.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 4,
+      "episode": 7,
+      "netflix_episode_id": 81451015,
+      "nf_season": 4,
+      "nf_episode": 7,
+      "nf_title_en": "Under Fire",
+      "tmdb_name_en": "Under Fire",
+      "tmdb_air_date": "2021-01-13",
+      "ar_name": "التعرّض للنيران",
+      "ar_overview": "يتربص قنّاص برجال الإطفاء في \"لوس أنجلوس\"، بينما تؤجّج منافسة مهمة التوتر بين أفراد الفرقة. وفي المقابل، تشعر \"مولي\" بالاستياء من موقف \"ستريت\" تجاه والدته.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 4,
+      "episode": 8,
+      "netflix_episode_id": 81451016,
+      "nf_season": 4,
+      "nf_episode": 8,
+      "nf_title_en": "Crusade",
+      "tmdb_name_en": "Crusade",
+      "tmdb_air_date": "2021-01-27",
+      "ar_name": "حملة صليبية",
+      "ar_overview": "يتعقب الفريق جماعة عنصرية تقف وراء سلسلة من جرائم الكراهية، بينما ينشب خلاف بين \"ديكون\" و\"آني\" بسبب قرار اتخذته ابنتهما.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 4,
+      "episode": 9,
+      "netflix_episode_id": 81451017,
+      "nf_season": 4,
+      "nf_episode": 9,
+      "nf_title_en": "Next of Kin",
+      "tmdb_name_en": "Next of Kin",
+      "tmdb_air_date": "2021-02-17",
+      "ar_name": "أقرب الأقرباء",
+      "ar_overview": "يخيم الحزن على \"كريس\" إثر مأساة تهزّ أركان فريق التدخل السريع. وبينما ينكبّ \"هوندو\" على القضية التي بين يديه لتجاوز الأزمة، تستغل أطراف سياسية جراح الفرقة لتحقيق مصالحها الخاصة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 4,
+      "episode": 10,
+      "netflix_episode_id": 81451018,
+      "nf_season": 4,
+      "nf_episode": 10,
+      "nf_title_en": "Buried",
+      "tmdb_name_en": "Buried",
+      "tmdb_air_date": "2021-03-03",
+      "ar_name": "المدفونة",
+      "ar_overview": "بينما تطارد الفرقة خاطفًا خطيرًا، تسعى عضوة جديدة لإثبات جدارتها، في حين ينهار كل من \"كريس\" و\"ستريت\" تحت وطأة الضغوط.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 4,
+      "episode": 11,
+      "netflix_episode_id": 81451019,
+      "nf_season": 4,
+      "nf_episode": 11,
+      "nf_title_en": "Positive Thinking",
+      "tmdb_name_en": "Positive Thinking",
+      "tmdb_air_date": "2021-03-10",
+      "ar_name": "التفكير الإيجابي",
+      "ar_overview": "يعيد \"مامفورد\" فتح قضية ظلت عالقة خمسة عشر عامًا، ما يقود إلى ظهور أدلة جديدة. وفي المقابل، تساور \"هوندو\" الشكوك بعدما يطرح \"ليروي\" على \"داريل\" فكرة مشروع تجاري.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 4,
+      "episode": 12,
+      "netflix_episode_id": 81451020,
+      "nf_season": 4,
+      "nf_episode": 12,
+      "nf_title_en": "U-Turn",
+      "tmdb_name_en": "U-Turn",
+      "tmdb_air_date": "2021-03-24",
+      "ar_name": "الانعطاف",
+      "ar_overview": "تودي جريمة قتل غامضة بحياة إحدى الصحفيات، ليتبين أنّ القضية قد تكون مرتبطة بنزاع أسري. وفي الأثناء، يواجه \"هوندو\" و\"ستريت\" أوقاتًا عصيبة جراء أزمات صحية باغتت عائلتيهما.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 4,
+      "episode": 13,
+      "netflix_episode_id": 81451021,
+      "nf_season": 4,
+      "nf_episode": 13,
+      "nf_title_en": "Sins of the Fathers",
+      "tmdb_name_en": "Sins of the Fathers",
+      "tmdb_air_date": "2021-04-07",
+      "ar_name": "خطايا الآباء",
+      "ar_overview": "عندما يكتشف مكتب التحقيقات الفيدرالي تورطه في إدارة مخطط احتيالي، يلوذ مدير تنفيذي بالفرار مستعينًا بمرتزقة دمويين لتأمين هربه خارج البلاد.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 4,
+      "episode": 14,
+      "netflix_episode_id": 81451022,
+      "nf_season": 4,
+      "nf_episode": 14,
+      "nf_title_en": "Reckoning",
+      "tmdb_name_en": "Reckoning",
+      "tmdb_air_date": "2021-04-21",
+      "ar_name": "تصفية الحساب",
+      "ar_overview": "يعود عدوّ قديم إلى الواجهة متسلحًا بترسانة أشد فتكًا من ذي قبل. وفي المقابل، يتصاعد الخلاف بين \"هوندو\" و\"ليروي\" حول مستقبل مشروع \"داريل\" بعد أن يبدأ بتحقيق خطوات واعدة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 4,
+      "episode": 15,
+      "netflix_episode_id": 81451023,
+      "nf_season": 4,
+      "nf_episode": 15,
+      "nf_title_en": "Local Heroes",
+      "tmdb_name_en": "Local Heroes",
+      "tmdb_air_date": "2021-05-05",
+      "ar_name": "أبطالنا",
+      "ar_overview": "يتحوّل لصوص مصارف يسرقون أموال الأثرياء لمساعدة الفقراء إلى أبطال شعبيين، بينما يحتدم الخلاف بين \"هوندو\" و\"ديكون\" بشأن كيفية التعامل مع عناصر الشرطة الذين يتبنون أفكارًا عنصرية.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 4,
+      "episode": 16,
+      "netflix_episode_id": 81451024,
+      "nf_season": 4,
+      "nf_episode": 16,
+      "nf_title_en": "Lockdown",
+      "tmdb_name_en": "Lockdown",
+      "tmdb_air_date": "2021-05-12",
+      "ar_name": "الاحتجاز",
+      "ar_overview": "يحتجز سجناء هاربون مبنى محكمة بمن فيه، ومن بينهم \"هوندو\" و\"ديكون\". وفي سياق آخر، يواجه \"ستريت\" قرارًا مصيريًا يتعلق بجسده وحياة والدته.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 4,
+      "episode": 17,
+      "netflix_episode_id": 81451025,
+      "nf_season": 4,
+      "nf_episode": 17,
+      "nf_title_en": "Whistleblower",
+      "tmdb_name_en": "Whistleblower",
+      "tmdb_air_date": "2021-05-19",
+      "ar_name": "فاضح الفساد",
+      "ar_overview": "تطيح الفرقة بشبكة للاتّجار بالجنس، بينما يحتدم الخلاف بين \"هوندو\" و\"ليروي\" و\"داريل\" حول مستقبل ورشة السيارات. وفي المقابل، يثير قرار \"ستريت\" بشأن والدته غضب \"كريس\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 4,
+      "episode": 18,
+      "netflix_episode_id": 81451026,
+      "nf_season": 4,
+      "nf_episode": 18,
+      "nf_title_en": "Veritas Vincit",
+      "tmdb_name_en": "Veritas Vincint",
+      "tmdb_air_date": "2021-05-26",
+      "ar_name": "الحقيقة تنتصر",
+      "ar_overview": "على الرغم من عمله مع الفرقة للإطاحة بجماعة \"الأدواق الإمبرياليين\" المتعصبين للعرق الأبيض، تعقّد تسريبات \"هوندو\" للصحافة مستقبله مع شرطة \"لوس أنجلوس\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 5,
+      "episode": 1,
+      "netflix_episode_id": 81507086,
+      "nf_season": 5,
+      "nf_episode": 1,
+      "nf_title_en": "Vagabundo",
+      "tmdb_name_en": "Vagabundo",
+      "tmdb_air_date": "2021-10-01",
+      "ar_name": "الرحّالة",
+      "ar_overview": "بينما يقضي بعض الوقت بعيدًا عن العمل للتفكير في مستقبله، ينجرّ \"هوندو\" إلى صراع تخوضه أمّ وابنتها من أجل حماية مزرعتهما في \"المكسيك\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 5,
+      "episode": 2,
+      "netflix_episode_id": 81507087,
+      "nf_season": 5,
+      "nf_episode": 2,
+      "nf_title_en": "Madrugada",
+      "tmdb_name_en": "Madrugada",
+      "tmdb_air_date": "2021-10-08",
+      "ar_name": "عند الشروق",
+      "ar_overview": "بينما يدرس \"هيكس\" خيار حلّ الفرقة نهائيًا، يتعاون \"هوندو\" مع الشرطة المحلية للإطاحة بعائلة نافذة في \"المكسيك\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 5,
+      "episode": 3,
+      "netflix_episode_id": 81507088,
+      "nf_season": 5,
+      "nf_episode": 3,
+      "nf_title_en": "27 David",
+      "tmdb_name_en": "27 David",
+      "tmdb_air_date": "2021-10-15",
+      "ar_name": "27 ديفيد",
+      "ar_overview": "رغم تجريده من منصبه القيادي، يعود \"هوندو\" إلى صفوف شرطة \"لوس أنجلوس\"، لينضم إلى \"الفرقة 20\" المُعاد تشكيلها في تحقيق حول عملية سطو مسلّح.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 5,
+      "episode": 4,
+      "netflix_episode_id": 81507089,
+      "nf_season": 5,
+      "nf_episode": 4,
+      "nf_title_en": "Sentinel",
+      "tmdb_name_en": "Sentinel",
+      "tmdb_air_date": "2021-10-22",
+      "ar_name": "الحارس",
+      "ar_overview": "يكافح \"هوندو\" للحفاظ على وظيفته بعد أن يكتشف \"لوكا\" وجود من يسعى لتمرير أجندة سياسية سرّية داخل القسم، بينما يثير تطبيق للرقابة الأهلية المتاعب لـ\"الفرقة 20\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 5,
+      "episode": 5,
+      "netflix_episode_id": 81507090,
+      "nf_season": 5,
+      "nf_episode": 5,
+      "nf_title_en": "West Coast Offense",
+      "tmdb_name_en": "West Coast Offense",
+      "tmdb_air_date": "2021-11-05",
+      "ar_name": "خطة الهجوم",
+      "ar_overview": "بينما يحاول \"هيكس\" فكّ خيوط قضية عالقة من ماضيه، يصارع \"هوندو\" من أجل وظيفته. وفي الأثناء، يقع فريق التدخل السريع ضحية بلاغ كاذب استهدف منزل نجم سابق في الدوري الوطني لكرة القدم.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 5,
+      "episode": 6,
+      "netflix_episode_id": 81507091,
+      "nf_season": 5,
+      "nf_episode": 6,
+      "nf_title_en": "Crisis Actor",
+      "tmdb_name_en": "Crisis Actor",
+      "tmdb_air_date": "2021-11-12",
+      "ar_name": "ممثل الأزمات",
+      "ar_overview": "تتدخل الفرقة عندما يستولي دخلاء مسلحون على استوديو برنامج إخباري يروّج لنظريات المؤامرة، بينما تساهم مرارة الفقد التي تجرّعها \"ستريت\" في تقليص المسافة بينه وبين \"كريس\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 5,
+      "episode": 7,
+      "netflix_episode_id": 81507092,
+      "nf_season": 5,
+      "nf_episode": 7,
+      "nf_title_en": "Keep the Faith",
+      "tmdb_name_en": "Keep the Faith",
+      "tmdb_air_date": "2021-12-03",
+      "ar_name": "تمسّك بالأمل",
+      "ar_overview": "بينما يتعامل \"هوندو\" مع تحول مهم في العمل ويكشف له والده عن حقائق مؤثرة من الماضي، تتولى \"الفرقة 20\" قضية تتعلق بالمافيا الروسية.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 5,
+      "episode": 8,
+      "netflix_episode_id": 81507093,
+      "nf_season": 5,
+      "nf_episode": 8,
+      "nf_title_en": "Safe House",
+      "tmdb_name_en": "Safe House",
+      "tmdb_air_date": "2021-12-10",
+      "ar_name": "المخبأ",
+      "ar_overview": "تُطلق الفرقة عملية لإنقاذ امرأة هندوراسية اختطفتها إحدى العصابات، بينما يجد \"هوندو\" نفسه مضطرًا لاتخاذ قرار مصيري بشأن علاقته مع \"نيشيل\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 5,
+      "episode": 9,
+      "netflix_episode_id": 81507094,
+      "nf_season": 5,
+      "nf_episode": 9,
+      "nf_title_en": "Survive",
+      "tmdb_name_en": "Survive",
+      "tmdb_air_date": "2022-01-02",
+      "ar_name": "الصمود",
+      "ar_overview": "أثناء عملهما الجانبي كحارسين شخصيين لعميل مهم خلال رحلة إلى \"لاس فيغاس\"، يتعرض \"ديكون\" و\"كريس\" لنيران قتلة تابعين لإحدى العصابات.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 5,
+      "episode": 10,
+      "netflix_episode_id": 81507095,
+      "nf_season": 5,
+      "nf_episode": 10,
+      "nf_title_en": "Three Guns",
+      "tmdb_name_en": "Three Guns",
+      "tmdb_air_date": "2022-01-09",
+      "ar_name": "ثلاثة أسلحة",
+      "ar_overview": "تتعاون الفرقة مع إدارة مكافحة المخدرات لتعقب قاذفات صواريخ مهرّبة، بينما ينظر \"هوندو\" في ملابسات اعتقال شرطة \"لوس أنجلوس\" لمحارب قديم بلا مأوى.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 5,
+      "episode": 12,
+      "netflix_episode_id": 81507097,
+      "nf_season": 5,
+      "nf_episode": 12,
+      "nf_title_en": "Provenance",
+      "tmdb_name_en": "Provenance",
+      "tmdb_air_date": "2022-03-06",
+      "ar_name": "المصدر",
+      "ar_overview": "تمسّ أزمة رهائن في دار مزادات فنية راقٍ \"هوندو\" بشكل شخصي، عندما يدرك أنّ شقيقته من بين المحتجزين.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 5,
+      "episode": 13,
+      "netflix_episode_id": 81507098,
+      "nf_season": 5,
+      "nf_episode": 13,
+      "nf_title_en": "Short Fuse",
+      "tmdb_name_en": "Short Fuse",
+      "tmdb_air_date": "2022-03-13",
+      "ar_name": "سريع الاشتعال",
+      "ar_overview": "عندما يفرّ مفخخ سيارات يحتضر من قبضة العدالة بطريقة صادمة، سرعان ما تكشف مساعيه الانتقامية عن دوافع مفاجئة. وفي الأثناء، يتلقى \"هوندو\" و\"نيشيل\" خبرًا محزنًا.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 5,
+      "episode": 14,
+      "netflix_episode_id": 81507099,
+      "nf_season": 5,
+      "nf_episode": 14,
+      "nf_title_en": "Albatross",
+      "tmdb_name_en": "Albatross",
+      "tmdb_air_date": "2022-03-20",
+      "ar_name": "القطرس",
+      "ar_overview": "يلتئم شمل \"فيكتور\" مع مخبرته السرّية \"آلي\" بعد سنوات من اختفائها المفاجئ، بينما يتولى \"لوكا\" إدارة شؤون القسم نيابة عن \"هيكس\" الذي يخضع لتقييم نفسي على مضض.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 5,
+      "episode": 15,
+      "netflix_episode_id": 81507100,
+      "nf_season": 5,
+      "nf_episode": 15,
+      "nf_title_en": "Donor",
+      "tmdb_name_en": "Donor",
+      "tmdb_air_date": "2022-03-27",
+      "ar_name": "المتبرع",
+      "ar_overview": "يستهدف أب مثقل بالحزن نظام الرعاية الصحية مدفوعًا بنوبة غضب، ناشرًا الرعب في أنحاء المدينة، بينما تساور \"هوندو\" الشكوك حول مصادر تمويل مشروع \"رايموند\" الجديد.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 5,
+      "episode": 16,
+      "netflix_episode_id": 81507101,
+      "nf_season": 5,
+      "nf_episode": 16,
+      "nf_title_en": "The Fugitive",
+      "tmdb_name_en": "The Fugitive",
+      "tmdb_air_date": "2022-04-10",
+      "ar_name": "الهارب",
+      "ar_overview": "عندما يظهر \"هوندو\" في مقطع فيديو مزيف وهو يعدم ضابطين من شرطة \"لوس أنجلوس\"، يضطر إلى الفرار والبحث عن مصدر هذا الدليل الملفّق.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 5,
+      "episode": 17,
+      "netflix_episode_id": 81507102,
+      "nf_season": 5,
+      "nf_episode": 17,
+      "nf_title_en": "Cry Foul",
+      "tmdb_name_en": "Cry Foul",
+      "tmdb_air_date": "2022-04-17",
+      "ar_name": "صرخة احتجاج",
+      "ar_overview": "تقود هجمات منسقة على الأبراج النفطية الفرقة إلى نشطاء بيئيين، بينما تتسبب مساعي \"ديكون\" و\"آني\" لإثبات براءة أحد الأشخاص في توتير الأجواء.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 5,
+      "episode": 19,
+      "netflix_episode_id": 81507103,
+      "nf_season": 5,
+      "nf_episode": 18,
+      "nf_title_en": "Incoming",
+      "tmdb_name_en": "Incoming",
+      "tmdb_air_date": "2022-05-01",
+      "ar_name": "تهديد مقترب",
+      "ar_overview": "يرافق \"ستريت\" سجينًا خطيرًا في عملية ترحيل من \"ميامي\" إلى \"لوس أنجلوس\"، لكن الأخير يختطف الطائرة ويحتجزه رهينة، تاركًا الفرقة أمام خمس ساعات فقط للتحضير لعملية إنقاذ.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 5,
+      "episode": 20,
+      "netflix_episode_id": 81522050,
+      "nf_season": 5,
+      "nf_episode": 20,
+      "nf_title_en": "Quandary",
+      "tmdb_name_en": "Quandary",
+      "tmdb_air_date": "2022-05-08",
+      "ar_name": "مأزق حرج",
+      "ar_overview": "يعثر \"هوندو\" و\"الفرقة 20\" بالصدفة على ترسانة أسلحة غير مشروعة، وسرعان ما يكتشفون صلتها بجماعة انفصالية عنيفة تخطط لشنّ هجوم وشيك.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 5,
+      "episode": 21,
+      "netflix_episode_id": 81551629,
+      "nf_season": 5,
+      "nf_episode": 21,
+      "nf_title_en": "Zodiac",
+      "tmdb_name_en": "Zodiac",
+      "tmdb_air_date": "2022-05-15",
+      "ar_name": "الأبراج",
+      "ar_overview": "تُشير عملية اقتحام منزل أسفرت عن مقتل عائلة ثرية إلى تورط مرتزقة من جنود سابقين، يعمدون إلى سرقة آثار ثقافية قيّمة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 5,
+      "episode": 22,
+      "netflix_episode_id": 81551630,
+      "nf_season": 5,
+      "nf_episode": 22,
+      "nf_title_en": "Farewell",
+      "tmdb_name_en": "Farewell",
+      "tmdb_air_date": "2022-05-22",
+      "ar_name": "الوداع",
+      "ar_overview": "بعد تعرّضه للطرد، يجبر مرشح لنيل درجة الدكتوراه طلاب الكيمياء على تصنيع سمّ قاتل، بينما تمرّ حياة \"هوندو\" بمنعطف جديد، وتودع الفرقة أحد عناصرها.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 6,
+      "episode": 1,
+      "netflix_episode_id": 81667511,
+      "nf_season": 6,
+      "nf_episode": 1,
+      "nf_title_en": "Thai Hard",
+      "tmdb_name_en": "Thai Hard",
+      "tmdb_air_date": "2022-10-07",
+      "ar_name": "مواجهة في تايلاند",
+      "ar_overview": "أثناء مشاركته في برنامج تبادل تدريبي في \"تايلاند\"، يُختطف \"هوندو\" على يد مهربين يديرون شبكة تهريب مخدرات كان يُفترض أنها قد فُككّت.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 6,
+      "episode": 2,
+      "netflix_episode_id": 81667512,
+      "nf_season": 6,
+      "nf_episode": 2,
+      "nf_title_en": "Thai Another Day",
+      "tmdb_name_en": "Thai Another Day",
+      "tmdb_air_date": "2022-10-14",
+      "ar_name": "يوم آخر في تايلاند",
+      "ar_overview": "بالتحالف مع نظرائهم في فريق التدخل السريع التايلاندي، ينطلق \"هوندو\" وفريقه في مهمة لتفكيك شبكة أحد أباطرة الهيروين وإنقاذ فتى مجنّد.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 6,
+      "episode": 3,
+      "netflix_episode_id": 81667513,
+      "nf_season": 6,
+      "nf_episode": 3,
+      "nf_title_en": "Whoa Black Betty",
+      "tmdb_name_en": "Woah Black Betty",
+      "tmdb_air_date": "2022-10-21",
+      "ar_name": "المركبة السوداء",
+      "ar_overview": "يغتمّ \"لوكا\" بعد سرقة مركبة الفرقة المصفحة، بينما تنضم العميلة الفيدرالية والضابطة السابقة في شرطة \"لوس أنجلوس\"، \"جاكي فاسكيز\"، إلى جهود استعادتها.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 6,
+      "episode": 4,
+      "netflix_episode_id": 81667514,
+      "nf_season": 6,
+      "nf_episode": 4,
+      "nf_title_en": "Maniak",
+      "tmdb_name_en": "Maniak",
+      "tmdb_air_date": "2022-10-28",
+      "ar_name": "المتهورة",
+      "ar_overview": "تعاود حبيبة \"هوندو\" السابقة، وهي مساعدة المدعي العام، الظهور في حياته عندما يفرّ زعيم عصابة من قبضة العدالة إثر عملية هروب مدهشة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 6,
+      "episode": 5,
+      "netflix_episode_id": 81667515,
+      "nf_season": 6,
+      "nf_episode": 5,
+      "nf_title_en": "Unraveling",
+      "tmdb_name_en": "Unraveling",
+      "tmdb_air_date": "2022-11-04",
+      "ar_name": "كشف الحقائق",
+      "ar_overview": "يؤرق \"ديكون\" تأنيب الضمير خشية أن يكون قد قتل مدنيًا عن طريق الخطأ خلال تصدّي الفرقة لمجرمين سيبرانيين ينفّذون عمليات سطو جماعية مفاجئة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 6,
+      "episode": 6,
+      "netflix_episode_id": 81667516,
+      "nf_season": 6,
+      "nf_episode": 6,
+      "nf_title_en": "Checkmate",
+      "tmdb_name_en": "Checkmate",
+      "tmdb_air_date": "2022-11-18",
+      "ar_name": "كش ملك",
+      "ar_overview": "بينما ينتاب \"لوكا\" القلق بشأن صحة \"هيكس\"، يتوجس \"ستريت\" من اندفاع \"باول\". أمّا \"أليكس ريوس\"، فيختفي بعد حصوله على دليل يدين \"ساينت\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 6,
+      "episode": 7,
+      "netflix_episode_id": 81667517,
+      "nf_season": 6,
+      "nf_episode": 7,
+      "nf_title_en": "Sequel",
+      "tmdb_name_en": "Sequel",
+      "tmdb_air_date": "2022-12-02",
+      "ar_name": "فصل جديد",
+      "ar_overview": "يقود هجوم وحشي داخل منزل نجمة من \"هوليوود\" إلى لمّ شمل الفرقة مع قائدها السابق \"سانشيز\"، الذي يعمل الآن في الأمن الخاص باستوديوهات الأفلام.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 6,
+      "episode": 8,
+      "netflix_episode_id": 81667518,
+      "nf_season": 6,
+      "nf_episode": 8,
+      "nf_title_en": "Guacaine",
+      "tmdb_name_en": "Guacaine",
+      "tmdb_air_date": "2022-12-09",
+      "ar_name": "شحنة عربات الطعام",
+      "ar_overview": "عندما تكشف هجمات مسلحة تستهدف عربات الطعام في \"لوس أنجلوس\" عن محاولات إحدى العصابات المستميتة للعثور على مخدرات مفقودة، تأخذ القضية طابعًا شخصيًا بالنسبة إلى \"لوكا\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 6,
+      "episode": 9,
+      "netflix_episode_id": 81667519,
+      "nf_season": 6,
+      "nf_episode": 9,
+      "nf_title_en": "Pariah",
+      "tmdb_name_en": "Pariah",
+      "tmdb_air_date": "2023-01-06",
+      "ar_name": "المنبوذة",
+      "ar_overview": "مع تصاعد حوادث إطلاق نار يُشتبه بأنها طقوس انضمام لإحدى العصابات، تعود \"كابريرا\" إلى حيّ من ماضيها، بينما يهزّ سرّ عائلي كيان \"لوكا\" بعمق شديد.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 6,
+      "episode": 10,
+      "netflix_episode_id": 81667520,
+      "nf_season": 6,
+      "nf_episode": 10,
+      "nf_title_en": "Witness",
+      "tmdb_name_en": "Witness",
+      "tmdb_air_date": "2023-01-13",
+      "ar_name": "الشاهد",
+      "ar_overview": "يثير بحث الفرقة عن فتى اختُطف من ملجأ للمشردين ذكريات مؤلمة لدى \"ستريت\"، بينما يتجادل \"هوندو\" و\"نيشيل\" حول مسألة دينية.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 6,
+      "episode": 11,
+      "netflix_episode_id": 81667521,
+      "nf_season": 6,
+      "nf_episode": 11,
+      "nf_title_en": "Atonement",
+      "tmdb_name_en": "Atonement",
+      "tmdb_air_date": "2023-01-20",
+      "ar_name": "التكفير عن الذنب",
+      "ar_overview": "عندما يستهدف متطرفون سياسيون الجالية الأوكرانية في \"لوس أنجلوس\"، تشكّل الفرقة قوة مهام مشتركة مع مكتب التحقيقات الفيدرالي لإحباط مخطط تفجير واسع النطاق.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 6,
+      "episode": 12,
+      "netflix_episode_id": 81667523,
+      "nf_season": 6,
+      "nf_episode": 13,
+      "nf_title_en": "Addicted",
+      "tmdb_name_en": "Addicted",
+      "tmdb_air_date": "2023-02-03",
+      "ar_name": "الإدمان",
+      "ar_overview": "بعد أن خطف الإدمان شقيقه الأصغر، يتحول حزن رجل مسلّح إلى رحلة انتقام ضد من يحمّلهم مسؤولية موته.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 6,
+      "episode": 13,
+      "netflix_episode_id": 81667522,
+      "nf_season": 6,
+      "nf_episode": 12,
+      "nf_title_en": "Lion's Share",
+      "tmdb_name_en": "Lion's Share",
+      "tmdb_air_date": "2023-02-10",
+      "ar_name": "نصيب الأسد",
+      "ar_overview": "بعد مرور ثلاث سنوات، تعود قضية قديمة لتطارد \"هيكس\" مجددًا عندما يعترض نشطاء سير العمل في مشروع بناء، بينما يضطر زملاء \"تان\" إلى مواجهته بخبر مفجع.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 6,
+      "episode": 14,
+      "netflix_episode_id": 81667524,
+      "nf_season": 6,
+      "nf_episode": 14,
+      "nf_title_en": "Gut Punch",
+      "tmdb_name_en": "Gut Punch",
+      "tmdb_air_date": "2023-02-24",
+      "ar_name": "صدمة مباغتة",
+      "ar_overview": "تفكّك الفرقة بالتعاون مع \"وحدة الجرائم الكبرى\" عصابة تزوير إثر اختفاء محقق متخفّ كان قد اخترق صفوفها. وفي الأثناء، يعرّض \"تان\" مسيرته المهنية للخطر.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 6,
+      "episode": 15,
+      "netflix_episode_id": 81667525,
+      "nf_season": 6,
+      "nf_episode": 15,
+      "nf_title_en": "To Protect And To Serve",
+      "tmdb_name_en": "To Protect and To Serve",
+      "tmdb_air_date": "2023-03-03",
+      "ar_name": "لحماية الشعب وخدمته",
+      "ar_overview": "يتوزع عناصر الفرقة على مجموعات للتواصل مع الأهالي خلال \"يوم الدوريات\"، غير أنّ صفو اليوم سرعان ما يتبدّد بفعل جرائم تشمل القتل والسطو والاختطاف.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 6,
+      "episode": 16,
+      "netflix_episode_id": 81667526,
+      "nf_season": 6,
+      "nf_episode": 16,
+      "nf_title_en": "Blowback",
+      "tmdb_name_en": "Blowback",
+      "tmdb_air_date": "2023-03-10",
+      "ar_name": "ضربة مرتدة",
+      "ar_overview": "يشتبه الفريق في أنّ عصابة من القتلة تقوم بتصفية العملاء المتخفين، بينما يواجه \"لوكا\" قرارًا صعبًا إثر إصابة والده بنوبة قلبية.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 6,
+      "episode": 17,
+      "netflix_episode_id": 81667527,
+      "nf_season": 6,
+      "nf_episode": 17,
+      "nf_title_en": "Stockholm",
+      "tmdb_name_en": "Stockholm",
+      "tmdb_air_date": "2023-03-31",
+      "ar_name": "ستوكهولم",
+      "ar_overview": "يندلع خلاف بين الفرقة وعملاء فيدراليين بشأن إلقاء القبض على مُتاجر بالبشر مدرج على قائمة أخطر عشرة مطلوبين لدى مكتب التحقيقات الفيدرالي، بينما يباغت \"نيشيل\" المخاض قبل أوانه.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 6,
+      "episode": 18,
+      "netflix_episode_id": 81667528,
+      "nf_season": 6,
+      "nf_episode": 18,
+      "nf_title_en": "Genesis",
+      "tmdb_name_en": "Genesis",
+      "tmdb_air_date": "2023-04-07",
+      "ar_name": "التكوين",
+      "ar_overview": "تأخذ الأمور منحًى شخصيًا بالنسبة إلى \"ستريت\" عندما يستهدف اللصوص قطعة مجوهرات نفيسة في عملية سطو دموية على شاحنة مدرعة، بينما تصل والدة \"هوندو\" لزيارته.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 6,
+      "episode": 19,
+      "netflix_episode_id": 81667529,
+      "nf_season": 6,
+      "nf_episode": 19,
+      "nf_title_en": "Bunkies",
+      "tmdb_name_en": "Bunkies",
+      "tmdb_air_date": "2023-04-21",
+      "ar_name": "فساد الحراس",
+      "ar_overview": "تُميط عملية دهس متعمّدة، ارتكبها حارس سجن ضدّ زميله، اللثام عن ثقافة فساد راسخة داخل منشأة إصلاحية، بينما يصل زواج \"تان\" إلى مفترق طرق.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 6,
+      "episode": 20,
+      "netflix_episode_id": 81667530,
+      "nf_season": 6,
+      "nf_episode": 20,
+      "nf_title_en": "All That Glitters",
+      "tmdb_name_en": "All That Glitters",
+      "tmdb_air_date": "2023-05-05",
+      "ar_name": "ليس كل ما يلمع…",
+      "ar_overview": "طلبًا للمساعدة، يلجأ إلى \"هوندو\" صديق قديم خدم معه عندما كان جنديًا في مشاة البحرية، بينما تلاحق الفرقة عصابة من اللصوص تستهدف المسنّين.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 6,
+      "episode": 21,
+      "netflix_episode_id": 81667531,
+      "nf_season": 6,
+      "nf_episode": 21,
+      "nf_title_en": "Get Shorty",
+      "tmdb_name_en": "Forget Shorty",
+      "tmdb_air_date": "2023-05-12",
+      "ar_name": "تطهير الشوارع",
+      "ar_overview": "تكشف عملية تطهير واسعة ينفّذها فريق التدخل السريع وإدارة مكافحة المخدرات عن مشكلة أكبر، هي تغلغل عصابة منظمة في \"لوس أنجلوس\"، بينما يتصادم \"سانشيز\" مع \"ديكون\" بشأن عمله الجانبي.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 6,
+      "episode": 22,
+      "netflix_episode_id": 81667532,
+      "nf_season": 6,
+      "nf_episode": 22,
+      "nf_title_en": "Legacy",
+      "tmdb_name_en": "Legacy",
+      "tmdb_air_date": "2023-05-19",
+      "ar_name": "الأثر الممتد",
+      "ar_overview": "بالتعاون مع عميل إدارة مكافحة المخدرات \"مات بويل\"، تواصل الفرقة ملاحقة زعيم عصابة يسعى للانتقام من عناصرها ثأرًا لموت ابنه.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 7,
+      "episode": 7,
+      "netflix_episode_id": 81942510,
+      "nf_season": 7,
+      "nf_episode": 7,
+      "nf_title_en": "Last Call",
+      "tmdb_name_en": "Last Call",
+      "tmdb_air_date": "2024-04-05",
+      "ar_name": "النداء الأخير",
+      "ar_overview": "عندما يُصاب أحد عناصر الفرقة بجروح بليغة، يطلق فريق التدخل السريع عملية لتعقّب اللصوص المتورطين في الاعتداء، بينما يعيد \"ديكون\" النظر في خططه المستقبلية.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 7,
+      "episode": 9,
+      "netflix_episode_id": 81942512,
+      "nf_season": 7,
+      "nf_episode": 9,
+      "nf_title_en": "Honeytrap",
+      "tmdb_name_en": "Honeytrap",
+      "tmdb_air_date": "2024-04-19",
+      "ar_name": "مصائد العسل",
+      "ar_overview": "تلتمس عميلة فيدرالية مساعدة الفرقة للقبض على عصابة من النساء تُعرف بـ\"مصائد العسل\"، تستهدف الرجال الأثرياء عبر عمليات سطو على ممتلكاتهم الثمينة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 7,
+      "episode": 10,
+      "netflix_episode_id": 81942513,
+      "nf_season": 7,
+      "nf_episode": 10,
+      "nf_title_en": "Snafu",
+      "tmdb_name_en": "SNAFU",
+      "tmdb_air_date": "2024-04-26",
+      "ar_name": "فوضى عارمة",
+      "ar_overview": "تلفت سلسلة من حوادث إطلاق النار المميتة والمتوالية خلال ساعات انتباه \"الفرقة 20\" إلى قناص يُشتبه في أنّ لديه أهدافًا انتقامية خفية.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 7,
+      "episode": 11,
+      "netflix_episode_id": 81942514,
+      "nf_season": 7,
+      "nf_episode": 11,
+      "nf_title_en": "Whispers",
+      "tmdb_name_en": "Whispers",
+      "tmdb_air_date": "2024-05-03",
+      "ar_name": "شائعات",
+      "ar_overview": "يقع \"تان\" وحبيبته في قلب هجوم مسلّح يستهدف حفل عشاء فاخر. وعندما يلوذ المهاجمون بالفرار، يُكلَّف الفريق بتعقّبهم والقبض عليهم.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 7,
+      "episode": 12,
+      "netflix_episode_id": 81942515,
+      "nf_season": 7,
+      "nf_episode": 12,
+      "nf_title_en": "Allegiance",
+      "tmdb_name_en": "Allegiance",
+      "tmdb_air_date": "2024-05-10",
+      "ar_name": "الولاء",
+      "ar_overview": "في خضم موجة من الاحتجاجات، تختطف جماعة بيئية إرهابية نجل مسؤول تنفيذي في شركة بتروكيماويات، ما يضع الفريق أمام مهمة إنقاذ شديدة الخطورة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 7,
+      "episode": 13,
+      "netflix_episode_id": 81942516,
+      "nf_season": 7,
+      "nf_episode": 13,
+      "nf_title_en": "Twenty Squad",
+      "tmdb_name_en": "Twenty Squad",
+      "tmdb_air_date": "2024-05-17",
+      "ar_name": "الفرقة 20",
+      "ar_overview": "تعيش \"لوس أنجلوس\" حالة استنفار قصوى عندما يسرق متطرفون متعطشون للانتقام متفجرات قادرة على إزهاق أرواح عشرات الآلاف، بينما يفكّر \"هوندو\" في مستقبل الفرقة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 8,
+      "episode": 1,
+      "netflix_episode_id": 81942518,
+      "nf_season": 8,
+      "nf_episode": 1,
+      "nf_title_en": "Vanished",
+      "tmdb_name_en": "Vanished",
+      "tmdb_air_date": "2024-10-18",
+      "ar_name": "الاختفاء",
+      "ar_overview": "عندما تخطف عصابة من المقنّعين سائق حافلة مدرسية والأطفال على متنها، تسابق شرطة \"لوس أنجلوس\" الزمن لإنقاذهم قبل أن تسيل الدماء.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 8,
+      "episode": 2,
+      "netflix_episode_id": 81942519,
+      "nf_season": 8,
+      "nf_episode": 2,
+      "nf_title_en": "Gang Unit",
+      "tmdb_name_en": "Gang Unit",
+      "tmdb_air_date": "2024-10-25",
+      "ar_name": "وحدة مكافحة العصابات",
+      "ar_overview": "بعد نزاع حول الاختصاص القضائي، تتعاون \"الفرقة 20\" مع وحدة مكافحة العصابات التابعة لشرطة المقاطعة في حل إحدى القضايا، بينما يعود ماضي \"غامبل\" ليشعل الخلافات.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 8,
+      "episode": 3,
+      "netflix_episode_id": 81942520,
+      "nf_season": 8,
+      "nf_episode": 3,
+      "nf_title_en": "Life",
+      "tmdb_name_en": "Life",
+      "tmdb_air_date": "2024-11-01",
+      "ar_name": "الحياة",
+      "ar_overview": "يؤدي تدخل الفرقة لإنهاء أزمة رهائن داخل السجن إلى فرار بعض المساجين، بينما يتصادم \"هيكس\" مع مأمور المنشأة حول طريقة إدارة الأمور.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 8,
+      "episode": 4,
+      "netflix_episode_id": 81942521,
+      "nf_season": 8,
+      "nf_episode": 4,
+      "nf_title_en": "The Sepulveda Protocol",
+      "tmdb_name_en": "The Sepulveda Protocol",
+      "tmdb_air_date": "2024-11-08",
+      "ar_name": "بروتوكول سيبولفيدا",
+      "ar_overview": "بينما يوفر \"هوندو\" و\"غامبل\" الحماية لعمدة \"لوس أنجلوس\"، يدفع انقطاع الكهرباء عن المدينة \"هيكس\" لإصدار أوامر بتسيير دوريات لجميع ضباط فريق التدخل السريع المتاحين للحدّ من الجرائم.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 8,
+      "episode": 5,
+      "netflix_episode_id": 81942522,
+      "nf_season": 8,
+      "nf_episode": 5,
+      "nf_title_en": "Human Interest",
+      "tmdb_name_en": "Human Interest",
+      "tmdb_air_date": "2024-11-15",
+      "ar_name": "زاوية إنسانية",
+      "ar_overview": "بينما يتعامل مع ما يبدو أنه قد يكون استعراضًا للقوة من جانب نائبة الرئيس \"بينيت\"، يشكّ \"هيكس\" في أنّ عصابة مخدرات قد تكون المسؤولة عن اختطاف حبيبة \"فيكتور\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 8,
+      "episode": 6,
+      "netflix_episode_id": 81942523,
+      "nf_season": 8,
+      "nf_episode": 6,
+      "nf_title_en": "Hot Button",
+      "tmdb_name_en": "Hot Button",
+      "tmdb_air_date": "2024-11-22",
+      "ar_name": "قضية ساخنة",
+      "ar_overview": "يقود التحقيق في مقتل اثنين من الكوادر الطبية الفرقة إلى اكتشاف حملة تشهير تستهدف العاملين في عيادات الإجهاض.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 8,
+      "episode": 7,
+      "netflix_episode_id": 81942524,
+      "nf_season": 8,
+      "nf_episode": 7,
+      "nf_title_en": "Home",
+      "tmdb_name_en": "Home",
+      "tmdb_air_date": "2024-12-06",
+      "ar_name": "البيت",
+      "ar_overview": "يحمي \"ديكون\" طالبين جامعيين يلاحقهما مسلحون، ثم يشرك شرطة \"لوس أنجلوس\" في الأمر. أمّا \"غامبل\"، فتساعد \"فيكتور\" على إصلاح السيارة التي أتلفها عن طريق الخطأ.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 8,
+      "episode": 8,
+      "netflix_episode_id": 81942525,
+      "nf_season": 8,
+      "nf_episode": 8,
+      "nf_title_en": "Left Of Boom",
+      "tmdb_name_en": "Left of Boom",
+      "tmdb_air_date": "2024-12-13",
+      "ar_name": "لحظات ما قبل الانفجار",
+      "ar_overview": "تتعقب \"الفرقة 20\" شاحنة مسروقة تحمل شحنة مشعّة، ويقودها تحديد هوية ركابها إلى الشكّ في أنّ مجموعة متطرفة تقف وراء عملية السطو.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 8,
+      "episode": 9,
+      "netflix_episode_id": 81942526,
+      "nf_season": 8,
+      "nf_episode": 9,
+      "nf_title_en": "Open Season",
+      "tmdb_name_en": "Open Season",
+      "tmdb_air_date": "2025-01-31",
+      "ar_name": "موسم الصيد",
+      "ar_overview": "بعد أن يتبيّن لـ\"غامبل\" وجود تهديد يستهدف أحد عناصر \"الفرقة 20\"، تهرع لتحذير الفريق، بينما تحاول \"باول\" مساعدة صديقة قديمة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 8,
+      "episode": 10,
+      "netflix_episode_id": 81942527,
+      "nf_season": 8,
+      "nf_episode": 10,
+      "nf_title_en": "The Heights",
+      "tmdb_name_en": "The Heights",
+      "tmdb_air_date": "2025-02-07",
+      "ar_name": "المرتفعات",
+      "ar_overview": "عندما ينتهي تفتيش ذاتي في استراحة شاحنات بتبادل لإطلاق النار، تحقق \"الفرقة 20\" في الأمر لتكتشف عملية تهريب مخدرات عبر المركبات التي تستخدمها إحدى نجمات البوب في جولاتها الغنائية.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 8,
+      "episode": 11,
+      "netflix_episode_id": 81942528,
+      "nf_season": 8,
+      "nf_episode": 11,
+      "nf_title_en": "Amber",
+      "tmdb_name_en": "AMBER",
+      "tmdb_air_date": "2025-02-14",
+      "ar_name": "إنذار الاختطاف",
+      "ar_overview": "بينما يتجادل \"هيكس\" ونائبة الرئيس \"بينيت\" بشأن \"غامبل\"، يسابق فريق \"هوندو\" الزمن لإنقاذ طفلة مختطفة قبل أن يرتكب الجاني فعلًا لا يُحمد عقباه.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 8,
+      "episode": 12,
+      "netflix_episode_id": 81942529,
+      "nf_season": 8,
+      "nf_episode": 12,
+      "nf_title_en": "Deep Cover",
+      "tmdb_name_en": "Deep Cover",
+      "tmdb_air_date": "2025-02-21",
+      "ar_name": "التخفي المُحكم",
+      "ar_overview": "يخشى \"ميكو\" انكشاف مهمته السرّية عندما يتعرف إليه مخبر سابق، لكن الحظّ ينقلب لصالحه حين يزوّده الرجل بمعلومة حول عملية سطو محتملة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 8,
+      "episode": 13,
+      "netflix_episode_id": 81942530,
+      "nf_season": 8,
+      "nf_episode": 13,
+      "nf_title_en": "High Ground",
+      "tmdb_name_en": "High Ground",
+      "tmdb_air_date": "2025-02-28",
+      "ar_name": "أرض مرتفعة",
+      "ar_overview": "تصطحب \"باول\" زميلتها \"غامبل\" في نزهة جبلية لرفع معنوياتها بعد أن أُبعدت عن الميدان، لكن رحلتهما سرعان ما تتحول إلى مهمة إنقاذ عندما تعثران على امرأة حبلى تواجه الخطر.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 8,
+      "episode": 15,
+      "netflix_episode_id": 81942532,
+      "nf_season": 8,
+      "nf_episode": 15,
+      "nf_title_en": "Hostages",
+      "tmdb_name_en": "Hostages",
+      "tmdb_air_date": "2025-03-14",
+      "ar_name": "الرهائن",
+      "ar_overview": "تخرج عملية مراقبة عن مسارها عندما تتسبب جماعة مسلحة في أزمة رهائن من بينهم عناصر \"الفرقة 20\"، الذين أصبح عليهم الإيقاع بهدفهم الأصلي قبل أن تنكشف هوياتهم الحقيقية.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 8,
+      "episode": 16,
+      "netflix_episode_id": 81942533,
+      "nf_season": 8,
+      "nf_episode": 16,
+      "nf_title_en": "Hail Mary",
+      "tmdb_name_en": "Hail Mary",
+      "tmdb_air_date": "2025-04-04",
+      "ar_name": "محاولة أخيرة",
+      "ar_overview": "بعد أن يشهد \"ديكون\" اختطاف نجمي كرة قدم جامعيين على يد رجلين مقنعين، يُخطر فريق التدخل السريع بالأمر فورًا، بينما يتصالح \"هوندو\" مع قرار قريبه بالانضمام إلى مشاة البحرية.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 8,
+      "episode": 18,
+      "netflix_episode_id": 81942535,
+      "nf_season": 8,
+      "nf_episode": 18,
+      "nf_title_en": "Exploited",
+      "tmdb_name_en": "Exploited",
+      "tmdb_air_date": "2025-04-18",
+      "ar_name": "مُستغلَّة",
+      "ar_overview": "يقتحم أربعة دراجين ملهى ليليًا بحثًا عن امرأة تُدعى \"كيت\". وعندما تحقق \"الفرقة 20\" في الأمر، تكتشف أنّ منتجًا مشبوهًا ربما استدرجها إلى الخطر.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 8,
+      "episode": 19,
+      "netflix_episode_id": 81942536,
+      "nf_season": 8,
+      "nf_episode": 19,
+      "nf_title_en": "Run To Ground",
+      "tmdb_name_en": "Run to Ground",
+      "tmdb_air_date": "2025-05-02",
+      "ar_name": "مطاردة محتدمة",
+      "ar_overview": "بعد فرار ستة سجناء من سجنهم، تستعين \"الفرقة 20\" بسجلات الهاتف لتعقبهم بينما يحاول الفريق التأقلم مع تولّي نائبة الرئيس \"بينيت\" زمام القيادة بنفسها.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 8,
+      "episode": 20,
+      "netflix_episode_id": 81942537,
+      "nf_season": 8,
+      "nf_episode": 20,
+      "nf_title_en": "Devil Dog",
+      "tmdb_name_en": "Devil Dog",
+      "tmdb_air_date": "2025-05-09",
+      "ar_name": "عقيدة القتال",
+      "ar_overview": "عندما يفرّ \"أندريه\" من معسكر تدريب مشاة البحرية، يزور \"هوندو\" قاعدته للتحقيق في ادعاءات تربط قريبه بالوفاة المفاجئة لأحد زملائه الجنود.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 8,
+      "episode": 21,
+      "netflix_episode_id": 81942538,
+      "nf_season": 8,
+      "nf_episode": 21,
+      "nf_title_en": "Ride Or Die",
+      "tmdb_name_en": "Ride or Die (1)",
+      "tmdb_air_date": "2025-05-16",
+      "ar_name": "مواجهة حتى الموت",
+      "ar_overview": "بينما يتعامل \"ديكون\" مع امرأة تلاحقه، يقود تحقيق \"الفرقة 20\" في واقعة سطو على مركبة إلى مواجهة عناصرها لشبح من الماضي... يتمثل في شخص ظنّوا طويلًا أنه فارق الحياة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71790,
+      "season": 8,
+      "episode": 22,
+      "netflix_episode_id": 81942539,
+      "nf_season": 8,
+      "nf_episode": 22,
+      "nf_title_en": "Return To Base",
+      "tmdb_name_en": "Return to Base (2)",
+      "tmdb_air_date": "2025-05-16",
+      "ar_name": "العودة إلى القاعدة",
+      "ar_overview": "عندما تكتشف أنّ طائرات آلية زرعت الألغام في أنحاء المدينة، تسابق الفرقة الزمن لحماية \"لوس أنجلوس\" من خطر مميت يحدق بسكانها.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,760 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "karma-s-world-81021116",
+  "netflix_id": "81021116",
+  "netflix_title_en": "Karma's World",
+  "netflix_title_ar": "",
+  "tmdb_tv": 133620,
+  "tmdb_name": "Karma's World",
+  "tmdb_popularity": 5.9356,
+  "tmdb_genres": [
+    "Animation",
+    "Comedy",
+    "Family",
+    "Kids"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:07:01+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 40,
+    "disagree": 0,
+    "comparable": 40,
+    "pairs": 40,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 40,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 40,
+    "mapped": 40
+  },
+  "entries": [
+    {
+      "tmdb_tv": 133620,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81273800,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "I Am Karma",
+      "tmdb_name_en": "I Am Karma",
+      "tmdb_air_date": "2021-10-15",
+      "ar_name": "أنا كارما",
+      "ar_overview": "يحين اليوم الأوّل لـ\"كارما\" في المدرسة الإعدادية، وتتعرّف خلاله إلى صديقة جديدة تشاركها حبّ الموسيقى، ثمّ تلتقي بزميلة صفّ تسخر من اسمها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 133620,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81357466,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Daddy Daughter Day",
+      "tmdb_name_en": "Daddy Daughter Day",
+      "tmdb_air_date": "2021-10-15",
+      "ar_name": "يوم الأب والابنة",
+      "ar_overview": "تقع \"كارما\" في الحيرة أمام فرصة الحصول على تذاكر حفل مغنّيها المفضّل، وقضاء يومها الخاصّ مع والدها كما اعتادت… لكنّها لم تعد صغيرة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 133620,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81273804,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Hair Comes Trouble",
+      "tmdb_name_en": "Hair Comes Trouble",
+      "tmdb_air_date": "2021-10-15",
+      "ar_name": "الشَعر هو المشكلة",
+      "ar_overview": "عقب حفل مبيت مع الزميلات جعلها تشعر بالانزعاج، تفكّر \"كارما\" في تغيير قصّة شعرها… لكنّ والدتها تعلّمها كيف تحبّ شعرها المموّج كتاج الملكات.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 133620,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81273801,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Major Disaster",
+      "tmdb_name_en": "Major Disaster",
+      "tmdb_air_date": "2021-10-15",
+      "ar_name": "كارثة ميجور",
+      "ar_overview": "أثناء ممارسة لعبة الالتقاط في المتنزه، يختفي كلب \"كيز\" المفعم بالحيوية، \"ميجور\"، فتجمع \"كارما\" سكّان الحيّ للمساعدة في استعادته.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 133620,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 81273802,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "This Is for My Girls",
+      "tmdb_name_en": "This Is For My Girls",
+      "tmdb_air_date": "2021-10-15",
+      "ar_name": "هذا ما تستحقّه الفتيات",
+      "ar_overview": "تستعدّ \"كارما\" لظهورها الأوّل في غناء الراب أمام جميع طلّاب الفصل في معرض الوظائف المدرسي، لكنّ كلمات زميلها الجارحة تجعلها تشكّ في نفسها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 133620,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 81273803,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "Best Friends for Never",
+      "tmdb_name_en": "Best Friends For Never",
+      "tmdb_air_date": "2021-10-15",
+      "ar_name": "أفضل صداقة لن تدوم",
+      "ar_overview": "أثناء العمل على مشروع دراسي مع \"سويتش\"، تدرك \"كارما\" أنّها لم تكن صديقة جيّدة لـ\"وينستون\"، الذي يشعر أنّه قد تمّ استبداله.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 133620,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 81273805,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "Lost for Words",
+      "tmdb_name_en": "Lost For Words",
+      "tmdb_air_date": "2021-10-15",
+      "ar_name": "فقدان الكلمات",
+      "ar_overview": "عندما تختفي مفكّرة \"كارما\"، تكتشف أنّ طالبًا آخر قد أخذ كلماتها… فتقرّر مواجهته خلال تحدٍّ لغناء الراب.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 133620,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 81357500,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "Karma's Writer's Block",
+      "tmdb_name_en": "Karma’s Writer’s Block",
+      "tmdb_air_date": "2021-10-15",
+      "ar_name": "كارما تفقد وحي الكتابة",
+      "ar_overview": "تعلق \"كارما\" المشغولة كثيرًا في أزمة إبداع عندما تُشارك في مسابقة الشِّعر للأطفال، وذلك بعد أن تعد \"سويتش\" بمساعدتها في عرضٍ كبيرٍ.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 133620,
+      "season": 1,
+      "episode": 9,
+      "netflix_episode_id": 81357501,
+      "nf_season": 1,
+      "nf_episode": 9,
+      "nf_title_en": "Do the Write Thing",
+      "tmdb_name_en": "Do The Write Thing",
+      "tmdb_air_date": "2021-10-15",
+      "ar_name": "اكتبي لتحقيق الفوز",
+      "ar_overview": "أخيرًا يتمّ الإعلان عن الفائز في مسابقة الشِّعر للأطفال! لكنّ النتيجة تُشعر \"كارما\" بأنّها فاشلة… إلى أن تتعلّم درسًا قيّمًا من \"كيز\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 133620,
+      "season": 1,
+      "episode": 10,
+      "netflix_episode_id": 81357502,
+      "nf_season": 1,
+      "nf_episode": 10,
+      "nf_title_en": "Switch's Secret",
+      "tmdb_name_en": "Switch’s Secret",
+      "tmdb_air_date": "2021-10-15",
+      "ar_name": "سرّ سويتش",
+      "ar_overview": "تكتشف \"كارما\" و\"وينستون\" و\"كيز\" موهبة \"سويتش\" السرّية، التي يصعب عليها إخبار والديها بحقيقة مشاعرها حيال أدائها في العرض القادم.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 133620,
+      "season": 1,
+      "episode": 11,
+      "netflix_episode_id": 81357503,
+      "nf_season": 1,
+      "nf_episode": 11,
+      "nf_title_en": "The Hippity and the Hop",
+      "tmdb_name_en": "The Hippity And The Hop",
+      "tmdb_air_date": "2021-10-15",
+      "ar_name": "متعة الهيب هوب",
+      "ar_overview": "قبل عرض المواهب الذي تقيمه المدرسة، تُعيَّن \"كارما\" قائدةً لفريق هيب هوب لم تكن تتوقعه… لكنها سرعان ما تبدأ بالقلق حول نظرة الآخرين لفريقها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 133620,
+      "season": 1,
+      "episode": 12,
+      "netflix_episode_id": 81357504,
+      "nf_season": 1,
+      "nf_episode": 12,
+      "nf_title_en": "Freestyle Knockout",
+      "tmdb_name_en": "Freestyle Knockout",
+      "tmdb_air_date": "2021-10-15",
+      "ar_name": "البرنامج المفضّل",
+      "ar_overview": "يدعو أحد عروض الارتجال الشهيرة \"كارما\" للمشاركة في مسابقة، فتشكّل فريقًا موسيقيًّا للراب مع \"كراش\"، لكنّها تجد نفسها تحاول تقليد المنافسين.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 133620,
+      "season": 1,
+      "episode": 13,
+      "netflix_episode_id": 81357505,
+      "nf_season": 1,
+      "nf_episode": 13,
+      "nf_title_en": "Legend of the Lost Lyrics, Part 1",
+      "tmdb_name_en": "Legend Of The Lost Lyrics, Part 1",
+      "tmdb_air_date": "2021-10-15",
+      "ar_name": "أسطورة القصيدة المفقودة جزء 1",
+      "ar_overview": "في سبيل إنقاذ متجر الأسطوانات من الإغلاق، تنطلق \"كارما\" و\"وينستون\" و\"سويتش\" في رحلة للعثور على الكنز المخبّأ داخل الحيّ.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 133620,
+      "season": 1,
+      "episode": 14,
+      "netflix_episode_id": 81357506,
+      "nf_season": 1,
+      "nf_episode": 14,
+      "nf_title_en": "Legend of the Lost Lyrics, Part 2",
+      "tmdb_name_en": "Legend Of The Lost Lyrics, Part 2",
+      "tmdb_air_date": "2021-10-15",
+      "ar_name": "أسطورة القصيدة المفقودة جزء 2",
+      "ar_overview": "يستمرّ البحث عن الكنز بينما تحاول \"كارما\" ورفيقاها و\"كيز\" الحصول على دليل مهمّ من السيّد \"سينغال\". ولاحقًا، تقابل \"كارما\" وجهًا مألوفًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 133620,
+      "season": 1,
+      "episode": 15,
+      "netflix_episode_id": 81357507,
+      "nf_season": 1,
+      "nf_episode": 15,
+      "nf_title_en": "The Final Showdown",
+      "tmdb_name_en": "The Final Showdown",
+      "tmdb_air_date": "2021-10-15",
+      "ar_name": "التحدّي الأخير",
+      "ar_overview": "تتحوّل \"كارما\" و\"كراش\" من فريق واحد إلى متنافسيَن في مسابقة غناء الراب، لكنها تضع خطّة لاستغلال الظهور تحت الأضواء في إنقاذ متجر الأسطوانات.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 133620,
+      "season": 2,
+      "episode": 1,
+      "netflix_episode_id": 81357480,
+      "nf_season": 2,
+      "nf_episode": 1,
+      "nf_title_en": "Karma Goes to Work",
+      "tmdb_name_en": "Karma Goes To Work",
+      "tmdb_air_date": "2022-03-10",
+      "ar_name": "كارما تذهب إلى العمل",
+      "ar_overview": "تبدأ \"كارما\" وظيفة جديدة في استوديو تسجيل مع \"ليدي كيه\"، لكنّها تتشتّت عن مهامّها حين تنشر \"جايلا\" و\"تايلا\" عدّة تحدّيات راب على الإنترنت.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 133620,
+      "season": 2,
+      "episode": 2,
+      "netflix_episode_id": 81357494,
+      "nf_season": 2,
+      "nf_episode": 2,
+      "nf_title_en": "We Dance Full Out",
+      "tmdb_name_en": "We Dance Full Out",
+      "tmdb_air_date": "2022-03-17",
+      "ar_name": "نحن نرقص بكلّ طاقتنا",
+      "ar_overview": "حين تتفوّه \"كاري\" بتعليقات جارحة حول \"سويتش\" بعد تجربة أداء في الرقص، تشكّل \"كارما\" و\"سويتش\" فريقًا لتحدّي \"كاري\" وفريقها في معركة رقص.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 133620,
+      "season": 2,
+      "episode": 3,
+      "netflix_episode_id": 81357490,
+      "nf_season": 2,
+      "nf_episode": 3,
+      "nf_title_en": "Love What You Love",
+      "tmdb_name_en": "Love What You Love",
+      "tmdb_air_date": "2022-03-24",
+      "ar_name": "أحبّ ما تحبّ!",
+      "ar_overview": "بعدما يسخر أصدقاؤها من مغنٍّ مفضّل لديها، تخفي \"كارما\" مشاعرها الحقيقية… إلى أن تلتقي بعاشق متحمّس لهذا المغنّي يعلّمها أن تحبّ ما تحبّه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 133620,
+      "season": 2,
+      "episode": 4,
+      "netflix_episode_id": 81357482,
+      "nf_season": 2,
+      "nf_episode": 4,
+      "nf_title_en": "Home Sweet Scone",
+      "tmdb_name_en": "Home Sweet Scone",
+      "tmdb_air_date": "2022-03-31",
+      "ar_name": "الكعك الأفضل في المدينة",
+      "ar_overview": "تكتب صحيفة عن كعكات الطاهي \"سكوت\" البنفسجية، فتكتظّ \"هانسبري هايتس\" بوافدين وقحين… أتستطيع \"كارما\" وأصدقاؤها تعليمهم كيف يبدون بعض الاحترام؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 133620,
+      "season": 2,
+      "episode": 5,
+      "netflix_episode_id": 81357483,
+      "nf_season": 2,
+      "nf_episode": 5,
+      "nf_title_en": "Winston's Worries",
+      "tmdb_name_en": "Winston’s Worries",
+      "tmdb_air_date": "2022-04-07",
+      "ar_name": "هموم وينستون",
+      "ar_overview": "يعتزم \"وينستون\" جعل عيد ميلاد جدّته مميّزًا، لكنّه يتوتّر وهو يحاول تصوير مقطع فيديو لتكريمها… أتتمكّن \"كارما\" من مساعدته للتحدّث عن الأمر؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 133620,
+      "season": 2,
+      "episode": 6,
+      "netflix_episode_id": 81357486,
+      "nf_season": 2,
+      "nf_episode": 6,
+      "nf_title_en": "Rhyme O' Clock News",
+      "tmdb_name_en": "Rhyme O’ Clock News",
+      "tmdb_air_date": "2022-04-14",
+      "ar_name": "المنظومة الإيقاعية لأخبار الساعة",
+      "ar_overview": "تقدّم \"كارما\" و\"سويتش\" و\"وينستون\" تقريرًا بطريقة الهيب هوب عن أخبار الحيّ… ولكن حين تنفد الأحداث التي يمكن تغطيتها، تتلاعب \"كارما\" بالحقيقة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 133620,
+      "season": 2,
+      "episode": 7,
+      "netflix_episode_id": 81357484,
+      "nf_season": 2,
+      "nf_episode": 7,
+      "nf_title_en": "Karma for President",
+      "tmdb_name_en": "Karma For President",
+      "tmdb_air_date": "2022-04-21",
+      "ar_name": "كارما تترشّح للرئاسة",
+      "ar_overview": "تترشّح \"كارما\" لرئاسة مدرسة \"بيتش تري\" الإعدادية لمدّة أسبوع، وسرعان ما تجد نفسها تقبل بمساعدة العديد من الأشخاص… فكيف ستتمكن من فعل كل ذلك؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 133620,
+      "season": 2,
+      "episode": 8,
+      "netflix_episode_id": 81357493,
+      "nf_season": 2,
+      "nf_episode": 8,
+      "nf_title_en": "Let the Good Times Grow",
+      "tmdb_name_en": "Let The Good Times Grow",
+      "tmdb_air_date": "2022-04-28",
+      "ar_name": "أنقِذوا الحديقة!",
+      "ar_overview": "عندما يهدّد بناء متجر تجاري جديد يُدعى \"ميغا مارت\" بتدمير حديقة الحيّ، تأتي \"كارما\" ووالدتها بخطّة… وأغنية لإنقاذها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 133620,
+      "season": 3,
+      "episode": 1,
+      "netflix_episode_id": 81357487,
+      "nf_season": 3,
+      "nf_episode": 1,
+      "nf_title_en": "Fancy Footwork",
+      "tmdb_name_en": "Fancy Footwork",
+      "tmdb_air_date": "2022-07-07",
+      "ar_name": "حركات بارعة",
+      "ar_overview": "تضطلع \"كارما\" و\"وينستون\" بأعمال في أرجاء الحيّ لشراء زوجي حذاء \"روكيتس\" جديدين… ولكن كدّهما يعود عليهما بمال يكفي لشراء واحد فقط.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 133620,
+      "season": 3,
+      "episode": 2,
+      "netflix_episode_id": 81357488,
+      "nf_season": 3,
+      "nf_episode": 2,
+      "nf_title_en": "Sneakerheads",
+      "tmdb_name_en": "Sneakerheads",
+      "tmdb_air_date": "2022-07-07",
+      "ar_name": "الشغف بالأحذية الرياضية",
+      "ar_overview": "عندما ترسم \"كارما\" و\"وينستون\" و\"سويتش\" لوحات لمشروع الرسم، يجرّب \"وينستون\" شيئًا مختلفًا… وتتعلّم \"كارما\" أن تكون متفتّحة العقل.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 133620,
+      "season": 3,
+      "episode": 3,
+      "netflix_episode_id": 81506079,
+      "nf_season": 3,
+      "nf_episode": 3,
+      "nf_title_en": "Schoolyard Showdown",
+      "tmdb_name_en": "Schoolyard Showdown",
+      "tmdb_air_date": "2022-07-07",
+      "ar_name": "مواجهة في ساحة المدرسة",
+      "ar_overview": "يقع سوء تفاهم في الملعب يثير الغضب ويولّد جمرة من الانفعالات المحتدمة… تُرى أتستطيع \"كارما\" و\"كراش\" التكاتف لمنع شجار \"وينستون\" و\"كريستوفر\"؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 133620,
+      "season": 3,
+      "episode": 4,
+      "netflix_episode_id": 81357492,
+      "nf_season": 3,
+      "nf_episode": 4,
+      "nf_title_en": "The Go Girls",
+      "tmdb_name_en": "The Go Girls",
+      "tmdb_air_date": "2022-07-07",
+      "ar_name": "ذا غو غيرلز",
+      "ar_overview": "بعدما تكوّن \"كارما\" فرقة فتيات، تشعر بالغيرة والوحدة حين تخطف عضوة جديدة الأضواء… لكنّها تتعلّم كيف تتقاسم التألّق والشهرة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 133620,
+      "season": 3,
+      "episode": 5,
+      "netflix_episode_id": 81506081,
+      "nf_season": 3,
+      "nf_episode": 5,
+      "nf_title_en": "School Spies",
+      "tmdb_name_en": "School Spies",
+      "tmdb_air_date": "2022-07-07",
+      "ar_name": "جواسيس المدرسة",
+      "ar_overview": "تؤسس \"كاري\" و\"كارما\" ناديين لهما، وتسعى كل واحدة لإثبات أفضلية ناديها، إلى أن تكتشف \"كارما\" سرًا كبيرًا. فهل يجب أن تخفيه أو تشاركه الآخرين؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 133620,
+      "season": 3,
+      "episode": 6,
+      "netflix_episode_id": 81357491,
+      "nf_season": 3,
+      "nf_episode": 6,
+      "nf_title_en": "Abuelita's Protest",
+      "tmdb_name_en": "Abuelita's Protest",
+      "tmdb_air_date": "2022-07-07",
+      "ar_name": "احتجاج الجدّة",
+      "ar_overview": "بعد معاملة \"دونا ماريا\" بشكل غير عادل خلال ليلة القصص في الحيّ، يستعدّ \"وينستون\" و\"كارما\" للتظاهر… لكنهما يدركان وجود طرق أخرى لإحداث تغيير.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 133620,
+      "season": 3,
+      "episode": 7,
+      "netflix_episode_id": 81506078,
+      "nf_season": 3,
+      "nf_episode": 7,
+      "nf_title_en": "Friendship In a Flash",
+      "tmdb_name_en": "Friendship In a Flash",
+      "tmdb_air_date": "2022-07-07",
+      "ar_name": "صداقة سريعة",
+      "ar_overview": "يتسبّب مشروع للصفّ في إقران \"كارما\" مع صديقة جديدة ظريفة تتعثّر في القراءة، وتحاول \"كارما\" فعل كلّ شيء حتى تتعلّم أنّ هناك طرقًا للعمل معًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 133620,
+      "season": 3,
+      "episode": 8,
+      "netflix_episode_id": 81506080,
+      "nf_season": 3,
+      "nf_episode": 8,
+      "nf_title_en": "Moms On Strike",
+      "tmdb_name_en": "Moms On Strike",
+      "tmdb_air_date": "2022-07-07",
+      "ar_name": "أمّهات ثائرات",
+      "ar_overview": "حين يرفض الأبناء القيام بالأعمال المنزلية، تُضرب الأمّهات. والآن، يتعيّن على \"كارما\" و\"كيز\" فعل كلّ شيء بنفسيهما وإظهار تقديرهما لوالدتهما.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 133620,
+      "season": 3,
+      "episode": 9,
+      "netflix_episode_id": 81357481,
+      "nf_season": 3,
+      "nf_episode": 9,
+      "nf_title_en": "Brotherly Love",
+      "tmdb_name_en": "Brotherly Love",
+      "tmdb_air_date": "2022-07-07",
+      "ar_name": "حُبّ أخوي",
+      "ar_overview": "عندما تحاول \"كارما\" كتابة أغنية لليلة الغناء المفتوح، تنزعج من تصرّفات \"كيز\" الغريبة… لكن شيئًا مفاجئًا يجبرهما على الترابط والتعاون معًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 133620,
+      "season": 4,
+      "episode": 1,
+      "netflix_episode_id": 81506077,
+      "nf_season": 4,
+      "nf_episode": 1,
+      "nf_title_en": "Karma's Biggest Fan",
+      "tmdb_name_en": "Karma's Biggest Fan",
+      "tmdb_air_date": "2022-09-22",
+      "ar_name": "أكبر معجبة بكارما",
+      "ar_overview": "تلتقي \"كارما\" بـ\"نيها\"، أكبر معجباتها، والتي تتلهف لإجراء مقابلة معها... فتدرك \"كارما\" المنزعجة، بعد عدم تجاوبها مع \"نيها\"، قوة أن تكون قدوة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 133620,
+      "season": 4,
+      "episode": 2,
+      "netflix_episode_id": 81357485,
+      "nf_season": 4,
+      "nf_episode": 2,
+      "nf_title_en": "Keys, the Inventor",
+      "tmdb_name_en": "Keys, the Inventor",
+      "tmdb_air_date": "2022-09-22",
+      "ar_name": "كيز المخترع",
+      "ar_overview": "عندما يذهب \"كيز\" إلى معرض الاختراعات ليستعرض اختراعاته، تثير استياءه كلمات قاسية من رجل.... لذا، تريه عائلته أن بمقدوره أن يصبح أي شيء يريد.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 133620,
+      "season": 4,
+      "episode": 3,
+      "netflix_episode_id": 81506083,
+      "nf_season": 4,
+      "nf_episode": 3,
+      "nf_title_en": "The Big Stink",
+      "tmdb_name_en": "The Big Stink",
+      "tmdb_air_date": "2022-09-22",
+      "ar_name": "الرائحة الكريهة",
+      "ar_overview": "يعج المركز المجتمعي بالنشاط... إلى أن تدفع رائحةٌ الجميع للهروب! فهل تستطيع \"كارما\" إقناع الحي بمساعدتها في التخلص من هذه الرائحة؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 133620,
+      "season": 4,
+      "episode": 4,
+      "netflix_episode_id": 81506082,
+      "nf_season": 4,
+      "nf_episode": 4,
+      "nf_title_en": "Switch That Beat",
+      "tmdb_name_en": "Switch That Beat",
+      "tmdb_air_date": "2022-09-22",
+      "ar_name": "سويتش والإيقاع",
+      "ar_overview": "عندما تشتري \"سويتش\" منسق أغان، تتحمس \"كارما\" لتأليف أغان جديدة معها، لكنها تنسى أن تُظهر لـ\"سويتش\" مدى امتنانها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 133620,
+      "season": 4,
+      "episode": 5,
+      "netflix_episode_id": 81357489,
+      "nf_season": 4,
+      "nf_episode": 5,
+      "nf_title_en": "Family Feud",
+      "tmdb_name_en": "Family Feud",
+      "tmdb_air_date": "2022-09-22",
+      "ar_name": "نزاع عائلي",
+      "ar_overview": "تلاحظ \"كارما\"، بعد أن تتحدث مع \"سويتش\"، أن والديها يتجادلان، وتخشى أن عائلتها قد تكون في طور الانهيار... لكنها تحاول أن تواري قلقها عن الجميع.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 133620,
+      "season": 4,
+      "episode": 6,
+      "netflix_episode_id": 81506084,
+      "nf_season": 4,
+      "nf_episode": 6,
+      "nf_title_en": "Save the Center, Part 1",
+      "tmdb_name_en": "Save the Center, Part 1",
+      "tmdb_air_date": "2022-09-22",
+      "ar_name": "إنقاذ المركز، جزء 1",
+      "ar_overview": "في ظل حاجة المركز إلى إصلاحات، تتدخل نجمة موسيقية وفي جعبتها خطط كبيرة لإنقاذه... وتسجل أغنية مع \"كارما\"... فهل مثالية وعودها من نسج الخيال؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 133620,
+      "season": 4,
+      "episode": 7,
+      "netflix_episode_id": 81506085,
+      "nf_season": 4,
+      "nf_episode": 7,
+      "nf_title_en": "Save the Center, Part 2",
+      "tmdb_name_en": "Save the Center, Part 2",
+      "tmdb_air_date": "2022-09-22",
+      "ar_name": "إنقاذ المركز، جزء 2",
+      "ar_overview": "يتشوق الحي إلى \"ناطحة السحاب الخارقة\"! لكن تخشى \"كارما\" أن مواجهة \"سيسي\" بشأن أغنيتها ستفسد كل شيء.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 133620,
+      "season": 4,
+      "episode": 8,
+      "netflix_episode_id": 81506086,
+      "nf_season": 4,
+      "nf_episode": 8,
+      "nf_title_en": "Save the Center, Part 3",
+      "tmdb_name_en": "Save the Center, Part 3",
+      "tmdb_air_date": "2022-09-22",
+      "ar_name": "إنقاذ المركز، جزء 3",
+      "ar_overview": "بينما تعمل \"سيسي\" على إفساد حفل جمع تبرعات \"مدينتنا\"، الذي يهدف لإنقاذ المركز، تدرك \"كارما\" أن هناك طرقًا أخرى للمحافظة على روح المجتمع.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,542 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "mighty-express-81033141",
+  "netflix_id": "81033141",
+  "netflix_title_en": "Mighty Express",
+  "netflix_title_ar": "",
+  "tmdb_tv": 110317,
+  "tmdb_name": "Mighty Express",
+  "tmdb_popularity": 2.6553,
+  "tmdb_genres": [
+    "Kids",
+    "Animation"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:07:08+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 28,
+    "disagree": 0,
+    "comparable": 28,
+    "pairs": 28,
+    "method": "english_title"
+  },
+  "stats": {
+    "to_fill": 28,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 44,
+    "mapped": 28
+  },
+  "entries": [
+    {
+      "tmdb_tv": 110317,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81250568,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Great Nate Chase",
+      "tmdb_name_en": "Great Nate Chase",
+      "tmdb_air_date": "2020-09-22",
+      "ar_name": "مطاردة نيت العظيمة",
+      "ar_overview": "توصل \"فاي الريفية\" \"خنازير البوب\" إلى عرضها المُقام في ملاهي البلدة، لكنها ستحتاج إلى مساعدة \"نيت الناقل\" للتعامل مع \"ملف البريمة\" بشكل آمن.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 110317,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81250569,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Super Nate",
+      "tmdb_name_en": "Super Nate",
+      "tmdb_air_date": "2020-09-22",
+      "ar_name": "نيت الخارق",
+      "ar_overview": "الجميع يعشقون مجلّة \"القطار الخارق\"… ولكن هل هناك أحد أفضل من \"نيت\" لتوصيل أحدث إصدار إلى \"محطة المدرسة\" في موعده من أجل وقت القصّة؟",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 110317,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81250570,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Bat Cave Tunnel",
+      "tmdb_name_en": "Bat Cave Tunnel",
+      "tmdb_air_date": "2020-09-22",
+      "ar_name": "نفق كهف الخفافيش",
+      "ar_overview": "تحتاج \"قطار الركاب بيني\" إلى المساعدة للتغلب على خوفها من الخفافيش كي توصل الأطفال إلى المخيّم في الموعد للاستمتاع بحلوى المخيّم وقت الغروب.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 110317,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81250573,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Liza Live",
+      "tmdb_name_en": "Liza Live",
+      "tmdb_air_date": "2020-09-22",
+      "ar_name": "لايزا والحفل الغنائي",
+      "ar_overview": "هل تصل مجموعة الطبول اللامعة الخاصّة بالمهندسة \"لايزا\" بأمان إلى حفلها المذهل في \"المحطة الرئيسية\"؟ إن تولّى \"الميكانيكي مايلو\" هذه المهمّة!",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 110317,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 81250574,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "How the Ball Bounces",
+      "tmdb_name_en": "How the Ball Bounces",
+      "tmdb_air_date": "2020-09-22",
+      "ar_name": "فوضى الكرات",
+      "ar_overview": "يُوصل \"فليكر\" شحنةً من كرات الشاطئ في أوّل مهمّة له، ويتعلّم أنّه إذا ما اقترف خطأً ما، فلديه أصدقاء يقدّمون له يد العون.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 110317,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 81250575,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "Toppling Tower",
+      "tmdb_name_en": "Toppling Tower",
+      "tmdb_air_date": "2020-09-22",
+      "ar_name": "انهيار البرج الشاهق",
+      "ar_overview": "يتولّى \"بروك البنّاء\" مسؤولية إنشاء برج \"المحطة الرئيسية\" الجديد، لكن كل قطار لديه فكرة تصميم مختلفة… فكيف يمكن إرضاء الجميع؟",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 110317,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 81250576,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "Pop Stars",
+      "tmdb_name_en": "Pop Stars",
+      "tmdb_air_date": "2020-09-22",
+      "ar_name": "في انتظار الفشار",
+      "ar_overview": "تحمل \"فاي\" فشار مزرعة \"كلاي\" و\"ماي\" اللذيذ المقرمش استعدادًا لليلة مشاهدة الأفلام، وليس عليها سوى تفادي طيور الإوزّ المزعجة التي تريد تذوقه.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 110317,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 81250577,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "Donutty Day",
+      "tmdb_name_en": "Donutty Day",
+      "tmdb_air_date": "2020-09-22",
+      "ar_name": "كعكة الدونات العملاقة",
+      "ar_overview": "لكل شخص كعكة دونات مفضّلة إليه، إما بالسكر أو الهلام أو الشوكولاتة... لكن بلدة القضبان تحتاج إلى كعكة عملاقة لتوضع أعلى متجر الدونات الجديد.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 110317,
+      "season": 1,
+      "episode": 9,
+      "netflix_episode_id": 81250578,
+      "nf_season": 1,
+      "nf_episode": 9,
+      "nf_title_en": "Let It Ride",
+      "tmdb_name_en": "Let It Ride",
+      "tmdb_air_date": "2020-09-22",
+      "ar_name": "لندعها تمضي",
+      "ar_overview": "يخاف خبير القضبان \"نيرو\" من الأفعوانيات… تُرى هل يعتاد عليها ويحبّها بعدما يُساعد في نقل سكك جديدة من أجل جولة \"مايلو\" المثيرة؟",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 110317,
+      "season": 1,
+      "episode": 10,
+      "netflix_episode_id": 81250579,
+      "nf_season": 1,
+      "nf_episode": 10,
+      "nf_title_en": "Nate's Fright Night",
+      "tmdb_name_en": "Nate's Fright Night",
+      "tmdb_air_date": "2020-09-22",
+      "ar_name": "ليلة نيت المرعبة",
+      "ar_overview": "يأتي \"القطار الشبح\" المسكون في كل عيد هالوين من أجل الحلوى، وينتاب \"نيت\" الذعر حين يعتقد أنّ زيّ \"فليكر\" المتميّز هو الشبح بالفعل.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 110317,
+      "season": 2,
+      "episode": 1,
+      "netflix_episode_id": 81251300,
+      "nf_season": 2,
+      "nf_episode": 1,
+      "nf_title_en": "Chug-a-Love Day",
+      "tmdb_name_en": "Chug-a-Love Day",
+      "tmdb_air_date": "2021-02-02",
+      "ar_name": "عيد المحبّة",
+      "ar_overview": "ترغب \"ماندي بريد\" في توصيل بطاقات عيد المحبّة بنفسها إلى جميع سكّان البلدة، لكنّها تُدرك أنّ الأمور تصبح أسهل حين تتلقّى المساعدة من صديق.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 110317,
+      "season": 2,
+      "episode": 2,
+      "netflix_episode_id": 81251306,
+      "nf_season": 2,
+      "nf_episode": 2,
+      "nf_title_en": "Oink-a-Palooza",
+      "tmdb_name_en": "Oink-a-Palooza",
+      "tmdb_air_date": "2021-02-02",
+      "ar_name": "مهرجان أوينكابالوزا",
+      "ar_overview": "هل تصل فرقة \"خنازير البوب\"، وهي الأروع في \"بلدة القضبان\"، لعرضها في الوقت المحدّد وتقدّم رقصتها الجديدة؟ يمكن لـ\"فاي الريفية\" إنقاذ الموقف!",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 110317,
+      "season": 2,
+      "episode": 3,
+      "netflix_episode_id": 81251307,
+      "nf_season": 2,
+      "nf_episode": 3,
+      "nf_title_en": "The Treasure of King Toot",
+      "tmdb_name_en": "The Treasure of King Toot",
+      "tmdb_air_date": "2021-02-02",
+      "ar_name": "كنز الملك توت",
+      "ar_overview": "يجد \"بروك البنّاء\" و\"نيكو\" خريطة كنز، ويتّبعان الأدلّة إلى داخل \"الجبل الجليل\" للبحث عن عربة القطار الذهبية للملك \"تووت\" الأسطوري.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 110317,
+      "season": 2,
+      "episode": 4,
+      "netflix_episode_id": 81251304,
+      "nf_season": 2,
+      "nf_episode": 4,
+      "nf_title_en": "Octopus Express",
+      "tmdb_name_en": "Octopus Express",
+      "tmdb_air_date": "2021-02-02",
+      "ar_name": "مهمّة توصيل الأخطبوط",
+      "ar_overview": "يجب على \"فاي الريفية\" الذهاب إلى \"محطة الشاطئ\" على الفور لإعادة أخطبوط صغير مفقود إلى والديه قبل أن تتسرّب المياه بأكملها من حوضه.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 110317,
+      "season": 2,
+      "episode": 5,
+      "netflix_episode_id": 81251305,
+      "nf_season": 2,
+      "nf_episode": 5,
+      "nf_title_en": "Get That Goat",
+      "tmdb_name_en": "Get That Goat",
+      "tmdb_air_date": "2021-02-02",
+      "ar_name": "مهمّة إحضار الماعز",
+      "ar_overview": "استعدّوا للقصاصات… إنّه عيد ميلاد \"غوتي الماعز\"! لكنّ الماعز المفضّل في البلدة يختفي قبل موعد حفلته، وعلى \"فاي الريفية\" أن تعثر عليه.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 110317,
+      "season": 2,
+      "episode": 6,
+      "netflix_episode_id": 81251301,
+      "nf_season": 2,
+      "nf_episode": 6,
+      "nf_title_en": "Milosaurus",
+      "tmdb_name_en": "Milosaurus",
+      "tmdb_air_date": "2021-02-02",
+      "ar_name": "مايلوسوروس",
+      "ar_overview": "\"معرض الديناصور\" الجديد لـ \"نيكو\" هو أحدث إضافة إلى \"محطة المتحف\"، وعلى \"الميكانيكي مايلو\" نقل عظمة \"تي ركس\" عملاقة من أجل الافتتاح الكبير.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 110317,
+      "season": 2,
+      "episode": 7,
+      "netflix_episode_id": 81251302,
+      "nf_season": 2,
+      "nf_episode": 7,
+      "nf_title_en": "Brock's Beam Scheme",
+      "tmdb_name_en": "Brock's Beam Scheme",
+      "tmdb_air_date": "2021-02-02",
+      "ar_name": "بروك والدعامات",
+      "ar_overview": "يجب على \"بروك البنّاء\" استخدام مهاراته في مهمّة إصلاح طارئة لجسر انكسر أثناء نقل \"قطار الركاب بيني\" للأطفال لحضور يوم الممتلكات في المدرسة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 110317,
+      "season": 2,
+      "episode": 8,
+      "netflix_episode_id": 81251303,
+      "nf_season": 2,
+      "nf_episode": 8,
+      "nf_title_en": "Balloon Hullabaloo",
+      "tmdb_name_en": "Balloon Hullabaloo",
+      "tmdb_air_date": "2021-02-02",
+      "ar_name": "بالونات مثيرة للجلبة",
+      "ar_overview": "يتولّى \"فليكر\" أخيرًا مهمّة كبرى بنفسه… ولكن هل تكون البالونات الكبيرة التي عليه أن ينقلها أكبر ممّا يمكن لهذا القطار الصغير تحمّله؟",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 110317,
+      "season": 3,
+      "episode": 1,
+      "netflix_episode_id": 81269456,
+      "nf_season": 3,
+      "nf_episode": 1,
+      "nf_title_en": "Rocket & Roll",
+      "tmdb_name_en": "Rocket & Roll",
+      "tmdb_air_date": "2021-04-13",
+      "ar_name": "قطار صاروخي السرعة",
+      "ar_overview": "يُكلّف \"مايلو\" بمهمّتي إصلاح وعليه إنجازهما في يوم واحد فقط… فهل حصوله على محرّك صاروخي سيجعله ينهيهما أسرع أم سيثير مزيدًا من المشاكل فحسب؟",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 110317,
+      "season": 3,
+      "episode": 2,
+      "netflix_episode_id": 81269455,
+      "nf_season": 3,
+      "nf_episode": 2,
+      "nf_title_en": "Freight Nate's Achoo-choo",
+      "tmdb_name_en": "Freight Nate's Achoo-choo",
+      "tmdb_air_date": "2021-04-13",
+      "ar_name": "عطسات بسبب نيت الناقل",
+      "ar_overview": "يحتاج \"كلاي\" و\"ماي\" للمزيد من الملح والفلفل لطبختهما اللذيذة، لكن على \"نيت\" أن يتوقف عن العطس لنقل الشُحنة في الوقت المناسب لأجل يوم النزهة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 110317,
+      "season": 3,
+      "episode": 3,
+      "netflix_episode_id": 81269462,
+      "nf_season": 3,
+      "nf_episode": 3,
+      "nf_title_en": "Knight Time",
+      "tmdb_name_en": "Knight Time",
+      "tmdb_air_date": "2021-04-13",
+      "ar_name": "وقت تسليم الفارس",
+      "ar_overview": "يطارد \"نيت\" و\"نيرو\" درعًا ملمّعًا حديثًا لمحطّة المتحف بعد أن تستخدمه بعض الفئران المحبّة للجبن لمحاولة الحصول على وجبتها الخفيفة التالية.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 110317,
+      "season": 3,
+      "episode": 4,
+      "netflix_episode_id": 81269461,
+      "nf_season": 3,
+      "nf_episode": 4,
+      "nf_title_en": "Offline Zipline",
+      "tmdb_name_en": "Offline Zipline",
+      "tmdb_air_date": "2021-04-13",
+      "ar_name": "المزلق المعطّل",
+      "ar_overview": "أصبح \"فليكر\" أخيرًا كبيرًا بما يكفي لركوب مزلق مخيم \"إتشيني\"… ولكن عندما يعلق في الجوّ، يتعيّن على \"مايلو\" أن يشقّ طريقه إليه لإنقاذه.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 110317,
+      "season": 3,
+      "episode": 5,
+      "netflix_episode_id": 81269460,
+      "nf_season": 3,
+      "nf_episode": 5,
+      "nf_title_en": "Delivery Dilemma",
+      "tmdb_name_en": "Delivery Dilemma",
+      "tmdb_air_date": "2021-04-13",
+      "ar_name": "معضلة التوصيل",
+      "ar_overview": "بعد تبديل شحنتيهما، تُنقل عصيّ القفز إلى المزرعة، وعلف الحيوانات إلى فسحة المدرسة… لذلك يبذل \"ريد\" و\"فاي\" قصارى جهدهما لإصلاح الفوضى بسرعة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 110317,
+      "season": 3,
+      "episode": 6,
+      "netflix_episode_id": 81269457,
+      "nf_season": 3,
+      "nf_episode": 6,
+      "nf_title_en": "Sticky Situation",
+      "tmdb_name_en": "Sticky Situation",
+      "tmdb_air_date": "2021-04-13",
+      "ar_name": "موقف لزج",
+      "ar_overview": "يبذل \"نيت\" و\"نيرو\" قصارى جهدهما لتفادي إثارة الفوضى في السكك الحديدية بينما يوصلان براميل شراب القيقب اللزج إلى حفل البان كيك في البلدة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 110317,
+      "season": 3,
+      "episode": 7,
+      "netflix_episode_id": 81269458,
+      "nf_season": 3,
+      "nf_episode": 7,
+      "nf_title_en": "Nate's Crushing It",
+      "tmdb_name_en": "Nate's Crushing It",
+      "tmdb_air_date": "2021-04-13",
+      "ar_name": "نيت محطّم الصخور",
+      "ar_overview": "بمساعدة عربة \"نيت\" الساحقة، على \"بيني\" نقل قالب جليد كبير إلى الشاطئ كي يتغلّب الجميع على الحرّ باستخدام بعض أقماع الثلج.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 110317,
+      "season": 3,
+      "episode": 8,
+      "netflix_episode_id": 81269459,
+      "nf_season": 3,
+      "nf_episode": 8,
+      "nf_title_en": "Mystery of the Missing Wood",
+      "tmdb_name_en": "Mystery of the Missing Wood",
+      "tmdb_air_date": "2021-04-13",
+      "ar_name": "لغز الخشب المفقود",
+      "ar_overview": "سيتعيّن على \"مايلو\" و\"نيرو\" لعب دور المحقّق للإيقاع بالجاني الذي يقضم قطع الخشب من قضبان القطار في جميع أنحاء المدينة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 110317,
+      "season": 4,
+      "episode": 8,
+      "netflix_episode_id": 81462304,
+      "nf_season": 4,
+      "nf_episode": 4,
+      "nf_title_en": "Clank! / Milo Reaches for the Stars",
+      "tmdb_name_en": "Milo Reaches for the Stars",
+      "tmdb_air_date": "2021-07-27",
+      "ar_name": "احذر القوّة المغناطيسية! \\ مايلو يصل إلى النجوم",
+      "ar_overview": "يعلق \"مايلو\" بجسر معدني بسبب مغناطيس \"نيكو\" الضخم، فيما يتعيّن على \"مايلو\" تسليم تلسكوب كبير ليتسنّى للجميع رؤية مذنّب نادر يضيء سماء الليل.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 110317,
+      "season": 7,
+      "episode": 1,
+      "netflix_episode_id": 81335384,
+      "nf_season": 7,
+      "nf_episode": 1,
+      "nf_title_en": "Mighty Express: Pirate Trains Ahoy!",
+      "tmdb_name_en": "Mighty Express: Pirate Trains Ahoy!",
+      "tmdb_air_date": "2022-08-29",
+      "ar_name": "مايتي إكسبرس: مرحبًا بالقطارات القراصنة!",
+      "ar_overview": "أثناء توصيل سفينة قراصنة إلى \"محطّة المتحف\"، يجد فريق \"مايتي إكسبرس\" خريطة كنز تقود إلى كهف سرّي خاصّ بقرصان قطارات أسطوري.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

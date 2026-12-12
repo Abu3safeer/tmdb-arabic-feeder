@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "barbie-life-in-the-dreamhouse-70294800",
+  "netflix_id": "70294800",
+  "netflix_title_en": "Barbie Life in the Dreamhouse",
+  "netflix_title_ar": "",
+  "tmdb_tv": 61838,
+  "tmdb_name": "Barbie: Life in the Dreamhouse",
+  "tmdb_popularity": 19.0325,
+  "tmdb_genres": [
+    "Animation",
+    "Family"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:04:31+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 1,
+    "disagree": 0,
+    "comparable": 1,
+    "pairs": 1,
+    "method": "english_title"
+  },
+  "stats": {
+    "to_fill": 1,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 12,
+    "mapped": 1
+  },
+  "entries": [
+    {
+      "tmdb_tv": 61838,
+      "season": 7,
+      "episode": 10,
+      "netflix_episode_id": 80009403,
+      "nf_season": 1,
+      "nf_episode": 10,
+      "nf_title_en": "Sister's Fun Day",
+      "tmdb_name_en": "Sister's Fun Day",
+      "tmdb_air_date": "2015-08-01",
+      "ar_name": "يوم الأخوات المرح",
+      "ar_overview": "إنه \"يوم الأخوات\" السنوي ويجب على \"باربي\" التوفيق بين إخراج فيديو موسيقي والتسكع مع \"تشيلسيا\" و\"ستيسي\" و\"سكيبر\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

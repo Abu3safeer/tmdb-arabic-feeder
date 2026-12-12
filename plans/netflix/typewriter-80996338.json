@@ -1,0 +1,128 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "typewriter-80996338",
+  "netflix_id": "80996338",
+  "netflix_title_en": "Typewriter",
+  "netflix_title_ar": "",
+  "tmdb_tv": 91290,
+  "tmdb_name": "Typewriter",
+  "tmdb_popularity": 3.61,
+  "tmdb_genres": [
+    "Drama",
+    "Mystery"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:06:43+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 5,
+    "disagree": 0,
+    "comparable": 5,
+    "pairs": 5,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 5,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 5,
+    "mapped": 5
+  },
+  "entries": [
+    {
+      "tmdb_tv": 91290,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81011762,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Chapter 1: Four Kids and a Dog",
+      "tmdb_name_en": "Chapter 1: Four Kids and a Dog",
+      "tmdb_air_date": "2019-07-19",
+      "ar_name": "فصل 1: أربعة أطفال وكلب",
+      "ar_overview": "بعد سنوات من وفاة مؤلف في فيلا \"بارديز\"، يقرر ثلاثة أطفال العثور على الشبح الذي يعتقدون أنه يسكنها وتتعثر خطتهم لدى انتقال أسرة جديدة إليها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 91290,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81011763,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Chapter 2: Operation School Bell",
+      "tmdb_name_en": "Chapter 2: Operation School Bell",
+      "tmdb_air_date": "2019-07-19",
+      "ar_name": "فصل 2: عمليّة جرس المدرسة",
+      "ar_overview": "يدفع موت مفاجئ \"عصابة الشبح\" إلى وضع خطة تنطوي على مجازفة. وتحاول \"جيني\" معرفة المزيد عن شخصية من ماضيها ويقوم \"أميت\" ببعض الزيارات المزعجة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 91290,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81011764,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Chapter 3: The Ghost of Sultanpore",
+      "tmdb_name_en": "Chapter 3: The Ghost of Sultanpore",
+      "tmdb_air_date": "2019-07-19",
+      "ar_name": "فصل 3: شبح سلطان بور",
+      "ar_overview": "توجه \"سام\" اتهامات قويّة، ويفكر \"رافي\" في مدى ارتباط \"جيني\" بحوادث الموت الأخيرة. وفي خمسينيّات \"سلطان بور\"، تُظهِر أُمٌّ قوًى غير طبيعية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 91290,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81011765,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Chapter 4: The Rise of the Fakeer",
+      "tmdb_name_en": "Chapter 4: The Rise of the Fakeer",
+      "tmdb_air_date": "2019-07-19",
+      "ar_name": "فصل 4: صعود \"فقير\"",
+      "ar_overview": "يكشف استرجاع بعض ذكريات الثمانينيّات النقاب عن أفعال \"فقير\" الشريرة، وتكتشف \"جيني\" و\"سام\" تفاصيل مدهشة حول علاقته بـ\"ماداف ماثيوز\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 91290,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 81037391,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Chapter 5: The Night of the Blood Moon",
+      "tmdb_name_en": "Chapter 5: The Night of the Blood Moon",
+      "tmdb_air_date": "2019-07-19",
+      "ar_name": "فصل 5: ليلة ظهور القمر الدّامي",
+      "ar_overview": "تتخذ تحقيقات \"جيني\" و\"سام\" بخصوص \"فقير\" والآلة الكاتبة منحًى خطيرًا، بينما تواجه \"عصابة الشبح\" التّحدّي الأصعب لها مع ظهور القمر الدّامي.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

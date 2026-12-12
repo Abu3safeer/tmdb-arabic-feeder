@@ -1,0 +1,145 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "colin-in-black-and-white-80244479",
+  "netflix_id": "80244479",
+  "netflix_title_en": "Colin in Black & White",
+  "netflix_title_ar": "",
+  "tmdb_tv": 118169,
+  "tmdb_name": "Colin in Black and White",
+  "tmdb_popularity": 8.4741,
+  "tmdb_genres": [
+    "Drama"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:06:33+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 6,
+    "disagree": 0,
+    "comparable": 6,
+    "pairs": 6,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 6,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 6,
+    "mapped": 6
+  },
+  "entries": [
+    {
+      "tmdb_tv": 118169,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 80988782,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Cornrows",
+      "tmdb_name_en": "Cornrows",
+      "tmdb_air_date": "2021-10-29",
+      "ar_name": "الضفائر الأفريقية",
+      "ar_overview": "متأثرًا بنجمه المفضّل في كرة السلّة، يحتضن طالب الصفّ الثامن \"كولين\" سماته الفريدة وثقافة الهيب هوب بطريقة تذهل والديه ومدرّبيه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 118169,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81229663,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Quarterbackin'",
+      "tmdb_name_en": "Quarterbackin'",
+      "tmdb_air_date": "2021-10-29",
+      "ar_name": "الظهير الربعي",
+      "ar_overview": "يحلم \"كولين\" في المرحلة الثانوية بأن يصبح الظهير الربعي لمنتخب الجامعة، لكنّه يتعلّم وبقسوة أنّه يحتاج إلى أكثر من الموهبة للنجاح في الملعب.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 118169,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81229664,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Road Trip",
+      "tmdb_name_en": "Road Trip",
+      "tmdb_air_date": "2021-10-29",
+      "ar_name": "رحلة على الطريق",
+      "ar_overview": "يمرّ \"كولين\"، أثناء سفره مع والديه للمشاركة في دورات كرة القاعدة، بسلسلة من الأحداث التي تدفعه للتساؤل عن مكانته في هذا العالم.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 118169,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81229665,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "The Decision",
+      "tmdb_name_en": "The Decision",
+      "tmdb_air_date": "2021-10-29",
+      "ar_name": "القرار",
+      "ar_overview": "في السنة الثانوية الثالثة، يُحاصَر \"كولين\" بعروض كرة القاعدة الجامعية ويحظى بآراء مَن حوله… لكنّه يفكّر في التمسّك بمستقبله في كرة القدم.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 118169,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 81229666,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Crystal",
+      "tmdb_name_en": "Crystal",
+      "tmdb_air_date": "2021-10-29",
+      "ar_name": "كريستال",
+      "ar_overview": "يستجمع \"كولين\" شجاعته ليطلب من الفتاة التي تعجبه الذهاب معه إلى حفل لمّ الشمل، وتحاول والدته التدخّل ويشكّك أصدقاؤه في معايير الجمال لديه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 118169,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 81229667,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "Dear Colin",
+      "tmdb_name_en": "Dear Colin",
+      "tmdb_air_date": "2021-10-29",
+      "ar_name": "عزيزي كولين",
+      "ar_overview": "في سنة التخرّج، ينتظر \"كولين\" خطاب القبول وفرصة لعب كرة القدم الأمريكية الجامعية، بينما تلقّنه مسيرته المزدانة بروح الإصرار درسًا عميقًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

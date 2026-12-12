@@ -1,0 +1,362 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "pact-of-silence-81506665",
+  "netflix_id": "81506665",
+  "netflix_title_en": "Pact of Silence",
+  "netflix_title_ar": "",
+  "tmdb_tv": 234729,
+  "tmdb_name": "Pact of Silence",
+  "tmdb_popularity": 3.0404,
+  "tmdb_genres": [
+    "Drama",
+    "Mystery"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:09:15+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 18,
+    "disagree": 0,
+    "comparable": 18,
+    "pairs": 18,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 18,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 18,
+    "mapped": 18
+  },
+  "entries": [
+    {
+      "tmdb_tv": 234729,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81617164,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "All or None",
+      "tmdb_name_en": "All or None",
+      "tmdb_air_date": "2023-10-11",
+      "ar_name": "كل شيء أو لا شيء",
+      "ar_overview": "بمساعدة مديرها \"أليكس\"، تشرع \"بريندا\" في تنفيذ مخططها الذي رسمت تفاصيله بدهاء من أجل الانتقام، وتبدأ بالتقصي للعثور على شاهدة رئيسية من الماضي.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 234729,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81617165,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "The Fair",
+      "tmdb_name_en": "The Fair",
+      "tmdb_air_date": "2023-10-11",
+      "ar_name": "المعرض",
+      "ar_overview": "تتسلل \"بريندا\" إلى حياة \"صوفيا\" بهدف التقرّب من شخصية ذات نفوذ، فيما يتكشف مشهد مأساوي من ماضي السيدات.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 234729,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81617166,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "The Hater",
+      "tmdb_name_en": "The Hater",
+      "tmdb_air_date": "2023-10-11",
+      "ar_name": "الحاقد",
+      "ar_overview": "يتبلور مخطط الإيقاع بـ\"مارتينا\"، فيما تتلقى \"صوفيا\" مكالمة غامضة ويتحوّل دخيل يبدو غير مؤذٍ إلى تهديد مكتمل الأركان لـ\"بريندا\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 234729,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81617167,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Betrayals",
+      "tmdb_name_en": "Betrayals",
+      "tmdb_air_date": "2023-10-11",
+      "ar_name": "خيانات",
+      "ar_overview": "يهتمّ شخص غير متوقع بـ\"بريندا\"، التي سرعان ما تختلق دليلًا لتخريب زواج \"فيرناندا\". وتقع مواجهة بين \"إيرين\" و\"أدريانو\" بشأن علاقته الجديدة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 234729,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 81617168,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Stalked",
+      "tmdb_name_en": "Stalked",
+      "tmdb_air_date": "2023-10-11",
+      "ar_name": "المطاردة",
+      "ar_overview": "تزور \"بريندا\" \"إنريكيه\" وهي متنكرة، وتقودها جهودها الماكرة إلى نتيجة مشتعلة تباغت الجميع، بمن فيهم هي نفسها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 234729,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 81617169,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "First Lady",
+      "tmdb_name_en": "First Lady",
+      "tmdb_air_date": "2023-10-11",
+      "ar_name": "السيدة الأولى",
+      "ar_overview": "يُنصب كمين يكاد ينتهي بمأساة، فيما تركّز \"بريندا\" على هدفها الجديد المتمثل في \"إيرين\"، غير آبهة بإحداث جلبة ولفت الأنظار.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 234729,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 81617170,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "Mortal Hatred",
+      "tmdb_name_en": "Mortal Hatred",
+      "tmdb_air_date": "2023-10-11",
+      "ar_name": "كراهية مميتة",
+      "ar_overview": "تتوجه \"إتزل\" إلى ملعب الغولف لتأدية مهمة، وتحذر \"بريندا\" \"إيرين\" من أن التخلص منها لن يكون بالأمر الهين، فيما تتوصل أيضًا هي و\"أليكس\" إلى اكتشاف مروع.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 234729,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 81617171,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "The Brother",
+      "tmdb_name_en": "The Brother",
+      "tmdb_air_date": "2023-10-11",
+      "ar_name": "الأخ",
+      "ar_overview": "تعمد \"بريندا\" إلى مساعدة \"سيزار\" على اكتشاف الحقيقة في الوقت الذي تستغله فيه لمصلحتها، فيما تتزايد فجوة عدم ثقة \"مانويل\" في \"صوفيا\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 234729,
+      "season": 1,
+      "episode": 9,
+      "netflix_episode_id": 81617172,
+      "nf_season": 1,
+      "nf_episode": 9,
+      "nf_title_en": "Low Blow",
+      "tmdb_name_en": "Low Blow",
+      "tmdb_air_date": "2023-10-11",
+      "ar_name": "ضربة تحت الحزام",
+      "ar_overview": "يدلي \"سيزار\" بشهادة صادمة، فيما تتشكك \"بريندا\" في أفعالها وسط غموض هوية والدها. وتستغل \"إتزل\" نقطة ضعف \"فيرناندا\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 234729,
+      "season": 1,
+      "episode": 10,
+      "netflix_episode_id": 81617173,
+      "nf_season": 1,
+      "nf_episode": 10,
+      "nf_title_en": "Truth",
+      "tmdb_name_en": "Truth",
+      "tmdb_air_date": "2023-10-11",
+      "ar_name": "الحقيقة",
+      "ar_overview": "تلتقي النساء لوضع استراتيجية، وتنكشف دوافع \"توماس\" في ظل تعهده بالانتقام. فيما يتعاظم تعطش \"بريندا\" إلى الثأر.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 234729,
+      "season": 1,
+      "episode": 11,
+      "netflix_episode_id": 81617174,
+      "nf_season": 1,
+      "nf_episode": 11,
+      "nf_title_en": "Mastermind",
+      "tmdb_name_en": "Mastermind",
+      "tmdb_air_date": "2023-10-11",
+      "ar_name": "العقل المدبِّر",
+      "ar_overview": "يزاح الستار عن قوة \"ريكاردو\" وأمانيه الشريرة. وبينما يتداعى كل شيء، يقدم \"أدريانو\" عرضًا مدهشًا لـ\"بريندا\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 234729,
+      "season": 1,
+      "episode": 12,
+      "netflix_episode_id": 81617175,
+      "nf_season": 1,
+      "nf_episode": 12,
+      "nf_title_en": "Stabbing",
+      "tmdb_name_en": "Stabbing",
+      "tmdb_air_date": "2023-10-11",
+      "ar_name": "الطعنات",
+      "ar_overview": "ثمّة دليل صغير يشير إلى اكتشاف خطير. وفي الوقت الذي يريد فيه \"سيزار\" إبلاغ الشرطة، تصبو \"بريندا\" إلى أمر ينمّ عن لؤم ومكر شديدين.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 234729,
+      "season": 1,
+      "episode": 13,
+      "netflix_episode_id": 81617176,
+      "nf_season": 1,
+      "nf_episode": 13,
+      "nf_title_en": "Confession",
+      "tmdb_name_en": "Confession",
+      "tmdb_air_date": "2023-10-11",
+      "ar_name": "الاعتراف",
+      "ar_overview": "يتعرض \"سيزار\" لهجوم، وتتكشف أسرار قد تلطخ مسيرة \"صوفيا\" العملية وحياتها إلى الأبد، وتواجه \"بريندا\" اعترافًا مذهلًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 234729,
+      "season": 1,
+      "episode": 14,
+      "netflix_episode_id": 81617177,
+      "nf_season": 1,
+      "nf_episode": 14,
+      "nf_title_en": "From Love to Hate",
+      "tmdb_name_en": "From Love to Hate",
+      "tmdb_air_date": "2023-10-11",
+      "ar_name": "من حُب إلى كراهية",
+      "ar_overview": "تحذّر \"بريندا\" المصدومة \"سيزار\" وتطلب منه الابتعاد عن \"أدريانو\"، فيما تنجح في إحداث فرقة بين السيدات اللاتي يواجهن معضلة شديدة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 234729,
+      "season": 1,
+      "episode": 15,
+      "netflix_episode_id": 81617178,
+      "nf_season": 1,
+      "nf_episode": 15,
+      "nf_title_en": "Lucía Lives",
+      "tmdb_name_en": "Lucía Lives",
+      "tmdb_air_date": "2023-10-11",
+      "ar_name": "لوسيا على قيد الحياة",
+      "ar_overview": "تجد النساء أنفسهن متورطات في عمل غير مشروع كان الهدف من ورائه التأكد من قصة \"بريندا\"، فيما تظهر والدتها المزعومة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 234729,
+      "season": 1,
+      "episode": 16,
+      "netflix_episode_id": 81617179,
+      "nf_season": 1,
+      "nf_episode": 16,
+      "nf_title_en": "A New Love",
+      "tmdb_name_en": "A New Love",
+      "tmdb_air_date": "2023-10-11",
+      "ar_name": "حُب جديد",
+      "ar_overview": "تأتي مقابلة \"إنريكيه\" لتزلزل كيان \"بريندا\"، ويتصرف \"سيزار\" بما تمليه عليه مشاعره، ويكشف الطبيب عما حدث بالفعل لـ\"إتزل\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 234729,
+      "season": 1,
+      "episode": 17,
+      "netflix_episode_id": 81617180,
+      "nf_season": 1,
+      "nf_episode": 17,
+      "nf_title_en": "Bittersweet Victory",
+      "tmdb_name_en": "Bittersweet Victory",
+      "tmdb_air_date": "2023-10-11",
+      "ar_name": "انتصار تشوبه المرارة",
+      "ar_overview": "يَعلق \"ريكاردو\" وسط مرمى النيران، ولا يتلقى \"أليكس\" أي رد عند اتصاله بـ\"بريندا\"، وتحتفل \"إيرين\" لكنها لا تدرك المأساة التي تتكشف في الوقت ذاته.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 234729,
+      "season": 1,
+      "episode": 18,
+      "netflix_episode_id": 81617181,
+      "nf_season": 1,
+      "nf_episode": 18,
+      "nf_title_en": "I Am Your Mother",
+      "tmdb_name_en": "I Am Your Mother",
+      "tmdb_air_date": "2023-10-11",
+      "ar_name": "أنا أمك",
+      "ar_overview": "تسلط ذكريات الماضي الأليمة الضوء على أوجاع \"بريندا\". ومع فتور عزيمتها ويأسها من مسعاها، هل تحصل أخيرًا على الاعتراف الذي طال انتظاره؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

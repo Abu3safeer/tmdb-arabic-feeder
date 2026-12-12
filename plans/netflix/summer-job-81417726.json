@@ -1,0 +1,181 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "summer-job-81417726",
+  "netflix_id": "81417726",
+  "netflix_title_en": "Summer Job",
+  "netflix_title_ar": "",
+  "tmdb_tv": 214669,
+  "tmdb_name": "Summer Job",
+  "tmdb_popularity": 1.1811,
+  "tmdb_genres": [
+    "Reality"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:08:48+00:00",
+  "show_match": {
+    "how": "search",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 8,
+    "disagree": 0,
+    "comparable": 8,
+    "pairs": 8,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 8,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 8,
+    "mapped": 8
+  },
+  "entries": [
+    {
+      "tmdb_tv": 214669,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81570004,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "A Rude Awakening",
+      "tmdb_name_en": "A Rude Awakening",
+      "tmdb_air_date": "2022-12-16",
+      "ar_name": "اكتشاف مزعج",
+      "ar_overview": "بعد وصولهم إلى منتجع فاخر من أجل ما ظنّوا أنّها ستكون عطلة أحلامهم، يتلقّى 10 مشاركين يافعين مدللين صحوة قاسية بعد ليلة من الاحتفال.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 214669,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81570005,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "The First Time",
+      "tmdb_name_en": "The First Time",
+      "tmdb_air_date": "2022-12-16",
+      "ar_name": "المرّة الأولى",
+      "ar_overview": "يُصدم المتسابقون بعد اكتشافهم أنّ هناك عواقب لكل فعل يقومون به، بينما يلتقون مجددًا بعد نوبة عمل منهكة... وتغيّر لعبة جديدة مواقفهم.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 214669,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81570006,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "A Day Late and a Dollar Short",
+      "tmdb_name_en": "A Day Late and a Dollar Short",
+      "tmdb_air_date": "2022-12-16",
+      "ar_name": "تأخير وغرامة مالية",
+      "ar_overview": "بعد خروج أول المتسابقين من المنافسة، تتزايد الضغوط على العاملين الآخرين… الذين أصبحت متعتهم واحتفالاتهم أعلى كلفة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 214669,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81570007,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Cards on the Table",
+      "tmdb_name_en": "Cards on the Table",
+      "tmdb_air_date": "2022-12-16",
+      "ar_name": "البوح بالحقيقة",
+      "ar_overview": "تندلع شرارة الحبّ عندما يدلل العمّال أنفسهم بقضاء ليلة باهظة الثمن، لكنّ التوترات تشتد عندما يحين الوقت لتلقي رواتبهم في اليوم التالي.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 214669,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 81570008,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "New Entries",
+      "tmdb_name_en": "New Entries",
+      "tmdb_air_date": "2022-12-16",
+      "ar_name": "متسابقون جدد",
+      "ar_overview": "تسيطر أزمة وجودية على أجواء أسبوع من التحديات البدنية والمعنوية، مما يؤدي إلى مفاجأة لم تتوقعها المجموعة على الإطلاق.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 214669,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 81570009,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "Change is in the Air",
+      "tmdb_name_en": "Change is in the Air",
+      "tmdb_air_date": "2022-12-16",
+      "ar_name": "التغيير يخيّم على الأجواء",
+      "ar_overview": "يرحّب المتسابقون المتشككون بإضافة جديدة إلى المجموعة، ويتعيّن عليهم إثبات جدارتهم دون التسبب في المشاكل.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 214669,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 81570010,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "Betrayal",
+      "tmdb_name_en": "Betrayal",
+      "tmdb_air_date": "2022-12-16",
+      "ar_name": "الخيانة",
+      "ar_overview": "مع اقتراب الحلقة الأخيرة، تبدأ المنافسة بالضغط على المتسابقين. فهل سيتمكنون من التماسك أمام رؤسائهم في العمل؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 214669,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 81623485,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "Grand Finale",
+      "tmdb_name_en": "Grand Finale",
+      "tmdb_air_date": "2022-12-16",
+      "ar_name": "الحلقة الأخيرة",
+      "ar_overview": "بعد أن هزّتهم صدمة نتيجة الإقصاء، تحضّر المجموعة المتفرّقة لاقتناص فرصتهم الأخيرة للفوز بما تبقّى من الجائزة المالية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

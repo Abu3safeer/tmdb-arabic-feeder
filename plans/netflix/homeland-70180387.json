@@ -1,0 +1,1767 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "homeland-70180387",
+  "netflix_id": "70180387",
+  "netflix_title_en": "Homeland",
+  "netflix_title_ar": "",
+  "tmdb_tv": 1407,
+  "tmdb_name": "Homeland",
+  "tmdb_popularity": 95.4396,
+  "tmdb_genres": [
+    "Drama",
+    "War & Politics",
+    "Crime"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:04:18+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 96,
+    "disagree": 0,
+    "comparable": 96,
+    "pairs": 96,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 96,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 96,
+    "mapped": 96
+  },
+  "entries": [
+    {
+      "tmdb_tv": 1407,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 70241855,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Pilot",
+      "tmdb_name_en": "Pilot",
+      "tmdb_air_date": "2011-10-02",
+      "ar_name": "حلقة تجريبية",
+      "ar_overview": "يتم إنقاذ جندي بحرية بعد 8 سنوات قضاها كأسير حرب في أفغانستان ويعود لوطنه كبطل، لكن تشك محققة في الاستخبارات الأمريكية في كونه عميلًا للعدو.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1407,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 70241856,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Grace",
+      "tmdb_name_en": "Grace",
+      "tmdb_air_date": "2011-10-09",
+      "ar_name": "صلاة المائدة",
+      "ar_overview": "تحصل \"كاري\" على بعض الأدلة من عميل سرّي على علاقة بأمير سعودي يُشتبه بأنه يدعم أنشطة إرهابية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1407,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 70241857,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Clean Skin",
+      "tmdb_name_en": "Clean Skin",
+      "tmdb_air_date": "2011-10-16",
+      "ar_name": "جلد نظيف",
+      "ar_overview": "تحاول \"دانا\"، التي لم تنخدع بالصورة المثالية لعائلتها، إفشال مقابلة تلفزيونية. ويستمرّ \"سول\" بدفع \"كاري\" للتركيز على العمل بعدما يتبين أن تضحيتها بأحد مصادرها لم تُثمر عن أي نتيجة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1407,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 70241858,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Semper I",
+      "tmdb_name_en": "Semper I",
+      "tmdb_air_date": "2011-10-23",
+      "ar_name": "لا يقهر أبداً",
+      "ar_overview": "بينما تنشغل \"كاري\" بالبحث عن أدلة داخل منزل \"برودي\" قبل انتهاء صلاحية مذكرة التفتيش، تضع قوًى سياسية خططًا كبيرة لدعم الرقيب باعتباره بطلًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1407,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 70241859,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Blind Spot",
+      "tmdb_name_en": "Blind Spot",
+      "tmdb_air_date": "2011-10-30",
+      "ar_name": "بقعة عمياء",
+      "ar_overview": "تؤمن \"كاري\" أنّ شكوكها حول \"برودي\" قد تتأكّد عندما يواجه الناجي الوحيد من المتمرّدين الذين احتجزوه كرهينة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1407,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 70241860,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "The Good Soldier",
+      "tmdb_name_en": "The Good Soldier",
+      "tmdb_air_date": "2011-11-06",
+      "ar_name": "الجندي الصالح",
+      "ar_overview": "بإلحاح من \"كاري\"، تُخضع المخابرات الأميركية جميع مَن كان لهم اتصال مع \"أفضال حامد\"، حليف \"نذير\"، لجهاز كشف الكذب بمن فيهم \"برودي\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1407,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 70241861,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "The Weekend",
+      "tmdb_name_en": "The Weekend",
+      "tmdb_air_date": "2011-11-13",
+      "ar_name": "العطلة",
+      "ar_overview": "يزيد \"برودي\" و\"كاري\" من تعقيد علاقتهما خلال عطلة نهاية أسبوع يقضيانها معًا في الريف، بينما يحدد \"سول\" موقع أحد الأهداف ويشرع في إجراء تحقيق مطوّل.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1407,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 70241862,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "Achilles Heel",
+      "tmdb_name_en": "Achilles Heel",
+      "tmdb_air_date": "2011-11-20",
+      "ar_name": "كعب أخيل",
+      "ar_overview": "بينما تفاجأ \"كاري\" و\"سول\" بعد سماع خبر أن \"واكر\" على قيد الحياة، تتنازع منظمات الاستخبارات حول كيفية القبض عليه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1407,
+      "season": 1,
+      "episode": 9,
+      "netflix_episode_id": 70241863,
+      "nf_season": 1,
+      "nf_episode": 9,
+      "nf_title_en": "Crossfire",
+      "tmdb_name_en": "Crossfire",
+      "tmdb_air_date": "2011-11-27",
+      "ar_name": "إشتباك مسلح",
+      "ar_overview": "تثير محاولات \"برودي\" للتخلص من تأثير \"أبو نذير\" ذكريات تعيده إلى أيامه في الأسر، وتواجه \"كاري\" أزمة إعلامية بعد حادثة إطلاق نار على أحد المساجد.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1407,
+      "season": 1,
+      "episode": 10,
+      "netflix_episode_id": 70241864,
+      "nf_season": 1,
+      "nf_episode": 10,
+      "nf_title_en": "Representative Brody",
+      "tmdb_name_en": "Representative Brody",
+      "tmdb_air_date": "2011-12-04",
+      "ar_name": "المندوب برودي",
+      "ar_overview": "يتم التعرف على جهة اتصال \"واكر\" في واشنطن من قبل \"كاري\" و\"سول\"، ولكن الهدف محمي بحصانة دبلوماسية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1407,
+      "season": 1,
+      "episode": 11,
+      "netflix_episode_id": 70241865,
+      "nf_season": 1,
+      "nf_episode": 11,
+      "nf_title_en": "The Vest",
+      "tmdb_name_en": "The Vest",
+      "tmdb_air_date": "2011-12-11",
+      "ar_name": "السترة",
+      "ar_overview": "في أعقاب هجوم، يعثر \"سول\" على \"كاري\" راقدة في المستشفى وهي في حالة هوس. ويذهب \"برودي\" في زيارة إلى \"غيتيسبيرغ\" مع عائلته، التي يُخفي عنها دوافعه الحقيقية للزيارة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1407,
+      "season": 1,
+      "episode": 12,
+      "netflix_episode_id": 70241866,
+      "nf_season": 1,
+      "nf_episode": 12,
+      "nf_title_en": "Marine One",
+      "tmdb_name_en": "Marine One",
+      "tmdb_air_date": "2011-12-18",
+      "ar_name": "جندي المارينز واحد",
+      "ar_overview": "في الحلقة الأخيرة من الموسم الأول، تلزم \"كاري\" شبه المشلولة الفراش بينما يحاول \"سول\" فهم الآثار المقلقة لجدولها الزمني.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1407,
+      "season": 2,
+      "episode": 1,
+      "netflix_episode_id": 70279811,
+      "nf_season": 2,
+      "nf_episode": 1,
+      "nf_title_en": "The Smile",
+      "tmdb_name_en": "The Smile",
+      "tmdb_air_date": "2012-09-30",
+      "ar_name": "الإبتسامة",
+      "ar_overview": "يهدد اتصال من \"سول\" السلام الذي تنعم به \"كاري\" بعد خضوعها للعلاج بالصدمات الكهربائية فيما يعرض نائب الرئيس على \"برودي\" فرصة للتقدّم في مسيرته السياسية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1407,
+      "season": 2,
+      "episode": 2,
+      "netflix_episode_id": 70279812,
+      "nf_season": 2,
+      "nf_episode": 2,
+      "nf_title_en": "Beirut Is Back",
+      "tmdb_name_en": "Beirut is Back",
+      "tmdb_air_date": "2012-10-07",
+      "ar_name": "عودة بيروت",
+      "ar_overview": "رغم نصيحة عائلتها بعدم المشاركة، تشترك \"كاري\" في عملية لتخليص العالم من \"أبو نذير\" نهائيًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1407,
+      "season": 2,
+      "episode": 3,
+      "netflix_episode_id": 70279813,
+      "nf_season": 2,
+      "nf_episode": 3,
+      "nf_title_en": "State of Independence",
+      "tmdb_name_en": "State of Independence",
+      "tmdb_air_date": "2012-10-14",
+      "ar_name": "حالة إستقلال",
+      "ar_overview": "تستعد \"كاري\" التي عادت مؤخرًا من مغامراتها في بيروت لما تأمل أن تكون عودة قوية لوكالة الاستخبارات المركزية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1407,
+      "season": 2,
+      "episode": 4,
+      "netflix_episode_id": 70279814,
+      "nf_season": 2,
+      "nf_episode": 4,
+      "nf_title_en": "New Car Smell",
+      "tmdb_name_en": "New Car Smell",
+      "tmdb_air_date": "2012-10-21",
+      "ar_name": "رائحة السيارة الجديدة",
+      "ar_overview": "بعد الإحاطة التي قدّمها \"سول\"، يكلِّف \"إستيس\" مخبره الأمين بقيادة عملية سرّية لمتابعة معلومات استخباراتية وردت من \"بيروت\" بشأن \"برودي\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1407,
+      "season": 2,
+      "episode": 5,
+      "netflix_episode_id": 70279815,
+      "nf_season": 2,
+      "nf_episode": 5,
+      "nf_title_en": "Q&A",
+      "tmdb_name_en": "Q&A",
+      "tmdb_air_date": "2012-10-28",
+      "ar_name": "س و ج",
+      "ar_overview": "تُقدِم \"كاري\" على استجواب \"برودي\" بعدما يفقد \"كوين\" أعصابه، وتتساءل \"جيسيكا\" عن مكان زوجها فيما تتورط \"دانا\" في جريمة ستغيّر مجرى حياتها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1407,
+      "season": 2,
+      "episode": 6,
+      "netflix_episode_id": 70279816,
+      "nf_season": 2,
+      "nf_episode": 6,
+      "nf_title_en": "A Gettysburg Address",
+      "tmdb_name_en": "A Gettysburg Address",
+      "tmdb_air_date": "2012-11-04",
+      "ar_name": "خطاب جيتيسبيرغ",
+      "ar_overview": "تواجه \"دانا\" تبعات الجريمة التي تتستّر عليها. وبناءً على طلب \"كاري\"، يُقدِم \"برودي\" على استجواب \"رؤية\" لمعرفة المزيد عن الشخص الذي تتواصل معه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1407,
+      "season": 2,
+      "episode": 7,
+      "netflix_episode_id": 70279817,
+      "nf_season": 2,
+      "nf_episode": 7,
+      "nf_title_en": "The Clearing",
+      "tmdb_name_en": "The Clearing",
+      "tmdb_air_date": "2012-11-11",
+      "ar_name": "التنظيف",
+      "ar_overview": "بسبب معاناة الكمين الأخير يصعب على \"كاري\" وفريقها إعادة السيطرة على عمليتهم. يحضر \"برودي\" وأسرته حملة لجمع التبرعات بمزرعة الخيل.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1407,
+      "season": 2,
+      "episode": 8,
+      "netflix_episode_id": 70279818,
+      "nf_season": 2,
+      "nf_episode": 8,
+      "nf_title_en": "I'll Fly Away",
+      "tmdb_name_en": "I'll Fly Away",
+      "tmdb_air_date": "2012-11-18",
+      "ar_name": "سأطير بعيداً",
+      "ar_overview": "يصارع \"برودي\" التزامه تجاه وكالة الاستخبارات المركزية عقب اختفاء \"دانا\"، فيما تتدخل \"كاري\" وتتّخذ تدابير قصوى لإنقاذ العملية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1407,
+      "season": 2,
+      "episode": 9,
+      "netflix_episode_id": 70279819,
+      "nf_season": 2,
+      "nf_episode": 9,
+      "nf_title_en": "Two Hats",
+      "tmdb_name_en": "Two Hats",
+      "tmdb_air_date": "2012-11-25",
+      "ar_name": "قبعتان",
+      "ar_overview": "تدخل حياة \"برودي\" في دوامة من الفوضى وتخرج عن نطاق سيطرته، الأمر الذي يضطره لإجراء مكالمة هاتفية كان يخشاها… وتستعد \"كاري\" لعقد اجتماع بالغ الأهمية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1407,
+      "season": 2,
+      "episode": 10,
+      "netflix_episode_id": 70279820,
+      "nf_season": 2,
+      "nf_episode": 10,
+      "nf_title_en": "Broken Hearts",
+      "tmdb_name_en": "Broken Hearts",
+      "tmdb_air_date": "2012-12-02",
+      "ar_name": "قلوب مفلسة",
+      "ar_overview": "يصنع \"برودي\" و\"والدن\" فجوة في علاقتهما وقد تؤثر على مستقبلهما. وتكتشف \"كاري\" أنها ليست مطلعة بالأمر كما كانت تعتقد.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1407,
+      "season": 2,
+      "episode": 11,
+      "netflix_episode_id": 70279821,
+      "nf_season": 2,
+      "nf_episode": 11,
+      "nf_title_en": "In Memoriam",
+      "tmdb_name_en": "In Memoriam",
+      "tmdb_air_date": "2012-12-09",
+      "ar_name": "في ذكرى",
+      "ar_overview": "يستمر بحث \"كاري\" عن \"نذير\"، ولكنها تشك في حدوث شيء خاطئ داخل الوكالة، فيما يكشف استجواب دقيق ومكثّف عن الولاءات الحقيقية لـ\"رؤية\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1407,
+      "season": 2,
+      "episode": 12,
+      "netflix_episode_id": 70279822,
+      "nf_season": 2,
+      "nf_episode": 12,
+      "nf_title_en": "The Choice",
+      "tmdb_name_en": "The Choice",
+      "tmdb_air_date": "2012-12-16",
+      "ar_name": "الإختيار",
+      "ar_overview": "في ختام الموسم الثاني، تواجه \"كاري\" قرارًا حاسمًا، بينما يلتقي \"برودي\" مع \"فابر\" للتفكير في مستقبل الأسرة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1407,
+      "season": 3,
+      "episode": 1,
+      "netflix_episode_id": 70307943,
+      "nf_season": 3,
+      "nf_episode": 1,
+      "nf_title_en": "Tin Man Is Down",
+      "tmdb_name_en": "Tin Man is Down",
+      "tmdb_air_date": "2013-09-29",
+      "ar_name": "سقط الرجل الحديدي",
+      "ar_overview": "تدلي \"كاري\" بشهادتها أمام اللجنة المعنية بالتحقيق في هجوم \"لانغلي\"، بينما يخشى \"سول\"، الذي يدير الاستخبارات المركزية حاليًا، أنّ الوكالة تواجه تهديدًا وجوديًّا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1407,
+      "season": 3,
+      "episode": 2,
+      "netflix_episode_id": 70307944,
+      "nf_season": 3,
+      "nf_episode": 2,
+      "nf_title_en": "Uh... Oh... Ah...",
+      "tmdb_name_en": "Uh... Oh... Ah...",
+      "tmdb_air_date": "2013-10-06",
+      "ar_name": "أه... أوه... آه",
+      "ar_overview": "يستاء \"كوين\" من تعامل الوكالة مع \"كاري\" فيواجه \"سول\" الذي يحاول تحديد الشبكة التجارية المسؤولة عن هجوم \"لانغلي\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1407,
+      "season": 3,
+      "episode": 3,
+      "netflix_episode_id": 70307945,
+      "nf_season": 3,
+      "nf_episode": 3,
+      "nf_title_en": "Tower of David",
+      "tmdb_name_en": "Tower of David",
+      "tmdb_air_date": "2013-10-13",
+      "ar_name": "برج ديفيد",
+      "ar_overview": "يعود الهارب اليائس \"نيكولاس برودي\" لإيمانه طلبًا للهداية بطريقة غير متوقعة، وتتوسل \"كاري\" إلى معالجها النفسي أن يطمئن \"سول\" على وضعها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1407,
+      "season": 3,
+      "episode": 4,
+      "netflix_episode_id": 70307946,
+      "nf_season": 3,
+      "nf_episode": 4,
+      "nf_title_en": "Game On",
+      "tmdb_name_en": "Game On",
+      "tmdb_air_date": "2013-10-20",
+      "ar_name": "فلتبدأ اللعبة",
+      "ar_overview": "تدرك \"كاري\" مدى السيطرة التي لا تزال الاستخبارات المركزية قادرة على فرضها في حياتها، وتبحث \"جيسيكا\" و\"مايك\" عن \"دانا\"، ويتعقب \"سول\" مسار التحويلات المالية وراء تفجيرات \"لانغلي\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1407,
+      "season": 3,
+      "episode": 5,
+      "netflix_episode_id": 70307947,
+      "nf_season": 3,
+      "nf_episode": 5,
+      "nf_title_en": "The Yoga Play",
+      "tmdb_name_en": "The Yoga Play",
+      "tmdb_air_date": "2013-10-27",
+      "ar_name": "لعبة اليوغا",
+      "ar_overview": "أثناء تحضيره لاجتماع مهم، يكشف \"سول\" أمام \"كوين\" على خطته ويطلب منه مراقبة \"كاري\". وفي الوقت نفسه، يحدث عبور حدودي بالغ الأهمية دون أن يلاحظه أحد.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1407,
+      "season": 3,
+      "episode": 6,
+      "netflix_episode_id": 70307948,
+      "nf_season": 3,
+      "nf_episode": 6,
+      "nf_title_en": "Still Positive",
+      "tmdb_name_en": "Still Positive",
+      "tmdb_air_date": "2013-11-03",
+      "ar_name": "لا يزال إيجابيًا",
+      "ar_overview": "تحوّل \"كاري\" استجوابها إلى فخ للشخصية المسؤولة المتورطة في تفجيرات \"لانغلي\" التي يجمعها تاريخ بـ\"سول\"، بينما تتخذ \"دانا\" قرارًا من شأنه أن يغيّر مجرى حياتها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1407,
+      "season": 3,
+      "episode": 7,
+      "netflix_episode_id": 70307949,
+      "nf_season": 3,
+      "nf_episode": 7,
+      "nf_title_en": "Gerontion",
+      "tmdb_name_en": "Gerontion",
+      "tmdb_air_date": "2013-11-10",
+      "ar_name": "لعنة الكِبار",
+      "ar_overview": "يخاطر \"سول\" بوظيفته عند اعتقال عدو قديم له في حين تجتهد \"كاري\" و\"كوين\" لاحتواء تحقيق للشرطة المحلية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1407,
+      "season": 3,
+      "episode": 8,
+      "netflix_episode_id": 70307950,
+      "nf_season": 3,
+      "nf_episode": 8,
+      "nf_title_en": "A Red Wheelbarrow",
+      "tmdb_name_en": "A Red Wheelbarrow",
+      "tmdb_air_date": "2013-11-17",
+      "ar_name": "عربة حمراء",
+      "ar_overview": "تزور \"كاري\" طبيبة وتكشف لها عن تصرّفات متهورة، في حين يشرح \"سول\" لـ\"البيت الأبيض\" تفاصيل خطته لتجنيد عميل ذي نفوذ خارج البلاد.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1407,
+      "season": 3,
+      "episode": 9,
+      "netflix_episode_id": 70307951,
+      "nf_season": 3,
+      "nf_episode": 9,
+      "nf_title_en": "One Last Thing",
+      "tmdb_name_en": "One Last Thing",
+      "tmdb_air_date": "2013-11-24",
+      "ar_name": "آخر شيء",
+      "ar_overview": "يدعم \"دار\" اتخاذ تدابير غير تقليدية لإعادة السيطرة على \"برودي\" قبل أن يتولى \"لوكهارت\" مقاليد الأمور، وتستخدم \"كاري\" \"دانا\" لمساعدة \"سول\" في تنفيذ خطته.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1407,
+      "season": 3,
+      "episode": 10,
+      "netflix_episode_id": 70307952,
+      "nf_season": 3,
+      "nf_episode": 10,
+      "nf_title_en": "Good Night",
+      "tmdb_name_en": "Good Night",
+      "tmdb_air_date": "2013-12-01",
+      "ar_name": "ليلة سعيدة",
+      "ar_overview": "يبدأ \"برودي\" مهمة بها مخاطر كبيرة، ولكن ظروفه الضعيفة تهدد العملية بأكملها. يكتشف \"كوين\" شيئًا سيئًا عن \"كاري\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1407,
+      "season": 3,
+      "episode": 11,
+      "netflix_episode_id": 70307953,
+      "nf_season": 3,
+      "nf_episode": 11,
+      "nf_title_en": "Big Man in Tehran",
+      "tmdb_name_en": "Big Man in Tehran",
+      "tmdb_air_date": "2013-12-08",
+      "ar_name": "رجل كبير في طهران",
+      "ar_overview": "تتسلل \"كاري\" إلى طهران لدعم المهمة، ولكن ولاء \"برودي\" يضطرب عندما يقابل شبحًا من الماضي. يظهر تأكيد \"لوكهارت\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1407,
+      "season": 3,
+      "episode": 12,
+      "netflix_episode_id": 70307954,
+      "nf_season": 3,
+      "nf_episode": 12,
+      "nf_title_en": "The Star",
+      "tmdb_name_en": "The Star",
+      "tmdb_air_date": "2013-12-15",
+      "ar_name": "النجمة",
+      "ar_overview": "يجد \"كاري\" و\"برودي\" ملاذًا آمنًا على الأطراف الصحراوية، لكن قوّات الأمن تحاصر المنطقة، ويخطط \"سول\" لعملية إنقاذ خطرة مع الجيش.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1407,
+      "season": 4,
+      "episode": 1,
+      "netflix_episode_id": 80043924,
+      "nf_season": 4,
+      "nf_episode": 1,
+      "nf_title_en": "The Drone Queen",
+      "tmdb_name_en": "The Drone Queen",
+      "tmdb_air_date": "2014-10-05",
+      "ar_name": "ملكة الطائرات من دون طيار",
+      "ar_overview": "تتخذ \"كاري\" قرارًا حاسمًا عندما تبعث نظيرتها في \"إسلام آباد\" معلومات سرّية طارئة، ويعاني \"سول\" من حياة الضجر في القطاع الخاص.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1407,
+      "season": 4,
+      "episode": 2,
+      "netflix_episode_id": 80043925,
+      "nf_season": 4,
+      "nf_episode": 2,
+      "nf_title_en": "Trylon and Perisphere",
+      "tmdb_name_en": "Trylon and Perisphere",
+      "tmdb_air_date": "2014-10-05",
+      "ar_name": "تريلون وبيريسفر",
+      "ar_overview": "تصارع \"كاري\" مشاعر متضاربة حول الأمومة، ويقدِم \"كوين\" على مخاطرات كبيرة وهو يحاول الموازنة بين حياته العادية وبين كونه عميلًا في وكالة الاستخبارات المركزية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1407,
+      "season": 4,
+      "episode": 3,
+      "netflix_episode_id": 80043926,
+      "nf_season": 4,
+      "nf_episode": 3,
+      "nf_title_en": "Shalwar Kameez",
+      "tmdb_name_en": "Shalwar Kameez",
+      "tmdb_air_date": "2014-10-12",
+      "ar_name": "سلوار قميص",
+      "ar_overview": "تشكّل \"كاري\" تحالفًا مع نظيرتها في وكالة الاستخبارات الباكستانية، وتفشل \"فرح\" في تجنيد عميل مهم، ويسلّط \"كوين\" كل اهتمامه على أحد الأدلة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1407,
+      "season": 4,
+      "episode": 4,
+      "netflix_episode_id": 80043927,
+      "nf_season": 4,
+      "nf_episode": 4,
+      "nf_title_en": "Iron in the Fire",
+      "tmdb_name_en": "Iron in the Fire",
+      "tmdb_air_date": "2014-10-19",
+      "ar_name": "حديد في النار",
+      "ar_overview": "تحصل \"كاري\" على معلومة من \"ريدموند\" بخصوص دليل \"كوين\"، ويطلب \"سول\" خدمة من صديق قديم في الجيش الباكستاني، وتتلقى \"فرح\" مهمة جديدة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1407,
+      "season": 4,
+      "episode": 5,
+      "netflix_episode_id": 80043928,
+      "nf_season": 4,
+      "nf_episode": 5,
+      "nf_title_en": "About a Boy",
+      "tmdb_name_en": "About a Boy",
+      "tmdb_air_date": "2014-10-26",
+      "ar_name": "عن ولد",
+      "ar_overview": "تحاول \"كاري\" كسب ثقة موظفة خائفة، ويأخذ \"سول\" استراحة عندما يصادف وجهًا مألوفًا، ويراقب \"كوين\" و\"فرح\" مشتبهًا به جديدًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1407,
+      "season": 4,
+      "episode": 6,
+      "netflix_episode_id": 80043929,
+      "nf_season": 4,
+      "nf_episode": 6,
+      "nf_title_en": "From A to B and Back Again",
+      "tmdb_name_en": "From A to B and Back Again",
+      "tmdb_air_date": "2014-11-02",
+      "ar_name": "من الألف إلى الباء مراراً وتكراراً",
+      "ar_overview": "بينما يتّبع \"كوين\" نهجًا موضوعيًّا، تبدأ \"كاري\" في تنفيذ عمليتها وتخاطر بحياتها لتحديد هدف والقضاء عليه بضربة من طائرة مسيّرة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1407,
+      "season": 4,
+      "episode": 7,
+      "netflix_episode_id": 80043930,
+      "nf_season": 4,
+      "nf_episode": 7,
+      "nf_title_en": "Redux",
+      "tmdb_name_en": "Redux",
+      "tmdb_air_date": "2014-11-09",
+      "ar_name": "مُسترجع",
+      "ar_overview": "يصل \"لوكهارت\" إلى \"باكستان\" ليطلب المساعدة في تحرير \"سول\" من قبضة \"حقاني\" فيما يصبح تحقيق \"كاري\" في خطر عندما يعبث شخص ما بحبوب الدواء الخاصة بها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1407,
+      "season": 4,
+      "episode": 8,
+      "netflix_episode_id": 80043931,
+      "nf_season": 4,
+      "nf_episode": 8,
+      "nf_title_en": "Halfway to a Donut",
+      "tmdb_name_en": "Halfway to a Donut",
+      "tmdb_air_date": "2014-11-16",
+      "ar_name": "نصف حلوى الدونات",
+      "ar_overview": "تشك \"كاري\" في خيانة شخص ما لها حين تستفيق في مكان غريب. وفي وقت لاحق، يختبر \"سول\" ولاءها بينما يبحث عن سبيل للهروب من الأسر.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1407,
+      "season": 4,
+      "episode": 9,
+      "netflix_episode_id": 80043932,
+      "nf_season": 4,
+      "nf_episode": 9,
+      "nf_title_en": "There's Something Else Going On",
+      "tmdb_name_en": "There's Something Else Going On",
+      "tmdb_air_date": "2014-11-23",
+      "ar_name": "هناك مكيدة ما",
+      "ar_overview": "يغضب \"لوكهارت\" بسبب صفقة مع \"طالبان\" لإنقاذ حياة \"سول\" مما يدفع \"كاري\" للارتجال لإنقاذ مهمتها، وتكتشف الاستخبارات الأمريكية خرقًا أمنيًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1407,
+      "season": 4,
+      "episode": 10,
+      "netflix_episode_id": 80043933,
+      "nf_season": 4,
+      "nf_episode": 10,
+      "nf_title_en": "13 Hours in Islamabad",
+      "tmdb_name_en": "13 Hours in Islamabad",
+      "tmdb_air_date": "2014-12-07",
+      "ar_name": "13 ساعة في إسلام آباد",
+      "ar_overview": "يؤدي الاختراق الأمني إلى عواقب وخيمة بوقوع \"كاري\" و\"سول\" تحت الأسر في هجوم على قافلتهما ومحاولة رجال \"حقاني\" التسلل إلى السفارة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1407,
+      "season": 4,
+      "episode": 11,
+      "netflix_episode_id": 80043934,
+      "nf_season": 4,
+      "nf_episode": 11,
+      "nf_title_en": "Krieg Nicht Lieb",
+      "tmdb_name_en": "Krieg Nicht Lieb",
+      "tmdb_air_date": "2014-12-14",
+      "ar_name": "حرب لا حبّ",
+      "ar_overview": "بعد إخلاء السفارة، يطلق \"كوين\" اعتداءً بقيادته ضد منفّذ الهجوم، بينما تخاطر\"كاري\" بحياتها لإخراج الفريق بالكامل من \"باكستان\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1407,
+      "season": 4,
+      "episode": 12,
+      "netflix_episode_id": 80043935,
+      "nf_season": 4,
+      "nf_episode": 12,
+      "nf_title_en": "Long Time Coming",
+      "tmdb_name_en": "Long Time Coming",
+      "tmdb_air_date": "2014-12-21",
+      "ar_name": "عائد طال انتظاره",
+      "ar_overview": "يفكر \"سول\" في العودة إلى الوكالة التي تملك منزلة عظيمة في قلبه. وبينما تتعامل \"كاري\" مع وفاة والدها، تحاول التكيف مع عودة أمها بعد غياب طويل.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1407,
+      "season": 5,
+      "episode": 1,
+      "netflix_episode_id": 80093112,
+      "nf_season": 5,
+      "nf_episode": 1,
+      "nf_title_en": "Separation Anxiety",
+      "tmdb_name_en": "Separation Anxiety",
+      "tmdb_air_date": "2015-10-04",
+      "ar_name": "القلق من الانفصال",
+      "ar_overview": "تحقيق \"كاري\" في وثيقة مسرّبة من الاستخبارات المركزية يعود بها إلى الوكالة، بينما يحاول \"سول\" تحديد هوية قناص إلكتروني، ويعود \"كوين\" من \"سوريا\" لخوض مهمة قذرة جديدة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1407,
+      "season": 5,
+      "episode": 2,
+      "netflix_episode_id": 80093113,
+      "nf_season": 5,
+      "nf_episode": 2,
+      "nf_title_en": "The Tradition of Hospitality",
+      "tmdb_name_en": "The Tradition of Hospitality",
+      "tmdb_air_date": "2015-10-11",
+      "ar_name": "كرم الضيافة",
+      "ar_overview": "تذهب \"كاري\" إلى مخيم لاجئين في \"بيروت\" مع \"أوتو\" كجزء من فريقه الأمني، ويتعين على \"سول\" اتخاذ قرار صعب لإرضاء الحكومة الألمانية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1407,
+      "season": 5,
+      "episode": 3,
+      "netflix_episode_id": 80093114,
+      "nf_season": 5,
+      "nf_episode": 3,
+      "nf_title_en": "Super Powers",
+      "tmdb_name_en": "Super Powers",
+      "tmdb_air_date": "2015-10-18",
+      "ar_name": "قوى خارقة",
+      "ar_overview": "لمعرفة هوية منفّذ الهجوم عليها، تلجأ \"كاري\" إلى تدابير يائسة، في حين يتفاوض القراصنة الإلكترونيون على طريقة آمنة لنقل بقية الوثائق.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1407,
+      "season": 5,
+      "episode": 4,
+      "netflix_episode_id": 80093115,
+      "nf_season": 5,
+      "nf_episode": 4,
+      "nf_title_en": "Why Is This Night Different?",
+      "tmdb_name_en": "Why Is This Night Different?",
+      "tmdb_air_date": "2015-10-25",
+      "ar_name": "ليلة غير عادية",
+      "ar_overview": "بضغط من \"كوين\"، تضطرّ \"كاري\" لاتخاذ خطوة مؤلمة لحماية \"فراني\". ويكتشف \"نيومان\" خطة شريكه، في حين يقدّم \"سول\" عرضًا يصعب رفضه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1407,
+      "season": 5,
+      "episode": 5,
+      "netflix_episode_id": 80093116,
+      "nf_season": 5,
+      "nf_episode": 5,
+      "nf_title_en": "Better Call Saul",
+      "tmdb_name_en": "Better Call Saul",
+      "tmdb_air_date": "2015-11-01",
+      "ar_name": "التواصل مع سول",
+      "ar_overview": "تقوّي \"أليسون\" صداقة \"سول\" بـ\"إيتاي\"، فيما تساعد \"أستريد\" \"كاري\" في الكشف عن هويّة عدوها ودافعه، ويقدم \"نيومان\" التماسًا للشعب.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1407,
+      "season": 5,
+      "episode": 6,
+      "netflix_episode_id": 80093117,
+      "nf_season": 5,
+      "nf_episode": 6,
+      "nf_title_en": "Parabiosis",
+      "tmdb_name_en": "Parabiosis",
+      "tmdb_air_date": "2015-11-08",
+      "ar_name": "اختراق",
+      "ar_overview": "يواجه \"سول\" آلة كشف الكذب ويشتبه في وجود خائن داخل مبنى الاستخبارات المركزية في \"برلين\"، ويعرض فاعل خير على \"كوين\" مكانًا للتعافي يزرع الشكوك داخله.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1407,
+      "season": 5,
+      "episode": 7,
+      "netflix_episode_id": 80093118,
+      "nf_season": 5,
+      "nf_episode": 7,
+      "nf_title_en": "Oriole",
+      "tmdb_name_en": "Oriole",
+      "tmdb_air_date": "2015-11-15",
+      "ar_name": "عصفور",
+      "ar_overview": "حين تحاول \"أليسون\" إجبار \"سول\" على الكلام، تكتشف بعض الأنباء المقلقة. وتقود الوثائق \"كاري\" لعميل في \"أمستردام\"، ويحصل \"كوين\" على مهمة جديدة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1407,
+      "season": 5,
+      "episode": 8,
+      "netflix_episode_id": 80093119,
+      "nf_season": 5,
+      "nf_episode": 8,
+      "nf_title_en": "All About Allison",
+      "tmdb_name_en": "All About Allison",
+      "tmdb_air_date": "2015-11-22",
+      "ar_name": "هويّة أليسون",
+      "ar_overview": "ترتّب \"كاري\" لقاءً سريًّا مع \"أليسون\"، وتكشف الذكريات الأحداث التي أدت إلى ازدواجية \"أليسون\" الحالية والرابط بين هذه الأحداث و\"كاري\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1407,
+      "season": 5,
+      "episode": 9,
+      "netflix_episode_id": 80093120,
+      "nf_season": 5,
+      "nf_episode": 9,
+      "nf_title_en": "The Litvinov Ruse",
+      "tmdb_name_en": "The Litvinov Ruse",
+      "tmdb_air_date": "2015-11-29",
+      "ar_name": "خدعة ليتفينوف",
+      "ar_overview": "تستخدم الاستخبارات الألمانية علاقة \"سول\" الوثيقة بـ\"أليسون\" لكشف هوية مشرفها، ويتوسل \"كوين\" إلى أحد خاطفيه بعدما يكتشف الهدف الحقيقي للخلية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1407,
+      "season": 5,
+      "episode": 10,
+      "netflix_episode_id": 80093121,
+      "nf_season": 5,
+      "nf_episode": 10,
+      "nf_title_en": "New Normal",
+      "tmdb_name_en": "New Normal",
+      "tmdb_air_date": "2015-12-06",
+      "ar_name": "وضع طبيعيّ جديد",
+      "ar_overview": "يظهر \"كوين\" في مقطع فيديو صادر من خلية المتمرّدين تستعرض فيه سلاحها الجديد، بينما يختلف \"دار\" و\"سول\" على كيفية التعامل مع شهادة \"أليسون كار\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1407,
+      "season": 5,
+      "episode": 11,
+      "netflix_episode_id": 80093122,
+      "nf_season": 5,
+      "nf_episode": 11,
+      "nf_title_en": "Our Man in Damascus",
+      "tmdb_name_en": "Our Man in Damascus",
+      "tmdb_air_date": "2015-12-13",
+      "ar_name": "رجُلنا في دمشق",
+      "ar_overview": "تتعقّب \"كاري\" دليلًا بشأن \"كوين\"، ويجرّب \"سول\" أسلوبًا جديدًا في الضغط على \"فيصل\" لمعرفة تفاصيل الهجوم الوشيك، وتتلقى \"أليسون\" أوامر سرّية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1407,
+      "season": 5,
+      "episode": 12,
+      "netflix_episode_id": 80093123,
+      "nf_season": 5,
+      "nf_episode": 12,
+      "nf_title_en": "A False Glimmer",
+      "tmdb_name_en": "A False Glimmer",
+      "tmdb_air_date": "2015-12-20",
+      "ar_name": "وميض زائف",
+      "ar_overview": "تتوسل \"كاري\" إلى \"قاسم\" ليساعدها وسط حيرته وتضارب مشاعره، ويضغط \"سول\" بشدة على \"إيفان\" للعثور على \"أليسون\"، ويصرّ \"بيبي\" على تنفيذ الهجوم الذي خطط له فريقه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1407,
+      "season": 6,
+      "episode": 1,
+      "netflix_episode_id": 80139013,
+      "nf_season": 6,
+      "nf_episode": 1,
+      "nf_title_en": "Fair Game",
+      "tmdb_name_en": "Fair Game",
+      "tmdb_air_date": "2017-01-15",
+      "ar_name": "محاكمة عادلة",
+      "ar_overview": "يقاوم \"كوين\" جهودًا تهدف إلى خضوعه لبرنامج تأهيلي، ويشتد حذر \"دار\" حين يتلقى إحاطة بالمستجدات من الرئيسة المنتخبة، وتساعد \"كاري\" ناشطًا سياسيًا شابًّا أثار الجدل بموقعه الإلكتروني.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1407,
+      "season": 6,
+      "episode": 2,
+      "netflix_episode_id": 80139014,
+      "nf_season": 6,
+      "nf_episode": 2,
+      "nf_title_en": "The Man in the Basement",
+      "tmdb_name_en": "The Man in the Basement",
+      "tmdb_air_date": "2017-01-22",
+      "ar_name": "في قبونا رجل",
+      "ar_overview": "يتم التوصل إلى اكتشاف في منزل \"سيكو\" يقود \"كاري\" إلى إجراء التحريات حول صديقه \"سعد\" الذي يستقطب اشتباهًا أدهى وأمرّ، ويهم \"دار\" باستدراج \"كين\" للمشاركة في عملية للموساد.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1407,
+      "season": 6,
+      "episode": 3,
+      "netflix_episode_id": 80139015,
+      "nf_season": 6,
+      "nf_episode": 3,
+      "nf_title_en": "The Covenant",
+      "tmdb_name_en": "The Covenant",
+      "tmdb_air_date": "2017-01-29",
+      "ar_name": "العهد",
+      "ar_overview": "يأتي اجتماع \"كاري\" و\"سعد\" بتبعات وخيمة على \"سيكو\". وفي \"أبوظبي\" يستجوب \"سول\" \"نفيسي\" ليحصل على دليل على صفقة سلاح بين إيران وكوريا الشمالية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1407,
+      "season": 6,
+      "episode": 4,
+      "netflix_episode_id": 80139016,
+      "nf_season": 6,
+      "nf_episode": 4,
+      "nf_title_en": "A Flash of Light",
+      "tmdb_name_en": "A Flash of Light",
+      "tmdb_air_date": "2017-02-12",
+      "ar_name": "في لمح البصر",
+      "ar_overview": "ينهار \"سيكو\" تحت ضغط أقرانه لإثبات أنه ليس مخبرًا لمكتب التحقيقات الفيدرالي، ويسعى \"سول\" سرًّا وراء وجهة نظر ثانية، ويراقب \"كوين\" جار \"كاري\" المريب.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1407,
+      "season": 6,
+      "episode": 5,
+      "netflix_episode_id": 80139017,
+      "nf_season": 6,
+      "nf_episode": 5,
+      "nf_title_en": "Casus Belli",
+      "tmdb_name_en": "Casus Belli",
+      "tmdb_air_date": "2017-02-19",
+      "ar_name": "اندلاع الحرب",
+      "ar_overview": "يعتقد \"كوين\" أنّ \"سيكو\" بريء، بينما تكتشف \"كاري\" حقيقة التسجيل الذي وصلها وأثار حيرتها، ويؤدي سوء تقديرها إلى تعريض \"فراني\" للخطر.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1407,
+      "season": 6,
+      "episode": 6,
+      "netflix_episode_id": 80139018,
+      "nf_season": 6,
+      "nf_episode": 6,
+      "nf_title_en": "The Return",
+      "tmdb_name_en": "The Return",
+      "tmdb_air_date": "2017-02-26",
+      "ar_name": "العودة",
+      "ar_overview": "تخرق \"كين\" القواعد لاستعادة سيطرتها، ويحقق \"سول\" في تحركات عميلة الموساد \"توفا\"، وينساق العميل الفيدرالي \"كونلين\" وراء صور \"كوين\" التي تأخذه إلى مكان غير متوقع.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1407,
+      "season": 6,
+      "episode": 7,
+      "netflix_episode_id": 80139019,
+      "nf_season": 6,
+      "nf_episode": 7,
+      "nf_title_en": "Imminent Risk",
+      "tmdb_name_en": "Imminent Risk",
+      "tmdb_air_date": "2017-03-05",
+      "ar_name": "في خطرٍ داهم",
+      "ar_overview": "تتلقى \"كاري\" مكالمة مُقلقة من مدرسة \"فراني\"، ويخطّط \"دار\" لمنع \"جافادي\" من إبلاغ \"سول\" بما توصّل إليه، ويكتشف \"كوين\" دوره في إحدى الصفقات.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1407,
+      "season": 6,
+      "episode": 8,
+      "netflix_episode_id": 80139020,
+      "nf_season": 6,
+      "nf_episode": 8,
+      "nf_title_en": "Alt.Truth",
+      "tmdb_name_en": "alt.truth",
+      "tmdb_air_date": "2017-03-12",
+      "ar_name": "الحقيقة كاملة",
+      "ar_overview": "يُطلَق \"بريت أوكيف\" حملة لتشويه سمعة ابن \"كين\" الراحل، ويرتاب \"كوين\" من \"أستريد\". أمّا \"سول\"، فيواسي \"كاري\" التي ينتابها قلق شديد على \"فراني\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1407,
+      "season": 6,
+      "episode": 9,
+      "netflix_episode_id": 80139021,
+      "nf_season": 6,
+      "nf_episode": 9,
+      "nf_title_en": "Sock Puppets",
+      "tmdb_name_en": "Sock Puppets",
+      "tmdb_air_date": "2017-03-19",
+      "ar_name": "الهويّات المُزيّفة",
+      "ar_overview": "يترك \"جافادي\" هدية غير متوقعة خلفه، ويخترق \"ماكس\" الشركة المشبوهة حيث كانت آخر مكان يُسمع فيه عن \"كونلين\"، وينطلق \"كوين\" في مهمّة انتقام.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1407,
+      "season": 6,
+      "episode": 10,
+      "netflix_episode_id": 80139022,
+      "nf_season": 6,
+      "nf_episode": 10,
+      "nf_title_en": "The Flag House",
+      "tmdb_name_en": "The Flag House",
+      "tmdb_air_date": "2017-03-26",
+      "ar_name": "منزل العلم",
+      "ar_overview": "يكتشف \"كوين\" أنّ القاتل المأجور الذي يتعقبه في الوقت الحالي مرتبط بمكان من ماضيه، ويقدِم \"ماكس\" على مخاطرة كبيرة بعد عثوره على شخص يعرفه خلال مهمته الجديدة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1407,
+      "season": 6,
+      "episode": 11,
+      "netflix_episode_id": 80139023,
+      "nf_season": 6,
+      "nf_episode": 11,
+      "nf_title_en": "R for Romeo",
+      "tmdb_name_en": "R Is for Romeo",
+      "tmdb_air_date": "2017-04-02",
+      "ar_name": "آر ترمُز لروميو",
+      "ar_overview": "تقبل \"كين\" دعوة \"بريت أوكيف\" للظهور في برنامجه، ويطالب \"كوين\" باسترداد حقه من \"كاري\"، ما يجبرها على مواجهة الدَين المطلوب منها حسب اعتقاده.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1407,
+      "season": 6,
+      "episode": 12,
+      "netflix_episode_id": 80139024,
+      "nf_season": 6,
+      "nf_episode": 12,
+      "nf_title_en": "America First",
+      "tmdb_name_en": "America First",
+      "tmdb_air_date": "2017-04-09",
+      "ar_name": "أمريكا أولًا",
+      "ar_overview": "يستعمل \"دار\" أساليب القوة لمعرفة من وراء مدونة \"الجندي الفاسد\"، فيما تتسبب معلومة عبر الهاتف في جعل \"كاري\" و\"كوين\" يهرعان لإنقاذ حياة \"كين\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1407,
+      "season": 7,
+      "episode": 1,
+      "netflix_episode_id": 80217442,
+      "nf_season": 7,
+      "nf_episode": 1,
+      "nf_title_en": "Enemy of the State",
+      "tmdb_name_en": "Enemy of the State",
+      "tmdb_air_date": "2018-02-11",
+      "ar_name": "عدوّ الدولة",
+      "ar_overview": "تُرتّب \"كاري\" لقاءً خطيرًا بين سيناتور وعميل فيدراليّ، ويسعى \"بريت أوكيف\" إلى النجاة من قبضة \"كين\". وفي السجن، يحصل \"سول\" على عرض مفاجئ.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1407,
+      "season": 7,
+      "episode": 2,
+      "netflix_episode_id": 80217443,
+      "nf_season": 7,
+      "nf_episode": 2,
+      "nf_title_en": "Rebel Rebel",
+      "tmdb_name_en": "Rebel Rebel",
+      "tmdb_air_date": "2018-02-18",
+      "ar_name": "ثائر! بل ثُر",
+      "ar_overview": "تضطر \"كين\" إلى إظهار قدر من التساهل والرأفة بسبب ادعاءات \"بريت أوكيف\". وبعد لقاء مضطرب مع طبيبتها النفسية، تواجه \"كاري\" أحد المبتزّين عبر الإنترنت.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1407,
+      "season": 7,
+      "episode": 3,
+      "netflix_episode_id": 80217444,
+      "nf_season": 7,
+      "nf_episode": 3,
+      "nf_title_en": "Standoff",
+      "tmdb_name_en": "Standoff",
+      "tmdb_air_date": "2018-02-25",
+      "ar_name": "الجمود",
+      "ar_overview": "يبدأ \"سول\" المفاوضات من مخبأ \"أوكيف\"، وتتعرّف \"كاري\" على هويّة المرأة التي صوّرتها الكاميرات، في حين يتصادم \"ويلينغتون\" و\"كين\" حول من يمسك منهما بزمام الأمور.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1407,
+      "season": 7,
+      "episode": 4,
+      "netflix_episode_id": 80217445,
+      "nf_season": 7,
+      "nf_episode": 4,
+      "nf_title_en": "Like Bad at Things",
+      "tmdb_name_en": "Like Bad at Things",
+      "tmdb_air_date": "2018-03-04",
+      "ar_name": "غير مسؤولة",
+      "ar_overview": "تقود مخالفة ركن \"كاري\" إلى المزيد من المعاملات، بينما يفقد \"أوكيف\" السيطرة على المُجمّع، وتدخل \"كين\" في مواجهة مع \"ويلينغتون\" لتصرّفه نيابةً عنها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1407,
+      "season": 7,
+      "episode": 5,
+      "netflix_episode_id": 80217446,
+      "nf_season": 7,
+      "nf_episode": 5,
+      "nf_title_en": "Active Measures",
+      "tmdb_name_en": "Active Measures",
+      "tmdb_air_date": "2018-03-11",
+      "ar_name": "التدابير النشطة",
+      "ar_overview": "تُشكّل \"كاري\" فريقًا لتنفيذ عملية تستهدف \"سيمون مارتن\"، ويتبع \"سول\" حدسه بشأن صورة المستشفى، بينما تطلب \"كين\" من أرملة صنيعًا شديد الحساسية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1407,
+      "season": 7,
+      "episode": 6,
+      "netflix_episode_id": 80217447,
+      "nf_season": 7,
+      "nf_episode": 6,
+      "nf_title_en": "Species Jump",
+      "tmdb_name_en": "Species Jump",
+      "tmdb_air_date": "2018-03-18",
+      "ar_name": "قفزة الفصيلة",
+      "ar_overview": "يستعين \"سول\" بخبيرين في محاولة للعثور على \"يفغيني\"، ويصدر السيناتور \"بايلي\" أمر استدعاء بحق \"سيمون\" التي تُجبِر شهادتها \"كاري\" على إعادة دراسة تحقيقها برمته.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1407,
+      "season": 7,
+      "episode": 7,
+      "netflix_episode_id": 80217448,
+      "nf_season": 7,
+      "nf_episode": 7,
+      "nf_title_en": "Andante",
+      "tmdb_name_en": "Andante",
+      "tmdb_air_date": "2018-03-25",
+      "ar_name": "في شقّة دانتي",
+      "ar_overview": "يتعقّب \"سول\" صلة \"سيمون\" بـ\"روسيا\"، وتفرّ \"كاري\" مع \"فراني\" بعد مُشادّة مع شقيقتها وتُجري دردشة كاشفة مع طليقة \"دانتي\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1407,
+      "season": 7,
+      "episode": 8,
+      "netflix_episode_id": 80217449,
+      "nf_season": 7,
+      "nf_episode": 8,
+      "nf_title_en": "Lies, Amplifiers, F**king Twitter",
+      "tmdb_name_en": "Lies, Amplifiers, F**king Twitter",
+      "tmdb_air_date": "2018-04-01",
+      "ar_name": "أكاذيب، وأمور يتمّ تضخيمها، وتويتر اللعين",
+      "ar_overview": "يضغط \"ويلينغتون\" على السفير الروسيّ، وتمنح \"ماغي\" \"كاري\" الإنذار الأخير، ويلجأ \"سول\" و\"كاري\" إلى طرق متطرّفة كي يعترف \"دانتي\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1407,
+      "season": 7,
+      "episode": 9,
+      "netflix_episode_id": 80217450,
+      "nf_season": 7,
+      "nf_episode": 9,
+      "nf_title_en": "Useful Idiot",
+      "tmdb_name_en": "Useful Idiot",
+      "tmdb_air_date": "2018-04-08",
+      "ar_name": "مغفل مفيد",
+      "ar_overview": "يكتشف \"يفغيني\" ما حدث لـ\"دانتي\"، ويُقدِم \"سول\" على فعل شيء خطير لكشف شبكة \"يفغيني\". أمّا \"كاري\"، فتكتشف أنّ شقيقتها تستعين بمحامٍ.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1407,
+      "season": 7,
+      "episode": 10,
+      "netflix_episode_id": 80217451,
+      "nf_season": 7,
+      "nf_episode": 10,
+      "nf_title_en": "Clarity",
+      "tmdb_name_en": "Clarity",
+      "tmdb_air_date": "2018-04-15",
+      "ar_name": "الوضوح",
+      "ar_overview": "تُطلع \"ساندي\"، خبيرة الملف الروسي، \"سول\" على شكوكها المثيرة للقلق. وتتواجه \"كاري\" و\"ماغي\" في المحكمة، بينما تضع الرئيسة \"كين\" ثقتها في ولاء نائبها \"وورنر\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1407,
+      "season": 7,
+      "episode": 11,
+      "netflix_episode_id": 80217452,
+      "nf_season": 7,
+      "nf_episode": 11,
+      "nf_title_en": "All In",
+      "tmdb_name_en": "All In",
+      "tmdb_air_date": "2018-04-22",
+      "ar_name": "الحماس التّام",
+      "ar_overview": "يحقّق السيناتور \"بايلي\" بشأن رحلة \"سول\" إلى \"موسكو\"، ويبدأ فريق \"كاري\" عملية إعادة \"سيمون\"، ويأتي قرار \"كين\" الأخير بنتيجة عكسية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1407,
+      "season": 7,
+      "episode": 12,
+      "netflix_episode_id": 80217453,
+      "nf_season": 7,
+      "nf_episode": 12,
+      "nf_title_en": "Paean to the People",
+      "tmdb_name_en": "Paean to the People",
+      "tmdb_air_date": "2018-04-29",
+      "ar_name": "أنشودة النصر للشعب",
+      "ar_overview": "يجب أن يرشد \"سول\" فريقه للخروج من \"روسيا\" دون إثارة شكوك، وتسرع \"كاري\" و\"أنسون\" إلى السفارة الأمريكية. أما \"كين\"، فتواجه قرارًا يغير مجرى الأحداث.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1407,
+      "season": 8,
+      "episode": 1,
+      "netflix_episode_id": 81036673,
+      "nf_season": 8,
+      "nf_episode": 1,
+      "nf_title_en": "Deception Indicated",
+      "tmdb_name_en": "Deception Indicated",
+      "tmdb_air_date": "2020-02-09",
+      "ar_name": "اختبار كشف الكذب",
+      "ar_overview": "وهي لا تزال في فترة التعافي، تتلقى \"كاري\" تكليفًا من \"سول\" لإتمام اتفاق سلام مع \"طالبان\" في \"كابول\". وعلى صعيد آخر داخل \"أفغانستان\"، يخوض \"ماكس\" مهمة خطرة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1407,
+      "season": 8,
+      "episode": 2,
+      "netflix_episode_id": 81036674,
+      "nf_season": 8,
+      "nf_episode": 2,
+      "nf_title_en": "Catch and Release",
+      "tmdb_name_en": "Catch and Release",
+      "tmdb_air_date": "2020-02-16",
+      "ar_name": "الصيد والإطلاق",
+      "ar_overview": "تتلقى \"كاري\" معلومة مجهولة المصدر عن وسيلة ضغط محتملة ضد \"غلام\"، ويسافر \"سول\" إلى \"باكستان\" لترتيب اجتماع خاص مع \"حقاني\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1407,
+      "season": 8,
+      "episode": 3,
+      "netflix_episode_id": 81036675,
+      "nf_season": 8,
+      "nf_episode": 3,
+      "nf_title_en": "False Friends",
+      "tmdb_name_en": "False Friends",
+      "tmdb_air_date": "2020-02-23",
+      "ar_name": "أصدقاء مزيفون",
+      "ar_overview": "يقوم \"سول\" بتحذير \"حقاني\" بشأن وجود جاسوس في المخيم، فيستدعي زعيم طالبان \" ابنه. في حين تتلقى \"كاري\" دعوة غامضة من \"يفغيني\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1407,
+      "season": 8,
+      "episode": 4,
+      "netflix_episode_id": 81036676,
+      "nf_season": 8,
+      "nf_episode": 4,
+      "nf_title_en": "Chalk One Up",
+      "tmdb_name_en": "Chalk One Up",
+      "tmdb_air_date": "2020-03-01",
+      "ar_name": "تشوك 1، هل تسمعونني؟",
+      "ar_overview": "يصل الرئيس \"وارنر\" إلى \"أفغانستان\" ليُدلي ببيان مهمّ لقواته وللعالم بأسره، وتتلقى \"سميرة\" زيارة مزعجة تدفعها إلى التواصل مع \"كاري\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1407,
+      "season": 8,
+      "episode": 5,
+      "netflix_episode_id": 81036677,
+      "nf_season": 8,
+      "nf_episode": 5,
+      "nf_title_en": "Chalk Two Down",
+      "tmdb_name_en": "Chalk Two Down",
+      "tmdb_air_date": "2020-03-08",
+      "ar_name": "سقوط الفريق الثاني",
+      "ar_overview": "يستعد \"ماكس\" لتنفيذ مهمة مع فريقٍ جديد، فيما تكتشف \"كاري\" أمرًا مريبًا في قائمة ركاب الرحلة. وفي هذه الأثناء، يستغل \"غلام\" سريعًا سلطته التي نالها مؤخرًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1407,
+      "season": 8,
+      "episode": 6,
+      "netflix_episode_id": 81036678,
+      "nf_season": 8,
+      "nf_episode": 6,
+      "nf_title_en": "Two Minutes",
+      "tmdb_name_en": "Two Minutes",
+      "tmdb_air_date": "2020-03-15",
+      "ar_name": "دقيقتان",
+      "ar_overview": "تطلب \"كاري\" من \"يفغيني\" مساعدتها في العثور على \"ماكس\"، وتُجري \"جينا\" تحسينات على تسجيل سرّي ليتمكن \"سول\" من فهم مدلولاته، ويعمد الرئيس \"هايز\" إلى استدعاء \"غلام\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1407,
+      "season": 8,
+      "episode": 7,
+      "netflix_episode_id": 81036679,
+      "nf_season": 8,
+      "nf_episode": 7,
+      "nf_title_en": "F**ker Shot Me",
+      "tmdb_name_en": "F**ker Shot Me",
+      "tmdb_air_date": "2020-03-22",
+      "ar_name": "الوغد أطلق النار عليّ",
+      "ar_overview": "تتبع \"كاري\" و\"يفغيني\" معلومة تدل على مكان \"ماكس\"، ويقدّم \"سول\" التماسًا إلى \"تسنيم\" ووالدها على أمل أن يستطيع تأجيل محاكمة \"حقاني\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1407,
+      "season": 8,
+      "episode": 8,
+      "netflix_episode_id": 81036680,
+      "nf_season": 8,
+      "nf_episode": 8,
+      "nf_title_en": "Threnody(s)",
+      "tmdb_name_en": "Threnody(s)",
+      "tmdb_air_date": "2020-03-29",
+      "ar_name": "أنشودة الوداع",
+      "ar_overview": "تهدد \"طالبان\" بقتل \"ماكس\" في حال إعدام \"حقاني\". في حين، يقع الرئيس \"هايز\" تحت تأثير مستشار جديد في \"البيت الأبيض\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1407,
+      "season": 8,
+      "episode": 9,
+      "netflix_episode_id": 81036681,
+      "nf_season": 8,
+      "nf_episode": 9,
+      "nf_title_en": "In Full Flight",
+      "tmdb_name_en": "In Full Flight",
+      "tmdb_air_date": "2020-04-05",
+      "ar_name": "الهاربة",
+      "ar_overview": "تزور\"كاري\" و\"يفغيني\" سوقًا شعبيًا حيث يعثران على دليل يقودهما إلى سجل الرحلة. وفي تلك الأثناء، تلتقي \"تسنيم\" بـ\"جلال\" لمنعه من إشعال فتيل الحرب مع الولايات المتحدة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1407,
+      "season": 8,
+      "episode": 10,
+      "netflix_episode_id": 81036682,
+      "nf_season": 8,
+      "nf_episode": 10,
+      "nf_title_en": "Designated Driver",
+      "tmdb_name_en": "Designated Driver",
+      "tmdb_air_date": "2020-04-12",
+      "ar_name": "السائق المكلّف",
+      "ar_overview": "تكشف \"كاري\" لميكانيكي الطائرة المروحية عن محتوى الصندوق الأسود، في حين يطالب \"يفغيني\" بتقديم تضحية. ويجبر \"جلال\" أحد رجاله على قبول مهمة مروّعة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1407,
+      "season": 8,
+      "episode": 11,
+      "netflix_episode_id": 81036683,
+      "nf_season": 8,
+      "nf_episode": 11,
+      "nf_title_en": "The English Teacher",
+      "tmdb_name_en": "The English Teacher",
+      "tmdb_air_date": "2020-04-19",
+      "ar_name": "معلمة اللغة الإنجليزية",
+      "ar_overview": "يتوسل \"سول\" للحصول على معلومات وسط صراع يبدو حتميًّا على المروحية المُسقطة، وتتلقى \"كاري\" مساعدة من حليفة غير متوقعة للعثور دليل يقود إلى جاسوس \"الكرملين\" الذي تحيط به الشائعات.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 1407,
+      "season": 8,
+      "episode": 12,
+      "netflix_episode_id": 81036684,
+      "nf_season": 8,
+      "nf_episode": 12,
+      "nf_title_en": "Prisoners of War",
+      "tmdb_name_en": "Prisoners of War",
+      "tmdb_air_date": "2020-04-26",
+      "ar_name": "أسوار الحرب الخانقة",
+      "ar_overview": "تُثير محادثة مع شقيقة \"كاري\" شكوك \"سول\"، ومع انعدام وجود أي سبيل لمنع اندلاع حرب وشيكة، تعقد \"كاري\" العزم على تنفيذ خطة ضده.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

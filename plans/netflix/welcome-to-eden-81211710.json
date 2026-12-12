@@ -1,0 +1,327 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "welcome-to-eden-81211710",
+  "netflix_id": "81211710",
+  "netflix_title_en": "Welcome to Eden",
+  "netflix_title_ar": "",
+  "tmdb_tv": 128010,
+  "tmdb_name": "Welcome to Eden",
+  "tmdb_popularity": 9.1229,
+  "tmdb_genres": [
+    "Action & Adventure",
+    "Sci-Fi & Fantasy",
+    "Drama"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:07:55+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 16,
+    "disagree": 0,
+    "comparable": 16,
+    "pairs": 16,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 16,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 16,
+    "mapped": 16
+  },
+  "entries": [
+    {
+      "tmdb_tv": 128010,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81317113,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "The Trip of Your Life",
+      "tmdb_name_en": "The Trip of Your Life",
+      "tmdb_air_date": "2022-05-06",
+      "ar_name": "أهلاً بك في رحلة العمر",
+      "ar_overview": "عندما تتلقّى \"ثوا\" دعوة إلى حضور حفلة خاصّة على جزيرة نائية، تغتنم هذه الفرصة... لكنّ الأجواء الاحتفالية لم تكن حسب توقّعاتها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 128010,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81317114,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Evaluation",
+      "tmdb_name_en": "Evaluation",
+      "tmdb_air_date": "2022-05-06",
+      "ar_name": "التقييم",
+      "ar_overview": "ترحّب \"أستريد\" بضيوفها في المجمّع، لكنّ شكوك \"ألدو\" تستمرّ. وفي الديار، يساور \"غابي\" القلق بشأن مكان وجود شقيقتها \"ثوا\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 128010,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81317115,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Farewell Party",
+      "tmdb_name_en": "Farewell Party",
+      "tmdb_air_date": "2022-05-06",
+      "ar_name": "حفلة وداع",
+      "ar_overview": "تقيم \"ثوا\" و\"إيبون\" علاقات وثيقة على الجزيرة، بينما تحاول \"أفريكا\" معرفة المزيد عن ضيوفها، ويضع \"ألدو\" خطّة للهروب.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 128010,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81317116,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "The Other Shore",
+      "tmdb_name_en": "The Other Shore",
+      "tmdb_air_date": "2022-05-06",
+      "ar_name": "الشاطئ الآخر",
+      "ar_overview": "يعبّر \"تشارلي\" و\"ثوا\" عن قلقهما العميق بشأن اختفاء \"ألدو\"، بينما تتلقّى \"بل\" مساعدة \"إيلوي\" للتحقيق في ما حدث بالفعل.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 128010,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 81317118,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Storm",
+      "tmdb_name_en": "Storm",
+      "tmdb_air_date": "2022-05-06",
+      "ar_name": "عاصفة",
+      "ar_overview": "تلجأ \"ثوا\" المُنكسرة والغاضبة إلى \"إيبون\" بأخبارها المؤلمة، بينما يصل بحث \"غابي\" عن شقيقتها إلى \"سان سيباستيان\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 128010,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 81317119,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "Rebellion",
+      "tmdb_name_en": "Rebellion",
+      "tmdb_air_date": "2022-05-06",
+      "ar_name": "تمرّد",
+      "ar_overview": "يشكّ \"تشارلي\" في صدق \"مايكا\"، وتقيم \"أفريكا\" حفلًا لـ\"أستريد\" و\"إيريك\"، لكنّ الاحتفال ينحرف عن مساره وتنتج عنه عواقب وخيمة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 128010,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 81317120,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "Lilith",
+      "tmdb_name_en": "Lilith",
+      "tmdb_air_date": "2022-05-06",
+      "ar_name": "ليليث",
+      "ar_overview": "يخوض الوافدون الجدد مهمّة إثبات ولائهم، وتحفّز \"بل\" أعضاء التمرّد، وتتواصل المحقّقة الخاصّة \"بريسا\" مع عائلة \"ثوا\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 128010,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 81317121,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "The Trip Back",
+      "tmdb_name_en": "The Trip Back",
+      "tmdb_air_date": "2022-05-06",
+      "ar_name": "رحلة العودة",
+      "ar_overview": "يصل سيل جديد من الزوار إلى \"إيدن\" ممّا يمنح \"تشارلي\" و\"ثوا\" الفرصة لتنفيذ خطّتهما للهروب، لكنّ العقبات تقف في طريقهما.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 128010,
+      "season": 2,
+      "episode": 1,
+      "netflix_episode_id": 81552758,
+      "nf_season": 2,
+      "nf_episode": 1,
+      "nf_title_en": "Hell",
+      "tmdb_name_en": "Hell",
+      "tmdb_air_date": "2023-04-21",
+      "ar_name": "الجحيم",
+      "ar_overview": "بعد اكتشاف جريمة قتل أخرى في \"إيدن\"، تُسيّر \"أستريد\" جيشًا إلى الجزيرة رغبةً في الانتقام. فيما يعرقل وصول \"غابي\" خطط \"ثوا\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 128010,
+      "season": 2,
+      "episode": 2,
+      "netflix_episode_id": 81552759,
+      "nf_season": 2,
+      "nf_episode": 2,
+      "nf_title_en": "Blue",
+      "tmdb_name_en": "Blue",
+      "tmdb_air_date": "2023-04-21",
+      "ar_name": "بلو",
+      "ar_overview": "تتوطد العلاقة بين \"ثوا\" و\"بل\"، ممّا يدفع \"نيكو\" الغيور إلى التصرف بشأن ذلك. ويخاطر \"إيريك\" و\"مايكا\" بمنصبيهما دفاعًا عن \"أفريكا\" و\"تشارلي\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 128010,
+      "season": 2,
+      "episode": 3,
+      "netflix_episode_id": 81552760,
+      "nf_season": 2,
+      "nf_episode": 3,
+      "nf_title_en": "Committee",
+      "tmdb_name_en": "Committee",
+      "tmdb_air_date": "2023-04-21",
+      "ar_name": "اللجنة",
+      "ar_overview": "ينطلق المتمردون للإطاحة بـ\"أستريد\"، ويكشف \"إيزاك\" هويته الحقيقية أمام \"إيلوي\". فيما تعترف \"بل\" بمشاعرها لـ\"ثوا\" وتخطط لموعدهما الغرامي الرسمي الأول.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 128010,
+      "season": 2,
+      "episode": 4,
+      "netflix_episode_id": 81552761,
+      "nf_season": 2,
+      "nf_episode": 4,
+      "nf_title_en": "Second Chances",
+      "tmdb_name_en": "Second Chances",
+      "tmdb_air_date": "2023-04-21",
+      "ar_name": "فُرص ثانية",
+      "ar_overview": "تؤدي خطط \"ثوا\" و\"غابي\" المتعارضة إلى نشوب خلاف بينهما. وتنجح \"مايكا\" في إقناع \"أستريد\" المترددة و\"إيريك\" بمنح \"تشارلي\" فرصة أخيرة للنجاة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 128010,
+      "season": 2,
+      "episode": 5,
+      "netflix_episode_id": 81552762,
+      "nf_season": 2,
+      "nf_episode": 5,
+      "nf_title_en": "The New Eden",
+      "tmdb_name_en": "The New Eden",
+      "tmdb_air_date": "2023-04-21",
+      "ar_name": "إيدن الجديدة",
+      "ar_overview": "بينما يُشيع المتمردون الحقيقة بشأن \"إيدن\"، تتخذ \"أستريد\" خطوة جريئة لتنفيذ خطة والدها. فيما تغيّر \"أفريكا\" رأيها، وتواجه \"ثوا\" و\"بل\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 128010,
+      "season": 2,
+      "episode": 6,
+      "netflix_episode_id": 81552763,
+      "nf_season": 2,
+      "nf_episode": 6,
+      "nf_title_en": "Beyond the Stars",
+      "tmdb_name_en": "Beyond the Stars",
+      "tmdb_air_date": "2023-04-21",
+      "ar_name": "ما وراء النجوم",
+      "ar_overview": "تطلب \"مايكا\" من \"تشارلي\" الابتعاد عنها. فيما يختبر \"إيلوي\" و\"أورسون\" و\"إيبون\" حدود صداقتهم. وفي \"برشلونة\"، تتعرض المحققة \"بريسا\" للهجوم.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 128010,
+      "season": 2,
+      "episode": 7,
+      "netflix_episode_id": 81552764,
+      "nf_season": 2,
+      "nf_episode": 7,
+      "nf_title_en": "Serpent",
+      "tmdb_name_en": "Serpent",
+      "tmdb_air_date": "2023-04-21",
+      "ar_name": "الثعبان",
+      "ar_overview": "بينما يعانون من صدمة أنباء وفاة أخرى، يقرر المتمردون تفجير \"إيدن\" وتكتشف \"أستريد\" حقيقة \"ثوا\" و\"غابي\". فيما يخطط \"إيريك\" لمستقبله مع \"أفريكا\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 128010,
+      "season": 2,
+      "episode": 8,
+      "netflix_episode_id": 81552765,
+      "nf_season": 2,
+      "nf_episode": 8,
+      "nf_title_en": "First Contact",
+      "tmdb_name_en": "First Contact",
+      "tmdb_air_date": "2023-04-21",
+      "ar_name": "الاتصال الأول",
+      "ar_overview": "تواجه \"ثوا\" خيانة كبرى مع انهيار التمرد، فيما تسابق \"بريسا\" الزمن لإنقاذ سكّان \"إيدن\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

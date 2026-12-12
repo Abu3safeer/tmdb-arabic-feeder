@@ -1,0 +1,128 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "a-kidnapping-scandal-the-florence-cassez-affair-81134165",
+  "netflix_id": "81134165",
+  "netflix_title_en": "A Kidnapping Scandal: The Florence Cassez Affair",
+  "netflix_title_ar": "",
+  "tmdb_tv": 207242,
+  "tmdb_name": "A Kidnapping Scandal: The Florence Cassez Affair",
+  "tmdb_popularity": 1.7505,
+  "tmdb_genres": [
+    "Documentary",
+    "Crime"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:07:36+00:00",
+  "show_match": {
+    "how": "search",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 0,
+    "disagree": 0,
+    "comparable": 0,
+    "pairs": 5,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 5,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 5,
+    "mapped": 5
+  },
+  "entries": [
+    {
+      "tmdb_tv": 207242,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81191752,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "The Kidnapping",
+      "tmdb_name_en": "Episode 1",
+      "tmdb_air_date": "2022-08-25",
+      "ar_name": "الاختطاف",
+      "ar_overview": "تتحدّث \"فلورنس كاسيه\" عن لقائها بـ\"إسرائيل فايارتا\" واعتقالهما على الهواء مباشرة عام 2005 حين كانت \"المكسيك\" تشهد أزمة أمنية وعمليات اختطاف.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 207242,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81191753,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "The Setup",
+      "tmdb_name_en": "Episode 2",
+      "tmdb_air_date": "2022-08-25",
+      "ar_name": "المؤامرة",
+      "ar_overview": "في عام 2006، يُسأل رئيس الأمن العام \"جينارو غارسيا لونا\" على الهواء مباشرة عن فبركة عملية الاعتقال. وفي الأثناء، تمتد خيوط التحقيق لتشمل أحد رجال الأعمال.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 207242,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81191755,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Valeria's Mirror",
+      "tmdb_name_en": "Episode 3",
+      "tmdb_air_date": "2022-08-25",
+      "ar_name": "مرآة فاليريا",
+      "ar_overview": "يتمّ التشكيك في عمليات الاختطاف عندما تظهر تناقضات في شهادات الضحية، بينما يشرح والدا \"فلورنس\" تفاصيل المعركة القانونية التي خاضاها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 207242,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81191756,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "The Year of Mexico in France",
+      "tmdb_name_en": "Episode 4",
+      "tmdb_air_date": "2022-08-25",
+      "ar_name": "عام المكسيك في فرنسا",
+      "ar_overview": "تكشف لقاءات حصرية مع الرئيسين السابقين \"نيكولا ساركوزي\" و\"فيليبي كالديرون\" تفاصيل الاضطراب السياسي الناجم عن القضية بين \"فرنسا\" و\"المكسيك\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 207242,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 81191757,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "The Corrupting Effect",
+      "tmdb_name_en": "Episode 5",
+      "tmdb_air_date": "2022-08-25",
+      "ar_name": "الأثر المفسد",
+      "ar_overview": "في عام 2013، يؤدّي استئناف مُقدَّم إلى المحكمة العليا إلى إطلاق سراح \"فلورنس\". وفي عام 2021، يدفع قرار رئاسي إلى تحقيق بشأن قضيّة \"إسرائيل\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

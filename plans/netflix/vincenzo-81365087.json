@@ -1,0 +1,380 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "vincenzo-81365087",
+  "netflix_id": "81365087",
+  "netflix_title_en": "Vincenzo",
+  "netflix_title_ar": "",
+  "tmdb_tv": 117376,
+  "tmdb_name": "Vincenzo",
+  "tmdb_popularity": 20.4588,
+  "tmdb_genres": [
+    "Action & Adventure",
+    "Comedy",
+    "Drama",
+    "Crime"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:08:37+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 0,
+    "disagree": 0,
+    "comparable": 0,
+    "pairs": 20,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 20,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 20,
+    "mapped": 20
+  },
+  "entries": [
+    {
+      "tmdb_tv": 117376,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81406071,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Episode 1",
+      "tmdb_name_en": "Episode 1",
+      "tmdb_air_date": "2021-02-20",
+      "ar_name": "",
+      "ar_overview": "يعود \"فينتشنزو كاسانو\" لوطنه فيواجه المستأجرين المتشكّكين والمحتالين المتحمّسين، ويتنازل \"هونغ يو تشان\" عن حقوقه الأبوية لـ\"هونغ تشا يونغ\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 117376,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81406072,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Episode 2",
+      "tmdb_name_en": "Episode 2",
+      "tmdb_air_date": "2021-02-21",
+      "ar_name": "",
+      "ar_overview": "وسط تحذيرات بالإزالة المجدوَلة لـ\"غيومغا بلازا\"، يستميت \"فينتشنزو\" متصدّيًا للإجراءات، ويتلقّى \"يو تشان\" اتصالًا من أحد المُبلغين عن مخالفة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 117376,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81406073,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Episode 3",
+      "tmdb_name_en": "Episode 3",
+      "tmdb_air_date": "2021-02-27",
+      "ar_name": "",
+      "ar_overview": "يحذّر \"فينتشنزو\" \"يو تشان\" الغاضب من مخاطر أحد العقاقير وشركة الأدوية المنتجة له التي تُشكّل خطرًا أكبر، وتكشف \"تشوي ميونغ هي\" عن مخالبها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 117376,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81406074,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Episode 4",
+      "tmdb_name_en": "Episode 4",
+      "tmdb_air_date": "2021-02-28",
+      "ar_name": "",
+      "ar_overview": "استعدادًا للمواجهة والمعاملة بالمثل، يوحّد داعمو \"يو تشان\" جهودهم لتنفيذ رؤيته العداليّة، ويستغلّ \"فينتشنزو\" تخطيطات \"ميونغ هي\" ضدّها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 117376,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 81406075,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Episode 5",
+      "tmdb_name_en": "Episode 5",
+      "tmdb_air_date": "2021-03-06",
+      "ar_name": "",
+      "ar_overview": "يذكّر \"جانغ جون وو\" \"جانغ هان سيو\" بمَن هو الرئيس، ويتّحد المستأجرون لدعم \"فينتشنزو\" و\"تشا يونغ\" اللذين يتعاونان للإطاحة بـ\"مجموعة بابل\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 117376,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 81406076,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "Episode 6",
+      "tmdb_name_en": "Episode 6",
+      "tmdb_air_date": "2021-03-07",
+      "ar_name": "",
+      "ar_overview": "يستخدم الطرفان كلّ الحيل الممكنة لإثارة الاضطرابات داخل قاعة المحكمة وخارجها، ويتعرّف \"هان سيونغ هيوك\" و\"ميونغ هي\" إلى مدير \"بابل\" التنفيذي.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 117376,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 81406077,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "Episode 7",
+      "tmdb_name_en": "Episode 7",
+      "tmdb_air_date": "2021-03-13",
+      "ar_name": "",
+      "ar_overview": "حين تطبق عليهما الحيرة مع ظهور شاهدين مفاجئين، يوجّه \"جون وو\" و\"ميونغ هي\" غضبهما نحو \"تشا يونغ\"، وينظر السكّان إلى مبنى إقامتهم بعين جديدة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 117376,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 81406078,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "Episode 8",
+      "tmdb_name_en": "Episode 8",
+      "tmdb_air_date": "2021-03-14",
+      "ar_name": "",
+      "ar_overview": "يتملّك الغضب \"فينتشنزو\" تجاه مصرف عملاق آخر وجرائمه المتوالية دون عقاب، فيحاول إغراء مدير شابّ في أحد المصارف ليثنيه عن الاستثمار في \"بابل\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 117376,
+      "season": 1,
+      "episode": 9,
+      "netflix_episode_id": 81406079,
+      "nf_season": 1,
+      "nf_episode": 9,
+      "nf_title_en": "Episode 9",
+      "tmdb_name_en": "Episode 9",
+      "tmdb_air_date": "2021-03-20",
+      "ar_name": "",
+      "ar_overview": "يستخدم \"جون وو\" القوّة لإجبار شركائه على الولاء له، وتجد \"تشا يونغ\" ملاذًا في شقة \"فينتشنزو\" بعد اقتحام أحدهم لشقتها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 117376,
+      "season": 1,
+      "episode": 10,
+      "netflix_episode_id": 81406080,
+      "nf_season": 1,
+      "nf_episode": 10,
+      "nf_title_en": "Episode 10",
+      "tmdb_name_en": "Episode 10",
+      "tmdb_air_date": "2021-03-21",
+      "ar_name": "",
+      "ar_overview": "يسعى \"فينتشنزو\" للانتقام بدلًا من تحمّل مسؤولية خسارة المزيد من الضحايا الأبرياء، فيخاطر بحياته لاستدراج مدير \"بابل\" التنفيذي خارج مخبئه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 117376,
+      "season": 1,
+      "episode": 11,
+      "netflix_episode_id": 81406081,
+      "nf_season": 1,
+      "nf_episode": 11,
+      "nf_title_en": "Episode 11",
+      "tmdb_name_en": "Episode 11",
+      "tmdb_air_date": "2021-03-27",
+      "ar_name": "",
+      "ar_overview": "يبدأ البحث عن \"جانغ هان سيوك\" بتعذيب أتباعه للحصول على معلومات، فيما يستخدم \"آن جي سيوك\" شارته لتحرير \"فينتشنزو\" من الملاحقة القضائية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 117376,
+      "season": 1,
+      "episode": 12,
+      "netflix_episode_id": 81406082,
+      "nf_season": 1,
+      "nf_episode": 12,
+      "nf_title_en": "Episode 12",
+      "tmdb_name_en": "Episode 12",
+      "tmdb_air_date": "2021-03-28",
+      "ar_name": "",
+      "ar_overview": "يواجه \"هان سيو\" عواقب غير مقصودة حين يحاول الحصول على منصب رئاسة \"بابل\"، فيما يستحوذ \"فينتشنزو\" و\"تشو جو يونغ\" على \"غيومغا بلازا\" أخيرًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 117376,
+      "season": 1,
+      "episode": 13,
+      "netflix_episode_id": 81406083,
+      "nf_season": 1,
+      "nf_episode": 13,
+      "nf_title_en": "Episode 13",
+      "tmdb_name_en": "Episode 13",
+      "tmdb_air_date": "2021-04-03",
+      "ar_name": "",
+      "ar_overview": "يُظهر \"جو يونغ\" دافعه الحقيقي، ويتلقّى \"هان سيوك\"، بصفته المدير التنفيذي القادم، إعجابًا وترحيبًا ومفاجأة من \"فينتشنزو\" على طريقة المافيا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 117376,
+      "season": 1,
+      "episode": 14,
+      "netflix_episode_id": 81406084,
+      "nf_season": 1,
+      "nf_episode": 14,
+      "nf_title_en": "Episode 14",
+      "tmdb_name_en": "Episode 14",
+      "tmdb_air_date": "2021-04-04",
+      "ar_name": "",
+      "ar_overview": "يتقمّص \"فينتشنزو\" و\"تشا يونغ\" دور عاشقين متيّمين لفضح شركة الورق التي يمتلكها \"هان سيوك\"، وتكشف \"سيو مي ري\" ما في جعبتها من حيل تقنية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 117376,
+      "season": 1,
+      "episode": 15,
+      "netflix_episode_id": 81406085,
+      "nf_season": 1,
+      "nf_episode": 15,
+      "nf_title_en": "Episode 15",
+      "tmdb_name_en": "Episode 15",
+      "tmdb_air_date": "2021-04-10",
+      "ar_name": "",
+      "ar_overview": "يعقد \"جونغ إين كوك\" مؤتمرًا صحفيًا بعد توفّر أدلة كافية لاعتقال \"هان سيوك\"، ويتواصل \"فينتشنزو\" مع الأرواح لإثارة صحيفة صفراء ضدّ \"بابل\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 117376,
+      "season": 1,
+      "episode": 16,
+      "netflix_episode_id": 81406086,
+      "nf_season": 1,
+      "nf_episode": 16,
+      "nf_title_en": "Episode 16",
+      "tmdb_name_en": "Episode 16",
+      "tmdb_air_date": "2021-04-11",
+      "ar_name": "",
+      "ar_overview": "حين يثور غضب \"هان سيوك\" من قدرة \"فينتشنزو\" على الخروج كالشعرة من العجين من فخّ مهلِك آخر نصبه له، يستهدف أعزّ مَن لديه… فهل يشفي غليله؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 117376,
+      "season": 1,
+      "episode": 17,
+      "netflix_episode_id": 81406625,
+      "nf_season": 1,
+      "nf_episode": 17,
+      "nf_title_en": "Episode 17",
+      "tmdb_name_en": "Episode 17",
+      "tmdb_air_date": "2021-04-24",
+      "ar_name": "",
+      "ar_overview": "يقتحم \"فينتشنزو\" الحزين حفلًا كي يسلب من \"مجموعة بابل\" حلفاءها الأقوياء، ويتواصل \"سيونغ هيوك\" مع قائد رفيع المستوى طلبًا للمساعدة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 117376,
+      "season": 1,
+      "episode": 18,
+      "netflix_episode_id": 81406626,
+      "nf_season": 1,
+      "nf_episode": 18,
+      "nf_title_en": "Episode 18",
+      "tmdb_name_en": "Episode 18",
+      "tmdb_air_date": "2021-04-25",
+      "ar_name": "",
+      "ar_overview": "يأوي \"هان سيوك\" إلى السجن ويبقى فيه لبعض الوقت خوفًا على حياته، ويخبر زائر من \"إيطاليا\" \"فينتشنزو\" بأنّ مساعدته مطلوبة بصورة عاجلة في موطنه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 117376,
+      "season": 1,
+      "episode": 19,
+      "netflix_episode_id": 81406627,
+      "nf_season": 1,
+      "nf_episode": 19,
+      "nf_title_en": "Episode 19",
+      "tmdb_name_en": "Episode 19",
+      "tmdb_air_date": "2021-05-01",
+      "ar_name": "",
+      "ar_overview": "يقدّم \"فينتشنزو\" و\"تشا يونغ\" دليلًا دامغًا ضدّ \"برج بابل\" وحلفائه من ذوي النفوذ، وتبرهن \"ميونغ هي\" على ولائها لـ\"هان سيوك\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 117376,
+      "season": 1,
+      "episode": 20,
+      "netflix_episode_id": 81406628,
+      "nf_season": 1,
+      "nf_episode": 20,
+      "nf_title_en": "Episode 20",
+      "tmdb_name_en": "Episode 20",
+      "tmdb_air_date": "2021-05-02",
+      "ar_name": "",
+      "ar_overview": "لا يسمح \"هان سيوك\" لأيّ شيء بأن يعترض سبيله للانتقام، ويسعى \"فينتشنزو\" لتحقيق العدالة على طريقة المافيا، فيمنح الأعداء موتًا بطيئًا ومؤلمًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    }
+  ]
+}

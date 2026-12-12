@@ -1,0 +1,254 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "rotten-80146284",
+  "netflix_id": "80146284",
+  "netflix_title_en": "Rotten",
+  "netflix_title_ar": "",
+  "tmdb_tv": 76153,
+  "tmdb_name": "Rotten",
+  "tmdb_popularity": 2.4899,
+  "tmdb_genres": [
+    "Documentary",
+    "Crime"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:05:24+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 12,
+    "disagree": 0,
+    "comparable": 12,
+    "pairs": 12,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 12,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 12,
+    "mapped": 12
+  },
+  "entries": [
+    {
+      "tmdb_tv": 76153,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 80149706,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Lawyers, Guns & Honey",
+      "tmdb_name_en": "Lawyers, Guns and Honey",
+      "tmdb_air_date": "2018-01-05",
+      "ar_name": "محامون وأسلحة وعسل",
+      "ar_overview": "بينما يزداد الطلب على العسل مع موت أعداد مهولة من النحل، تزداد الإضافات الخفية وعمليات سرقة خلايا النحل... وعمليات مشبوهة أخرى.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 76153,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 80149705,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "The Peanut Problem",
+      "tmdb_name_en": "The Peanut Problem",
+      "tmdb_air_date": "2018-01-05",
+      "ar_name": "الحساسية من الفول السوداني",
+      "ar_overview": "بينما تزداد نسبة الإصابة بحساسية الطعام، يُسرع العلماء لفهم ما تغيّر داخل أجسادنا... بينما يواجه المزارعون والطهاة تحدياتٍ جديدة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 76153,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 80149707,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Garlic Breath",
+      "tmdb_name_en": "Garlic Breath",
+      "tmdb_air_date": "2018-01-05",
+      "ar_name": "أنفاس برائحة الثوم",
+      "ar_overview": "حوّلت برامج الطهي رؤوس الثوم البسيطة إلى محصول يساوي عدة مليارات من الدولارات، لكن إحدى القضايا تثير تساؤلات مزعجة حول أكبر الموردين.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 76153,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 80149708,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Big Bird",
+      "tmdb_name_en": "Big Bird",
+      "tmdb_air_date": "2018-01-05",
+      "ar_name": "طائر كبير",
+      "ar_overview": "يحرّض عالم إنتاج الدجاج عالي الكفاءة المربيين المعرّضين للخطر ضدّ بعضهم البعض... ويتركهم عرضة لأعمال تخريب وحشية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 76153,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 80149709,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Milk Money",
+      "tmdb_name_en": "Milk Money",
+      "tmdb_air_date": "2018-01-05",
+      "ar_name": "أموال الحليب",
+      "ar_overview": "وضعت الحميات المتغيرة وتقلبات الأسعار المفاجئة مزارعي الألبان في خطر داهم وتسببت في قفزة مربحة، لكنها مثيرة للجدل في مبيعات الحليب الخام.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 76153,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 80149704,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "Cod Is Dead",
+      "tmdb_name_en": "Cod is Dead",
+      "tmdb_air_date": "2018-01-05",
+      "ar_name": "لقد مات سمك القُدّ",
+      "ar_overview": "بينما يتضاءل الإمداد العالمي للأسماك، تواجه الصناعة أزمات على كل الأصعدة... بما في ذلك أقطاب مُتلاعبون وواردات مشبوهة وقوانين مثيرة للفرقة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 76153,
+      "season": 2,
+      "episode": 1,
+      "netflix_episode_id": 80990443,
+      "nf_season": 2,
+      "nf_episode": 1,
+      "nf_title_en": "The Avocado War",
+      "tmdb_name_en": "The Avocado War",
+      "tmdb_air_date": "2019-10-04",
+      "ar_name": "حرب الأفوكادو",
+      "ar_overview": "أصبح الأفوكادو من المحاصيل المُربحة وعامل جذب للعصابات المُتعطّشة للمال، نظرًا لارتقائه من صيحة في عالم الطهي إلى طعام خارق لا غنًى عنه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 76153,
+      "season": 2,
+      "episode": 2,
+      "netflix_episode_id": 80990444,
+      "nf_season": 2,
+      "nf_episode": 2,
+      "nf_title_en": "Reign of Terroir",
+      "tmdb_name_en": "Reign of Terror",
+      "tmdb_air_date": "2019-10-04",
+      "ar_name": "عهد النبيذ",
+      "ar_overview": "في جنوب \"فرنسا\"، يتخطّى صانعو الخمور المُحبَطون كلّ الحدود لمنع دخول الواردات الرخيصة من \"إسبانيا\"، ووقف ظهور منافس جديد من \"الصين\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 76153,
+      "season": 2,
+      "episode": 3,
+      "netflix_episode_id": 80990445,
+      "nf_season": 2,
+      "nf_episode": 3,
+      "nf_title_en": "Troubled Water",
+      "tmdb_name_en": "Troubled Water",
+      "tmdb_air_date": "2019-10-04",
+      "ar_name": "أزمة مياه",
+      "ar_overview": "دفع النمو الهائل في صناعة زجاجات المياه المعبأة الشركات لاستخدام إمدادات المياه العامّة، فأصبحت المياه نادرة لدى المواطنين الذين يحتاجونها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 76153,
+      "season": 2,
+      "episode": 4,
+      "netflix_episode_id": 80990446,
+      "nf_season": 2,
+      "nf_episode": 4,
+      "nf_title_en": "A Sweet Deal",
+      "tmdb_name_en": "A Sweet Deal",
+      "tmdb_air_date": "2019-10-04",
+      "ar_name": "صفقة السكر",
+      "ar_overview": "استغلال العاملين، وتغيير الأنظمة البيئية، والتأثير على القوى السياسية، كلّها أفعال تُخفيها صناعة السكر المُكّرر لدى شركات السكر العملاقة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 76153,
+      "season": 2,
+      "episode": 5,
+      "netflix_episode_id": 80990447,
+      "nf_season": 2,
+      "nf_episode": 5,
+      "nf_title_en": "Bitter Chocolate",
+      "tmdb_name_en": "Bitter Chocolate",
+      "tmdb_air_date": "2019-10-04",
+      "ar_name": "الحلوة والمرّة",
+      "ar_overview": "الشوكولاتة متعة لمعظم الناس، لكنّ البؤس يخيّم على الرحلة الطويلة التي يخوضها المحصول ليصبح منتجًا... فهل تستطيع شركة ناشئة أن تغيّر الأحوال؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 76153,
+      "season": 2,
+      "episode": 6,
+      "netflix_episode_id": 80990448,
+      "nf_season": 2,
+      "nf_episode": 6,
+      "nf_title_en": "High on Edibles",
+      "tmdb_name_en": "High on Edibles",
+      "tmdb_air_date": "2019-10-04",
+      "ar_name": "أطعمة النشوة",
+      "ar_overview": "أدّت القوانين الجديدة المتعلّقة بالماريجوانا إلى زيادة في منتجاتها المأكولة، غير أن عالم الطعام سريع التغيّر يُلحق بالمستهلكين أضرارًا جمّة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

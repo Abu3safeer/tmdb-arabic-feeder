@@ -1,0 +1,128 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "senzo-murder-of-a-soccer-star-81343263",
+  "netflix_id": "81343263",
+  "netflix_title_en": "Senzo: Murder of a Soccer Star",
+  "netflix_title_ar": "",
+  "tmdb_tv": 195925,
+  "tmdb_name": "Senzo: Murder of a Soccer Star",
+  "tmdb_popularity": 0.3304,
+  "tmdb_genres": [
+    "Documentary",
+    "Crime"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:08:33+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 0,
+    "disagree": 0,
+    "comparable": 0,
+    "pairs": 5,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 5,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 5,
+    "mapped": 5
+  },
+  "entries": [
+    {
+      "tmdb_tv": 195925,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81408894,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Robbery Gone Wrong?",
+      "tmdb_name_en": "Episode 1",
+      "tmdb_air_date": "2022-04-07",
+      "ar_name": "هل كانت عملية سطو فاشلة؟",
+      "ar_overview": "في عام 2014، قتل رجل مسلّح غامض \"سينزو ميوا\" في منزل حبيبته \"كيلي كومالو\"… فماذا يمكن للآخرين الذين كانوا هناك أن يخبرونا عن تلك الليلة؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 195925,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81408895,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Side Chick",
+      "tmdb_name_en": "Episode 2",
+      "tmdb_air_date": "2022-04-07",
+      "ar_name": "عشيقة جانبية",
+      "ar_overview": "تردّ \"كيلي\" على تكهّنات متفشية حول علاقتها بمقتل \"سينزو\"، بينما تظهر تفاصيل تشير إلى قيامه بإخفاء معلومات مهمّة عنها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 195925,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81408896,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Love Triangle",
+      "tmdb_name_en": "Episode 3",
+      "tmdb_air_date": "2022-04-07",
+      "ar_name": "مثلث الحب",
+      "ar_overview": "يُدلي \"متوكو\"، صديق \"سينزو\"، بشهادته وتنتشر شائعات حول ضلوع قاتل مأجور في القضية، أمّا \"مانديزا\" فتواجه \"كيلي\" مما يؤدي إلى مشادّة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 195925,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81408897,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "A New Theory",
+      "tmdb_name_en": "Episode 4",
+      "tmdb_air_date": "2022-04-07",
+      "ar_name": "نظرية جديدة",
+      "ar_overview": "مع مرور السنين دون تحقيق تقدّم يُذكر نحو حلّ القضية، يُقدّم حساب مشهور مثير للجدل على منصات التواصل الاجتماعي نظرية جديدة صادمة تلقى رواجًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 195925,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 81408898,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "The Hitmen",
+      "tmdb_name_en": "Episode 5",
+      "tmdb_air_date": "2022-04-07",
+      "ar_name": "القتلة المأجورون",
+      "ar_overview": "تكتسب القضية زخمًا حين ينخرط أشخاص جدد في التحقيق، وتبعث الاعتقالات الأمل في أنّ العدالة ستتحقّق أخيرًا… لكنّ الأمر قد لا يكون بهذه السهولة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

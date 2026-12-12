@@ -1,0 +1,75 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "octonauts-above-and-beyond-81154899",
+  "netflix_id": "81154899",
+  "netflix_title_en": "Octonauts: Above & Beyond",
+  "netflix_title_ar": "",
+  "tmdb_tv": 132983,
+  "tmdb_name": "Octonauts: Above & Beyond",
+  "tmdb_popularity": 10.3012,
+  "tmdb_genres": [
+    "Animation",
+    "Kids",
+    "Family"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:07:44+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 2,
+    "disagree": 0,
+    "comparable": 2,
+    "pairs": 2,
+    "method": "english_title"
+  },
+  "stats": {
+    "to_fill": 2,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 26,
+    "mapped": 2
+  },
+  "entries": [
+    {
+      "tmdb_tv": 132983,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81349711,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "The Octonauts and the Skeleton Coast Adventure",
+      "tmdb_name_en": "The Octonauts and the Skeleton Coast Adventure",
+      "tmdb_air_date": "2021-09-07",
+      "ar_name": "الأوكتونتس ومغامرة ساحل الهيكل العظمي",
+      "ar_overview": "تتحطّم سفينة \"الأوكتونتس\" على ساحل صحراوي، حيث يلتقون بعالِم المياه، القرد \"بوني\"، الذي يسوقهم إلى حيوانات عطشى وبحاجة ماسّة للمياه.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 132983,
+      "season": 2,
+      "episode": 17,
+      "netflix_episode_id": 81349736,
+      "nf_season": 2,
+      "nf_episode": 9,
+      "nf_title_en": "The Octonauts and the Rainforest Rescue",
+      "tmdb_name_en": "Rainforest Rescue",
+      "tmdb_air_date": "2022-05-02",
+      "ar_name": "الأوكتونتس وإنقاذ الغابة المطيرة",
+      "ar_overview": "يستكشف \"الأوكتونتس\" الطبقات المتعددة للغابات المطيرة ويساعدون مخلوقاتها على إيجاد مأوًى جديد حين تصبح بيئتهم شديدة الجفاف.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,182 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "goedam-81307048",
+  "netflix_id": "81307048",
+  "netflix_title_en": "Goedam",
+  "netflix_title_ar": "",
+  "tmdb_tv": 107851,
+  "tmdb_name": "Goedam",
+  "tmdb_popularity": 4.1119,
+  "tmdb_genres": [
+    "Mystery",
+    "Drama"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:08:23+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 8,
+    "disagree": 0,
+    "comparable": 8,
+    "pairs": 8,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 8,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 8,
+    "mapped": 8
+  },
+  "entries": [
+    {
+      "tmdb_tv": 107851,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81307050,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Crack",
+      "tmdb_name_en": "Crack",
+      "tmdb_air_date": "2020-08-20",
+      "ar_name": "الشقّ",
+      "ar_overview": "مع رحيل الطالبة الأكثر تفوقًا، ينبغي أن تحتلّ \"بارك سيو هوي\" الصدارة بنجاح مضمون… ولكن نيران المنافسة لا تخبو أبدًا ولا يهدأ الشعور بالذنب.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 107851,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81307051,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Destination",
+      "tmdb_name_en": "Destination",
+      "tmdb_air_date": "2020-08-20",
+      "ar_name": "الوجهة",
+      "ar_overview": "بعد منتصف الليل، يقلّ سائق تاكسي سيّدة من شارع يخلو من المارّة… وحين يصل بها إلى وجهتها، تختفي عن الأنظار فجأة!",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 107851,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81307052,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Special Guest",
+      "tmdb_name_en": "Special Guest",
+      "tmdb_air_date": "2020-08-20",
+      "ar_name": "الضيف",
+      "ar_overview": "تبثّ \"ساي روم\" حفلًا إلكترونيًا مباشرًا للانتقال إلى بيت جديد مع مفاجأة مرعبة للمشاهدين. ومع انطفاء الكاميرا، تتولى المضيفة الحقيقية الأمور.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 107851,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81307053,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Curiosity",
+      "tmdb_name_en": "Curiosity",
+      "tmdb_air_date": "2020-08-20",
+      "ar_name": "الفضول",
+      "ar_overview": "مهما تعددت محاولاتها، فلن تتمكن من أن تسبق تلك المخلوقة التي تتربّص بها. ومهما استمرت في الركض، فلن تقوى على الهرب من جدران المدرسة المظلمة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 107851,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 81307054,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Red Shoes",
+      "tmdb_name_en": "Red Shoes",
+      "tmdb_air_date": "2020-08-20",
+      "ar_name": "الحذاء الأحمر",
+      "ar_overview": "يثير موت زميلة في الصف الشائعات لدى بعضهن وشعور إحداهن بالذنب. وحين تطلب تلميذة مرتبكة لقاء مدرّستها، يلتحم نصف جسد المدرّسة مع طالبة أخرى.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 107851,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 81307055,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "Dimension",
+      "tmdb_name_en": "Dimension",
+      "tmdb_air_date": "2020-08-20",
+      "ar_name": "البعد",
+      "ar_overview": "يستميت محقق لحلّ لغز قضية يتعذّر تفسيرها، فيتّبع توجيهات كتبها فتًى مفقود، ويستكشف بعدًا جديدًا... فهل يتمكّن من العودة؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 107851,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 81307056,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "Threshold",
+      "tmdb_name_en": "Threshold",
+      "tmdb_air_date": "2020-08-20",
+      "ar_name": "العتبة",
+      "ar_overview": "زوجة \"هاك سو\" تُذكّره بألا يزيل الطلسم المُعلّق أعلى باب غرفة نومهما... ولكن في ليلة يكون فيها بمفرده، يقرّر أن يختبر حظّه وقوى الطلسم.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 107851,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 81307057,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "Birth",
+      "tmdb_name_en": "Birth",
+      "tmdb_air_date": "2020-08-20",
+      "ar_name": "الولادة",
+      "ar_overview": "في هذه الحلقة، بعدما تمارس عرّافة السحر الأسود المحرّم، تعاقبها الأرواح بأن تتلبّس جسدها وتسيطر عليه وتجعلها تلد طفلًا مرعبًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

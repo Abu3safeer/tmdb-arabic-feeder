@@ -1,0 +1,105 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "you-are-what-you-eat-a-twin-experiment-81133260",
+  "netflix_id": "81133260",
+  "netflix_title_en": "You Are What You Eat: A Twin Experiment",
+  "netflix_title_ar": "",
+  "tmdb_tv": 241849,
+  "tmdb_name": "You Are What You Eat: A Twin Experiment",
+  "tmdb_popularity": 3.1873,
+  "tmdb_genres": [
+    "Documentary"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:07:36+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 0,
+    "disagree": 0,
+    "comparable": 0,
+    "pairs": 4,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 4,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 4,
+    "mapped": 4
+  },
+  "entries": [
+    {
+      "tmdb_tv": 241849,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81487765,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Episode 1",
+      "tmdb_name_en": "Episode 1",
+      "tmdb_air_date": "2024-01-01",
+      "ar_name": "",
+      "ar_overview": "ينضم توائم متطابقون إلى دراسة علمية، حيث يتعين عليهم الالتزام إما بحمية غذائية نباتية أو حيوانية طوال ثمانية أسابيع، بهدف التعرف على الحمية المناسبة للصحة من بينهما.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 241849,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81487766,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Episode 2",
+      "tmdb_name_en": "Episode 2",
+      "tmdb_air_date": "2024-01-01",
+      "ar_name": "",
+      "ar_overview": "يبدأ التوائم في الالتزام بأنظمتهم الغذائية ما يُفضي إلى نتائج تتأرجح بين النجاح والمعاناة، فيما تثير الإرشادات الغذائية الموصى بها التساؤلات. وثمة طاه مشهور يتبع مسارًا جديدًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 241849,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81487767,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Episode 3",
+      "tmdb_name_en": "Episode 3",
+      "tmdb_air_date": "2024-01-01",
+      "ar_name": "",
+      "ar_overview": "يتأقلم التوائم مع وضع جديد يحتم عليهم طهو وجباتهم بأنفسهم. وفي ظل ارتباط بعض المنتجات الحيوانية بعدد من المشاكل الصحية، يلجأ مبتكران إلى النباتات بحثًا عن خيارات أكثر استدامة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 241849,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81487768,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Episode 4",
+      "tmdb_name_en": "Episode 4",
+      "tmdb_air_date": "2024-01-01",
+      "ar_name": "",
+      "ar_overview": "تُكشَف نتائج الدراسة للتوائم مع بدء فحص أوزانهم وصحة أدمغتهم وأجهزتهم الهضمية، وغير ذلك. فيما تحظى حركة في عالم صناعة الأغذية بالمزيد من الزخم.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    }
+  ]
+}

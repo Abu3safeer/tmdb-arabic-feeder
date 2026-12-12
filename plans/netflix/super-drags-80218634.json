@@ -1,0 +1,128 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "super-drags-80218634",
+  "netflix_id": "80218634",
+  "netflix_title_en": "Super Drags",
+  "netflix_title_ar": "",
+  "tmdb_tv": 83414,
+  "tmdb_name": "Super Drags",
+  "tmdb_popularity": 2.3497,
+  "tmdb_genres": [
+    "Animation",
+    "Comedy"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:06:11+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 5,
+    "disagree": 0,
+    "comparable": 5,
+    "pairs": 5,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 5,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 5,
+    "mapped": 5
+  },
+  "entries": [
+    {
+      "tmdb_tv": 83414,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 80218636,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Lipsync Time",
+      "tmdb_name_en": "Lipsync Time",
+      "tmdb_air_date": "2018-11-09",
+      "ar_name": "حان وقت المزامنة الشفهيّة",
+      "ar_overview": "تسرق \"ليدي إلزا\" كل طاقة الـ\"هايلايت\" من روّاد حفل \"غولديفا\" لمثليي الجنس والمتحولين جنسيًّا لتستعيد جمالها، فتتدخل المتحولات لإنقاذ الموقف.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 83414,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 80218637,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Image is Everything",
+      "tmdb_name_en": "Image is Everything",
+      "tmdb_air_date": "2018-11-09",
+      "ar_name": "الصورة... هي كلّ شيء",
+      "ar_overview": "بعد استبعاده من مهمّة إيقاف وحش \"ليدي إلزا\" الآليّ الجديد، الذي يبدو أنّه يستهدف الضحايا بناءً على شكلهم، يعطي \"باتريك\" لنفسه شكلًا جديدًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 83414,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 80218638,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "The Gay Cure",
+      "tmdb_name_en": "The Gay Cure",
+      "tmdb_air_date": "2018-11-09",
+      "ar_name": "علاج المثليّة",
+      "ar_overview": "بعد رفض والده له عندما اعترف بمثليّته، يذهب \"رالف\" إلى معسكر \"ساندوفال\" لعلاج المثليّة، الذي يذهب إليه \"دونيزيتي\" و\"باتريك\" متخفّيين للعمل.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 83414,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 80218639,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Be Who You Are",
+      "tmdb_name_en": "Be Who You Are",
+      "tmdb_air_date": "2018-11-09",
+      "ar_name": "كن كما أنت",
+      "ar_overview": "بعد اختطاف \"غولديفا\" قبل حفلها القادم واستدعاء المتحوّلات الثلاث لإنقاذها، تكتشف \"سكارليت\" حقائق عن ماضي مُطربة البوب.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 83414,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 80218640,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "A Single Voice",
+      "tmdb_name_en": "A Single Voice",
+      "tmdb_air_date": "2018-11-09",
+      "ar_name": "صوت واحد",
+      "ar_overview": "تعتلي \"ليدي إلزا\" المسرح خلال حفل \"غولديفا\" وتزيد قوّتها بامتصاص طاقة الـ\"هايلايت\" من الجمهور، ممّا يعرّض المتحوّلات الثلاث لخطر داهم.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

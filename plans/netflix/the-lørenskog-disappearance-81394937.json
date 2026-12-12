@@ -1,0 +1,128 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "the-lørenskog-disappearance-81394937",
+  "netflix_id": "81394937",
+  "netflix_title_en": "The Lørenskog Disappearance",
+  "netflix_title_ar": "",
+  "tmdb_tv": 236787,
+  "tmdb_name": "The Lørenskog Disappearance",
+  "tmdb_popularity": 2.6421,
+  "tmdb_genres": [
+    "Crime",
+    "Drama"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:08:41+00:00",
+  "show_match": {
+    "how": "search",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 5,
+    "disagree": 0,
+    "comparable": 5,
+    "pairs": 5,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 5,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 5,
+    "mapped": 5
+  },
+  "entries": [
+    {
+      "tmdb_tv": 236787,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81486100,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "The Investigators",
+      "tmdb_name_en": "The Investigators",
+      "tmdb_air_date": "2022-09-14",
+      "ar_name": "المحققون",
+      "ar_overview": "بعد إجبارها على إجراء تحقيق سرّي بشأن حادثة الاختفاء، يتعيّن على \"يورن لاكيه\" إبقاء القضيّة بعيدًا عن أنظار وسائل الإعلام لتحاشي العواقب الوخيمة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 236787,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81486101,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "The Journalists",
+      "tmdb_name_en": "The Journalists",
+      "tmdb_air_date": "2022-09-14",
+      "ar_name": "الصحفيون",
+      "ar_overview": "يتعقّب صحفيّان صديقًا سابقًا لـ\"آن إليسابيث\" و\"توم\"، فيسرد تفاصيل ماضٍ معقّد واتّفاقية لما قبل الزواج غير عادية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 236787,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81486102,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "The Lawyers",
+      "tmdb_name_en": "The Lawyers",
+      "tmdb_air_date": "2022-09-14",
+      "ar_name": "المحامون",
+      "ar_overview": "يحاول فريق عائلة \"هاغن\" القانوني التعامل مع تحقيق عدواني ويتلقّى مكالمات هاتفية زائفة تطالب بفدية بينما تغيّر الشرطة نظريتها بشأن القضيّة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 236787,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81486103,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "The Journalists: Part 2",
+      "tmdb_name_en": "The Journalists (2)",
+      "tmdb_air_date": "2022-09-14",
+      "ar_name": "الصحفيون: جزء 2",
+      "ar_overview": "يواجه تصوير وسائل الإعلام للقضيّة انتقادًا بينما تتكوّن نظريات بديلة على الإنترنت، ويُحتجز شاهد مُجبر على الحضور للاستجواب.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 236787,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 81486104,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "The Informants",
+      "tmdb_name_en": "The Informants",
+      "tmdb_air_date": "2022-09-14",
+      "ar_name": "المُخبرون",
+      "ar_overview": "يظهر مخبرا شرطة فجأة بدعاوى إدانة ضدّ زوج \"آن إليسابيث\"… ولكن هل يمكن الوثوق بهما؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

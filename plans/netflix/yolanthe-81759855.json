@@ -1,0 +1,127 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "yolanthe-81759855",
+  "netflix_id": "81759855",
+  "netflix_title_en": "YOLANTHE",
+  "netflix_title_ar": "",
+  "tmdb_tv": 290388,
+  "tmdb_name": "YOLANTHE",
+  "tmdb_popularity": 3.7242,
+  "tmdb_genres": [
+    "Reality"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:10:35+00:00",
+  "show_match": {
+    "how": "search",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 7,
+    "disagree": 0,
+    "comparable": 7,
+    "pairs": 12,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 5,
+    "already_on_tmdb": 7,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 12,
+    "mapped": 12
+  },
+  "entries": [
+    {
+      "tmdb_tv": 290388,
+      "season": 2,
+      "episode": 1,
+      "netflix_episode_id": 82037648,
+      "nf_season": 2,
+      "nf_episode": 1,
+      "nf_title_en": "Everything Changes",
+      "tmdb_name_en": "Episode 1",
+      "tmdb_air_date": "2026-12-10",
+      "ar_name": "كل شيء يتغير",
+      "ar_overview": "بينما تواجه \"يولانتي\" صدمات الماضي والمشكلات المتزايدة التي تعترض بناء منزلها، تستعد لانتهاز الفرصة وقضاء وقت مميز مع عائلتها، فيما يثقل كاهلها سرّ تخفيه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 290388,
+      "season": 2,
+      "episode": 2,
+      "netflix_episode_id": 82037649,
+      "nf_season": 2,
+      "nf_episode": 2,
+      "nf_title_en": "Love and Letting Go",
+      "tmdb_name_en": "Episode 2",
+      "tmdb_air_date": "2026-12-10",
+      "ar_name": "الحب والتخلي",
+      "ar_overview": "بعد أن قضت عيد الميلاد المجيد في \"هولندا\"، تستعد \"يولانتي\" لقدوم والدتها إلى \"لوس أنجلوس\"، آملةً أن يساعدهما العلاج النفسي على التحدّث بصراحة عن الماضي.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 290388,
+      "season": 2,
+      "episode": 3,
+      "netflix_episode_id": 82037650,
+      "nf_season": 2,
+      "nf_episode": 3,
+      "nf_title_en": "When Past and Present Collide",
+      "tmdb_name_en": "Episode 3",
+      "tmdb_air_date": "2026-12-10",
+      "ar_name": "عندما يصطدم الماضي بالحاضر",
+      "ar_overview": "تودّع \"يولانتي\" ابنها \"شيس\" وسط الدموع، قبل أن تنطلق في مهمة خيرية محفوفة بالمخاطر. وحين تعود إلى \"هولندا\"، تبوح لصديقتها المقربة بأمنية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 290388,
+      "season": 2,
+      "episode": 4,
+      "netflix_episode_id": 82037651,
+      "nf_season": 2,
+      "nf_episode": 4,
+      "nf_title_en": "Hope Is on the Horizon",
+      "tmdb_name_en": "Episode 4",
+      "tmdb_air_date": "2026-12-10",
+      "ar_name": "الأمل يلوح في الأفق",
+      "ar_overview": "بعد أن يُسفر موعد طبي عن أنباء قد ترسم ملامح مستقبل \"يولانتي\"، يصل أصدقاؤها إلى \"لوس أنجلوس\" للانطلاق في رحلة برية بمحاذاة الساحل، في احتفال متأخر بعيد ميلادها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 290388,
+      "season": 2,
+      "episode": 5,
+      "netflix_episode_id": 82037652,
+      "nf_season": 2,
+      "nf_episode": 5,
+      "nf_title_en": "A Bright Future?",
+      "tmdb_name_en": "Episode 5",
+      "tmdb_air_date": "2026-12-10",
+      "ar_name": "مستقبل مشرق؟",
+      "ar_overview": "تبدأ \"يولانتي\" في رؤية حلمها يتجسّد على أرض الواقع حين تتضح ملامح منزلها الجديد. وفي الأثناء، تمنحها رحلة إلى \"إيبيزا\" مع إخوتها فرصة للتأمل في سنة صعبة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

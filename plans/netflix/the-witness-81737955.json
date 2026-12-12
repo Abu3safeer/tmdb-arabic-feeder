@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "the-witness-81737955",
+  "netflix_id": "81737955",
+  "netflix_title_en": "The Witness",
+  "netflix_title_ar": "",
+  "tmdb_tv": 280511,
+  "tmdb_name": "The Witness",
+  "tmdb_popularity": 6.4308,
+  "tmdb_genres": [
+    "Drama",
+    "Crime"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:10:27+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 0,
+    "disagree": 0,
+    "comparable": 0,
+    "pairs": 3,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 3,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 3,
+    "mapped": 3
+  },
+  "entries": [
+    {
+      "tmdb_tv": 280511,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81754497,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Episode 1",
+      "tmdb_name_en": "Episode 1",
+      "tmdb_air_date": "2026-06-04",
+      "ar_name": "",
+      "ar_overview": "تُقتل امرأة أمام طفلها البالغ من العمر عامين في \"لندن\" خلال تسعينيات القرن الماضي. وبينما يحاول والده حمايته من ضجة إعلامية، تتوصل الشرطة إلى مشتبه به رئيسي في القضية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 280511,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81754498,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Episode 2",
+      "tmdb_name_en": "Episode 2",
+      "tmdb_air_date": "2026-06-04",
+      "ar_name": "",
+      "ar_overview": "مع تطور العملية السرّية التي يقودها المفتش \"بيدر\"، تتصدر جريمة قتل أخرى عناوين الأخبار. وينتقل \"أندريه\" و\"أليكس\" للعيش في الخارج، لكن شبح الحزن يظل يلاحقهما أينما ذهبا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 280511,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81754499,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Episode 3",
+      "tmdb_name_en": "Episode 3",
+      "tmdb_air_date": "2026-06-04",
+      "ar_name": "",
+      "ar_overview": "بعد مرور أكثر من عقد من الزمن، تخضع الأدلة القديمة للفحص مجددًا على يد خبراء جدد… فهل يحصل \"أندريه\" و\"أليكس\" أخيرًا على العدالة، أم أنّ تفاصيل القصة لم تُكشف بعد؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    }
+  ]
+}

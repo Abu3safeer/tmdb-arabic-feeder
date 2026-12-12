@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "spooky-in-love-82682401",
+  "netflix_id": "82682401",
+  "netflix_title_en": "Spooky in Love",
+  "netflix_title_ar": "",
+  "tmdb_tv": 298610,
+  "tmdb_name": "Spooky in Love",
+  "tmdb_popularity": 9.6671,
+  "tmdb_genres": [
+    "Comedy",
+    "Sci-Fi & Fantasy",
+    "Drama"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:11:13+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 0,
+    "disagree": 0,
+    "comparable": 0,
+    "pairs": 12,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 2,
+    "already_on_tmdb": 10,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 12,
+    "mapped": 12
+  },
+  "entries": [
+    {
+      "tmdb_tv": 298610,
+      "season": 1,
+      "episode": 11,
+      "netflix_episode_id": 82682416,
+      "nf_season": 1,
+      "nf_episode": 11,
+      "nf_title_en": "Episode 11",
+      "tmdb_name_en": "Episode 11",
+      "tmdb_air_date": "2026-08-22",
+      "ar_name": "",
+      "ar_overview": "تحاول \"يو ري\" إنهاء ما بينهما، لكن \"غانغ أوك\" يطلب بعض الوقت لتدارك الأمور. وفي هذه الأثناء، تتكشف حقيقة صادمة من ماضي \"مين هوان\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 298610,
+      "season": 1,
+      "episode": 12,
+      "netflix_episode_id": 82682417,
+      "nf_season": 1,
+      "nf_episode": 12,
+      "nf_title_en": "Episode 12",
+      "tmdb_name_en": "Episode 12",
+      "tmdb_air_date": "2026-08-23",
+      "ar_name": "",
+      "ar_overview": "تلتقي \"يو ري\" بوجوه مألوفة وهي في غيبوبتها، بينما تبدأ ملابسات حادثة اليخت بالتكشف... غير أنّ هناك من يصرّ على إبقاء الحقيقة طيّ الكتمان.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    }
+  ]
+}

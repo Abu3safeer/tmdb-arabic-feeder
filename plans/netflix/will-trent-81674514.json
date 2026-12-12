@@ -1,0 +1,777 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "will-trent-81674514",
+  "netflix_id": "81674514",
+  "netflix_title_en": "Will Trent",
+  "netflix_title_ar": "",
+  "tmdb_tv": 208569,
+  "tmdb_name": "Will Trent",
+  "tmdb_popularity": 77.3274,
+  "tmdb_genres": [
+    "Crime",
+    "Drama",
+    "Comedy"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:10:02+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 41,
+    "disagree": 0,
+    "comparable": 41,
+    "pairs": 41,
+    "method": "season_episode"
+  },
+  "stats": {
+    "to_fill": 41,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 41,
+    "mapped": 41
+  },
+  "entries": [
+    {
+      "tmdb_tv": 208569,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 83164557,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Pilot",
+      "tmdb_name_en": "Pilot",
+      "tmdb_air_date": "2023-01-03",
+      "ar_name": "حلقة تجريبية",
+      "ar_overview": "ما يبدأ كقضية قتل يقود \"ويل ترينت\" إلى لغز أعمق، ويجمعه مجددًا بشخص أسهم في تشكيل شخصيته كعميل.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 208569,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 83164558,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "I'm a Pretty Observant Guy",
+      "tmdb_name_en": "I'm a Pretty Observant Guy",
+      "tmdb_air_date": "2023-01-10",
+      "ar_name": "أنا رجل قوي الملاحظة",
+      "ar_overview": "يشتد إحباط \"ويل\" مع تعثر البحث عن فتاة مفقودة. وفي الأثناء، تعمل \"أنجي\" على قضية مع \"أورموود\"، فيما تعيد النظر بتمعّن في أقرب علاقاتها.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 208569,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 83164559,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Don't Let It Happen Again",
+      "tmdb_name_en": "Don't Let It Happen Again",
+      "tmdb_air_date": "2023-01-17",
+      "ar_name": "حتى لا يتكرر الأمر",
+      "ar_overview": "يكتشف \"ويل\" و\"فيث\" صلة مقلقة بين جريمة قتل وقعت في بلدة صغيرة وقضية مقيدة ضد مجهول، بينما تحقق \"أنجي\" في ملابسات وفاة حارس أمن تثير التساؤلات.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 208569,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 83164560,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "My Stupid Detective Brain",
+      "tmdb_name_en": "My Stupid Detective Brain",
+      "tmdb_air_date": "2023-01-24",
+      "ar_name": "عقلي البوليسي الأحمق",
+      "ar_overview": "يؤدي اتصال من مسؤولي منتزهات الولاية إلى تعاون الفريق مع قسم شرطة \"أتلانتا\"، فيما تتوطد الشراكة بين \"ويل\" و\"فيث\" بفضل الأسرار المشتركة.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 208569,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 83164561,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "The Look Out",
+      "tmdb_name_en": "The Look Out",
+      "tmdb_air_date": "2023-01-31",
+      "ar_name": "المراقبة",
+      "ar_overview": "تسترعي قضيتان محيّرتان اهتمام \"ويل\" تتعلق إحداهما بعملية سطو مرتبطة بنجم سابق في كرة القدم الأمريكية، فيما تخصّ الأخرى وفاة مريبة لوكيل عقارات.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 208569,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 83164562,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "Should I Go Get My Tin Foil Hat?",
+      "tmdb_name_en": "Should I Go Get My Tin Foil Hat?",
+      "tmdb_air_date": "2023-02-14",
+      "ar_name": "هل أحضر قبعتي المصنوعة من ورق القصدير؟",
+      "ar_overview": "تقود حالتا وفاة الفريق إلى التحقيق في الأنشطة السرّية لشركة برمجيات، بينما تواجه \"أنجي\" تحديًا أثناء محاولتها إحضار شاهدة رئيسية إلى المحكمة.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 208569,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 83164563,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "Unable to Locate",
+      "tmdb_name_en": "Unable to Locate",
+      "tmdb_air_date": "2023-02-21",
+      "ar_name": "المتعذر تحديد موقعها",
+      "ar_overview": "يستنفر مكتب تحقيقات \"جورجيا\" أمام تهديد منظّم، فيما تعيش \"أنجي\" لحظة فارقة في حياتها الشخصية، وتنضم إلى \"أورموود\" للتحقيق في إصدار حذاء رياضي ينتهي بفوضى.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 208569,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 83164564,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "Two Hundred Dollars and a Bus Pass",
+      "tmdb_name_en": "Two Hundred Dollars and a Bus Pass",
+      "tmdb_air_date": "2023-02-28",
+      "ar_name": "مئتا دولار وتذكرة حافلة",
+      "ar_overview": "ثمة قضية تخصّ \"ويل\" شخصيًا تقوده للتوصّل إلى حقائق غير متوقعة، بينما تكشف \"أنجي\" و\"أورموود\" خيوط الخداع المحيطة بوفاة ساحر.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 208569,
+      "season": 1,
+      "episode": 9,
+      "netflix_episode_id": 83164565,
+      "nf_season": 1,
+      "nf_episode": 9,
+      "nf_title_en": "Manhunt",
+      "tmdb_name_en": "Manhunt",
+      "tmdb_air_date": "2023-03-21",
+      "ar_name": "مطاردة",
+      "ar_overview": "تكافح \"أنجي\" للحفاظ على تعافيها من الإدمان بعد خروج شخص سبق أن اعتدى عليها من السجن، فيما يكتشف \"ويل\" و\"أورموود\" أدلة قد تُبرئ مشتبهًا به له سجل جنائي.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 208569,
+      "season": 1,
+      "episode": 10,
+      "netflix_episode_id": 83164566,
+      "nf_season": 1,
+      "nf_episode": 10,
+      "nf_title_en": "Pterodactyls Can Fly",
+      "tmdb_name_en": "Pterodactyls Can Fly",
+      "tmdb_air_date": "2023-03-28",
+      "ar_name": "الزاحف المجنح يستطيع الطيران",
+      "ar_overview": "حين يجد صبيّ نفسه وقد صار وحيدًا في أعقاب هجوم مميت، يصبح \"ويل\" وصيًا مؤقتًا عليه. وفي الأثناء، تصل والدة \"فيث\"، وتجتاح \"آنجي\" ذكريات مؤلمة.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 208569,
+      "season": 1,
+      "episode": 11,
+      "netflix_episode_id": 83164567,
+      "nf_season": 1,
+      "nf_episode": 11,
+      "nf_title_en": "Bill Black",
+      "tmdb_name_en": "Bill Black",
+      "tmdb_air_date": "2023-04-18",
+      "ar_name": "بيل بلاك",
+      "ar_overview": "يتخفى \"ويل\" منتحلًا شخصية \"بيل بلاك\"، ويخترق شبكة لتجارة المخدرات بحثًا عن عميل مفقود من إدارة مكافحة المخدرات، وتضطر \"أنجي\" إلى مواجهة \"ليني\" بمفردها وتحاول تخطي علاقتها بـ\"ويل\".",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 208569,
+      "season": 1,
+      "episode": 12,
+      "netflix_episode_id": 83164568,
+      "nf_season": 1,
+      "nf_episode": 12,
+      "nf_title_en": "Nothing Changed Except for Everything",
+      "tmdb_name_en": "Nothing Changed Except for Everything",
+      "tmdb_air_date": "2023-04-25",
+      "ar_name": "لم يتغيّر شيء باستثناء كل شيء",
+      "ar_overview": "أثناء إجازة \"أنجي\"، يتكاتف الآخرون للتحقيق في سلسلة من جرائم القتل المرتبطة بطفولة \"ويل\" وتحقيق من ثمانينيات القرن الماضي.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 208569,
+      "season": 1,
+      "episode": 13,
+      "netflix_episode_id": 83164569,
+      "nf_season": 1,
+      "nf_episode": 13,
+      "nf_title_en": "A Bad Temper and a Hard Heart",
+      "tmdb_name_en": "A Bad Temper and a Hard Heart",
+      "tmdb_air_date": "2023-05-02",
+      "ar_name": "سريعة الغضب وقاسية القلب",
+      "ar_overview": "تمنح رسالة خفية \"ويل\" طرف خيط في قضية اختفاء فرد شرطة من \"أتلانتا\"، وتُقرّبه تساؤلات حول أصوله من إجابات طال انتظارها.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 208569,
+      "season": 2,
+      "episode": 1,
+      "netflix_episode_id": 83164571,
+      "nf_season": 2,
+      "nf_episode": 1,
+      "nf_title_en": "Me Llamo Will Trent",
+      "tmdb_name_en": "Me Llamo Will Trent",
+      "tmdb_air_date": "2024-02-20",
+      "ar_name": "اسمي ويل ترينت",
+      "ar_overview": "يجمع هجوم بين \"ويل\" وخبيرة متفجرات، وتصرّ \"أنجي\" على العودة إلى العمل في حين يواجه \"أورموود\" مشكلات في منزله، وتخوض \"فيث\" غمار قصة حب جديدة.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 208569,
+      "season": 2,
+      "episode": 2,
+      "netflix_episode_id": 83164572,
+      "nf_season": 2,
+      "nf_episode": 2,
+      "nf_title_en": "It's the Work I Signed Up For",
+      "tmdb_name_en": "It's the Work I Signed Up For",
+      "tmdb_air_date": "2024-02-27",
+      "ar_name": "هذا العمل الذي اضطلعت به",
+      "ar_overview": "تتسبّب مواجهة مع \"جيمس\" داخل السجن في تعقيد تحقيق \"ويل\"، بينما يركّز \"أورموود\" على أسرته، وتعيد تجربة \"أنجي\" في الإرشاد إحياء ذكريات من ماضيها.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 208569,
+      "season": 2,
+      "episode": 3,
+      "netflix_episode_id": 83164573,
+      "nf_season": 2,
+      "nf_episode": 3,
+      "nf_title_en": "You Don't Have to Understand",
+      "tmdb_name_en": "You Don't Have to Understand",
+      "tmdb_air_date": "2024-03-05",
+      "ar_name": "ليس عليك أن تفهم",
+      "ar_overview": "تقود حالة اختفاء وسقوط عدّة ضحايا \"ويل\" و\"فيث\" إلى استجواب شخصية دينية قبيل فعالية سياسية، بينما تنضم \"أنجي\" مجددًا إلى \"أورموود\" للتحقيق في جريمة قتل داخل حمام بخاري.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 208569,
+      "season": 2,
+      "episode": 4,
+      "netflix_episode_id": 83164574,
+      "nf_season": 2,
+      "nf_episode": 4,
+      "nf_title_en": "It's Easier to Handcuff a Human Being",
+      "tmdb_name_en": "It's Easier to Handcuff a Human Being",
+      "tmdb_air_date": "2024-03-26",
+      "ar_name": "الأسهل أن نكبّل إنسانًا",
+      "ar_overview": "تجرّ أسطورة محلية مرعبة \"ويل\" و\"فيث\" إلى قضية محيّرة في بلدة صغيرة. وفي الأثناء، يحقق \"أورموود\" في وفاة نجمة تلفزيونية، بينما تستشعر \"أماندا\" خطرًا وشيكًا.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 208569,
+      "season": 2,
+      "episode": 5,
+      "netflix_episode_id": 83164575,
+      "nf_season": 2,
+      "nf_episode": 5,
+      "nf_title_en": "Capt. Duke Wagner's Daughter",
+      "tmdb_name_en": "Capt. Duke Wagner's Daughter",
+      "tmdb_air_date": "2024-04-02",
+      "ar_name": "ابنة النقيب دوك واغنر",
+      "ar_overview": "يسابق \"ويل\" الزمن لكشف الشخص الذي يستهدف \"أماندا\"، بينما تجبرها القضية على مواجهة ماضيها المؤلم. وفي الأثناء، تتفاقم مشكلات \"أورموود\" في المنزل.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 208569,
+      "season": 2,
+      "episode": 6,
+      "netflix_episode_id": 83164576,
+      "nf_season": 2,
+      "nf_episode": 6,
+      "nf_title_en": "We Are Family",
+      "tmdb_name_en": "We Are Family",
+      "tmdb_air_date": "2024-04-09",
+      "ar_name": "نحن عائلة",
+      "ar_overview": "تجمع جريمة قتل قاضية بين مكتب تحقيقات \"جورجيا\" وشرطة \"أتلانتا\" في تحقيق مشترك. ويكشف لقاء عائلي عن أوجه تشابه لافتة في حياة \"ويل\" بينما تتطور علاقة \"فيث\" الجديدة.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 208569,
+      "season": 2,
+      "episode": 7,
+      "netflix_episode_id": 83164577,
+      "nf_season": 2,
+      "nf_episode": 7,
+      "nf_title_en": "Have You Never Been to a Wedding?",
+      "tmdb_name_en": "Have You Never Been to a Wedding?",
+      "tmdb_air_date": "2024-04-30",
+      "ar_name": "هل سبق لك أن حضرت حفل زفاف؟",
+      "ar_overview": "تحفّ المخاطر بحفل زفاف عندما يعثر \"ويل\" و\"فيث\" و\"جيريمي\" على جثة ويكتشفون وجود دخلاء مسلحين، وتساور \"أنجي\" و\"أورموود\" الشكوك بشأن تصرفات \"كريستال\".",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 208569,
+      "season": 2,
+      "episode": 8,
+      "netflix_episode_id": 83164578,
+      "nf_season": 2,
+      "nf_episode": 8,
+      "nf_title_en": "Why Is Jack's Arm Bleeding?",
+      "tmdb_name_en": "Why Is Jack's Arm Bleeding?",
+      "tmdb_air_date": "2024-05-07",
+      "ar_name": "لماذا تنزف ذراع جاك؟",
+      "ar_overview": "يعيد العثور على رفات فتاة فُقدت منذ ثلاثة عشر عامًا فتح ملف قضيتها، ويوقظ ذكريات أليمة لدى \"ويل\"، بينما يحقق \"أنجي\" و\"أورموود\" في وفاة أحد المحاربين القدامى.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 208569,
+      "season": 2,
+      "episode": 9,
+      "netflix_episode_id": 83164579,
+      "nf_season": 2,
+      "nf_episode": 9,
+      "nf_title_en": "Residente O Visitante",
+      "tmdb_name_en": "Residente o Visitante",
+      "tmdb_air_date": "2024-05-14",
+      "ar_name": "مقيم أم زائر؟",
+      "ar_overview": "بعد تتبّع جذور والدته الراحلة، يحقق \"ويل\" في مقتل صديق خاله، بينما يحقق \"أورموود\" و\"فيث\" في وفاة تحيط بها الشبهات.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 208569,
+      "season": 2,
+      "episode": 10,
+      "netflix_episode_id": 83164580,
+      "nf_season": 2,
+      "nf_episode": 10,
+      "nf_title_en": "Do You See the Vision?",
+      "tmdb_name_en": "Do You See the Vision?",
+      "tmdb_air_date": "2024-05-21",
+      "ar_name": "أترين فكرتي؟",
+      "ar_overview": "يربط دليل مشترك بين جرائم قتل عدد من مرتكبي الاعتداءات الجنسية، ما يقحم \"ويل\" و\"فيث\" و\"أنجي\" في القضية. وتجد \"أنجي\" في عرض \"أماندا\" حافزًا لإعادة التفكير في مستقبلها.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 208569,
+      "season": 3,
+      "episode": 1,
+      "netflix_episode_id": 83164585,
+      "nf_season": 3,
+      "nf_episode": 1,
+      "nf_title_en": "I'm a Guest Here",
+      "tmdb_name_en": "I'm a Guest Here (1)",
+      "tmdb_air_date": "2025-01-07",
+      "ar_name": "أنا ضيف هنا",
+      "ar_overview": "يُصاب ضابطان خارج الخدمة في هجوم، بينما يسعى مكتب تحقيقات \"جورجيا\" للوصول إلى \"ويل\" الذي يكشف عن قضايا فساد أثناء محاولته إثبات براءة أحد أصدقائه.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 208569,
+      "season": 3,
+      "episode": 2,
+      "netflix_episode_id": 83164588,
+      "nf_season": 3,
+      "nf_episode": 2,
+      "nf_title_en": "Sunny Side Up",
+      "tmdb_name_en": "Sunny-Side Up (2)",
+      "tmdb_air_date": "2025-01-14",
+      "ar_name": "صني سايد أب",
+      "ar_overview": "تتصاعد الضغوط السياسية أثناء بحث مكتب تحقيقات \"جورجيا\" ونائبة المدعي العام \"ماريون ألبا\" عن فتاة مختطفة، لتتكشّف حقائق مقلقة داخل الأوساط الأمنية.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 208569,
+      "season": 3,
+      "episode": 3,
+      "netflix_episode_id": 83164589,
+      "nf_season": 3,
+      "nf_episode": 3,
+      "nf_title_en": "Find a New Pond",
+      "tmdb_name_en": "Find a New Pond",
+      "tmdb_air_date": "2025-01-21",
+      "ar_name": "ابحثي عن بركة جديدة",
+      "ar_overview": "بعد وقوع حالات تسمم في شركة عائلية، ينطلق \"ويل\" و\"فيث\" للبحث عن الدافع ورائها، بينما تكشف \"أنجي\" معلومات جديدة عن مجمّع \"والدورف\" السكني أثناء سعيها للعودة إلى عملها.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 208569,
+      "season": 3,
+      "episode": 4,
+      "netflix_episode_id": 83164591,
+      "nf_season": 3,
+      "nf_episode": 4,
+      "nf_title_en": "Floor Is Lava",
+      "tmdb_name_en": "Floor Is Lava",
+      "tmdb_air_date": "2025-01-28",
+      "ar_name": "الأرض حمم بركانية",
+      "ar_overview": "يتعامل الفريق مع قضايا تجسس وخيانة والتباس في الهوية، بينما تساعد \"أماندا\" \"صني\" على التأقلم، ويواجه \"أورموود\" الطلاق، وتتوطد علاقة \"ويل\" بـ\"ماريون\".",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 208569,
+      "season": 3,
+      "episode": 5,
+      "netflix_episode_id": 83164592,
+      "nf_season": 3,
+      "nf_episode": 5,
+      "nf_title_en": "Breathe With Me",
+      "tmdb_name_en": "Breathe with Me",
+      "tmdb_air_date": "2025-02-04",
+      "ar_name": "تنفّسي معي",
+      "ar_overview": "حين تعود والدة \"فيث\" وتتورط في قضية عملات نادرة، تحاول \"فيث\" استيعاب قدرتها على التوفيق بين مجريات التحقيق ومشاعرها المعقدة كابنة.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 208569,
+      "season": 3,
+      "episode": 6,
+      "netflix_episode_id": 83164593,
+      "nf_season": 3,
+      "nf_episode": 6,
+      "nf_title_en": "No Faith in Second Chances",
+      "tmdb_name_en": "No Faith in Second Chances",
+      "tmdb_air_date": "2025-02-11",
+      "ar_name": "لا إيمان بالفرص الثانية",
+      "ar_overview": "بعد وقوع جريمة قتل تتبع نمطًا قديمًا، يُجبَر \"ويل\" على مواجهة ماضيه أثناء ملاحقته لقاتل، ليبدأ بالشك في وجود صلة شخصية تجمعه بالقضية.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 208569,
+      "season": 3,
+      "episode": 7,
+      "netflix_episode_id": 83164594,
+      "nf_season": 3,
+      "nf_episode": 7,
+      "nf_title_en": "Mariachi Shelly's Frankenstein",
+      "tmdb_name_en": "Mariachi Shelly's Frankenstein",
+      "tmdb_air_date": "2025-02-18",
+      "ar_name": "فرانكشتاين لمارياتشي شيلي",
+      "ar_overview": "بينما تضرب عاصفة استوائية \"أتلانتا\"، يسعى المحققون لتبرئة رجل اتُّهم ظلمًا، ويكتشفون أدلة تشير إلى أن القاتل على مقربة منهم.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 208569,
+      "season": 3,
+      "episode": 8,
+      "netflix_episode_id": 83164595,
+      "nf_season": 3,
+      "nf_episode": 8,
+      "nf_title_en": "Abigail B.",
+      "tmdb_name_en": "Abigail B.",
+      "tmdb_air_date": "2025-02-25",
+      "ar_name": "أبيغيل بي",
+      "ar_overview": "يحقق \"ويل\" و\"ماريون\" في قضية اتجار بالأطفال، بينما يتولى \"أورموود\" حماية \"أريانا ماديكس\"، لكن مهمة حراسة عادية تُعرّض حياتهما للخطر.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 208569,
+      "season": 3,
+      "episode": 9,
+      "netflix_episode_id": 83164596,
+      "nf_season": 3,
+      "nf_episode": 9,
+      "nf_title_en": "This Kid's Gonna Be Alright",
+      "tmdb_name_en": "This Kid's Gonna Be Alright",
+      "tmdb_air_date": "2025-03-11",
+      "ar_name": "سيكون هذا الفتى بخير",
+      "ar_overview": "بعد مقتل موسيقي شهير، ينتهي المطاف بـ\"ويل\" و\"فيث\" بالوصول إلى ما وراء مجال التسجيلات، بينما تحقق \"أنجي\" و\"أورموود\" في أمر نادٍ خاص غامض.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 208569,
+      "season": 3,
+      "episode": 10,
+      "netflix_episode_id": 83164597,
+      "nf_season": 3,
+      "nf_episode": 10,
+      "nf_title_en": "Regarding the Death of Whitney McAdams",
+      "tmdb_name_en": "Regarding the Death of Whitney McAdams",
+      "tmdb_air_date": "2025-03-18",
+      "ar_name": "بشأن موت ويتني ماكادامز",
+      "ar_overview": "يبحث \"ويل\" عن مراهقة مفقودة، بينما تحوم الشكوك حول المحيطين بها. وفي الأثناء، تحقق \"أنجي\" و\"أورموود\" في وفاة زبون دائم لمتجر شطائر في الحي.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 208569,
+      "season": 3,
+      "episode": 11,
+      "netflix_episode_id": 83164598,
+      "nf_season": 3,
+      "nf_episode": 11,
+      "nf_title_en": "Best of Your Recollection",
+      "tmdb_name_en": "Best of Your Recollection",
+      "tmdb_air_date": "2025-03-25",
+      "ar_name": "حسبما تسعفك ذاكرتك",
+      "ar_overview": "بعد حادثة إطلاق للنار، يواجه \"ويل\" تحقيقًا داخليًا يوتر علاقته مع \"فيث\"، بينما تضعه مشاعره تجاه كل من \"ماريون\" و\"أنجي\" في حيرة من أمره.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 208569,
+      "season": 3,
+      "episode": 12,
+      "netflix_episode_id": 83164599,
+      "nf_season": 3,
+      "nf_episode": 12,
+      "nf_title_en": "You're the Worst Person in the World",
+      "tmdb_name_en": "You're the Worst Person in the World",
+      "tmdb_air_date": "2025-04-01",
+      "ar_name": "أنت أسوأ إنسان في العالم",
+      "ar_overview": "بينما لا يزال متأثرًا بالأحداث الأخيرة، يتخفى \"ويل\" داخل مجتمع استشفائي سري للتحقيق في عدة وفيات مرتبطة بأعضائه.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 208569,
+      "season": 3,
+      "episode": 13,
+      "netflix_episode_id": 83164600,
+      "nf_season": 3,
+      "nf_episode": 13,
+      "nf_title_en": "One of Us Now",
+      "tmdb_name_en": "One of Us Now",
+      "tmdb_air_date": "2025-04-08",
+      "ar_name": "أنت تنتمي إلينا الآن",
+      "ar_overview": "يكشف \"ويل\" عن معلومات مثيرة للقلق داخل جماعة \"أولاس كوليكتف\" ويُطلع \"أماندا\" عليها، في حين يقترب محققو \"أتلانتا\" من قادة هذه المنظمة.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 208569,
+      "season": 3,
+      "episode": 14,
+      "netflix_episode_id": 83164601,
+      "nf_season": 3,
+      "nf_episode": 14,
+      "nf_title_en": "A Funeral Fit for a Quartermaine",
+      "tmdb_name_en": "A Funeral Fit for a Quartermaine",
+      "tmdb_air_date": "2025-04-15",
+      "ar_name": "جنازة تليق بفرد من عائلة كوارترمين",
+      "ar_overview": "بعد وفاة جدته المفاجئة، يلجأ \"رافاييل\" إلى \"ويل\" طلبًا للمساعدة، مما يجبر كلا الرجلين على استعادة ذكريات مؤلمة ومواجهة تهديد جديد وخطير.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 208569,
+      "season": 3,
+      "episode": 15,
+      "netflix_episode_id": 83164602,
+      "nf_season": 3,
+      "nf_episode": 15,
+      "nf_title_en": "The Most Beautiful, Fierce, Smart, Powerful Creature in the Whole World",
+      "tmdb_name_en": "The Most Beautiful, Fierce, Smart, Powerful Creature in the Whole World",
+      "tmdb_air_date": "2025-04-22",
+      "ar_name": "أجمل مخلوقة في العالم كله وأكثرها جسارة وذكاء وقوة",
+      "ar_overview": "تتحوّل عطلة \"أماندا\" و\"إيفلين\" إلى قضية إثر وقوع جريمة قتل في منتجع فاخر. وفي الديار، تقلق \"أنجي\" بشأن أزمة صحية يمر بها أحد أفراد عائلتها.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 208569,
+      "season": 3,
+      "episode": 16,
+      "netflix_episode_id": 83164603,
+      "nf_season": 3,
+      "nf_episode": 16,
+      "nf_title_en": "Push, Jump, Fall",
+      "tmdb_name_en": "Push, Jump, Fall",
+      "tmdb_air_date": "2025-04-29",
+      "ar_name": "دُفع أم قفز أم سقط",
+      "ar_overview": "يبذل \"ويل\" و\"فيث\" أقصى جهدهما لتبرئة امرأة لم تُذنب أثناء كشفهما عن شبكة مخدرات، بينما تعاني \"أنجي\" إثر حادث صادم، ويفكر \"أورموود\" في البوح عن خبر شخصي.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 208569,
+      "season": 3,
+      "episode": 17,
+      "netflix_episode_id": 83164604,
+      "nf_season": 3,
+      "nf_episode": 17,
+      "nf_title_en": "Why Hello, Sheriff",
+      "tmdb_name_en": "Why Hello, Sheriff",
+      "tmdb_air_date": "2025-05-06",
+      "ar_name": "يا أهلًا بحضرة المأمور!",
+      "ar_overview": "يضطر \"ويل\" إلى مواجهة مأمور الشرطة المحلي إثر قضية قتل ريفية، الأمر الذي يتحدى كل ما يعرفه عن ماضيه. وفي هذه الأثناء، يصارع \"أورموود\" تشخيصه.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 208569,
+      "season": 3,
+      "episode": 18,
+      "netflix_episode_id": 83164605,
+      "nf_season": 3,
+      "nf_episode": 18,
+      "nf_title_en": "Listening to a Heartbeat",
+      "tmdb_name_en": "Listening to a Heartbeat",
+      "tmdb_air_date": "2025-05-13",
+      "ar_name": "الإصغاء إلى نبضات قلب",
+      "ar_overview": "ينتشر تهديد بيولوجي غامض في \"أتلانتا\"، فيسعى \"ويل\" وفريقه إلى احتوائه، بينما يحاول التعامل مع التوترات التي تعصف بأسرته.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

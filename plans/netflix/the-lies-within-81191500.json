@@ -1,0 +1,327 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "the-lies-within-81191500",
+  "netflix_id": "81191500",
+  "netflix_title_en": "The Lies Within",
+  "netflix_title_ar": "",
+  "tmdb_tv": 94425,
+  "tmdb_name": "The Lies Within",
+  "tmdb_popularity": 5.1045,
+  "tmdb_genres": [
+    "Mystery",
+    "Drama",
+    "Crime"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:07:50+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 16,
+    "disagree": 0,
+    "comparable": 16,
+    "pairs": 16,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 16,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 16,
+    "mapped": 16
+  },
+  "entries": [
+    {
+      "tmdb_tv": 94425,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81192307,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Hand",
+      "tmdb_name_en": "Hand",
+      "tmdb_air_date": "2019-10-12",
+      "ar_name": "يد",
+      "ar_overview": "يحقق \"جو تاي سيك\" في ما يبدو كحادث انتحار وتعجز \"كيم سيو هوي\" عن التواصل مع \"جيونغ سانغ هون\" بعد معرفتها بموت \"كيم سيونغ تشيول\" بحادث سيارة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 94425,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81192308,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Target",
+      "tmdb_name_en": "Target",
+      "tmdb_air_date": "2019-10-13",
+      "ar_name": "هدف",
+      "ar_overview": "يتحرّى \"تاي سيك\" وفريقه عن اختفاء \"سانغ هون\"، فيكتشفون أنّه كان يعمل على أمر ما مع \"سيونغ تشيول\"... فما هو؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 94425,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81192309,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Bait",
+      "tmdb_name_en": "Bait",
+      "tmdb_air_date": "2019-10-19",
+      "ar_name": "طُعم",
+      "ar_overview": "يبدأ \"تاي سيك\" التحقيق حين يكتشف موت عامل مصنع كان يحاول العثور عليه. وتضغط \"سيو هوي\" على نفسها لتدشّن سلسلة من الحملات الانتخابية الشاقة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 94425,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81192310,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Restart",
+      "tmdb_name_en": "Restart",
+      "tmdb_air_date": "2019-10-20",
+      "ar_name": "البدء من جديد",
+      "ar_overview": "يظهر طرد مروّع آخر، ويشتبه \"تاي سيك\" وفريقه في تورط \"إن دونغ غو\". وتحاول \"سيو هوي\" فهم مشروع القانون الذي يريد حزبها تمريره.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 94425,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 81192311,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "The Other Side",
+      "tmdb_name_en": "The Other Side",
+      "tmdb_air_date": "2019-10-26",
+      "ar_name": "الجانب الآخر",
+      "ar_overview": "ترسل الشرطة \"جيون هو غيو\" متخفيًّا لاشتباههم بحصول أمر ما في مستشفى الأمراض النفسية، فيما تتنصّت \"سيو هوي\" على \"هونغ مين غوك\" و\"دونغ غو\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 94425,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 81192312,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "Disappear",
+      "tmdb_name_en": "Disappear",
+      "tmdb_air_date": "2019-10-27",
+      "ar_name": "اختفاء",
+      "ar_overview": "يفكّ \"تاي سيك\" طلاسم لغز مستشفى الأمراض النفسية، غير أنّ \"سانغ هون\" يظلّ مفقودًا، فيما تواجه \"سيو هوي\" \"جيونغ يونغ مون\" بشأن ما عَلِمه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 94425,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 81192313,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "Jealousy",
+      "tmdb_name_en": "Jealousy",
+      "tmdb_air_date": "2019-11-02",
+      "ar_name": "غيرة",
+      "ar_overview": "يستمر البحث عن الأجوبة بينما تحوّل الشرطة انتباهها إلى \"جين يونغ مين\"، الذي يظهر أن له تاريخًا طويلًا وحافلًا مع \"سانغ هون\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 94425,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 81192314,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "Eye",
+      "tmdb_name_en": "Eye",
+      "tmdb_air_date": "2019-11-03",
+      "ar_name": "عين",
+      "ar_overview": "تُصارح \"سيو هوي\" \"تاي سيك\" حول الرسائل الغامضة التي كانت تخفيها، وتحقق في أمر جنازة حضرها \"سانغ هون\" قبل اختفائه... فهل تصل إلى أمرٍ ما؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 94425,
+      "season": 1,
+      "episode": 9,
+      "netflix_episode_id": 81192315,
+      "nf_season": 1,
+      "nf_episode": 9,
+      "nf_title_en": "KEY",
+      "tmdb_name_en": "KEY",
+      "tmdb_air_date": "2019-11-09",
+      "ar_name": "مفتاح",
+      "ar_overview": "فيما تثير إعادة تحقيق \"تاي سيك\" في موت \"تشوي سو هيون\" الضيق في كلّ الاتجاهات، تتقصّى \"سيو هوي\" عن علاقتها بـ\"سانغ هون\"... فهل تجد ما يسرّها؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 94425,
+      "season": 1,
+      "episode": 10,
+      "netflix_episode_id": 81192316,
+      "nf_season": 1,
+      "nf_episode": 10,
+      "nf_title_en": "Bottomless Pit",
+      "tmdb_name_en": "Bottomless Pit",
+      "tmdb_air_date": "2019-11-10",
+      "ar_name": "حفرة بلا قاع",
+      "ar_overview": "يتجاهل \"تاي سيك\" عقوبة الإيقاف ويتعقب أسماء مدرجة في ذاكرة التخزين المحمولة مع \"سيو هوي\". وتُحضر \"كانغ جين غيونغ\" لـ\"هو غيو\" الحاسوب المعطل.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 94425,
+      "season": 1,
+      "episode": 11,
+      "netflix_episode_id": 81192317,
+      "nf_season": 1,
+      "nf_episode": 11,
+      "nf_title_en": "Framed",
+      "tmdb_name_en": "Framed",
+      "tmdb_air_date": "2019-11-16",
+      "ar_name": "توريط",
+      "ar_overview": "يستعيد \"تاي سيك\" القائمة أثناء هروبه من السلطات، فيما تكتشف \"جين غيونغ\" هوية من لفّق له التهمة... فمن يكون يا تُرى؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 94425,
+      "season": 1,
+      "episode": 12,
+      "netflix_episode_id": 81192318,
+      "nf_season": 1,
+      "nf_episode": 12,
+      "nf_title_en": "Disclosure",
+      "tmdb_name_en": "Disclosure",
+      "tmdb_air_date": "2019-11-17",
+      "ar_name": "اتضاح",
+      "ar_overview": "يتخذ \"تاي سيك\" و\"جين غيونغ\" من حزنهما وسيلةً لمساعدة \"سيو هوي\"، التي تكتشف حقيقة صادمة حول الشيء المشترك بين الأشخاص المذكورين في القائمة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 94425,
+      "season": 1,
+      "episode": 13,
+      "netflix_episode_id": 81192319,
+      "nf_season": 1,
+      "nf_episode": 13,
+      "nf_title_en": "Real Intention",
+      "tmdb_name_en": "Real Intention",
+      "tmdb_air_date": "2019-11-23",
+      "ar_name": "النية الحقيقة",
+      "ar_overview": "يتمكّن \"تاي سيك\" و\"جين غيونغ\" من نصب فخّ بفضل حصولهما على دليل إدانة قويّ، فيما تتلقّى \"سيو هوي\" رسالةً أخرى... فمن أرسلها؟ وما غرضه؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 94425,
+      "season": 1,
+      "episode": 14,
+      "netflix_episode_id": 81192320,
+      "nf_season": 1,
+      "nf_episode": 14,
+      "nf_title_en": "Survivor",
+      "tmdb_name_en": "Survivor",
+      "tmdb_air_date": "2019-11-24",
+      "ar_name": "ناجي",
+      "ar_overview": "تعقد \"سيو هوي\" مؤتمرًا صحفيًا في محاولة لحشد الأصوات ضدّ مشروع القانون، فيما يتعقّب \"تاي سيك\" \"يونغ مين\" الذي يخطط لمستقبل مجموعة \"جاي كيو\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 94425,
+      "season": 1,
+      "episode": 15,
+      "netflix_episode_id": 81192321,
+      "nf_season": 1,
+      "nf_episode": 15,
+      "nf_title_en": "Original Sin",
+      "tmdb_name_en": "Original Sin",
+      "tmdb_air_date": "2019-11-30",
+      "ar_name": "الخطيئة الأصلية",
+      "ar_overview": "يتحتّم على \"سيو هوي\" العثور على دليل جوهري آخر بين أغراض والدها إنْ كانت ترغب بإنقاذ \"سانغ هون\". ويرسل \"يونغ مين\" تهديدًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 94425,
+      "season": 1,
+      "episode": 16,
+      "netflix_episode_id": 81192322,
+      "nf_season": 1,
+      "nf_episode": 16,
+      "nf_title_en": "Those Who Were Silent, Those Who Were Not",
+      "tmdb_name_en": "Those Who Were Silent, Those Who Were Not",
+      "tmdb_air_date": "2019-12-01",
+      "ar_name": "المتفرجون بصمت، والذين لم يرضخوا لذلك",
+      "ar_overview": "يتواجه \"يونغ مين\" و\"دونغ غو\" للمرة الأخيرة، ويصعب على \"سيو هوي\" تقبّل رسالة \"سانغ هون\" المؤلمة ولكن الأمر أكثر صعوبة بالنسبة لـ\"يونغ مون\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

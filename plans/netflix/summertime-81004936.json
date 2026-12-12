@@ -1,0 +1,454 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "summertime-81004936",
+  "netflix_id": "81004936",
+  "netflix_title_en": "Summertime",
+  "netflix_title_ar": "",
+  "tmdb_tv": 100333,
+  "tmdb_name": "Summertime",
+  "tmdb_popularity": 10.1044,
+  "tmdb_genres": [
+    "Drama",
+    "Comedy"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:06:52+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 8,
+    "disagree": 0,
+    "comparable": 8,
+    "pairs": 24,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 24,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 24,
+    "mapped": 24
+  },
+  "entries": [
+    {
+      "tmdb_tv": 100333,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81018537,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "I Hate Summer",
+      "tmdb_name_en": "I Hate Summer",
+      "tmdb_air_date": "2020-04-29",
+      "ar_name": "أكره الصيف",
+      "ar_overview": "بعدما تُصاب \"سمر\" بخيبة أمل بسبب والديها، تحضر حفلة مع صديقتها على مضض، حيث تصادف شابًّا شديد الثقة بنفسه يُدعى \"ألي\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 100333,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81018538,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Just You & I",
+      "tmdb_name_en": "Just You & I",
+      "tmdb_air_date": "2020-04-29",
+      "ar_name": "أنا وأنت وحدنا",
+      "ar_overview": "بعد انتهاء المدرسة، تنتظر \"سمر\" وظيفتها الجديدة بتوتّر، وتُفاجأ بمَن سينضمّ إليها في العمل. أمّا \"ألي\"، فلا تزال مشاعره العاطفية مُتضاربة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 100333,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81018539,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "A Moment at Night",
+      "tmdb_name_en": "A Moment at Night",
+      "tmdb_air_date": "2020-04-29",
+      "ar_name": "لحظة في الليل",
+      "ar_overview": "تشعر \"سمر\" بالحرج وهي بالقرب من \"إيدو\"، ويُواجه \"ألي\" والده بشأن حادث الدراجة النارية، وتُسدي \"صوفيا\" نصيحة لـ\"داريو\" بشأن مغازلة الفتيات.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 100333,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81018540,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "A Glimpse of Peace",
+      "tmdb_name_en": "A Glimpse of Peace",
+      "tmdb_air_date": "2020-04-29",
+      "ar_name": "لمحة سلام",
+      "ar_overview": "يختفي \"ألي\"، فيقلق محبّوه عليه، وتبوح \"سمر\" لـ\"إيدو\" بحقيقة مشاعرها، ويُصرّح \"داريو\" لـ\"صوفيا\" باسم الفتاة التي يحبّها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 100333,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 81018541,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Without You",
+      "tmdb_name_en": "Without You",
+      "tmdb_air_date": "2020-04-29",
+      "ar_name": "من دونك",
+      "ar_overview": "في عيد ميلادها الثامن عشر، يخطط \"ألي\" للفتة رومانسية رائعة لإسعاد \"سمر\"، وتتمنى \"صوفيا\" قضاء وقت أطول مع صديقتها، ويقابل \"إيدو\" فتاة جديدة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 100333,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 81018542,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "Those Who Remain",
+      "tmdb_name_en": "Those Who Remain",
+      "tmdb_air_date": "2020-04-29",
+      "ar_name": "كأننا في عزلة",
+      "ar_overview": "يصارح كل من \"داريو\" و\"بلو\" الشخص الذي اختاره قلبهما بحقيقة المشاعر تجاهه، فيما يشعر أصدقاء \"سمر\" و\"ألي\" بأنهم غرباء عنهما.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 100333,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 81018543,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "Don't You Cry",
+      "tmdb_name_en": "Don't You Cry",
+      "tmdb_air_date": "2020-04-29",
+      "ar_name": "لا تبكي",
+      "ar_overview": "يصطحب \"ألي\" \"سمر\" إلى \"روما\" ليُريها منزل طفولته، ويتمادى \"إيدو\" في علاقته الجديدة. أمّا \"داريو\"، فيشجّع \"صوفيا\" على الاعتراف بحبّها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 100333,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 81018544,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "Another Winter",
+      "tmdb_name_en": "Another Winter",
+      "tmdb_air_date": "2020-04-29",
+      "ar_name": "شتاء آخر",
+      "ar_overview": "مع انتهاء الصيف، يخبر \"ألي\" \"سمر\" بعرض عمله في \"إسبانيا\"، ويسألها إن كان ينبغي عليه أن يوافق، فيما يتّخذ \"داريو\" قرارًا بشأن حياته المهنية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 100333,
+      "season": 2,
+      "episode": 1,
+      "netflix_episode_id": 81296853,
+      "nf_season": 2,
+      "nf_episode": 1,
+      "nf_title_en": "Episode 1",
+      "tmdb_name_en": "Episode 1",
+      "tmdb_air_date": "2021-06-03",
+      "ar_name": "",
+      "ar_overview": "تستعدّ \"سمر\" المُتيّمة للاحتفال بنهاية السنة الدراسية مع أصدقائها، بينما يثير وجه مألوف توتّرًا يغيّر مجرى الأمور.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 100333,
+      "season": 2,
+      "episode": 2,
+      "netflix_episode_id": 81296854,
+      "nf_season": 2,
+      "nf_episode": 2,
+      "nf_title_en": "Episode 2",
+      "tmdb_name_en": "Episode 2",
+      "tmdb_air_date": "2021-06-03",
+      "ar_name": "",
+      "ar_overview": "تنزعج \"صوفيا\" من الذهاب في رحلة مع حبيبة \"إيرين\" السابقة، وترتبك \"سمر\" حين يطلب \"ألي\" منها أن يظلّا صديقين، وتلتقي \"بلو\" بشابّ جذاب.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 100333,
+      "season": 2,
+      "episode": 3,
+      "netflix_episode_id": 81296855,
+      "nf_season": 2,
+      "nf_episode": 3,
+      "nf_title_en": "Episode 3",
+      "tmdb_name_en": "Episode 3",
+      "tmdb_air_date": "2021-06-03",
+      "ar_name": "",
+      "ar_overview": "تتّخذ صداقة \"ألي\" و\"سمر\" منعطفًا جديدًا، ويلتقي \"داريو\" بحبيبته الجديدة، فيما يقيم \"جوناس\" حفلًا ويعرّف \"صوفيا\" على فنّ التصوير.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 100333,
+      "season": 2,
+      "episode": 4,
+      "netflix_episode_id": 81296856,
+      "nf_season": 2,
+      "nf_episode": 4,
+      "nf_title_en": "Episode 4",
+      "tmdb_name_en": "Episode 4",
+      "tmdb_air_date": "2021-06-03",
+      "ar_name": "",
+      "ar_overview": "مع اقتراب موعد زفاف والد \"إيدو\"، تتّخذ \"سمر\"، التي يغلب عليها الشعور بالذنب، قرارًا له سلسلة من العواقب، بينما تدرك \"إيزا\" أمرًا… فما هو؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 100333,
+      "season": 2,
+      "episode": 5,
+      "netflix_episode_id": 81296857,
+      "nf_season": 2,
+      "nf_episode": 5,
+      "nf_title_en": "Episode 5",
+      "tmdb_name_en": "Episode 5",
+      "tmdb_air_date": "2021-06-03",
+      "ar_name": "",
+      "ar_overview": "يتلقّى كلّ من \"إيدو\" و\"سمر\" ردًّا من جامعة \"باريس\" التي تقدّما بطلب للالتحاق بها معًا، ويشعر \"ألي\" بالحيرة بعد سباق تأهيلي مهمّ مع \"لولا\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 100333,
+      "season": 2,
+      "episode": 6,
+      "netflix_episode_id": 81296858,
+      "nf_season": 2,
+      "nf_episode": 6,
+      "nf_title_en": "Episode 6",
+      "tmdb_name_en": "Episode 6",
+      "tmdb_air_date": "2021-06-03",
+      "ar_name": "",
+      "ar_overview": "تشعر \"صوفيا\" بالانفصال عن صديقتها \"سمر\" التي تعيد إحياء علاقتها بحبيبها السابق، ويقضي \"داريو\" وقتًا مع ابن \"ريتا\"، وتتجادل \"إيزا\" و\"أنتوني\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 100333,
+      "season": 2,
+      "episode": 7,
+      "netflix_episode_id": 81296859,
+      "nf_season": 2,
+      "nf_episode": 7,
+      "nf_title_en": "Episode 7",
+      "tmdb_name_en": "Episode 7",
+      "tmdb_air_date": "2021-06-03",
+      "ar_name": "",
+      "ar_overview": "تتقدّم \"لولا\" برجاء صادق. وتحت الضغط، ترسو \"سمر\" على برّ حول الانتقال إلى \"برشلونة\" لأجل \"ألي\"، وتقترح \"واندا\" أن يتواصل \"إيدو\" مع \"جوليا\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 100333,
+      "season": 2,
+      "episode": 8,
+      "netflix_episode_id": 81296860,
+      "nf_season": 2,
+      "nf_episode": 8,
+      "nf_title_en": "Episode 8",
+      "tmdb_name_en": "Episode 8",
+      "tmdb_air_date": "2021-06-03",
+      "ar_name": "",
+      "ar_overview": "يشارك \"ألي\" و\"لولا\" في بطولة سباق مهمّة، وتتجاذب \"صوفيا\" و\"سمر\" أطراف حديث من القلب حول صداقتهما، ويدخل \"داريو\" في علاقة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 100333,
+      "season": 3,
+      "episode": 1,
+      "netflix_episode_id": 81495741,
+      "nf_season": 3,
+      "nf_episode": 1,
+      "nf_title_en": "Episode 1",
+      "tmdb_name_en": "Episode 1",
+      "tmdb_air_date": "2022-05-04",
+      "ar_name": "",
+      "ar_overview": "بمساعدة من أصدقائه، يخطط \"داريو\" لمفاجأة في الذكرى السنوية لتعرّفه على \"ريتا\"، فيما تستمرّ معاناة \"ألي\" في أعقاب حادث السباق.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 100333,
+      "season": 3,
+      "episode": 2,
+      "netflix_episode_id": 81495742,
+      "nf_season": 3,
+      "nf_episode": 2,
+      "nf_title_en": "Episode 2",
+      "tmdb_name_en": "Episode 2",
+      "tmdb_air_date": "2022-05-04",
+      "ar_name": "",
+      "ar_overview": "تحاول \"سمر\" إقناع \"ألي\" بزيارة \"لولا\" والكشف عن مشاعره، وتلاحظ \"صوفيا\" أن \"إيدو\" يتصرّف بغرابة بعد عودته، ويبدأ \"داريو\" في تقديم عرض جديد.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 100333,
+      "season": 3,
+      "episode": 3,
+      "netflix_episode_id": 81495743,
+      "nf_season": 3,
+      "nf_episode": 3,
+      "nf_title_en": "Episode 3",
+      "tmdb_name_en": "Episode 3",
+      "tmdb_air_date": "2022-05-04",
+      "ar_name": "",
+      "ar_overview": "ينظم \"داريو\" فعاليته الرئيسية الأولى وتواصل \"سمر\"، المشتتة بسبب مشاعرها تجاه \"ألي\"، التقرب من \"لوكا\"، وتطلب \"لولا\" معروفًا من حبيبها السابق.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 100333,
+      "season": 3,
+      "episode": 4,
+      "netflix_episode_id": 81495744,
+      "nf_season": 3,
+      "nf_episode": 4,
+      "nf_title_en": "Episode 4",
+      "tmdb_name_en": "Episode 4",
+      "tmdb_air_date": "2022-05-04",
+      "ar_name": "",
+      "ar_overview": "تطلب \"جوليا\" المساعدة من \"صوفيا\" بشأن شكوكها تجاه \"إيدو\"، وتباشر \"لولا\" تدريبها بمساعدة من \"ألي\"، أما \"ألفريدو\" فيتساءل عن علاقته مع \"بلو\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 100333,
+      "season": 3,
+      "episode": 5,
+      "netflix_episode_id": 81495745,
+      "nf_season": 3,
+      "nf_episode": 5,
+      "nf_title_en": "Episode 5",
+      "tmdb_name_en": "Episode 5",
+      "tmdb_air_date": "2022-05-04",
+      "ar_name": "",
+      "ar_overview": "تؤدي محاولة \"صوفيا\" في التواصل مع \"بلو\" إلى نتيجة عكسية، وتثير جلسات التدريب أسئلة في ذهني \"ألي\" و\"لولا\"، فيما تتوصّل \"جوليا\" إلى اكتشاف.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 100333,
+      "season": 3,
+      "episode": 6,
+      "netflix_episode_id": 81495746,
+      "nf_season": 3,
+      "nf_episode": 6,
+      "nf_title_en": "Episode 6",
+      "tmdb_name_en": "Episode 6",
+      "tmdb_air_date": "2022-05-04",
+      "ar_name": "",
+      "ar_overview": "تستلم \"لولا\" أخبارًا سارة من طبيبتها، وتكشف \"ميلينا\" عن وقوعها في الحب... أمّا \"سمر\" و\"ألي\" فيناقشان ما حصل بينهما.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 100333,
+      "season": 3,
+      "episode": 7,
+      "netflix_episode_id": 81495747,
+      "nf_season": 3,
+      "nf_episode": 7,
+      "nf_title_en": "Episode 7",
+      "tmdb_name_en": "Episode 7",
+      "tmdb_air_date": "2022-05-04",
+      "ar_name": "",
+      "ar_overview": "تلجأ \"لولا\" إلى مصدر غير متوقع بحثًا عن أجوبة حول \"ألي\"، وتعكف \"سمر\" على تأليف موسيقاها، بينما تقرر \"ريتا\" إن كانت ستعترف إلى \"داريو\" أم لا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 100333,
+      "season": 3,
+      "episode": 8,
+      "netflix_episode_id": 81495748,
+      "nf_season": 3,
+      "nf_episode": 8,
+      "nf_title_en": "Episode 8",
+      "tmdb_name_en": "Episode 8",
+      "tmdb_air_date": "2022-05-04",
+      "ar_name": "",
+      "ar_overview": "بينما يوشك الصيف على الانتهاء، يتطلّع الأصدقاء إلى مستقبلهم... فيختارون ما يريدون عمله، ومَن يريدون رفقته.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    }
+  ]
+}

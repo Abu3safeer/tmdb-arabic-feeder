@@ -1,0 +1,127 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "fanatico-81203364",
+  "netflix_id": "81203364",
+  "netflix_title_en": "Fanático",
+  "netflix_title_ar": "",
+  "tmdb_tv": 127428,
+  "tmdb_name": "Fanático",
+  "tmdb_popularity": 2.5094,
+  "tmdb_genres": [
+    "Drama"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:07:52+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 5,
+    "disagree": 0,
+    "comparable": 5,
+    "pairs": 5,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 5,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 5,
+    "mapped": 5
+  },
+  "entries": [
+    {
+      "tmdb_tv": 127428,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81317123,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Quimera",
+      "tmdb_name_en": "Quimera",
+      "tmdb_air_date": "2022-07-29",
+      "ar_name": "كيميرا",
+      "ar_overview": "عندما يلتقي \"لازارو\" بأصدقائه في عرض \"كيميرا\" بعد العمل، يحدث ما لا يمكن تصوّره… وتَخلق المأساة فرصة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 127428,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81317124,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "In the Flesh",
+      "tmdb_name_en": "In the Flesh",
+      "tmdb_air_date": "2022-07-29",
+      "ar_name": "بشحمه ولحمه",
+      "ar_overview": "يبدأ \"لازارو\" في استغلال الشبه بينه وبين \"كيميرا\"، ويقتحم حفلة تقام على الشاطئ.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 127428,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81317125,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "A Privilege",
+      "tmdb_name_en": "A Privilege",
+      "tmdb_air_date": "2022-07-29",
+      "ar_name": "امتياز",
+      "ar_overview": "يقدم \"هيكتور\" اقتراحًا إلى \"لازارو\"، الذي قرر تجربة أسلوب حياة جديد... وتراود \"ميا\" حبيبة \"سالفا\" الشكوك حول خطتهم.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 127428,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81317132,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "The Art of Doing Business",
+      "tmdb_name_en": "The Art of Doing Business",
+      "tmdb_air_date": "2022-07-29",
+      "ar_name": "فن إدارة الأعمال",
+      "ar_overview": "يعرض الفريق فكرته على شركة تسجيلات \"كيميرا\"، ويتسبب الظهور التلفزيوني الأول لـ\"لازارو\" في إثارة الغضب.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 127428,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 81317133,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Lázaro",
+      "tmdb_name_en": "Lázaro",
+      "tmdb_air_date": "2022-07-29",
+      "ar_name": "لازارو",
+      "ar_overview": "لا يحظى \"لازارو\" بالترحيب في المنزل، على عكس ما كان يأمل... ومع استعداده لعرضه الأول بصفته \"كيميرا\"، يتعين عليه أن يختار الطريق الذي سيسلكه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

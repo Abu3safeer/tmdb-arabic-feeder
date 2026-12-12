@@ -1,0 +1,793 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "cable-girls-80100929",
+  "netflix_id": "80100929",
+  "netflix_title_en": "Cable Girls",
+  "netflix_title_ar": "",
+  "tmdb_tv": 71225,
+  "tmdb_name": "Cable Girls",
+  "tmdb_popularity": 16.0862,
+  "tmdb_genres": [
+    "Drama"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:05:09+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 42,
+    "disagree": 0,
+    "comparable": 42,
+    "pairs": 42,
+    "method": "absolute_exact"
+  },
+  "stats": {
+    "to_fill": 42,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 42,
+    "mapped": 42
+  },
+  "entries": [
+    {
+      "tmdb_tv": 71225,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 80115000,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Chapter 1: Dreams",
+      "tmdb_name_en": "Chapter 1: Dreams",
+      "tmdb_air_date": "2017-04-28",
+      "ar_name": "فصل 1: أحلام",
+      "ar_overview": "اعتادت \"ليديا\" على السرقة، لكن عليها الآن أن تسرق كي تنقذ حياتها، بينما تدفع الآمال المختلفة حياة كل سيدة إلى مقر العمل.",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71225,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 80115001,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Chapter 2: Memories",
+      "tmdb_name_en": "Chapter 2: Memories",
+      "tmdb_air_date": "2017-04-28",
+      "ar_name": "فصل 2: ذكريات",
+      "ar_overview": "يعرض \"فرانسيسكو\" صفقة على \"ليديا\"، وتقلق \"مارغا\" بشأن ما رأته في الحفل، بينما يتدخل والد \"كارلوتا\" في حياتها.",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71225,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 80115002,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Chapter 3: Lies",
+      "tmdb_name_en": "Chapter 3: Lies",
+      "tmdb_air_date": "2017-04-28",
+      "ar_name": "فصل 3: أكاذيب",
+      "ar_overview": "يتمّ استدعاء الشرطة عندما تصبح هوية \"ليديا\" موضع شكّ، بينما تساور زوجة \"فرانسيسكو\" الرّيبة وتلتمس مساعدة \"كارولينا\".",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71225,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 80115003,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Chapter 4: Feelings",
+      "tmdb_name_en": "Chapter 4: Feelings",
+      "tmdb_air_date": "2017-04-28",
+      "ar_name": "فصل 4: مشاعر",
+      "ar_overview": "تذهب \"مارغا\" لمقابلة \"بابلو\" في موعد غرامي على الغداء، وتعرف \"آنجلس\" المزيد عن خيانة \"ماريو\" الزوجية، وتتفاجأ \"كارلوتا\" بنزواتها.",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71225,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 80115004,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Chapter 5: The Past",
+      "tmdb_name_en": "Chapter 5: The Past",
+      "tmdb_air_date": "2017-04-28",
+      "ar_name": "فصل 5: الماضي",
+      "ar_overview": "تهدد \"كارولينا\" بكشف حقيقة هوية \"ليديا\"، ويطلب \"ميغيل\" من \"كارلوتا\" أن تحسم قرارها بشأن علاقتهما، بينما يتغير كل شيء لـ \"آنجلس\".",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71225,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 80115005,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "Chapter 6: Family",
+      "tmdb_name_en": "Chapter 6: Family",
+      "tmdb_air_date": "2017-04-28",
+      "ar_name": "الفصل 6: العائلة",
+      "ar_overview": "تساعد \"ليديا\" \"آنجلس\" في وضع خطة لهروبها، وتعمل \"كارلوتا\" على إطلاق سراح \"سارة\" من السجن، بينما يتشاجر \"كارلوس\" مع والده.",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71225,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 80115006,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "Chapter 7: Loss",
+      "tmdb_name_en": "Chapter 7: Loss",
+      "tmdb_air_date": "2017-04-28",
+      "ar_name": "فصل 7: فقدان",
+      "ar_overview": "ينعي آل \"سيفوينتس\" خسارتهم الموجعة، بينما تقرر \"ليديا\" أن تكون صريحة مع \"كارلوس\" بشأن حقيقتها.",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71225,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 80115007,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "Chapter 8: Love",
+      "tmdb_name_en": "Chapter 8: Love",
+      "tmdb_air_date": "2017-04-28",
+      "ar_name": "فصل 8: حبّ",
+      "ar_overview": "تتسبّب تقنية الدوران الجديدة في وقوع انشقاق في إخلاص \"ليديا\"، حيث تُرغَم على الاختيار بين \"كارلوس\" وصديقاتها.",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71225,
+      "season": 2,
+      "episode": 1,
+      "netflix_episode_id": 80154774,
+      "nf_season": 2,
+      "nf_episode": 1,
+      "nf_title_en": "Chapter 9: The Choice",
+      "tmdb_name_en": "Chapter 9: The Choice",
+      "tmdb_air_date": "2017-12-25",
+      "ar_name": "الفصل 9: الاختيار",
+      "ar_overview": "في مطلع عام 1929، تعمل \"ليديا\" تحت إمرة مدير جديد، بينما تتعرض \"كارلوتا\" للابتزاز، وتحصل \"مارغا\" على مفاجأة، وتهرع ثلاثتهن لنجدة \"آنجلس\".",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71225,
+      "season": 2,
+      "episode": 2,
+      "netflix_episode_id": 80154775,
+      "nf_season": 2,
+      "nf_episode": 2,
+      "nf_title_en": "Chapter 10: Pact",
+      "tmdb_name_en": "Chapter 10: Pact",
+      "tmdb_air_date": "2017-12-25",
+      "ar_name": "الفصل 10: العهد",
+      "ar_overview": "تقود \"ليديا\" خطة لتغطية الجريمة، لكن عملية سرقة تعقّد الأمور وتُكشف \"مارغا\" لاحقًا بكذبها، ويتفاوض \"كارلوس\" و\"فرانسيسكو\" على شروط تحالف.",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71225,
+      "season": 2,
+      "episode": 3,
+      "netflix_episode_id": 80154776,
+      "nf_season": 2,
+      "nf_episode": 3,
+      "nf_title_en": "Chapter 11: Jealousy",
+      "tmdb_name_en": "Chapter 11: Jealousy",
+      "tmdb_air_date": "2017-12-25",
+      "ar_name": "الفصل 11: الغيرة",
+      "ar_overview": "تحاول \"ماريسول\" التفريق بين \"مارغا\" و\"بابلو\"، بينما تشك \"كارلوتا\" في \"سارة\"، وتلحظ \"ليديا\" اختلافًا جوهريًا بين \"كارلوس\" و\"فرانسيسكو\".",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71225,
+      "season": 2,
+      "episode": 4,
+      "netflix_episode_id": 80154777,
+      "nf_season": 2,
+      "nf_episode": 4,
+      "nf_title_en": "Chapter 12: Guilt",
+      "tmdb_name_en": "Chapter 12: Guilt",
+      "tmdb_air_date": "2017-12-25",
+      "ar_name": "الفصل 12: الذنب",
+      "ar_overview": "تبوح \"سارة\" بسر لـ\"كارلوتا\" وتعرف \"آنجلس\" نقطة ضعف المحقق \"كويفاس\"، ويظهر \"بابلو\" حبه الأبدي لـ\"مارغا\" وتساعد \"ليديا\" في إنهاء إضراب العمال.",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71225,
+      "season": 2,
+      "episode": 5,
+      "netflix_episode_id": 80154778,
+      "nf_season": 2,
+      "nf_episode": 5,
+      "nf_title_en": "Chapter 13: Secrets",
+      "tmdb_name_en": "Chapter 13: Secrets",
+      "tmdb_air_date": "2017-12-25",
+      "ar_name": "الفصل 13: الأسرار",
+      "ar_overview": "تلتمس \"سارة\" مشورة طبية، وتتلقى \"ليديا\" أنباءً تعقّد اختيارها بين \"فرانسيسكو\" و\"كارلوس\"، بينما تعرف \"مارغا\" أن \"بابلو\" يخفي مشكلة حساسة.",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71225,
+      "season": 2,
+      "episode": 6,
+      "netflix_episode_id": 80154779,
+      "nf_season": 2,
+      "nf_episode": 6,
+      "nf_title_en": "Chapter 14: Loneliness",
+      "tmdb_name_en": "Chapter 14: Loneliness",
+      "tmdb_air_date": "2017-12-25",
+      "ar_name": "الفصل 14: الوحدة",
+      "ar_overview": "تحصل \"ليديا\" على عرض مغرٍ، وتلبّي \"كارلوتا\" وصديقاتها نداءً للمساعدة، بينما تأخذ \"آنجلس\" خطوة محفوفة بالمخاطر لمعرفة هوية الشاهد.",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71225,
+      "season": 2,
+      "episode": 7,
+      "netflix_episode_id": 80154780,
+      "nf_season": 2,
+      "nf_episode": 7,
+      "nf_title_en": "Chapter 15: Opportunities",
+      "tmdb_name_en": "Chapter 15: Opportunities",
+      "tmdb_air_date": "2017-12-25",
+      "ar_name": "الفصل 15: الفرص",
+      "ar_overview": "تجد الشرطة جثة، وتكتشف \"آنجلس\" مَن كان يقوم بإخافتها، ويعطي \"فرانسيسكو\" \"ليديا\" مساحتها الشخصية بينما يفاجئها \"كارلوس\"، ويتمّ اعتقال أحدهم.",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71225,
+      "season": 2,
+      "episode": 8,
+      "netflix_episode_id": 80154781,
+      "nf_season": 2,
+      "nf_episode": 8,
+      "nf_title_en": "Chapter 16: Innocence",
+      "tmdb_name_en": "Chapter 16: Innocence",
+      "tmdb_air_date": "2017-12-25",
+      "ar_name": "الفصل 16: براءة",
+      "ar_overview": "تتلقّى \"كارلوتا\" أنباء عن \"ميغيل\"، وتدخل \"مارغا\" في عزلة إثر شعور الذنب، وتعرف \"ليديا\" أن \"فرانسيسكو\" اتخذ قرارًا وتجد \"آنجلس\" نفسها محاصرة.",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71225,
+      "season": 3,
+      "episode": 1,
+      "netflix_episode_id": 80195421,
+      "nf_season": 3,
+      "nf_episode": 1,
+      "nf_title_en": "Chapter 17: Time",
+      "tmdb_name_en": "Chapter 17: Time",
+      "tmdb_air_date": "2018-09-07",
+      "ar_name": "فصل 17: الوقت",
+      "ar_overview": "بعد مرور ستّة أشهر، يؤثّر حدث كارثيّ في \"ليديا\" و\"مارغا\" و\"كارلوتا\" و\"أنجلس\" وأحبائهنّ، وتحظى \"مارغا\" بزيارة مفاجئة من أحد أنسبائها.",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71225,
+      "season": 3,
+      "episode": 2,
+      "netflix_episode_id": 80195422,
+      "nf_season": 3,
+      "nf_episode": 2,
+      "nf_title_en": "Chapter 18: Death",
+      "tmdb_name_en": "Chapter 18: Death",
+      "tmdb_air_date": "2018-09-07",
+      "ar_name": "فصل 18: الموت",
+      "ar_overview": "بمساعدة صديقاتها، تُنفّذ \"ليديا\" خطّتها، فيما تُقرّر \"كارلوتا\" ما ستفعله في إرثها، وتحاول \"أنجلس\" كسب ثقة \"بيدرو غوزمان\".",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71225,
+      "season": 3,
+      "episode": 3,
+      "netflix_episode_id": 80195423,
+      "nf_season": 3,
+      "nf_episode": 3,
+      "nf_title_en": "Chapter 19: Truth",
+      "tmdb_name_en": "Chapter 19: Truth",
+      "tmdb_air_date": "2018-09-07",
+      "ar_name": "فصل 19: الحقيقة",
+      "ar_overview": "يُقلق يأس \"ليديا\" \"كارلوس\" ويدفع \"فرانسيسكو\" لتقديم دعمه، وتساعد \"مارغا\" \"خوليو\" في أداء عمل \"بابلو\"، وتجد \"كارلوتا\" طريقة للترويج لقضيّتها.",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71225,
+      "season": 3,
+      "episode": 4,
+      "netflix_episode_id": 80195424,
+      "nf_season": 3,
+      "nf_episode": 4,
+      "nf_title_en": "Chapter 20: Revenge",
+      "tmdb_name_en": "Chapter 20: Revenge",
+      "tmdb_air_date": "2018-09-07",
+      "ar_name": "فصل 20: الثأر",
+      "ar_overview": "تزور \"ليديا\" و\"فرانسيسكو\" دار أيتام لجمع معلومات، وتظهر تعقيدات أمام \"مارغا\" حين ينتحل \"خوليو\" شخصيّة \"بابلو\" الملازم للبيت والمُتسلل للعمل.",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71225,
+      "season": 3,
+      "episode": 5,
+      "netflix_episode_id": 80195425,
+      "nf_season": 3,
+      "nf_episode": 5,
+      "nf_title_en": "Chapter 21: Sin",
+      "tmdb_name_en": "Chapter 21: Sin",
+      "tmdb_air_date": "2018-09-07",
+      "ar_name": "فصل 21: الخطيئة",
+      "ar_overview": "يجب على \"أنجلس\" إزالة الشكّ من قلب \"غوزمان\" بوجود واشٍ، ويعلم \"كارلوس\" أن سيارة أمّه قد عُطّلت فيواجه \"ليديا\"، وتدرك \"مارغا\" إدراكًا مريعًا.",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71225,
+      "season": 3,
+      "episode": 6,
+      "netflix_episode_id": 80195426,
+      "nf_season": 3,
+      "nf_episode": 6,
+      "nf_title_en": "Chapter 22: Fight",
+      "tmdb_name_en": "Chapter 22: Fight",
+      "tmdb_air_date": "2018-09-07",
+      "ar_name": "فصل 22: قتال",
+      "ar_overview": "لحماية طفلتها، تقبل \"أنجلس\" بصفقة مع \"غوزمان\"، وتوحي مكالمة هاتفيّة إلى \"ليديا\" بفكرة عن مكان \"إيفا\"، فيما تردّ \"كارلوتا\" على مهاجميها؟",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71225,
+      "season": 3,
+      "episode": 7,
+      "netflix_episode_id": 80195427,
+      "nf_season": 3,
+      "nf_episode": 7,
+      "nf_title_en": "Chapter 23: Hope",
+      "tmdb_name_en": "Chapter 23: Hope",
+      "tmdb_air_date": "2018-09-07",
+      "ar_name": "فصل 23: الأمل",
+      "ar_overview": "تقلب \"ليديا\" الأمور على آسرها. وأثناء زيارة الملك، يتّخذ المقاتلون لأجل قضيّة \"كارلوتا\" تدابير صارمة، مما يجبرها على اختيار أحد طرفي القتال.",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71225,
+      "season": 3,
+      "episode": 8,
+      "netflix_episode_id": 80195428,
+      "nf_season": 3,
+      "nf_episode": 8,
+      "nf_title_en": "Chapter 24: Destiny",
+      "tmdb_name_en": "Chapter 24: Destiny",
+      "tmdb_air_date": "2018-09-07",
+      "ar_name": "فصل 24: المصير",
+      "ar_overview": "تحاول \"ليديا\" الوصول لـ\"إيفا\" مع تصاعد الموقف وتصدم \"مارغا\" \"بابلو\" وتغامر \"كارلوتا\"، وتكتشف \"أنجلس\" الحقيقة ويقوم \"فرانسيسكو\" بعملية إنقاذ.",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71225,
+      "season": 4,
+      "episode": 1,
+      "netflix_episode_id": 81005031,
+      "nf_season": 4,
+      "nf_episode": 1,
+      "nf_title_en": "Chapter 25: Equality",
+      "tmdb_name_en": "Chapter 25: Equality",
+      "tmdb_air_date": "2019-08-09",
+      "ar_name": "فصل 25: المساواة",
+      "ar_overview": "تواجه \"كارلوتا\" عقبة كبيرة في مهنتها السياسية الجديدة، فيما تمرّ \"مارغا\" بأوقات عصيبة، وتعود \"ليديا\" إلى العمل، وتعرض \"آنجلس\" عليها فكرةً.",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71225,
+      "season": 4,
+      "episode": 2,
+      "netflix_episode_id": 81036437,
+      "nf_season": 4,
+      "nf_episode": 2,
+      "nf_title_en": "Chapter 26: Liberty",
+      "tmdb_name_en": "Chapter 26: Liberty",
+      "tmdb_air_date": "2019-08-09",
+      "ar_name": "فصل 26: الحرّيّة",
+      "ar_overview": "حين تبدأ \"كارلوتا\" باستعادة ذاكرتها تدريجيًا، تحاول صديقاتها إثبات براءتها، فيما تبدأ \"آنجلس\" بالتدريس، وتظهر عدوّة \"ليديا\" السابقة مجدّدًا.",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71225,
+      "season": 4,
+      "episode": 3,
+      "netflix_episode_id": 81036438,
+      "nf_season": 4,
+      "nf_episode": 3,
+      "nf_title_en": "Chapter 27: Justice",
+      "tmdb_name_en": "Chapter 27: Justice",
+      "tmdb_air_date": "2019-08-09",
+      "ar_name": "فصل 27: العدالة",
+      "ar_overview": "تتجادل \"ليديا\" و\"كارلوس\" حول علاج صديقهما \"فرانسيسكو\"، فيما يكتشف \"أوسكار\" أمرًا مروّعًا عن \"دولتسي\"، وتتعرّف \"مارغا\" إلى رئيسها بشكل أفضل.",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71225,
+      "season": 4,
+      "episode": 4,
+      "netflix_episode_id": 81036439,
+      "nf_season": 4,
+      "nf_episode": 4,
+      "nf_title_en": "Chapter 28: Fear",
+      "tmdb_name_en": "Chapter 28: Fear",
+      "tmdb_air_date": "2019-08-09",
+      "ar_name": "فصل 28: الخوف",
+      "ar_overview": "يشرع \"أوسكار\" بتزوير الأدلة لإخراج \"كارلوتا\" من السجن، إذ يبدو مستقبلها محفوفًا بالمخاطر، فيما يمنح طبيب آخر \"ليديا\" بصيصًا من الأمل.",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71225,
+      "season": 4,
+      "episode": 5,
+      "netflix_episode_id": 81036440,
+      "nf_season": 4,
+      "nf_episode": 5,
+      "nf_title_en": "Chapter 29: Life",
+      "tmdb_name_en": "Chapter 29: Life",
+      "tmdb_air_date": "2019-08-09",
+      "ar_name": "فصل 29: الحياة",
+      "ar_overview": "يبدأ الأصدقاء في وضع خطة لإخراج \"أوسكار\" من السجن، بينما تلجأ \"مارغا\" إلى \"بابلو\" طلبًا للمساعدة، ويتفاجأ \"كارلوس\" من حالة صديقه الصحّيّة.",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71225,
+      "season": 4,
+      "episode": 6,
+      "netflix_episode_id": 81036441,
+      "nf_season": 4,
+      "nf_episode": 6,
+      "nf_title_en": "Chapter 30: Doubt",
+      "tmdb_name_en": "Chapter 30: Doubt",
+      "tmdb_air_date": "2019-08-09",
+      "ar_name": "فصل 30: الشكّ",
+      "ar_overview": "تدبّر \"كارمن\" حيلة ماكرة، بينما يستمرّ \"كارلوس\" في إخفاء الحقيقة عن \"ليديا\"، وتستميت \"كارلوتا\" للهرب من أسرها... فهل تتمكّن من ذلك؟",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71225,
+      "season": 4,
+      "episode": 7,
+      "netflix_episode_id": 81036442,
+      "nf_season": 4,
+      "nf_episode": 7,
+      "nf_title_en": "Chapter 31: Happiness",
+      "tmdb_name_en": "Chapter 31: Happiness",
+      "tmdb_air_date": "2019-08-09",
+      "ar_name": "فصل 31: السعادة",
+      "ar_overview": "تُربك خيانة \"كارلوس\" \"ليديا\" كثيرًا وتجرحها، ويُجنَّد حليف غير متوقّع في محاولة لتحرير \"أوسكار\"، فيما تبدأ \"كارمن\" بجني ثمار خطّتها.",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71225,
+      "season": 4,
+      "episode": 8,
+      "netflix_episode_id": 81036443,
+      "nf_season": 4,
+      "nf_episode": 8,
+      "nf_title_en": "Chapter 32: Luck",
+      "tmdb_name_en": "Chapter 32: Luck",
+      "tmdb_air_date": "2019-08-09",
+      "ar_name": "فصل 32: الحظّ",
+      "ar_overview": "يواجه الفريق عواقب غير متوقعة عند بدء تنفيذ خطة الهروب من السجن، وتتّخذ \"ليديا\" قرارًا مؤلمًا في سبيل حماية طفلتها \"إيفا\"... فما هو؟",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71225,
+      "season": 5,
+      "episode": 1,
+      "netflix_episode_id": 81005032,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Chapter 33: War",
+      "tmdb_name_en": "Chapter 33: War",
+      "tmdb_air_date": "2020-02-14",
+      "ar_name": "فصل 33: الحرب",
+      "ar_overview": "تغادر \"ليديا\" \"نيويورك\" وتعود إلى \"مدريد\" بحثًا عن \"صوفيا\" التي هربت للانضمام إلى \"الجمهوريين\" إبّان الحرب الأهلية الإسبانية... فهل تجدها؟",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71225,
+      "season": 5,
+      "episode": 2,
+      "netflix_episode_id": 81036428,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Chapter 34: Hate",
+      "tmdb_name_en": "Chapter 34: Hate",
+      "tmdb_air_date": "2020-02-14",
+      "ar_name": "فصل 34: الكراهية",
+      "ar_overview": "تحصل \"ليديا\" على مساعدة أصدقائها القدامى والجدد لإجبار \"كارلوس\" على استدعاء \"صوفيا\" من الجبهة، ويبحث \"بابلو\" عن طريقة للتهرّب من الخدمة.",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71225,
+      "season": 5,
+      "episode": 3,
+      "netflix_episode_id": 81036429,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Chapter 35: Courage",
+      "tmdb_name_en": "Chapter 35: Courage",
+      "tmdb_air_date": "2020-02-14",
+      "ar_name": "فصل 35: الشجاعة",
+      "ar_overview": "تخاطر \"كارلوتا\" و\"أوسكار\" بنزاهتهما الصحفية مقابل مساعدة \"ليديا\" في أمر \"صوفيا\"، بينما تُصاب \"مارغا\" بوعكة أثناء تأدية مهمّة خطيرة.",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71225,
+      "season": 5,
+      "episode": 4,
+      "netflix_episode_id": 81036430,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Chapter 36: Control",
+      "tmdb_name_en": "Chapter 36: Control",
+      "tmdb_air_date": "2020-02-14",
+      "ar_name": "فصل 36: السيطرة",
+      "ar_overview": "يواجه \"كارلوس\" و\"ليديا\" المتاعب في بحثهما عن \"صوفيا\"، وتزور \"كارلوتا\" الجبهة الغربية مع \"جيمس\" فيُصاب \"أوسكار\" بخيبة أمل، ويختفي \"بابلو\".",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71225,
+      "season": 5,
+      "episode": 5,
+      "netflix_episode_id": 81036431,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Chapter 37: Insanity",
+      "tmdb_name_en": "Chapter 37: Insanity",
+      "tmdb_air_date": "2020-02-14",
+      "ar_name": "فصل 37: الجنون",
+      "ar_overview": "حين تسقط \"مدريد\" في قبضة الجيش \"الوطني\"، تواجه \"ليديا\" ومعظم أصدقائها حزنًا ودمارًا يعمّان الأرجاء، مع عواقب بعيدة الأمد.",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71225,
+      "season": 5,
+      "episode": 6,
+      "netflix_episode_id": 81222268,
+      "nf_season": 2,
+      "nf_episode": 1,
+      "nf_title_en": "Chapter 38: Power",
+      "tmdb_name_en": "Chapter 38: Power",
+      "tmdb_air_date": "2020-07-03",
+      "ar_name": "فصل 38: السُّلطة",
+      "ar_overview": "تؤدي سلوكيات \"ليديا\" إلى وقوعها في مشاكل ضمن معسكر الاعتقال، وأثناء ذلك يخطط \"فرانسيسكو\" لإطلاق سراحها، وتأتمن \"مارغا\" \"إسيدرو\" على أسرارها.",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71225,
+      "season": 5,
+      "episode": 7,
+      "netflix_episode_id": 81222269,
+      "nf_season": 2,
+      "nf_episode": 2,
+      "nf_title_en": "Chapter 39: Patience",
+      "tmdb_name_en": "Chapter 39: Patience",
+      "tmdb_air_date": "2020-07-03",
+      "ar_name": "فصل 39: الصبر",
+      "ar_overview": "تستميت \"ليديا\" لإنقاذ صديقتها السجينة، وتكشف \"إيليسا\" ما حدث لـ\"كارلوس\"، وتعرف \"مارغا\" مَن خانها، وتستهدف \"كارمن\" شخصين عزيزين على \"ليديا\".",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71225,
+      "season": 5,
+      "episode": 8,
+      "netflix_episode_id": 81222270,
+      "nf_season": 2,
+      "nf_episode": 3,
+      "nf_title_en": "Chapter 40: Pain",
+      "tmdb_name_en": "Chapter 40: Pain",
+      "tmdb_air_date": "2020-07-03",
+      "ar_name": "فصل 40: الألم",
+      "ar_overview": "تكشف \"إيليسا\" عن سرّ يثير الدهشة حين يتعرّض مزيد من أصدقاء \"ليديا\" للخطر، وتلجأ \"صوفيا\" إلى صديق قديم ليساعدها في حماية السجينات من \"كارمن\".",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71225,
+      "season": 5,
+      "episode": 9,
+      "netflix_episode_id": 81222271,
+      "nf_season": 2,
+      "nf_episode": 4,
+      "nf_title_en": "Chapter 41: Defeat",
+      "tmdb_name_en": "Chapter 41: Defeat",
+      "tmdb_air_date": "2020-07-03",
+      "ar_name": "فصل 41: الهزيمة",
+      "ar_overview": "بينما تحاول \"ليديا\" إطلاق سراح جميع سجناء معسكر اعتقال النساء، يظهر فجأة مَن يسعى إلى أقسى انتقام، فيتحالف معها ويساعدها في تنفيذ خطّتها.",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 71225,
+      "season": 5,
+      "episode": 10,
+      "netflix_episode_id": 81222272,
+      "nf_season": 2,
+      "nf_episode": 5,
+      "nf_title_en": "Chapter 42: The End",
+      "tmdb_name_en": "Chapter 42: The End",
+      "tmdb_air_date": "2020-07-03",
+      "ar_name": "فصل 42: النهاية",
+      "ar_overview": "حين تتعرّض المرحلة الأخيرة من خطّة الهروب للتهديد، تتّخذ \"ليديا\" و\"كارلوتا\" و\"مارغا\" و\"أوسكار\" قرارًا بالغ الأهمية.",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "queen-81314938",
+  "netflix_id": "81314938",
+  "netflix_title_en": "Queen",
+  "netflix_title_ar": "",
+  "tmdb_tv": 130950,
+  "tmdb_name": "Queen",
+  "tmdb_popularity": 3.1022,
+  "tmdb_genres": [
+    "Drama"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:08:26+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 0,
+    "disagree": 0,
+    "comparable": 0,
+    "pairs": 4,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 4,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 4,
+    "mapped": 4
+  },
+  "entries": [
+    {
+      "tmdb_tv": 130950,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81387430,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Episode 1",
+      "tmdb_name_en": "Episode 1",
+      "tmdb_air_date": "2022-06-23",
+      "ar_name": "",
+      "ar_overview": "يعتزم \"سيلفيستر\" إغلاق مشروعه والتقاعد في جنوب \"فرنسا\"، لكنّ رسالة غير متوقعة من حفيدته تدعوه إلى العودة للوطن.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 130950,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81387431,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Episode 2",
+      "tmdb_name_en": "Episode 2",
+      "tmdb_air_date": "2022-06-23",
+      "ar_name": "",
+      "ar_overview": "تتعافى \"فيولا\" من الجراحة، بينما ينتقل \"سيلفيستر\" للعيش مع حفيدته... ويصعب على \"إيزا\" إخبار \"داريك\" و\"ماريك\" بأمر حملها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 130950,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81387432,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Episode 3",
+      "tmdb_name_en": "Episode 3",
+      "tmdb_air_date": "2022-06-23",
+      "ar_name": "",
+      "ar_overview": "يهزّ البلدة حادث منجم، مؤديًا إلى احتجاز \"ماريك\" و\"داريك\" تحت الأرض... وتعرف \"فيولا\" عن حمل \"إيزا\" وشخصية الدراغ كوين الخاصة بـ\"سيلفيستر\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 130950,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81387433,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Episode 4",
+      "tmdb_name_en": "Episode 4",
+      "tmdb_air_date": "2022-06-23",
+      "ar_name": "",
+      "ar_overview": "تنظّم \"فيولا\" و\"سيلفيستر\" و\"كورانتا\" حدثًا خيريًّا لجمع التبرعات لعائلات عمّال المناجم، وتتصالح \"إيزا\" مع خسارتها وتتواصل مجددًا مع \"داريك\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    }
+  ]
+}

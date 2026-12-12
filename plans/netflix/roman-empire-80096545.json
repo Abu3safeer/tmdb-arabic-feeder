@@ -1,0 +1,308 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "roman-empire-80096545",
+  "netflix_id": "80096545",
+  "netflix_title_en": "Roman Empire",
+  "netflix_title_ar": "",
+  "tmdb_tv": 68708,
+  "tmdb_name": "Roman Empire",
+  "tmdb_popularity": 8.004,
+  "tmdb_genres": [
+    "Drama",
+    "Documentary"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:05:06+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 15,
+    "disagree": 0,
+    "comparable": 15,
+    "pairs": 15,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 15,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 15,
+    "mapped": 15
+  },
+  "entries": [
+    {
+      "tmdb_tv": 68708,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 80096032,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Born in the Purple",
+      "tmdb_name_en": "Born in the Purple",
+      "tmdb_air_date": "2016-11-11",
+      "ar_name": "الولادة في أثناء حكم الآباء",
+      "ar_overview": "أثناء حربه مع عدو عنيد في ألمانيا، يدرب \"ماركوس أوريليوس\" ابنه الفاسد \"كومودوس\" لِيخلفه، بينما تنمو الشائعات والمكائد مجددًا في روما.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 68708,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 80096033,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "The Making of an Emperor",
+      "tmdb_name_en": "The Making of an Emperor",
+      "tmdb_air_date": "2016-11-11",
+      "ar_name": "إعداد إمبراطور",
+      "ar_overview": "تشن القبائل الجرمانية هجومها بينما يقع \"ماركوس أوريليوس\" فريسة للمرض تاركًا الإمبراطور المتشكك \"كومودوس\" يواصل حربًا لا تستهويه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 68708,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 80096034,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Enemy of the Senate",
+      "tmdb_name_en": "Enemy of the Senate",
+      "tmdb_air_date": "2016-11-11",
+      "ar_name": "عدو مجلس الشيوخ",
+      "ar_overview": "يجلس الإمبراطور الجديد \"كومودوس\" على عرش روما لكن لا يدعم الجميع اعتلاءه العرش. ومن بين أولئك المتآمرين ضده: شقيقته الكبرى \"لوسيلا\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 68708,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 80096035,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Rome is Burning",
+      "tmdb_name_en": "Rome is Burning",
+      "tmdb_air_date": "2016-11-11",
+      "ar_name": "روما تحترق",
+      "ar_overview": "يهزم \"كومودوس\" انقلاب شقيقته لكنه يترك الحكم، مفسحًا الطريق لآخرين يعززون من سلطتهم، بينما هو ينخرط في علاقة غرامية وينفي زوجته.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 68708,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 80096036,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Fight for Glory",
+      "tmdb_name_en": "Fight for Glory",
+      "tmdb_air_date": "2016-11-11",
+      "ar_name": "صراع من أجل المجد",
+      "ar_overview": "يؤدي نقص كارثي في الحبوب إلى فضح خيانة \"كليندر\" ويترك \"كومودوس\" منعزلًا، وذلك ما يلهمه التدرب ليصبح مُجالدًا في محاولة لتوحيد روما.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 68708,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 80096037,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "14 Days of Blood",
+      "tmdb_name_en": "14 Days Of Blood",
+      "tmdb_air_date": "2016-11-11",
+      "ar_name": "14 يومًا من الصراع الدمويّ",
+      "ar_overview": "تسلّط انتصارات الإمبراطور الدموية الضوء على الألعاب الإمبراطورية في الكولوسيوم، لكن إساءة استخدامه للسلطة تؤدي إلى خيانته مرة أخيرة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 68708,
+      "season": 2,
+      "episode": 1,
+      "netflix_episode_id": 80191195,
+      "nf_season": 2,
+      "nf_episode": 1,
+      "nf_title_en": "The Triumvirate",
+      "tmdb_name_en": "The Triumvirate",
+      "tmdb_air_date": "2018-07-27",
+      "ar_name": "السُلطة الثلاثيّة",
+      "ar_overview": "بعد صعود نجم \"قيصر\" لانتصاره في الحرب، فإنّ زيادة حدّة التوتّر بين أقوى رجلين في روما تخلق فرصة للمضيّ قُدمًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 68708,
+      "season": 2,
+      "episode": 2,
+      "netflix_episode_id": 80191196,
+      "nf_season": 2,
+      "nf_episode": 2,
+      "nf_title_en": "The Great Conqueror",
+      "tmdb_name_en": "The Great Conqueror",
+      "tmdb_air_date": "2018-07-27",
+      "ar_name": "الفاتح العظيم",
+      "ar_overview": "تزداد ثروة \"قيصر\" كعضو في السلطة الثلاثيّة، ولكنّ أساليبه الوحشيّة تصنع له أعداء يجبرونه على إعادة رسم صورته كفاتح عسكريّ.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 68708,
+      "season": 2,
+      "episode": 3,
+      "netflix_episode_id": 80191197,
+      "nf_season": 2,
+      "nf_episode": 3,
+      "nf_title_en": "Crossing the Rubicon",
+      "tmdb_name_en": "Crossing the Rubicon",
+      "tmdb_air_date": "2018-07-27",
+      "ar_name": "عبور الروبيكون",
+      "ar_overview": "يُكسب انتصار \"قيصر\" على \"غول\" بشقّ الأنفس ثقة الشعب الرومانيّ، لكنّه يقوده إلى مواجهة عسكريّة حاسمة مع مجلس الشيوخ وحليفه السابق \"بومبي\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 68708,
+      "season": 2,
+      "episode": 4,
+      "netflix_episode_id": 80191198,
+      "nf_season": 2,
+      "nf_episode": 4,
+      "nf_title_en": "Queen of the Nile",
+      "tmdb_name_en": "Queen of the Nile",
+      "tmdb_air_date": "2018-07-27",
+      "ar_name": "ملكة النيل",
+      "ar_overview": "بعد مطاردة \"بومبي\" إلى الإسكندرية، ينتصر \"قيصر\" في الحرب، وسرعان ما يصبح حليفًا قويًا جديدًا وحبيبًا لحاكمة مصر \"كليوباترا\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 68708,
+      "season": 2,
+      "episode": 5,
+      "netflix_episode_id": 80191199,
+      "nf_season": 2,
+      "nf_episode": 5,
+      "nf_title_en": "The Ides of March",
+      "tmdb_name_en": "The Ides of March",
+      "tmdb_air_date": "2018-07-27",
+      "ar_name": "اليوم المشؤوم",
+      "ar_overview": "تنال إصلاحات \"قيصر\" الإعجاب العام، لكنّ طموحاته الإمبراطورية تزعج مجلس الشيوخ، ويؤدّي اعتلال صحّته إلى تقويض سلطاته، ممّا يُشعل فتيل مؤامرة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 68708,
+      "season": 3,
+      "episode": 1,
+      "netflix_episode_id": 80191300,
+      "nf_season": 3,
+      "nf_episode": 1,
+      "nf_title_en": "The Rightful Heir",
+      "tmdb_name_en": "The Rightful Heir",
+      "tmdb_air_date": "2019-04-05",
+      "ar_name": "الوريث الشرعي",
+      "ar_overview": "بعد الموت الغامض لوالده المحبوب، يترعرع \"كاليغولا\" الصغير حائرًا في كنف عمّه الإمبراطور المستبدّ، \"تيبيريوس\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 68708,
+      "season": 3,
+      "episode": 2,
+      "netflix_episode_id": 80191301,
+      "nf_season": 3,
+      "nf_episode": 2,
+      "nf_title_en": "A New Hope",
+      "tmdb_name_en": "A New Hope",
+      "tmdb_air_date": "2019-04-05",
+      "ar_name": "أمل جديد",
+      "ar_overview": "بموت \"تيبيريوس\"، تتاح الفرصة أمام \"كاليغولا\" لاعتلاء العرش كإمبراطور جديد لـ\"روما\"، وهو منصب برع فيه بدايةً... حتّى أصابه مرض جعله مضطربًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 68708,
+      "season": 3,
+      "episode": 3,
+      "netflix_episode_id": 80191302,
+      "nf_season": 3,
+      "nf_episode": 3,
+      "nf_title_en": "In Search of an Heir",
+      "tmdb_name_en": "In Search of an Heir",
+      "tmdb_air_date": "2019-04-05",
+      "ar_name": "البحث عن وريث",
+      "ar_overview": "لشعوره بالضعف دون وريث، يقرّر \"كاليغولا\" الحفاظ على العرش بطفل من الدمّ الملكيّ، لذا يتورّط في علاقات حميميّة مع شقيقاته الثلاث.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 68708,
+      "season": 3,
+      "episode": 4,
+      "netflix_episode_id": 80191303,
+      "nf_season": 3,
+      "nf_episode": 4,
+      "nf_title_en": "Descent into Madness",
+      "tmdb_name_en": "Descent into Madness",
+      "tmdb_air_date": "2019-04-05",
+      "ar_name": "الانحدار نحو الجنون",
+      "ar_overview": "تتسبّب حالة جنون العظمة والفجور المتفاقمة لدى \"كاليغولا\" في سفك الدماء وهدر الأموال، فتنقلب عليه \"روما\" ومجلس الشيوخ، حتّى حلفاؤه السابقون.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

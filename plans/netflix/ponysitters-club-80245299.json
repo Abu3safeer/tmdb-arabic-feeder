@@ -1,0 +1,398 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "ponysitters-club-80245299",
+  "netflix_id": "80245299",
+  "netflix_title_en": "Ponysitters Club",
+  "netflix_title_ar": "",
+  "tmdb_tv": 79892,
+  "tmdb_name": "Ponysitters Club",
+  "tmdb_popularity": 3.7892,
+  "tmdb_genres": [
+    "Kids",
+    "Family"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:06:35+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 20,
+    "disagree": 0,
+    "comparable": 20,
+    "pairs": 20,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 20,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 20,
+    "mapped": 20
+  },
+  "entries": [
+    {
+      "tmdb_tv": 79892,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 80245712,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Ponysitters Club",
+      "tmdb_name_en": "The Ponysitters Club",
+      "tmdb_air_date": "2018-08-10",
+      "ar_name": "نادي جلساء الأمهار",
+      "ar_overview": "بعد وصول حصان غامض إلى المزرعة، تضع \"سكاي\" خطةً مع \"أوليفيا\" و\"إيثان\" و\"تريش\" لمساعدته.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 79892,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 80989957,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Minnie Mayhem",
+      "tmdb_name_en": "Minnie Mayhem",
+      "tmdb_air_date": "2018-08-10",
+      "ar_name": "فوضى ميني",
+      "ar_overview": "تستقبل مزرعة \"ريسكيو\" ضيفةً جديدةً فاتنةً، وتستعدّ \"سكاي\" وأصدقاؤها لحفل جمع تبرّعات خاصّ، وتتزيّن \"شيلبي\" لتصوير مقطع فيديو.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 79892,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 80989958,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Special Connections",
+      "tmdb_name_en": "Special Connections",
+      "tmdb_air_date": "2018-08-10",
+      "ar_name": "علاقات خاصة",
+      "ar_overview": "تواجه \"أوليفيا\" مخاوفها عندما يصل بعض الضيوف المخيفين الزاحفين إلى المزرعة، وتعود \"إيزابيلا\" وتشارك مهارتها الفريدة مع مُهر جديد.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 79892,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 80989959,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "BFFs",
+      "tmdb_name_en": "BFFs",
+      "tmdb_air_date": "2018-08-10",
+      "ar_name": "أعز الأصدقاء",
+      "ar_overview": "تصل عميلة جديدة لافتة للأنظار إلى المزرعة، بينما تستثير \"إيزابيلا\" غضب البعض، ويُشارك الجدّ الآخرين بقصة مؤثّرة من ماضيه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 79892,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 80989960,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Pony Ride",
+      "tmdb_name_en": "Pony Ride",
+      "tmdb_air_date": "2018-08-10",
+      "ar_name": "ركن امتطاء الأمهار",
+      "ar_overview": "تستعدّ \"سكاي\" وأصدقاؤها لخوض مُهمّة بالغة السريّة في المعرض المحلي... ممّا يثير استياء \"شيلبي\" شديدة الفضول.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 79892,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 80989961,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "Teamwork Trouble",
+      "tmdb_name_en": "Teamwork Trouble",
+      "tmdb_air_date": "2018-08-10",
+      "ar_name": "مشكلة العمل في فريق",
+      "ar_overview": "يُكافح جلساء الأمهار للوفاء بمتطلّبات المزرعة. أمّاعلى صعيد آخر، فتلتقي \"سكاي\" مصادفةً بأحد المحليّين الخطرين.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 79892,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 80989962,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "Fire Scare",
+      "tmdb_name_en": "Fire Scare",
+      "tmdb_air_date": "2018-08-10",
+      "ar_name": "ذعر من الحريق",
+      "ar_overview": "عندما تشبّ النيران في مخيّم قريب، تعمل \"بيلي\" و\"سكاي\" وباقي الرّفاق على تحويل مزرعة \"ريسكيو\" إلى ملاذ آمن للمحتاجين.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 79892,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 80989963,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "Riding School",
+      "tmdb_name_en": "Riding School",
+      "tmdb_air_date": "2018-08-10",
+      "ar_name": "مدرسة امتطاء الخيول",
+      "ar_overview": "تفصح \"شيلبي\" عن بعض الأخبار المثيرة، ولكن سرعان ما تنطفئ جذوة هذه الإثارة. ويكشف الجدّ و\"تريش\" عن مفاجأة لطيفة جدًّا في الحظيرة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 79892,
+      "season": 1,
+      "episode": 9,
+      "netflix_episode_id": 80989964,
+      "nf_season": 1,
+      "nf_episode": 9,
+      "nf_title_en": "Pony Blues",
+      "tmdb_name_en": "Pony Blues",
+      "tmdb_air_date": "2018-08-10",
+      "ar_name": "حزن على فراق بلو",
+      "ar_overview": "تُحقّق \"سكاي\" و\"شيلبي\" في \"عملية اختطاف حصان\" غامضة، ويبحث \"إيثان\" و\"أوليفيا\" عن حيوان أليف مفقود. أما \"بيلي\"، فتتورّط في مطاردة كلب برّيّ.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 79892,
+      "season": 1,
+      "episode": 10,
+      "netflix_episode_id": 80989965,
+      "nf_season": 1,
+      "nf_episode": 10,
+      "nf_title_en": "Kyle's Pony",
+      "tmdb_name_en": "Kyle's Pony",
+      "tmdb_air_date": "2018-08-10",
+      "ar_name": "مهر كايل",
+      "ar_overview": "بينما ترحّب \"أوليفيا\" بضيف مُميّز في المزرعة، يتكاتف جلساء الأمهار لإنقاذ حفل كبير من كارثة هائلة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 79892,
+      "season": 2,
+      "episode": 1,
+      "netflix_episode_id": 80989969,
+      "nf_season": 2,
+      "nf_episode": 1,
+      "nf_title_en": "Recipe for Success",
+      "tmdb_name_en": "Recipe for Success",
+      "tmdb_air_date": "2018-11-16",
+      "ar_name": "وصفة النجاح",
+      "ar_overview": "فيما يساعد \"إيثان\" حصانًا جديدًا مميّزًا، تُحسن \"بيلي\" استغلال كارثة خبز الكعكة... فيما تتعلّم \"أوليفيا\" درسًا قيّمًا عن العمل الجماعيّ.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 79892,
+      "season": 2,
+      "episode": 2,
+      "netflix_episode_id": 80989970,
+      "nf_season": 2,
+      "nf_episode": 2,
+      "nf_title_en": "A League of Their Own",
+      "tmdb_name_en": "A League of Thier Own",
+      "tmdb_air_date": "2018-11-16",
+      "ar_name": "الدوري الخاص",
+      "ar_overview": "تُنظّم \"سكاي\" حفل جمع تبرّعات في مركز البولينغ، وتُسهم \"تريش\" بفكرة تثير الحماسة، ويُعاود الجدّ الاتّصال بمجموعة قديمة من الأصدقاء.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 79892,
+      "season": 2,
+      "episode": 3,
+      "netflix_episode_id": 80989971,
+      "nf_season": 2,
+      "nf_episode": 3,
+      "nf_title_en": "Miss Hilda Said So",
+      "tmdb_name_en": "Miss Hilda Said So",
+      "tmdb_air_date": "2018-11-16",
+      "ar_name": "الآنسة \"هيلدا\" قالت ذلك",
+      "ar_overview": "تُرحّب مزرعة \"ريسكيو\" بضيفة مشهورة، وتؤسّس \"أوليفيا\" و\"إيزابيلا\" مشروعًا جديدًا رائعًا، بينما تحظى \"سكاي\" و\"شيلبي\" و\"تريش\" بفرصة مُثيرة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 79892,
+      "season": 2,
+      "episode": 4,
+      "netflix_episode_id": 80989972,
+      "nf_season": 2,
+      "nf_episode": 4,
+      "nf_title_en": "Talent Show",
+      "tmdb_name_en": "Talent Show",
+      "tmdb_air_date": "2018-11-16",
+      "ar_name": "عرض المواهب",
+      "ar_overview": "تتولّى \"أوليفيا\" قيادة إنتاج باهر ومُثير، وتتعلّم \"تريش\" درسًا عن الثقة بالنّفس، بينما تتعاون \"سكاي\" والجدّ لحلّ مشكلة طارئة تخصّ المُهرة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 79892,
+      "season": 2,
+      "episode": 5,
+      "netflix_episode_id": 80989973,
+      "nf_season": 2,
+      "nf_episode": 5,
+      "nf_title_en": "Pet Adoption Day",
+      "tmdb_name_en": "Pet Adoption Day",
+      "tmdb_air_date": "2018-11-16",
+      "ar_name": "يوم تبنّي الحيوانات",
+      "ar_overview": "بينما يُنظّم \"جلساء الأمهار\" حملة لتبنّي الحيوانات، يتواصل \"كايل\" مع جرذ لطيف واستثنائيّ، وتدعو \"سكاي\" صديقًا جديدًا إلى مزرعة \"ريسكيو\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 79892,
+      "season": 2,
+      "episode": 6,
+      "netflix_episode_id": 80989974,
+      "nf_season": 2,
+      "nf_episode": 6,
+      "nf_title_en": "A Pony Sitter Holiday",
+      "tmdb_name_en": "A Pony Sitter Holiday",
+      "tmdb_air_date": "2018-11-16",
+      "ar_name": "عطلة جلساء الأمهار",
+      "ar_overview": "تستحضر \"سكاي\" والرفاق الرُوح المرحة والسعيدة في منزل العطلة المفتوح والفريد من نوعه... ولكنّ عاصفة شتويّة تُهدّد بإفساد المرح.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 79892,
+      "season": 2,
+      "episode": 7,
+      "netflix_episode_id": 80989975,
+      "nf_season": 2,
+      "nf_episode": 7,
+      "nf_title_en": "Spooky Story",
+      "tmdb_name_en": "Spooky Story",
+      "tmdb_air_date": "2018-11-16",
+      "ar_name": "قصّة مُخيفة",
+      "ar_overview": "تُخيّم حالة من الخوف على مزرعة \"ريسكيو\" عندما يوظّف الجدّ الفريق لتنفيذ مشروع موسميّ، وتروي \"بيلي\" لـ\"سكاي\" و\"أوليفيا\" قصّة عن الأشباح.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 79892,
+      "season": 2,
+      "episode": 8,
+      "netflix_episode_id": 80989976,
+      "nf_season": 2,
+      "nf_episode": 8,
+      "nf_title_en": "Costume Party",
+      "tmdb_name_en": "Costume Party",
+      "tmdb_air_date": "2018-11-16",
+      "ar_name": "حفل الأزياء التنكّريّة",
+      "ar_overview": "يُجهّز \"جلساء الأمهار\" أفضل أزيائهم التنكّريّة وأكثرها جرأةً لحفل الهالووين الرّاقص، وتتحرّى \"سكاي\" لغزًا مُثيرًا مُرعبًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 79892,
+      "season": 2,
+      "episode": 9,
+      "netflix_episode_id": 80989977,
+      "nf_season": 2,
+      "nf_episode": 9,
+      "nf_title_en": "Skye's A Vet",
+      "tmdb_name_en": "Skye's A Vet",
+      "tmdb_air_date": "2018-11-16",
+      "ar_name": "سكاي طبيبة بيطريّة",
+      "ar_overview": "فيما تستكشف \"تريش\" شغفًا يثير التحدّي، يحظى \"سبيدي\" بيوم حافل في المزرعة، وتبرع \"أوليفيا\" و\"إيزابيلا\" و\"إيثان\" في أداء فنّيّ باسم الصداقة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 79892,
+      "season": 2,
+      "episode": 10,
+      "netflix_episode_id": 80989978,
+      "nf_season": 2,
+      "nf_episode": 10,
+      "nf_title_en": "Spring Time Foal",
+      "tmdb_name_en": "Spring Time Foal",
+      "tmdb_air_date": "2018-11-16",
+      "ar_name": "مهرة فصل الرّبيع",
+      "ar_overview": "يرعى \"جلساء الأمهار\" مجموعة بطّ مُشاكسة، بينما تنتظر مزرعة \"ريسكيو\" وصول أحدث أمهارها وألطفها، وتساعد \"شيلبي\" والدتها في مواجهة مخاوفها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

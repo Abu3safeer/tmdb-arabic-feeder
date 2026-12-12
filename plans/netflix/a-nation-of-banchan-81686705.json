@@ -1,0 +1,71 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "a-nation-of-banchan-81686705",
+  "netflix_id": "81686705",
+  "netflix_title_en": "A Nation of Banchan",
+  "netflix_title_ar": "",
+  "tmdb_tv": 233881,
+  "tmdb_name": "A Nation of Banchan",
+  "tmdb_popularity": 1.1114,
+  "tmdb_genres": [
+    "Documentary"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:10:07+00:00",
+  "show_match": {
+    "how": "search",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 0,
+    "disagree": 0,
+    "comparable": 0,
+    "pairs": 2,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 2,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 2,
+    "mapped": 2
+  },
+  "entries": [
+    {
+      "tmdb_tv": 233881,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81686708,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Episode 1",
+      "tmdb_name_en": "Episode 1",
+      "tmdb_air_date": "2023-10-08",
+      "ar_name": "",
+      "ar_overview": "يستكشف \"هاه يونغ مان\" و\"ريو سو يونغ\" و\"ميمي\" المائدة الكورية المثالية، وينغمسون في مذاق الأرز والأطباق الجانبية واللفائف وطبق البيبيمباب واللحوم المدخّنة وغيرها الكثير.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 233881,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81686709,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Episode 2",
+      "tmdb_name_en": "Episode 2",
+      "tmdb_air_date": "2023-10-15",
+      "ar_name": "",
+      "ar_overview": "يجد هؤلاء الثلاثة الجمال والفخر في الأطباق الموسمية حين ينعمون بوجبة متنوعة من محار وخضراوات وأطعمة هلامية وفطر ومأكولات بحرية وغيرها من مأكولات مطهوة داخل أعواد الخيزران.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    }
+  ]
+}

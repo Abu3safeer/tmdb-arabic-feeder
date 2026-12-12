@@ -1,0 +1,398 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "the-rain-80154610",
+  "netflix_id": "80154610",
+  "netflix_title_en": "The Rain",
+  "netflix_title_ar": "",
+  "tmdb_tv": 76719,
+  "tmdb_name": "The Rain",
+  "tmdb_popularity": 13.1527,
+  "tmdb_genres": [
+    "Sci-Fi & Fantasy",
+    "Drama"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:05:27+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 20,
+    "disagree": 0,
+    "comparable": 20,
+    "pairs": 20,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 20,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 20,
+    "mapped": 20
+  },
+  "entries": [
+    {
+      "tmdb_tv": 76719,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 80154735,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Stay Inside",
+      "tmdb_name_en": "Stay Inside",
+      "tmdb_air_date": "2018-05-04",
+      "ar_name": "لا تبارحوا منازلكم",
+      "ar_overview": "يُجبر فيروس قاتل ينتشر من جرّاء هطول الأمطار كل من الشقيقين \"سيمون\" و\"راسموس\" على اللجوء إلى مخبأ تحت الأرض، حيث ينفصلان عن والدهما العالِم.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 76719,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 80154736,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Stay Together",
+      "tmdb_name_en": "Stay Together",
+      "tmdb_air_date": "2018-05-04",
+      "ar_name": "البقاء معًا",
+      "ar_overview": "بعد ستّ سنوات من العزلة، يصادف كلّ من \"سيمون\" و\"راسموس\" ناجين آخرين... وللبقاء على قيد الحياة، يتعيّن على \"سيمون\" أن تثبت جدواها للجماعة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 76719,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 80154737,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Avoid the City",
+      "tmdb_name_en": "Avoid the City",
+      "tmdb_air_date": "2018-05-04",
+      "ar_name": "تجنّبوا المدينة",
+      "ar_overview": "تنطلق \"سيمون\" والآخرون إلى مقرّ \"أبولون\" في \"السويد\"، ولكن رحلتهم عبر \"كوبنهاغن\" محفوفة بالمخاطر.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 76719,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 80154738,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Trust No One",
+      "tmdb_name_en": "Trust No One",
+      "tmdb_air_date": "2018-05-04",
+      "ar_name": "لا تثق بأحد",
+      "ar_overview": "تشتعل الغيرة داخل \"مارتن\" و\"بياتريس\"، وتلتقي \"سيمون\" و\"راسموس\" بطبيب له علاقة بوالدهما، فيما تطارد إحدى الذكريات \"جين\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 76719,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 80154739,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Have Faith",
+      "tmdb_name_en": "Have Faith",
+      "tmdb_air_date": "2018-05-04",
+      "ar_name": "التحلّي بالإيمان",
+      "ar_overview": "بعد أن تاهت الجماعة في الغابة، تعثر مصادفة على أحد القصور. أمّا المقيمون فيه فيدعونهم لقضاء اللّيل، وتنشأ رابطة بين \"ليا\" وإحدى السّيدات.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 76719,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 80154740,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "Keep Your Friends Close",
+      "tmdb_name_en": "Keep Your Friends Close",
+      "tmdb_air_date": "2018-05-04",
+      "ar_name": "قرِّب أصدقاءك منك",
+      "ar_overview": "تتوطّد العلاقة بين \"راسموس\" و\"بياتريس\" بقضاء الوقت بمفردهما، ويكتشف الآخرون مخبأً جديدًا... وسرًا مزعجًا يكمن داخله.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 76719,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 80154741,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "Don't Talk to Strangers",
+      "tmdb_name_en": "Don't Talk to Strangers",
+      "tmdb_air_date": "2018-05-04",
+      "ar_name": "لا تتحدّث إلى الغرباء",
+      "ar_overview": "تحاول مجموعة من الغرباء المسلّحين انتزاع المعلومات من \"باتريك\"، فيما يبدأ \"راسموس\" في الانهيار في أعقاب اكتشاف مروّع.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 76719,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 80154742,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "Trust Your Instincts",
+      "tmdb_name_en": "Trust Your Instincts",
+      "tmdb_air_date": "2018-05-04",
+      "ar_name": "ثق بغرائزك",
+      "ar_overview": "تصل الجماعة إلى مقر \"أبولون\" حيث تكتشف \"سيمون\" حقائق مخيفة عن الفيروس وعن والدها و\"راسموس\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 76719,
+      "season": 2,
+      "episode": 1,
+      "netflix_episode_id": 80215445,
+      "nf_season": 2,
+      "nf_episode": 1,
+      "nf_title_en": "Avoid Contact",
+      "tmdb_name_en": "Avoid Contact",
+      "tmdb_air_date": "2019-05-17",
+      "ar_name": "تجنّبوا التلامس والاقتراب",
+      "ar_overview": "هربًا من جنود \"أبولون\"، يتّبع الفريق مجموعة إحداثيات للتوجه إلى قاعدة يعمل فيها علماء متمرّدون على تصنيع لقاح للفيروس... فالعدوى تعني الموت!",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 76719,
+      "season": 2,
+      "episode": 2,
+      "netflix_episode_id": 80215446,
+      "nf_season": 2,
+      "nf_episode": 2,
+      "nf_title_en": "The Truth Hurts",
+      "tmdb_name_en": "The Truth Hurts",
+      "tmdb_air_date": "2019-05-17",
+      "ar_name": "الحقيقة الموجِعَة",
+      "ar_overview": "يرافق \"مارتن\" \"سيمون\" في رحلة لاستعادة كمبيوتر والدها، فيما يعثر \"باتريك\" على غرفة خلفية مليئة بأجهزة غريبة داخل القاعدة... إنّ الواقع مؤلم.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 76719,
+      "season": 2,
+      "episode": 3,
+      "netflix_episode_id": 80215447,
+      "nf_season": 2,
+      "nf_episode": 3,
+      "nf_title_en": "Stay in Control",
+      "tmdb_name_en": "Stay in Control",
+      "tmdb_air_date": "2019-05-17",
+      "ar_name": "الإمساك بزمام الأمور",
+      "ar_overview": "بينما يُحاصر جنود \"أبولون\" القاعدة، تهرع \"سيمون\" للعثور على علاج، ويجذب سرّ \"راسموس\" \"سارة\" إلى صفّه... فهل سيُهدّد ذلك بتفريق شمل الفريق؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 76719,
+      "season": 2,
+      "episode": 4,
+      "netflix_episode_id": 80215448,
+      "nf_season": 2,
+      "nf_episode": 4,
+      "nf_title_en": "Save Yourself",
+      "tmdb_name_en": "Save Yourself",
+      "tmdb_air_date": "2019-05-17",
+      "ar_name": "أنقذ نفسك!",
+      "ar_overview": "تلاحق \"سيمون\" و\"مارتن\" و\"في\" \"راسموس\" و\"سارة\" اللذين تتوطد علاقتهما أثناء فرارهما، ويتوصّل \"باتريك\" لاكتشاف آخر، ويحاول \"جين\" مواساة \"ليا\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 76719,
+      "season": 2,
+      "episode": 5,
+      "netflix_episode_id": 80215449,
+      "nf_season": 2,
+      "nf_episode": 5,
+      "nf_title_en": "Keep It Together",
+      "tmdb_name_en": "Keep It Together",
+      "tmdb_air_date": "2019-05-17",
+      "ar_name": "حافِظ على هدوئك!",
+      "ar_overview": "تُراود \"راسموس\" كوابيس مخيفة، فيقرّر مصيره بيديه. وفيما تسوء حالة \"سارة\" الصحّيّة، يتشارك \"جين\" و\"ليا\" لحظةً عاطفيّةً... فأيّ مصير ينتظرهم؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 76719,
+      "season": 2,
+      "episode": 6,
+      "netflix_episode_id": 80215450,
+      "nf_season": 2,
+      "nf_episode": 6,
+      "nf_title_en": "Survival of the Fittest",
+      "tmdb_name_en": "Survival of the Fittest",
+      "tmdb_air_date": "2019-05-17",
+      "ar_name": "البقاء للأصلح",
+      "ar_overview": "في أعقاب مواجهتهما القاسية، يهرع \"مارتن\" و\"باتريك\" إلى القاعدة. وفي الوقت عينه، تخطّط ناجية يعتريها حزن بالغ للانتقام... فلمن ستُكتب النجاة؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 76719,
+      "season": 3,
+      "episode": 1,
+      "netflix_episode_id": 81007124,
+      "nf_season": 3,
+      "nf_episode": 1,
+      "nf_title_en": "Don't Give Up",
+      "tmdb_name_en": "Don't Give Up",
+      "tmdb_air_date": "2020-08-06",
+      "ar_name": "لا تستسلم!",
+      "ar_overview": "يخشى \"راسموس\"، الذي تؤرّقه الكوابيس، قواه التي اكتشفها حديثًا فيحبس نفسه طواعية داخل \"أبولون\"، بينما تغامر \"سيمون\" وتتجه إلى ما وراء الجدار.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 76719,
+      "season": 3,
+      "episode": 2,
+      "netflix_episode_id": 81007125,
+      "nf_season": 3,
+      "nf_episode": 2,
+      "nf_title_en": "Never Let Go",
+      "tmdb_name_en": "Never Let Go",
+      "tmdb_air_date": "2020-08-06",
+      "ar_name": "فرصة للنجاة",
+      "ar_overview": "تلتقي \"سيمون\" بأخ وأخت يعيشان خارج الشبكة. أمّا في \"أبولون\"، يفكّر \"باتريك\" و\"في\" مليًّا في خياراتهما، ويكتشف \"راسموس\" أمرًا مروعًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 76719,
+      "season": 3,
+      "episode": 3,
+      "netflix_episode_id": 81007126,
+      "nf_season": 3,
+      "nf_episode": 3,
+      "nf_title_en": "Stay Strong",
+      "tmdb_name_en": "Stay Strong",
+      "tmdb_air_date": "2020-08-06",
+      "ar_name": "التحلّي بالقوّة",
+      "ar_overview": "تمتنع \"سيمون\" عن المغادرة إلا إذا أعطاها \"دانييل\" عُصارة الزهرة، ويريد \"ستين\" اختبار نظرية \"في\" ويهدّد \"راسموس\" ليضمن تعاونه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 76719,
+      "season": 3,
+      "episode": 4,
+      "netflix_episode_id": 81007127,
+      "nf_season": 3,
+      "nf_episode": 4,
+      "nf_title_en": "Be the Change You Want in the World",
+      "tmdb_name_en": "Be the Change You Want in the World",
+      "tmdb_air_date": "2020-08-06",
+      "ar_name": "اختيار الإنسانية لعالم أفضل",
+      "ar_overview": "تقترب مجموعة \"سيمون\" من مخيم يخصّ شبابًا من الناجين، ويخرج تعطّش \"راسموس\" للسلطة عن السيطرة... ويغادر \"مارتن\" \"أبولون\" للبحث عن \"سيمون\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 76719,
+      "season": 3,
+      "episode": 5,
+      "netflix_episode_id": 80215451,
+      "nf_season": 3,
+      "nf_episode": 5,
+      "nf_title_en": "Love Yourself",
+      "tmdb_name_en": "Love Yourself",
+      "tmdb_air_date": "2020-08-06",
+      "ar_name": "تستحقّ نفسك الحبّ",
+      "ar_overview": "يصبح \"راسموس\" أكثر ضعفًا، فتشعر \"سارة\" بالقلق وتطلب مساعدة \"في\"، ويلتئم شمل \"مارتن\" و\"سيمون\" وينطلقان في رحلة طويلة للعودة إلى \"أبولون\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 76719,
+      "season": 3,
+      "episode": 6,
+      "netflix_episode_id": 80215452,
+      "nf_season": 3,
+      "nf_episode": 6,
+      "nf_title_en": "And This Too Shall Pass",
+      "tmdb_name_en": "And This Too Shall Pass",
+      "tmdb_air_date": "2020-08-06",
+      "ar_name": "كل الصعاب ستزول",
+      "ar_overview": "يُسفر اكتشاف مفاجئ عن أمل جديد، ومع ذلك يتحتّم على \"سيمون\" والآخرين أن يعدّوا أنفسهم لمواجهة خطيرة فيما يضيّق \"راسموس\" الخناق عليهم.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

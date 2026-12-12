@@ -1,0 +1,146 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "the-sound-of-magic-81016276",
+  "netflix_id": "81016276",
+  "netflix_title_en": "The Sound of Magic",
+  "netflix_title_ar": "",
+  "tmdb_tv": 123349,
+  "tmdb_name": "The Sound of Magic",
+  "tmdb_popularity": 5.911,
+  "tmdb_genres": [
+    "Drama",
+    "Sci-Fi & Fantasy"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:06:57+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 6,
+    "disagree": 0,
+    "comparable": 6,
+    "pairs": 6,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 6,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 6,
+    "mapped": 6
+  },
+  "entries": [
+    {
+      "tmdb_tv": 123349,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81245432,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Do you... believe in magic?",
+      "tmdb_name_en": "Do You... Believe in Magic?",
+      "tmdb_air_date": "2022-05-06",
+      "ar_name": "هل… تؤمن بالسحر؟",
+      "ar_overview": "يستجيب \"ري يول\" لصرخة \"يون آيي\" الصامتة، حيث يظهر أمامها في وقت شدّتها ويجعلها تتساءل عمّا إذا كان ساحرًا حقًّا أم لا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 123349,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81245433,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Don't let me dream any longer",
+      "tmdb_name_en": "Don’t Let Me Dream Any Longer",
+      "tmdb_air_date": "2022-05-06",
+      "ar_name": "لا تدعني أحلم أكثر من ذلك",
+      "ar_overview": "تدخل \"بايك هانا\" مدينة الملاهي بكاميرا عازمة على كشف أسرار \"ري يول\" وتلتقط صورًا لـ\"آيي\" هناك، ويقوم \"نا إل ديونغ\" بدعوة \"آيي\" للدراسة معًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 123349,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81245434,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Merry-go-round",
+      "tmdb_name_en": "Merry-Go-Round",
+      "tmdb_air_date": "2022-05-06",
+      "ar_name": "لعبة الأحصنة الدوّارة",
+      "ar_overview": "يتّفق \"إل ديونغ\" و\"آيي\" على جعل حياة بعضهما أكثر سهولة، ويشكّ \"إل ديونغ\" في \"ري يول\"، فيتبع \"آيي\" سرًّا إلى دروس السحر التي تتلقّاها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 123349,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81245435,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Becoming an adult",
+      "tmdb_name_en": "Becoming an Adult",
+      "tmdb_air_date": "2022-05-06",
+      "ar_name": "بلوغ سنّ الرشد",
+      "ar_overview": "ينتاب \"إل ديونغ\" الشكّ في خياره، بينما تكتشف \"هانا\" لقطات مروّعة على كاميرا خفيّة في غرفة \"ري يول\"، وتشعر \"آيي\" بالراحة إثر لقائها المستقبل.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 123349,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 81245436,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Curse of asphalt",
+      "tmdb_name_en": "Curse of Asphalt",
+      "tmdb_air_date": "2022-05-06",
+      "ar_name": "لعنة الأسفلت",
+      "ar_overview": "تثير \"هانا\" غضب \"ري يول\" بسبب تطفّلها وبحثها في غرفته عن أدلّة، بينما تطرح الشرطة أسئلة على \"آيي\" بشأن شخص مشتبه به يرتدي عباءة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 123349,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 81245437,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "The last performance",
+      "tmdb_name_en": "The Last Performance",
+      "tmdb_air_date": "2022-05-06",
+      "ar_name": "العرض الأخير",
+      "ar_overview": "تعرف \"آيي\" و\"إل ديونغ\" عن ماضي \"مين هيوك ريو\" المؤلم عن طريق صديقة قديمة... ويختفي \"الساحر\" من غرفة التحقيق.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

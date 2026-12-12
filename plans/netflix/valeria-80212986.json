@@ -1,0 +1,578 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "valeria-80212986",
+  "netflix_id": "80212986",
+  "netflix_title_en": "Valeria",
+  "netflix_title_ar": "",
+  "tmdb_tv": 101918,
+  "tmdb_name": "Valeria",
+  "tmdb_popularity": 9.5743,
+  "tmdb_genres": [
+    "Comedy",
+    "Drama"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:06:05+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 25,
+    "disagree": 0,
+    "comparable": 25,
+    "pairs": 30,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 30,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 30,
+    "mapped": 30
+  },
+  "entries": [
+    {
+      "tmdb_tv": 101918,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81012643,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "The Impostor",
+      "tmdb_name_en": "The Impostor",
+      "tmdb_air_date": "2020-05-08",
+      "ar_name": "المنتحلة",
+      "ar_overview": "وسط صعوبة التأليف التي تواجهها واقتراب الموعد النهائي للتسليم، تلجأ \"فاليريا\" إلى صديقاتها لمساندتها وتلتقي برجل جذاب يثير اهتمامًا عاطفيًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 101918,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81012644,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Signs",
+      "tmdb_name_en": "Signs",
+      "tmdb_air_date": "2020-05-08",
+      "ar_name": "العلامات",
+      "ar_overview": "تُصاب \"فال\" بحالة إلهام، فتكتب المسودة الأولى لروايتها المثيرة وتتلقى الآراء عنها، ويبدأ \"آدري\" وظيفته الجديدة، وتُحبط \"لولا\" بسبب \"سيرخيو\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 101918,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81012645,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Alaska",
+      "tmdb_name_en": "Alaska",
+      "tmdb_air_date": "2020-05-08",
+      "ar_name": "ألاسكا",
+      "ar_overview": "فيما يزداد التوتر بين \"فال\" و\"آدري\"، ترافق \"فال\" \"فيكتور\" لزيارة معرض فني، وتُعاين \"كارمين\" شقة جديدة بصحبة مالكها المثير للاهتمام.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 101918,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81012646,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "The Pond",
+      "tmdb_name_en": "The Pond",
+      "tmdb_air_date": "2020-05-08",
+      "ar_name": "المستنقع",
+      "ar_overview": "يتعرف \"آدري\" إلى \"فيكتور\" وتستمتع \"نيريا\" بلقاء مجموعة جديدة من النساء، فيما ينشب خلاف بين \"فال\" وصديقاتها أثناء حفل التراب الصاخب لـ\"لولا\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 101918,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 81012647,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Mr Champi",
+      "tmdb_name_en": "Mr Champi",
+      "tmdb_air_date": "2020-05-08",
+      "ar_name": "السيد فطر",
+      "ar_overview": "تتوجّه \"فال\" إلى \"فالنسيا\" للاحتفال بعيد ميلاد أمّها ولتصفّي ذهنها بعد الأحداث التي وقعت في حفل \"لولا\"، لكن رحلتها لا تسير كما كان متوقّعًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 101918,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 81012648,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "My Garden Is Dry",
+      "tmdb_name_en": "My Garden Is Dry",
+      "tmdb_air_date": "2020-05-08",
+      "ar_name": "المشاعر الفياضة",
+      "ar_overview": "تُفصح \"لولا\" عن أمر ينجم عنه خلاف. أمّا \"فال\"، التي يشتعل حماسها تجاه كتابها، فتقابل محرّرتها مجددًا، وتنشأ مشاكل في تجمّع \"نيريا\" النسوي.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 101918,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 81012649,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "The Package",
+      "tmdb_name_en": "The Package",
+      "tmdb_air_date": "2020-05-08",
+      "ar_name": "الطرد",
+      "ar_overview": "يناقش \"فيكتور\" و\"فال\" مشاعرهما تجاه بعضهما بينما يقضيان اليوم معًا، فيما تواجه \"لولا\" أمها المجافية لها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 101918,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 81012650,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "Ellipsis",
+      "tmdb_name_en": "Ellipsis",
+      "tmdb_air_date": "2020-05-08",
+      "ar_name": "فوضى عارمة",
+      "ar_overview": "تدرك \"فال\" أمرًا بشأن علاقتها مع \"آدري\" بينما يُدرك \"فيكتور\" مدى أهميتها بالنسبة إليه، وتبوح \"نيريا\" بحقيقة تخصّها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 101918,
+      "season": 2,
+      "episode": 1,
+      "netflix_episode_id": 81222212,
+      "nf_season": 2,
+      "nf_episode": 1,
+      "nf_title_en": "Stop Running",
+      "tmdb_name_en": "Stop Running",
+      "tmdb_air_date": "2021-08-13",
+      "ar_name": "كفى هربًا",
+      "ar_overview": "تعود \"فال\" إلى \"مدريد\" وتتّخذ قرارين مهمّين بشأن حياتها المهنية والعاطفية، فيما تنفعل \"كارمن\" عند إخبار \"بورخا\" بتنافسهما على الوظيفة نفسها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 101918,
+      "season": 2,
+      "episode": 2,
+      "netflix_episode_id": 81222213,
+      "nf_season": 2,
+      "nf_episode": 2,
+      "nf_title_en": "If You Don't Know What to Do, Write",
+      "tmdb_name_en": "If You Don't Know What to Do, Write",
+      "tmdb_air_date": "2021-08-13",
+      "ar_name": "إن كنت لا تعرفين ماذا تفعلين، فاكتبي",
+      "ar_overview": "تمر \"فال\" بموقفين متناقضين يجمعان شملها بـ\"آدري\" و\"فيكتور\"، ويشتعل لهيب الحب حين تواجه \"نيريا\" منافِسة سابقة، وتتواصل \"لولا\" مع حبيب سابق.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 101918,
+      "season": 2,
+      "episode": 3,
+      "netflix_episode_id": 81222214,
+      "nf_season": 2,
+      "nf_episode": 3,
+      "nf_title_en": "A Book Isn't Just a Book",
+      "tmdb_name_en": "A Book Isn't Just a Book",
+      "tmdb_air_date": "2021-08-13",
+      "ar_name": "كتابك أكثر من مجرّد كتاب",
+      "ar_overview": "بينما يدعو \"فيكتور\" \"فال\" لزيارة أبويه، تشعر \"لولا\" بالحيرة بشأن \"سيرخيو\"، وتحقق \"كارمن\" تطورًا هامًا، ويُثار حنق \"نيريا\" في مقابلة عمل.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 101918,
+      "season": 2,
+      "episode": 4,
+      "netflix_episode_id": 81222215,
+      "nf_season": 2,
+      "nf_episode": 4,
+      "nf_title_en": "Exposed",
+      "tmdb_name_en": "Exposed",
+      "tmdb_air_date": "2021-08-13",
+      "ar_name": "عار",
+      "ar_overview": "تُفاجأ \"فال\" بموضوع معرض صور \"آدري\" المُقام حديثًا، وتقدّم \"كارمن\" فكرتها الخاصّة للحملة بعد أن توصلّت إلى اتّفاق مع \"بورخا\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 101918,
+      "season": 2,
+      "episode": 5,
+      "netflix_episode_id": 81222216,
+      "nf_season": 2,
+      "nf_episode": 5,
+      "nf_title_en": "Melt Down",
+      "tmdb_name_en": "Melt Down",
+      "tmdb_air_date": "2021-08-13",
+      "ar_name": "انصهار",
+      "ar_overview": "بعد مواجهة \"آدري\" لـ\"فال\" بشأن أحداث روايتها، تتحمّس الصديقات الأربع لمشاركة ما يسعينَ إلى تحقيقه في حياتهنّ.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 101918,
+      "season": 2,
+      "episode": 6,
+      "netflix_episode_id": 81222217,
+      "nf_season": 2,
+      "nf_episode": 6,
+      "nf_title_en": "Omelet Challenge",
+      "tmdb_name_en": "Omelet Challenge",
+      "tmdb_air_date": "2021-08-13",
+      "ar_name": "تحدّي العجّة",
+      "ar_overview": "تعاني \"فال\" من انقطاع حبل أفكارها وانعدام الأمان في علاقتها، وتختلف \"كارمن\" مع \"بورخا\" أثناء البحث عن شقّة، وتتّخذ \"نيريا\" قرارًا عاطفيًّا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 101918,
+      "season": 2,
+      "episode": 7,
+      "netflix_episode_id": 81222218,
+      "nf_season": 2,
+      "nf_episode": 7,
+      "nf_title_en": "Flicker",
+      "tmdb_name_en": "Flicker",
+      "tmdb_air_date": "2021-08-13",
+      "ar_name": "وميض",
+      "ar_overview": "تحتفل السيّدات بنجاح كتاب \"فال\" بإقامة حفل قراءة في شقّة \"لولا\"، فيما يساور القلق \"كارمن\" بسبب كذب \"بورخا\" عليها، وتقابل \"لولا\" والدتها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 101918,
+      "season": 2,
+      "episode": 8,
+      "netflix_episode_id": 81222219,
+      "nf_season": 2,
+      "nf_episode": 8,
+      "nf_title_en": "Reflection",
+      "tmdb_name_en": "Reflection",
+      "tmdb_air_date": "2021-08-13",
+      "ar_name": "انعكاس",
+      "ar_overview": "تفكّر \"فال\" في عنوان لتتمة كتابها، وتجد \"لولا\" مفاجأة في منزل \"فيكتور\"، وتحظى \"نيريا\" بعميل جديد، وتتوتّر الأمور بين \"كارمن\" ووالدة \"بورخا\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 101918,
+      "season": 3,
+      "episode": 1,
+      "netflix_episode_id": 81436742,
+      "nf_season": 3,
+      "nf_episode": 1,
+      "nf_title_en": "The Bachelorette Party",
+      "tmdb_name_en": "The Bachelorette Party",
+      "tmdb_air_date": "2023-06-02",
+      "ar_name": "حفل توديع العزوبية",
+      "ar_overview": "يعود اتفاق \"فال\" الجديد مع \"فيكتور\" بنتائج عكسية. ولم يكن التخطيط لحفل زفاف \"كارمن\" معقدًا فحسب... بل ورحلة حفل توديع العزوبية مع الجماعة بأكملها كذلك.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 101918,
+      "season": 3,
+      "episode": 2,
+      "netflix_episode_id": 81436752,
+      "nf_season": 3,
+      "nf_episode": 2,
+      "nf_title_en": "Balance",
+      "tmdb_name_en": "Balance",
+      "tmdb_air_date": "2023-06-02",
+      "ar_name": "توازن",
+      "ar_overview": "بينما تستعد \"فال\" للتحدث على خشبة المسرح، تعود \"نيريا\" مرة أخرى إلى مشهد المواعدة. وتؤخذ \"لولا\" على حين غرة بظهور شاب جديد... قد لا يكون علاقة عابرة في نهاية المطاف.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 101918,
+      "season": 3,
+      "episode": 3,
+      "netflix_episode_id": 81436753,
+      "nf_season": 3,
+      "nf_episode": 3,
+      "nf_title_en": "The End",
+      "tmdb_name_en": "The End",
+      "tmdb_air_date": "2023-06-02",
+      "ar_name": "النهاية",
+      "ar_overview": "ينطق \"فيكتور\" أخيرًا بالكلمات التي كانت \"فال\" تتوق لسماعها. وتتلقى \"كارمن\" أخبارًا رائعة، ولكنها تتخوّف من عدم قدرتها على تحقيق التوازن.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 101918,
+      "season": 3,
+      "episode": 4,
+      "netflix_episode_id": 81436754,
+      "nf_season": 3,
+      "nf_episode": 4,
+      "nf_title_en": "I Was There",
+      "tmdb_name_en": "I Was There",
+      "tmdb_air_date": "2023-06-02",
+      "ar_name": "كنت حاضرة",
+      "ar_overview": "تدفع إحدى المقالات الفتيات إلى الغوص في شريط الذكريات وسرد قصص الحب والخيبات بين المراهقات، مسلطة الضوء على تجاربهن المشتركة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 101918,
+      "season": 3,
+      "episode": 5,
+      "netflix_episode_id": 81436755,
+      "nf_season": 3,
+      "nf_episode": 5,
+      "nf_title_en": "Taste You",
+      "tmdb_name_en": "Taste You",
+      "tmdb_air_date": "2023-06-02",
+      "ar_name": "التلذذ بمذاقك",
+      "ar_overview": "يبعث \"برونو\" قصة مثيرة لـ\"فال\" تثير حماسها وشكوكها في الوقت نفسه. وتبوح \"لولا\" لـ\"راي\" بشأن الخلافات في علاقتها. فيما تجد \"نيريا\" أخيرًا شريكًا مناسبًا لها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 101918,
+      "season": 3,
+      "episode": 6,
+      "netflix_episode_id": 81436756,
+      "nf_season": 3,
+      "nf_episode": 6,
+      "nf_title_en": "The Word",
+      "tmdb_name_en": "The Word",
+      "tmdb_air_date": "2023-06-02",
+      "ar_name": "الكلمة",
+      "ar_overview": "يتحوّل موعد المجموعة مع طبيب النساء إلى جلسة اعتراف، وتنقل \"كارمن\" أخبارًا مهمة. فيما تذهب \"فال\" لزيارة \"برونو\" في \"أستورياس\" ويأخذ حبهما منعطفًا نحو... الاستقرار.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 101918,
+      "season": 3,
+      "episode": 7,
+      "netflix_episode_id": 81436757,
+      "nf_season": 3,
+      "nf_episode": 7,
+      "nf_title_en": "Getting Old",
+      "tmdb_name_en": "Getting Old",
+      "tmdb_air_date": "2023-06-02",
+      "ar_name": "التقدم في السن",
+      "ar_overview": "تواجه \"فال\" وقتًا عصيبًا مع \"برونو\" ووضوحه معها. وتلمّ حفلة عيد ميلاد \"لولا\" الثلاثين شمل بعض الأشخاص، فيما تُفرّق آخرين إلى الأبد.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 101918,
+      "season": 3,
+      "episode": 8,
+      "netflix_episode_id": 81436758,
+      "nf_season": 3,
+      "nf_episode": 8,
+      "nf_title_en": "The Decision",
+      "tmdb_name_en": "The Decision",
+      "tmdb_air_date": "2023-06-02",
+      "ar_name": "القرار",
+      "ar_overview": "تُنهي \"فال\" كتابة روايتها الثانية. ويحل يوم زفاف \"كارمن\" ويحمل في طياته فوضى عارمة، إذ تتهافت الفتيات في الوقت الذي يخترن فيه أيضًا مَن سيُرافقهن.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 101918,
+      "season": 4,
+      "episode": 1,
+      "netflix_episode_id": 81720847,
+      "nf_season": 4,
+      "nf_episode": 1,
+      "nf_title_en": "Non-player Character",
+      "tmdb_name_en": "Non-player Character",
+      "tmdb_air_date": "2025-02-14",
+      "ar_name": "شخصية غير فاعلة",
+      "ar_overview": "تجد \"فال\" نفسها عالقة ما بين روايتها الجديدة... و\"برونو\". وتحاول \"كارمن\" استيعاب مرحلة الأمومة، فيما تبحث \"نيريا\" عن شقة وتقيم \"لولا\" حفلًا صغيرًا، وتدعو \"فيكتور\" لحضوره.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 101918,
+      "season": 4,
+      "episode": 2,
+      "netflix_episode_id": 81720848,
+      "nf_season": 4,
+      "nf_episode": 2,
+      "nf_title_en": "The Light",
+      "tmdb_name_en": "Episode 2",
+      "tmdb_air_date": "2025-02-14",
+      "ar_name": "النور",
+      "ar_overview": "يتصرف \"برونو\" بأريحية تامة في منزل \"فال\"، فيما تتمنى \"نيريا\" أن تقضي \"جورجينا\" وقتًا أطول في مسكنها. وتشعر \"كارمن\" بالتهميش من قبل زملائها في العمل.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 101918,
+      "season": 4,
+      "episode": 3,
+      "netflix_episode_id": 81720849,
+      "nf_season": 4,
+      "nf_episode": 3,
+      "nf_title_en": "Emotional Responsibility",
+      "tmdb_name_en": "Episode 3",
+      "tmdb_air_date": "2025-02-14",
+      "ar_name": "المسؤولية العاطفية",
+      "ar_overview": "يشجع \"فيكتور\" \"فال\" أثناء عملها على روايتها الجديدة، وتلعب \"نيريا\" بالنار حين تتقرب من صديقتها في فصل اللياقة البدنية، وثمة حلم مثير يتسبب لـ\"لولا\" بمشكلة حقيقية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 101918,
+      "season": 4,
+      "episode": 4,
+      "netflix_episode_id": 81720850,
+      "nf_season": 4,
+      "nf_episode": 4,
+      "nf_title_en": "Make  a Wish",
+      "tmdb_name_en": "Episode 4",
+      "tmdb_air_date": "2025-02-14",
+      "ar_name": "أمنية",
+      "ar_overview": "تتصادم \"كارمن\" مع والدة \"بورخا\" وتسعى \"لولا\" لإصلاح الأمور بينها وبين \"راي\"، بينما تحتفل \"فال\" بعيد ميلادها مع الأصدقاء وتتلقى هدية تعني لها الكثير.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 101918,
+      "season": 4,
+      "episode": 5,
+      "netflix_episode_id": 81720851,
+      "nf_season": 4,
+      "nf_episode": 5,
+      "nf_title_en": "Fair",
+      "tmdb_name_en": "Episode 5",
+      "tmdb_air_date": "2025-02-14",
+      "ar_name": "المعرض",
+      "ar_overview": "تبدأ \"فال\" بالاستعداد لمعرض \"مدريد\" للكتاب وتجد \"كارمن\" و\"بورخا\" صعوبة في فتح أي محادثة بينهما، فيما يتبيّن أن مجالسة أطفال تعمّها الفوضى تعود بالفائدة على \"نيريا\" و\"لولا\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 101918,
+      "season": 4,
+      "episode": 6,
+      "netflix_episode_id": 81720852,
+      "nf_season": 4,
+      "nf_episode": 6,
+      "nf_title_en": "Here and Now",
+      "tmdb_name_en": "Episode 6",
+      "tmdb_air_date": "2025-02-14",
+      "ar_name": "هنا والآن",
+      "ar_overview": "تشعر \"فال\" بالحيرة حين يسعى \"فيكتور\" بكل ما لديه للحصول على فرصة أخيرة ليكون معها، فيما تواجه الصديقات الأربع قرارات حياتية مهمة ويبدأن التطلع للمستقبل والتخطيط له.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

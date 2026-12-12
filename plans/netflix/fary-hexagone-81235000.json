@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "fary-hexagone-81235000",
+  "netflix_id": "81235000",
+  "netflix_title_en": "Fary: Hexagone",
+  "netflix_title_ar": "",
+  "tmdb_tv": 105029,
+  "tmdb_name": "Fary: Hexagone",
+  "tmdb_popularity": 1.0551,
+  "tmdb_genres": [
+    "Comedy"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:08:01+00:00",
+  "show_match": {
+    "how": "search",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 0,
+    "disagree": 0,
+    "comparable": 0,
+    "pairs": 2,
+    "method": "absolute_exact"
+  },
+  "stats": {
+    "to_fill": 2,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 2,
+    "mapped": 2
+  },
+  "entries": [
+    {
+      "tmdb_tv": 105029,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81235241,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Part 1",
+      "tmdb_name_en": "Part 1",
+      "tmdb_air_date": "2020-03-12",
+      "ar_name": "جزء 1",
+      "ar_overview": "تعجّ الأجواء بالمرح والأفكار حين يسخر \"فاري\" من نشأته في كنف ثقافتين وسفره إلى الخارج بصفته فرنسيًّا وإفساده للأجواء في حفل جوائز \"موليير\".",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 105029,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81235242,
+      "nf_season": 2,
+      "nf_episode": 1,
+      "nf_title_en": "Part 2",
+      "tmdb_name_en": "Part 2",
+      "tmdb_air_date": "2020-04-16",
+      "ar_name": "جزء 2",
+      "ar_overview": "يعود \"فاري\" إلى المسرح للإدلاء بمشاعره المعقدة حول مفهوم الإيمان، والشخصيات المؤثرة على وسائل التواصل الاجتماعي، و\"بيت بوكس\"، وبلده \"فرنسا\".",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

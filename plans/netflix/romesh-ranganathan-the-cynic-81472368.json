@@ -1,0 +1,71 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "romesh-ranganathan-the-cynic-81472368",
+  "netflix_id": "81472368",
+  "netflix_title_en": "Romesh Ranganathan: The Cynic",
+  "netflix_title_ar": "",
+  "tmdb_tv": 215662,
+  "tmdb_name": "Romesh Ranganathan: The Cynic",
+  "tmdb_popularity": 1.1088,
+  "tmdb_genres": [
+    "Comedy"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:09:04+00:00",
+  "show_match": {
+    "how": "search",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 0,
+    "disagree": 0,
+    "comparable": 0,
+    "pairs": 2,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 2,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 2,
+    "mapped": 2
+  },
+  "entries": [
+    {
+      "tmdb_tv": 215662,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81631755,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Episode 1",
+      "tmdb_name_en": "Episode 1",
+      "tmdb_air_date": "2022-11-29",
+      "ar_name": "",
+      "ar_overview": "أمام حشود من مسقط رأسه في \"كرولي\"، \"إنجلترا\"، يتحدّث \"روميش\" عن كلّ شيء… بدءًا من كونه نباتيًّا إلى اليوم الذي ضاع فيه طفله على الشاطئ في \"برايتون\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 215662,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81631756,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Episode 2",
+      "tmdb_name_en": "Episode 2",
+      "tmdb_air_date": "2022-11-29",
+      "ar_name": "",
+      "ar_overview": "في هذه النظرة إلى الكواليس، يواجه سعي \"روميش\" لتقديم النهاية المثالية في جولة عرضه الارتجالي الخاص في \"كرولي\" نقصًا في الحماسة من عائلته.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    }
+  ]
+}

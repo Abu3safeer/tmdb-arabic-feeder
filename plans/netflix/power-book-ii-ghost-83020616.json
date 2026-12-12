@@ -1,0 +1,740 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "power-book-ii-ghost-83020616",
+  "netflix_id": "83020616",
+  "netflix_title_en": "Power Book II: Ghost",
+  "netflix_title_ar": "",
+  "tmdb_tv": 97890,
+  "tmdb_name": "Power Book II: Ghost",
+  "tmdb_popularity": 27.9337,
+  "tmdb_genres": [
+    "Crime",
+    "Drama"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:11:19+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 40,
+    "disagree": 0,
+    "comparable": 40,
+    "pairs": 40,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 39,
+    "already_on_tmdb": 1,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 40,
+    "mapped": 40
+  },
+  "entries": [
+    {
+      "tmdb_tv": 97890,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 83020746,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Exceeding Expectations",
+      "tmdb_name_en": "Exceeding Expectations",
+      "tmdb_air_date": "2020-09-13",
+      "ar_name": "تجاوز الآمال",
+      "ar_overview": "يستعدّ \"طارق\" لإلقاء كلمة تأبين والده، بينما يصارع إرث عائلته وأثره في تشكيل ملامح الرجل الذي يصبو إليه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 97890,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 83020747,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Play the Game",
+      "tmdb_name_en": "Play The Game",
+      "tmdb_air_date": "2020-09-20",
+      "ar_name": "مجاراة الأمور",
+      "ar_overview": "مع تزايد تكاليف الدفاع القانوني عن والدته، يسارع \"طارق\" للعثور على مورّد جديد للمخدرات، بينما يواجه ضغوط الحياة في إحدى جامعات رابطة \"اللبلاب\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 97890,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 83020748,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "The Prince",
+      "tmdb_name_en": "The Prince",
+      "tmdb_air_date": "2020-09-27",
+      "ar_name": "الأمير",
+      "ar_overview": "بعد تأمين مورّدة جديدة، يطلق \"طارق\" و\"برايدن\" عملية لتوصيل المخدرات داخل الحرم الجامعي، لكن سرعان ما يهدد النجاح السريع لهذا النشاط باستنزافهما.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 97890,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 83020749,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "The Gift of the Magi",
+      "tmdb_name_en": "The Gift of the Magi",
+      "tmdb_air_date": "2020-10-04",
+      "ar_name": "هدية المجوس",
+      "ar_overview": "بينما يحاول \"طارق\" إثبات ولائه لـ\"مونيه\"، يهدد لقاء غير متوقع مع \"ساكس\" قضية والدته. وفي الأثناء، تعرّض علاقة \"برايدن\" العاطفية الجديدة تجارة المخدرات للخطر.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 97890,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 83020750,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "Good vs Evil",
+      "tmdb_name_en": "Good vs. Evil",
+      "tmdb_air_date": "2020-12-06",
+      "ar_name": "بين الخير والشر",
+      "ar_overview": "يُعرّض ارتباط \"طارق\" التجاري بعائلة \"تيهادا\" الإجرامية \"برايدن\" وشقيقه للخطر، عندما يختطفهما \"كاين\" ويجبرهما على بيع المخدرات.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 97890,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 83020751,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "Sex Week",
+      "tmdb_name_en": "Sex Week",
+      "tmdb_air_date": "2020-12-13",
+      "ar_name": "أسبوع الجنس",
+      "ar_overview": "يزداد تورّط \"طارق\" مع آل \"تيهادا\"، بالتزامن مع تصاعد التوترات داخل العائلة الإجرامية. وفي الوقت نفسه، تزداد علاقته بكل من \"لورين\" و\"ديانا\" تعقيدًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 97890,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 83020752,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "Family First",
+      "tmdb_name_en": "Family First",
+      "tmdb_air_date": "2020-12-20",
+      "ar_name": "العائلة قبل كل شيء",
+      "ar_overview": "يعقد \"طارق\" صفقة مع \"إيفي\" عندما يطالبه \"توبيت\" بالمال، الأمر الذي يتسبب في توتّر شراكته مع \"برايدن\". وفي الأثناء، يأمر \"كاين\" سرًّا بتصفية \"طارق\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 97890,
+      "season": 1,
+      "episode": 9,
+      "netflix_episode_id": 83020753,
+      "nf_season": 1,
+      "nf_episode": 9,
+      "nf_title_en": "Monster",
+      "tmdb_name_en": "Monster",
+      "tmdb_air_date": "2020-12-27",
+      "ar_name": "الوحش",
+      "ar_overview": "مع تشديد الرقابة في الحرم الجامعي، يسابق \"طارق\" الزمن لمنع شاهدة من كشف أسراره. وفي الأثناء، يخطط \"ساكس\" لاستدعاء \"طارق\" للإدلاء بشهادته في محاكمة والدته.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 97890,
+      "season": 1,
+      "episode": 10,
+      "netflix_episode_id": 83020754,
+      "nf_season": 1,
+      "nf_episode": 10,
+      "nf_title_en": "Heart of Darkness",
+      "tmdb_name_en": "Heart of Darkness",
+      "tmdb_air_date": "2021-01-03",
+      "ar_name": "قلب الظلام",
+      "ar_overview": "بينما يكافح \"طارق\" لإطلاق سراح والدته وتسوية ديونه مع آل \"تيهادا\"، تعود شخصية خطيرة من ماضي عائلته إلى الواجهة، لتقلب خططه رأسًا على عقب.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 97890,
+      "season": 2,
+      "episode": 1,
+      "netflix_episode_id": 83021037,
+      "nf_season": 2,
+      "nf_episode": 1,
+      "nf_title_en": "Free Will Is Never Free",
+      "tmdb_name_en": "Free Will Is Never Free",
+      "tmdb_air_date": "2021-11-21",
+      "ar_name": "حتى الإرادة الحرّة لها ثمن",
+      "ar_overview": "يحاول \"طارق\" ألّا يثير الشبهات مع اقتراب خيوط تحقيق في جريمة قتل منه، وتخطط \"مونيه\" لمستقبل جديد لعائلتها، بينما يعقد \"كاين\" صفقة مع مورّد جديد.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 97890,
+      "season": 2,
+      "episode": 2,
+      "netflix_episode_id": 83021038,
+      "nf_season": 2,
+      "nf_episode": 2,
+      "nf_title_en": "Selfless Acts?",
+      "tmdb_name_en": "Selfless Acts?",
+      "tmdb_air_date": "2021-11-28",
+      "ar_name": "تصرفات غير أنانية",
+      "ar_overview": "بينما يحاول \"طارق\" تجاوز الماضي، تعيده أزمة عائلية إلى دوّامته… وتسعى \"ديانا\" للاستقلال، ويخطط \"كاين\" لكسب ودّ \"مونيه\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 97890,
+      "season": 2,
+      "episode": 3,
+      "netflix_episode_id": 83021039,
+      "nf_season": 2,
+      "nf_episode": 3,
+      "nf_title_en": "The Greater Good",
+      "tmdb_name_en": "The Greater Good",
+      "tmdb_air_date": "2021-12-05",
+      "ar_name": "الصالح العام",
+      "ar_overview": "يجد \"طارق\" و\"برايدن\" سبلًا لمواصلة نشاطهما بينما يخطط \"كاين\" للتفريق بينهما، في حين يهدد التحقيق في جريمة القتل مستقبل \"زيكي\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 97890,
+      "season": 2,
+      "episode": 4,
+      "netflix_episode_id": 83021040,
+      "nf_season": 2,
+      "nf_episode": 4,
+      "nf_title_en": "Gettin' These Ends",
+      "tmdb_name_en": "Gettin' These Ends",
+      "tmdb_air_date": "2021-12-12",
+      "ar_name": "الوصول إلى تلك الغايات",
+      "ar_overview": "يستغل \"كاين\" رغبة \"برايدن\" في إثبات نفسه بينما يتآمر ضد \"طارق\". وفي الأثناء، تسعى عائلة \"تيهادا\" جاهدة لحماية مستقبل \"زيكي\" في كرة السلة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 97890,
+      "season": 2,
+      "episode": 5,
+      "netflix_episode_id": 83021041,
+      "nf_season": 2,
+      "nf_episode": 5,
+      "nf_title_en": "Coming Home To Roost",
+      "tmdb_name_en": "Coming Home to Roost",
+      "tmdb_air_date": "2021-12-19",
+      "ar_name": "كما تدين تُدان",
+      "ar_overview": "يكافح \"طارق\" لنيل حضانة \"ياسمين\"، لكن مشكلاته مع عائلة \"تيهادا\" تعرقل خططه، وتعيد \"مونيه\" التفكير في مستقبلها مع تراجع نفوذها داخل العائلة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 97890,
+      "season": 2,
+      "episode": 6,
+      "netflix_episode_id": 83021042,
+      "nf_season": 2,
+      "nf_episode": 6,
+      "nf_title_en": "What's Free?",
+      "tmdb_name_en": "What's Free?",
+      "tmdb_air_date": "2022-01-09",
+      "ar_name": "ما هي الحرية أصلًا؟",
+      "ar_overview": "يحاول \"طارق\" تبرئة نفسه بعدما يدفعه اعتقاله للتساؤل عمّن يمكنه الوثوق به حقًّا، فيما تهدد عودة \"لورينزو\" سيطرة \"مونيه\" على عائلة \"تيهادا\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 97890,
+      "season": 2,
+      "episode": 7,
+      "netflix_episode_id": 83021043,
+      "nf_season": 2,
+      "nf_episode": 7,
+      "nf_title_en": "Forced My Hand",
+      "tmdb_name_en": "Forced My Hand",
+      "tmdb_air_date": "2022-01-16",
+      "ar_name": "إجبار",
+      "ar_overview": "يحاول \"طارق\" استئناف حياته الجامعية، ويبحث عن دليل ينقذه من السجن في حين يتعمق \"ديفيس\" و\"ساكس\" في القضية لتعزيز دفاعه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 97890,
+      "season": 2,
+      "episode": 8,
+      "netflix_episode_id": 83021044,
+      "nf_season": 2,
+      "nf_episode": 8,
+      "nf_title_en": "Drug Related",
+      "tmdb_name_en": "Drug Related",
+      "tmdb_air_date": "2022-01-23",
+      "ar_name": "عالم المخدرات",
+      "ar_overview": "يتجاوز \"ديفيس\" القواعد لمساعدة \"طارق\" في القضية، مما يدفع \"ساكس\" للتساؤل عن مدى استعداده للتمادي، بينما تدرك \"كاري\" أن أفعالها عرّضت طلابها للخطر.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 97890,
+      "season": 2,
+      "episode": 9,
+      "netflix_episode_id": 83021045,
+      "nf_season": 2,
+      "nf_episode": 9,
+      "nf_title_en": "A Fair Fight?",
+      "tmdb_name_en": "A Fair Fight?",
+      "tmdb_air_date": "2022-01-30",
+      "ar_name": "أهذه مواجهة عادلة؟",
+      "ar_overview": "يستعين \"طارق\" بمساعدة \"تايت\" مع وصول قضيته إلى منعطف حاسم، بينما يستغل غريم أزمة عائلة \"مونيه\" ليثبت أنه لا غنى عنه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 97890,
+      "season": 2,
+      "episode": 10,
+      "netflix_episode_id": 83021046,
+      "nf_season": 2,
+      "nf_episode": 10,
+      "nf_title_en": "Love and War",
+      "tmdb_name_en": "Love and War",
+      "tmdb_air_date": "2022-02-06",
+      "ar_name": "الحبّ والحرب",
+      "ar_overview": "بعد اتخاذ قرار مؤلم لحماية عائلته، ينضم \"طارق\" إلى \"مونيه\" في خطة محكمة للتفوق على منافسهما وضمان سلامة عائلة \"تيهادا\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 97890,
+      "season": 3,
+      "episode": 1,
+      "netflix_episode_id": 83021104,
+      "nf_season": 3,
+      "nf_episode": 1,
+      "nf_title_en": "Your Perception, Your Reality",
+      "tmdb_name_en": "Your Perception, Your Reality",
+      "tmdb_air_date": "2023-03-17",
+      "ar_name": "تصوّرك هو واقعك",
+      "ar_overview": "تنهار آمال \"طارق\" في بداية جديدة حين تجبره مورّدة جديدة لا ترحم على العودة إلى تجارة المخدرات، وتتعهد \"مونيه\" المكلومة بكشف قاتل \"زيكي\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 97890,
+      "season": 3,
+      "episode": 2,
+      "netflix_episode_id": 83021105,
+      "nf_season": 3,
+      "nf_episode": 2,
+      "nf_title_en": "Need vs. Greed",
+      "tmdb_name_en": "Need vs. Greed",
+      "tmdb_air_date": "2023-03-24",
+      "ar_name": "بين الحاجة والجشع",
+      "ar_overview": "يتقاسم فريق \"طارق\" بضاعة \"نوما\" ويقرّر كيفية ترويجها، ويبحث \"كاين\" عن حقيقة مقتل \"زيكي\"، بينما يُخفي \"لورينزو\" تورطه في الخطة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 97890,
+      "season": 3,
+      "episode": 3,
+      "netflix_episode_id": 83021106,
+      "nf_season": 3,
+      "nf_episode": 3,
+      "nf_title_en": "Human Capital",
+      "tmdb_name_en": "Human Capital",
+      "tmdb_air_date": "2023-03-31",
+      "ar_name": "رأس المال البشري",
+      "ar_overview": "تحت وطأة الضغط لترويج المزيد من البضائع، يوسّع فريق \"طارق\" نطاق عملياته… ويتولى \"كاين\" إدارة أعمال عائلة \"تيهادا\"، مما يؤجج الصراع داخلها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 97890,
+      "season": 3,
+      "episode": 4,
+      "netflix_episode_id": 83021107,
+      "nf_season": 3,
+      "nf_episode": 4,
+      "nf_title_en": "The Land of Opportunity",
+      "tmdb_name_en": "The Land of Opportunity",
+      "tmdb_air_date": "2023-04-07",
+      "ar_name": "أرض الفرص",
+      "ar_overview": "تزجّ \"مونيه\" بـ\"ديانا\" في مخطط محفوف بالمخاطر لإبعاد شكوك الشرطة. في هذه الأثناء، يرتب \"درو\" وحليفه صفقة أسلحة خطيرة تنتهي بتبادل لإطلاق النار.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 97890,
+      "season": 3,
+      "episode": 5,
+      "netflix_episode_id": 83021108,
+      "nf_season": 3,
+      "nf_episode": 5,
+      "nf_title_en": "No More Second Chances",
+      "tmdb_name_en": "No More Second Chances",
+      "tmdb_air_date": "2023-04-14",
+      "ar_name": "لا مزيد من الفرص الثانية",
+      "ar_overview": "تقود رحلة عمل إلى ميلانو \"طارق\" و\"برايدن\" و\"إيفي\" في مهمة خطرة لصالح \"نوما\"، بينما يدفع دليل جديد \"مونيه\" إلى إعادة النظر في هوية قاتل \"زيكي\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 97890,
+      "season": 3,
+      "episode": 6,
+      "netflix_episode_id": 83021109,
+      "nf_season": 3,
+      "nf_episode": 6,
+      "nf_title_en": "Land of Lies",
+      "tmdb_name_en": "Land of Lies",
+      "tmdb_air_date": "2023-04-21",
+      "ar_name": "أرض الأكاذيب",
+      "ar_overview": "تنهار ثقة \"طارق\" في \"إيفي\" و\"برايدن\" حين يكتشف خيانة مؤلمة، وتدفع مأساةٌ \"درو\" إلى ملاحقة عصابة منافسة، ما يضع عائلة \"تيهادا\" على شفا حرب.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 97890,
+      "season": 3,
+      "episode": 7,
+      "netflix_episode_id": 83021110,
+      "nf_season": 3,
+      "nf_episode": 7,
+      "nf_title_en": "Deal or No Deal",
+      "tmdb_name_en": "Deal or No Deal",
+      "tmdb_air_date": "2023-04-28",
+      "ar_name": "هل تتم الصفقة أم لا؟",
+      "ar_overview": "خيانة جديدة تدفع \"طارق\" للردّ فيما تعزز الشرطة الأدلة ضده، وتسعى \"مونيه\" لإنهاء حرب العصابات واستعادة سيطرتها على الأعمال.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 97890,
+      "season": 3,
+      "episode": 8,
+      "netflix_episode_id": 83021111,
+      "nf_season": 3,
+      "nf_episode": 8,
+      "nf_title_en": "Sacrifice",
+      "tmdb_name_en": "Sacrifice",
+      "tmdb_air_date": "2023-05-05",
+      "ar_name": "تضحية",
+      "ar_overview": "تضغط الشرطة على المشتبه بها للوشاية بعائلتها، فيما يثير انفعال \"درو\" أمام الملأ شكوك عائلة \"كاستيلو\" بشأن اختفاء \"غوردو\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 97890,
+      "season": 3,
+      "episode": 9,
+      "netflix_episode_id": 83021112,
+      "nf_season": 3,
+      "nf_episode": 9,
+      "nf_title_en": "A Last Gift",
+      "tmdb_name_en": "A Last Gift",
+      "tmdb_air_date": "2023-05-19",
+      "ar_name": "هدية أخيرة",
+      "ar_overview": "يحاول \"طارق\" احتواء تداعيات أسرار \"ساكس\" التي تُهدد عائلته ونشاطه، فيما تبدأ الشرطة بالضغط على شخص جديد لانتزاع معلومات منه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 97890,
+      "season": 3,
+      "episode": 10,
+      "netflix_episode_id": 83021113,
+      "nf_season": 3,
+      "nf_episode": 10,
+      "nf_title_en": "Divided We Stand",
+      "tmdb_name_en": "Divided We Stand",
+      "tmdb_air_date": "2023-05-26",
+      "ar_name": "منقسمون لكننا صامدون",
+      "ar_overview": "مع تصاعد التهديدات ضد عائلته، يتحالف \"طارق\" على مضض مع من خانوه… وتتشبث \"مونيه\" بزمام السيطرة حين ينقلب أبناؤها ضدها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 97890,
+      "season": 4,
+      "episode": 1,
+      "netflix_episode_id": 83021203,
+      "nf_season": 4,
+      "nf_episode": 1,
+      "nf_title_en": "I Don't Die Easy",
+      "tmdb_name_en": "I Don't Die Easy",
+      "tmdb_air_date": "2024-06-07",
+      "ar_name": "لا أموت بسهولة",
+      "ar_overview": "يراوغ \"طارق\" و\"برايدن\" القتلة بعد أن رصدت \"نوما\" وعائلة \"تيهادا\" مكافأة لرأسيهما. ويجد \"طارق\" نفسه تحت المجهر من جديد إثر مواجهة دامية مع عميل فيدرالي.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 97890,
+      "season": 4,
+      "episode": 2,
+      "netflix_episode_id": 83021204,
+      "nf_season": 4,
+      "nf_episode": 2,
+      "nf_title_en": "To Thine Own Self",
+      "tmdb_name_en": "To Thine Own Self",
+      "tmdb_air_date": "2024-06-14",
+      "ar_name": "كن صادقًا مع نفسك",
+      "ar_overview": "سرعان ما يُنهَك \"برايدن\" و\"طارق\" من وظيفتيهما العاديتين، فيخططان للعودة إلى تجارة المخدرات، غير أنّ المحققين يهرعون إلى تضييق الخناق عليهما.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 97890,
+      "season": 4,
+      "episode": 3,
+      "netflix_episode_id": 83021205,
+      "nf_season": 4,
+      "nf_episode": 3,
+      "nf_title_en": "Birthright",
+      "tmdb_name_en": "Birthright",
+      "tmdb_air_date": "2024-06-21",
+      "ar_name": "حق مُكتسب بالولادة",
+      "ar_overview": "تكتشف \"مونيه\" خيانة أبنائها، بينما يناور \"طارق\" و\"برايدن\" لتأمين مُورّد جديد، ويتقصّى المحقق \"كارتر\" شبكة \"نوما\" الإجرامية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 97890,
+      "season": 4,
+      "episode": 4,
+      "netflix_episode_id": 83021206,
+      "nf_season": 4,
+      "nf_episode": 4,
+      "nf_title_en": "The Reckoning",
+      "tmdb_name_en": "The Reckoning",
+      "tmdb_air_date": "2024-06-28",
+      "ar_name": "تصفية الحساب",
+      "ar_overview": "يفرّ \"درو\" و\"ديانا\" من بطش \"مونيه\" بعد أن تكتشف خيانتهما. وفي الأثناء، تبدأ الشرطة بالربط بين جرائم القتل الأخيرة وتجارة المخدرات في المدينة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 97890,
+      "season": 4,
+      "episode": 5,
+      "netflix_episode_id": 83021207,
+      "nf_season": 4,
+      "nf_episode": 5,
+      "nf_title_en": "Ego Death",
+      "tmdb_name_en": "Ego Death",
+      "tmdb_air_date": "2024-07-05",
+      "ar_name": "موت الأنا",
+      "ar_overview": "بينما يواجه \"طارق\" إرث والده ويرسم مساره المستقبلي، تحاول \"مونيه\" لمّ شمل عائلتها... لكن فرقة \"كارتر\" الخاصة تضيّق الخناق على الجميع.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 97890,
+      "season": 4,
+      "episode": 6,
+      "netflix_episode_id": 83021208,
+      "nf_season": 4,
+      "nf_episode": 6,
+      "nf_title_en": "The Devil's Playground",
+      "tmdb_name_en": "Devil's Playground",
+      "tmdb_air_date": "2024-09-06",
+      "ar_name": "ملعب الشيطان",
+      "ar_overview": "أملًا في إعادة بناء تجارتهما، يسعى \"طارق\" و\"برايدن\" إلى استعادة رضا \"نوما\"، بينما تواجه \"ديانا\" خيارًا قد يورطها في المزيد من المتاعب.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 97890,
+      "season": 4,
+      "episode": 7,
+      "netflix_episode_id": 83021209,
+      "nf_season": 4,
+      "nf_episode": 7,
+      "nf_title_en": "I Can't Fix This",
+      "tmdb_name_en": "I Can't Fix This",
+      "tmdb_air_date": "2024-09-13",
+      "ar_name": "لا أستطيع إصلاح هذا",
+      "ar_overview": "بعد خسارة مفجعة، يتحرك \"طارق\" وآل \"تيهادا\" لمعاقبة المسؤولين عنها، بينما يحمي \"درو\" عائلته بالتخلص من خطر يهدد عملية \"كارتر\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 97890,
+      "season": 4,
+      "episode": 8,
+      "netflix_episode_id": 83021210,
+      "nf_season": 4,
+      "nf_episode": 8,
+      "nf_title_en": "Higher Calling",
+      "tmdb_name_en": "Higher Calling",
+      "tmdb_air_date": "2024-09-20",
+      "ar_name": "رسالة أسمى",
+      "ar_overview": "يخطط \"طارق\" و\"مونيه\" لتأليب \"نوما\" على الشرطة والإفلات من قبضة \"كارتر\"، بينما يضطر \"برايدن\" إلى اتخاذ خطوة جذرية للتعامل مع حالة طارئة تخص \"إيل\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 97890,
+      "season": 4,
+      "episode": 9,
+      "netflix_episode_id": 83021211,
+      "nf_season": 4,
+      "nf_episode": 9,
+      "nf_title_en": "Married to the Game",
+      "tmdb_name_en": "Married to the Game",
+      "tmdb_air_date": "2024-09-27",
+      "ar_name": "لا فكاك من اللعبة",
+      "ar_overview": "خلال مهمة تبدو بسيطة، يكتشف \"طارق\" و\"مونيه\" فخًا مميتًا. وفي هذه الأثناء، تزداد شكوك آل \"تيهادا\" حيال دوافع \"نوما\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 97890,
+      "season": 4,
+      "episode": 10,
+      "netflix_episode_id": 83021212,
+      "nf_season": 4,
+      "nf_episode": 10,
+      "nf_title_en": "Ghost in the Machine",
+      "tmdb_name_en": "Ghost in the Machine",
+      "tmdb_air_date": "2024-10-04",
+      "ar_name": "شبح في الآلة",
+      "ar_overview": "يخطط \"طارق\" لاستعادة زمام الأمور بعدما بات \"كارتر\" يملك ورقة ضغط ضده، بينما يصلح آل \"تيهادا\" خلافاتهم، ويتولون رسم مستقبل عائلتهم.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

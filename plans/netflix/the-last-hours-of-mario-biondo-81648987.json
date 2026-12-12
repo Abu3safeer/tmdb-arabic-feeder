@@ -1,0 +1,92 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "the-last-hours-of-mario-biondo-81648987",
+  "netflix_id": "81648987",
+  "netflix_title_en": "The Last Hours of Mario Biondo",
+  "netflix_title_ar": "",
+  "tmdb_tv": 231015,
+  "tmdb_name": "The Last Hours of Mario Biondo",
+  "tmdb_popularity": 0.2516,
+  "tmdb_genres": [
+    "Documentary",
+    "Crime"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:09:53+00:00",
+  "show_match": {
+    "how": "search",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 3,
+    "disagree": 0,
+    "comparable": 3,
+    "pairs": 3,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 3,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 3,
+    "mapped": 3
+  },
+  "entries": [
+    {
+      "tmdb_tv": 231015,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81663415,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Mario's Night",
+      "tmdb_name_en": "Mario's Night",
+      "tmdb_air_date": "2023-08-03",
+      "ar_name": "ليلة ماريو",
+      "ar_overview": "التقت \"راكيل سانشيز سيلفا\" و\"ماريو بيوندو\" أثناء مشاركتهما في عمل تلفزيوني، وبدأت قصة حبهما وكأنها حكاية من الخيال… ولكن سرعان ما يتغير رأي عائلته في الأمر بعد وفاته.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 231015,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81663416,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "High-Profile Trial",
+      "tmdb_name_en": "High-Profile Trial",
+      "tmdb_air_date": "2023-08-03",
+      "ar_name": "محاكمة رفيعة المستوى",
+      "ar_overview": "مع وصول الإجراءات القضائية إلى خواتيمها، يشرع أقرباء \"ماريو\" في تحقيقهم الخاص. ومن جهة أخرى، تُثار التساؤلات حول خيارات \"راكيل\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 231015,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81663417,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Mario Wasn't Alone",
+      "tmdb_name_en": "Mario Wasn't Alone",
+      "tmdb_air_date": "2023-08-03",
+      "ar_name": "لم يكن ماريو بمفرده",
+      "ar_overview": "تسلط وسائل الإعلام الإيطالية المزيد من الضوء على القضية، فيما يقدم خبراء إضافيون رأيهم في سبب الوفاة وفي فريق \"إيم\" المثير للجدل.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

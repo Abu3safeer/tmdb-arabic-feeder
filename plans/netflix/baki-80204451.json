@@ -1,0 +1,742 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "baki-80204451",
+  "netflix_id": "80204451",
+  "netflix_title_en": "BAKI",
+  "netflix_title_ar": "",
+  "tmdb_tv": 80623,
+  "tmdb_name": "BAKI",
+  "tmdb_popularity": 27.8622,
+  "tmdb_genres": [
+    "Animation",
+    "Action & Adventure",
+    "Crime",
+    "Drama"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:05:57+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 38,
+    "disagree": 0,
+    "comparable": 39,
+    "pairs": 39,
+    "method": "absolute_exact"
+  },
+  "stats": {
+    "to_fill": 39,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 39,
+    "mapped": 39
+  },
+  "entries": [
+    {
+      "tmdb_tv": 80623,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 80204909,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Synchronicity",
+      "tmdb_name_en": "Synchronicity",
+      "tmdb_air_date": "2018-06-26",
+      "ar_name": "التزامنيّة",
+      "ar_overview": "يُحذّر \"توكوغاوا\"، منظّم حلبة القتال السرّيّة، \"باكي\" من أن خمسة سجناء فارّين محكوم عليهم بالإعدام من جميع أنحاء العالم يتّجهون إلى \"طوكيو\".",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80623,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 80204910,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Dark Martial Arts",
+      "tmdb_name_en": "Dark Martial Arts",
+      "tmdb_air_date": "2018-07-03",
+      "ar_name": "فنون قتاليّة إجراميّة",
+      "ar_overview": "بينما يتغلّب \"باكي\" بسهولة على اللصوص الذين استعان بهم مجرمون من مدرسته، يزوره \"سبيك\" الهارب والمحكوم عليه بالإعدام ليختبر قدراته.",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80623,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 80204911,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "They're Finally Here!!",
+      "tmdb_name_en": "They're Finally Here!!",
+      "tmdb_air_date": "2018-07-10",
+      "ar_name": "لقد جاؤوا أخيرًا!!",
+      "ar_overview": "يقتحم السجين المحكوم عليه بالإعدام \"دوريان\" صالة الكاراتيه، فيواجهه المدرّب \"ريتسو\" الذي يدرّب التلاميذ هناك على الفنون القتاليّة الصينيّة.",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80623,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 80204912,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "The Battle Begins",
+      "tmdb_name_en": "The Battle Begins",
+      "tmdb_air_date": "2018-07-18",
+      "ar_name": "وتبدأ المعركة",
+      "ar_overview": "عندما يجتمع السجناء الخمسة الفارّون والمحكوم عليهم بالإعدام مع خصومهم في الحلبة السرّيّة، يعلن \"توكوغاوا\" بداية المعركة رسميًّا.",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80623,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 80204913,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Want some more?",
+      "tmdb_name_en": "Want some more?",
+      "tmdb_air_date": "2018-07-24",
+      "ar_name": "أتريد المزيد؟",
+      "ar_overview": "بينما يتنزّه \"باكي\" مع \"كوزييه\"، يوشك \"سبيك\" أن يُباغت \"باكي\"، ولكنّ \"كاورو\" يظهر فجأة ليحمي الحبيبين من الخطر، ويقي \"باكي\" شرّ القتال.",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80623,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 80204914,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "Sergeant Katahira’s Report",
+      "tmdb_name_en": "Sergeant Katahira’s Report",
+      "tmdb_air_date": "2018-07-30",
+      "ar_name": "بلاغ الضابط كاتاهيرا",
+      "ar_overview": "يُسدّد \"سبيك\" ضربات مميتةً يمكنها القضاء على أشدّ الخصوم أنفسهم من لكمة واحدة، ولكنّ \"هاناياما\" يردّ بضرباته غير المتوقّعة.",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80623,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 80204915,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "A formidable team",
+      "tmdb_name_en": "A Formidable Team",
+      "tmdb_air_date": "2018-08-06",
+      "ar_name": "فريق لا يُقهر",
+      "ar_overview": "بعد أن يُباغت \"دويل\" \"باكي\" في الفصل، يستدرجه \"باكي\" إلى الخارج، ولكنّه يُفاجأ بوجود \"ياناغي\" مُتخفيًّا في الخارج.",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80623,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 80204916,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "A match Vs. a true fight",
+      "tmdb_name_en": "A Match vs. A True Fight",
+      "tmdb_air_date": "2018-08-13",
+      "ar_name": "النزال مقابل القتال الحقيقيّ",
+      "ar_overview": "بينما يناقش \"باكي\" مع حلفائه الأحداث التي وقعت في مدرسته، يدخل \"دوريان\" متسلّلًا إلى مُجمّع \"توكوغاوا\" ذي الحراسة المُشدّدة.",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80623,
+      "season": 1,
+      "episode": 9,
+      "netflix_episode_id": 80204917,
+      "nf_season": 1,
+      "nf_episode": 9,
+      "nf_title_en": "Shaken Shinshinkai",
+      "tmdb_name_en": "Shaken Shinshinkai",
+      "tmdb_air_date": "2018-08-20",
+      "ar_name": "الشين شين كاي يهتزّ",
+      "ar_overview": "يواجه \"كيوسومي كاتو\"، المعروف بأنه أحد أقوى مُقاتلي كاراتيه الـ\"شين شين كاي\"، \"دوريان\" داخل مخبئه السرّيّ تحت الأرض.",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80623,
+      "season": 1,
+      "episode": 10,
+      "netflix_episode_id": 80204918,
+      "nf_season": 1,
+      "nf_episode": 10,
+      "nf_title_en": "Air Duel",
+      "tmdb_name_en": "Air Duel",
+      "tmdb_air_date": "2018-08-27",
+      "ar_name": "نزال فوق الرياح",
+      "ar_overview": "يستدرج مقاتل الـ\"شين شين كاي\"، الذي يتباهى بأن له مليون متابع في البلاد، \"دوريان\" إلى مدينة ملاهٍ، حيث يهاجمه \"سييدو\" قرين \"كاتو\" دون إنذار.",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80623,
+      "season": 1,
+      "episode": 11,
+      "netflix_episode_id": 80204919,
+      "nf_season": 1,
+      "nf_episode": 11,
+      "nf_title_en": "Tiger slayer",
+      "tmdb_name_en": "Tiger Slayer",
+      "tmdb_air_date": "2018-09-03",
+      "ar_name": "قاتل النّمر",
+      "ar_overview": "حين ينكشف ماضي \"دوريان\"، يواجهه \"دوبو أوروتشي\"، مؤسس الـ\"شين شين كاي\" والمعروف بـ\"قاتل النمر\"، في معركة شاملة بين فنّي الكاراتيه والـكيمبو.",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80623,
+      "season": 1,
+      "episode": 12,
+      "netflix_episode_id": 80204920,
+      "nf_season": 1,
+      "nf_episode": 12,
+      "nf_title_en": "Candy",
+      "tmdb_name_en": "Candy",
+      "tmdb_air_date": "2018-09-10",
+      "ar_name": "حلوى",
+      "ar_overview": "يلكم \"دوبو أوروتشي\" \"دوريان\" المذعور لكمة تكاد تُودي بحياته، قبل أن يحضر إليه \"كيوسومي كاتو\" الجريح هو الآخر ليضرب \"دوريان\" الضربات القاضية.",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80623,
+      "season": 1,
+      "episode": 13,
+      "netflix_episode_id": 80204921,
+      "nf_season": 1,
+      "nf_episode": 13,
+      "nf_title_en": "Mr. Oliva",
+      "tmdb_name_en": "Mr. Oliva",
+      "tmdb_air_date": "2018-09-17",
+      "ar_name": "السيّد أوليفا",
+      "ar_overview": "يعتبر مفوّض الشرطة \"سونودا\" أن السجناء الهاربين يشكلون تهديدًا أمنيًا على طوكيو، فيلتمس مساعدة القادة المسؤولين عن إنفاذ القانون حول العالم.",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80623,
+      "season": 1,
+      "episode": 14,
+      "netflix_episode_id": 80204973,
+      "nf_season": 1,
+      "nf_episode": 14,
+      "nf_title_en": "Ungranted Freedom",
+      "tmdb_name_en": "Unforgivable Freedom",
+      "tmdb_air_date": "2018-09-24",
+      "ar_name": "الحرّيّة المسلوبة",
+      "ar_overview": "يحطّ \"بيسكيت أوليفا\" رحاله في \"طوكيو\" للقبض على المدانين المتبقّين، ويستدرج \"سيكورسكي\" \"باكي\" إلى قتال بمعاونة من مصدر مُستبعد.",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80623,
+      "season": 1,
+      "episode": 15,
+      "netflix_episode_id": 80204974,
+      "nf_season": 1,
+      "nf_episode": 15,
+      "nf_title_en": "Tremendous muscle power",
+      "tmdb_name_en": "Tremendous Muscle Power",
+      "tmdb_air_date": "2018-10-01",
+      "ar_name": "القوّة العضليّة الهائلة",
+      "ar_overview": "فيما يبحث \"بيسكيت أوليفا\" في غرفة تحليل بيانات الشرطة عن أدلّة، يقع دون أن يخامره شكّ في كمين ينصبه \"دويل\"، الذي يظهر في لباس شرطيّة.",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80623,
+      "season": 1,
+      "episode": 16,
+      "netflix_episode_id": 80204975,
+      "nf_season": 1,
+      "nf_episode": 16,
+      "nf_title_en": "Slash",
+      "tmdb_name_en": "Slash",
+      "tmdb_air_date": "2018-10-08",
+      "ar_name": "الضربة القاطعة",
+      "ar_overview": "يؤمن \"بيسكيت أوليفا\" بأحقيته في حزام أسود إذا ما تسنّى له إحراز نقطة واحدة ضدّ كلّ شرطي في فريق الجودو، لكنّ \"شونودا\" يتمهّل في منحه واحدًا.",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80623,
+      "season": 1,
+      "episode": 17,
+      "netflix_episode_id": 80204976,
+      "nf_season": 1,
+      "nf_episode": 17,
+      "nf_title_en": "Dad!!",
+      "tmdb_name_en": "Dad!!",
+      "tmdb_air_date": "2018-10-15",
+      "ar_name": "أبي!!",
+      "ar_overview": "تصل المجالدة المهلِكة بين \"كوشو شينوغي\" و\"دويل\" ذروتها المدهشة. وإبّان هذا، يقوم \"يوجيرو\" بزيارة \"باكي\" و\"كوزييه\" على غفلة منهما.",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80623,
+      "season": 1,
+      "episode": 18,
+      "netflix_episode_id": 80204977,
+      "nf_season": 1,
+      "nf_episode": 18,
+      "nf_title_en": "Thanks",
+      "tmdb_name_en": "Thanks",
+      "tmdb_air_date": "2018-10-22",
+      "ar_name": "الامتنان",
+      "ar_overview": "يُظهر \"كايوه ريتسو\"، المعروف بأنّه سيّد الفنون القتاليّة الصينيّة، براعته في استخدام الأسلحة أمام \"هيكتور دويل\" المُدجّج بالسلاح.",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80623,
+      "season": 1,
+      "episode": 19,
+      "netflix_episode_id": 80204978,
+      "nf_season": 1,
+      "nf_episode": 19,
+      "nf_title_en": "Admission of defeat",
+      "tmdb_name_en": "Admission of Defeat",
+      "tmdb_air_date": "2018-10-29",
+      "ar_name": "الاعتراف بالهزيمة",
+      "ar_overview": "يواجه \"دويل\" مؤسّس صالة القتال \"شين شين كاي\"، \"دوبو\"، بعد إطلاق انفجار داخلها، ويزور \"توكوغاوا\" مُعلّم \"ريوكو ياناغي\".",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80623,
+      "season": 1,
+      "episode": 20,
+      "netflix_episode_id": 80204979,
+      "nf_season": 1,
+      "nf_episode": 20,
+      "nf_title_en": "Saga",
+      "tmdb_name_en": "Saga",
+      "tmdb_air_date": "2018-11-05",
+      "ar_name": "الملحمة",
+      "ar_overview": "يتعلّم \"توكوغاوا\" حركة \"اليد السامة\"، أخطر حركة قاتلة في فنّ \"كودو\" القتالي، ويخطو \"باكي\" الخطوة الثانية في علاقته مع \"كوزييه\".",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80623,
+      "season": 1,
+      "episode": 21,
+      "netflix_episode_id": 80204980,
+      "nf_season": 1,
+      "nf_episode": 21,
+      "nf_title_en": "Punishment",
+      "tmdb_name_en": "Punishment",
+      "tmdb_air_date": "2018-11-12",
+      "ar_name": "العقاب",
+      "ar_overview": "يصدّ \"باكي\" الذي انتعش مؤخرًا بكلّ يُسر هجمات \"ريوكو ياناغي\" و\"سيكورسكي\" على حدٍّ سواء. ولكن قبل الإجهاز عليهما، يأتي بحركة غير اعتيادية.",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80623,
+      "season": 1,
+      "episode": 22,
+      "netflix_episode_id": 80204981,
+      "nf_season": 1,
+      "nf_episode": 22,
+      "nf_title_en": "Clash of the alphas",
+      "tmdb_name_en": "Clash of the Alphas",
+      "tmdb_air_date": "2018-11-19",
+      "ar_name": "صراع العمالقة",
+      "ar_overview": "يتحدّى أخو \"باكي\" غير الشقيق، \"جاك هامر\"، \"سيكورسكي\" في متنزّه عام، حيث تدور رحى معركة داخل أكثر الأماكن التي لا يمكن تصوّرها.",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80623,
+      "season": 1,
+      "episode": 23,
+      "netflix_episode_id": 80204982,
+      "nf_season": 1,
+      "nf_episode": 23,
+      "nf_title_en": "The Real Attack",
+      "tmdb_name_en": "The Real Attack",
+      "tmdb_air_date": "2018-11-26",
+      "ar_name": "الهجمة الحقيقيّة",
+      "ar_overview": "في حلبة القتال السرّيّة، يُنهِك \"غايا\" بأساليبه القتاليّة غير التقليديّة \"سيكورسكي\" شيئًا فشيئًا... إنّه الصراع من أجل البقاء.",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80623,
+      "season": 1,
+      "episode": 24,
+      "netflix_episode_id": 80204983,
+      "nf_season": 1,
+      "nf_episode": 24,
+      "nf_title_en": "Defeat",
+      "tmdb_name_en": "Defeat",
+      "tmdb_air_date": "2018-12-03",
+      "ar_name": "الهزيمة",
+      "ar_overview": "حين لا تشكّل حركة \"ريوكو ياناغي\"، \"اليد السامة\"، تهديدًا، يحضه \"يوجيرو هانما\" على الإقرار بهزيمته ضدّ مقاتل الجوجيتسو \"أيزو موتوبي\" المسيّف.",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80623,
+      "season": 1,
+      "episode": 25,
+      "netflix_episode_id": 80204984,
+      "nf_season": 1,
+      "nf_episode": 25,
+      "nf_title_en": "God and the devil",
+      "tmdb_name_en": "God and the Devil",
+      "tmdb_air_date": "2018-12-10",
+      "ar_name": "القدير والشيطان",
+      "ar_overview": "يتذكّر بطل ملاكمة الوزن الثقيل الأسطوريّ مواجهته المشحونة بالتوتّر مع \"يوجيرو هانما\" الشابّ.",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80623,
+      "season": 1,
+      "episode": 26,
+      "netflix_episode_id": 80204985,
+      "nf_season": 1,
+      "nf_episode": 26,
+      "nf_title_en": "The Centennial Tournament",
+      "tmdb_name_en": "The Centennial Tournament",
+      "tmdb_air_date": "2018-12-17",
+      "ar_name": "الدورة المئويّة",
+      "ar_overview": "يناشد \"ريتسو\" معلّمه، \"ريو\"، أن يمنح \"باكي\" المسموم المشرف على الموت دخولاً خاصًّا إلى دورة \"رايتاي\" للفنون القتاليّة.",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80623,
+      "season": 2,
+      "episode": 1,
+      "netflix_episode_id": 81161461,
+      "nf_season": 3,
+      "nf_episode": 1,
+      "nf_title_en": "Begin! The Centennial Tournament",
+      "tmdb_name_en": "Begin! The Centennial Tournament",
+      "tmdb_air_date": "2020-06-04",
+      "ar_name": "لتبدأ الدورة المئويّة!",
+      "ar_overview": "يختبر \"محمد علي\" الابن \"يوجيرو\" المتشوّق للنزال. ورغم تعرّض \"باكي\" للتسمّم، يُدخله \"ريتسو\" ملك البحر في \"دوري الرايتاي\" العظيم في \"الصين\".",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80623,
+      "season": 2,
+      "episode": 2,
+      "netflix_episode_id": 81161462,
+      "nf_season": 3,
+      "nf_episode": 2,
+      "nf_title_en": "Turnaround",
+      "tmdb_name_en": "Turnaround",
+      "tmdb_air_date": "2020-06-04",
+      "ar_name": "تحوّل مفاجئ",
+      "ar_overview": "يقضي \"محمد علي\" الابن على خصمه بسرعته القاتلة، ويواجه \"باكي\" المُنهك بشدّة \"لي\" ملك البحر، وهو أفضل مستخدِم لحركة \"اليد السامة\" في \"الصين\".",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80623,
+      "season": 2,
+      "episode": 3,
+      "netflix_episode_id": 81161463,
+      "nf_season": 3,
+      "nf_episode": 3,
+      "nf_title_en": "Revived!",
+      "tmdb_name_en": "Revived!",
+      "tmdb_air_date": "2020-06-04",
+      "ar_name": "الانتعاش من جديد!",
+      "ar_overview": "رغم أن البطل الأسطوري إمبراطور البحار \"كاكو\" يكبُر خصمه بمائة وواحد وعشرين عامًا، لا يتردّد \"ساموان\" ملك البحر في مواجهته في حلبة النزال.",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80623,
+      "season": 2,
+      "episode": 4,
+      "netflix_episode_id": 81161464,
+      "nf_season": 3,
+      "nf_episode": 4,
+      "nf_title_en": "Team Formed!",
+      "tmdb_name_en": "Team Formed!",
+      "tmdb_air_date": "2020-06-04",
+      "ar_name": "بناء الفريق",
+      "ar_overview": "يُقاتل \"تشين\" ملك البحر \"جاكو\" ملك البحر الياباني الوحيد على أرض الدوري، فيما يستفزّ \"باكي\" \"يوجيرو\" ليقاتله خارج حلبة النزال.",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80623,
+      "season": 2,
+      "episode": 5,
+      "netflix_episode_id": 81161465,
+      "nf_season": 3,
+      "nf_episode": 5,
+      "nf_title_en": "Hand Pocket",
+      "tmdb_name_en": "Hand Pocket",
+      "tmdb_air_date": "2020-06-04",
+      "ar_name": "مقاتل يداه في جيبه",
+      "ar_overview": "لا تضاهى قوّة \"بيسكيت أوليفا\" الساحقة، لكن \"شوبون رون\" وأسلوب قتاله غير التقليدي لا يقهران. إنه نزال القوّة الغاشمة ضدّ تقنية \"كينبو إياي\".",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80623,
+      "season": 2,
+      "episode": 6,
+      "netflix_episode_id": 81161466,
+      "nf_season": 3,
+      "nf_episode": 6,
+      "nf_title_en": "Excellennnnt!",
+      "tmdb_name_en": "Excellennnnt!",
+      "tmdb_air_date": "2020-06-04",
+      "ar_name": "قدرات مذهلة",
+      "ar_overview": "يُعدّ عبقري الكينبو الصيني \"ريتسو\" المقاتل الأفضل، لكنّ تقنيات \"جاكو\" الملتوية وبراعته التكتيكية تجعلانه خصمًا لا يُستهان به.",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80623,
+      "season": 2,
+      "episode": 7,
+      "netflix_episode_id": 81161467,
+      "nf_season": 3,
+      "nf_episode": 7,
+      "nf_title_en": "Kaioh",
+      "tmdb_name_en": "Kaioh",
+      "tmdb_air_date": "2020-06-04",
+      "ar_name": "كايوه",
+      "ar_overview": "يُعد إمبراطور البحار \"كاكو\" تجسيدًا لتقنية الكينبو الصينية، ويُعرّف \"يوجيرو هانما\" بأنه أقوى مخلوق على وجه الأرض... ويبدأ نزال ليس له مثيل.",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80623,
+      "season": 2,
+      "episode": 8,
+      "netflix_episode_id": 81161468,
+      "nf_season": 3,
+      "nf_episode": 8,
+      "nf_title_en": "The Title of the Strongest",
+      "tmdb_name_en": "The Title of the Strongest",
+      "tmdb_air_date": "2020-06-04",
+      "ar_name": "من الأقوى؟",
+      "ar_overview": "يواجه \"يوجيرو\" بقوته الغاشمة مهارات \"كاكو\" في الفنون القتالية التي ظلّ يصقلها لأكثر من قرنٍ، وتُذهِل نتيجة النزال الصاعقة الجميع.",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80623,
+      "season": 2,
+      "episode": 9,
+      "netflix_episode_id": 81161469,
+      "nf_season": 3,
+      "nf_episode": 9,
+      "nf_title_en": "The Master vs the Boxer",
+      "tmdb_name_en": "The Master vs the Boxer",
+      "tmdb_air_date": "2020-06-04",
+      "ar_name": "الملاكم يتحدّى المعلّم",
+      "ar_overview": "يعرض \"محمد علي\" الابن الزواج على \"كوزييه\"، فتصاب بالذهول. ولكي يثبت أنه أفضل من \"باكي\"، يتحدّى مُعلّم الآيكيدو العجوز \"غوكي شيبوكاوا\".",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80623,
+      "season": 2,
+      "episode": 10,
+      "netflix_episode_id": 81161470,
+      "nf_season": 3,
+      "nf_episode": 10,
+      "nf_title_en": "Stand and Fight",
+      "tmdb_name_en": "Stand and Fight",
+      "tmdb_air_date": "2020-06-04",
+      "ar_name": "قاوم حتى النهاية!",
+      "ar_overview": "يواصل \"محمد علي\" الابن اختبار براعته في النزال ضدّ مقاتلين عظماء، ولكن \"جاك هامر\"، أخا \"باكي\" غير الشقيق، ليس كأي خصم واجهه من قبل.",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80623,
+      "season": 2,
+      "episode": 11,
+      "netflix_episode_id": 81161471,
+      "nf_season": 3,
+      "nf_episode": 11,
+      "nf_title_en": "Awakening",
+      "tmdb_name_en": "Awakening",
+      "tmdb_air_date": "2020-06-04",
+      "ar_name": "الصحوة",
+      "ar_overview": "يعود \"محمد علي\" الابن إلى غرفته في الفندق بعد إصابته بجروح بالغة من قتال الشوارع. وها هو والده الملاكم الأعظم في التاريخ يتحدّاه في نزال.",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80623,
+      "season": 2,
+      "episode": 12,
+      "netflix_episode_id": 81161472,
+      "nf_season": 3,
+      "nf_episode": 12,
+      "nf_title_en": "Completion",
+      "tmdb_name_en": "Completion",
+      "tmdb_air_date": "2020-06-04",
+      "ar_name": "القتال المنتظر",
+      "ar_overview": "تشتعل مواجهة بين ابني مقاتلين أسطوريين في أعماق ملعب \"طوكيو دوم\". وحين يواجه \"باكي\" \"محمد علي\" الابن، يصعب التنبؤ بالفائز في هذا النزال.",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 80623,
+      "season": 2,
+      "episode": 13,
+      "netflix_episode_id": 81161473,
+      "nf_season": 3,
+      "nf_episode": 13,
+      "nf_title_en": "Revenge Tokyo",
+      "tmdb_name_en": "Revenge Tokyo",
+      "tmdb_air_date": "2020-06-04",
+      "ar_name": "عودة المنتقمين إلى طوكيو",
+      "ar_overview": "بعدما يهرب \"ريوكو ياناغي\" من السجن، يسعى المفتّش \"شونودا\" للعثور على السجناء الآخرين المحكوم عليهم بالإعدام، والذين عاثوا فسادًا في \"طوكيو\".",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

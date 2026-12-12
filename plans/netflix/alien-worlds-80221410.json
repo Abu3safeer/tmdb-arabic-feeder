@@ -1,0 +1,109 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "alien-worlds-80221410",
+  "netflix_id": "80221410",
+  "netflix_title_en": "Alien Worlds",
+  "netflix_title_ar": "",
+  "tmdb_tv": 113178,
+  "tmdb_name": "Alien Worlds",
+  "tmdb_popularity": 2.2642,
+  "tmdb_genres": [
+    "Documentary"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:06:15+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 4,
+    "disagree": 0,
+    "comparable": 4,
+    "pairs": 4,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 4,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 4,
+    "mapped": 4
+  },
+  "entries": [
+    {
+      "tmdb_tv": 113178,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81035054,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Atlas",
+      "tmdb_name_en": "Atlas",
+      "tmdb_air_date": "2020-12-02",
+      "ar_name": "أطلس",
+      "ar_overview": "على الكوكب الخارجي \"أطلس\"، تخلق الجاذبية القوية غلافًا جوّيًا سميكًا يسمح بازدهار أنماط الحياة المحمولة جوًّا، ويعطي درسًا عن كيفية التكيّف.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 113178,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81035055,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Janus",
+      "tmdb_name_en": "Janus",
+      "tmdb_air_date": "2020-12-02",
+      "ar_name": "جانوس",
+      "ar_overview": "يمدّ النمل والعقارب واليراعات علماء الأحياء بأدلة على وجود أشكال حياة على الكوكب الخارجي \"جانوس\"، من بينها مخلوقات \"البنتابود\" سريعة التكيف.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 113178,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81035056,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Eden",
+      "tmdb_name_en": "Eden",
+      "tmdb_air_date": "2020-12-02",
+      "ar_name": "إيدن",
+      "ar_overview": "يخلق نجمان توأم غلافًا جويًا غنيًا بالأكسجين على كوكب \"إيدن\"، وهذا المحيط الحيوي الزاخر قد يوازي دورات الافتراس والتكاثر الموسمية على الأرض.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 113178,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81035057,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Terra",
+      "tmdb_name_en": "Terra",
+      "tmdb_air_date": "2020-12-02",
+      "ar_name": "تيرا",
+      "ar_overview": "على الكوكب الخارجي الهالك \"تيرا\" الذي يدور حول نجم قديم، تقيم أجناس شديدة التقدّم موطنًا لها. وبمساعدة الآليين، عليهم الآن استعمار كوكب آخر.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

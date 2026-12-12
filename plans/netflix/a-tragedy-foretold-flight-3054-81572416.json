@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "a-tragedy-foretold-flight-3054-81572416",
+  "netflix_id": "81572416",
+  "netflix_title_en": "A Tragedy Foretold: Flight 3054",
+  "netflix_title_ar": "",
+  "tmdb_tv": 287420,
+  "tmdb_name": "A Tragedy Foretold: Flight 3054",
+  "tmdb_popularity": 1.3024,
+  "tmdb_genres": [
+    "Documentary"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:09:28+00:00",
+  "show_match": {
+    "how": "search",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 3,
+    "disagree": 0,
+    "comparable": 3,
+    "pairs": 3,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 3,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 3,
+    "mapped": 3
+  },
+  "entries": [
+    {
+      "tmdb_tv": 287420,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81708207,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "The Ground",
+      "tmdb_name_en": "The Ground",
+      "tmdb_air_date": "2025-04-23",
+      "ar_name": "الأرض",
+      "ar_overview": "يتذكر الخبراء في المجال والطيارون وأول المستجيبين للواقعة وعائلات المفقودين الظروف المحيطة بالمأساة في مطار \"كونغونياس\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 287420,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81708208,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "The Air",
+      "tmdb_name_en": "The Air",
+      "tmdb_air_date": "2025-04-23",
+      "ar_name": "الجو",
+      "ar_overview": "بينما تواصل البرازيل حدادها ويرسل لها قادة العالم تعازيهم، تتوحد عائلات الضحايا في حالة من الغضب، مطالبين بالحصول على إجابات من السلطات.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 287420,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81708209,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "The Landing",
+      "tmdb_name_en": "The Landing",
+      "tmdb_air_date": "2025-04-23",
+      "ar_name": "الهبوط",
+      "ar_overview": "يناقش خبراء الطيران العوامل المواتية التي أدّت إلى وقوع المأساة أثناء هبوب العاصفة، فيما تقدّم مديرة \"أناك\" السابقة، \"دينيس أبريو\"، وجهة نظرها حول الأحداث.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,273 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "legend-quest-80081863",
+  "netflix_id": "80081863",
+  "netflix_title_en": "Legend Quest",
+  "netflix_title_ar": "",
+  "tmdb_tv": 70420,
+  "tmdb_name": "Legend Quest",
+  "tmdb_popularity": 3.4943,
+  "tmdb_genres": [
+    "Animation",
+    "Kids",
+    "Comedy"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:05:00+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 13,
+    "disagree": 0,
+    "comparable": 13,
+    "pairs": 13,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 13,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 13,
+    "mapped": 13
+  },
+  "entries": [
+    {
+      "tmdb_tv": 70420,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 80117243,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "The Prophecy",
+      "tmdb_name_en": "The Prophecy",
+      "tmdb_air_date": "2017-02-24",
+      "ar_name": "النبوءة",
+      "ar_overview": "يرى \"ليو\" موهبته في رؤية الأشباح لعنة أكثر منها هبة، لكن عندما يبدأ أحباؤه في التحول إلى موتًى أحياء، يقع الأمل في إنقاذهم عليه وحده.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 70420,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 80117244,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Jersey Devil",
+      "tmdb_name_en": "Jersey Devil",
+      "tmdb_air_date": "2017-02-24",
+      "ar_name": "شيطان \"جيرسي\"",
+      "ar_overview": "عندما يضرب سفينتهم مدفعًا بشكلٍ غير متوقع، يوافق الرفاق على مساعدة مخترع أمريكي فى محاربة الوحش النافث للنيران الذي يهاجم مدينته.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 70420,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 80117245,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "The Mart",
+      "tmdb_name_en": "The Mart",
+      "tmdb_air_date": "2017-02-24",
+      "ar_name": "عفريت الليل",
+      "ar_overview": "يتجه \"ليو\" والأصدقاء إلى ألمانيا بحثًا عن \"الأخوية\" الخرافية... وبدلًا من ذلك، يقودهم القدر إلى العثور على \"عفريت الليل\" الذي يصنع الكوابيس.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 70420,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 80117246,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Ghost of Medusa",
+      "tmdb_name_en": "Ghost of Medusa",
+      "tmdb_air_date": "2017-02-24",
+      "ar_name": "شبح \"ميدوسا\"",
+      "ar_overview": "توجه بوصلة \"ليو\" المنطاد إلى بلدة إيطالية مهجورة يرى سكانها المحليون الأشباح... بما فيهم شبح يمكنه تحويل الأرواح إلى حجارة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 70420,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 80117247,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Vodnik",
+      "tmdb_name_en": "Vodnik",
+      "tmdb_air_date": "2017-02-24",
+      "ar_name": "\"فودنيك\"",
+      "ar_overview": "بينما ينهمكون في التحقيق في أمر مشاهدات وحش غريب يسرق أرواح الأطفال، يكشف \"ليو\" ورفاقه عن تهديد أشد وأكثر شرًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 70420,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 80117248,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "Fenrir",
+      "tmdb_name_en": "Fenrir",
+      "tmdb_air_date": "2017-02-24",
+      "ar_name": "\"فنرير\"",
+      "ar_overview": "يواجه الفريق عاصفة ثلجية سعيًا لإيجاد مدخل إلى عالم \"كيتزال كواتل\"، لكن عقد صفقة مع ذئب أسطوري هي الطريقة الوحيدة للعبور.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 70420,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 80117249,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "Tooth Fairy",
+      "tmdb_name_en": "Tooth Fairy",
+      "tmdb_air_date": "2017-02-24",
+      "ar_name": "جنية الأسنان",
+      "ar_overview": "بينما هم بمعزل عن سفينتهم في الوقت الذي لا يزال فيه \"أليبريهي\" مفقودًا، يعلق الرفاق وسط ضباب لندن ويكشفون عن مؤامرة لسرقة أسنان الأيتام.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 70420,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 80117250,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "Kaiju",
+      "tmdb_name_en": "Kaiju",
+      "tmdb_air_date": "2017-02-24",
+      "ar_name": "كايجو",
+      "ar_overview": "بدافع الإصرار على تحديد مكان \"الأخوية\"، يقود \"ليو\" السفينة إلى قرية يابانية حيث تهاجم الوحوش بضراوة.. والقواعد العادية لم تعد تسري.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 70420,
+      "season": 1,
+      "episode": 9,
+      "netflix_episode_id": 80117251,
+      "nf_season": 1,
+      "nf_episode": 9,
+      "nf_title_en": "Nu Gui",
+      "tmdb_name_en": "Nu Gui",
+      "tmdb_air_date": "2017-02-24",
+      "ar_name": "\"نوغوي\"",
+      "ar_overview": "في محاولة منهم لتقوية مجلس السحرة الخاص بهم، يستدعي \"بابا ياغا\" والخالد \"نوغوي\" \"مارسيلا\" إلى كهف في الصين يعجّ بجنود \"تيراكوتا\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 70420,
+      "season": 1,
+      "episode": 10,
+      "netflix_episode_id": 80117252,
+      "nf_season": 1,
+      "nf_episode": 10,
+      "nf_title_en": "Mister Madera",
+      "tmdb_name_en": "Mister Madera",
+      "tmdb_air_date": "2017-02-24",
+      "ar_name": "السيد \"ماديرا\"",
+      "ar_overview": "بعد أن أحضر \"ليو\" دمية غريبة الشكل على متن السفينة بوقتٍ قصير، يبدأ أعضاء الفريق في الاختفاء... ويبدأ \"ليو\" في التحدث إلى حلوى الجماجم.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 70420,
+      "season": 1,
+      "episode": 11,
+      "netflix_episode_id": 80117253,
+      "nf_season": 1,
+      "nf_episode": 11,
+      "nf_title_en": "The Chilan",
+      "tmdb_name_en": "The Chilan",
+      "tmdb_air_date": "2017-02-24",
+      "ar_name": "التشيلان",
+      "ar_overview": "تساعد \"مارسيلا\" \"أليبريهي\" على تذكر المكان الذي فقد فيه الكرة، ثم يتضح أنها في المكسيك... حيث يحتجزها قس من الموتى الأحياء رهينة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 70420,
+      "season": 1,
+      "episode": 12,
+      "netflix_episode_id": 80117254,
+      "nf_season": 1,
+      "nf_episode": 12,
+      "nf_title_en": "Golem",
+      "tmdb_name_en": "Golem",
+      "tmdb_air_date": "2017-02-24",
+      "ar_name": "غولم",
+      "ar_overview": "عندما يرسل \"بابا ياغا\" \"غولم\" في إثر أحد أصدقائهم، يذهب الرفاق عبر مدخل إلى المستقبل لإنقاذ صديقهم... والعالم بأسره.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 70420,
+      "season": 1,
+      "episode": 13,
+      "netflix_episode_id": 80117255,
+      "nf_season": 1,
+      "nf_episode": 13,
+      "nf_title_en": "The Serpent and the Egg",
+      "tmdb_name_en": "The Serpent & the Egg",
+      "tmdb_air_date": "2017-02-24",
+      "ar_name": "الأفعى والبيضة",
+      "ar_overview": "عندما يكون مستقبل العالم على المحك، يشنّ \"ليو\" و \"الأخوية\" حربًا ضروسًا على \"كيتزال كواتل\" و \"جيوش الشر\" الخاصة به.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

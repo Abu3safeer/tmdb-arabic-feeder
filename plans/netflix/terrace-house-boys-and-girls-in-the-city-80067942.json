@@ -1,0 +1,865 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "terrace-house-boys-and-girls-in-the-city-80067942",
+  "netflix_id": "80067942",
+  "netflix_title_en": "Terrace House: Boys & Girls in the City",
+  "netflix_title_ar": "",
+  "tmdb_tv": 66647,
+  "tmdb_name": "Terrace House: Boys & Girls in the City",
+  "tmdb_popularity": 7.1526,
+  "tmdb_genres": [
+    "Reality"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:04:59+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 46,
+    "disagree": 0,
+    "comparable": 46,
+    "pairs": 46,
+    "method": "absolute_exact"
+  },
+  "stats": {
+    "to_fill": 46,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 46,
+    "mapped": 46
+  },
+  "entries": [
+    {
+      "tmdb_tv": 66647,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 80070051,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "New Boys, New Girls, New City",
+      "tmdb_name_en": "New Boys, New Girls, New City",
+      "tmdb_air_date": "2015-10-12",
+      "ar_name": "أولاد جدد، بنات جديدات، مدينة جديدة",
+      "ar_overview": "في أحد أيام الصيف الحارقة، ينتقل ستة غرباء في ريعان الشباب معًا إلى أحد المنازل ويبدأون حياة درامية مُرتجلة.",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 66647,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 80070052,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Three Crushes",
+      "tmdb_name_en": "Three Crushes",
+      "tmdb_air_date": "2015-10-19",
+      "ar_name": "ثلاث فِتَن",
+      "ar_overview": "يرتدي الجميع ملابس السباحة بعد تناول الغداء ويتوجهون إلى حمام السباحة. ويشعر الفتيان بالإثارة لارتداء الفتيات ملابس السباحة.",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 66647,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 80070053,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Dream Police",
+      "tmdb_name_en": "Dream Police",
+      "tmdb_air_date": "2015-10-26",
+      "ar_name": "شرطة الأحلام",
+      "ar_overview": "يحتفل الشركاء في الغرفة للراقص النقري \"يوكي\" بعيد ميلاده. ومع ذلك، تتسبب كلماته القاسية في بكاء كلٍ من \"ميزوكي\" و \"يوريكو\".",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 66647,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 80070054,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "In Tears Again",
+      "tmdb_name_en": "In Tears Again",
+      "tmdb_air_date": "2015-11-02",
+      "ar_name": "في دموع من جديد",
+      "ar_overview": "يخرج \"ماكوتو\" و \"مينوري\" لتناول العشاء بمفردهما، وتطلب \"يوكي\" من \"يوريكو\" الخروج في موعد، لكنها احتست الكثير من النبيذ. فماذا ستقول؟",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 66647,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 80070055,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Eenie Meenie Miney Mo",
+      "tmdb_name_en": "Eenie Meenie Miney Mo",
+      "tmdb_air_date": "2015-11-09",
+      "ar_name": "إيني ميني مايني مو",
+      "ar_overview": "يزلزل المنزل بإعلان \"تاتسويا\" اصطحاب كل فتاة من الفتيات الثلاثة في موعد غرامي هذا الصيف، بينما يطرأ أمر ما لدى \"مينوري\" و \"ماكوتو\".",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 66647,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 80070056,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "All Screwed Up",
+      "tmdb_name_en": "All Screwed Up",
+      "tmdb_air_date": "2015-11-16",
+      "ar_name": "إخفاق كبير",
+      "ar_overview": "يعلن \"تاسويا\" أنه سيخرج مع الفتيات الثلاث جميعا.\"ميزوكي\" أولاً ثم \"يوريكو\" ولكن موعدها يثير الكثير من الأحداث.",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 66647,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 80070057,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "Showing His True Colors",
+      "tmdb_name_en": "Showing His True Colors",
+      "tmdb_air_date": "2015-11-23",
+      "ar_name": "يظهر على حقيقتة",
+      "ar_overview": "يغضب \"ماكوتو\" من \"تاتسويا\" بسبب تصرفاته ولكنه لم يُظهر أي علامات ندم؛ مما ينتج عنه وضع ينذر بالخطر في غرفة الصبي.",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 66647,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 80070058,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "Late Night Poolside",
+      "tmdb_name_en": "Late Night Poolside",
+      "tmdb_air_date": "2015-11-30",
+      "ar_name": "بجانب المسبح في منتصف الليل",
+      "ar_overview": "تفقد \"مينوري\" اهتمامها عندما ترى تصرفات \"ماكوتو\". يفكر \"تاتسويا\" في ثلاث فتيات لاتخاذ قرار بشأن من ستصبح حبيبة له.",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 66647,
+      "season": 1,
+      "episode": 9,
+      "netflix_episode_id": 80070059,
+      "nf_season": 1,
+      "nf_episode": 9,
+      "nf_title_en": "What a Good Day!",
+      "tmdb_name_en": "What A Good Day!",
+      "tmdb_air_date": "2015-12-07",
+      "ar_name": "يا له من يومٍ جيد!",
+      "ar_overview": "يخرج \"تاتسويا\" مع \"مينوري\" في موعد ثانٍ ويبوح لها بمشاعره ويخبرها أنها ليست مضطرة للرد الآن، بينما يحمل \"ماكاتو\" هدية لـ\"مينوري\".",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 66647,
+      "season": 1,
+      "episode": 10,
+      "netflix_episode_id": 80070060,
+      "nf_season": 1,
+      "nf_episode": 10,
+      "nf_title_en": "Before He Says the Words...",
+      "tmdb_name_en": "Before He Says the Word...",
+      "tmdb_air_date": "2015-12-14",
+      "ar_name": "قبل أن يلفظ الكلمات...",
+      "ar_overview": "لم تتمكن \"يوريكو\" من نسيان صديقها السابق فاتصلت به لتقابله. في هذه الأثناء تبوح \"مينوري\" بمشاعرها لـ \"ماكاتو\" بعد أن قدم لها هدية.",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 66647,
+      "season": 1,
+      "episode": 11,
+      "netflix_episode_id": 80070061,
+      "nf_season": 1,
+      "nf_episode": 11,
+      "nf_title_en": "Boy from the Rainbow State",
+      "tmdb_name_en": "Boy from the Rainbow State",
+      "tmdb_air_date": "2016-01-11",
+      "ar_name": "وَلد من ولاية قوس قزح",
+      "ar_overview": "في حفل جوائز الفتيات، يقابل \"تاتسويا\" و\"مينوري\" العضوة السابقة \"سيينا\" التي تشجع علاقتهما الوليدة، ويصل عضو جديد من الخارج.",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 66647,
+      "season": 1,
+      "episode": 12,
+      "netflix_episode_id": 80070062,
+      "nf_season": 1,
+      "nf_episode": 12,
+      "nf_title_en": "Is She Just Best of Three?",
+      "tmdb_name_en": "Is She Just Best of Three?",
+      "tmdb_air_date": "2016-01-18",
+      "ar_name": "هل هي فقط أفضل الثلاثة؟",
+      "ar_overview": "يطلب \"تاتسويا\" أخيرًا من \"مينوري\" أن تصبح صديقته الحميمة، فما سيكون ردّها؟ ويطلب المستجد \"أرمان\" من \"ميزوكي\" أن يخرج معها في موعد.",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 66647,
+      "season": 1,
+      "episode": 13,
+      "netflix_episode_id": 80070063,
+      "nf_season": 1,
+      "nf_episode": 13,
+      "nf_title_en": "Who Will Survive?",
+      "tmdb_name_en": "Who Will Survive?",
+      "tmdb_air_date": "2016-01-25",
+      "ar_name": "من الذي سينجو؟",
+      "ar_overview": "تعترف \"يوريكو\" بمشاعرها لعشيقها السابق قبل مغادرة السكن، فماذا كان رد عشيقها السابق؟ ويتحمّس الفتية كثيرًا مع وصول عضوة جديدة للسكن.",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 66647,
+      "season": 1,
+      "episode": 14,
+      "netflix_episode_id": 80070064,
+      "nf_season": 1,
+      "nf_episode": 14,
+      "nf_title_en": "Ikujinashi",
+      "tmdb_name_en": "Ikujinashi",
+      "tmdb_air_date": "2016-02-01",
+      "ar_name": "الجبان",
+      "ar_overview": "يتحمّس \"أرمان\" و \"يوكي\" لوصول \"أريسا\" إلى السكن فهي من \"النوع الذي يفضلانه\"، وتجد \"تاتسويا\" و \"مينوري\" صعوبة في أخذ الخطوة التالية.",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 66647,
+      "season": 1,
+      "episode": 15,
+      "netflix_episode_id": 80070065,
+      "nf_season": 1,
+      "nf_episode": 15,
+      "nf_title_en": "Heating Up for Someone Else",
+      "tmdb_name_en": "Heating Up for Someone Else",
+      "tmdb_air_date": "2016-02-08",
+      "ar_name": "مثيرة من أجل غيري",
+      "ar_overview": "ترتقي قبلة بعلاقة \"تاتسويا\" و \"مينوري\" إلى المستوى التالي ويخرج \"أرمان\" و \"أريسا\" في موعد لكن \"ميزوكي\" تكن المشاعر لـ \"أرمان\" أيضًا.",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 66647,
+      "season": 1,
+      "episode": 16,
+      "netflix_episode_id": 80070066,
+      "nf_season": 1,
+      "nf_episode": 16,
+      "nf_title_en": "Magic Spell \"Costco\"",
+      "tmdb_name_en": "Magic Spell Costco",
+      "tmdb_air_date": "2016-02-15",
+      "ar_name": "التعويذة السحرية \"كوسكو\"",
+      "ar_overview": "تتقرّب \"أريسا\" من \"أرمان\" بعد تجربة الكثير من المواعيد الغرامية. ويحاول \"يوكي\"، المتأمل في دعوة \"أريسا\" للخروج، جاهدًا جذب انتباهها.",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 66647,
+      "season": 1,
+      "episode": 17,
+      "netflix_episode_id": 80070067,
+      "nf_season": 1,
+      "nf_episode": 17,
+      "nf_title_en": "Anywhere for You",
+      "tmdb_name_en": "Anywhere for You",
+      "tmdb_air_date": "2016-02-22",
+      "ar_name": "أيّ مكان لأجلك",
+      "ar_overview": "يجهّز \"أرمان\" والآخرون غرفة يابانية الطراز لـ \"مينوري\" و \"تاتسويا\"، وتتعهد \"أريسا\" بأنها سترافق \"آرمان\" إلى أي مكان إن فاز في مباراته.",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 66647,
+      "season": 1,
+      "episode": 18,
+      "netflix_episode_id": 80070068,
+      "nf_season": 1,
+      "nf_episode": 18,
+      "nf_title_en": "Worst Date Ever",
+      "tmdb_name_en": "Worst Date Ever",
+      "tmdb_air_date": "2016-02-29",
+      "ar_name": "أسوأ موعد غراميّ على الإطلاق",
+      "ar_overview": "تعترف \"مينوري\" بمشاكل علاقتها مع \"تاتسويا\" لأختها الكبرى \"كورومي\"، والتي تستعلم من \"مينوري\" إذا كانا قد مارسا جنس المصالحة أم لا.",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 66647,
+      "season": 1,
+      "episode": 19,
+      "netflix_episode_id": 80094988,
+      "nf_season": 2,
+      "nf_episode": 19,
+      "nf_title_en": "A Christmas Nightmare",
+      "tmdb_name_en": "A Christmas Nightmare",
+      "tmdb_air_date": "2016-04-11",
+      "ar_name": "كابوس عيد الميلاد",
+      "ar_overview": "يخرج \"آرمان\" و \"أريسا\" في موعد عشاء في عيد الميلاد، ويمسكان بيد بعضهما ويستمتعان بأضواء العيد، ثم يعترف \"آرمان\" بمشاعره لـ \"أريسا\".",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 66647,
+      "season": 1,
+      "episode": 20,
+      "netflix_episode_id": 80094989,
+      "nf_season": 2,
+      "nf_episode": 20,
+      "nf_title_en": "Scissorhands",
+      "tmdb_name_en": "Scissorhands",
+      "tmdb_air_date": "2016-04-18",
+      "ar_name": "ذو المقصات",
+      "ar_overview": "تشتعل الإثارة عندما يستقبل \"تيراس هاوس\" عضوين جديدين، لكن يتسبب حادث في نشوب صدام بين \"ناتسومي\" و \"مينوري\" عند وصول \"ناتسومي\".",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 66647,
+      "season": 1,
+      "episode": 21,
+      "netflix_episode_id": 80094990,
+      "nf_season": 2,
+      "nf_episode": 21,
+      "nf_title_en": "Case of Poke Bowl",
+      "tmdb_name_en": "Case of Poke Bowl",
+      "tmdb_air_date": "2016-04-25",
+      "ar_name": "قضية سلطانية الأعشاب",
+      "ar_overview": "تدعو العضوة الجديدة \"ناتسومي\" \"أرمان\" للخروج إلى الشاطئ في صباح أحد الأيام. ولاحقًا، يعد \"آرمان\" سلطة أسماك تُدعى \"بوكي\" لـ \"أريسا\".",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 66647,
+      "season": 1,
+      "episode": 22,
+      "netflix_episode_id": 80094991,
+      "nf_season": 2,
+      "nf_episode": 22,
+      "nf_title_en": "Case of the Meat",
+      "tmdb_name_en": "Case of the Meat",
+      "tmdb_air_date": "2016-05-02",
+      "ar_name": "قضية اللحوم",
+      "ar_overview": "يكتشف النزلاء في إحدى الليالي أن الطعام في المنزل قد نفد، فتقترح \"مينوري\" تناول لحم \"واغيو\" البقري الفاخر الذي حصل عليه \"تاتسويا\" كهدية.",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 66647,
+      "season": 1,
+      "episode": 23,
+      "netflix_episode_id": 80094992,
+      "nf_season": 2,
+      "nf_episode": 23,
+      "nf_title_en": "No Use Crying Over Meat",
+      "tmdb_name_en": "No Use Crying Over Meat",
+      "tmdb_air_date": "2016-05-09",
+      "ar_name": "لا فائدة من البكاء على اللحم",
+      "ar_overview": "يغضب \"تاتسويا\" من زملائه في المنزل لتناولهم قِطع اللحم الخاصة به دون استئذانه، وتأتي شقيقة \"مينوري\" الكبرى للزيارة وتتفاهم معه.",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 66647,
+      "season": 1,
+      "episode": 24,
+      "netflix_episode_id": 80094993,
+      "nf_season": 2,
+      "nf_episode": 24,
+      "nf_title_en": "New It Girl in the City",
+      "tmdb_name_en": "New It Girl in the City",
+      "tmdb_air_date": "2016-05-16",
+      "ar_name": "فتاة جديدة في المدينة",
+      "ar_overview": "يغادر \"تاتسويا\" و \"مينوري\" المنزل كحبيبين بعد سبعة أشهر، وتكتشف الفتاة الجديدة بعد وصولها مباشرةً أنها صارت محور حبّ الشباب.",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 66647,
+      "season": 1,
+      "episode": 25,
+      "netflix_episode_id": 80094994,
+      "nf_season": 2,
+      "nf_episode": 25,
+      "nf_title_en": "Mr. Perfect in the City",
+      "tmdb_name_en": "Mr. Perfect in the City",
+      "tmdb_air_date": "2016-05-23",
+      "ar_name": "الرجل المثالي في المدينة",
+      "ar_overview": "ينتقل طالب الهندسة المعمارية الطموح \"يوتو هاندا\" إلى المنزل بعد وصول \"ميساكي\"، وينوي إكمال دراسته في جامعة \"هارفارد\" ويجذب انتباه الفتيات.",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 66647,
+      "season": 1,
+      "episode": 26,
+      "netflix_episode_id": 80094995,
+      "nf_season": 2,
+      "nf_episode": 26,
+      "nf_title_en": "Love Is in the Air",
+      "tmdb_name_en": "Love Is in the Air",
+      "tmdb_air_date": "2016-05-30",
+      "ar_name": "الحب في الأجواء",
+      "ar_overview": "يبدي \"هيكارو\" اهتمامه بزميلة السكن الجديدة \"ميساكي\"، ولا يخفي انزعاجه عندما تتحدث عن عشيقها السابق. ولاحقًا، عندما يكونان بمفردهما...",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 66647,
+      "season": 1,
+      "episode": 27,
+      "netflix_episode_id": 80094996,
+      "nf_season": 2,
+      "nf_episode": 27,
+      "nf_title_en": "Always Smiling With You",
+      "tmdb_name_en": "Always Smiling With You",
+      "tmdb_air_date": "2016-06-06",
+      "ar_name": "أبتسمُ دائمًا وأنا معك",
+      "ar_overview": "يصحب \"هيكارو\" \"ميساكي\" في جولة رومانسية على الدراجة النارية إلى الشاطئ، وتخبر \"ميساكي\" \"ناتسومي\" أنها تمنّت لو دام الموعد إلى الأبد.",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 66647,
+      "season": 1,
+      "episode": 28,
+      "netflix_episode_id": 80094997,
+      "nf_season": 2,
+      "nf_episode": 28,
+      "nf_title_en": "Cry, Cry, Cry",
+      "tmdb_name_en": "Cry, Cry, Cry",
+      "tmdb_air_date": "2016-06-13",
+      "ar_name": "بكاء، بكاء، بكاء",
+      "ar_overview": "يعِد \"يوتو\" بالذهاب إلى الصيد مع \"ناتسومي\" لكنه يغير رأيه ويصارحها بعدم إمكانه الذهاب بسبب صديقته الحميمة فتبدأ \"ناتسومي\" في البكاء.",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 66647,
+      "season": 1,
+      "episode": 29,
+      "netflix_episode_id": 80094998,
+      "nf_season": 2,
+      "nf_episode": 29,
+      "nf_title_en": "Nightie Nightmare",
+      "tmdb_name_en": "Nightie Nightmare",
+      "tmdb_air_date": "2016-06-20",
+      "ar_name": "كابوس رداء النوم",
+      "ar_overview": "تنضم طالبة المدرسة الثانوية \"ريكو\" الفائزة في مسابقة ملكة جمال وطنية إلى المجموعة، ثم تصادقها \"ميساكي\" وتتبادلان الحديث عن \"هيكارو\".",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 66647,
+      "season": 1,
+      "episode": 30,
+      "netflix_episode_id": 80094999,
+      "nf_season": 2,
+      "nf_episode": 30,
+      "nf_title_en": "Girl's Decision in Love",
+      "tmdb_name_en": "Girl's Decision in Love",
+      "tmdb_air_date": "2016-06-27",
+      "ar_name": "قرار الفتاة في الحب",
+      "ar_overview": "تعلّق \"ناتسومي\" على ملابس النوم التي اشترتها \"ميساكي\" تماشيًا مع ذوق \"هيكارو\" فيندلع بينهما شجار، وينحاز \"يوتو\" ضد \"ناتسومي\".",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 66647,
+      "season": 1,
+      "episode": 31,
+      "netflix_episode_id": 80095200,
+      "nf_season": 2,
+      "nf_episode": 31,
+      "nf_title_en": "Natsumi & Fuyumi",
+      "tmdb_name_en": "Natsumi & Fuyumi",
+      "tmdb_air_date": "2016-07-04",
+      "ar_name": "ناتسومي وفويومي",
+      "ar_overview": "تعترف \"ميساكي\" بمشاعرها لـ \"هيكارو\"، وتقول شيئًا في تلك الليلة يُثير غضب \"ناتسومي\" بشكل لا يصدق، وتدفع ثمنًا باهظًا لذلك في النهاية.",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 66647,
+      "season": 1,
+      "episode": 32,
+      "netflix_episode_id": 80095201,
+      "nf_season": 2,
+      "nf_episode": 32,
+      "nf_title_en": "Shall We \"Pas de Deux\"?",
+      "tmdb_name_en": "Shall We Pas de Deux?",
+      "tmdb_air_date": "2016-07-11",
+      "ar_name": "هلّا رقصنا \"رقصة لاثنين\"؟",
+      "ar_overview": "يُصدم بقية الأعضاء عندما يُعلن \"هيكارو\" فجأة أنه سيغادر المنزل برفقة \"ناتسومي\"، وتتحدث \"ميساكي\" معه على انفراد.",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 66647,
+      "season": 1,
+      "episode": 33,
+      "netflix_episode_id": 80095202,
+      "nf_season": 2,
+      "nf_episode": 33,
+      "nf_title_en": "First Dip in the Pool",
+      "tmdb_name_en": "First Dip in the Pool",
+      "tmdb_air_date": "2016-07-18",
+      "ar_name": "الغطسة الأولى في المسبح",
+      "ar_overview": "يعِد \"هاياتو\" بالخروج في موعد غرامي مع \"ريكو\"، لكنها تقلق لأن سنّها صغير جدًا بالنسبة إليه، وتقع مفاجأة غير متوقعة في حفل الترحيب.",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 66647,
+      "season": 1,
+      "episode": 34,
+      "netflix_episode_id": 80095203,
+      "nf_season": 2,
+      "nf_episode": 34,
+      "nf_title_en": "Hamburg x Hamburg",
+      "tmdb_name_en": "Hamburg x Hamburg",
+      "tmdb_air_date": "2016-07-25",
+      "ar_name": "هامبورغ × هامبورغ",
+      "ar_overview": "تسأل \"ريكو\" \"هاياتو\" إن كان يعتبرها غير ناضجة لكنه يطمئنُها ويقرران التوجه إلى \"تسوكيجي\" في موعد ثانٍ لهما ويشارك \"أرمان\" في مهرجان.",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 66647,
+      "season": 1,
+      "episode": 35,
+      "netflix_episode_id": 80095204,
+      "nf_season": 2,
+      "nf_episode": 35,
+      "nf_title_en": "Bye Bye Mr. Perfect",
+      "tmdb_name_en": "Bye Bye Mr. Perfect",
+      "tmdb_air_date": "2016-08-02",
+      "ar_name": "وداعًا أيها الرجل المثالي",
+      "ar_overview": "تحلّت \"موموكا\" بالشجاعة وسألت \"أرمان\" الخروج إلى الشاطئ، ويستمتع \"هاياتو\" و \"ريكو\" بموعدهما في \"تسوكيجي\"، بينما يتخذ \"يوتو\" قرارًا.",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 66647,
+      "season": 1,
+      "episode": 36,
+      "netflix_episode_id": 80095205,
+      "nf_season": 2,
+      "nf_episode": 36,
+      "nf_title_en": "Byrnes Sandwich",
+      "tmdb_name_en": "Byrnes Sandwich",
+      "tmdb_air_date": "2016-08-09",
+      "ar_name": "شطيرة بايرنز",
+      "ar_overview": "يصل \"يوكي\" إلى المنزل بعد مغادرة \"هاندا\" بقليل، وهو حسن المظهر وطويل القامة وعلى نمط \"ريكو\" من الرجال، لكنه يضع عينيه على فتاة أخرى.",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 66647,
+      "season": 1,
+      "episode": 37,
+      "netflix_episode_id": 80116702,
+      "nf_season": 2,
+      "nf_episode": 37,
+      "nf_title_en": "Slow Down Your Love",
+      "tmdb_name_en": "Slow Down Your Love",
+      "tmdb_air_date": "2016-08-16",
+      "ar_name": "تمهّلْ في وتيرة حبّك",
+      "ar_overview": "وضع \"يوكي\" عينه على \"ميساكي\" منذ انتقاله ويطلب منها الخروج في موعد، بينما تُفصح له \"ميساكي\" عن مشاعرها غير المتبادلة نحو \"هيكارو\".",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 66647,
+      "season": 1,
+      "episode": 38,
+      "netflix_episode_id": 80116703,
+      "nf_season": 2,
+      "nf_episode": 38,
+      "nf_title_en": "Quick to Say I Love You",
+      "tmdb_name_en": "Quick to Say I Love You",
+      "tmdb_air_date": "2016-08-23",
+      "ar_name": "السرعة في الاعتراف بالحب",
+      "ar_overview": "تحاول \"ريكو\" تصفية الأجواء مع \"هاياتو\" بعد انتهاء موعدهما الغرامي بشكلٍ محرج، بينما تواجه \"موموكا\" منافسة مصيرية.",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 66647,
+      "season": 1,
+      "episode": 39,
+      "netflix_episode_id": 80116704,
+      "nf_season": 2,
+      "nf_episode": 39,
+      "nf_title_en": "Rocket Girl Dives Into Love",
+      "tmdb_name_en": "Rocket Girl Dives Into Love",
+      "tmdb_air_date": "2016-08-30",
+      "ar_name": "فتاة الصواريخ تنغمس في الحب",
+      "ar_overview": "لا يستطيع \"يوكي\" تمالك نفسه ويعترف بحبه لـ \"ميساكي\" في حفل عيد ميلادها، وتسأله في الصباح التالي ما إذا كان يتذكّر ما فعله.",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 66647,
+      "season": 1,
+      "episode": 40,
+      "netflix_episode_id": 80116705,
+      "nf_season": 2,
+      "nf_episode": 40,
+      "nf_title_en": "Midsummer Intimacy",
+      "tmdb_name_en": "Midsummer Intimacy",
+      "tmdb_air_date": "2016-09-06",
+      "ar_name": "حميمية منتصف الصيف",
+      "ar_overview": "سرعان ما تعترف الوافدة الجديدة \"ماساكو\" بحبها لـ \"هاياتو\" وتعِد بالطبخ معه، ويمضيان ذات ليلة بعض الوقت بمفردهما في المسبح.",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 66647,
+      "season": 1,
+      "episode": 41,
+      "netflix_episode_id": 80116706,
+      "nf_season": 2,
+      "nf_episode": 41,
+      "nf_title_en": "Better Luck This Time",
+      "tmdb_name_en": "Better Luck This Time",
+      "tmdb_air_date": "2016-09-13",
+      "ar_name": "حظ أوفر هذه المرة",
+      "ar_overview": "يبدأ \"يوكي\" رحلته الأولى مع \"ميساكي\" متجهين إلى \"يوكوهاما\"، حيثما انتهت قصة حبها فيما مضى... ويخبرها أخيرًا بما يشعر به تجاهها.",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 66647,
+      "season": 1,
+      "episode": 42,
+      "netflix_episode_id": 80116707,
+      "nf_season": 2,
+      "nf_episode": 42,
+      "nf_title_en": "Fragile Boy, Fragile Girl",
+      "tmdb_name_en": "Fragile Boy, Fragile Girl",
+      "tmdb_air_date": "2016-09-20",
+      "ar_name": "فتًى هشّ، فتاة هشّة",
+      "ar_overview": "تشعر \"ماساكو\" بمشاعر أكبر تجاه \"هاياتو\"، وبعدما رأته مع \"ريكو\"، دعته للخروج في موعد، ويذهب \"أرمان\" للتزلج ليلًا.",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 66647,
+      "season": 1,
+      "episode": 43,
+      "netflix_episode_id": 80116708,
+      "nf_season": 2,
+      "nf_episode": 43,
+      "nf_title_en": "Kiss and Tell",
+      "tmdb_name_en": "Kiss and Tell",
+      "tmdb_air_date": "2016-10-04",
+      "ar_name": "تبادَل القُبل وأخبِر",
+      "ar_overview": "ينتهي موعد \"ريكو\" و \"هاياتو\" لمشاهدة الألعاب النارية بشكل هادئ. ويقول أنه لا يراها كامرأة، ولكن هذا التصريح يبدو نتيجة طبيعية.",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 66647,
+      "season": 1,
+      "episode": 44,
+      "netflix_episode_id": 80116709,
+      "nf_season": 2,
+      "nf_episode": 44,
+      "nf_title_en": "Price of a Lie",
+      "tmdb_name_en": "Price of a Lie",
+      "tmdb_air_date": "2016-10-11",
+      "ar_name": "ثمن الكذبة",
+      "ar_overview": "بالرغم من عدم تطور العلاقة بين \"ريكو\" و \"هاياتو\"، إلا أن زملاءهما في السكن يسألونهما لدى علمهم بأنهما تبادلا القبل بالفعل.",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 66647,
+      "season": 1,
+      "episode": 45,
+      "netflix_episode_id": 80116710,
+      "nf_season": 2,
+      "nf_episode": 45,
+      "nf_title_en": "The Riko Special",
+      "tmdb_name_en": "The Riko Special",
+      "tmdb_air_date": "2016-10-18",
+      "ar_name": "يومٌ خاص بريكو",
+      "ar_overview": "يواجه رفاق السكن \"هاياتو\" و \"ريكو\" بشأن الأكاذيب التي ذكراها عن علاقتهما، وتلتزم \"هاياتو\" الصمت في حين تتجه كل الأنظار إلى \"ريكو\".",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 66647,
+      "season": 1,
+      "episode": 46,
+      "netflix_episode_id": 80116711,
+      "nf_season": 2,
+      "nf_episode": 46,
+      "nf_title_en": "Bye Bye Terrace House in the City",
+      "tmdb_name_en": "Bye Bye Terrace House in the City",
+      "tmdb_air_date": "2016-10-25",
+      "ar_name": "وداعًا للمنزل المصفوف في المدينة",
+      "ar_overview": "في حلقة الموسم الختامية وبعد أن حل المساء الذي سيشهد موعدهما، تستعد \"هاياتو\" لـلقاء \"ريكو\" في مطعمه، لكنها قد تتجه إلى مكانٍ آخر.",
+      "match_method": "absolute_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "nasa-live-on-netflix-82066548",
+  "netflix_id": "82066548",
+  "netflix_title_en": "NASA+ Live on Netflix",
+  "netflix_title_ar": "",
+  "tmdb_tv": 318843,
+  "tmdb_name": "NASA+ Live on Netflix",
+  "tmdb_popularity": 0.2724,
+  "tmdb_genres": [],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:11:04+00:00",
+  "show_match": {
+    "how": "search",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 3,
+    "disagree": 0,
+    "comparable": 3,
+    "pairs": 3,
+    "method": "english_title"
+  },
+  "stats": {
+    "to_fill": 3,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 3,
+    "mapped": 3
+  },
+  "entries": [
+    {
+      "tmdb_tv": 318843,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 83073915,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "NASA’s SpaceX Crew-11 Launch",
+      "tmdb_name_en": "NASA's SpaceX Crew-11 Launch",
+      "tmdb_air_date": "2025-07-31",
+      "ar_name": "انطلاق مهمة ناسا كرو-11 بالتعاون مع شركة سبيس إكس",
+      "ar_overview": "تُطلق \"ناسا\" مهمتها الفضائية \"كرو-11\" بالتعاون مع شركة \"سبيس إكس\" نحو محطة الفضاء الدولية. (تسجيل مباشر باللغة الإنجليزية)",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 318843,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 83073919,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "NASA’s Artemis II: Lunar Fly-By",
+      "tmdb_name_en": "NASA's Artemis II: Lunar Fly-By",
+      "tmdb_air_date": "2026-04-06",
+      "ar_name": "مهمة ناسا أرتميس 2: التحليق نحو القمر",
+      "ar_overview": "يدور أربعة رواد فضاء حول الجانب البعيد من القمر ويبثّون تفاصيل ما يشاهدونه على سطحه لحظة بلحظة. (تسجيل مباشر باللغة الإنجليزية).",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 318843,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 82077651,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "NASA's Artemis II Crew Comes Home",
+      "tmdb_name_en": "NASA's Artemis II Crew Comes Home",
+      "tmdb_air_date": "2026-04-10",
+      "ar_name": "مهمة ناسا أرتميس 2: عودة الطاقم إلى الأرض",
+      "ar_overview": "بعد رحلة تاريخية حول القمر، يعود طاقم مهمة \"أرتميس 2\" إلى الأرض بالهبوط في مياه المحيط الهادئ. (تسجيل مباشر باللغة الإنجليزية).",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

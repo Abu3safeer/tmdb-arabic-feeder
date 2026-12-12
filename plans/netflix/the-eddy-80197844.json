@@ -1,0 +1,181 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "the-eddy-80197844",
+  "netflix_id": "80197844",
+  "netflix_title_en": "The Eddy",
+  "netflix_title_ar": "",
+  "tmdb_tv": 86784,
+  "tmdb_name": "The Eddy",
+  "tmdb_popularity": 8.2908,
+  "tmdb_genres": [
+    "Drama"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:05:49+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 8,
+    "disagree": 0,
+    "comparable": 8,
+    "pairs": 8,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 8,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 8,
+    "mapped": 8
+  },
+  "entries": [
+    {
+      "tmdb_tv": 86784,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 80211091,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Elliot",
+      "tmdb_name_en": "Elliot",
+      "tmdb_air_date": "2020-05-08",
+      "ar_name": "إليوت",
+      "ar_overview": "بينما يواجه \"إليوت\"، مالك نادٍ للجاز، مشاكل مالية وتوتّرات بين أعضاء الفرقة وزيارة من ابنته المراهقة، يقلب تحوّل صادم في الأحداث حياته.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 86784,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 80211092,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Julie",
+      "tmdb_name_en": "Julie",
+      "tmdb_air_date": "2020-05-08",
+      "ar_name": "جولي",
+      "ar_overview": "تلتحق \"جولي\" بمدرسة ثانوية دولية، ولكن سرعان ما تشعر بعدم الارتياح فتبدأ في التصرف بشكل غير لائق، ويُخفي \"إليوت\" القلِق دليلًا عن الشرطة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 86784,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 80211093,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Amira",
+      "tmdb_name_en": "Amira",
+      "tmdb_air_date": "2020-05-08",
+      "ar_name": "أميرة",
+      "ar_overview": "بعد جنازة يشوبها التوتّر، تُفاجئ الفرقة \"أميرة\" باحتفال مختلف تمامًا عن المعتاد. أمّا \"إليوت\"، فيُصادف الرجل الذي أبرحه ضربًا في النادي.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 86784,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 80211094,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Jude",
+      "tmdb_name_en": "Jude",
+      "tmdb_air_date": "2020-05-08",
+      "ar_name": "جود",
+      "ar_overview": "يقضي \"جود\" يومًا مشحونًا ومربكًا مع حبيبته السابقة، وحبيبها الجديد. أما \"إليوت\"، فيُعاني من طلبات العصابة والشرطة... تُرى ماذا سيحدث؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 86784,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 80211095,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Maja",
+      "tmdb_name_en": "Maja",
+      "tmdb_air_date": "2020-05-08",
+      "ar_name": "مايا",
+      "ar_overview": "فيما يوشك \"إليوت\" أن يُبرم عقدًا غنائيًا، تتلقّى \"مايا\" عرضًا لتذهب في جولة برفقة مغنٍّ مشهور، وتقرّر أن الوقت قد حان لتمعن التفكير بحياتها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 86784,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 80211096,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "Sim",
+      "tmdb_name_en": "Sim",
+      "tmdb_air_date": "2020-05-08",
+      "ar_name": "سيم",
+      "ar_overview": "يتأزّم الوضع مع اقتراب الموعد النهائي، فيهرع \"إليوت\" لإيجاد المال المفقود، وترافق \"جولي\" \"سيم\" في سعيه لجمع المال ليرسل جدته إلى \"مكة\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 86784,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 80211097,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "Katarina",
+      "tmdb_name_en": "Katarina",
+      "tmdb_air_date": "2020-05-08",
+      "ar_name": "كاتارينا",
+      "ar_overview": "تسجّل الفرقة مع \"فرانك ليفي\"، وتعاني \"كاتارينا\" من وطأة الالتزامات العائلية والشعور بالندم. أمّا \"جولي\" و\"سيم\"، فيقرّران بدء صفحة جديدة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 86784,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 80211098,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "The Eddy",
+      "tmdb_name_en": "The Eddy",
+      "tmdb_air_date": "2020-05-08",
+      "ar_name": "نادي الجاز",
+      "ar_overview": "بينما يستعد \"إليوت\" لعودته إلى المسرح، تصل والدة \"جولي\" إلى \"باريس\". أما شقيق \"أميرة\"، فيزورها سريعًا ليحذرها ويمارس \"سامي\" مزيدًا من الضغط.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

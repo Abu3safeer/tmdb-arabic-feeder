@@ -1,0 +1,109 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "james-acaster-repertoire-80213803",
+  "netflix_id": "80213803",
+  "netflix_title_en": "James Acaster: Repertoire",
+  "netflix_title_ar": "",
+  "tmdb_tv": 78319,
+  "tmdb_name": "James Acaster: Repertoire",
+  "tmdb_popularity": 2.7411,
+  "tmdb_genres": [
+    "Comedy"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:06:05+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 4,
+    "disagree": 0,
+    "comparable": 4,
+    "pairs": 4,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 4,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 4,
+    "mapped": 4
+  },
+  "entries": [
+    {
+      "tmdb_tv": 78319,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 80213662,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Recognise",
+      "tmdb_name_en": "Recognise",
+      "tmdb_air_date": "2018-03-27",
+      "ar_name": "كشف الستار",
+      "ar_overview": "يسخر \"جيمس\" من ولعه بالثغرات والطعام المجاني وأحلام الطفولة وصناديق الورق المقوى وغيرها، ثم يشارك تسجيلًا صوتيًّا من برنامجه السري.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 78319,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 80213663,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Represent",
+      "tmdb_name_en": "Represent",
+      "tmdb_air_date": "2018-03-27",
+      "ar_name": "المُحلّف",
+      "ar_overview": "يتناول \"جيمس\" بعض أخبار المشاهير الخفيفة ويناقش عمل هيئة المحلفين وطرق التدليك السيئة والهدايا الخفية وكعكات الحظ والمنزلقات المائية وغيرها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 78319,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 80213664,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Reset",
+      "tmdb_name_en": "Reset",
+      "tmdb_air_date": "2018-03-27",
+      "ar_name": "برنامج حماية الشهود",
+      "ar_overview": "يشرح \"جيمس\" حيلة العسل المضمونة النتائج، ويتطرَّق إلى المتاحف البريطانية وحواجز متاجر البقالة وبرنامج حماية الشهود ومصطلحات المعكرونة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 78319,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 80213665,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Recap",
+      "tmdb_name_en": "Recap",
+      "tmdb_air_date": "2018-03-27",
+      "ar_name": "رجل عبور الطريق",
+      "ar_overview": "يناقش \"جيمس\" بحثه الرائد عن الخبز، ويغني عن نادي فريق كرة القدم في بلدته، ويشارك آراءه عن البوظة والتويستر وبشرة الشفاه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

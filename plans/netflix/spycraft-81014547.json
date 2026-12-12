@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "spycraft-81014547",
+  "netflix_id": "81014547",
+  "netflix_title_en": "Spycraft",
+  "netflix_title_ar": "",
+  "tmdb_tv": 116986,
+  "tmdb_name": "Spycraft",
+  "tmdb_popularity": 5.0351,
+  "tmdb_genres": [
+    "Documentary",
+    "War & Politics"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:06:56+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 8,
+    "disagree": 0,
+    "comparable": 8,
+    "pairs": 8,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 1,
+    "already_on_tmdb": 7,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 8,
+    "mapped": 8
+  },
+  "entries": [
+    {
+      "tmdb_tv": 116986,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81066334,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Sexspionage",
+      "tmdb_name_en": "Sexspionage",
+      "tmdb_air_date": "2021-01-20",
+      "ar_name": "الجنس أداة للتجسّس",
+      "ar_overview": "منذ وُجد التجسس، شكّل الجنس والوعد بممارسته وسيلتين فعّالتين للإقناع والابتزاز… وهذه الأساليب لا تزال تُتّبع حتى يومنا هذا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

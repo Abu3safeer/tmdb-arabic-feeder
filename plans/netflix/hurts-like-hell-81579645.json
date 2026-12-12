@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "hurts-like-hell-81579645",
+  "netflix_id": "81579645",
+  "netflix_title_en": "Hurts Like Hell",
+  "netflix_title_ar": "",
+  "tmdb_tv": 204129,
+  "tmdb_name": "Hurts Like Hell",
+  "tmdb_popularity": 3.4525,
+  "tmdb_genres": [
+    "Drama",
+    "Documentary"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:09:29+00:00",
+  "show_match": {
+    "how": "search",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 0,
+    "disagree": 0,
+    "comparable": 0,
+    "pairs": 4,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 4,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 4,
+    "mapped": 4
+  },
+  "entries": [
+    {
+      "tmdb_tv": 204129,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81581064,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Episode 1",
+      "tmdb_name_en": "Episode 1",
+      "tmdb_air_date": "2022-07-13",
+      "ar_name": "",
+      "ar_overview": "عندما يتحدى مقامر بارع مقامرًا مخضرمًا سيئ السمعة برهان خلال مباراة في الملاكمة التايلندية، تصبح التبعات أكثر مما يُحتمل.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 204129,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81581065,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Episode 2",
+      "tmdb_name_en": "Episode 2",
+      "tmdb_air_date": "2022-07-13",
+      "ar_name": "",
+      "ar_overview": "يقبل أحد حكّام الملاكمة رشوةً قبل مباراة كبرى، لكنّه يجد نفسه في مأزق بينما كان يسعى لأن يعيش حياة طبيعية ويتصالح مع ابنته.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 204129,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81581066,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Episode 3",
+      "tmdb_name_en": "Episode 3",
+      "tmdb_air_date": "2022-07-13",
+      "ar_name": "",
+      "ar_overview": "يكافح ملاكم صغير بارع في أسلوب \"ماي تاي\" للخروج من مستنقع الفقر دعمًا لأمّه… ولكن ثمّة عاقبة مأساوية في انتظاره خلال أهمّ مباراة يخوضها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 204129,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81581067,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Episode 4",
+      "tmdb_name_en": "Episode 4",
+      "tmdb_air_date": "2022-07-13",
+      "ar_name": "",
+      "ar_overview": "بينما يعود الماضي بتداعياته الوخيمة ليطارد حَكمًا سابقًا، يشجّع أحد الآباء الداعمين ابنه على دخول الحلبة كي يخوض مباراة العمر.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    }
+  ]
+}

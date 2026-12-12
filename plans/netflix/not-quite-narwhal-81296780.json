@@ -1,0 +1,740 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "not-quite-narwhal-81296780",
+  "netflix_id": "81296780",
+  "netflix_title_en": "Not Quite Narwhal",
+  "netflix_title_ar": "",
+  "tmdb_tv": 218576,
+  "tmdb_name": "Not Quite Narwhal",
+  "tmdb_popularity": 6.6565,
+  "tmdb_genres": [
+    "Kids",
+    "Animation"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:08:19+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 39,
+    "disagree": 0,
+    "comparable": 39,
+    "pairs": 39,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 39,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 39,
+    "mapped": 39
+  },
+  "entries": [
+    {
+      "tmdb_tv": 218576,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81689878,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Somewhere",
+      "tmdb_name_en": "Somewhere",
+      "tmdb_air_date": "2023-06-19",
+      "ar_name": "مكان ما",
+      "ar_overview": "أثناء جولة استكشافية في أعماق البحار مع \"سكالوب\"، ينجرف \"كيلب\" إلى مكان سحري حيث يستطيع المشي… وجميع الكائنات فيه تشبهه تمامًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 218576,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81689879,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Over the Rainbow",
+      "tmdb_name_en": "Over the Rainbow",
+      "tmdb_air_date": "2023-06-19",
+      "ar_name": "قوس قزح",
+      "ar_overview": "يتضح أنّ صنع قوس قزح أمر أصعب ممّا يبدو! ورغم أنّ أمام \"كيلب\" الكثير ليتعلّمه عن كونه وحيد قرن، فسيشقّ هذا الصغير طريقه الخاص بنفسه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 218576,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81689880,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Tacos",
+      "tmdb_name_en": "Tacos",
+      "tmdb_air_date": "2023-06-19",
+      "ar_name": "شطائر التاكوس",
+      "ar_overview": "بعد أن يتذوّق شطائر التاكو المقرمشة لأول مرة، يحاول \"كيلب\" إحضار بعض منها لعائلته… لكن مياه المحيط تجعل هذه الشطائر رطبة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 218576,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81689881,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Rainy Day",
+      "tmdb_name_en": "Rainy Day",
+      "tmdb_air_date": "2023-06-19",
+      "ar_name": "يوم ممطر",
+      "ar_overview": "عندما تُفسد الأمطار أجواء المرح أثناء لعبة \"نحلة الحفيف\"، يُقنع \"كيلب\" أصدقاءه من وحيدي القرن بابتكار طريقة جديدة للعب.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 218576,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 81689882,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Little Sisters",
+      "tmdb_name_en": "Little Sisters",
+      "tmdb_air_date": "2023-06-19",
+      "ar_name": "الشقيقات الصغيرات",
+      "ar_overview": "كان يُفترض على \"بيكسي\" مساعدة أختها \"جونيبر\" في صنع قوس قزح، بينما كان على \"كيلب\" مساعدة أخته \"سكالوب\" في العثور على أصداف… ربما بإمكانهما مساعدة بعضهما بعضًا!",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 218576,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 81689883,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "Tricky Treasure",
+      "tmdb_name_en": "Tricky Treasure",
+      "tmdb_air_date": "2023-06-19",
+      "ar_name": "كنز غريب",
+      "ar_overview": "يجد الأصدقاء شيئًا على الشاطئ لم يروه من قبل… تُرى هل هو زينة للشعر، أم كرة \"رولي بولي\"، أم شيء آخر؟ فكل شيء ممكن.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 218576,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 81689884,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "Crabby",
+      "tmdb_name_en": "Crabby",
+      "tmdb_air_date": "2023-06-19",
+      "ar_name": "كرابي",
+      "ar_overview": "السلطعون الأليف الخاص بـ\"بيكسي\" يقود الفريق إلى مكان مدهش فيه نباتات مضيئة… وكهف عميق مظلم مليء بالمفاجآت.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 218576,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 81689885,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "Spe-Shell",
+      "tmdb_name_en": "Spe-Shell",
+      "tmdb_air_date": "2023-06-19",
+      "ar_name": "صَدفة مميزة",
+      "ar_overview": "هناك حفل \"سواريه لامعة \" في \"وادي الوميض\"، والجميع مدعو… لذلك، تبحث \"سكالوب\" بإصرار شديد عن أكثر صدفة لامعة ومميزة لتحضرها معها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 218576,
+      "season": 1,
+      "episode": 9,
+      "netflix_episode_id": 81689886,
+      "nf_season": 1,
+      "nf_episode": 9,
+      "nf_title_en": "Spinny Water",
+      "tmdb_name_en": "Spinny Water",
+      "tmdb_air_date": "2023-06-19",
+      "ar_name": "مياه دوارة",
+      "ar_overview": "يحاول أصدقاء \"كيلب\" في المحيط السباحة عبر مضمار عوائق المياه الدوارة… ولكن مع قليل من التدريب، سيتمكّنون قريبًا من السباحة مثل \"كروز\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 218576,
+      "season": 1,
+      "episode": 10,
+      "netflix_episode_id": 81689887,
+      "nf_season": 1,
+      "nf_episode": 10,
+      "nf_title_en": "Kelp's Song",
+      "tmdb_name_en": "Kelp's Song",
+      "tmdb_air_date": "2023-06-19",
+      "ar_name": "أغنية كيلب",
+      "ar_overview": "هناك أغنية جذابة عالقة في رأس \"كيلب\"، لكن لا يستطيع أصدقاؤه سماعها… تُرى هل يمكنهم إعادة تأليفها بالعثور على الأصوات الصحيحة وترتيبها معًا؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 218576,
+      "season": 1,
+      "episode": 11,
+      "netflix_episode_id": 81689888,
+      "nf_season": 1,
+      "nf_episode": 11,
+      "nf_title_en": "Playground",
+      "tmdb_name_en": "Playground",
+      "tmdb_air_date": "2023-06-19",
+      "ar_name": "الملعب",
+      "ar_overview": "يحوّل الصغار في المحيط جزءًا من سفينة غارقة إلى ملعب بنفق مستدير ودوامة محار وزحلوقة كما يأملون… لقد حان وقت العمل!",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 218576,
+      "season": 1,
+      "episode": 12,
+      "netflix_episode_id": 81689889,
+      "nf_season": 1,
+      "nf_episode": 12,
+      "nf_title_en": "Sparkless",
+      "tmdb_name_en": "Sparkless",
+      "tmdb_air_date": "2023-06-19",
+      "ar_name": "بلا سحر",
+      "ar_overview": "بعد أن أسقط صخرة عن طريق الخطأ أوقفت مجرى الشلال، يخشى \"كيلب\" من استخدام سحره لتحريكها… ولكن هل تجربة الحياة بلا سحر ستكون ممتعة؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 218576,
+      "season": 1,
+      "episode": 13,
+      "netflix_episode_id": 81689890,
+      "nf_season": 1,
+      "nf_episode": 13,
+      "nf_title_en": "Mom's Birthday",
+      "tmdb_name_en": "Mom's Birthday",
+      "tmdb_air_date": "2023-06-19",
+      "ar_name": "عيد ميلاد أمي",
+      "ar_overview": "لدى \"سكالوب\" خطط رائعة لرقصة عيد ميلاد والدتها، لكن \"كيلب\" و\"كروز\" لا يؤديان الحركات بالشكل الصحيح… فهل يستطيعون بتعاونهم معًا من تقديم عرض يُسعدها؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 218576,
+      "season": 1,
+      "episode": 14,
+      "netflix_episode_id": 81689891,
+      "nf_season": 1,
+      "nf_episode": 14,
+      "nf_title_en": "Angries",
+      "tmdb_name_en": "Angries",
+      "tmdb_air_date": "2023-06-19",
+      "ar_name": "نوبة غضب",
+      "ar_overview": "تنتاب \"جونيبر\" المحبطة الكثير من المشاعر، ولكن لا تبدو أنها مشاعر جيدة… تُرى هل يمكن لأصدقائها مساعدتها في التنفيس عمّا في داخلها من غضب؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 218576,
+      "season": 1,
+      "episode": 15,
+      "netflix_episode_id": 81689892,
+      "nf_season": 1,
+      "nf_episode": 15,
+      "nf_title_en": "Tuskist",
+      "tmdb_name_en": "Tuskist",
+      "tmdb_air_date": "2023-06-19",
+      "ar_name": "طبيبة الأنياب",
+      "ar_overview": "تشعر \"سكالوب\" بالخوف من زيارة الدكتورة \"سباركلتاسك\" للمرة الأولى، لذا يعرض \"كيلب\" مرافقتها مع والدتها، لكنهم يضلّون دربهم… فهل تتمكن \"سكالوب\" من قيادة الطريق؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 218576,
+      "season": 1,
+      "episode": 16,
+      "netflix_episode_id": 81689893,
+      "nf_season": 1,
+      "nf_episode": 16,
+      "nf_title_en": "Three Moon Festival",
+      "tmdb_name_en": "Three Moon Festival",
+      "tmdb_air_date": "2023-06-19",
+      "ar_name": "مهرجان الأقمار الثلاثة",
+      "ar_overview": "عندما يهدد الضباب الكثيف بإلغاء \"مهرجان الأقمار الثلاثة\" السنوي على \"أرض وحيدي القرن\"، يغوص \"كيلب\" عميقًا لينقذ الموقف ويحقق الأمنيات.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 218576,
+      "season": 1,
+      "episode": 17,
+      "netflix_episode_id": 81689894,
+      "nf_season": 1,
+      "nf_episode": 17,
+      "nf_title_en": "Message in a Bubble",
+      "tmdb_name_en": "Message in a Bubble",
+      "tmdb_air_date": "2023-06-19",
+      "ar_name": "رسالة في فقاعة",
+      "ar_overview": "يكتشف \"كيلب\" شيئًا جديدًا عن سحر فقاعته أثناء بناء حصن على الشاطئ، وهو أمر يُلهم \"بيكسي\" بإرسال رسالة خاصة إلى \"جونيبر\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 218576,
+      "season": 1,
+      "episode": 18,
+      "netflix_episode_id": 81689895,
+      "nf_season": 1,
+      "nf_episode": 18,
+      "nf_title_en": "Glitteretti",
+      "tmdb_name_en": "Glitteretti",
+      "tmdb_air_date": "2023-06-19",
+      "ar_name": "قصاصات لامعة",
+      "ar_overview": "تهبّ الرياح بقوة لتعصف بعيدًا ببذرة \"جونيبر\" السحرية قبل حفل الزراعة الخاص بها مباشرة… فهل تمنحها فكرة ذكية فرصة ثانية لتتألق؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 218576,
+      "season": 1,
+      "episode": 19,
+      "netflix_episode_id": 81689896,
+      "nf_season": 1,
+      "nf_episode": 19,
+      "nf_title_en": "Talent Show",
+      "tmdb_name_en": "Talent Show",
+      "tmdb_air_date": "2023-06-19",
+      "ar_name": "عرض المواهب",
+      "ar_overview": "لا يطيق \"كيلب\" الانتظار ليغنّي أغنية خاصة عن أخته في \"عرض المواهب\"، لكن \"سكالوب\" غير متأكدة من شعورها تجاه مشاركة الأغنية مع الآخرين.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 218576,
+      "season": 1,
+      "episode": 20,
+      "netflix_episode_id": 81689897,
+      "nf_season": 1,
+      "nf_episode": 20,
+      "nf_title_en": "Sad Sad Plant",
+      "tmdb_name_en": "Sad Sad Plant",
+      "tmdb_air_date": "2023-06-19",
+      "ar_name": "نبات حزين للغاية",
+      "ar_overview": "عندما تطلب \"ريكي\" من صغار وحيدي القرن رعاية النباتات، يختار \"كيلب\" نباتًا يبدو عليه الحزن ويحتاج إلى مساعدة إضافية… فهل يتمكن من جعله ينمو؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 218576,
+      "season": 1,
+      "episode": 21,
+      "netflix_episode_id": 81689898,
+      "nf_season": 1,
+      "nf_episode": 21,
+      "nf_title_en": "Salty and Sweet",
+      "tmdb_name_en": "Salty and Sweet",
+      "tmdb_air_date": "2023-06-19",
+      "ar_name": "مالح وحلو",
+      "ar_overview": "\"أولي\" و\"كيلب\" يريدان إعداد طعام شهي من أجل الطاهي \"جيه\"، لكنهما لا يستطيعان ضبط النكهات… وقد يحلّ مكوّن خاص من البحر هذه المشكلة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 218576,
+      "season": 1,
+      "episode": 22,
+      "netflix_episode_id": 81689899,
+      "nf_season": 1,
+      "nf_episode": 22,
+      "nf_title_en": "Cruz Blues",
+      "tmdb_name_en": "Cruz Blues",
+      "tmdb_air_date": "2023-06-19",
+      "ar_name": "كروز حزين",
+      "ar_overview": "حين يشعر \"كروز\" بأنه \"ليس على طبيعته\"، ينطلق \"كيلب\" في مهمة ليرفع من معنوياته… ولكن إذا فشل في إبهاج صديقه، فهل يسبب له الأمر حالة من الإحباط؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 218576,
+      "season": 1,
+      "episode": 23,
+      "netflix_episode_id": 81689900,
+      "nf_season": 1,
+      "nf_episode": 23,
+      "nf_title_en": "Pet Sitters",
+      "tmdb_name_en": "Pet Sitters",
+      "tmdb_air_date": "2023-06-19",
+      "ar_name": "مجالسة السلطعون",
+      "ar_overview": "يجالس \"كيلب\" و\"سكالوب\" السلطعون كي تتمكن \"بيكسي\" و\"جونيبر\" من زيارة جدتهما… إنها مسؤولية كبيرة، و\"كرابي\" في حقيقة الأمر صعب المراس.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 218576,
+      "season": 1,
+      "episode": 24,
+      "netflix_episode_id": 81689901,
+      "nf_season": 1,
+      "nf_episode": 24,
+      "nf_title_en": "Narwhalicorn Day",
+      "tmdb_name_en": "Narwhalicorn Day",
+      "tmdb_air_date": "2023-06-19",
+      "ar_name": "يوم سحر النروال",
+      "ar_overview": "جميع وحيدي القرن ينتظرون \"كيلب\" في \"يوم السحر\"، وجميع الناروال ينتظرونه أيضًا في \"عيد الناروال\"، وقد لا يتمكّن من الاحتفال بكلا العيدين… أم أنه سيستطيع فعل ذلك؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 218576,
+      "season": 1,
+      "episode": 25,
+      "netflix_episode_id": 81689902,
+      "nf_season": 1,
+      "nf_episode": 25,
+      "nf_title_en": "Sea Monsters",
+      "tmdb_name_en": "Sea Monsters",
+      "tmdb_air_date": "2023-06-19",
+      "ar_name": "وحوش البحر",
+      "ar_overview": "أثناء البحث عن الأصداف في الطرف الشرقي من المحيط، تلتقي \"سكالوب\" بـ\"وحش البحر\" وجهًا لوجه… ولكنه لا يبدو مخيفًا على الإطلاق كما كانت تتخيله.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 218576,
+      "season": 1,
+      "episode": 26,
+      "netflix_episode_id": 81689903,
+      "nf_season": 1,
+      "nf_episode": 26,
+      "nf_title_en": "Puff Fruit",
+      "tmdb_name_en": "Puff Fruit",
+      "tmdb_air_date": "2023-06-19",
+      "ar_name": "الفاكهة المنفوخة",
+      "ar_overview": "تتساقط الكتل اللزجة من الأعلى فتهدد محصول أعشاب الأب في أعماق البحر… فهل يستطيع \"كيلب\" وأصدقاؤه معرفة مصدر هذه الكتل؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 218576,
+      "season": 1,
+      "episode": 27,
+      "netflix_episode_id": 81382654,
+      "nf_season": 1,
+      "nf_episode": 27,
+      "nf_title_en": "Chef J's Tale",
+      "tmdb_name_en": "Chef J's Tale",
+      "tmdb_air_date": "2023-06-19",
+      "ar_name": "قصة الطاهي جيه",
+      "ar_overview": "يتعرّض \"أولي\" للإصابة في حافره فيعجز عن الذهاب في مغامرة مع أصدقائه، لكن الطاهي \"جيه\" يحمل المرح في جعبته للجميع… وكل ما عليهم هو إطلاق العنان لخيالهم.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 218576,
+      "season": 2,
+      "episode": 1,
+      "netflix_episode_id": 81374336,
+      "nf_season": 2,
+      "nf_episode": 1,
+      "nf_title_en": "Best Friend's Day / The White Whale",
+      "tmdb_name_en": "Best Friend's Day / The White Whale",
+      "tmdb_air_date": "2024-01-22",
+      "ar_name": "يوم الصديق المفضل \\ الحوت الأبيض",
+      "ar_overview": "\"كيلب\" و\"بيكسي\" هما صديقان مقربان لا يفرّقهما شيء، إلى أن يختلفا في أمر ما… فهل يستطيعان إصلاحه؟ أمّا \"أولي\"، فلديه حلم بمقابلة الحوت الأبيض لكنه لا يجيد السباحة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 218576,
+      "season": 2,
+      "episode": 2,
+      "netflix_episode_id": 81374337,
+      "nf_season": 2,
+      "nf_episode": 2,
+      "nf_title_en": "Shark and Pilot Fish / Theo",
+      "tmdb_name_en": "Shark and Pilot Fish / Theo",
+      "tmdb_air_date": "2024-01-22",
+      "ar_name": "القرش وسمكة الربان \\ ثيو",
+      "ar_overview": "يساعد \"كيلب\" و\"سكالوب\" سمكة ربّان تائهة على الرجوع إلى صديقها القرش، ويظهر التوتر على \"ثيو\" عندما يلعب مع أصدقائه ألعابًا معينة… فهل هناك أمر يضايقه؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 218576,
+      "season": 2,
+      "episode": 3,
+      "netflix_episode_id": 81374338,
+      "nf_season": 2,
+      "nf_episode": 3,
+      "nf_title_en": "Berry Race / The Artist",
+      "tmdb_name_en": "Berry Race / The Artist",
+      "tmdb_air_date": "2024-01-22",
+      "ar_name": "سباق التوت \\ الفنان",
+      "ar_overview": "بعد العثور على التوت، يخوض الأصدقاء سباقًا لمعرفة مَن الأحق بأكله. ويبحث \"كيلب\" و\"سكالوب\" و\"كروز\" عن الشخصية المبدعة التي صنعت منحوتة رائعة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 218576,
+      "season": 2,
+      "episode": 4,
+      "netflix_episode_id": 81374339,
+      "nf_season": 2,
+      "nf_episode": 4,
+      "nf_title_en": "Winkly Fest / Snow",
+      "tmdb_name_en": "Winkly Fest / Snow",
+      "tmdb_air_date": "2024-01-22",
+      "ar_name": "العيد البَرَّاق \\ ثلج",
+      "ar_overview": "ترغب \"بيكسي\" في احتفال تقليدي بـ\"العيد البرّاق\"، لكن بالتأكيد هناك الكثير من القوانين. ويتبع وحيدو القرن فضولهم خلال بحثهم عن الثلج.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 218576,
+      "season": 2,
+      "episode": 5,
+      "netflix_episode_id": 81374340,
+      "nf_season": 2,
+      "nf_episode": 5,
+      "nf_title_en": "Stuff / Campout",
+      "tmdb_name_en": "Stuff / Campout",
+      "tmdb_air_date": "2024-01-22",
+      "ar_name": "أشياء \\ تخييم",
+      "ar_overview": "يزور \"كيلب\" و\"سكالوب\" ولعبة \"سكالوب\" المفضلة كهف الكنوز السرّي الذي يملكه السيد \"بيرلي\"، ويخشى \"أولي\" من أن يكون \"كيلب\" محبطًا من تجربته الأولى في التخييم.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 218576,
+      "season": 2,
+      "episode": 6,
+      "netflix_episode_id": 81374341,
+      "nf_season": 2,
+      "nf_episode": 6,
+      "nf_title_en": "Family Trip / Great Great Grandicorn",
+      "tmdb_name_en": "Family Trip / Great Great Grandicorn",
+      "tmdb_air_date": "2024-01-22",
+      "ar_name": "رحلة عائلية \\ فريدة القرن",
+      "ar_overview": "لا يطيق السيد \"تاسكينغتون\" الانتظار لاصطحاب العائلة في رحلة إلى \"جبل الجليد الهائل\"، وتكلّف \"فريدة القرن\" مجموعة وحيدي القرن بمهمة صعبة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 218576,
+      "season": 2,
+      "episode": 7,
+      "netflix_episode_id": 81374342,
+      "nf_season": 2,
+      "nf_episode": 7,
+      "nf_title_en": "She Said, She Said / Starfish",
+      "tmdb_name_en": "She Said, She Said / Starfish",
+      "tmdb_air_date": "2024-01-22",
+      "ar_name": "أين الحقيقة \\ نجم البحر",
+      "ar_overview": "حين تفشل \"توبا ليلي\" في أداء عرضها المنفرد أمام الرفاق، تحاول \"بيكسي\" و\"جونيبر\" فهم السبب. وفي يوم حافل، يقدّم نجم بحر المساعدة إلى \"كيلب\" وأصدقائه دون إدراكهم لذلك.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 218576,
+      "season": 2,
+      "episode": 8,
+      "netflix_episode_id": 81374343,
+      "nf_season": 2,
+      "nf_episode": 8,
+      "nf_title_en": "Leroy's Caterpillar / Lost Spark",
+      "tmdb_name_en": "Leroy's Caterpillar / Lost Spark",
+      "tmdb_air_date": "2024-01-22",
+      "ar_name": "يرقة ليروي \\ السحر المفقود",
+      "ar_overview": "يصادق \"ليروي\" يرقة، لكنها لن تبقى يرقة إلى الأبد. وعندما تفقد \"بيكسي\" سحرها، تساعد \"ريكي\" وحيدي القرن في البحث عن الدواء.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 218576,
+      "season": 2,
+      "episode": 9,
+      "netflix_episode_id": 81382655,
+      "nf_season": 2,
+      "nf_episode": 9,
+      "nf_title_en": "Spark Bees / Best in Show",
+      "tmdb_name_en": "Spark Bees / Best in Show",
+      "tmdb_air_date": "2024-01-22",
+      "ar_name": "النحل السحري \\ أفضل عرض",
+      "ar_overview": "يطارد وحيدو القرن النحل السحري لإبعاده، لكن النحل لديه عمل مهم. وتفعل \"سكالوب\" شيئًا ليس لطيفًا للفوز بمسابقة \"أفضل عرض\" في \"الملاهي المائية\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 218576,
+      "season": 2,
+      "episode": 10,
+      "netflix_episode_id": 81382656,
+      "nf_season": 2,
+      "nf_episode": 10,
+      "nf_title_en": "Superfan / Barb",
+      "tmdb_name_en": "Superfan / Barb",
+      "tmdb_air_date": "2024-01-22",
+      "ar_name": "معجب ولهان \\ بارب",
+      "ar_overview": "يعشق \"كيلب\" مشاهدة لعبة \"كرة السحر\"، غير أنه في الواقع لا يلعبها بالمهارة الكافية. وترغب صديقة غامضة في الانضمام إلى ألعاب حفل الحيتان، لكنها خجولة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 218576,
+      "season": 2,
+      "episode": 11,
+      "netflix_episode_id": 81382657,
+      "nf_season": 2,
+      "nf_episode": 11,
+      "nf_title_en": "Memory Spark / Wondertusk",
+      "tmdb_name_en": "Memory Spark / Wondertusk",
+      "tmdb_air_date": "2024-01-22",
+      "ar_name": "سحر الذاكرة \\ الناب العجيب",
+      "ar_overview": "يريد \"كيلب\" أن يعرض لأمه واحدة من ذكريات جدته باستخدام مهارة سحرية جديدة. وفي استعراض للسحر، تعتقد \"سكالوب\" أنّ لنابها قدرات خاصة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 218576,
+      "season": 2,
+      "episode": 12,
+      "netflix_episode_id": 81382658,
+      "nf_season": 2,
+      "nf_episode": 12,
+      "nf_title_en": "Clamshell Day",
+      "tmdb_name_en": "Clamshell Day",
+      "tmdb_air_date": "2024-01-22",
+      "ar_name": "عيد الصدفة",
+      "ar_overview": "في \"عيد الصدَفة\"، يشارك \"كيلب\" في \"طقس عبور الناروال\" أمام أحبابه… ولكن في حالة لم يقدر على كسر الجليد، هل يُعدّ حقًا حوت ناروال؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,181 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "tiny-creatures-81004151",
+  "netflix_id": "81004151",
+  "netflix_title_en": "Tiny Creatures",
+  "netflix_title_ar": "",
+  "tmdb_tv": 106514,
+  "tmdb_name": "Tiny Creatures",
+  "tmdb_popularity": 2.5613,
+  "tmdb_genres": [
+    "Documentary"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:06:50+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 8,
+    "disagree": 0,
+    "comparable": 8,
+    "pairs": 8,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 8,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 8,
+    "mapped": 8
+  },
+  "entries": [
+    {
+      "tmdb_tv": 106514,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81019323,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Arizona",
+      "tmdb_name_en": "Arizona",
+      "tmdb_air_date": "2020-08-07",
+      "ar_name": "أريزونا",
+      "ar_overview": "تواجه الكائنات الصعاب على الحدود في \"أريزونا\"، إذ يجب على جرذ كنغري أن يحظى بمهارة كافية لتفادي أفعًى مجلجلة وسحلية \"وحش هيلا\" ودراجة نارية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 106514,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81019322,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "New York",
+      "tmdb_name_en": "New York",
+      "tmdb_air_date": "2020-08-07",
+      "ar_name": "نيويورك",
+      "ar_overview": "عندما يغيب مَن في المنزل، سيلعب القداد الذهبي المُدلل… ولكن هل يهدأ فضوله عندما ينتهي به الأمر في شوارع \"نيويورك\" مواجهًا مغامرة حقيقية؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 106514,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81019326,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Minnesota",
+      "tmdb_name_en": "Minnesota",
+      "tmdb_air_date": "2020-08-07",
+      "ar_name": "مينيسوتا",
+      "ar_overview": "يتجنّب بوم جحور مساعدي لاعبي الغولف في الملعب قبل أن يجبره ابن مقرض على الابتعاد عن مساحة اللعب، وعليه التفوّق على منافسيه ليعود إلى منزله.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 106514,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81019321,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Texas",
+      "tmdb_name_en": "Texas",
+      "tmdb_air_date": "2020-08-07",
+      "ar_name": "تكساس",
+      "ar_overview": "في بيئة \"تكساس\" العدائية، توفّر إحدى المزارع طعامًا سريعًا للفأرة الأمّ خفيفة الحركة، ولكن عليها التحرّك بدهاء كي لا تصبح عشاءً لبومة بيضاء.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 106514,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 81019325,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Louisiana",
+      "tmdb_name_en": "Louisiana",
+      "tmdb_air_date": "2020-08-07",
+      "ar_name": "لويزيانا",
+      "ar_overview": "تمهّد حدّة بصر هذا السنجاب المميّز وطبيعته المحبّة للّعب الطريق أمامه لاستكشاف منزل في الضواحي، وهو آخر مكان يتوقّع أن يقابل فيه نصفه الآخر.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 106514,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 81019324,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "Florida",
+      "tmdb_name_en": "Florida",
+      "tmdb_air_date": "2020-08-07",
+      "ar_name": "فلوريدا",
+      "ar_overview": "يجتمع الدهاء مع خفة الحركة في \"إيفرغليدز\"، \"فلوريدا\"، حيث يمارس الغراب لعبة خطيرة مع جرذة في كوخ الصيد... فهل يصبح هذان العدوّان صديقين؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 106514,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 81019327,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "Washington",
+      "tmdb_name_en": "Washington",
+      "tmdb_air_date": "2020-08-07",
+      "ar_name": "واشنطن",
+      "ar_overview": "بعد إنقاذها من القمامة واستعدادها للتجول حرّة طليقة، تجوب بطّة صغيرة محظوظة موطنها الجديد: غرفة نوم صبيّ… ولكنّ ملاذها يعجّ بالمخاطر.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 106514,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 81019328,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "New Hampshire",
+      "tmdb_name_en": "New Hampshire",
+      "tmdb_air_date": "2020-08-07",
+      "ar_name": "نيو هامبشير",
+      "ar_overview": "مع حلول الليل، تتسلّل ظربانة مخطّطة خجولة خلسة للبحث عن طعام حتى يعترض فأر شريد أبواب عالمها. ولكن حين يواجهها باز، أتهاجمه برذاذها أم تهرب؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

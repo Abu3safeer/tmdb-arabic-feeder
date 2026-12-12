@@ -1,0 +1,111 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "ajin-demi-human-80043576",
+  "netflix_id": "80043576",
+  "netflix_title_en": "AJIN: Demi-Human",
+  "netflix_title_ar": "",
+  "tmdb_tv": 65292,
+  "tmdb_name": "Ajin",
+  "tmdb_popularity": 19.7045,
+  "tmdb_genres": [
+    "Animation",
+    "Action & Adventure",
+    "Mystery"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:04:48+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 0.42
+  },
+  "episode_match": {
+    "agree": 4,
+    "disagree": 0,
+    "comparable": 4,
+    "pairs": 4,
+    "method": "english_title"
+  },
+  "stats": {
+    "to_fill": 4,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 26,
+    "mapped": 4
+  },
+  "entries": [
+    {
+      "tmdb_tv": 65292,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 80043749,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Have you ever seen a black ghost?",
+      "tmdb_name_en": "Have You Ever Seen a Black Ghost?",
+      "tmdb_air_date": "2016-02-06",
+      "ar_name": "هل رأيت شبحًا أسود من قبل؟",
+      "ar_overview": "تقاوم \"إيزومي\" المعتدي في غرفة \"إيريكو\" في المستشفى، ويتلقّى \"كيي\" دعوة غامضة بعدما افترق عن \"كايتو\".",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65292,
+      "season": 2,
+      "episode": 3,
+      "netflix_episode_id": 80108199,
+      "nf_season": 2,
+      "nf_episode": 3,
+      "nf_title_en": "But I’m always scared",
+      "tmdb_name_en": "I'm Always Scared",
+      "tmdb_air_date": "2016-10-21",
+      "ar_name": "لكنني خائف دائمًا",
+      "ar_overview": "يضع \"توساكي\" خطة للإمساك بـ \"ساتو\"، لكن يشعر \"كي\" أنه في غير موضعه في الفريق. وفي الوقت ذاته، ينتقل \"ساتو\" إلى الرجل الثاني في القائمة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65292,
+      "season": 2,
+      "episode": 7,
+      "netflix_episode_id": 80108403,
+      "nf_season": 2,
+      "nf_episode": 7,
+      "nf_title_en": "Kuro, just once more, please!",
+      "tmdb_name_en": "Kuro-chan, Just Once More, Please!",
+      "tmdb_air_date": "2016-11-18",
+      "ar_name": "مرة أخرى فقط، يا \"كورو\"، رجاءً!",
+      "ar_overview": "يحاول \"كي\" والفريق إيقاف سيارة \"ألميدا\" قبل أن تتمكن من الهرب إلى السفارة الأمريكية، بينما يستعد \"ساتو\" لعملية الاغتيال التالية.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65292,
+      "season": 2,
+      "episode": 10,
+      "netflix_episode_id": 80108406,
+      "nf_season": 2,
+      "nf_episode": 10,
+      "nf_title_en": "I won't do it",
+      "tmdb_name_en": "I Won't Do It",
+      "tmdb_air_date": "2016-12-02",
+      "ar_name": "لن أفعل ذلك",
+      "ar_overview": "يهجر \"كي\" الفريق مُلقيًا اللوم على نفسه لفشل الخطة، بينما يبدأ \"ساتو\" موجته الثالثة ويقتحم قاعدة عسكرية مدججًا بالأسلحة.",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

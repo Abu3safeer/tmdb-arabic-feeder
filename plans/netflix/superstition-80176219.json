@@ -1,0 +1,255 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "superstition-80176219",
+  "netflix_id": "80176219",
+  "netflix_title_en": "Superstition",
+  "netflix_title_ar": "",
+  "tmdb_tv": 74104,
+  "tmdb_name": "Superstition",
+  "tmdb_popularity": 6.388,
+  "tmdb_genres": [
+    "Sci-Fi & Fantasy",
+    "Mystery",
+    "Drama"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:05:33+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 12,
+    "disagree": 0,
+    "comparable": 12,
+    "pairs": 12,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 12,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 12,
+    "mapped": 12
+  },
+  "entries": [
+    {
+      "tmdb_tv": 74104,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 80176250,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Pilot",
+      "tmdb_name_en": "Pilot",
+      "tmdb_air_date": "2017-10-20",
+      "ar_name": "حلقة تجريبية",
+      "ar_overview": "بعد تأدية الخدمة خارج البلاد كجندي بحرية والعودة إلى وطنه، ينضمّ \"كالفن\" إلى عمل أسرته... تخليص بلدتهم الغامضة من أحلك الشرور الخفية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 74104,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 80194705,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "The Dredge",
+      "tmdb_name_en": "The Dredge",
+      "tmdb_air_date": "2017-10-27",
+      "ar_name": "الجرّافة",
+      "ar_overview": "تواجه دار جنائز \"هاستنغز\" مشكلة مع الدخلاء، ويعاني \"كالفن\" من علاقة باردة. أما \"بي\" فتظهر قواها، وتتعمق \"غارفي\" في البحث عن بعض الأسرار.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 74104,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 80194706,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Half Truths & Half Breeds",
+      "tmdb_name_en": "Half Truths & Half Breeds",
+      "tmdb_air_date": "2017-11-03",
+      "ar_name": "نصف بشري ونصف شرير",
+      "ar_overview": "يجذب وصول رجل غامض إلى \"لا روشيل\" انتباه \"كالفن\" وصحبته، حيث ينطلقون للكشف عن هويته.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 74104,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 80194707,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Through The Looking Glass",
+      "tmdb_name_en": "Through The Looking Glass",
+      "tmdb_air_date": "2017-11-10",
+      "ar_name": "عبر المرآة",
+      "ar_overview": "بعد أن خرجت غارة للشرطة عمّا هو متوقع، يتمّ الإيقاع بروح \"ماي\" في عالم مرآة مشؤوم قد لا تعود منه أبدًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 74104,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 80194708,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Tangled Web",
+      "tmdb_name_en": "Tangled Web",
+      "tmdb_air_date": "2017-11-17",
+      "ar_name": "الشبكة المنسوجة",
+      "ar_overview": "يستقبل آل \"هاستنغز\" زائرة غير متوقعة، حيث تصل ومعها تحذير شديد ومكيدة خطيرة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 74104,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 80194709,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "Dr. Dredge M.D.",
+      "tmdb_name_en": "Dr. Dredge M.D.",
+      "tmdb_air_date": "2017-12-01",
+      "ar_name": "الطبيب الجرّافة",
+      "ar_overview": "يبدأ \"كالفن\" في التشكيك في دوافع \"إيزاك\"، وتكتشف \"غارفي\" اكتشافًا محرجًا، فيما تستعد بلدة \"لا روشيل\" للاحتفال بـ\"يوم التأسيس\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 74104,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 80194710,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "Echoes Of My Mind",
+      "tmdb_name_en": "Echoes of My Mind",
+      "tmdb_air_date": "2017-12-14",
+      "ar_name": "أصداء في عقلي",
+      "ar_overview": "أثناء البحث عن \"كالفن\"، يُظهر \"إيزاك\" قسوته على المخلوقات الشيطانية، فيما تخضع \"ماي\" لضغط سياسي لتترك الاحتفال يمضي كما هو مخطط له.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 74104,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 80194711,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "You're Not My Momma",
+      "tmdb_name_en": "You're Not My Momma",
+      "tmdb_air_date": "2017-12-21",
+      "ar_name": "أنتِ لستِ أمي",
+      "ar_overview": "بعد أن تدمّر عاصفة قوية شبكة الكهرباء في المدينة، تبدأ دمية امرأة قد ماتت مؤخرًا في حملة ثأر مخيفة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 74104,
+      "season": 1,
+      "episode": 9,
+      "netflix_episode_id": 80194712,
+      "nf_season": 1,
+      "nf_episode": 9,
+      "nf_title_en": "Uncle Bubba",
+      "tmdb_name_en": "Uncle Bubba",
+      "tmdb_air_date": "2017-12-28",
+      "ar_name": "العمّ بابا",
+      "ar_overview": "بعد أن ظن \"إيزاك\" و\"بي\" أن المكان قد أصبح لهما بمفردهما، يأتيهما العم \"بابا\" بساعة غريبة تقوم بما هو أكثر بكثير من مجرد إظهار الوقت.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 74104,
+      "season": 1,
+      "episode": 10,
+      "netflix_episode_id": 80194713,
+      "nf_season": 1,
+      "nf_episode": 10,
+      "nf_title_en": "Green-On-Blue",
+      "tmdb_name_en": "Green-on-Blue",
+      "tmdb_air_date": "2018-01-04",
+      "ar_name": "هجوم من متسلّل",
+      "ar_overview": "بينما تتأقلم \"تيلي\" مع خسارتها لأمها، تستعرض \"غارفي\" قواها أمام \"روس\"، ويحقق \"كالفن\" في توجّه غريب في قاعدة عسكرية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 74104,
+      "season": 1,
+      "episode": 11,
+      "netflix_episode_id": 80194714,
+      "nf_season": 1,
+      "nf_episode": 11,
+      "nf_title_en": "Back To One",
+      "tmdb_name_en": "Back to One",
+      "tmdb_air_date": "2018-01-11",
+      "ar_name": "العودة إلى الأساسيات",
+      "ar_overview": "يقع آل \"هاستنغز\" فيما يبدو أنه حلقة زمنية مفرغة، ويتعيّن عليهم العمل معًا لتحديد سبب تكرار هذه الرؤية السابقة الجماعية والعمل على إيقافها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 74104,
+      "season": 1,
+      "episode": 12,
+      "netflix_episode_id": 80194715,
+      "nf_season": 1,
+      "nf_episode": 12,
+      "nf_title_en": "Resurrection",
+      "tmdb_name_en": "Resurrection",
+      "tmdb_air_date": "2018-01-18",
+      "ar_name": "عملية البعث",
+      "ar_overview": "فيما يشن \"كالفن\" حربًا على عدة جبهات، تبذل بقية آل \"هاستنغز\" آخر ما في وسعها لإيقاف مخطط \"الجرافة\"، وهو بعث الأرواح.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

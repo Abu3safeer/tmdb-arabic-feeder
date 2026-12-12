@@ -1,0 +1,417 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "toy-boy-81036622",
+  "netflix_id": "81036622",
+  "netflix_title_en": "Toy Boy",
+  "netflix_title_ar": "",
+  "tmdb_tv": 87763,
+  "tmdb_name": "Toy Boy",
+  "tmdb_popularity": 6.0548,
+  "tmdb_genres": [
+    "Drama",
+    "Mystery",
+    "Crime"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:07:09+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 21,
+    "disagree": 0,
+    "comparable": 21,
+    "pairs": 21,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 21,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 21,
+    "mapped": 21
+  },
+  "entries": [
+    {
+      "tmdb_tv": 87763,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81036704,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Pilot",
+      "tmdb_name_en": "Pilot",
+      "tmdb_air_date": "2019-09-08",
+      "ar_name": "البداية",
+      "ar_overview": "بعد سبع سنوات في السجن، يحظى راقص بارع بإطلاق سراح مشروط وبإعادة محاكمته دون توقُّع منه، فيبحث عن دليل لإثبات أن تهمة القتل قد لُفِّقت إليه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 87763,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81036705,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Among the Dead",
+      "tmdb_name_en": "Among the Dead",
+      "tmdb_air_date": "2019-09-15",
+      "ar_name": "وسط الموتى",
+      "ar_overview": "يجد \"هوغو\" طريقة ليفحص عن قرب سيارة الطبيب الشرعي المحطمة، وتتعقب \"تريانا\" مسار أموال مشبوهة في \"مليلية\"، ويصادق \"أندريا\" شخصًا مختلفًا عنه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 87763,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81036706,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "The Final Judgement",
+      "tmdb_name_en": "The Final Judgement",
+      "tmdb_air_date": "2019-09-22",
+      "ar_name": "الحكم النهائي",
+      "ar_overview": "حين يُلمح \"أندريا\" أن حادثته في ليلة جريمة القتل كانت غطاء، يفحص \"هوغو\" سجلات المستشفى ليتأكد من إجراءات دخول \"ماكارينا\" ومغادرتها كما ادعت.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 87763,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81036707,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Square One",
+      "tmdb_name_en": "Square One",
+      "tmdb_air_date": "2019-09-29",
+      "ar_name": "نقطة الصفر",
+      "ar_overview": "يستميت \"هوغو\" لإخفاء حقيقة مغادرته \"إنفرنو\" وقت وقوع جريمة القتل الجديدة، فيما تتقرّب من \"أندريا\" والدة صديق قديم له وتتوسّل إليه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 87763,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 81036708,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "The Murderer's Pulse",
+      "tmdb_name_en": "The Murderer's Pulse",
+      "tmdb_air_date": "2019-10-06",
+      "ar_name": "نبض القاتل",
+      "ar_overview": "تلحظ \"تريانا\" أنّ ساعة يد \"فيليب\" مفقودة من أدلة الشرطة ثمّ تدرك أنها تُرسل معلوماتها لصفحة إلكترونية، وتكتشف \"ماكارينا\" المزيد عن \"ألفارو\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 87763,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 81036709,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "End of the Tunnel",
+      "tmdb_name_en": "End of the Tunnel",
+      "tmdb_air_date": "2019-10-13",
+      "ar_name": "نهاية النفق",
+      "ar_overview": "تُحدَّد هوية الجثة التي وُجدت في القارب، لكن الشكّ يدفع \"هوغو\" ليتحقّق من صحّتها، فيما تكتشف \"ماكارينا\" أنّ والدة \"ألفارو\" تعرف بمكانه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 87763,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 81036710,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "Masquerade",
+      "tmdb_name_en": "Masquerade",
+      "tmdb_air_date": "2019-10-20",
+      "ar_name": "الأقنعة",
+      "ar_overview": "يتذكّر \"هوغو\" تحت التنويم المغناطيسي تفاصيل مهمّة عن ليلة تورّطه، ويُعثر على ساعة يد \"فيليب\"، وعلى \"كلاوديا\" الاختيار ما بين زوجها و\"إيفان\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 87763,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 81036711,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "Sole Witness",
+      "tmdb_name_en": "Sole Witness",
+      "tmdb_air_date": "2019-10-27",
+      "ar_name": "الشاهد الوحيد",
+      "ar_overview": "يخطّط \"إيفان\" للسفر فجأةً، وتأخذ مفوّضة الشرطة الجديدة \"زاباتا\" على حين غرّة، فيما يتلقّى \"أندريا\" هدية غير متوقّعة من عمّه \"ماتيو\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 87763,
+      "season": 1,
+      "episode": 9,
+      "netflix_episode_id": 81036712,
+      "nf_season": 1,
+      "nf_episode": 9,
+      "nf_title_en": "Mother's Love",
+      "tmdb_name_en": "Mother's Love",
+      "tmdb_air_date": "2019-11-03",
+      "ar_name": "حبّ الأم",
+      "ar_overview": "يسرق \"هوغو\" من خاطفه دليلًا يقوده إلى قاتل الجثّة المحروقة، ويتّصل \"أندريا\" بـ\"خايرو\" طالبًا المساعدة، فيما يتلقّى \"أوسكار\" عرض عمل مغريًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 87763,
+      "season": 1,
+      "episode": 10,
+      "netflix_episode_id": 81036713,
+      "nf_season": 1,
+      "nf_episode": 10,
+      "nf_title_en": "Polaroids",
+      "tmdb_name_en": "Polaroids",
+      "tmdb_air_date": "2019-11-10",
+      "ar_name": "الصور",
+      "ar_overview": "يتلقّى \"أندريا\" رسالة تهديد، وتتلقّى \"ماكارينا\" إرشادات بالتوجّه إلى خزينة فيها قرص تخزين غامض، ويُجبر \"زاباتا\" \"إيفان\" على إسداء خدمة له.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 87763,
+      "season": 1,
+      "episode": 11,
+      "netflix_episode_id": 81036714,
+      "nf_season": 1,
+      "nf_episode": 11,
+      "nf_title_en": "Young Pup",
+      "tmdb_name_en": "Young Pup",
+      "tmdb_air_date": "2019-11-17",
+      "ar_name": "جرو صغير",
+      "ar_overview": "تُصاب \"ماكارينا\" بذهول إثر تعرّضها للخيانة، وتُقدّم \"تريانا\" إلى مفوّضة الشرطة دليلًا من محطّة الوقود، فيما يتلقّى \"خايرو\" عرضًا مربحًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 87763,
+      "season": 1,
+      "episode": 12,
+      "netflix_episode_id": 81036715,
+      "nf_season": 1,
+      "nf_episode": 12,
+      "nf_title_en": "Redemption",
+      "tmdb_name_en": "Redemption",
+      "tmdb_air_date": "2019-11-24",
+      "ar_name": "الخلاص",
+      "ar_overview": "تكتشف \"تريانا\" أنّ \"إيفان\" يخفي سرًّا بشأن ملهى \"إنفرنو\"، وحين يتعرّض \"خايرو\" لسرقة قرص تخزين \"أندريا\"، يتخفّى راقصو \"إنفرنو\" لاستعادته.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 87763,
+      "season": 1,
+      "episode": 13,
+      "netflix_episode_id": 81036716,
+      "nf_season": 1,
+      "nf_episode": 13,
+      "nf_title_en": "Fallen Angels",
+      "tmdb_name_en": "Fallen Angels",
+      "tmdb_air_date": "2019-12-01",
+      "ar_name": "ملائكة منبوذة",
+      "ar_overview": "يأتي شخصان من المافيا الأيرلندية للبحث عن نقود مسروقة من ملهاهما، ويواجه \"هوغو\" القاتل المغتصِب، ولكن ما قصّة الفيديو المتسرّب إلى الصحافة؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 87763,
+      "season": 2,
+      "episode": 1,
+      "netflix_episode_id": 81305613,
+      "nf_season": 2,
+      "nf_episode": 1,
+      "nf_title_en": "The Person You Love the Most",
+      "tmdb_name_en": "The Person You Love the Most",
+      "tmdb_air_date": "2021-09-26",
+      "ar_name": "أكثر شخص تحبه",
+      "ar_overview": "يبحث \"هوغو\" بعنف عن إجابات حول هويّة مفجّر \"إنفرنو\"، وتشرع \"ماكارينا\" في طلب المغفرة... فيما يؤدّي راقصو التعرّي استعراضًا لزبونة جديدة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 87763,
+      "season": 2,
+      "episode": 2,
+      "netflix_episode_id": 81305614,
+      "nf_season": 2,
+      "nf_episode": 2,
+      "nf_title_en": "What Is Sex for You?",
+      "tmdb_name_en": "What Is Sex for You?",
+      "tmdb_air_date": "2021-10-03",
+      "ar_name": "ما هو الجنس بالنسبة إليك؟",
+      "ar_overview": "على الرغم من اعتراضات \"إيفان\"، يُقدِم \"هوغو\" على مخاطرة أثناء تقصّيه أمر \"رانيا\". أمّا \"ماكارينا\" فينتابها الفضول لمعرفة المزيد عن \"التركي\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 87763,
+      "season": 2,
+      "episode": 3,
+      "netflix_episode_id": 81305615,
+      "nf_season": 2,
+      "nf_episode": 3,
+      "nf_title_en": "The Price of the Gods",
+      "tmdb_name_en": "The Price of the Gods",
+      "tmdb_air_date": "2021-10-10",
+      "ar_name": "ثمن الآلهة",
+      "ar_overview": "تحاول \"رانيا\" العثور على \"ديفيد\" المفقود قبل أخيها، ويتخلّى \"هوغو\" عن مبادئه ليتمكّن من دفع تكاليف الرعاية الصحيّة لـ\"تريانا\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 87763,
+      "season": 2,
+      "episode": 4,
+      "netflix_episode_id": 81305616,
+      "nf_season": 2,
+      "nf_episode": 4,
+      "nf_title_en": "Heaven and Hell",
+      "tmdb_name_en": "Heaven and Hell",
+      "tmdb_air_date": "2021-10-24",
+      "ar_name": "الجنة والجحيم",
+      "ar_overview": "يستخدم \"التركي\" طرقًا غير تقليديّة للتودّد لـ\"ماكارينا\"، بينما تتقرّب أخته من \"إيفان\"، ويعرض \"أندريا\" فكرة فيلمه التي استلهمها من \"خايرو\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 87763,
+      "season": 2,
+      "episode": 5,
+      "netflix_episode_id": 81305617,
+      "nf_season": 2,
+      "nf_episode": 5,
+      "nf_title_en": "Desecrated Temples",
+      "tmdb_name_en": "Desecrated Temples",
+      "tmdb_air_date": "2021-10-31",
+      "ar_name": "معابد مُنتهكة",
+      "ar_overview": "تناضل \"تريانا\" لاستعادة قوّتها، ويبحث \"التركي\" باستماتة عن \"رانيا\"، لكن يؤدّي الخيط الذي يتبعه إلى اتّهام صاعق.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 87763,
+      "season": 2,
+      "episode": 6,
+      "netflix_episode_id": 81305618,
+      "nf_season": 2,
+      "nf_episode": 6,
+      "nf_title_en": "A Grand Gesture",
+      "tmdb_name_en": "A Grand Gesture",
+      "tmdb_air_date": "2021-11-07",
+      "ar_name": "لفتة كبرى",
+      "ar_overview": "يتفاجأ \"هوغو\" بزيارة من صديق قديم. وبعد استشارة \"أندريا\" لمحاميته، يتّخذ قرارًا يتعلّق بمستقبله، أمّا \"التركي\" فيخطّط للفتة كبرى.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 87763,
+      "season": 2,
+      "episode": 7,
+      "netflix_episode_id": 81305619,
+      "nf_season": 2,
+      "nf_episode": 7,
+      "nf_title_en": "Why Do They Call Me the Turk?",
+      "tmdb_name_en": "Why Do They Call Me the Turk?",
+      "tmdb_air_date": "2021-11-14",
+      "ar_name": "لماذا ينادونني بـ(التركي)؟",
+      "ar_overview": "يحاول \"هوغو\" مساعدة \"داريو\" في الحصول على عمل، وينشأ تحالف غير متوقّع ضدّ \"التركي\" دون علمه. أمّا \"بورخا\" فيطلب من \"ماكارينا\" أمرًا عسيرًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 87763,
+      "season": 2,
+      "episode": 8,
+      "netflix_episode_id": 81305620,
+      "nf_season": 2,
+      "nf_episode": 8,
+      "nf_title_en": "Opportunities",
+      "tmdb_name_en": "Opportunities",
+      "tmdb_air_date": "2021-11-21",
+      "ar_name": "أبواب مفتوحة",
+      "ar_overview": "تستعدّ \"ماكارينا\" و\"التركي\" لأجل حفل زفافهما. أمّا \"هوغو\" و\"تريانا\"، فيجدان نفسيهما في موقف خطير، ويتعرّض \"أندريا\" لنكبة فادحة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

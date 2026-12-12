@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "exhibit-a-80245117",
+  "netflix_id": "80245117",
+  "netflix_title_en": "Exhibit A",
+  "netflix_title_ar": "",
+  "tmdb_tv": 90725,
+  "tmdb_name": "Exhibit A",
+  "tmdb_popularity": 0.9841,
+  "tmdb_genres": [
+    "Crime",
+    "Documentary",
+    "Mystery"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:06:34+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 4,
+    "disagree": 0,
+    "comparable": 4,
+    "pairs": 4,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 2,
+    "already_on_tmdb": 2,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 4,
+    "mapped": 4
+  },
+  "entries": [
+    {
+      "tmdb_tv": 90725,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 80244499,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Cadaver Dogs",
+      "tmdb_name_en": "Cadaver Dogs",
+      "tmdb_air_date": "2019-06-28",
+      "ar_name": "",
+      "ar_overview": "تصبح الافتراضات حقائق عندما تستغل شرطة \"ديترويت\" كلاب البحث والتفتيش بشكلٍ سيّئ لتلفيق تُهمة جريمة قتل لرجلٍ اختفت ابنته.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 90725,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81006748,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Touch DNA",
+      "tmdb_name_en": "Touch DNA",
+      "tmdb_air_date": "2019-06-28",
+      "ar_name": "",
+      "ar_overview": "في بروكلين، يواجهُ رجلٌ بريء تهمًا بالاعتداء بفضل اختبار حمض نووي إحصائيّ والذي يعتمد على الاستنتاجات عوضًا عن الأدلّة القاطعة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    }
+  ]
+}

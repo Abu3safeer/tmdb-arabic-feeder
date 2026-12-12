@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "aftershock-everest-and-the-nepal-earthquake-81397884",
+  "netflix_id": "81397884",
+  "netflix_title_en": "Aftershock: Everest and the Nepal Earthquake",
+  "netflix_title_ar": "",
+  "tmdb_tv": 208952,
+  "tmdb_name": "Aftershock: Everest and the Nepal Earthquake",
+  "tmdb_popularity": 1.7454,
+  "tmdb_genres": [
+    "Documentary"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:08:42+00:00",
+  "show_match": {
+    "how": "search",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 3,
+    "disagree": 0,
+    "comparable": 3,
+    "pairs": 3,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 3,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 3,
+    "mapped": 3
+  },
+  "entries": [
+    {
+      "tmdb_tv": 208952,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81487803,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Wrong Place Wrong Time",
+      "tmdb_name_en": "Wrong Place Wrong Time",
+      "tmdb_air_date": "2022-09-14",
+      "ar_name": "المكان والوقت الخطأ",
+      "ar_overview": "تُعدّ قمّة جبل \"إيفرست\" ووادي \"لانغتانغ\" في \"نيبال\" مقصدًا للمتسلّقين، إلى أن تحلّ كارثة طبيعية وتجلب الدمار إلى العاصمة \"كاتماندو\" وما حولها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 208952,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81487804,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "No Way Out",
+      "tmdb_name_en": "No Way Out",
+      "tmdb_air_date": "2022-09-14",
+      "ar_name": "لا مهرب",
+      "ar_overview": "في أعقاب الزلزال، تبدأ جهود عمليات البحث والإنقاذ انطلاقًا من المدينة وصولًا إلى الجبال بينما يبحث الناجون عن أمل وسط ظروف يائسة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 208952,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81487805,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Escape",
+      "tmdb_name_en": "Escape",
+      "tmdb_air_date": "2022-09-14",
+      "ar_name": "النجاة",
+      "ar_overview": "بعد مرور أيام على الزلزال، يركّز المتسلّقون على النجاة فوق جبل \"إيفرست\"، وتزداد حدّة التوتّرات في وادي \"لانغتانغ\"، ويحقّق المنقذون معجزات في \"كاتماندو\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

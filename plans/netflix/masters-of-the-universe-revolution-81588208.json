@@ -1,0 +1,129 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "masters-of-the-universe-revolution-81588208",
+  "netflix_id": "81588208",
+  "netflix_title_en": "Masters of the Universe: Revolution",
+  "netflix_title_ar": "",
+  "tmdb_tv": 234721,
+  "tmdb_name": "Masters of the Universe: Revolution",
+  "tmdb_popularity": 8.7139,
+  "tmdb_genres": [
+    "Animation",
+    "Action & Adventure",
+    "Sci-Fi & Fantasy"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:09:32+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 5,
+    "disagree": 0,
+    "comparable": 5,
+    "pairs": 5,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 5,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 5,
+    "mapped": 5
+  },
+  "entries": [
+    {
+      "tmdb_tv": 234721,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81588211,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Even for Kings",
+      "tmdb_name_en": "Even for Kings",
+      "tmdb_air_date": "2024-01-25",
+      "ar_name": "حتى الملوك",
+      "ar_overview": "تنشب معركة بين الخير والشر عندما ينطلق مسافر غامض في رحلة إلى \"سبتيرنيا\"، وتلجأ \"تيلا\" إلى شخصية تثق بها طلبًا للمشورة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 234721,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81588212,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Ascension",
+      "tmdb_name_en": "Ascension",
+      "tmdb_air_date": "2024-01-25",
+      "ar_name": "اعتلاء العرش",
+      "ar_overview": "يسلط شريط من ذكريات الماضي الضوء على تاريخ عائلة \"آدم\" الذي يواجه قرارًا صعبًا، وتبدأ \"تيلا\" سعيًا مهمًا، بينما يُحكم فيروس غريب قبضته على \"إتيرنوس\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 234721,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81588213,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "More Things in Heaven and Eternia",
+      "tmdb_name_en": "More Things in Heaven and Eternia",
+      "tmdb_air_date": "2024-01-25",
+      "ar_name": "في إيترنيا ما يفوق الخيال",
+      "ar_overview": "يكتشف \"سكيلاتور\" حقيقة ماضيه مع استحكام خطة \"العشيرة\" الشريرة، ويطلب \"دانكان\" و\"أوركو\" المساعدة من صديق قديم لتعزيز \"سيف القوة\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 234721,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81588214,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "The Dogs of War",
+      "tmdb_name_en": "The Dogs of War",
+      "tmdb_air_date": "2024-01-25",
+      "ar_name": "عنف ودمار",
+      "ar_overview": "بينما يعيش \"آدم\" وسط مشاعر متضاربة ويعاني من الندم، تسارع \"تيلا\" وحلفاء آخرون للدفاع عن \"إتيرنيا\"… لكن الأمر يولّد مواجهة عنيفة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 234721,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 81588215,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "The Scepter and the Sword",
+      "tmdb_name_en": "The Scepter and the Sword",
+      "tmdb_air_date": "2024-01-25",
+      "ar_name": "الصولجان والسيف",
+      "ar_overview": "يشعل السحر والتكنولوجيا شرارة الفوضى في معركة حامية الوطيس من أجل قلعة \"غراي سكال\"… فهل يستطيع أبطالنا، وتصرّف نبيل، استعادة الأمل في مستقبل \"إتيرنيا\"؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

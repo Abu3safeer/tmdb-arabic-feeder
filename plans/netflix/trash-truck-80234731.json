@@ -1,0 +1,542 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "trash-truck-80234731",
+  "netflix_id": "80234731",
+  "netflix_title_en": "Trash Truck",
+  "netflix_title_ar": "",
+  "tmdb_tv": 112442,
+  "tmdb_name": "Trash Truck",
+  "tmdb_popularity": 6.2462,
+  "tmdb_genres": [
+    "Animation",
+    "Kids"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:06:23+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 28,
+    "disagree": 0,
+    "comparable": 28,
+    "pairs": 28,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 28,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 28,
+    "mapped": 28
+  },
+  "entries": [
+    {
+      "tmdb_tv": 112442,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 80234641,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Four Wheels & Flies",
+      "tmdb_name_en": "Four Wheels & Flies",
+      "tmdb_air_date": "2020-11-10",
+      "ar_name": "شاحنة القمامة الطائرة",
+      "ar_overview": "يستاء \"تراش تراك\" بعدما يعلم أنّه لم يُصمَّم للطيران، فيساعده \"هانك\" و\"والتر\" و\"دوني\" والآنسة \"مونا\" في إيجاد طريقة خاصّة تجعله يطير.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 112442,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81010203,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Slumber Party",
+      "tmdb_name_en": "Slumber Party",
+      "tmdb_air_date": "2020-11-10",
+      "ar_name": "حفل مبيت",
+      "ar_overview": "يدعو \"هانك\" \"تراش تراك\" و\"والتر\" و\"دوني\" إلى أوّل حفل مبيت لهم… ولكن هل يكونون جميعًا بخير في خيمة حديقتهم حتى وإن خيّم الظلام في الخارج؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 112442,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81010198,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Movie Theater",
+      "tmdb_name_en": "Movie Theater",
+      "tmdb_air_date": "2020-11-10",
+      "ar_name": "صالة السينما",
+      "ar_overview": "يتحمّس الجميع لمشاهدة فيلم جديد لبطلهم المفضّل، لكن بعض المشكلات التقنية تعكّر صفوهم… وها هو \"تراش تراك\" يأتي لإنقاذ السهرة السينمائية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 112442,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81010201,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Olive Surfs",
+      "tmdb_name_en": "Olive Surfs",
+      "tmdb_air_date": "2020-11-10",
+      "ar_name": "أوليف تركب الأمواج",
+      "ar_overview": "ترغب \"أوليف\"، شقيقة \"هانك\" الصغرى، في تعلّم التزلّج، فتقدّم الآنسة \"مونا\" بعض النصائح والحيل وتُعلّم الأصدقاء كيفية إيجاد الموجة المثالية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 112442,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 81010199,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Hide and Seek",
+      "tmdb_name_en": "Hide and Seek",
+      "tmdb_air_date": "2020-11-10",
+      "ar_name": "لعبة الغُمّيضة",
+      "ar_overview": "يتوجّه \"تراش تراك\" في أوّل زيارة له إلى الطبيب بصحبة \"هانك\" بعد احتكاكهما بالبلّوط السامّ أثناء لعبة الغمّيضة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 112442,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 81010204,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "New Shoes",
+      "tmdb_name_en": "New Shoes",
+      "tmdb_air_date": "2020-11-10",
+      "ar_name": "حذاء جديد وإطارات جديدة",
+      "ar_overview": "يشتري والد \"هانك\" حذاءين جديدين لـ\"هانك\" و\"تراش تراك\" لكنهما ضيّقان ورائحتهما غريبة… فهل تساعدهما الآنسة \"مونا\" على استعادة الأحذية القديمة؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 112442,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 81010208,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "Hibernation Day",
+      "tmdb_name_en": "Hibernation Day",
+      "tmdb_air_date": "2020-11-10",
+      "ar_name": "يوم البيات الشتوي",
+      "ar_overview": "لا يريد \"والتر\" تفويت كلّ المرح الذي سيحظى به أصدقاؤه أثناء بياته الشتوي، فيبذل \"هانك\" و\"دوني\" قصارى جهدهما كي يبقياه مستيقظًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 112442,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 81010796,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "Highbeam",
+      "tmdb_name_en": "Highbeam",
+      "tmdb_air_date": "2020-11-10",
+      "ar_name": "هايبيم",
+      "ar_overview": "تأخذ الحماسة \"تراش تراك\" و\"والتر\" و\"دوني\" أثناء اللعب بمجسم \"هايبيم\"، بطل \"هانك\" المفضّل، ثم يتعيّن عليهم الاعتراف حين يعتقدون أنّه انكسر.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 112442,
+      "season": 1,
+      "episode": 9,
+      "netflix_episode_id": 81010803,
+      "nf_season": 1,
+      "nf_episode": 9,
+      "nf_title_en": "Sick Day",
+      "tmdb_name_en": "Sick Day",
+      "tmdb_air_date": "2020-11-10",
+      "ar_name": "إجازة مرضيّة",
+      "ar_overview": "يحلّ \"دوني\" و\"والتر\" محلّ \"تراش تراك\" حين يشعر بالإعياء ولا يقوى على إتمام عمله في جمع القمامة، ولكن الأمر ينتهي بهما بإحداث فوضًى عارمة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 112442,
+      "season": 1,
+      "episode": 10,
+      "netflix_episode_id": 81010801,
+      "nf_season": 1,
+      "nf_episode": 10,
+      "nf_title_en": "Trashimal",
+      "tmdb_name_en": "Trashimal",
+      "tmdb_air_date": "2020-11-10",
+      "ar_name": "التشبّه بالحيوانات",
+      "ar_overview": "يتمنّى \"هانك\" أن يعيش مثل \"تراش تراك\" وأصدقائه من الحيوانات، لكنّه سرعان ما يدرك أنه سيخسر الكثير من الأشياء، ومنها الطعام غير المتعفّن.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 112442,
+      "season": 1,
+      "episode": 11,
+      "netflix_episode_id": 81010209,
+      "nf_season": 1,
+      "nf_episode": 11,
+      "nf_title_en": "Training Wheels",
+      "tmdb_name_en": "Training Wheels",
+      "tmdb_air_date": "2020-11-10",
+      "ar_name": "عجلات التدريب",
+      "ar_overview": "بفضل مساندة \"تراش تراك\"، يتعلّم \"هانك\" كيفيّة قيادة دراجته الجديدة عبر البلدة وحده، حتى بعد تحطّم عجلتي التدريب غير الثابتتين.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 112442,
+      "season": 1,
+      "episode": 12,
+      "netflix_episode_id": 81010795,
+      "nf_season": 1,
+      "nf_episode": 12,
+      "nf_title_en": "Garbage Band",
+      "tmdb_name_en": "Garbage Band",
+      "tmdb_air_date": "2020-11-10",
+      "ar_name": "فرقة القمامة الموسيقية",
+      "ar_overview": "لا يتمكّن \"هانك\" وأصدقاؤه من التصفير، فتُريهم الآنسة \"مونا\" طرقًا ممتعة أخرى لصنع الموسيقى… وسرعان ما تتشكّل فرقتهم الموسيقية الخاصّة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 112442,
+      "season": 2,
+      "episode": 1,
+      "netflix_episode_id": 81010202,
+      "nf_season": 2,
+      "nf_episode": 1,
+      "nf_title_en": "Share Day",
+      "tmdb_name_en": "Share Day",
+      "tmdb_air_date": "2021-05-04",
+      "ar_name": "يوم المشاركة",
+      "ar_overview": "تمامًا مثل زملائه في الفصل، يسعى \"هانك\" للتباهي بلعبته \"هايبيم\" في يوم المشاركة، لكنّ \"تراش تراك\" يوحي له باستبدال موضوعه ومشاركة شيء مميّز.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 112442,
+      "season": 2,
+      "episode": 2,
+      "netflix_episode_id": 81010799,
+      "nf_season": 2,
+      "nf_episode": 2,
+      "nf_title_en": "Ballet Recital",
+      "tmdb_name_en": "Ballet Recital",
+      "tmdb_air_date": "2021-05-04",
+      "ar_name": "عرض الباليه",
+      "ar_overview": "حركات الإحماء، والوقوف على أطراف الأصابع، ثم الرفع والدوران… يتعلّم \"تراش تراك\" كلّ ذلك كشريك رقص جديد لـ\"أوليف\" في عرضه الأول على الإطلاق.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 112442,
+      "season": 2,
+      "episode": 3,
+      "netflix_episode_id": 81010207,
+      "nf_season": 2,
+      "nf_episode": 3,
+      "nf_title_en": "Trash Truck and the Toad",
+      "tmdb_name_en": "Trash Truck and the Toad",
+      "tmdb_air_date": "2021-05-04",
+      "ar_name": "تراش تراك والعُلجوم",
+      "ar_overview": "يصادف \"تراش تراك\" عُلجومًا لطيفًا وفضوليًّا أثناء الروتين الصباحي، ويساعده على العودة إلى بيته وعائلته.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 112442,
+      "season": 2,
+      "episode": 4,
+      "netflix_episode_id": 81010804,
+      "nf_season": 2,
+      "nf_episode": 4,
+      "nf_title_en": "Lost Voice",
+      "tmdb_name_en": "Lost Voice",
+      "tmdb_air_date": "2021-05-04",
+      "ar_name": "الصوت المفقود",
+      "ar_overview": "عندما يخسر \"هانك\" صوته فجأة، يملأ \"والتر\" و\"دوني\" علبة معدنية بأصوات من جميع أنحاء البلدة لصناعة صوت جديد له.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 112442,
+      "season": 2,
+      "episode": 5,
+      "netflix_episode_id": 81010205,
+      "nf_season": 2,
+      "nf_episode": 5,
+      "nf_title_en": "Dino Land",
+      "tmdb_name_en": "Dino Land",
+      "tmdb_air_date": "2021-05-04",
+      "ar_name": "أرض الديناصورات",
+      "ar_overview": "يطارد الأصدقاء سحلية صغيرة إلى عالم مزعوم لما قبل التاريخ… وهناك يصبح \"هانك\" فتى الكهف، و\"تراش تراك\" ماموثًا، والسحالي بحجم الديناصورات.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 112442,
+      "season": 2,
+      "episode": 6,
+      "netflix_episode_id": 81010200,
+      "nf_season": 2,
+      "nf_episode": 6,
+      "nf_title_en": "Balloon Day",
+      "tmdb_name_en": "Balloon Day",
+      "tmdb_air_date": "2021-05-04",
+      "ar_name": "يوم البالونات",
+      "ar_overview": "إلى أي ارتفاع يمكن أن يحلّق البالون؟ حسنًا، يحاول \"تراش تراك\" و\"هانك\" معرفة ذلك بعد قضائهما ليوم ممتع بصحبة بالونين ابتاعاهما من البلدة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 112442,
+      "season": 2,
+      "episode": 7,
+      "netflix_episode_id": 81010794,
+      "nf_season": 2,
+      "nf_episode": 7,
+      "nf_title_en": "Beach Day",
+      "tmdb_name_en": "Beach Day",
+      "tmdb_air_date": "2021-05-04",
+      "ar_name": "يوم الشاطئ",
+      "ar_overview": "يقضي \"تراش تراك\" يومًا على الشاطئ بصحبة عائلة \"هانك\"، ويأخذ لمحةً عن الحياة في أعماق البحر، ويكتسب صديقًا جديدًا يتجاوزه حجمًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 112442,
+      "season": 2,
+      "episode": 8,
+      "netflix_episode_id": 81010210,
+      "nf_season": 2,
+      "nf_episode": 8,
+      "nf_title_en": "Honk-ups",
+      "tmdb_name_en": "Honk-ups",
+      "tmdb_air_date": "2021-05-04",
+      "ar_name": "شازوقة",
+      "ar_overview": "يصاب \"تراش تراك\" بشازوقة بعدما يتناول زجاجة كاملة من عصير العنب بالصودا، لذا يجرّب أصدقاؤه كلّ الوصفات السرّية لعلاجه وتخليصه منها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 112442,
+      "season": 2,
+      "episode": 9,
+      "netflix_episode_id": 81010802,
+      "nf_season": 2,
+      "nf_episode": 9,
+      "nf_title_en": "Pranks",
+      "tmdb_name_en": "Pranks",
+      "tmdb_air_date": "2021-05-04",
+      "ar_name": "المقالب",
+      "ar_overview": "يستخدم \"تراش تراك\" و\"هانك\" لعبة عنكبوت لممارسة المقالب على أصدقائهما… لكنّهما يثيران بعض الفوضى عن طريق الخطأ مع قطّة الجارة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 112442,
+      "season": 2,
+      "episode": 10,
+      "netflix_episode_id": 81010805,
+      "nf_season": 2,
+      "nf_episode": 10,
+      "nf_title_en": "Freeze Tag",
+      "tmdb_name_en": "Freeze Tag",
+      "tmdb_air_date": "2021-05-04",
+      "ar_name": "لعبة التجمّد",
+      "ar_overview": "تتحوّل \"لعبة التجمّد\" إلى مُشاجرة عندما يتشتّت انتباه \"تراش تراك \" وأصدقائه بهاتف جديد برّاق… لقد سبّب لهم الكثير من المتاعب!",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 112442,
+      "season": 2,
+      "episode": 11,
+      "netflix_episode_id": 81010798,
+      "nf_season": 2,
+      "nf_episode": 11,
+      "nf_title_en": "The Dandelion",
+      "tmdb_name_en": "The Dandelion",
+      "tmdb_air_date": "2021-05-04",
+      "ar_name": "الهندباء البرّية",
+      "ar_overview": "يتنافس \"هانك\" و\"تراش تراك \" و\"والتر\" و\"دوني\" مع وجود الآنسة \"مونا\" كحكم في سلسلة ألعاب لمعرفة من يمكنه أخذ الهندباء البرّية لتمنّي أمنية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 112442,
+      "season": 2,
+      "episode": 12,
+      "netflix_episode_id": 81010206,
+      "nf_season": 2,
+      "nf_episode": 12,
+      "nf_title_en": "Fishing Trip",
+      "tmdb_name_en": "Fishing Trip",
+      "tmdb_air_date": "2021-05-04",
+      "ar_name": "رحلة صيد",
+      "ar_overview": "هيّا، أحضرا صنانير الصيد، وصندوق العدّة، وعلبة الديدان! فالجدّ سيأخذ كلًّا من \"هانك\" و\"تراش تراك\" في رحلة صيد، وسيجذب صيد كبير اهتمامه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 112442,
+      "season": 2,
+      "episode": 13,
+      "netflix_episode_id": 81010800,
+      "nf_season": 2,
+      "nf_episode": 13,
+      "nf_title_en": "Kung Shoo",
+      "tmdb_name_en": "Kung Shoo",
+      "tmdb_air_date": "2021-05-04",
+      "ar_name": "كونغ شو",
+      "ar_overview": "يجمع \"تراش تراك\" دائمًا كلّ القمامة من سلال البلدة، لكنّه سيحتاج هذه المرّة إلى الآنسة \"مونا\" للتخلّص من سرب نينجا الذباب داخل آخر سلّة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 112442,
+      "season": 2,
+      "episode": 14,
+      "netflix_episode_id": 81010797,
+      "nf_season": 2,
+      "nf_episode": 14,
+      "nf_title_en": "The Missing Trash Can",
+      "tmdb_name_en": "The Missing Trash Can",
+      "tmdb_air_date": "2021-05-04",
+      "ar_name": "سلّة القمامة المفقودة",
+      "ar_overview": "بعد اختفاء سلّة القمامة الخاصّة بعائلة \"هانك\" من أمام ممرّ منزلهم، يجمع الأصدقاء جميع الأدلة من أجل حلّ القضيّة والقبض على سارقها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 112442,
+      "season": 2,
+      "episode": 15,
+      "netflix_episode_id": 81010792,
+      "nf_season": 2,
+      "nf_episode": 15,
+      "nf_title_en": "Trash Day",
+      "tmdb_name_en": "Trash Day",
+      "tmdb_air_date": "2021-05-04",
+      "ar_name": "يوم جمع القمامة",
+      "ar_overview": "لا أحد في المدينة يهتمّ لـ\"تراش تراك\" أثناء قيامه بعمله المعتاد… ومن حسن حظّه أنّ \"هانك\" يحبّ دائمًا اللعب بحلول نهاية يوم عمل \"تراش تراك\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 112442,
+      "season": 2,
+      "episode": 16,
+      "netflix_episode_id": 81010806,
+      "nf_season": 2,
+      "nf_episode": 16,
+      "nf_title_en": "Mint Choco Boom",
+      "tmdb_name_en": "Mint Choco Boom",
+      "tmdb_air_date": "2021-05-04",
+      "ar_name": "بالشوكولاتة والنعناع",
+      "ar_overview": "تطير إلى البعيد تذكرة \"تراش تراك\" و\"هانك\" للحصول على مثلّجات مجانية… فهل يفقدان مكانهما في الصفّ وتضيع فرصتهما في تجربة نكهة المتجر الجديدة؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

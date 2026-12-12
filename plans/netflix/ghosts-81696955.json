@@ -1,0 +1,938 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "ghosts-81696955",
+  "netflix_id": "81696955",
+  "netflix_title_en": "Ghosts",
+  "netflix_title_ar": "",
+  "tmdb_tv": 126027,
+  "tmdb_name": "Ghosts",
+  "tmdb_popularity": 80.1791,
+  "tmdb_genres": [
+    "Comedy",
+    "Sci-Fi & Fantasy"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:10:12+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 50,
+    "disagree": 0,
+    "comparable": 50,
+    "pairs": 50,
+    "method": "season_episode"
+  },
+  "stats": {
+    "to_fill": 50,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 50,
+    "mapped": 50
+  },
+  "entries": [
+    {
+      "tmdb_tv": 126027,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81939613,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Pilot",
+      "tmdb_name_en": "Pilot",
+      "tmdb_air_date": "2021-10-07",
+      "ar_name": "حلقة تجريبية",
+      "ar_overview": "ينتقل \"جاي\" و\"سام\" من شقتهما الضيقة في \"نيويورك\" إلى قصر ريفي ورثاه حديثًا، ليجدا نفسيهما في مواجهة الأشباح التي تسكنه.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 126027,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81939614,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Hello!",
+      "tmdb_name_en": "Hello!",
+      "tmdb_air_date": "2021-10-07",
+      "ar_name": "مرحبًا!",
+      "ar_overview": "عندما تبدأ \"سام\" في رؤية أشباح في منزلها الجديد، تحاول إقناع نفسها بأنها مجرد خيالات... إلا أنّ الأرواح تبذل قصارى جهدها لإثبات عكس ذلك.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 126027,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81939615,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Viking Funeral",
+      "tmdb_name_en": "Viking Funeral",
+      "tmdb_air_date": "2021-10-14",
+      "ar_name": "جنازة الفايكنغ",
+      "ar_overview": "يكتشف عمال البناء عظام \"ثورفين\"، ما يضع \"سام\" و\"جاي\" أمام معضلة حقيقية: هل يقيمان جنازة لصديقهما الشبح، أم يبيعان العظام لمتحف؟",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 126027,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81939616,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Dinner Party",
+      "tmdb_name_en": "Dinner Party",
+      "tmdb_air_date": "2021-10-21",
+      "ar_name": "حفلة عشاء",
+      "ar_overview": "أملاً في نيل استحسانهما، تقيم \"سام\" و\"جاي\" مأدبة عشاء لجارتهما المتغطرسة \"مارغريت\" وزوجها \"هنري\" الذي يشاطرها الطباع ذاتها... غير أن الأشباح تُصمّم على فرض حضورها.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 126027,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 81939617,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Halloween",
+      "tmdb_name_en": "Halloween",
+      "tmdb_air_date": "2021-10-28",
+      "ar_name": "الهالوين",
+      "ar_overview": "ترفض الأشباح الاندماج في أجواء الهالوين، إلى أن تسنح الفرصة لحماية القصر من بعض الأطفال المتنكرين الذين يطلبون الحلوى.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 126027,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 81939618,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "Pete’s Wife",
+      "tmdb_name_en": "Pete's Wife",
+      "tmdb_air_date": "2021-11-04",
+      "ar_name": "زوجة بِيت",
+      "ar_overview": "تدعو \"سام\" زوجة \"بيت\" إلى القصر، لكن سرعان ما يتضح لها أنها تخفي سرًّا خطيرًا. وفي الوقت نفسه، يكتشف \"تريفور\" حقيقة عن ماضيه تغيّر مجرى حياته.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 126027,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 81939619,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "Flower’s Article",
+      "tmdb_name_en": "Flower's Article",
+      "tmdb_air_date": "2021-11-11",
+      "ar_name": "مقال فلاور",
+      "ar_overview": "تُكلّف \"سام\" بكتابة قصة عن \"فلاور\"، لكنها تكتشف أثناء ذلك سرًّا محرجًا عن شبح فتاة الهيبي التي تسكن القصر.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 126027,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 81939620,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "D&D",
+      "tmdb_name_en": "D&D",
+      "tmdb_air_date": "2021-11-18",
+      "ar_name": "سجون وتنانين",
+      "ar_overview": "عندما يقرر أصدقاء \"جاي\" استبعاده من المشاركة في لعبة \"دانجونز آند دراغونز\"، تبدأ \"سام\" لعبة جديدة مع الأشباح. وفي هذه الأثناء، يكشف \"آيزيك\" عن سرّ طالما كتمه طويلًا.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 126027,
+      "season": 1,
+      "episode": 9,
+      "netflix_episode_id": 81939621,
+      "nf_season": 1,
+      "nf_episode": 9,
+      "nf_title_en": "Alberta’s Fan",
+      "tmdb_name_en": "Alberta's Fan",
+      "tmdb_air_date": "2021-12-02",
+      "ar_name": "معجب ألبيرتا",
+      "ar_overview": "يزور أكبر معجبي \"ألبيرتا\" القصر، لكن سرعان ما يحوّل هوسه المريب سعادتها إلى نفور وازدراء. وفي الخارج، يعيد \"ثور\" التواصل مع \"هيتي\".",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 126027,
+      "season": 1,
+      "episode": 10,
+      "netflix_episode_id": 81939623,
+      "nf_season": 1,
+      "nf_episode": 10,
+      "nf_title_en": "Possession",
+      "tmdb_name_en": "Possession",
+      "tmdb_air_date": "2021-12-09",
+      "ar_name": "الاستحواذ",
+      "ar_overview": "تستعد \"سام\" و\"جاي\" لاستضافة منظم حفلات زفاف شهير من أجل معاينة قصر \"وودستون\"، لكن الأمور تنقلب رأسًا على عقب حين تستحوذ \"هيتي\" على جسد \"جاي\" عن طريق الخطأ.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 126027,
+      "season": 1,
+      "episode": 11,
+      "netflix_episode_id": 81939622,
+      "nf_season": 1,
+      "nf_episode": 11,
+      "nf_title_en": "Sam’s Mom",
+      "tmdb_name_en": "Sam's Mom",
+      "tmdb_air_date": "2022-01-06",
+      "ar_name": "والدة سام",
+      "ar_overview": "تذهب \"سام\" و\"جاي\" إلى المكان الذي لقيت فيه والدة \"سام\" حتفها، لمعرفة ما إذا كانت قد تحولت إلى شبح. وفي القصر، يكافح \"ساسابيس\" للحفاظ على سرّ \"بيت\".",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 126027,
+      "season": 1,
+      "episode": 12,
+      "netflix_episode_id": 81939624,
+      "nf_season": 1,
+      "nf_episode": 12,
+      "nf_title_en": "Jay’s Sister",
+      "tmdb_name_en": "Jay's Sister",
+      "tmdb_air_date": "2022-01-13",
+      "ar_name": "أخت جاي",
+      "ar_overview": "تزور \"بيلا\"، شقيقة \"جاي\" التي أصبحت عزباء حديثًا، القصر، لكن تجاربها في المواعدة عبر الإنترنت تأخذ منحى غريبًا عندما تتطابق مع ملف أحد أشباح القصر.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 126027,
+      "season": 1,
+      "episode": 13,
+      "netflix_episode_id": 81939625,
+      "nf_season": 1,
+      "nf_episode": 13,
+      "nf_title_en": "The Vault",
+      "tmdb_name_en": "The Vault",
+      "tmdb_air_date": "2022-01-20",
+      "ar_name": "الخزنة",
+      "ar_overview": "تجري الاستعدادات في قصر \"وودستون\" لاستقبال حفل زفاف مؤثّرة، لكن الفوضى تندلع حين يفتح \"جاي\" قبوًا ويحرر شبح زوج \"هيتي\" سيئ السمعة \"إلياس\".",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 126027,
+      "season": 1,
+      "episode": 14,
+      "netflix_episode_id": 81939626,
+      "nf_season": 1,
+      "nf_episode": 14,
+      "nf_title_en": "Ghostwriter",
+      "tmdb_name_en": "Ghostwriter",
+      "tmdb_air_date": "2022-02-24",
+      "ar_name": "كاتب الظل",
+      "ar_overview": "يُسخّر \"ساسابيس\" موهبته في سرد القصص لمساعدة \"سام\" في إعداد موقع المبيت والإفطار، لكنهما سرعان ما يختلفان حول الأفكار، بينما تحاول \"فلاور\" التقرب من \"بيت\" عبر كرة السلة.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 126027,
+      "season": 1,
+      "episode": 15,
+      "netflix_episode_id": 81939627,
+      "nf_season": 1,
+      "nf_episode": 15,
+      "nf_title_en": "Thorapy",
+      "tmdb_name_en": "Thorapy",
+      "tmdb_air_date": "2022-03-03",
+      "ar_name": "ثور والعلاج النفسي",
+      "ar_overview": "يتشارك الأشباح الغرف على مضض بينما تجري الاستعدادات لافتتاح النُزل، وتستعين \"سام\" بمعالجة نفسية لمساعدة \"ثور\" في التغلب على الكوابيس التي تراوده أثناء النوم.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 126027,
+      "season": 1,
+      "episode": 16,
+      "netflix_episode_id": 81939628,
+      "nf_season": 1,
+      "nf_episode": 16,
+      "nf_title_en": "Trevor’s Pants",
+      "tmdb_name_en": "Trevor's Pants",
+      "tmdb_air_date": "2022-03-31",
+      "ar_name": "بنطال تريفور",
+      "ar_overview": "يستعيد \"تريفور\" ذكريات أيام عمله في شارع \"وول ستريت\" حين يزور صديق قديم القصر ليشتري ساعة من \"سام\" و\"جاي\"، ويبوح \"ثور\" بمشاعره تجاه \"فلاور\".",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 126027,
+      "season": 1,
+      "episode": 17,
+      "netflix_episode_id": 81939629,
+      "nf_season": 1,
+      "nf_episode": 17,
+      "nf_title_en": "Attic Girl",
+      "tmdb_name_en": "Attic Girl",
+      "tmdb_air_date": "2022-04-14",
+      "ar_name": "فتاة المخزن العلوي",
+      "ar_overview": "تلتقي \"سام\" و\"جاي\" بـ\"ستيفاني\"، شبح الفتاة المراهقة التي قُتلت في ليلة حفل تخرجها، والتي تخطط لإقامة حفل تخرج للأشباح، مما يثير ذكريات أليمة لدى \"سام\".",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 126027,
+      "season": 1,
+      "episode": 18,
+      "netflix_episode_id": 81939630,
+      "nf_season": 1,
+      "nf_episode": 18,
+      "nf_title_en": "Farnsby & B",
+      "tmdb_name_en": "Farnsby & B",
+      "tmdb_air_date": "2022-04-21",
+      "ar_name": "فارنزبي آند بي",
+      "ar_overview": "يعترف \"ثور\" في لحظة ندم بأن السبب وراء سوء الحظ الذي يلاحق \"سام\" و\"جاي\" هو لعنة ألقاها على القصر. وفي تلك الأثناء، يُعلن \"أيزيك\" أمرًا جريئًا.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 126027,
+      "season": 2,
+      "episode": 1,
+      "netflix_episode_id": 81939632,
+      "nf_season": 2,
+      "nf_episode": 1,
+      "nf_title_en": "Spies",
+      "tmdb_name_en": "Spies",
+      "tmdb_air_date": "2022-09-29",
+      "ar_name": "جواسيس",
+      "ar_overview": "تتكاتف الأشباح لمساعدة \"سام\" و\"جاي\" في نيل تقييم خمس نجوم من ضيفين يصعب إرضاؤهما. وفي الأثناء، يسعى \"نايجل\" إلى الاندماج مع رفاقه في المنزل.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 126027,
+      "season": 2,
+      "episode": 2,
+      "netflix_episode_id": 81939633,
+      "nf_season": 2,
+      "nf_episode": 2,
+      "nf_title_en": "Alberta’s Podcast",
+      "tmdb_name_en": "Alberta's Podcast",
+      "tmdb_air_date": "2022-10-06",
+      "ar_name": "بودكاست عن مقتل ألبيرتا",
+      "ar_overview": "تستعين \"سام\" بمعجب \"ألبيرتا\" المهووس \"تود\" للمساعدة في إعداد بودكاست عن حياة الشبح المليئة بالاضطرابات. وفي الأثناء، تكتشف \"هيتي\" متعةً غير متوقعة.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 126027,
+      "season": 2,
+      "episode": 3,
+      "netflix_episode_id": 81939634,
+      "nf_season": 2,
+      "nf_episode": 3,
+      "nf_title_en": "Jay’s Friends",
+      "tmdb_name_en": "Jay's Friends",
+      "tmdb_air_date": "2022-10-13",
+      "ar_name": "أصدقاء جاي",
+      "ar_overview": "يكوّن \"جاي\" صداقات جديدة، لكن \"سام\" تشعر بالقلق بعدما يلمّح الأشباح إلى انتمائهم لطائفة. وفي المقابل، ينتقد \"ساسابيس\" تفاؤل \"بيت\" الدائم.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 126027,
+      "season": 2,
+      "episode": 4,
+      "netflix_episode_id": 81939635,
+      "nf_season": 2,
+      "nf_episode": 4,
+      "nf_title_en": "The Tree",
+      "tmdb_name_en": "The Tree",
+      "tmdb_air_date": "2022-10-20",
+      "ar_name": "الشجرة",
+      "ar_overview": "يخطط الجيران الجدد لقطع شجرة عتيقة قرب القصر، لكن \"ساسابيس\" يناشد أصدقاءه إنقاذها لما تمثله من أهمية كبيرة لشعبه.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 126027,
+      "season": 2,
+      "episode": 5,
+      "netflix_episode_id": 81939636,
+      "nf_season": 2,
+      "nf_episode": 5,
+      "nf_title_en": "HalloweenThe Ghost of Hetty’s Past",
+      "tmdb_name_en": "Halloween 2: The Ghost of Hetty's Past",
+      "tmdb_air_date": "2022-10-27",
+      "ar_name": "شبح من ماضي هيتي في الهالووين",
+      "ar_overview": "تتحول حفلة الهالوين التي يقيمها \"جاي\" إلى جلسة تحضير أرواح تستحضر شخصية غير مرحب بها من ماضي \"هيتي\"، فتضطر إلى إعادة النظر في خصومة قديمة.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 126027,
+      "season": 2,
+      "episode": 6,
+      "netflix_episode_id": 81939637,
+      "nf_season": 2,
+      "nf_episode": 6,
+      "nf_title_en": "The Baby Bjorn,",
+      "tmdb_name_en": "The Baby Bjorn",
+      "tmdb_air_date": "2022-11-03",
+      "ar_name": "الطفل بيورن",
+      "ar_overview": "تلتقي \"سام\" بشبح من \"الفايكنغ\" في منزل أحد الجيران، لتكتشف صلة مفاجئة تربطه مع \"ثورفين\". وفي الأثناء، يبتكر \"تريفور\" نظام مقايضة لأشباح قصر \"وودستون\".",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 126027,
+      "season": 2,
+      "episode": 7,
+      "netflix_episode_id": 81939638,
+      "nf_season": 2,
+      "nf_episode": 7,
+      "nf_title_en": "Dumb Deaths",
+      "tmdb_name_en": "Dumb Deaths",
+      "tmdb_air_date": "2022-11-10",
+      "ar_name": "وفيات غبية",
+      "ar_overview": "يُثير طاقم تصوير وثائقي برنامج \"الوفيات الغبية\" غضب أشباح قصر \"وودستون\"، وذلك عندما يحاولون إعداد فيلم عن وفاة \"فلاور\" و\"بيت\".",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 126027,
+      "season": 2,
+      "episode": 8,
+      "netflix_episode_id": 81939639,
+      "nf_season": 2,
+      "nf_episode": 8,
+      "nf_title_en": "The Liquor License",
+      "tmdb_name_en": "The Liquor License",
+      "tmdb_air_date": "2022-12-08",
+      "ar_name": "رخصة المشروبات الكحولية",
+      "ar_overview": "عندما يفشل \"جاي\" في الحصول على رخصة لبيع الكحول في النُزل، تتجلى خبرة \"ألبيرتا\" من حقبة حظر الكحوليات. وفي الأثناء، يؤسس \"تريفور\" و\"أيزيك\" أخوية للأشباح.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 126027,
+      "season": 2,
+      "episode": 9,
+      "netflix_episode_id": 81939640,
+      "nf_season": 2,
+      "nf_episode": 9,
+      "nf_title_en": "The Christmas Spirit, Part 1",
+      "tmdb_name_en": "The Christmas Spirit (1)",
+      "tmdb_air_date": "2022-12-15",
+      "ar_name": "روح عيد الميلاد، جزء 1",
+      "ar_overview": "تؤدي \"سام\" دور وسيطة الزواج عندما تزور أخت \"جاي\" القصر في العطلة برفقة صديق لها، بينما يتسبب موقف محرج تحت أغصان الهدال في نشوب التوتر بين \"نايجل\" و\"أيزيك\".",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 126027,
+      "season": 2,
+      "episode": 10,
+      "netflix_episode_id": 81939641,
+      "nf_season": 2,
+      "nf_episode": 10,
+      "nf_title_en": "The Christmas Spirit, Part 2",
+      "tmdb_name_en": "The Christmas Spirit (2)",
+      "tmdb_air_date": "2022-12-15",
+      "ar_name": "روح عيد الميلاد، جزء 2",
+      "ar_overview": "يتبادل البشر والأشباح الأجساد في قصر \"وودستون\"، ما يؤدي إلى مواقف طريفة تكشف الحقائق الخفية وتساعدهم على المصالحة، بينما يسترجع \"أيزيك\" ذكريات زواجه من \"بياتريس\".",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 126027,
+      "season": 2,
+      "episode": 11,
+      "netflix_episode_id": 81939642,
+      "nf_season": 2,
+      "nf_episode": 11,
+      "nf_title_en": "The Perfect Assistant",
+      "tmdb_name_en": "The Perfect Assistant",
+      "tmdb_air_date": "2023-01-05",
+      "ar_name": "المساعد المثالي",
+      "ar_overview": "يعثر \"سام\" و\"جاي\" على المساعد المثالي، لكن سرًّا مرعبًا في سيارته يقلب الأمور رأسًا على عقب. وفي المقابل، يلجأ \"بيورن\" إلى والده لمساعدته في مواجهة شبح متنمرة.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 126027,
+      "season": 2,
+      "episode": 12,
+      "netflix_episode_id": 81939643,
+      "nf_season": 2,
+      "nf_episode": 12,
+      "nf_title_en": "The Family Business",
+      "tmdb_name_en": "The Family Business",
+      "tmdb_air_date": "2023-01-12",
+      "ar_name": "مشروع العائلة",
+      "ar_overview": "تتوطد صداقة \"سام\" مع مساعد النُزل \"فريدي\"، ما يثير استياء \"هيتي\". وفي الوقت نفسه، يبدأ \"ساسابيس\" بمغازلة \"جيسيكا\"، الشبح التي تعيش في سيارة \"فريدي\".",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 126027,
+      "season": 2,
+      "episode": 13,
+      "netflix_episode_id": 81939644,
+      "nf_season": 2,
+      "nf_episode": 13,
+      "nf_title_en": "Ghost Hunter",
+      "tmdb_name_en": "Ghost Hunter",
+      "tmdb_air_date": "2023-02-02",
+      "ar_name": "صائد الأشباح",
+      "ar_overview": "بسبب الظواهر الخارقة في النُزل، يقرر \"فريدي\" الاستثمار في معدات صيد الأشباح، بينما يخاطر \"ساسابيس\" بخسارة \"جيسيكا\" عندما يعتزم \"فريدي\" بيع سيارته.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 126027,
+      "season": 2,
+      "episode": 14,
+      "netflix_episode_id": 81939645,
+      "nf_season": 2,
+      "nf_episode": 14,
+      "nf_title_en": "Trevor’s Body",
+      "tmdb_name_en": "Trevor's Body",
+      "tmdb_air_date": "2023-02-09",
+      "ar_name": "جثة تريفور",
+      "ar_overview": "تقود رحلة صيد إلى اكتشاف رفات \"تريفر\" وتلقيه زيارة من والديه اللذين لا يزالان على قيد الحياة. وفي الأثناء، تواجه العلاقة بين \"أيزيك\" و\"نايجل\" تحديًا جديدًا.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 126027,
+      "season": 2,
+      "episode": 15,
+      "netflix_episode_id": 81939646,
+      "nf_season": 2,
+      "nf_episode": 15,
+      "nf_title_en": "A Date To Remember",
+      "tmdb_name_en": "A Date to Remember",
+      "tmdb_air_date": "2023-02-16",
+      "ar_name": "موعد لا يُنسى",
+      "ar_overview": "تحاول \"سام\" و\"جاي\" إعداد يوم عيد حب مثالي لكل من \"ثور\" و\"فلاور\"، بينما تثير العلاقة المزدهرة بين \"نايجل\" و\"أيزيك\" استياء \"هيتي\".",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 126027,
+      "season": 2,
+      "episode": 16,
+      "netflix_episode_id": 81939647,
+      "nf_season": 2,
+      "nf_episode": 16,
+      "nf_title_en": "Isaac’s Book",
+      "tmdb_name_en": "Isaac's Book",
+      "tmdb_air_date": "2023-03-02",
+      "ar_name": "كتاب أيزيك",
+      "ar_overview": "تواجه \"سام\" صعوبة في نشر سيرة \"أيزيك\" الذاتية. وفي الأثناء، يحاول \"تريفور\" و\"هيتي\" إبقاء علاقتهما سرّية، بينما تسأم \"فلاور\" من نوبات غضب \"ثور\".",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 126027,
+      "season": 2,
+      "episode": 17,
+      "netflix_episode_id": 81939648,
+      "nf_season": 2,
+      "nf_episode": 17,
+      "nf_title_en": "Weekend From Hell",
+      "tmdb_name_en": "Weekend from Hell",
+      "tmdb_air_date": "2023-03-09",
+      "ar_name": "نهاية أسبوع من الجحيم",
+      "ar_overview": "يعود \"إلياس\" إلى القصر من جديد، طالبًا الصفح من \"هيتي\" في زيارة لم تلقَ ترحيبًا. بينما تحاول \"فلاور\" تشجيع \"جاي\" على إعداد وجبة تليق ببرنامج طبخ تلفزيوني مرموق.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 126027,
+      "season": 2,
+      "episode": 18,
+      "netflix_episode_id": 81939649,
+      "nf_season": 2,
+      "nf_episode": 18,
+      "nf_title_en": "Alberta’s Descendant",
+      "tmdb_name_en": "Alberta's Descendant",
+      "tmdb_air_date": "2023-03-30",
+      "ar_name": "سليلة ألبيرتا",
+      "ar_overview": "تُصعق \"ألبيرتا\" عندما تزور إحدى حفيدات شقيقتها القصر وتقع في حب معجبها المهووس \"تود\"، بينما يلجأ \"نايجل\" المغلوب على أمره إلى الابتزاز.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 126027,
+      "season": 2,
+      "episode": 19,
+      "netflix_episode_id": 81939650,
+      "nf_season": 2,
+      "nf_episode": 19,
+      "nf_title_en": "Ghost Father of the Bride",
+      "tmdb_name_en": "Ghost Father of the Bride",
+      "tmdb_air_date": "2023-04-13",
+      "ar_name": "شبح والد العروس",
+      "ar_overview": "تضع \"سام\" و\"جاي\" خطة لإقناع ابنة \"بيت\" بإقامة حفل زفافها في القصر. وفي الأثناء، يحاول الأشباح حل لغز رأس \"كراش\" المفقود.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 126027,
+      "season": 2,
+      "episode": 20,
+      "netflix_episode_id": 81939651,
+      "nf_season": 2,
+      "nf_episode": 20,
+      "nf_title_en": "Woodstone’s Hottest Couple",
+      "tmdb_name_en": "Woodstone's Hottest Couple",
+      "tmdb_air_date": "2023-04-27",
+      "ar_name": "الثنائي الأكثر إثارة في وودستون",
+      "ar_overview": "بعد اكتشافها أنّ الفتى التي كانت معجبة به يواعد \"هيتي\"، تسيطر الرغبة في الانتقام على المراهقة الشبح \"ستيفاني\"، فتحاول تخريب كل علاقة في القصر.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 126027,
+      "season": 2,
+      "episode": 21,
+      "netflix_episode_id": 81939652,
+      "nf_season": 2,
+      "nf_episode": 21,
+      "nf_title_en": "Whodunnit",
+      "tmdb_name_en": "Whodunnit",
+      "tmdb_air_date": "2023-05-04",
+      "ar_name": "من الفاعل؟",
+      "ar_overview": "تتعاون \"سام\" و\"جاي\" مع الأشباح لحل لغز مقتل \"ألبيرتا\". وفي الأثناء، يقع \"تريفور\" و\"فلاور\" و\"بيت\" ضحايا الاحتيال بعد فتح رسالة إلكترونية من \"أمير نيجيري\".",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 126027,
+      "season": 2,
+      "episode": 22,
+      "netflix_episode_id": 81939653,
+      "nf_season": 2,
+      "nf_episode": 22,
+      "nf_title_en": "The Heir",
+      "tmdb_name_en": "The Heir",
+      "tmdb_air_date": "2023-05-11",
+      "ar_name": "الوريثة",
+      "ar_overview": "تدّعي ضيفة مزعجة أنها الوريثة الحقيقية لقصر \"وودستون\"، بينما يؤدي اكتشاف قاتل \"ألبيرتا\" الفعلي إلى عواقب وخيمة على \"هيتي\".",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 126027,
+      "season": 3,
+      "episode": 1,
+      "netflix_episode_id": 82620599,
+      "nf_season": 3,
+      "nf_episode": 1,
+      "nf_title_en": "The Owl",
+      "tmdb_name_en": "The Owl",
+      "tmdb_air_date": "2024-02-15",
+      "ar_name": "البومة",
+      "ar_overview": "حين يختفي أحد الأشباح فجأة، تتعاون \"سام\" و\"جاي\" وبقية الأرواح لاكتشاف من الذي انتقل إلى الحياة الآخرة، وتتخذ بومة مزعجة من قصر \"وودستون\" عشًّا لها.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 126027,
+      "season": 3,
+      "episode": 2,
+      "netflix_episode_id": 82620600,
+      "nf_season": 3,
+      "nf_episode": 2,
+      "nf_title_en": "Man of Your Dreams",
+      "tmdb_name_en": "Man of Your Dreams",
+      "tmdb_air_date": "2024-02-22",
+      "ar_name": "رجل أحلامك",
+      "ar_overview": "تتحوّل قدرة \"ساس\" على التحكم في الأحلام إلى مصدر إزعاج لـ\"جاي\"، في حين تعتقد \"هيتي\" و\"ألبيرتا\" أنهما اكتشفتا سرّ الانتقال إلى الحياة الآخرة.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 126027,
+      "season": 3,
+      "episode": 3,
+      "netflix_episode_id": 82620601,
+      "nf_season": 3,
+      "nf_episode": 3,
+      "nf_title_en": "He Sees Dead People",
+      "tmdb_name_en": "He Sees Dead People",
+      "tmdb_air_date": "2024-02-29",
+      "ar_name": "إنه يرى الأموات",
+      "ar_overview": "تعود \"بيلا\" إلى قصر \"وودستون\" برفقة \"إيريك\" الذي يدّعي أنه أصبح قادرًا على رؤية الأشباح، وتثير نصيحة \"هيتي\" التي تتعلق بالمال الشكوك لدى \"أيزيك\" و\"نايجل\" بشأن مستقبلهما.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 126027,
+      "season": 3,
+      "episode": 4,
+      "netflix_episode_id": 82620602,
+      "nf_season": 3,
+      "nf_episode": 4,
+      "nf_title_en": "Halloween 3: The Guest Who Wouldn’t Leave",
+      "tmdb_name_en": "Halloween 3: The Guest Who Wouldn't Leave",
+      "tmdb_air_date": "2024-03-07",
+      "ar_name": "الهالوين 3: الضيف الذي يأبى الرحيل",
+      "ar_overview": "يشهد حفل عيد الهالوين في قصر \"وودستون\" حضور ضيفة غير متوقعة، وهي زوجة \"بيت\" السابقة \"كارول\". وفي تلك الأثناء، تحاول الأشباح الأخرى إقامة جلسة تحضير أرواح من أجل \"فلاور\".",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 126027,
+      "season": 3,
+      "episode": 5,
+      "netflix_episode_id": 82620603,
+      "nf_season": 3,
+      "nf_episode": 5,
+      "nf_title_en": "The Silent Partner",
+      "tmdb_name_en": "The Silent Partner",
+      "tmdb_air_date": "2024-03-14",
+      "ar_name": "الشريك الصامت",
+      "ar_overview": "بعد خسارة المستثمرة الرئيسية لمطعمهما، تلجأ \"سام\" و\"جاي\" إلى \"أيزيك\" للحصول على الدعم المالي… لكنهما سرعان ما يكتشفان أن العمل معه ليس بالأمر الهين.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 126027,
+      "season": 3,
+      "episode": 6,
+      "netflix_episode_id": 82620604,
+      "nf_season": 3,
+      "nf_episode": 6,
+      "nf_title_en": "Hello, Brother",
+      "tmdb_name_en": "Hello, Brother",
+      "tmdb_air_date": "2024-04-04",
+      "ar_name": "مرحبًا يا أخي",
+      "ar_overview": "يصل \"جيريمي\" شقيق \"تريفور\" إلى قصر \"وودستون\" من أجل إقامة مجانية مستغلًا ثغرة في برنامج مكافآت، ويقرر \"بيت\" و\"كارول\" منح علاقتهما فرصة جديدة.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 126027,
+      "season": 3,
+      "episode": 7,
+      "netflix_episode_id": 82620605,
+      "nf_season": 3,
+      "nf_episode": 7,
+      "nf_title_en": "The Polterguest",
+      "tmdb_name_en": "The Polterguest",
+      "tmdb_air_date": "2024-04-11",
+      "ar_name": "الشبح الصاخب",
+      "ar_overview": "تنسجم \"ألبيرتا\" على الفور مع \"سول\"، لاعب البيسبول السابق الذي تحوّل إلى روح شريرة تلازم أحد النزلاء حاليًا… ويقيم \"أيزيك\" و\"نايجل\" حفلَي توديع عزوبية منفصلَين.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 126027,
+      "season": 3,
+      "episode": 8,
+      "netflix_episode_id": 82620606,
+      "nf_season": 3,
+      "nf_episode": 8,
+      "nf_title_en": "Holes Are Bad",
+      "tmdb_name_en": "Holes Are Bad",
+      "tmdb_air_date": "2024-04-18",
+      "ar_name": "الحفر خطيرة",
+      "ar_overview": "بينما تنطلق \"سام\" و\"جاي\" في رحلة رومانسية بهدف الاستجمام، يستمتع الأشباح بقضاء عطلة نهاية الأسبوع بمفردهم… ويكتشفون حقيقة ما حدث لـ\"فلاور\".",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 126027,
+      "season": 3,
+      "episode": 9,
+      "netflix_episode_id": 82620607,
+      "nf_season": 3,
+      "nf_episode": 9,
+      "nf_title_en": "The Traveling Agent",
+      "tmdb_name_en": "The Traveling Agent",
+      "tmdb_air_date": "2024-04-25",
+      "ar_name": "وكيل السفر",
+      "ar_overview": "يكتشف \"بيت\" أنه يمتلك قدرة شبحية استثنائية لكنه يضلّ طريقه حين يحاول استخدامها. وفي تلك الأثناء، يدلي \"ثور\" باعتراف.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 126027,
+      "season": 3,
+      "episode": 10,
+      "netflix_episode_id": 82620608,
+      "nf_season": 3,
+      "nf_episode": 10,
+      "nf_title_en": "Isaac’s Wedding",
+      "tmdb_name_en": "Isaac's Wedding",
+      "tmdb_air_date": "2024-05-02",
+      "ar_name": "زفاف أيزيك",
+      "ar_overview": "بعدما يراود \"أيزيك\" حلم مفعم بالحياة، يتملكه التردد في يوم زفافه، فيما يجد \"نايجل\" صعوبة في فهم السبب وراء ذلك. أمّا \"بيت\"، فيدرك حدود قدرته المكتشفة حديثًا.",
+      "match_method": "season_episode",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

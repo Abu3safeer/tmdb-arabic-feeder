@@ -1,0 +1,1209 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "van-helsing-80121349",
+  "netflix_id": "80121349",
+  "netflix_title_en": "Van Helsing",
+  "netflix_title_ar": "",
+  "tmdb_tv": 65820,
+  "tmdb_name": "Van Helsing",
+  "tmdb_popularity": 33.3421,
+  "tmdb_genres": [
+    "Mystery",
+    "Sci-Fi & Fantasy",
+    "Action & Adventure"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:05:20+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 64,
+    "disagree": 0,
+    "comparable": 65,
+    "pairs": 65,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 65,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 65,
+    "mapped": 65
+  },
+  "entries": [
+    {
+      "tmdb_tv": 65820,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 80126264,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Help Me",
+      "tmdb_name_en": "Help Me",
+      "tmdb_air_date": "2016-09-23",
+      "ar_name": "مساعدة",
+      "ar_overview": "بعد استيقاظها من غيبوبة، تجد \"فانيسا\" نفسها في حماية الجندي المنعزل \"أكسل\" من \"ظهور\" مصاصي الدماء، وتكتشف امتلاكها لقوًى غير طبيعية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65820,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 80126265,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Seen You",
+      "tmdb_name_en": "Seen You",
+      "tmdb_air_date": "2016-09-23",
+      "ar_name": "لقد رأيتك",
+      "ar_overview": "قبل ثلاث سنوات من استيقاظها، كانت \"فانيسا\" أمًّا عزباء تعيش في \"سياتل\" عندما أدى فوران بركاني وسلسلة من جرائم القتل إلى بدء \"الظهور\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65820,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 80126266,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Stay Inside",
+      "tmdb_name_en": "Stay Inside",
+      "tmdb_air_date": "2016-09-30",
+      "ar_name": "البقاء في الداخل",
+      "ar_overview": "يتعطل مصدر الأشعة فوق البنفسجية الخاص بـ \"فانيسا\" و \"أكسل\" ويتحتّم عليهما البحث عن قطع غيار له، ويكشف \"فليش\" حقيقة \"فانيسا\" إلى رفاقه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65820,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 80126267,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Coming Back",
+      "tmdb_name_en": "Coming Back",
+      "tmdb_air_date": "2016-10-07",
+      "ar_name": "العودة",
+      "ar_overview": "يتسلل كل من \"فانيسا\" و \"محمد\" من المستشفى للبحث عن أحبائهما المفقودين، بينما يكتشف \"أكسل\" و \"الدكتورة\" أن حالة انتحار ليست كما تبدو.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65820,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 80126268,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Fear Her",
+      "tmdb_name_en": "Fear Her",
+      "tmdb_air_date": "2016-10-14",
+      "ar_name": "الخوف منها",
+      "ar_overview": "بعد أسرها على يد قائد مصاص الدماء \"جوليوس\"، تجد \"فانيسا\" المصابة بالدهشة وجهًا مألوفًا وسط جماعته، ويفقد \"أكسل\" السيطرة في المستشفى.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65820,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 80126269,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "Nothing Matters",
+      "tmdb_name_en": "Nothing Matters",
+      "tmdb_air_date": "2016-10-21",
+      "ar_name": "لا شيء يهم",
+      "ar_overview": "بينما تحاول \"فانيسا\" و \"سوزان\" الهرب من قبضة \"جوليوس\" من خلال الأنفاق تحت الأرض، يزداد الشقاق بين مجموعتين من الناجين في المستشفى.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65820,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 80126270,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "For Me",
+      "tmdb_name_en": "For Me",
+      "tmdb_air_date": "2016-10-28",
+      "ar_name": "من أجلي",
+      "ar_overview": "تتصارع قوًى مضادة تحت إمرة \"جوليوس\" و \"دميتري\" أثناء حصار المستشفى، بينما يفكر بقية الناجين في مغادرة المكان بشكل نهائي.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65820,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 80126271,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "Little Thing",
+      "tmdb_name_en": "Little Thing",
+      "tmdb_air_date": "2016-11-04",
+      "ar_name": "شيء صغير",
+      "ar_overview": "يحاول \"محمد\" البقاء حيًا واللحاق بالناجين الذين يتبعون \"أكسل\" إلى قاعدته العسكرية القديمة... ليجد أن المكان مهجور.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65820,
+      "season": 1,
+      "episode": 9,
+      "netflix_episode_id": 80126272,
+      "nf_season": 1,
+      "nf_episode": 9,
+      "nf_title_en": "Help Out",
+      "tmdb_name_en": "Help Out",
+      "tmdb_air_date": "2016-11-11",
+      "ar_name": "تقديم يد العون",
+      "ar_overview": "بعد أن علقوا في مختبر تحت الأرض يُطلق عليه \"المزرعة\"، تواجه المجموعة مصاص دماء وحشي وإشعاعًا مميتًا، بينما يصادق \"محمد\" شخصًا في رحلته.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65820,
+      "season": 1,
+      "episode": 10,
+      "netflix_episode_id": 80126273,
+      "nf_season": 1,
+      "nf_episode": 10,
+      "nf_title_en": "Stay Away",
+      "tmdb_name_en": "Stay Away",
+      "tmdb_air_date": "2016-11-18",
+      "ar_name": "البقاء بعيدًا",
+      "ar_overview": "بعد التعرض لخسارة فادحة ومفجعة، تجد \"فانيسا\" والناجون السلوى في \"إيدن\"... مجتمع بشري مسالم ظاهريًا يُخفي في جنباته اتفاقًا غامضًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65820,
+      "season": 1,
+      "episode": 11,
+      "netflix_episode_id": 80126274,
+      "nf_season": 1,
+      "nf_episode": 11,
+      "nf_title_en": "Last Time",
+      "tmdb_name_en": "Last Time",
+      "tmdb_air_date": "2016-11-25",
+      "ar_name": "آخر مرة",
+      "ar_overview": "بعد لجوئهم إلى منزل طفولة \"سوزان\"، يواجه الناجون حقيقة صادمة تخص أحد أفراد المجموعة، بينما يبدأ \"جوليوس\" في تعقب \"فانيسا\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65820,
+      "season": 1,
+      "episode": 12,
+      "netflix_episode_id": 80126275,
+      "nf_season": 1,
+      "nf_episode": 12,
+      "nf_title_en": "He's Coming",
+      "tmdb_name_en": "He's Coming",
+      "tmdb_air_date": "2016-12-02",
+      "ar_name": "إنه قادم",
+      "ar_overview": "أثناء سفرهما إلى معسكر يسيطر عليه مصاصو الدماء، يتتبع \"سام\" الخطير كلًا من \"فانيسا\" و \"محمد\"، بينما يتواجه \"جوليوس\" و \"دميتري\" وجهًا لوجه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65820,
+      "season": 1,
+      "episode": 13,
+      "netflix_episode_id": 80126276,
+      "nf_season": 1,
+      "nf_episode": 13,
+      "nf_title_en": "It Begins",
+      "tmdb_name_en": "It Begins",
+      "tmdb_air_date": "2016-12-09",
+      "ar_name": "البداية",
+      "ar_overview": "تُدّخر الاكتشافات والخيانات والتطورات للجميع عندما تقع \"فانيسا\" أسيرة لدى \"دميتري\"... الذي لا يبدو حكمه عنيفًا كما يظن.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65820,
+      "season": 2,
+      "episode": 1,
+      "netflix_episode_id": 80213873,
+      "nf_season": 2,
+      "nf_episode": 1,
+      "nf_title_en": "Began Again",
+      "tmdb_name_en": "Began Again",
+      "tmdb_air_date": "2017-10-05",
+      "ar_name": "البدء مجددًا",
+      "ar_overview": "لقاء \"فانيسا\" المُنتظر\" بـ\"ديلين\" لم يكن كما كانت تحلم به دومًا... ويهرب \"ديمتري\" الذي ينازع الموت، بينما يُقدم الآخرون على معركة حاسمة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65820,
+      "season": 2,
+      "episode": 2,
+      "netflix_episode_id": 80213874,
+      "nf_season": 2,
+      "nf_episode": 2,
+      "nf_title_en": "In Redemption",
+      "tmdb_name_en": "In Redemption",
+      "tmdb_air_date": "2017-10-12",
+      "ar_name": "الخلاص",
+      "ar_overview": "ينقذ \"محمد\" كلًا من \"فانيسا\" و\"ديلين\" اللذين يواجهان \"جوليوس\" في صدام مصيري. ويتقابل ناجيان ضائعان منذ زمن مجددًا، لكنهما ليسا كسابق عهدهما.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65820,
+      "season": 2,
+      "episode": 3,
+      "netflix_episode_id": 80213875,
+      "nf_season": 2,
+      "nf_episode": 3,
+      "nf_title_en": "Love Bites",
+      "tmdb_name_en": "Love Bites",
+      "tmdb_air_date": "2017-10-19",
+      "ar_name": "عضات الحبّ",
+      "ar_overview": "محاولات \"فانيسا\" في الحفاظ على حياة \"ديلين\" تُجبرها على اتخاذ مجموعة قرارات عصيبة، بينما يهجم مصاص دماء غامض على مجموعة من الجانحين الأحداث.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65820,
+      "season": 2,
+      "episode": 4,
+      "netflix_episode_id": 80213876,
+      "nf_season": 2,
+      "nf_episode": 4,
+      "nf_title_en": "A Home",
+      "tmdb_name_en": "A Home",
+      "tmdb_air_date": "2017-10-26",
+      "ar_name": "الدار",
+      "ar_overview": "تنقذ مجموعة من الناجين تستوطن الغابة كلًا من \"فانيسا\" و\"جوليوس\" من معسكر السلاخين، بينما يحتجز \"سام\" \"فيلكس\"... أحد الأحداث الجانحين.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65820,
+      "season": 2,
+      "episode": 5,
+      "netflix_episode_id": 80213877,
+      "nf_season": 2,
+      "nf_episode": 5,
+      "nf_title_en": "Save Yourself",
+      "tmdb_name_en": "Save Yourself",
+      "tmdb_air_date": "2017-11-02",
+      "ar_name": "أنقذ نفسك",
+      "ar_overview": "بعدما أقدم \"سام\" المملوء برغبة الانتقام على قتل معسكر يعجّ بالأطفال، تتأهب \"فانيسا\" للقتال وتبحث عنه... مما يؤدي إلى مواجهة دامية ووحشية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65820,
+      "season": 2,
+      "episode": 6,
+      "netflix_episode_id": 80213878,
+      "nf_season": 2,
+      "nf_episode": 6,
+      "nf_title_en": "Veritas Vincit",
+      "tmdb_name_en": "Veritas Vincit",
+      "tmdb_air_date": "2017-11-09",
+      "ar_name": "الحقيقة تنتصر",
+      "ar_overview": "بينما يبذل \"ديمتري\" جهودًا كبيرة لإعادة بناء قواته، تقود الرؤى \"فانيسا\" إلى قاعدة سرية حيث تعاودها ذكريات مفقودة من أيام طفولتها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65820,
+      "season": 2,
+      "episode": 7,
+      "netflix_episode_id": 80213879,
+      "nf_season": 2,
+      "nf_episode": 7,
+      "nf_title_en": "Everything Changes",
+      "tmdb_name_en": "Everything Changes",
+      "tmdb_air_date": "2017-11-16",
+      "ar_name": "كل شيء يتغير",
+      "ar_overview": "تنكشف صلة \"ديمتري\" بماضي \"فانيسا\" الغامض، بينما يُجنّد \"سكاب\" القوات لسيده الجديد. أما \"أكسل\" فيعود إلى طبيعته المتحدية للموت.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65820,
+      "season": 2,
+      "episode": 8,
+      "netflix_episode_id": 80213880,
+      "nf_season": 2,
+      "nf_episode": 8,
+      "nf_title_en": "Big Mama",
+      "tmdb_name_en": "Big Mama",
+      "tmdb_air_date": "2017-11-30",
+      "ar_name": "بيغ ماما",
+      "ar_overview": "أثناء بحثها عن \"فانيسا\"، تصادف مجموعتها حصنًا لرجال شرطة ودودين بشكلٍ مريب. ويبحث \"فليش\" و\"لاكي\" عن \"محمد\"، لكنهما يجدان جيش \"ديمتري\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65820,
+      "season": 2,
+      "episode": 9,
+      "netflix_episode_id": 80213881,
+      "nf_season": 2,
+      "nf_episode": 9,
+      "nf_title_en": "Wakey, Wakey",
+      "tmdb_name_en": "Wakey, Wakey",
+      "tmdb_air_date": "2017-12-07",
+      "ar_name": "اِنتبه، اِنتبه",
+      "ar_overview": "يقترّب \"ديمتري\" من الطبيبة و\"جوليوس\" بينما يختبئ \"أكسل\" و\"سكارليت\" من الأخوات، ويُكشف الستار عن ماضي \"سكارليت\" كصائدة مصاصي دماء متدربة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65820,
+      "season": 2,
+      "episode": 10,
+      "netflix_episode_id": 80213882,
+      "nf_season": 2,
+      "nf_episode": 10,
+      "nf_title_en": "Base Pair",
+      "tmdb_name_en": "Base Pair",
+      "tmdb_air_date": "2017-12-14",
+      "ar_name": "ثنائي القاعدة",
+      "ar_overview": "في مختبر يكمن في جبل ناءٍ، تستيقظ \"فانيسا\" لتكتشف أمر برنامج سري يهدف إلى خلق ترياق لمصاصي الدماء... وهي عينة الاختبار التالية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65820,
+      "season": 2,
+      "episode": 11,
+      "netflix_episode_id": 80213883,
+      "nf_season": 2,
+      "nf_episode": 11,
+      "nf_title_en": "Be True",
+      "tmdb_name_en": "Be True",
+      "tmdb_air_date": "2017-12-21",
+      "ar_name": "كن صادقًا",
+      "ar_overview": "تنكشف لمحات من ماضي \"سام\" الصادم أثناء إجباره سجينًا بشريًا على علاج \"محمد\"، والذي يكاد يُفارق الحياة متأثرًا بجراحه الخطيرة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65820,
+      "season": 2,
+      "episode": 12,
+      "netflix_episode_id": 80213884,
+      "nf_season": 2,
+      "nf_episode": 12,
+      "nf_title_en": "Crooked Falls",
+      "tmdb_name_en": "Crooked Falls",
+      "tmdb_air_date": "2017-12-28",
+      "ar_name": "كروكد فولز",
+      "ar_overview": "يلتقي جزءا المجموعة المنقسمة في \"كروكد فولز\"، لكن أفرادها يتنبهون إلى وجود خطر متزايد بعد أن تبدلت تصرفات مجموعة من مصاصي دماء الحيوانات.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65820,
+      "season": 2,
+      "episode": 13,
+      "netflix_episode_id": 80213885,
+      "nf_season": 2,
+      "nf_episode": 13,
+      "nf_title_en": "Black Days",
+      "tmdb_name_en": "Black Days",
+      "tmdb_air_date": "2018-01-04",
+      "ar_name": "أيام بائسة",
+      "ar_overview": "تخترق \"سكارليت\" وحليف من \"كروكد فولز\" مقبرة \"الزعيم\"، ولكن \"ديمتري\" يسبقهم بخطوتين في عملية تحرير للروح الشريرة الغابرة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65820,
+      "season": 3,
+      "episode": 1,
+      "netflix_episode_id": 80244956,
+      "nf_season": 3,
+      "nf_episode": 1,
+      "nf_title_en": "Fresh Tendrils",
+      "tmdb_name_en": "Fresh Tendrils",
+      "tmdb_air_date": "2018-10-05",
+      "ar_name": "قدر العائلة",
+      "ar_overview": "تعاني \"فانيسا\" و\"سكارليت\" من خسارة، لكنّهما تكسبان قسم الولاء من \"الكبير الأول\"، فيما يقع \"جوليوس\" والآخرون رهائن في قبضة \"هاريسون\" وجنوده.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65820,
+      "season": 3,
+      "episode": 2,
+      "netflix_episode_id": 80244957,
+      "nf_season": 3,
+      "nf_episode": 2,
+      "nf_title_en": "Super Unknown",
+      "tmdb_name_en": "Super Unknown",
+      "tmdb_air_date": "2018-10-12",
+      "ar_name": "القوة المجهولة",
+      "ar_overview": "طلبًا لطوطمه المفقود، يقود \"الكبير الأول\" \"فانيسا\" و\"سكارليت\" و\"أكسل\" إلى مصحّة مجانين سابقة متداعية ترتبط بأحد أسلاف \"فان هيلسنغ\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65820,
+      "season": 3,
+      "episode": 3,
+      "netflix_episode_id": 80244958,
+      "nf_season": 3,
+      "nf_episode": 3,
+      "nf_title_en": "I Alive",
+      "tmdb_name_en": "I Awake",
+      "tmdb_air_date": "2018-10-19",
+      "ar_name": "على قيد الحياة",
+      "ar_overview": "تُنقَل \"فانيسا\" إلى حياة سلفها \"ليلي فان هيلسنغ\" في \"هونغ كونغ\" في العهد الاستعماري، حيث تقاتل الـ\"باه\"، \"كبير\" آخر من مصّاصي الدماء.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65820,
+      "season": 3,
+      "episode": 4,
+      "netflix_episode_id": 80244959,
+      "nf_season": 3,
+      "nf_episode": 4,
+      "nf_title_en": "Rusty Cage",
+      "tmdb_name_en": "Rusty Cage",
+      "tmdb_air_date": "2018-10-26",
+      "ar_name": "وراء القضبان",
+      "ar_overview": "بعدما أصبحا من المتجوّلين نهارًا، تعود \"أيفوري\" و\"سكاب\" إلى \"الأخوية\" ليجدانها أثرًا بعد عين، وتدفع رؤيا \"سام\" به إلى بدء تدريب تلميذ جدير.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65820,
+      "season": 3,
+      "episode": 5,
+      "netflix_episode_id": 80244960,
+      "nf_season": 3,
+      "nf_episode": 5,
+      "nf_title_en": "Pretty Noose",
+      "tmdb_name_en": "Pretty Noose",
+      "tmdb_air_date": "2018-11-02",
+      "ar_name": "الخداع الجميل",
+      "ar_overview": "تستقرّ \"الطبيبة\" و\"جولين\" و\"جوليوس\" و\"فلش\" في \"دنفر\" بحياة جديدة، وتصل \"فانيسا\" و\"سكارليت\" و\"أكسل\" إلى \"سان فرانسيسكو\" بحثًا عن \"كبير\" ثانٍ.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65820,
+      "season": 3,
+      "episode": 6,
+      "netflix_episode_id": 80244961,
+      "nf_season": 3,
+      "nf_episode": 6,
+      "nf_title_en": "Like Suicide",
+      "tmdb_name_en": "Like Suicide",
+      "tmdb_air_date": "2018-11-09",
+      "ar_name": "السائرون نحو الموت",
+      "ar_overview": "يتعلّم فريق \"دنفر\" قواعد العيش في المنطقة الآمنة، فضلًا عن بعض الخفايا المُقلقة، بينما تستعدّ \"فانيسا\" لمواجهة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65820,
+      "season": 3,
+      "episode": 7,
+      "netflix_episode_id": 80244962,
+      "nf_season": 3,
+      "nf_episode": 7,
+      "nf_title_en": "Hunted Down",
+      "tmdb_name_en": "Hunted Down",
+      "tmdb_air_date": "2018-11-16",
+      "ar_name": "المطاردة",
+      "ar_overview": "تتجلى رؤيا لـ\"محمد\"، الحبيس تحت الأرض، تهديه إلى حرّيته، فيما يصحب \"أكسل\" زمرةً من الناجين إلى \"دنفر\"، وتتحوّل \"الأخوية\" إلى متجولين نهارًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65820,
+      "season": 3,
+      "episode": 8,
+      "netflix_episode_id": 80244963,
+      "nf_season": 3,
+      "nf_episode": 8,
+      "nf_title_en": "Crooked Steps",
+      "tmdb_name_en": "Crooked Steps",
+      "tmdb_air_date": "2018-11-23",
+      "ar_name": "مفاجأة غير متوقعة",
+      "ar_overview": "تقتدي \"فانيسا\" و\"سكارليت\" بخريطة توصل إلى جزيرة حيث دُفن \"كبير\" ثالث، لكنّ هويّة من يسعون خلفه تدسّ بذور التردّد فيهما على حين غرّة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65820,
+      "season": 3,
+      "episode": 9,
+      "netflix_episode_id": 80244964,
+      "nf_season": 3,
+      "nf_episode": 9,
+      "nf_title_en": "Loud Love",
+      "tmdb_name_en": "Loud Love",
+      "tmdb_air_date": "2018-11-30",
+      "ar_name": "الحبّ الضائع",
+      "ar_overview": "يقبض مسؤولو \"دنفر\" على \"جولين\" لإجبار \"الطبيبة\" على استئناف بحثها، ويصل \"أكسل\" بجماعته آمنين إلى المدينة قُبيل هجوم \"أيفوري\" و\"الأخوية\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65820,
+      "season": 3,
+      "episode": 10,
+      "netflix_episode_id": 80244965,
+      "nf_season": 3,
+      "nf_episode": 10,
+      "nf_title_en": "Outside World",
+      "tmdb_name_en": "Outside World",
+      "tmdb_air_date": "2018-12-07",
+      "ar_name": "بين النور والظلام",
+      "ar_overview": "إِثر وقوعها في فخٍّ مروّع، تزور \"فانيسا\" أشباح ماضيها التي تُجبرها على التعامل مع النزعات المظلمة التي تنمو في داخلها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65820,
+      "season": 3,
+      "episode": 11,
+      "netflix_episode_id": 80244966,
+      "nf_season": 3,
+      "nf_episode": 11,
+      "nf_title_en": "Been Away",
+      "tmdb_name_en": "Been Away",
+      "tmdb_air_date": "2018-12-14",
+      "ar_name": "الوطن المفقود",
+      "ar_overview": "يجد \"أكسل\" وجهًا مألوفًا بين الناجين الذين يقاتلون فرقةً من المتجوّلين نهارًا حال عودته إلى مسقط رأسه، ويبادر \"سام\" بالبحث عن \"محمد\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65820,
+      "season": 3,
+      "episode": 12,
+      "netflix_episode_id": 80244967,
+      "nf_season": 3,
+      "nf_episode": 12,
+      "nf_title_en": "Christ Pose",
+      "tmdb_name_en": "Christ Pose",
+      "tmdb_air_date": "2018-12-21",
+      "ar_name": "مشيئة الرب",
+      "ar_overview": "يجمع القدر بين \"أكسل\" و\"سكارليت\"، لكن بعد أن فقد بصره أثناء قتاله المتجولين نهارًا، فيطلبان العون من رجل غامض يعيش وحيدًا في البراري.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65820,
+      "season": 3,
+      "episode": 13,
+      "netflix_episode_id": 80244968,
+      "nf_season": 3,
+      "nf_episode": 13,
+      "nf_title_en": "Birth Ritual",
+      "tmdb_name_en": "Birth Ritual",
+      "tmdb_air_date": "2018-12-28",
+      "ar_name": "طقوس الميلاد",
+      "ar_overview": "تتقارب دروب \"فانيسا\" و\"سكارليت\" و\"أكسل\" و\"محمد\" و\"سام\" لتلتقي في مواجهة مروّعة بين النور والظلام يسقط من جرّائها الكثير من الضحايا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65820,
+      "season": 4,
+      "episode": 1,
+      "netflix_episode_id": 81175564,
+      "nf_season": 4,
+      "nf_episode": 1,
+      "nf_title_en": "Dark Destiny",
+      "tmdb_name_en": "Dark Destiny",
+      "tmdb_air_date": "2019-09-27",
+      "ar_name": "القدر المظلم",
+      "ar_overview": "تهرب \"فانيسا\" مع \"ليلي\" إثر خسائر فادحة، ويأسر \"بلاك تك\" \"الطبيبة\" و\"جوليوس\"، ويتعاون \"سام\" مع \"العرّافة\" بعد أن أصبح \"الكبير\" الرابع.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65820,
+      "season": 4,
+      "episode": 2,
+      "netflix_episode_id": 81175565,
+      "nf_season": 4,
+      "nf_episode": 2,
+      "nf_title_en": "Dark Ties",
+      "tmdb_name_en": "Dark Ties",
+      "tmdb_air_date": "2019-10-04",
+      "ar_name": "تحالف مظلم",
+      "ar_overview": "يدرّب \"جوليوس\" \"فيولت\"، ابنة \"هانسن\"، ويكتشف أنّ لديها قوًى خفيّة، وتنقذ \"فانيسا\" مجموعة من الناجين تقودها \"جاك\"، المراهقة الشرسة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65820,
+      "season": 4,
+      "episode": 3,
+      "netflix_episode_id": 81175566,
+      "nf_season": 4,
+      "nf_episode": 3,
+      "nf_title_en": "Love Less",
+      "tmdb_name_en": "Love Less",
+      "tmdb_air_date": "2019-10-11",
+      "ar_name": "قليل من الحبّ",
+      "ar_overview": "يعقد \"أكسل\" تحالفًا مع شخص مطّلع ومنغمس في الملذّات يُدعى \"ماكس\"، وهو مأمور قاسٍ في السجن الذي يقبع فيه \"فلش\" و\"جولين\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65820,
+      "season": 4,
+      "episode": 4,
+      "netflix_episode_id": 81175567,
+      "nf_season": 4,
+      "nf_episode": 4,
+      "nf_title_en": "Broken Promises",
+      "tmdb_name_en": "Broken Promises",
+      "tmdb_air_date": "2019-10-18",
+      "ar_name": "وعود لم تتحقق",
+      "ar_overview": "تتعهّد \"فانيسا\" باستخدام قدراتها للخير فقط، لكن \"ماكس\" المتعطش للانتقام يقوم بتعقّبها، فيما يتعاون \"سام\" مع \"الأخوات\" لإعادة إحياء \"ميكيلا\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65820,
+      "season": 4,
+      "episode": 5,
+      "netflix_episode_id": 81175568,
+      "nf_season": 4,
+      "nf_episode": 5,
+      "nf_title_en": "Liberty or Death",
+      "tmdb_name_en": "Liberty or Death",
+      "tmdb_air_date": "2019-10-25",
+      "ar_name": "الحرية أو الموت",
+      "ar_overview": "يكشف \"هانسن\" حقيقة \"فيولت\" أمام مجموعة من زوار \"بلاك تك\"، وهم \"سام\" و\"العرّافة\" و\"ميكيلا\"، فيما يخطّط \"أكسل\" لتهريب \"فلش\" من سجن \"ماكس\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65820,
+      "season": 4,
+      "episode": 6,
+      "netflix_episode_id": 81175569,
+      "nf_season": 4,
+      "nf_episode": 6,
+      "nf_title_en": "Miles and Miles",
+      "tmdb_name_en": "Miles and Miles",
+      "tmdb_air_date": "2019-11-01",
+      "ar_name": "أميال تجرّ أميالًا",
+      "ar_overview": "يخوض \"أكسل\" و\"فيل\" رحلة ملحمية داخل \"الأراضي الوعرة\" لتعقّب أثر \"ماكس\" اليائس الذي اختطف \"جنيفر\"، زوجة \"فيل\"، وابنها \"أوين\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65820,
+      "season": 4,
+      "episode": 7,
+      "netflix_episode_id": 81175570,
+      "nf_season": 4,
+      "nf_episode": 7,
+      "nf_title_en": "Metamorphosis",
+      "tmdb_name_en": "Metamorphosis",
+      "tmdb_air_date": "2019-11-08",
+      "ar_name": "مسخ",
+      "ar_overview": "تتّحد \"فانيسا\" و\"فيولت\" و\"جاك\"، اللاتي تجمعهنّ سلالة واحدة ورؤًى مشتركة، لمواجهة \"سام\" و\"العرّافة\" و\"المُظلم\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65820,
+      "season": 4,
+      "episode": 8,
+      "netflix_episode_id": 81175571,
+      "nf_season": 4,
+      "nf_episode": 8,
+      "nf_title_en": "The Prism",
+      "tmdb_name_en": "The Prism",
+      "tmdb_air_date": "2019-11-15",
+      "ar_name": "دائرة النزاع والانتقام",
+      "ar_overview": "تُصادف \"فيولت\" صديقًا قديمًا أثناء فرارها، وتعذّب \"العرّافة\" \"جاك\" لأخذ المعلومات، وينكشف سرّ \"هانسن\" القديم كمساعد لـ\"فان هيلسنغ\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65820,
+      "season": 4,
+      "episode": 9,
+      "netflix_episode_id": 81175572,
+      "nf_season": 4,
+      "nf_episode": 9,
+      "nf_title_en": "No 'I' in Team",
+      "tmdb_name_en": "No 'I' in Team",
+      "tmdb_air_date": "2019-11-22",
+      "ar_name": "فريق واحد",
+      "ar_overview": "يكشف استرجاع مروّع للذكريات كيف تفرّقت \"جاك\" عن \"فيولت\" ووالدهما خلال رحلة لفريق الرماية في المدرسة عندما بدأ \"الظهور\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65820,
+      "season": 4,
+      "episode": 10,
+      "netflix_episode_id": 81175573,
+      "nf_season": 4,
+      "nf_episode": 10,
+      "nf_title_en": "Together Forever",
+      "tmdb_name_en": "Together Forever",
+      "tmdb_air_date": "2019-11-29",
+      "ar_name": "معًا للأبد",
+      "ar_overview": "بعد أسرهما وإرغامهما على النزال في حلبة مصارعة، تقاتل \"فيولت\" و\"جوليوس\" كلًا من \"سكاب\" و\"أيفوري\" بمساعدة \"أكسل\" و\"جاك\" المتّحدين حديثًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65820,
+      "season": 4,
+      "episode": 11,
+      "netflix_episode_id": 81175574,
+      "nf_season": 4,
+      "nf_episode": 11,
+      "nf_title_en": "All Apologies",
+      "tmdb_name_en": "All Apologies",
+      "tmdb_air_date": "2019-12-06",
+      "ar_name": "كل الاعتذار",
+      "ar_overview": "تنطلق \"فيولت\" و\"جوليوس\" و\"أكسل\" إلى \"فورت كولينز\" بحثًا عن صفحات مفقودة من كتاب \"فان هيلسنغ\"، ويعرقل \"جاك\" و\"أيفوري\" طقسًا تُقيمه \"الأخوات\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65820,
+      "season": 4,
+      "episode": 12,
+      "netflix_episode_id": 81175575,
+      "nf_season": 4,
+      "nf_episode": 12,
+      "nf_title_en": "Three Pages",
+      "tmdb_name_en": "Three Pages",
+      "tmdb_air_date": "2019-12-13",
+      "ar_name": "الصفحات الثلاث",
+      "ar_overview": "تحاصر المجموعة \"العرّافة\" بمساعدة من الكولونيل المتشكّك \"نكلسون\"، ولكنها تثأر من \"هانسن\"، وتفتح \"جاك\" و\"فيولت\" بوابة إلى \"عوالم الظلام\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65820,
+      "season": 4,
+      "episode": 13,
+      "netflix_episode_id": 81175576,
+      "nf_season": 4,
+      "nf_episode": 13,
+      "nf_title_en": "The Beholder",
+      "tmdb_name_en": "The Beholder",
+      "tmdb_air_date": "2019-12-20",
+      "ar_name": "من المُتربّص؟",
+      "ar_overview": "يصطحب \"أكسل\" و\"جوليوس\" \"نكلسون\" إلى وحدة \"نور الشمس\" الغامضة للبحث عن \"الطبيبة\"، وتخطط \"دراكولا\" لتعود إلى العالم الحقيقي في \"عوالم الظلام\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65820,
+      "season": 5,
+      "episode": 1,
+      "netflix_episode_id": 81397744,
+      "nf_season": 5,
+      "nf_episode": 1,
+      "nf_title_en": "Past Tense",
+      "tmdb_name_en": "Past Tense",
+      "tmdb_air_date": "2021-04-16",
+      "ar_name": "الماضي",
+      "ar_overview": "تعود \"جاك\" بالزمن إلى \"ترانسيلفانيا\" في العصور الوسطى، حيث تنشأ أصول \"دراكولا\"، وتحاول منع ظهور مصّاصة الدماء الأسطورية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65820,
+      "season": 5,
+      "episode": 2,
+      "netflix_episode_id": 81397745,
+      "nf_season": 5,
+      "nf_episode": 2,
+      "nf_title_en": "Old Friends",
+      "tmdb_name_en": "Old Friends",
+      "tmdb_air_date": "2021-04-23",
+      "ar_name": "صداقة قديمة",
+      "ar_overview": "تكتشف \"جاك\" خطّة \"ميكيلا\" لإحياء \"أوليفيا\" من الموت وتحاول إقناع \"باثوري\" العرّافة سابقًا وصائدة مصّاصي الدماء للمساعدة في إيقافها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65820,
+      "season": 5,
+      "episode": 3,
+      "netflix_episode_id": 81397746,
+      "nf_season": 5,
+      "nf_episode": 3,
+      "nf_title_en": "Lumina Intunecata",
+      "tmdb_name_en": "Lumina Intunecata",
+      "tmdb_air_date": "2021-04-30",
+      "ar_name": "الضوء المظلم",
+      "ar_overview": "ترسل \"ميكيلا\" أخويّتها لمطاردة \"جاك\" و\"باثوري\" أثناء استدعاء الروح \"المُظلمة\" لتسكن مضيفة جديدة، وهي الكونتيسة العائدة إلى الحياة \"أوليفيا\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65820,
+      "season": 5,
+      "episode": 4,
+      "netflix_episode_id": 81397747,
+      "nf_season": 5,
+      "nf_episode": 4,
+      "nf_title_en": "State of the Union",
+      "tmdb_name_en": "State of the Union",
+      "tmdb_air_date": "2021-05-07",
+      "ar_name": "خطاب الدولة",
+      "ar_overview": "يعالج \"أكسل\" و\"الطبيبة\" \"جوليوس\" الذي تعرّض لإصابة خطرة وتحاول \"فيولت\" و\"أيفوري\" إقناع الخاطفين العسكريين بأن الرئيسة \"آرتشر\" هي \"المُظلمة\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65820,
+      "season": 5,
+      "episode": 5,
+      "netflix_episode_id": 81397748,
+      "nf_season": 5,
+      "nf_episode": 5,
+      "nf_title_en": "Sisterhunt",
+      "tmdb_name_en": "Sisterhunt",
+      "tmdb_air_date": "2021-05-14",
+      "ar_name": "مطاردة الأخوية",
+      "ar_overview": "تتعرّض \"فيولت\" و\"أيفوري\" وعضوات سابقات في الأخويّة إلى هجوم صائد \"المُظلمة\" الطيفي الذي يحاول استعادة التميمة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65820,
+      "season": 5,
+      "episode": 6,
+      "netflix_episode_id": 81397749,
+      "nf_season": 5,
+      "nf_episode": 6,
+      "nf_title_en": "Carpe Noctis",
+      "tmdb_name_en": "Carpe Noctis",
+      "tmdb_air_date": "2021-05-21",
+      "ar_name": "اغتنم الليلة",
+      "ar_overview": "يقابل \"أكسل\" و\"جوليوس\" \"نينا\"، وهي حبيبة \"جوليوس\" السابقة التي تمتدّ علاقتها الأليمة به لعقود من الزمن… ما يضطرّه إلى مواجهة ماضيه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65820,
+      "season": 5,
+      "episode": 7,
+      "netflix_episode_id": 81397750,
+      "nf_season": 5,
+      "nf_episode": 7,
+      "nf_title_en": "Graveyard Smash",
+      "tmdb_name_en": "Graveyard Smash",
+      "tmdb_air_date": "2021-05-28",
+      "ar_name": "نبش المقبرة",
+      "ar_overview": "تتعقّب \"فيولت\" و\"أيفوري\" الأدلّة التي تركتها \"جاك\" في الماضي وتقابلان \"أكسل\" و\"جوليوس\" في طريقهما إلى مواجهة مصيرية في قبو قديم.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65820,
+      "season": 5,
+      "episode": 8,
+      "netflix_episode_id": 81397751,
+      "nf_season": 5,
+      "nf_episode": 8,
+      "nf_title_en": "Deep Trouble",
+      "tmdb_name_en": "Deep Trouble",
+      "tmdb_air_date": "2021-06-04",
+      "ar_name": "مشكلة عويصة",
+      "ar_overview": "تهرب المجموعة من قوّات \"المُظلمة\"، فتدخل منجمًا قديمًا، ولكنّه ليس مهجورًا كما يبدو لأوّل وهلة… وهناك يُوشك مسعاها على الانتهاء.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65820,
+      "season": 5,
+      "episode": 9,
+      "netflix_episode_id": 81397752,
+      "nf_season": 5,
+      "nf_episode": 9,
+      "nf_title_en": "The Doorway",
+      "tmdb_name_en": "The Doorway",
+      "tmdb_air_date": "2021-06-11",
+      "ar_name": "الباب",
+      "ar_overview": "تعود \"فانيسا\"، وتستدرج \"أكسل\" معها إلى \"عوالم الظلام\" التي يكتنفها الغموض، حيث يساعدها في كشف سرّ عن طبيعتها يحرّرها من قبضة تلك العوالم.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65820,
+      "season": 5,
+      "episode": 10,
+      "netflix_episode_id": 81397753,
+      "nf_season": 5,
+      "nf_episode": 10,
+      "nf_title_en": "E Pluribus Unum",
+      "tmdb_name_en": "E Pluribus Unum",
+      "tmdb_air_date": "2021-06-18",
+      "ar_name": "أمّة واحدة",
+      "ar_overview": "في طريقهما إلى \"واشنطن\" العاصمة، يعثر \"أكسل\" و\"فيولت\" على شابّ يافع يبدو أنّه محتجَز بينما هو يوفّر الحماية لوالده مصّاص الدماء.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65820,
+      "season": 5,
+      "episode": 11,
+      "netflix_episode_id": 81397754,
+      "nf_season": 5,
+      "nf_episode": 11,
+      "nf_title_en": "Undercover Mother",
+      "tmdb_name_en": "Undercover Mother",
+      "tmdb_air_date": "2021-06-18",
+      "ar_name": "الأم المتخفّية",
+      "ar_overview": "تأخذ \"فانيسا\" هيئة \"نينا\" وتتسلّل إلى \"البيت الأبيض\"، فيثير ذلك غيرة \"باثوري\" وانزعاجها، فيما تصل \"جاك\" و\"أيفوري\" إلى العاصمة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65820,
+      "season": 5,
+      "episode": 12,
+      "netflix_episode_id": 81397755,
+      "nf_season": 5,
+      "nf_episode": 12,
+      "nf_title_en": "The Voices",
+      "tmdb_name_en": "The Voices",
+      "tmdb_air_date": "2021-06-18",
+      "ar_name": "الأصوات",
+      "ar_overview": "تعيد \"جاك\" و\"فانيسا\" \"باثوري\" إلى شخصيتها القديمة، لكنّ \"العرّافة\" السابقة تكافح لتعود بشرية من جديد، ويقود \"أكسل\" مهمّة إنقاذ نائب الرئيسة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 65820,
+      "season": 5,
+      "episode": 13,
+      "netflix_episode_id": 81397756,
+      "nf_season": 5,
+      "nf_episode": 13,
+      "nf_title_en": "Novissima Solis",
+      "tmdb_name_en": "Novissima Solis",
+      "tmdb_air_date": "2021-06-25",
+      "ar_name": "المعركة الأخيرة",
+      "ar_overview": "في الحلقة الأخيرة من المسلسل، تهاجم \"فانيسا\" \"المُظلمة\" في \"المكتب البيضاوي\" مع ابنتيها \"فيولت\" و\"جاك\"، ويحمي \"أكسل\" و\"أيفوري\" حكومة جديدة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

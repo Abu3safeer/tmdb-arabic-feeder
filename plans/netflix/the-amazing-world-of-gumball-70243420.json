@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "the-amazing-world-of-gumball-70243420",
+  "netflix_id": "70243420",
+  "netflix_title_en": "The Amazing World of Gumball",
+  "netflix_title_ar": "",
+  "tmdb_tv": 37606,
+  "tmdb_name": "The Amazing World of Gumball",
+  "tmdb_popularity": 64.9635,
+  "tmdb_genres": [
+    "Animation",
+    "Family",
+    "Sci-Fi & Fantasy",
+    "Comedy"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:04:25+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 1,
+    "disagree": 0,
+    "comparable": 1,
+    "pairs": 1,
+    "method": "english_title"
+  },
+  "stats": {
+    "to_fill": 1,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 38,
+    "mapped": 1
+  },
+  "entries": [
+    {
+      "tmdb_tv": 37606,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 80009619,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "The Responsible",
+      "tmdb_name_en": "The Responsible",
+      "tmdb_air_date": "2011-05-09",
+      "ar_name": "المسؤولية",
+      "ar_overview": "تحضر \"نيكول\" و\"ريتشارد\" اجتماعًا مدرسيًّا ويتركان \"أنايس\" في رعاية \"غامبول\" و\"داروين\" على مضض... فهل يعتنيان بها؟",
+      "match_method": "english_title",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

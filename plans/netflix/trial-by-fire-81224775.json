@@ -1,0 +1,164 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "trial-by-fire-81224775",
+  "netflix_id": "81224775",
+  "netflix_title_en": "Trial by Fire",
+  "netflix_title_ar": "",
+  "tmdb_tv": 217699,
+  "tmdb_name": "Trial by Fire",
+  "tmdb_popularity": 2.6998,
+  "tmdb_genres": [
+    "Drama",
+    "Crime"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:07:59+00:00",
+  "show_match": {
+    "how": "search",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 7,
+    "disagree": 0,
+    "comparable": 7,
+    "pairs": 7,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 7,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 7,
+    "mapped": 7
+  },
+  "entries": [
+    {
+      "tmdb_tv": 217699,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81233795,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Trial by Fire",
+      "tmdb_name_en": "Trial by Fire",
+      "tmdb_air_date": "2023-01-13",
+      "ar_name": "لهيب العدالة",
+      "ar_overview": "بعد فقدانهما ابنيهما في حريق كارثي، تدفع الفاجعة \"نيلام\" و\"شيكار كريشنامورثي\" إلى محاولة معرفة المزيد من التفاصيل حول الحادث الأليم.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 217699,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81233796,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "A.V.U.T.",
+      "tmdb_name_en": "A.V.U.T.",
+      "tmdb_air_date": "2023-01-13",
+      "ar_name": "رابطة ضحايا فاجعة أوبهار",
+      "ar_overview": "تبحث \"نيلام\" و\"شيكار\" عن المعلومات والدعم في نضالهما ضدّ آل \"أنسال\"، بينما يصارع رجل الآثار المأساوية التي أصابت عائلته.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 217699,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81233797,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Memorial",
+      "tmdb_name_en": "Memorial",
+      "tmdb_air_date": "2023-01-13",
+      "ar_name": "تأبين",
+      "ar_overview": "تجري الشرطة اعتقالات في قضيّة الحريق لكن جمعية عائلات الضحايا تواجه عقبات أكبر، ويتلقّى آل \"كريشنامورثي\" عرضًا ما.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 217699,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81233798,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Uphaar",
+      "tmdb_name_en": "Uphaar",
+      "tmdb_air_date": "2023-01-13",
+      "ar_name": "أوبهار",
+      "ar_overview": "تصل القضيّة أخيرًا إلى المحكمة لكن مدّعيًا عامًّا متخبّطًا يتسبّب في إثارة القلق. وفي يوم حادثة الحريق، يحاول موظّف لدى المسرح جاهدًا لتسديد دين.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 217699,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 81233799,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Heroes",
+      "tmdb_name_en": "Heroes",
+      "tmdb_air_date": "2023-01-13",
+      "ar_name": "أبطال",
+      "ar_overview": "تصل \"نيلام\" إلى مفترق طرق، فيما يلتقي \"شيكار\" صديقًا قديمًا لا يملك فكرة عن الحريق. وبينما يُعرض فيلم \"الحدود\" لأول مرة، يكابد قائد عسكري الشعور بالندم.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 217699,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 81233800,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "Villains",
+      "tmdb_name_en": "Villains",
+      "tmdb_air_date": "2023-01-13",
+      "ar_name": "أشرار",
+      "ar_overview": "عالقًا في مرمى نيران رجال ذوي نفوذ وسُلطة القانون، يصبح عامل المدينة الذي كان آخر من تفحّص المحوّل الكهربائي المعطوب قبل الحريق كبش فداء.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 217699,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 81233801,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "Border",
+      "tmdb_name_en": "Border",
+      "tmdb_air_date": "2023-01-13",
+      "ar_name": "الحدود",
+      "ar_overview": "بعد صدور حكم المحكمة العليا، تعود ذكريات اليوم المشؤوم في عام 1997 والأحداث التي تكشفت عندما لقي تسعة وخمسون شخصًا حتفهم في الحريق.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

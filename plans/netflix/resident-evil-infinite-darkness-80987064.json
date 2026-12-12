@@ -1,0 +1,108 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "resident-evil-infinite-darkness-80987064",
+  "netflix_id": "80987064",
+  "netflix_title_en": "RESIDENT EVIL: Infinite Darkness",
+  "netflix_title_ar": "",
+  "tmdb_tv": 110642,
+  "tmdb_name": "RESIDENT EVIL: Infinite Darkness",
+  "tmdb_popularity": 8.3148,
+  "tmdb_genres": [
+    "Animation",
+    "Drama",
+    "Action & Adventure",
+    "Sci-Fi & Fantasy"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:06:35+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 0,
+    "disagree": 0,
+    "comparable": 0,
+    "pairs": 4,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 4,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 4,
+    "mapped": 4
+  },
+  "entries": [
+    {
+      "tmdb_tv": 110642,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81056619,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Episode 1",
+      "tmdb_name_en": "Episode 1",
+      "tmdb_air_date": "2021-07-08",
+      "ar_name": "",
+      "ar_overview": "تعمل \"كلير\" في منظمة غير حكومية داخل \"بينامستان\" وتجد علامات تذكّرها بمدينة \"راكون\"، ويتّجه \"ليون\" إلى \"البيت الأبيض\" غير مدرك أنّه يُهاجَم.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 110642,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81056620,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Episode 2",
+      "tmdb_name_en": "Episode 2",
+      "tmdb_air_date": "2021-07-08",
+      "ar_name": "",
+      "ar_overview": "ينطلق \"ليون\" برفقة العميلين \"جايسون\" و\"شين ماي\" في مهمّة سرّية للتسلّل إلى منشأة أبحاث في \"شنغهاي\" على متن غوّاصة نووية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 110642,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81056621,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Episode 3",
+      "tmdb_name_en": "Episode 3",
+      "tmdb_air_date": "2021-07-08",
+      "ar_name": "",
+      "ar_overview": "تكتشف \"كلير\" مشهدًا مروّعًا في منزل أحد آخر أعضاء وحدة \"ماد دوغز\" الأحياء، وتحذّر \"شين ماي\" \"ليون\" من مؤامرة مشؤومة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 110642,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81056622,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Episode 4",
+      "tmdb_name_en": "Episode 4",
+      "tmdb_air_date": "2021-07-08",
+      "ar_name": "",
+      "ar_overview": "يهدّد وزير الدفاع \"ويلسون\" حياة \"كلير\" ويطلب منها إيقاف تحقيقها، فيما يهرع \"ليون\" و\"شين ماي\" إلى مختبر الأسلحة البيولوجية الضخم تحت الأرض.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    }
+  ]
+}

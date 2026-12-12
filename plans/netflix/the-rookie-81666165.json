@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "the-rookie-81666165",
+  "netflix_id": "81666165",
+  "netflix_title_en": "The Rookie",
+  "netflix_title_ar": "",
+  "tmdb_tv": 79744,
+  "tmdb_name": "The Rookie",
+  "tmdb_popularity": 235.5201,
+  "tmdb_genres": [
+    "Crime",
+    "Drama",
+    "Comedy"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:10:01+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 98,
+    "disagree": 0,
+    "comparable": 98,
+    "pairs": 108,
+    "method": "season_episode"
+  },
+  "stats": {
+    "to_fill": 1,
+    "already_on_tmdb": 107,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 108,
+    "mapped": 108
+  },
+  "entries": [
+    {
+      "tmdb_tv": 79744,
+      "season": 5,
+      "episode": 20,
+      "netflix_episode_id": 81736780,
+      "nf_season": 5,
+      "nf_episode": 20,
+      "nf_title_en": "S.T.R.",
+      "tmdb_name_en": "S.T.R.",
+      "tmdb_air_date": "2023-04-18",
+      "ar_name": "رسالة موت",
+      "ar_overview": "",
+      "match_method": "season_episode",
+      "fill": [
+        "name"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,524 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "inside-the-world-s-toughest-prisons-80116922",
+  "netflix_id": "80116922",
+  "netflix_title_en": "Inside the World’s Toughest Prisons",
+  "netflix_title_ar": "",
+  "tmdb_tv": 72541,
+  "tmdb_name": "Inside the World's Toughest Prisons",
+  "tmdb_popularity": 5.5717,
+  "tmdb_genres": [
+    "Crime",
+    "Documentary"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:05:16+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 26,
+    "disagree": 0,
+    "comparable": 27,
+    "pairs": 27,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 27,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 27,
+    "mapped": 27
+  },
+  "entries": [
+    {
+      "tmdb_tv": 72541,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 80116768,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Honduras",
+      "tmdb_name_en": "Honduras",
+      "tmdb_air_date": "2016-04-20",
+      "ar_name": "هندوراس",
+      "ar_overview": "يقضي \"كونولي\" أسبوعًا داخل سجن \"دانلي\" في هندوراس، حيث يتسلّح أعتى السجناء ويتصرفون كمأجورين يقفون في وجه الحراس المغلوبين على أمرهم.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 72541,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 80116769,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Poland",
+      "tmdb_name_en": "Poland",
+      "tmdb_air_date": "2016-04-27",
+      "ar_name": "بولندا",
+      "ar_overview": "يقضي \"كونولي\" بعض الوقت في سجن \"بيوتركوف\" في بولندا، وهو سجن شديد الحراسة حيث يقضي أشرس المجرمين في الدولة 23 ساعة يوميًا في الزنزانات.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 72541,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 80116770,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Mexico",
+      "tmdb_name_en": "Mexico",
+      "tmdb_air_date": "2016-03-03",
+      "ar_name": "المكسيك",
+      "ar_overview": "يأوي سجن \"أيل هونغو\" في المكسيك السفاحين والقتلة المأجورين وأباطرة المخدرات... ويختبر \"بول كونولي\" الحياة بين السجناء لمدة أسبوع واحد.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 72541,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 80116771,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Philippines",
+      "tmdb_name_en": "Philippines",
+      "tmdb_air_date": "2016-05-04",
+      "ar_name": "الفلبين",
+      "ar_overview": "يقضي \"كونولي\" بعض الوقت في سجنين مختلفين في الفلبين، حيث تمثل باحات السجن المكتظة بالنزلاء والعصابات والترويع الشديد أسلوب حياة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 72541,
+      "season": 2,
+      "episode": 1,
+      "netflix_episode_id": 80194273,
+      "nf_season": 2,
+      "nf_episode": 1,
+      "nf_title_en": "Brazil: The Gang Prison",
+      "tmdb_name_en": "Brazil: The Gang Prison",
+      "tmdb_air_date": "2018-07-06",
+      "ar_name": "البرازيل: سجن العصابات",
+      "ar_overview": "يقضي الصحفي الاستقصائي \"رافاييل رو\" بضعة أيام داخل سجن \"بورتو فيلو\" في البرازيل، الذي يعجّ بالعصابات، متقمّصًا دور الحارس والسجين.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 72541,
+      "season": 2,
+      "episode": 2,
+      "netflix_episode_id": 80194275,
+      "nf_season": 2,
+      "nf_episode": 2,
+      "nf_title_en": "Ukraine: The Prison in a War Zone",
+      "tmdb_name_en": "Ukraine: The Prison in a War Zone",
+      "tmdb_air_date": "2018-07-06",
+      "ar_name": "أوكرانيا: سجن في منطقة حرب",
+      "ar_overview": "يُدير سجن \"جيتومير\" الأوكراني عددٌ قليلٌ من الموظفين، مما يسمح للسجناء بالتجوّل بحرّية في الباحة حيث توجد أشياء يمكن استخدامها كأسلحة خطرة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 72541,
+      "season": 2,
+      "episode": 3,
+      "netflix_episode_id": 80194276,
+      "nf_season": 2,
+      "nf_episode": 3,
+      "nf_title_en": "Papua New Guinea: The Breakout Prison",
+      "tmdb_name_en": "Papua New Guinea: The Breakout Prison",
+      "tmdb_air_date": "2018-07-06",
+      "ar_name": "بابوا نيو غيني: سجن الهروب",
+      "ar_overview": "يزور \"رافاييل رو\" سجن \"بومانا\" في \"بابوا نيو غيني\"، الذي يعاني من أزمة نقص الموظفين ونقص الغذاء بصورة شبه مستمرة، مما يتركه على حافة الفوضى.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 72541,
+      "season": 2,
+      "episode": 4,
+      "netflix_episode_id": 80194274,
+      "nf_season": 2,
+      "nf_episode": 4,
+      "nf_title_en": "Belize: The Prison That Found God",
+      "tmdb_name_en": "Belize: The Prison That Found God",
+      "tmdb_air_date": "2018-07-06",
+      "ar_name": "بليز: سجن الإيمان بالربّ",
+      "ar_overview": "تحاول السلطات إقناع السجناء في سجن \"بليز\" المركزي بأن أساس إعادة التأهيل هو طاعة الرب، ويحقق \"رافاييل رو\" في مدى نجاح هذه الطريقة الإنجيلية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 72541,
+      "season": 3,
+      "episode": 1,
+      "netflix_episode_id": 80194279,
+      "nf_season": 3,
+      "nf_episode": 1,
+      "nf_title_en": "Costa Rica: Prison on a Knife-Edge",
+      "tmdb_name_en": "Costa Rica: Prison on a Knife-Edge",
+      "tmdb_air_date": "2018-12-14",
+      "ar_name": "كوستاريكا: سجن على شفير الهاوية",
+      "ar_overview": "رغم أنّه ليس غريبًا على حياة السجون، يعترف \"رافاييل رو\" أنّ سجن \"لا ريفورما\" في \"كوستاريكا\" هو بالتأكيد من أشدّ السجون ترهيبًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 72541,
+      "season": 3,
+      "episode": 2,
+      "netflix_episode_id": 80194280,
+      "nf_season": 3,
+      "nf_episode": 2,
+      "nf_title_en": "Colombia: Narco Prison",
+      "tmdb_name_en": "Colombia: Narco Prison",
+      "tmdb_air_date": "2018-12-14",
+      "ar_name": "كولومبيا: سجن تجّار المخدّرات",
+      "ar_overview": "بينما يقضي \"رافاييل رو\" أسبوعًا داخل سجن \"بوغوتا\" الشبيه بالحصن، يتعيّن عليه أن يعتاد على أجواء العنف هناك، وأن يتعامل مع تهديد خطير.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 72541,
+      "season": 3,
+      "episode": 3,
+      "netflix_episode_id": 80194277,
+      "nf_season": 3,
+      "nf_episode": 3,
+      "nf_title_en": "Romania: Gypsy Prison",
+      "tmdb_name_en": "Romania: Gypsy Prison",
+      "tmdb_air_date": "2018-12-14",
+      "ar_name": "رومانيا: سجن الغجر",
+      "ar_overview": "يقضي \"رافاييل رو\" أسبوعًا في سجن مُشدّد الحراسة في \"كرايوفا\"، \"رومانيا\"، حيث يضمّ سجناء من المُغتصِبين والسفّاحين والقتلة المأجورين.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 72541,
+      "season": 3,
+      "episode": 4,
+      "netflix_episode_id": 80194278,
+      "nf_season": 3,
+      "nf_episode": 4,
+      "nf_title_en": "Norway: The Perfect Prison?",
+      "tmdb_name_en": "Norway: The Perfect Prison?",
+      "tmdb_air_date": "2018-12-14",
+      "ar_name": "النرويج: السجن الأمثل؟",
+      "ar_overview": "تهدف سجون عديدة إلى معاقبة السجناء وإذلالهم، ولكنّ سجن \"هالدن\" النرويجيّ يتّبع نهجًا مُغايرًا، حيث سيرى \"رافاييل رو\" ذلك بنفسه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 72541,
+      "season": 4,
+      "episode": 1,
+      "netflix_episode_id": 81083556,
+      "nf_season": 4,
+      "nf_episode": 1,
+      "nf_title_en": "Paraguay: The Most Dangerous Prison on Earth",
+      "tmdb_name_en": "Paraguay: The Most Dangerous Prison on Earth",
+      "tmdb_air_date": "2020-07-29",
+      "ar_name": "باراغواي: أخطر السجون على الأرض",
+      "ar_overview": "يقضي \"رافاييل رو\" أسبوعًا خلف الأسوار في سجن \"تاكومبو\" في \"باراغواي\" حيث يتّبع السجناء سبلًا قاسية لتحمّل نفقات حياتهم، كالبحث في النفايات.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 72541,
+      "season": 4,
+      "episode": 2,
+      "netflix_episode_id": 81083557,
+      "nf_season": 4,
+      "nf_episode": 2,
+      "nf_title_en": "Germany: The Therapy Prison",
+      "tmdb_name_en": "Germany: The Therapy Prison",
+      "tmdb_air_date": "2020-07-29",
+      "ar_name": "ألمانيا: سجن العلاج النفسي",
+      "ar_overview": "يقع سجن \"شوالمشتات\" في قلعة من القرن الثاني عشر محاطة بخندق مائي ويضمّ أخطر المجرمين في \"ألمانيا\" الذين يحضر العديد منهم جلسات علاجية مكثفة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 72541,
+      "season": 4,
+      "episode": 3,
+      "netflix_episode_id": 81083558,
+      "nf_season": 4,
+      "nf_episode": 3,
+      "nf_title_en": "Mauritius: The Extreme Punishment Prison",
+      "tmdb_name_en": "Mauritius: The Extreme Punishment Prison",
+      "tmdb_air_date": "2020-07-29",
+      "ar_name": "موريشيوس: سجن العقوبات الصارمة",
+      "ar_overview": "تضمّ جزيرة \"موريشيوس\" الاستوائية سجن \"ميلروز\" مُشدّد الحراسة، حيث يُقابَل أقلّ خرق للقوانين بعقاب قاسٍ.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 72541,
+      "season": 4,
+      "episode": 4,
+      "netflix_episode_id": 81083559,
+      "nf_season": 4,
+      "nf_episode": 4,
+      "nf_title_en": "Lesotho: Confronting Sexual Violence",
+      "tmdb_name_en": "Lesotho: Confronting Sexual Violence",
+      "tmdb_air_date": "2020-07-29",
+      "ar_name": "ليسوتو: مواجهة العنف الجنسي",
+      "ar_overview": "متأثّرًا بما يراه، يتناقش \"رو\" مع رفاقه المُعتَدين في سجن \"ماسيرو\" حيث يقضي عدد كبير من السجناء عقوبة ارتكابهم لجريمة الاغتصاب.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 72541,
+      "season": 5,
+      "episode": 1,
+      "netflix_episode_id": 81083561,
+      "nf_season": 5,
+      "nf_episode": 1,
+      "nf_title_en": "South Africa: The Number Gangs Prison",
+      "tmdb_name_en": "South Africa: The Number Gangs Prison",
+      "tmdb_air_date": "2021-01-08",
+      "ar_name": "جنوب أفريقيا: سجن عصابات الأرقام",
+      "ar_overview": "في مركز \"براندفلي\" الإصلاحي في \"جنوب أفريقيا\"، تنتمي الغالبية العظمى من المُدانين إلى عصابات خطيرة تشتهر بعمليّات الطعن المميتة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 72541,
+      "season": 5,
+      "episode": 2,
+      "netflix_episode_id": 81083562,
+      "nf_season": 5,
+      "nf_episode": 2,
+      "nf_title_en": "Philippines: The War on Drugs Prison",
+      "tmdb_name_en": "Philippines: The War on Drugs Prison",
+      "tmdb_air_date": "2021-01-08",
+      "ar_name": "الفلبين: سجن الحرب على المخدّرات",
+      "ar_overview": "يتطوّع \"رافاييل رو\" للذهاب خلف القضبان مرّة أخرى، ووجهته هذه المرّة هي \"الفلبين\" حيث يقع سجن مدينة \"مانيلا\"، أحد أكثر سجون العالم ازدحامًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 72541,
+      "season": 5,
+      "episode": 3,
+      "netflix_episode_id": 81083560,
+      "nf_season": 5,
+      "nf_episode": 3,
+      "nf_title_en": "Greenland: Prison in the Ice",
+      "tmdb_name_en": "Greenland: Prison in the Ice",
+      "tmdb_air_date": "2021-01-08",
+      "ar_name": "غرينلاند: سجن وسط الجليد",
+      "ar_overview": "يضمّ سجن \"نوك\" شديد الحراسة في \"غرينلاند\" سجناء بالغي الخطورة ترعرع الكثيرون منهم إلى جوار الحرّاس الذين أصبحوا الآن يراقبونهم.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 72541,
+      "season": 6,
+      "episode": 1,
+      "netflix_episode_id": 81462398,
+      "nf_season": 6,
+      "nf_episode": 1,
+      "nf_title_en": "Moldova: The Lifers Prison",
+      "tmdb_name_en": "Moldova: The Lifers Prison",
+      "tmdb_air_date": "2022-09-28",
+      "ar_name": "مولدوفا: سجن العقوبات المؤبّدة",
+      "ar_overview": "يسافر \"رافاييل رو\" إلى \"مولدوفا\"، ويُسجن طواعية داخل السجن رقم 17، ذي الحراسة المشدّدة الذي يأوي أكثر من مائة سجين ممّن يقضون عقوبة السجن مدى الحياة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 72541,
+      "season": 6,
+      "episode": 2,
+      "netflix_episode_id": 81462401,
+      "nf_season": 6,
+      "nf_episode": 2,
+      "nf_title_en": "Cyprus: The Utopian Prison",
+      "tmdb_name_en": "Cyprus: The Utopian Prison",
+      "tmdb_air_date": "2022-09-28",
+      "ar_name": "قبرص: سجن مثالي",
+      "ar_overview": "شهد سجن \"نيقوسيا\" المركزي في \"قبرص\" تحوّلًا جذريًّا على مرّ السنوات، ولكن هل تلك التغيرات كانت نحو الأفضل؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 72541,
+      "season": 6,
+      "episode": 3,
+      "netflix_episode_id": 81462400,
+      "nf_season": 6,
+      "nf_episode": 3,
+      "nf_title_en": "Bosnia: The Mafia Prison",
+      "tmdb_name_en": "Bosnia: The Mafia Prison",
+      "tmdb_air_date": "2022-09-28",
+      "ar_name": "البوسنة: سجن رجال المافيا",
+      "ar_overview": "داخل سجن \"زينيتسا\" في \"البوسنة والهرسك\"، يجد \"رافاييل رو\" نفسه محتجزًا مع سجناء يتنوّعون ما بين زعماء جريمة منظّمة وقتلة عديمي الرحمة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 72541,
+      "season": 6,
+      "episode": 4,
+      "netflix_episode_id": 81462399,
+      "nf_season": 6,
+      "nf_episode": 4,
+      "nf_title_en": "Greece: The People Smugglers Prison",
+      "tmdb_name_en": "Greece: The People Smugglers Prison",
+      "tmdb_air_date": "2022-09-28",
+      "ar_name": "اليونان: سجن مهرّبي البشر",
+      "ar_overview": "يتقصّى \"رافاييل رو\" عن واحد من أكثر سجون \"اليونان\" ازدحامًا والخاضعة للحراسة المشدّدة، وهو سجن يعجّ ببعض أخطر المجرمين في البلاد.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 72541,
+      "season": 7,
+      "episode": 1,
+      "netflix_episode_id": 81462402,
+      "nf_season": 7,
+      "nf_episode": 1,
+      "nf_title_en": "Finland: The Free Choice Prison",
+      "tmdb_name_en": "Finland: The Free Choice Prison",
+      "tmdb_air_date": "2023-09-15",
+      "ar_name": "فنلندا: سجن الاختيار الحر",
+      "ar_overview": "داخل سجن \"كيلماكوسكي\" في \"فنلندا\"، يلتقي \"رافاييل\" في الجناح العام للمساجين بمرتكبي جرائم العنف ويتعرّف إلى المساجين عن كثب، بينما يتعرض سجين جديد للهجوم.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 72541,
+      "season": 7,
+      "episode": 2,
+      "netflix_episode_id": 81462403,
+      "nf_season": 7,
+      "nf_episode": 2,
+      "nf_title_en": "Czech Republic: The Crystal Meth Prison",
+      "tmdb_name_en": "Czech Republic: The Crystal Meth Prison",
+      "tmdb_air_date": "2023-09-15",
+      "ar_name": "جمهورية التشيك: سجن الميثامفيتامين",
+      "ar_overview": "محاطًا بعدد كبير من السجناء الذين يعانون من إدمان \"الميثامفيتامين\"، يدخل \"رافاييل\" سجن \"بيلسن\" ويكتشف أنّ بعض العادات يصعب الإقلاع عنها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 72541,
+      "season": 7,
+      "episode": 3,
+      "netflix_episode_id": 81462404,
+      "nf_season": 7,
+      "nf_episode": 3,
+      "nf_title_en": "Bali: The Brainwashing prison",
+      "tmdb_name_en": "Indonesia: The re-programming drug prison",
+      "tmdb_air_date": "2023-09-15",
+      "ar_name": "إندونيسيا: سجن إعادة تأهيل مدمني المخدرات",
+      "ar_overview": "يتفقد \"رافاييل\" الوضع في سجن \"بانغلي\" بصورة استثنائية حيث يُجبر مرتكبو جرائم المخدرات على الخضوع لبرنامج تأهيل، ودخول زنزانة العزل يُعدّ نوعًا من العقاب.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 72541,
+      "season": 7,
+      "episode": 4,
+      "netflix_episode_id": 81462405,
+      "nf_season": 7,
+      "nf_episode": 4,
+      "nf_title_en": "Solomon Islands: God’s Own Prison",
+      "tmdb_name_en": "Solomon Islands: God’s Own Prison",
+      "tmdb_air_date": "2023-09-15",
+      "ar_name": "جزر سليمان: سجن المكرّسين للرب",
+      "ar_overview": "يقضي الكثير من السجناء مدّة العقوبة في سجن \"روفي\" الخاضع للحراسة المشددة لارتكابهم جرائم جنسية، وهناك يواجهون ظروفًا قاسية وموارد محدودة للغاية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "katrina-come-hell-and-high-water-81676595",
+  "netflix_id": "81676595",
+  "netflix_title_en": "Katrina: Come Hell and High Water",
+  "netflix_title_ar": "",
+  "tmdb_tv": 283354,
+  "tmdb_name": "Katrina: Come Hell and High Water",
+  "tmdb_popularity": 3.4283,
+  "tmdb_genres": [
+    "Documentary"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:10:02+00:00",
+  "show_match": {
+    "how": "search",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 3,
+    "disagree": 0,
+    "comparable": 3,
+    "pairs": 3,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 3,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 3,
+    "mapped": 3
+  },
+  "entries": [
+    {
+      "tmdb_tv": 283354,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81753022,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "WE GONNA RIDE IT OUT LIKE WE ALWAYS DO",
+      "tmdb_name_en": "We Gonna Ride It Out Like We Always Do",
+      "tmdb_air_date": "2025-08-27",
+      "ar_name": "سنجتاز ذلك كما اعتدنا دائمًا",
+      "ar_overview": "مع اقتراب إعصار \"كاترينا\"، أعلن المسؤولون إخلاءً طوعيًا للسكان، وسرعان ما تحوّل إلى إلزامي قبل ساعات من وصول الإعصار. ومع انعدام سبل الهروب، اضطر الآلاف للبقاء في أماكنهم.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 283354,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81753023,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "SHELTER OF LAST RESORT",
+      "tmdb_name_en": "Shelter of Last Resort",
+      "tmdb_air_date": "2025-08-27",
+      "ar_name": "ملجأ الملاذ الأخير",
+      "ar_overview": "عالقون وسط مياه الفياضانات أو محتجزون رغم إرادتهم في ملعب \"سوبردوم\"، يواجه الناجون ظروفًا قاسية مع غياب أي مساعدة من الحكومة الفيدرالية لأيام.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 283354,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81753024,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "GOD TAKES CARE OF FOOLS AND BABIES",
+      "tmdb_name_en": "God takes care of fools and babies",
+      "tmdb_air_date": "2025-08-27",
+      "ar_name": "العناية الإلهية ترعى المتهورين والأطفال",
+      "ar_overview": "يُحيي سكان \"نيو أورلينز\"، السابقون والحاليون، ذكرى أحبّائهم الذين فقدوا في العاصفة، ويتأملون في التحديات التي لا تزال تواجه ثقافة المدينة ومجتمعاتها اليوم.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

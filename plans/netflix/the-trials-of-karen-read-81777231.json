@@ -1,0 +1,93 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "the-trials-of-karen-read-81777231",
+  "netflix_id": "81777231",
+  "netflix_title_en": "The Trials of Karen Read",
+  "netflix_title_ar": "",
+  "tmdb_tv": 340615,
+  "tmdb_name": "The Trials of Karen Read",
+  "tmdb_popularity": 2.651,
+  "tmdb_genres": [
+    "Crime",
+    "Documentary",
+    "Drama"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:10:40+00:00",
+  "show_match": {
+    "how": "search",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 3,
+    "disagree": 0,
+    "comparable": 3,
+    "pairs": 3,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 3,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 3,
+    "mapped": 3
+  },
+  "entries": [
+    {
+      "tmdb_tv": 340615,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81949110,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "A Broken Taillight",
+      "tmdb_name_en": "A Broken Taillight",
+      "tmdb_air_date": "2026-11-23",
+      "ar_name": "مصباح خلفي مكسور",
+      "ar_overview": "بعد وفاة \"جون أوكيف\" خلال عاصفة ثلجية عاتية، تصبح حبيبته \"كارين ريد\" المشتبه بها الرئيسية، لكن نظريةً أحدثت أصداءً مدوّية عبر الإنترنت تزعم أنّ التهمة قد لُفِقت لها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 340615,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81949111,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "How Long To Die In The Cold?",
+      "tmdb_name_en": "How Long To Die In The Cold?",
+      "tmdb_air_date": "2026-11-23",
+      "ar_name": "كم يستغرق الموت في البرد؟",
+      "ar_overview": "يثير مدوّن الشكوك حول تحقيق الشرطة. وبينما تكتسب \"كارين\" مزيدًا من المناصرين، يقود توقيت عملية بحث مريبة على الإنترنت إلى نظريات صادمة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 340615,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81949112,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "The Evidence",
+      "tmdb_name_en": "The Evidence",
+      "tmdb_air_date": "2026-11-23",
+      "ar_name": "الدليل",
+      "ar_overview": "مع بدء المحاكمة، تدفع مواجهة قضائية مثيرة للجدل الضجة الإعلامية إلى أوجها. وفي الأثناء، تدرس هيئة المحلّفين الأدلة كافة قبل إصدار حكمها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

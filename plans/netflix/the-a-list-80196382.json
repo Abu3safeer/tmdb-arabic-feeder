@@ -1,0 +1,417 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "the-a-list-80196382",
+  "netflix_id": "80196382",
+  "netflix_title_en": "The A List",
+  "netflix_title_ar": "",
+  "tmdb_tv": 85427,
+  "tmdb_name": "The A List",
+  "tmdb_popularity": 6.4264,
+  "tmdb_genres": [
+    "Drama",
+    "Mystery",
+    "Family"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:05:49+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 21,
+    "disagree": 0,
+    "comparable": 21,
+    "pairs": 21,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 21,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 21,
+    "mapped": 21
+  },
+  "entries": [
+    {
+      "tmdb_tv": 85427,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81145611,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Here She Is at Last",
+      "tmdb_name_en": "Here She Is At Last",
+      "tmdb_air_date": "2018-10-25",
+      "ar_name": "ها هي أخيرًا",
+      "ar_overview": "تبدأ احتفالات المخيم رسميًا، وتنخرط \"ميا\" و\"آمبر\" في صراع من أجل السلطة، وتتخذ الحفلة الليلية منعطفًا مفاجئًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 85427,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81145612,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Take Back Control",
+      "tmdb_name_en": "Take Back Control",
+      "tmdb_air_date": "2018-10-25",
+      "ar_name": "استعادة السيطرة",
+      "ar_overview": "مع بزوغ فجر يوم جديد في جزيرة \"بيرجرين\"، تستعرض \"ميا\" خطواتها التالية. وفي مكانٍ آخر، يكشف \"أليكس\" و\"هاري\" مفاجأة مخيفة في جولة بعد الظهر.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 85427,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81145613,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "To Become a Queen",
+      "tmdb_name_en": "To Become A Queen",
+      "tmdb_air_date": "2018-10-25",
+      "ar_name": "لتصبحي ملكة",
+      "ar_overview": "ينتشر تقليد عريق في المخيم، ويسعى \"أليكس\" لتكوين صداقة غير متوقعة. وتتعاون \"ميا\" مع زميلة في المخيم... وهو الأمر الذي يثير خوف \"آمبر\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 85427,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81145614,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Capture the King",
+      "tmdb_name_en": "Capture The King",
+      "tmdb_air_date": "2018-10-25",
+      "ar_name": "إذا حاصرت الملك",
+      "ar_overview": "يأخذ \"ديف\" و\"ميا\" استراحة من المرح لاستكشاف جانبٍ جديد من علاقتهما. وبالعودة إلى المخيم، تخرج الأمسية الاحتفالية عن السيطرة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 85427,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 81145615,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "In for the Kill",
+      "tmdb_name_en": "In For The Kill",
+      "tmdb_air_date": "2018-10-25",
+      "ar_name": "وقت التحرك للقتل",
+      "ar_overview": "تواجه \"ميا\" مسافرًا غير عادي وتفكّر بجدية بصفقة حساسة. ومن جهة أخرى، تستمر \"بيتال\" و\"أليكس\" بالمقاومة... وتكتشفان سرًا في الغابة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 85427,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 81145616,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "Far From Home",
+      "tmdb_name_en": "Far From Home",
+      "tmdb_air_date": "2018-10-25",
+      "ar_name": "البعد عن الوطن",
+      "ar_overview": "مع اشتداد فترة حُكم \"آمبر\"، يتم دفع \"ميا\" إلى نقطة الانهيار، ويتكشّف التاريخ المظلم لجزيرة \"بيرجرين\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 85427,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 81145617,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "Nothing Can Survive Alone",
+      "tmdb_name_en": "Nothing Can Survive Alone",
+      "tmdb_air_date": "2018-10-25",
+      "ar_name": "لا شيء يمكنه النجاة وحده",
+      "ar_overview": "تتلاشى الخطوط بين الحقيقة والخيال بينما تبحث \"ميا\" بشكلٍ أعمق في مصيرها كمشاركة، وتنظّم \"آمبر\" حفلة دون سابق إعداد.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 85427,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 81145618,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "All That's Left of Us",
+      "tmdb_name_en": "All That's Left Of Us",
+      "tmdb_air_date": "2018-10-25",
+      "ar_name": "كل ما يتبقى منا",
+      "ar_overview": "تتعاون \"ميا\" و\"أليكس\" و\"هاري\" لمواجهة مصادفة جزيرة \"بيرجرين\" الأكثر حيرة. ومن جهة أخرى، يُعيد \"ديف\" تأمّل ماضيه - أو ما تبقى منه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 85427,
+      "season": 1,
+      "episode": 9,
+      "netflix_episode_id": 81145619,
+      "nf_season": 1,
+      "nf_episode": 9,
+      "nf_title_en": "Who You Used to Be",
+      "tmdb_name_en": "Who You Used To Be",
+      "tmdb_air_date": "2018-10-25",
+      "ar_name": "ما كنت عليه",
+      "ar_overview": "تأخذ \"كايلي\" زِمامَ المبادرة في خطة جديدة بعد سلسلة من المكاشفات العاطفية، وتُعيد زائرة مقلقة رسم المعركة من أجل البقاء.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 85427,
+      "season": 1,
+      "episode": 10,
+      "netflix_episode_id": 81145620,
+      "nf_season": 1,
+      "nf_episode": 10,
+      "nf_title_en": "Poison",
+      "tmdb_name_en": "Poison",
+      "tmdb_air_date": "2018-10-25",
+      "ar_name": "السمّ المخفي",
+      "ar_overview": "بينما يعالج \"ديف\" و\"هاري\" الشكوك الجديدة، تجتمع \"ميا\" مع \"لوكا\" ويكتشفان اكتشافًا مذهلًا. وعلى جانب آخر، تستعيد \"بيتال\" و\"أليكس\" صداقتهما.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 85427,
+      "season": 1,
+      "episode": 11,
+      "netflix_episode_id": 81145621,
+      "nf_season": 1,
+      "nf_episode": 11,
+      "nf_title_en": "What You Left Behind",
+      "tmdb_name_en": "What You Left Behind",
+      "tmdb_air_date": "2018-10-25",
+      "ar_name": "ما فقدته",
+      "ar_overview": "يصل مخيم \"بيرجرين\" إلى نقطة الغليان حيث تقود \"ميا\" و\"أليكس\" وآخرون مهمة حرجة، وتقوم \"ماغز\" باختيار مصيري، وتخضع قدرات \"آمبر\" للاختبار.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 85427,
+      "season": 1,
+      "episode": 12,
+      "netflix_episode_id": 81145622,
+      "nf_season": 1,
+      "nf_episode": 12,
+      "nf_title_en": "Run, Mia, Run",
+      "tmdb_name_en": "Run, Mia, Run",
+      "tmdb_air_date": "2018-10-25",
+      "ar_name": "اُهربي يا ميا",
+      "ar_overview": "يُطلِق نشاط جماعي غير عادي رحلة بحث في جزيرة \"بيرجرين\"، وترث \"بيتال\" دورًا جديدًا في الفريق، وتفتح \"ماغز\" قلبها وتصارح الآخرين بخصوص ماضيها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 85427,
+      "season": 1,
+      "episode": 13,
+      "netflix_episode_id": 81145623,
+      "nf_season": 1,
+      "nf_episode": 13,
+      "nf_title_en": "The Last Dove",
+      "tmdb_name_en": "The Last Dove",
+      "tmdb_air_date": "2018-10-25",
+      "ar_name": "آخر يمامة",
+      "ar_overview": "مع نفاد الوقت في مخيم \"بيرجرين\"، تستعدّ \"ميا\" لتقديم التضحية القصوى، ولكن هل سيكون ذلك كافيًا لهزيمة \"آمبر\" وأتباعها؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 85427,
+      "season": 2,
+      "episode": 1,
+      "netflix_episode_id": 81283471,
+      "nf_season": 2,
+      "nf_episode": 1,
+      "nf_title_en": "A Second Chance",
+      "tmdb_name_en": "A Second Chance",
+      "tmdb_air_date": "2021-06-25",
+      "ar_name": "فرصة ثانية",
+      "ar_overview": "بعد عودتها إلى المنزل، تتعافى \"ميا\" من صدمة اختبرتها في المعسكر، لكنّها تتلقّى رسالة مُفاجئة، ويحاول الآخرون الهروب من منشأة مشدّدة الحراسة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 85427,
+      "season": 2,
+      "episode": 2,
+      "netflix_episode_id": 81283472,
+      "nf_season": 2,
+      "nf_episode": 2,
+      "nf_title_en": "You Don't Remember Me",
+      "tmdb_name_en": "You Don't Remember Me",
+      "tmdb_air_date": "2021-06-25",
+      "ar_name": "إنكم لا تتذكرونني",
+      "ar_overview": "تبدأ \"ميا\" و\"بيتال\" و\"هاري\" رسميًّا رحلتهم مع حليف جديد. وفي العزلة، تنشئ \"ميدج\" علاقة غير متوقّعة، فيما تثير \"آمبر\" حيرة الجميع وتساؤلاتهم.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 85427,
+      "season": 2,
+      "episode": 3,
+      "netflix_episode_id": 81283473,
+      "nf_season": 2,
+      "nf_episode": 3,
+      "nf_title_en": "Two Birds, One Stone",
+      "tmdb_name_en": "Two Birds, One Stone",
+      "tmdb_air_date": "2021-06-25",
+      "ar_name": "عصفوران بحجر واحد",
+      "ar_overview": "مع استمرار الرحلة، يتعيّن على \"ميا\" اتخاذ قرار مهمّ ويقع مصير \"بيتال\" بين يديها. وفي تلك الأثناء، تتعايش \"ميدج\" مع وضع جديد لم تألفه من قبل.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 85427,
+      "season": 2,
+      "episode": 4,
+      "netflix_episode_id": 81283474,
+      "nf_season": 2,
+      "nf_episode": 4,
+      "nf_title_en": "We Were Never Friends",
+      "tmdb_name_en": "We Were Never Friends",
+      "tmdb_air_date": "2021-06-25",
+      "ar_name": "لم نكن صديقتين",
+      "ar_overview": "يلتقي الماضي مع الحاضر حين تُذكّر \"ميدج\" \"ميا\" بماضيهما كصديقتين وعدوّتين، ويبحث \"فيتز\" و\"جينا\" عن \"هاري\"، فيكشفان سرًّا تقشعرّ له الأبدان.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 85427,
+      "season": 2,
+      "episode": 5,
+      "netflix_episode_id": 81283475,
+      "nf_season": 2,
+      "nf_episode": 5,
+      "nf_title_en": "We Deserve Each Other",
+      "tmdb_name_en": "We Deserve Each Other",
+      "tmdb_air_date": "2021-06-25",
+      "ar_name": "نستحق بعضنا البعض",
+      "ar_overview": "تخاطب \"ميدج\" المجموعة فتثير الشكّ من جديد، فيما تفحص \"أليكس\" و\"بيتال\" و\"كايلي\" سجلّات د. \"شو\"، ويتشكّل بين \"ميا\" و\"لوكا\" رابط جديد.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 85427,
+      "season": 2,
+      "episode": 6,
+      "netflix_episode_id": 81283476,
+      "nf_season": 2,
+      "nf_episode": 6,
+      "nf_title_en": "Because of Who I Am",
+      "tmdb_name_en": "Because of Who I Am",
+      "tmdb_air_date": "2021-06-25",
+      "ar_name": "لأن هذه طبيعتي",
+      "ar_overview": "بعدما تتعمّق \"أليكس\" في بحثها، تستعدّ المجموعة لتنفيذ خطّة جديدة، وتعود \"ميا\" و\"لوكا\" لزيارة ماضيهما، فيما تتواصل \"آمبر\" مع زائرة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 85427,
+      "season": 2,
+      "episode": 7,
+      "netflix_episode_id": 81283477,
+      "nf_season": 2,
+      "nf_episode": 7,
+      "nf_title_en": "Save Them",
+      "tmdb_name_en": "Save Them",
+      "tmdb_air_date": "2021-06-25",
+      "ar_name": "أنقذيهم",
+      "ar_overview": "تتصاعد حدّة التوتّر حين تلتقي \"ميا\" و\"آمبر\" و\"ميدج\" من جديد. وفي مكان آخر، يصادف \"ديف\" \"لوكا\" ويحتدّ النقاش بينهما، ويمثّل \"سام\" صوت العقل.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 85427,
+      "season": 2,
+      "episode": 8,
+      "netflix_episode_id": 81283478,
+      "nf_season": 2,
+      "nf_episode": 8,
+      "nf_title_en": "Who We Really Are",
+      "tmdb_name_en": "Who We Really Are",
+      "tmdb_air_date": "2021-06-25",
+      "ar_name": "هويتنا الحقيقية",
+      "ar_overview": "بينما تزداد قوّة \"ميدج\" أكثر من أيّ وقت مضى، تخوض \"ميا\" والمجموعة مهمّة جريئة وغامضة على أمل إيقافها نهائيًّا وإلى الأبد.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

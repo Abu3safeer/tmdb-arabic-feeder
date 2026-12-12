@@ -1,0 +1,109 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "challenger-81012137",
+  "netflix_id": "81012137",
+  "netflix_title_en": "Challenger",
+  "netflix_title_ar": "",
+  "tmdb_tv": 108298,
+  "tmdb_name": "Challenger: The Final Flight",
+  "tmdb_popularity": 5.1356,
+  "tmdb_genres": [
+    "Documentary"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:06:55+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 0.54
+  },
+  "episode_match": {
+    "agree": 4,
+    "disagree": 0,
+    "comparable": 4,
+    "pairs": 4,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 4,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 4,
+    "mapped": 4
+  },
+  "entries": [
+    {
+      "tmdb_tv": 108298,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81012171,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Space for Everyone",
+      "tmdb_name_en": "Space for Everyone",
+      "tmdb_air_date": "2020-09-16",
+      "ar_name": "الفضاء للجميع",
+      "ar_overview": "يأسر برنامج المكوك الفضائي الجديد الأمريكيين ويجذب لفيفًا متنوعًا من رواد فضاء مسلّحين بالعزيمة، لكن الجماهير ليست على دراية بمشاكل السلامة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 108298,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81012172,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "HELP!",
+      "tmdb_name_en": "HELP!",
+      "tmdb_air_date": "2020-09-16",
+      "ar_name": "النجدة!",
+      "ar_overview": "لإحياء اهتمام الجمهور، تختار \"ناسا\" المعلمة \"كريستا ماكوليف\" لتكون أول مدنية على المكوك، وتستمر مشاكل معززات الصواريخ العاملة بالوقود الصلب.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 108298,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81012173,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "A Major Malfunction",
+      "tmdb_name_en": "A Major Malfunction",
+      "tmdb_air_date": "2020-09-16",
+      "ar_name": "عطل كبير",
+      "ar_overview": "بعد تأجيلات عديدة، يستعدّ الطاقم للإطلاق فيما يناقش المهندسون والمسؤولون في \"ناسا\" جدّيًا قلقهم من الحلقات المستديرة والإطلاق في طقس بارد.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 108298,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81012174,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Nothing Ends Here",
+      "tmdb_name_en": "Nothing Ends Here",
+      "tmdb_air_date": "2020-09-16",
+      "ar_name": "هذه ليست النهاية",
+      "ar_overview": "تُفجَع عائلات أفراد الطاقم والملايين الذين شهدوا انفجار \"تشالنجر\" الصادم في بثّ مباشر، ويضع التحقيق في الحادث \"ناسا\" في موقف الدفاع.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

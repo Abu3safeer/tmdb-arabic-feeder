@@ -1,0 +1,109 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "trump-an-american-dream-80206395",
+  "netflix_id": "80206395",
+  "netflix_title_en": "Trump: An American Dream",
+  "netflix_title_ar": "",
+  "tmdb_tv": 78435,
+  "tmdb_name": "Trump: An American Dream",
+  "tmdb_popularity": 3.4936,
+  "tmdb_genres": [
+    "Documentary"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:05:58+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 4,
+    "disagree": 0,
+    "comparable": 4,
+    "pairs": 4,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 4,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 4,
+    "mapped": 4
+  },
+  "entries": [
+    {
+      "tmdb_tv": 78435,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 80206600,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Manhattan",
+      "tmdb_name_en": "Manhattan",
+      "tmdb_air_date": "2017-11-09",
+      "ar_name": "مانهاتن",
+      "ar_overview": "في السبعينيّات، يخرج \"دونالد\" عن وصاية أبيه ويُبرِم صفقة عقارية ضخمة، ثم يضع نصب عينيه إنشاء البرج الذي يحمل اسمه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 78435,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 80206601,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "The Gambler",
+      "tmdb_name_en": "The Gambler",
+      "tmdb_air_date": "2017-11-16",
+      "ar_name": "المقامر",
+      "ar_overview": "يتفاقم تدهور أحوال \"دونالد\" في الثمانينيّات مع دخوله مجال المقامرة في الكازينو وتوسيع نطاق علامته التجارية، وتبدأ حياته الشخصية بالانهيار.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 78435,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 80206602,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Citizen Trump",
+      "tmdb_name_en": "Citizen Trump",
+      "tmdb_air_date": "2017-11-23",
+      "ar_name": "المواطن ترامب",
+      "ar_overview": "يتأرجح \"ترامب\" على حافة الانهيار المالي حيث يتصدّر طلاقه وعلاقته الغرامية العناوين، ولكنه يوجّه أنظاره إلى البورصة ليدعم عودته.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 78435,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 80206603,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Politics",
+      "tmdb_name_en": "Politics",
+      "tmdb_air_date": "2017-11-30",
+      "ar_name": "السياسة",
+      "ar_overview": "في القرن الحادي والعشرين، يبزغ نجم \"ترامب\" مُجددًا في تلفزيون الواقع قبل أن يوجّه اهتمامه إلى كرسي السُلطة المُطلقة: البيت الأبيض.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

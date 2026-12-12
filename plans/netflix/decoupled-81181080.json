@@ -1,0 +1,182 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "decoupled-81181080",
+  "netflix_id": "81181080",
+  "netflix_title_en": "Decoupled",
+  "netflix_title_ar": "",
+  "tmdb_tv": 138328,
+  "tmdb_name": "Decoupled",
+  "tmdb_popularity": 2.079,
+  "tmdb_genres": [
+    "Drama",
+    "Comedy"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:07:48+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 8,
+    "disagree": 0,
+    "comparable": 8,
+    "pairs": 8,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 8,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 8,
+    "mapped": 8
+  },
+  "entries": [
+    {
+      "tmdb_tv": 138328,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81228612,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Shake His Hand",
+      "tmdb_name_en": "Shake His Hand",
+      "tmdb_air_date": "2021-12-17",
+      "ar_name": "المصافحة",
+      "ar_overview": "يتناقش \"آريا\" و\"شروتي\" حول وضع زواجهما. ولاحقًا، تؤدّي دوافع \"آريا\" الجدالية إلى وقوعه في ورطة داخل المطار وفي أحد المطاعم.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 138328,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81228613,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Her Phone Hangs",
+      "tmdb_name_en": "Her Phone Hangs",
+      "tmdb_air_date": "2021-12-17",
+      "ar_name": "مكالمة معلّقة",
+      "ar_overview": "يُكلّف \"آريا\" بتقديم فكرة برنامج فيعرض تصوّره على صديق تحوّل من مدير تنفيذي إلى معلّم، وتتردّد \"شروتي\" في إخبار \"روهيني\" بعلاقتها مع \"آريا\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 138328,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81228614,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Champion of Maids",
+      "tmdb_name_en": "Champion of Maids",
+      "tmdb_air_date": "2021-12-17",
+      "ar_name": "بطل عاملات المنازل",
+      "ar_overview": "تنشر \"روهيني\" مقطع فيديو على صفحة تويتر الخاصة بـ\"آريا\"، فيكتسب معجبين جددًا. وحين تستاء \"شروتي\" من رفضه حذف المقطع، تنتقم في مهرجان أدبيّ.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 138328,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81228615,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Peak Ovulation",
+      "tmdb_name_en": "Peak Ovulation",
+      "tmdb_air_date": "2021-12-17",
+      "ar_name": "ذروة الإثارة",
+      "ar_overview": "يحاول \"آريا\" الاستفادة من تطبيق لتعقّب الدورة الشهرية، وتطلب منه \"شروتي\" أن يتولّى التحدث مع أبيها في موضوعٍ مُحرج.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 138328,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 81228616,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "The Ex Returns",
+      "tmdb_name_en": "The Ex Returns",
+      "tmdb_air_date": "2021-12-17",
+      "ar_name": "عودة الحبيبة السابقة",
+      "ar_overview": "تصل إحدى حبيبات \"آريا\" السابقات إلى البلدة. ولكن بعد لقائهما وجهًا لوجه، سرعان ما تتلاشى حماسته بشأن تقديمها إلى \"شروتي\" في حفل تلك الليلة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 138328,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 81228617,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "Affairs",
+      "tmdb_name_en": "Affairs",
+      "tmdb_air_date": "2021-12-17",
+      "ar_name": "علاقتان غراميتان",
+      "ar_overview": "بينما يفكر \"آريا\" و\"شروتي\" في مواعدة شخصين آخرين، يقترح إقامة حفل لإعلان طلاقهما… ويذهب إلى منزل \"غانيش\" على أمل إعادته.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 138328,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 81228618,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "How to Tell Your Daughter About Divorce",
+      "tmdb_name_en": "How to Tell Your Daughter About Divorce",
+      "tmdb_air_date": "2021-12-17",
+      "ar_name": "كيفية إخبار ابنتك بشأن الطلاق",
+      "ar_overview": "يزعج سلوك \"آريا\" في غرفة تبديل الملابس بعض الجيران، ويتجادل الزوجان بشأن مَن سيخبر \"روهيني\" بالطلاق… ويأتي والدا \"شروتي\" في زيارة مفاجئة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 138328,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 81228619,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "The History of a Marriage",
+      "tmdb_name_en": "The History of a Marriage",
+      "tmdb_air_date": "2021-12-17",
+      "ar_name": "تاريخ علاقة زوجية",
+      "ar_overview": "يصل الأصدقاء والعائلة إلى \"غوا\" لحضور حفل الطلاق… فيما يقابل \"آريا\" وجهًا مألوفًا في المنتجع، وتتلقى \"شروتي\" عرضًا مغريًا من السيد \"لي\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

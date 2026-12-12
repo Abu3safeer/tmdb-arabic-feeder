@@ -1,0 +1,145 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "buy-my-house-81074133",
+  "netflix_id": "81074133",
+  "netflix_title_en": "Buy My House",
+  "netflix_title_ar": "",
+  "tmdb_tv": 207512,
+  "tmdb_name": "Buy My House",
+  "tmdb_popularity": 1.3358,
+  "tmdb_genres": [
+    "Reality"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:07:21+00:00",
+  "show_match": {
+    "how": "search",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 0,
+    "disagree": 0,
+    "comparable": 0,
+    "pairs": 6,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 6,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 6,
+    "mapped": 6
+  },
+  "entries": [
+    {
+      "tmdb_tv": 207512,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81331741,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "The Algorithm",
+      "tmdb_name_en": "Episode 1",
+      "tmdb_air_date": "2022-09-02",
+      "ar_name": "الخوارزمية",
+      "ar_overview": "يقيّم أربعة من أباطرة العقارات جدارة استثمارات مختلفة، من بينها منازل عائلية في \"أوستن\" و\"أوكلاهوما سيتي\"، ومنزل \"إيرث شيب\" خارج الشبكة في \"نيو مكسيكو\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 207512,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81331742,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "I Like Sales People",
+      "tmdb_name_en": "Episode 2",
+      "tmdb_air_date": "2022-09-02",
+      "ar_name": "أحبُّ مندوبي المبيعات",
+      "ar_overview": "ينجذب الأباطرة إلى منزل مسبق الصنع في \"فلوريدا\" وصفقة للاستثمار في العقارات المؤجّرة المطلّة على بحيرة في \"جورجيا\"، ومنزل فريد في ولاية \"ويسكونسن\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 207512,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81331743,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "We're Investors, Not Suckers",
+      "tmdb_name_en": "Episode 3",
+      "tmdb_air_date": "2022-09-02",
+      "ar_name": "نحن مستثمرون، ولسنا مغفلين",
+      "ar_overview": "يفكر \"براندون\" و\"دانيشا\" و\"غلين\" و\"بام\" في شراء منزل ضخم لقضاء العطلات بالقرب من منتجع \"ديزني وورلد\"، و\"منزل ريفي بديع\" في وادي \"فلاتهيد\" في ولاية \"مونتانا\"، والمزيد.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 207512,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81331744,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "This Is an Investment in People",
+      "tmdb_name_en": "Episode 4",
+      "tmdb_air_date": "2022-09-02",
+      "ar_name": "هذا استثمار في الناس",
+      "ar_overview": "يثير زوجان يبنيان المنازل بطوب التراب المضغوط في \"سان أنتونيو\"، وناجية من مرض السرطان أعادت ترميم منزل تاريخي في \"لويزيانا\" إعجاب المشترين.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 207512,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 81331745,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Chill!",
+      "tmdb_name_en": "Episode 5",
+      "tmdb_air_date": "2022-09-02",
+      "ar_name": "الاسترخاء!",
+      "ar_overview": "يعرض بائعون جدد عقاراتهم الجذابة المخصّصة للإيجار في \"كليفلاند\" و\"ناشفيل\"، وعقارًا شاسعًا شمال ولاية \"نيويورك\"، ومنزلًا عائليًّا محبّبًا في \"فلوريدا\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 207512,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 81331746,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "Thank You for Your Service",
+      "tmdb_name_en": "Episode 6",
+      "tmdb_air_date": "2022-09-02",
+      "ar_name": "شكرًا لكم على خدمتكم",
+      "ar_overview": "يقابل المستثمرون مالكًا مجتهدًا من \"كولورادو\"، ويفاضلون بين منزل مطلّ على البحر في \"فلوريدا\" وآخر قيد التجديد في \"ديترويت\" وشقّة في \"كاليفورنيا\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

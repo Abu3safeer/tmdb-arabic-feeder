@@ -1,0 +1,219 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "dealer-81093101",
+  "netflix_id": "81093101",
+  "netflix_title_en": "Dealer",
+  "netflix_title_ar": "",
+  "tmdb_tv": 118241,
+  "tmdb_name": "Dealer",
+  "tmdb_popularity": 1.7717,
+  "tmdb_genres": [
+    "Action & Adventure",
+    "Crime",
+    "Drama"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:07:28+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 10,
+    "disagree": 0,
+    "comparable": 10,
+    "pairs": 10,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 10,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 10,
+    "mapped": 10
+  },
+  "entries": [
+    {
+      "tmdb_tv": 118241,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81250557,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Spielberg",
+      "tmdb_name_en": "Spielberg",
+      "tmdb_air_date": "2021-03-10",
+      "ar_name": "سبيلبيرغ",
+      "ar_overview": "في جنوب \"فرنسا\"، يستقلّ \"فرانك\" و\"توماس\" السيّارة ويتّجهان إلى الحيّ للعمل مع مغنّي الراب الطموح \"توني\" أثناء تبادل لإطلاق النار هناك.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 118241,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81250558,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Blow By Blow",
+      "tmdb_name_en": "Blow By Blow",
+      "tmdb_air_date": "2021-03-10",
+      "ar_name": "صدمة تلو الأخرى",
+      "ar_overview": "يكلّف \"توني\" والمدير التنفيذي لشركة تسجيلات صانعي الأفلام بمواصلة العمل على المشروع. أما والدة \"موسى\"، فتضع الجميع في موقف حرج دون قصد منها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 118241,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81250559,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Crackhead",
+      "tmdb_name_en": "Crackhead",
+      "tmdb_air_date": "2021-03-10",
+      "ar_name": "مدمن المخدّرات",
+      "ar_overview": "تتسبّب مطالب \"ستيف\" في اشتباك \"موسى\" مع \"توني\"، الذي لا يريد أي مشاكل، ويحاول \"فرانك\" إقناع \"توماس\" بالتركيز على فرصة مميّزة تنتظره.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 118241,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81250560,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "ARAH!",
+      "tmdb_name_en": "ARAH!",
+      "tmdb_air_date": "2021-03-10",
+      "ar_name": "انتباه!",
+      "ar_overview": "يخشى أخصائي شباب من ظهور لقطات مصوّرة، فيطلب من \"توني\" أن يستغل تأثيره على الآخرين بحكمة، ويداهم شرطيان الحيّ فيهرع \"توني\" لمساعدة \"كيليان\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 118241,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 81250561,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Green",
+      "tmdb_name_en": "Green",
+      "tmdb_air_date": "2021-03-10",
+      "ar_name": "القوّة الخضراء",
+      "ar_overview": "تضغط الشرطة على \"توني\" كي يَشي بـ\"ستيف\"، وتتحدّث \"جيس\"، شقيقة \"توني\"، معه بصراحة، وتتوطد علاقة \"فرانك\" و\"توني\" بالحديث عن طموحاتهما المهنية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 118241,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 81250562,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "Freestyle",
+      "tmdb_name_en": "Freestyle",
+      "tmdb_air_date": "2021-03-10",
+      "ar_name": "رقص حرّ",
+      "ar_overview": "يوجه \"ستيف\" تحذيرًا نهائيًا لـ\"توني\". وحين ترفض شركة التسجيلات اللقطات التي صورها \"فرانك\"، يعرض عليه \"كيليان\" المساعدة في تصوير لقطات صادمة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 118241,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 81250563,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "Bash",
+      "tmdb_name_en": "Bash",
+      "tmdb_air_date": "2021-03-10",
+      "ar_name": "حادثة عنف",
+      "ar_overview": "يعرّض \"كيليان\" نفسه للخطر بتصوير الصفقة المنعقدة ما بين \"توني\" و\"ستيف\". وبينما يحتفل أهل الحيّ، ينتقم رجال \"ستيف\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 118241,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 81250564,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "Snitch",
+      "tmdb_name_en": "Snitch",
+      "tmdb_air_date": "2021-03-10",
+      "ar_name": "الواشي",
+      "ar_overview": "بينما تتصدّى العصابة للهجوم على منطقتها، يغضب \"موسى\" حين يعرض \"توني\" على \"جيس\" خطّة للهروب، ويخبر \"فرانك\" \"موسى\" بكلّ ما يعرفه تحت التهديد.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 118241,
+      "season": 1,
+      "episode": 9,
+      "netflix_episode_id": 81250565,
+      "nf_season": 1,
+      "nf_episode": 9,
+      "nf_title_en": "Hitmen",
+      "tmdb_name_en": "Hitmen",
+      "tmdb_air_date": "2021-03-10",
+      "ar_name": "قاتلان مأجوران",
+      "ar_overview": "يشنّ كلّ من \"موسى\" و\"توني\" هجومًا على عصابة \"ستيف\". وبينما يحتدم الصراع، يبحث \"فرانك\" و\"توماس\" باستماتة عن مكانٍ آمن.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 118241,
+      "season": 1,
+      "episode": 10,
+      "netflix_episode_id": 81250566,
+      "nf_season": 1,
+      "nf_episode": 10,
+      "nf_title_en": "Big Shot",
+      "tmdb_name_en": "Big Shot",
+      "tmdb_air_date": "2021-03-10",
+      "ar_name": "زعيم العصابة",
+      "ar_overview": "تصل الخصومة بين أفراد العصابة إلى درجة الغليان، ويَعلَق \"فرانك\" و\"توماس\" وسط تبادل لإطلاق النار تصوّره عدسات الكاميرات.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

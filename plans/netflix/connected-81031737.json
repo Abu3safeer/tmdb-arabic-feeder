@@ -1,0 +1,145 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "connected-81031737",
+  "netflix_id": "81031737",
+  "netflix_title_en": "Connected",
+  "netflix_title_ar": "",
+  "tmdb_tv": 106525,
+  "tmdb_name": "Connected",
+  "tmdb_popularity": 1.6301,
+  "tmdb_genres": [
+    "Documentary"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:07:05+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 6,
+    "disagree": 0,
+    "comparable": 6,
+    "pairs": 6,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 6,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 6,
+    "mapped": 6
+  },
+  "entries": [
+    {
+      "tmdb_tv": 106525,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81084952,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Surveillance",
+      "tmdb_name_en": "Surveillance",
+      "tmdb_air_date": "2020-08-02",
+      "ar_name": "المراقبة",
+      "ar_overview": "هل شعرت يومًا بأنك مراقب؟ ربّما تكون مُحقًّا... لهذا يستكشف \"لطيف\" الطرق الذكية أحيانًا، والمريبة غالبًا التي تغزو بها المراقبة حياتنا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 106525,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81084951,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Poop",
+      "tmdb_name_en": "Poop",
+      "tmdb_air_date": "2020-08-02",
+      "ar_name": "الغائط",
+      "ar_overview": "يُعرف البراز برائحته الكريهة وقذارته وإثارته للاشمئزاز، لكنه أكثر تعقيدًا مما نعتقد، إذ يحمل كثيرًا من الأسرار والمشاكل، وربما الحلول أيضًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 106525,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81084955,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Dust",
+      "tmdb_name_en": "Dust",
+      "tmdb_air_date": "2020-08-02",
+      "ar_name": "الغبار",
+      "ar_overview": "قد تبدو ذرّة الغبار غير مهمّة، ولكن يمكن لسُحب كثيفة منه إنتاج الأكسجين وتخفيف شدّة الأعاصير وتخصيب تربة الغابة المطيرة... شاهد لتتأكّد!",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 106525,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81084953,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Digits",
+      "tmdb_name_en": "Digits",
+      "tmdb_air_date": "2020-08-02",
+      "ar_name": "الأرقام",
+      "ar_overview": "يستكشف \"لطيف\" قانون احتمالية رقمية ينطبق على الموسيقى الكلاسيكية ووسائل التواصل الاجتماعي المعاصرة والاحتيال الضريبي، وربما الكون بأسره.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 106525,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 81084954,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Clouds",
+      "tmdb_name_en": "Clouds",
+      "tmdb_air_date": "2020-08-02",
+      "ar_name": "السّحاب",
+      "ar_overview": "كيف تتّصل السحابة فوق رأسك بالسحابة التي تخزن بياناتك؟ تنطوي الإجابة على حطام سفينة وخرطوم ريّ مقاوم لأسماك القرش.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 106525,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 81084950,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "Nukes",
+      "tmdb_name_en": "Nukes",
+      "tmdb_air_date": "2020-08-02",
+      "ar_name": "الأسلحة النووية",
+      "ar_overview": "لعلّ القنابل الذرية هي أسوأ ابتكاراتنا... لكنّها علّمتنا أشياء عن أنفسنا وعن عالمنا لم نكن لنتعلّمها بأيّ وسيلة أخرى.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,977 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "scooby-doo-mystery-incorporated-70171947",
+  "netflix_id": "70171947",
+  "netflix_title_en": "Scooby-Doo!: Mystery Incorporated",
+  "netflix_title_ar": "",
+  "tmdb_tv": 18123,
+  "tmdb_name": "Scooby-Doo! Mystery Incorporated",
+  "tmdb_popularity": 55.4468,
+  "tmdb_genres": [
+    "Animation",
+    "Mystery",
+    "Family",
+    "Sci-Fi & Fantasy",
+    "Kids"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:04:10+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 52,
+    "disagree": 0,
+    "comparable": 52,
+    "pairs": 52,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 52,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 52,
+    "mapped": 52
+  },
+  "entries": [
+    {
+      "tmdb_tv": 18123,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 70266611,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Beware the Beast from Below",
+      "tmdb_name_en": "Beware the Beast from Below",
+      "tmdb_air_date": "2010-07-12",
+      "ar_name": "حذاري من الوحش الكامن في الأسفل",
+      "ar_overview": "يُفتح برميل مشعّ عن طريق الخطأ، وهو أمر يتسبب في إطلاق سراح وحش شنيع من المجاري يغلّف ضحاياه في الزبادي المجمد.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18123,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 70266612,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "The Creeping Creatures",
+      "tmdb_name_en": "The Creeping Creatures",
+      "tmdb_air_date": "2010-07-19",
+      "ar_name": "المخلوقات الزاحفة",
+      "ar_overview": "يُجبَر \"سكوبي\" والفريق على قضاء الليلة في بلدة أشباح حين يسرق أحد الأشخاص محرك \"آلة الغموض\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18123,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 70266613,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "The Secret of the Ghost Rig",
+      "tmdb_name_en": "Secret of the Ghost Rig",
+      "tmdb_air_date": "2010-07-26",
+      "ar_name": "سرّ الشاحنة الشبح",
+      "ar_overview": "يثير سائق شاحنة غامض من الأشباح الرعب في \"خليج البلور\". وفي تلك الأثناء، تختفي جميع مقابض الأبواب في كل أرجاء البلدة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18123,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 70266614,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Revenge of the Man Crab",
+      "tmdb_name_en": "Revenge of the Man Crab",
+      "tmdb_air_date": "2010-08-02",
+      "ar_name": "انتقام الرجل السلطعون",
+      "ar_overview": "يتعرض شاطئ \"خليج البلور\" للهجوم من رجل سلطعون قبيح يكنّ إعجابًا كبيرًا للاعبات بطولة الكرة الطائرة الشاطئية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18123,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 70266615,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "The Song of Mystery",
+      "tmdb_name_en": "The Song of Mystery",
+      "tmdb_air_date": "2010-08-09",
+      "ar_name": "اللحن الغامض",
+      "ar_overview": "يحوّل مخلوق مروّع يُدعى \"كيه هوريفيكو\" الأطفال في \"خليج البلور\" إلى وحوش.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18123,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 70266616,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "The Legend of Alice May",
+      "tmdb_name_en": "The Legend of Alice May",
+      "tmdb_air_date": "2010-08-16",
+      "ar_name": "أسطورة أليس ماي",
+      "ar_overview": "تلتحق فتاة جديدة بمدرسة \"خليج البلور\" الثانوية تُدعى \"أليس ماي\" ويثير \"فريد\" إعجابها… لكن المشكلة الوحيدة هي أنها ميتة بالفعل.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18123,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 70266617,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "In Fear of the Phantom",
+      "tmdb_name_en": "In Fear of the Phantom",
+      "tmdb_air_date": "2010-08-23",
+      "ar_name": "خوفًا من الشبح",
+      "ar_overview": "تأتي فرقة \"فيلما\" الموسيقية المفضلة إلى البلدة ويحظى الفريق بمقاعد في الصفوف الأمامية، وكذلك شبح شرير يُدعى \"الفانتوم\"… لسوء الحظ.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18123,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 70266618,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "The Grasp of the Gnome",
+      "tmdb_name_en": "The Grasp of the Gnome",
+      "tmdb_air_date": "2010-08-30",
+      "ar_name": "القبض على القزم",
+      "ar_overview": "يحلّ \"مهرجان الفرسان الملكي\" في \"خليج البلور\"، ويحضر جميع أفراد الفريق. وللأسف، يأتي أيضًا قزم مخيف يهاجم الضيوف.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18123,
+      "season": 1,
+      "episode": 9,
+      "netflix_episode_id": 70266619,
+      "nf_season": 1,
+      "nf_episode": 9,
+      "nf_title_en": "Battle of the Humungonauts",
+      "tmdb_name_en": "Battle of the Humungonauts",
+      "tmdb_air_date": "2010-09-06",
+      "ar_name": "معركة الهيومنغنات",
+      "ar_overview": "يبدأ زوج وحشي من العمالقة في تفكيك البلدة، الأمر الذي يعكس بصورة حزينة العلاقة الممزقة بين أفراد فريق \"اللغز المفقود\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18123,
+      "season": 1,
+      "episode": 10,
+      "netflix_episode_id": 70266620,
+      "nf_season": 1,
+      "nf_episode": 10,
+      "nf_title_en": "Howl of the Fright Hound",
+      "tmdb_name_en": "Howl of the Fright Hound",
+      "tmdb_air_date": "2010-10-04",
+      "ar_name": "عواء الكلب المرعب",
+      "ar_overview": "بعد أن يبدأ وحش آليّ مرعب في مهاجمة البلدة، تتجه أصابع الاتهام بالكامل نحو \"سكوبي\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18123,
+      "season": 1,
+      "episode": 11,
+      "netflix_episode_id": 70266621,
+      "nf_season": 1,
+      "nf_episode": 11,
+      "nf_title_en": "The Secret Serum",
+      "tmdb_name_en": "The Secret Serum",
+      "tmdb_air_date": "2010-10-11",
+      "ar_name": "المصل السري",
+      "ar_overview": "يجوب مصاص دماء أنحاء المدينة حرًّا طليقًا مثيرًا بذلك الرعب في قلوب السكان ويسرق مجموعة أشياء غريبة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18123,
+      "season": 1,
+      "episode": 12,
+      "netflix_episode_id": 70266622,
+      "nf_season": 1,
+      "nf_episode": 12,
+      "nf_title_en": "The Shrieking Madness",
+      "tmdb_name_en": "The Shrieking Madness",
+      "tmdb_air_date": "2010-10-18",
+      "ar_name": "الجنون الصارخ",
+      "ar_overview": "بعد تفكك فريق \"اللغز المفقود\"، يقرر أفراده تجربة الحياة بعد المدرسة الثانوية وقضاء عطلة نهاية الأسبوع في جامعة \"ديرو\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18123,
+      "season": 1,
+      "episode": 13,
+      "netflix_episode_id": 70266623,
+      "nf_season": 1,
+      "nf_episode": 13,
+      "nf_title_en": "When the Cicada Calls",
+      "tmdb_name_en": "When the Cicada Calls",
+      "tmdb_air_date": "2010-10-25",
+      "ar_name": "عندما يأمر السيكادا",
+      "ar_overview": "تفرض الحشرات سيطرتها على \"خليج البلور\" وتواصل شنّ هجومها على عدد من أبرز مواطنيه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18123,
+      "season": 1,
+      "episode": 14,
+      "netflix_episode_id": 70266624,
+      "nf_season": 1,
+      "nf_episode": 14,
+      "nf_title_en": "Mystery Solvers Club State Finals",
+      "tmdb_name_en": "Mystery Solvers Club State Finals",
+      "tmdb_air_date": "2011-05-03",
+      "ar_name": "نهائيات بطولة نادي كاشفي الغموض",
+      "ar_overview": "يتلقى فريق \"اللغز المفقود\" دعوة إلى المنافسة في مسابقة \"حل الألغاز\" السنوية للمراهقين.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18123,
+      "season": 1,
+      "episode": 15,
+      "netflix_episode_id": 70266625,
+      "nf_season": 1,
+      "nf_episode": 15,
+      "nf_title_en": "The Wild Brood",
+      "tmdb_name_en": "The Wild Brood",
+      "tmdb_air_date": "2011-05-10",
+      "ar_name": "وايلد برود",
+      "ar_overview": "يقرر فريق مثير للمشاكل من سائقي الدراجات النارية الوحوش المرور بـ\"خليج البلور\"، ولكن لا أحد سعيد بذلك.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18123,
+      "season": 1,
+      "episode": 16,
+      "netflix_episode_id": 70266626,
+      "nf_season": 1,
+      "nf_episode": 16,
+      "nf_title_en": "Where Walks Aphrodite",
+      "tmdb_name_en": "Where Walks Aphrodite",
+      "tmdb_air_date": "2011-05-17",
+      "ar_name": "حيث تسير أفروديت",
+      "ar_overview": "يزور الحب \"خليج البلور\"، ويتجسد في صورة امرأة شريرة تُسمى \"أفرودايتي\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18123,
+      "season": 1,
+      "episode": 17,
+      "netflix_episode_id": 70266627,
+      "nf_season": 1,
+      "nf_episode": 17,
+      "nf_title_en": "Escape from Mystery Manor",
+      "tmdb_name_en": "Escape from Mystery Manor",
+      "tmdb_air_date": "2011-05-24",
+      "ar_name": "الهروب من قصر الغموض",
+      "ar_overview": "يفتح الفريق تحقيقًا لحل لغز اختفاء فريق \"اللغز المفقود\" الأصلي.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18123,
+      "season": 1,
+      "episode": 18,
+      "netflix_episode_id": 70266628,
+      "nf_season": 1,
+      "nf_episode": 18,
+      "nf_title_en": "The Dragon's Secret",
+      "tmdb_name_en": "The Dragon's Secret",
+      "tmdb_air_date": "2011-05-31",
+      "ar_name": "سر التنين",
+      "ar_overview": "بعدما تأتي \"ماي لي\"، إحدى طالبات برنامج التبادل الطلابي، إلى المدينة لتمكث مع \"فيلما\"، يظهر حاويا كونغ فو غريبان ويبدآن في مهاجمة المدينة محاولين القبض على الفتاة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18123,
+      "season": 1,
+      "episode": 19,
+      "netflix_episode_id": 70266629,
+      "nf_season": 1,
+      "nf_episode": 19,
+      "nf_title_en": "Night Fright",
+      "tmdb_name_en": "Nightfright",
+      "tmdb_air_date": "2011-06-07",
+      "ar_name": "رعب ليلي",
+      "ar_overview": "يربح \"سكوبي\" و\"شاغي\" موعدًا لتناول العشاء مع بطلهما، \"فينسنت فان غول\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18123,
+      "season": 1,
+      "episode": 20,
+      "netflix_episode_id": 70266630,
+      "nf_season": 1,
+      "nf_episode": 20,
+      "nf_title_en": "The Siren's Song",
+      "tmdb_name_en": "The Siren's Song",
+      "tmdb_air_date": "2011-06-14",
+      "ar_name": "أغنية الحورية",
+      "ar_overview": "تشعر \"فيلما\" بأنها شخص غير مهم ضمن المجموعة، فـ\"فريد\" لديه \"دافني\" و\"شاغي\" لديه \"سكوبي\"… أمّا هي فمن لديها؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18123,
+      "season": 1,
+      "episode": 21,
+      "netflix_episode_id": 70266631,
+      "nf_season": 1,
+      "nf_episode": 21,
+      "nf_title_en": "Menace of the Manticore",
+      "tmdb_name_en": "Menace of the Manticore",
+      "tmdb_air_date": "2011-06-21",
+      "ar_name": "تهديد المانتيكور",
+      "ar_overview": "بعدما يشتري العمدة معبدًا مسكونًا من على الإنترنت، يحاصر كائن \"مانتيكور\" مدينة الملاهي الوحيدة في \"خليج البلور\" المسماة \"كريبي سبوكي تيرور لاند\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18123,
+      "season": 1,
+      "episode": 22,
+      "netflix_episode_id": 70266632,
+      "nf_season": 1,
+      "nf_episode": 22,
+      "nf_title_en": "Attack of the Headless Horror",
+      "tmdb_name_en": "Attack of the Headless Horror",
+      "tmdb_air_date": "2011-06-28",
+      "ar_name": "هجوم الوحش عديم الرأس",
+      "ar_overview": "يأتي \"ريك سبارتان\"، المغامر المفضل لدى \"فريد\"، إلى المدينة لتولي تدريس صف الأحياء في المدرسة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18123,
+      "season": 1,
+      "episode": 23,
+      "netflix_episode_id": 70266633,
+      "nf_season": 1,
+      "nf_episode": 23,
+      "nf_title_en": "A Haunting In Crystal Cove",
+      "tmdb_name_en": "A Haunting in Crystal Cove",
+      "tmdb_air_date": "2011-07-05",
+      "ar_name": "شبح في خليج البلور",
+      "ar_overview": "تهاجم روح شريرة العمدة \"جونز\" في منزله، والوحيدون الذين يمكنهم مساعدته هم أفراد فريق \"سكوبي\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18123,
+      "season": 1,
+      "episode": 24,
+      "netflix_episode_id": 70266634,
+      "nf_season": 1,
+      "nf_episode": 24,
+      "nf_title_en": "Dead Justice",
+      "tmdb_name_en": "Dead Justice",
+      "tmdb_air_date": "2011-07-12",
+      "ar_name": "العدالة الميتة",
+      "ar_overview": "يظهر رجل قانون جديد في المدينة، اسمه \"ديد جاستيس\"، وهو مأمور فارس عائد من الموت اعتاد أن يمشّط شوارع \"خليج البلور\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18123,
+      "season": 1,
+      "episode": 25,
+      "netflix_episode_id": 70266635,
+      "nf_season": 1,
+      "nf_episode": 25,
+      "nf_title_en": "Pawn of Shadows",
+      "tmdb_name_en": "Pawn of Shadows",
+      "tmdb_air_date": "2011-07-19",
+      "ar_name": "بيدق الظلال",
+      "ar_overview": "يقترب فريق \"سكوبي\" أخيرًا من كشف ما حدث لفتية فريق \"اللغز المفقود\" الأصليين.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18123,
+      "season": 1,
+      "episode": 26,
+      "netflix_episode_id": 70266636,
+      "nf_season": 1,
+      "nf_episode": 26,
+      "nf_title_en": "All Fear the Freak",
+      "tmdb_name_en": "All Fear the Freak",
+      "tmdb_air_date": "2011-07-26",
+      "ar_name": "ليخشى الجميع من المسخ",
+      "ar_overview": "ينتهي اللغز، ويتوصل فريق \"سكوبي\" أخيرًا إلى حقيقة ما حدث لأعضاء فريق \"اللغز المفقود\" الأصليين وسبب اختفائهم.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18123,
+      "season": 2,
+      "episode": 1,
+      "netflix_episode_id": 70270142,
+      "nf_season": 2,
+      "nf_episode": 1,
+      "nf_title_en": "The Night the Clown Cried",
+      "tmdb_name_en": "The Night the Clown Cried",
+      "tmdb_air_date": "2012-07-30",
+      "ar_name": "ليلة بكاء المهرج",
+      "ar_overview": "مع تفكك فريق \"اللغز المفقود\"، يظهر \"الطفل البكّاء المهرج\" ليستهدف سكان \"خليج البلور\"، متسببًا في سلسلة من الحوادث المؤرقة في أنحاء البلدة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18123,
+      "season": 2,
+      "episode": 2,
+      "netflix_episode_id": 70270143,
+      "nf_season": 2,
+      "nf_episode": 2,
+      "nf_title_en": "The House of the Nightmare Witch",
+      "tmdb_name_en": "The House of the Nightmare Witch",
+      "tmdb_air_date": "2012-07-31",
+      "ar_name": "منزل ساحرة الكوابيس",
+      "ar_overview": "بناءً على طلب السيد \"إي\"، تتوجه \"فيلما\" و\"هوت دوغ واتر\" إلى \"موسكو\"، إذ يحاولان استعادة قطعة أثرية من معرض في متحف يخضع لرقابة مشددة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18123,
+      "season": 2,
+      "episode": 3,
+      "netflix_episode_id": 70270144,
+      "nf_season": 2,
+      "nf_episode": 3,
+      "nf_title_en": "The Night the Clown Cried II - Tears of Doom!",
+      "tmdb_name_en": "The Night the Clown Cried II: Tears of Doom!",
+      "tmdb_air_date": "2012-08-01",
+      "ar_name": "ليلة بكاء المهرج، جزء 2: دموع الهلاك!",
+      "ar_overview": "يتولى الفريق التحقيق حين يعاود \"الطفل البكّاء المهرج\" الظهور في \"خليج البلور\" ويبدأ باختطاف الناس من أنحاء البلدة، بمن فيهم \"دافني\"!",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18123,
+      "season": 2,
+      "episode": 4,
+      "netflix_episode_id": 70270145,
+      "nf_season": 2,
+      "nf_episode": 4,
+      "nf_title_en": "Web of the Dreamweaver!",
+      "tmdb_name_en": "Web of the Dreamweaver!",
+      "tmdb_air_date": "2012-08-02",
+      "ar_name": "شباك ناسج الأحلام!",
+      "ar_overview": "يُقدِم مواطنون مرموقون في \"خليج البلور\" على تدمير أغلى مقتنياتهم، في حين تبدو الجرائم مرتبطة بلعبة تقمّص أدوار شهيرة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18123,
+      "season": 2,
+      "episode": 5,
+      "netflix_episode_id": 70270146,
+      "nf_season": 2,
+      "nf_episode": 5,
+      "nf_title_en": "The Hodag of Horror",
+      "tmdb_name_en": "The Hodag of Horror",
+      "tmdb_air_date": "2012-08-03",
+      "ar_name": "الحيوان الأسطوري المرعب",
+      "ar_overview": "تقع سلسلة من السرقات في \"خليج البلور\"، ليتبين أنها قد تكون مرتبطة بمتجر تحف متنقل وصل حديثًا إلى البلدة، وتحديدًا بأحد معروضاته: مخلوق قادم من غابات \"ويسكونسن\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18123,
+      "season": 2,
+      "episode": 6,
+      "netflix_episode_id": 70270147,
+      "nf_season": 2,
+      "nf_episode": 6,
+      "nf_title_en": "Art of Darkness!",
+      "tmdb_name_en": "Art of Darkness",
+      "tmdb_air_date": "2012-08-06",
+      "ar_name": "فن الظلام!",
+      "ar_overview": "بطريقة ما، تُحوّل أحدث منحوتات الفنان المحلي \"راندي وارسو\" المسماة \"جانك\" الناس إلى تماثيل ذهبية، ما يدفع العمدة \"نتلز\" إلى طلب مساعدة الفريق.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18123,
+      "season": 2,
+      "episode": 7,
+      "netflix_episode_id": 70270148,
+      "nf_season": 2,
+      "nf_episode": 7,
+      "nf_title_en": "The Gathering Gloom",
+      "tmdb_name_en": "The Gathering Gloom",
+      "tmdb_air_date": "2012-08-07",
+      "ar_name": "الكآبة تزداد",
+      "ar_overview": "يحضر الفريق عرضًا مجانيًا لفيلم رعب قديم في مقبرة \"خليج البلور\"، إلى أن يظهر \"غول الظلام\" ويتسبب في إفساد الحدث.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18123,
+      "season": 2,
+      "episode": 8,
+      "netflix_episode_id": 70270149,
+      "nf_season": 2,
+      "nf_episode": 8,
+      "nf_title_en": "Night on Haunted Mountain",
+      "tmdb_name_en": "The Night on Haunted Mountain",
+      "tmdb_air_date": "2012-08-08",
+      "ar_name": "ليلة الجبل المسكون",
+      "ar_overview": "بعد أن أبلغ اثنان من المتجولين في البرية عن تعرضهما للهجوم من قِبل مخلوق مجنّح ومخيف، ينطلق فريق \"اللغز المفقود\" لكشف الحقيقة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18123,
+      "season": 2,
+      "episode": 9,
+      "netflix_episode_id": 70270150,
+      "nf_season": 2,
+      "nf_episode": 9,
+      "nf_title_en": "Grim Judgment",
+      "tmdb_name_en": "Grim Judgment",
+      "tmdb_air_date": "2012-08-09",
+      "ar_name": "حكم مروّع",
+      "ar_overview": "يظهر شبح القاضي \"هيبيدايا غريم\" في \"خليج البلور\" ناشرًا الرعب بين شباب البلدة بأحكامه المرعبة، ما يدفع فريق \"اللغز المفقود\" إلى التدخل لكشف الحقيقة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18123,
+      "season": 2,
+      "episode": 10,
+      "netflix_episode_id": 70270151,
+      "nf_season": 2,
+      "nf_episode": 10,
+      "nf_title_en": "Night Terrors",
+      "tmdb_name_en": "Night Terrors",
+      "tmdb_air_date": "2012-08-10",
+      "ar_name": "الرعب الليلي",
+      "ar_overview": "خلال رحلة تزلج، يُضطر فريق \"اللغز المفقود\" إلى الاحتماء طوال الليل داخل مكتبة مسكونة، بعد أن سدّ انهيار جليدي طريقهم.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18123,
+      "season": 2,
+      "episode": 11,
+      "netflix_episode_id": 70270152,
+      "nf_season": 2,
+      "nf_episode": 11,
+      "nf_title_en": "The Midnight Zone",
+      "tmdb_name_en": "The Midnight Zone",
+      "tmdb_air_date": "2012-08-13",
+      "ar_name": "منطقة منتصف الليل",
+      "ar_overview": "بعد أن استهدفت روبوتات مائية شريرة \"كاسيدي ويليامز\"، يتدخل فريق \"اللغز المفقود\" للكشف عن هوية الجاني ومعرفة الأسباب الكامنة وراء هذا الهجوم.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18123,
+      "season": 2,
+      "episode": 12,
+      "netflix_episode_id": 70270153,
+      "nf_season": 2,
+      "nf_episode": 12,
+      "nf_title_en": "Scarebear",
+      "tmdb_name_en": "Scarebear",
+      "tmdb_air_date": "2012-08-14",
+      "ar_name": "الدب الفزاعة",
+      "ar_overview": "يهاجم حيوان متحوّل يُدعى \"الدب المخيف\" شركة \"ديسترويدو\"، وحين يعجز المأمور عن التحقيق في الأمر، تستعين العمدة بفريق \"اللغز المفقود\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18123,
+      "season": 2,
+      "episode": 13,
+      "netflix_episode_id": 70270154,
+      "nf_season": 2,
+      "nf_episode": 13,
+      "nf_title_en": "Wrath of the Krampus",
+      "tmdb_name_en": "Wrath of the Krampus",
+      "tmdb_air_date": "2012-08-15",
+      "ar_name": "غضب الكرامبس",
+      "ar_overview": "يحقق فريق \"اللغز المفقود\" في سلسلة من الأحداث الخارقة للطبيعة في أنحاء البلدة بعد ظهور \"كرامبس\"، وهو شيطان بنصف جسد ماعز يستهدف الأطفال المشاغبين.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18123,
+      "season": 2,
+      "episode": 14,
+      "netflix_episode_id": 70270155,
+      "nf_season": 2,
+      "nf_episode": 14,
+      "nf_title_en": "Heart of Evil",
+      "tmdb_name_en": "Heart of Evil",
+      "tmdb_air_date": "2012-08-16",
+      "ar_name": "قلب الشر",
+      "ar_overview": "يتعاون فريق \"اللغز المفقود\" مع \"دينوموت\" و\"الصقر الأزرق\" للتصدي لروبوت يشبه التنانين يهدد \"خليج البلور\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18123,
+      "season": 2,
+      "episode": 15,
+      "netflix_episode_id": 70270156,
+      "nf_season": 2,
+      "nf_episode": 15,
+      "nf_title_en": "Theater of Doom",
+      "tmdb_name_en": "Theater of Doom",
+      "tmdb_air_date": "2012-08-17",
+      "ar_name": "مسرح الهلاك",
+      "ar_overview": "أثناء البحث في تاريخ \"خليج البلور\"، يواجه فريق \"اللغز المفقود\" مومياء عائدة إلى الحياة ترتبط براهب مات منذ زمن بعيد.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18123,
+      "season": 2,
+      "episode": 16,
+      "netflix_episode_id": 70270157,
+      "nf_season": 2,
+      "nf_episode": 16,
+      "nf_title_en": "Aliens Among Us",
+      "tmdb_name_en": "Aliens Among Us",
+      "tmdb_air_date": "2013-03-25",
+      "ar_name": "الفضائيون بيننا",
+      "ar_overview": "عندما تبدأ الأجهزة المتطورة في الاختفاء من أنحاء \"خليج البلور\"، يحقق فريق \"اللغز المفقود\" في نظرية المأمور التي تفيد باحتمالية تورط كائنات فضائية في الأمر.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18123,
+      "season": 2,
+      "episode": 17,
+      "netflix_episode_id": 70270158,
+      "nf_season": 2,
+      "nf_episode": 17,
+      "nf_title_en": "The Horrible Herd",
+      "tmdb_name_en": "The Horrible Herd",
+      "tmdb_air_date": "2013-03-25",
+      "ar_name": "القطيع الفظيع",
+      "ar_overview": "حين تُحدث أبقار متحوّرة الدمار في أنحاء \"خليج البلور\"، يشتبه فريق \"اللغز المفقود\" في وقوف البروفيسور \"بريكليس\" وراء هذه الهجمات الغريبة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18123,
+      "season": 2,
+      "episode": 18,
+      "netflix_episode_id": 70270159,
+      "nf_season": 2,
+      "nf_episode": 18,
+      "nf_title_en": "Dance of the Undead",
+      "tmdb_name_en": "Dance of the Undead",
+      "tmdb_air_date": "2013-03-26",
+      "ar_name": "رقصة الزومبي",
+      "ar_overview": "يتدخل \"شاغي\" و\"سكوبي\" لكشف الغموض عندما تتسبب فرقة \"سكا\"، المؤلفة من موسيقيين عائدين من عالم الأموات، في انتشار عدوى تثير لدى أهالي \"خليج البلور\" رغبة غريبة في الرقص.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18123,
+      "season": 2,
+      "episode": 19,
+      "netflix_episode_id": 70270160,
+      "nf_season": 2,
+      "nf_episode": 19,
+      "nf_title_en": "The Devouring",
+      "tmdb_name_en": "The Devouring",
+      "tmdb_air_date": "2013-03-27",
+      "ar_name": "الافتراس",
+      "ar_overview": "يحقق فريق \"اللغز المفقود\" في أمر مخلوق شره، يدفعه نهمه للانقضاض على المخبوزات والحلويات اللذيذة في شتّى أنحاء \"خليج البلور\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18123,
+      "season": 2,
+      "episode": 20,
+      "netflix_episode_id": 70270161,
+      "nf_season": 2,
+      "nf_episode": 20,
+      "nf_title_en": "Stand and Deliver",
+      "tmdb_name_en": "Stand and Deliver",
+      "tmdb_air_date": "2013-03-28",
+      "ar_name": "وقوف وتسليم",
+      "ar_overview": "يتدخل الفريق لوضع حدّ لموجة الجرائم التي يرتكبها قاطع طريق يجوب شوارع \"خليج البلور\" بدراجته النارية ليختطف نساء البلدة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18123,
+      "season": 2,
+      "episode": 21,
+      "netflix_episode_id": 70270162,
+      "nf_season": 2,
+      "nf_episode": 21,
+      "nf_title_en": "The Man in the Mirror",
+      "tmdb_name_en": "The Man in the Mirror",
+      "tmdb_air_date": "2013-03-29",
+      "ar_name": "رجل في المرآة",
+      "ar_overview": "يسافر \"فريد\" إلى المستقبل، ليكتشف أنّ منطقة \"خليج البلور\" قد تحولت إلى أرض قاحلة، وأنّ الجميع قد هلكوا… باستثناء \"دافني\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18123,
+      "season": 2,
+      "episode": 22,
+      "netflix_episode_id": 70270163,
+      "nf_season": 2,
+      "nf_episode": 22,
+      "nf_title_en": "Nightmare in Red",
+      "tmdb_name_en": "Nightmare in Red",
+      "tmdb_air_date": "2013-04-02",
+      "ar_name": "كابوس أحمر",
+      "ar_overview": "يخضع أعضاء فريق \"اللغز المفقود\" للتنويم المغناطيسي من أجل الغوص في تاريخ \"الآنوناكي\" القدماء والوصول إلى سبيل للتصدي لكيان شرير مدفون في قعر \"خليج البلور\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18123,
+      "season": 2,
+      "episode": 23,
+      "netflix_episode_id": 70270164,
+      "nf_season": 2,
+      "nf_episode": 23,
+      "nf_title_en": "Dark Night of the Hunters",
+      "tmdb_name_en": "Dark Night of the Hunters",
+      "tmdb_air_date": "2013-04-03",
+      "ar_name": "ليلة الصيادين الحالكة",
+      "ar_overview": "يصل أفراد فريق \"اللغز المفقود\" إلى \"المكسيك\"، حيث يستكشفون شبكة من الآثار القديمة في خضم رحلتهم للبحث عن \"قلب الفهد\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18123,
+      "season": 2,
+      "episode": 24,
+      "netflix_episode_id": 70270165,
+      "nf_season": 2,
+      "nf_episode": 24,
+      "nf_title_en": "Gates of Gloom",
+      "tmdb_name_en": "Gates of Gloom",
+      "tmdb_air_date": "2013-04-04",
+      "ar_name": "بوابات الكآبة",
+      "ar_overview": "إبّان عودتهم من \"يوكاتان\"، يكتشف أفراد فريق \"اللغز المفقود\" أنّ البروفيسور \"بريكليس\" قد أجبر أهالي البلدة على استخراج كنز غامض من باطن الأرض.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18123,
+      "season": 2,
+      "episode": 25,
+      "netflix_episode_id": 70270166,
+      "nf_season": 2,
+      "nf_episode": 25,
+      "nf_title_en": "Through the Curtain",
+      "tmdb_name_en": "Through the Curtain",
+      "tmdb_air_date": "2013-04-05",
+      "ar_name": "عبر الستار",
+      "ar_overview": "أثناء مطاردة البروفيسور \"بريكليس\" عبر مغاور تحت الأرض، تكتشف المجموعة أدلة بالغة الأهمية حول المفاتيح الأربعة التي يكتنفها الغموض.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 18123,
+      "season": 2,
+      "episode": 26,
+      "netflix_episode_id": 70270167,
+      "nf_season": 2,
+      "nf_episode": 26,
+      "nf_title_en": "Come Undone",
+      "tmdb_name_en": "Come Undone",
+      "tmdb_air_date": "2013-04-05",
+      "ar_name": "اعترِف",
+      "ar_overview": "يتحد أفراد فريق \"اللغز المفقود\" في مواجهة نهائية ضدّ الكيان الشرير، إذ يهرعون لمنعه من التسبب في كارثة تفني العالم.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

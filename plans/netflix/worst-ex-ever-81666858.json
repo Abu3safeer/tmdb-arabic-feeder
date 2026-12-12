@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "worst-ex-ever-81666858",
+  "netflix_id": "81666858",
+  "netflix_title_en": "Worst Ex Ever",
+  "netflix_title_ar": "",
+  "tmdb_tv": 259259,
+  "tmdb_name": "Worst Ex Ever",
+  "tmdb_popularity": 6.019,
+  "tmdb_genres": [
+    "Crime",
+    "Documentary"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:09:59+00:00",
+  "show_match": {
+    "how": "search",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 8,
+    "disagree": 0,
+    "comparable": 8,
+    "pairs": 8,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 1,
+    "already_on_tmdb": 7,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 8,
+    "mapped": 8
+  },
+  "entries": [
+    {
+      "tmdb_tv": 259259,
+      "season": 2,
+      "episode": 3,
+      "netflix_episode_id": 82011633,
+      "nf_season": 2,
+      "nf_episode": 3,
+      "nf_title_en": "A Fatal Attraction",
+      "tmdb_name_en": "A Fatal Attraction",
+      "tmdb_air_date": "2026-05-06",
+      "ar_name": "انجذاب قاتل",
+      "ar_overview": "بعد أن يتبيّن لـ\"كايتي\" أن حبيبتها \"جويس\" تعاني من اضطرابات عنيفة للتحكّم بها وبتحرّكاتها، تبدأ في التساؤل عن حقيقة اختفاء حبيبتها السابقة... ومَن قد تكون ضحيتها القادمة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

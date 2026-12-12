@@ -1,0 +1,139 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "delhi-crime-81076756",
+  "netflix_id": "81076756",
+  "netflix_title_en": "Delhi Crime",
+  "netflix_title_ar": "",
+  "tmdb_tv": 87508,
+  "tmdb_name": "Delhi Crime",
+  "tmdb_popularity": 9.6166,
+  "tmdb_genres": [
+    "Crime"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:07:23+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 0,
+    "disagree": 0,
+    "comparable": 0,
+    "pairs": 18,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 6,
+    "already_on_tmdb": 12,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 18,
+    "mapped": 18
+  },
+  "entries": [
+    {
+      "tmdb_tv": 87508,
+      "season": 3,
+      "episode": 1,
+      "netflix_episode_id": 81288456,
+      "nf_season": 3,
+      "nf_episode": 1,
+      "nf_title_en": "Episode 1",
+      "tmdb_name_en": "Episode 1",
+      "tmdb_air_date": "2025-11-13",
+      "ar_name": "",
+      "ar_overview": "بعد نقلها إلى ولاية \"آسام\"، تكتشف \"فارتيكا\" شبكة لتهريب الفتيات إلى \"دلهي\" تحت غطاء العمل. ومن جهتها، تحقق \"نيتي\" في قضية طفلة مصابة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 87508,
+      "season": 3,
+      "episode": 2,
+      "netflix_episode_id": 81288457,
+      "nf_season": 3,
+      "nf_episode": 2,
+      "nf_title_en": "Episode 2",
+      "tmdb_name_en": "Episode 2",
+      "tmdb_air_date": "2025-11-13",
+      "ar_name": "",
+      "ar_overview": "بينما يتوصل تحقيق \"فارتيكا\" إلى صِلات أعمق، تكشف \"خوشي\" عن حقائق صادمة حول الطفلة الرضيعة \"نور\". ومن جهة أخرى، تسلك جلسة الاستماع في قضية \"كالياني\" منعطفًا صادمًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 87508,
+      "season": 3,
+      "episode": 3,
+      "netflix_episode_id": 81288458,
+      "nf_season": 3,
+      "nf_episode": 3,
+      "nf_title_en": "Episode 3",
+      "tmdb_name_en": "Episode 3",
+      "tmdb_air_date": "2025-11-13",
+      "ar_name": "",
+      "ar_overview": "تساعد اعترافات \"راهول\"، بشأن عمله مع \"كالياني\"، الفريق على الربط بينها وبين المتاجرة بالفتيات تحت غطاء الزواج، فيما تقترب \"نيتي\" و\"سمران\" من العثور على موقع الأم المفقودة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 87508,
+      "season": 3,
+      "episode": 4,
+      "netflix_episode_id": 81288459,
+      "nf_season": 3,
+      "nf_episode": 4,
+      "nf_title_en": "Episode 4",
+      "tmdb_name_en": "Episode 4",
+      "tmdb_air_date": "2025-11-13",
+      "ar_name": "",
+      "ar_overview": "تتسارع وتيرة البحث عن \"شابنام\"، فتظهر أدلة جديدة. وتلتقي \"كوسوم\" بـ\"مينا\" بعد أن يطلق سراحها بكفالة. أما \"سمران\"، فتقع في ورطة بعد التعمق بشأن السيارة من طراز \"سانترو\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 87508,
+      "season": 3,
+      "episode": 5,
+      "netflix_episode_id": 81288460,
+      "nf_season": 3,
+      "nf_episode": 5,
+      "nf_title_en": "Episode 5",
+      "tmdb_name_en": "Episode 5",
+      "tmdb_air_date": "2025-11-13",
+      "ar_name": "",
+      "ar_overview": "بينما يسلك اجتماع \"فارتيكا\" مع \"متهول خانا\" منعطفًا سيئًا، يلتئم شمل \"شابنام\" بأطفالها وسط الدموع. فيما تبحث \"نيتي\" عن زميلتها المفقودة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 87508,
+      "season": 3,
+      "episode": 6,
+      "netflix_episode_id": 81288461,
+      "nf_season": 3,
+      "nf_episode": 6,
+      "nf_title_en": "Episode 6",
+      "tmdb_name_en": "Episode 6",
+      "tmdb_air_date": "2025-11-13",
+      "ar_name": "",
+      "ar_overview": "بينما يصبح مصير \"فارتيكا\" المهني على المحك، يسابق الفريق، المصدوم من خبر مأساوي، الزمن للعثور على المرأة المفقودة، فهل ينجح في القبض على \"مينا\" قبل فوات الأوان؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "collateral-80185171",
+  "netflix_id": "80185171",
+  "netflix_title_en": "Collateral",
+  "netflix_title_ar": "",
+  "tmdb_tv": 76796,
+  "tmdb_name": "Collateral",
+  "tmdb_popularity": 9.0528,
+  "tmdb_genres": [
+    "Drama",
+    "Crime",
+    "Mystery"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:05:40+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 0,
+    "disagree": 0,
+    "comparable": 0,
+    "pairs": 4,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 4,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 4,
+    "mapped": 4
+  },
+  "entries": [
+    {
+      "tmdb_tv": 76796,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 80185174,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Episode 1",
+      "tmdb_name_en": "Episode 1",
+      "tmdb_air_date": "2018-02-12",
+      "ar_name": "",
+      "ar_overview": "لسبر حقيقة ما قد يكون إطلاق نار عشوائي في الشارع، تتجه المحققة \"غلاسبي\" إلى أسرة الضحية الخائفة بحثًا عن أدلة، وتحجب شاهدة رئيسية دليلًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 76796,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 80185175,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Episode 2",
+      "tmdb_name_en": "Episode 2",
+      "tmdb_air_date": "2018-02-19",
+      "ar_name": "",
+      "ar_overview": "تكشف \"غلاسبي\" و\"بيلك\" دليلًا واعدًا بينما تتدخل المخابرات العسكرية. وتحت ضغط سياسي، يكشف \"ديفيد\" أسرار \"لين\"، كما تعاني \"شو\" من صدمة جديدة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 76796,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 80185176,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Episode 3",
+      "tmdb_name_en": "Episode 3",
+      "tmdb_air_date": "2018-02-26",
+      "ar_name": "",
+      "ar_overview": "بعد جريمة قتل أخرى، تكشف \"غلاسبي\" مؤامرة أكبر، وتخرج \"كارين\" عن السيطرة. أما \"جين\" فتواجه حسابها، ويتوسل مخبر إلى المخابرات الحربية للحماية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 76796,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 80185177,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Episode 4",
+      "tmdb_name_en": "Episode 4",
+      "tmdb_air_date": "2018-03-05",
+      "ar_name": "",
+      "ar_overview": "تضيّق \"غلاسبي\" الخناق على المتآمرين، وتواجه \"جين\" خيارًا صعبًا. أما \"ديفيد\" فيُوبّخ توبيخًا سياسيًا قاسيًا، وتتخذ \"شو\" قرارًا أليمًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    }
+  ]
+}

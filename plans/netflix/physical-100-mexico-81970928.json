@@ -1,0 +1,199 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "physical-100-mexico-81970928",
+  "netflix_id": "81970928",
+  "netflix_title_en": "Physical 100: Mexico",
+  "netflix_title_ar": "",
+  "tmdb_tv": 332282,
+  "tmdb_name": "Physical 100: Mexico",
+  "tmdb_popularity": 2.819,
+  "tmdb_genres": [
+    "Reality"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:10:56+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 9,
+    "disagree": 0,
+    "comparable": 9,
+    "pairs": 9,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 9,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 9,
+    "mapped": 9
+  },
+  "entries": [
+    {
+      "tmdb_tv": 332282,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 82013180,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "The Calling of the 100",
+      "tmdb_name_en": "The Calling of the 100",
+      "tmdb_air_date": "2026-09-16",
+      "ar_name": "نداء المئة",
+      "ar_overview": "يدخل مائة مشارك إلى الحلبة ويخوضون تحدي \"الهرم اللانهائي\" الشاق، سعيًا لانتزاع أفضلية استراتيجية في المرحلة الافتتاحية من المسابقة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 332282,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 82013181,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Natural Selection",
+      "tmdb_name_en": "Natural Selection",
+      "tmdb_air_date": "2026-09-16",
+      "ar_name": "الانتقاء الطبيعي",
+      "ar_overview": "في نزالات الموت الفردية، يتعين على المشاركين اختيار خصومهم قبل خوضهم معركة البقاء، في الجولة الأولى من الإقصاءات داخل المسابقة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 332282,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 82013182,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Survival of the Fittest",
+      "tmdb_name_en": "Survival of the Fittest",
+      "tmdb_air_date": "2026-09-16",
+      "ar_name": "البقاء للأقوى",
+      "ar_overview": "تستمر جولة الاستبعاد الأولى، إذ يتواجه المشاركون في نزالات فردية للوصول إلى المرحلة التالية التي تتطلب ما يتجاوز القوة المجردة للصمود.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 332282,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 82013183,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "The Weight of Decisions",
+      "tmdb_name_en": "The Weight of Decisions",
+      "tmdb_air_date": "2026-09-16",
+      "ar_name": "ثقل القرارات",
+      "ar_overview": "بعد انتهاء المواجهات الفردية، يتعين على القادة تشكيل مجموعات لخوض تحدي \"النصب الحجري\"، حيث تتفوق روح العمل الجماعي على القوة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 332282,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 82013184,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Back from the Dead",
+      "tmdb_name_en": "Back from the Dead",
+      "tmdb_air_date": "2026-09-16",
+      "ar_name": "البعث من الموت",
+      "ar_overview": "تتخذ المنافسة منعطفًا غير متوقع حين يخوض المشاركون المستبعدون معركة من أجل فرصة للبقاء خلال تحدي \"التضحية\" القاسي، الذي لن ينجو منه سوى أربعة منهم فقط.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 332282,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 82013185,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "Every Second Counts",
+      "tmdb_name_en": "Every Second Counts",
+      "tmdb_air_date": "2026-09-16",
+      "ar_name": "كل ثانية فارقة",
+      "ar_overview": "بعد نجاح المتسابقين في العودة إلى المنافسة من خلال تحدي \"التضحية\"، يواجه بقية المشاركين \"التقويم\"، حيث يمكن لكل ثانية وقرار قلب موازين اللعبة كليًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 332282,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 82013186,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "Diverging Paths",
+      "tmdb_name_en": "Diverging Paths",
+      "tmdb_air_date": "2026-09-16",
+      "ar_name": "مسارات متباعدة",
+      "ar_overview": "تقترب المنافسة من ذروتها عندما يدفع تحدي \"العقوبات القديمة\" بالمشاركين المتبقين إلى خوض أربعة اختبارات فردية شاقة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 332282,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 82013187,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "Hell or High Water",
+      "tmdb_name_en": "Hell or High Water",
+      "tmdb_air_date": "2026-09-23",
+      "ar_name": "النجاح رغم الصعوبات",
+      "ar_overview": "يواجه المشاركون المتبقون المراحل الأخيرة من تحدي \"العقوبات القديمة\"، في منافسة تختبر عزيمتهم وتستنزف قدرتهم على التحمل.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 332282,
+      "season": 1,
+      "episode": 9,
+      "netflix_episode_id": 82013188,
+      "nf_season": 1,
+      "nf_episode": 9,
+      "nf_title_en": "A Name for the Ages",
+      "tmdb_name_en": "A Name for the Ages",
+      "tmdb_air_date": "2026-09-23",
+      "ar_name": "اسم سيتذكّره التاريخ",
+      "ar_overview": "لم يعد يفصل أقوى المتسابقين عن المجد سوى تحدّيين. وبعد التغلب على 99 منافسًا، مَن سيفوز باللقب ويصبح بطل \"المكسيك\"؟",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "name",
+        "overview"
+      ]
+    }
+  ]
+}

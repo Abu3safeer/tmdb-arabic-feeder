@@ -1,0 +1,309 @@
+{
+  "version": 1,
+  "source": "netflix",
+  "name": "do-you-like-brahms-81404914",
+  "netflix_id": "81404914",
+  "netflix_title_en": "Do You Like Brahms?",
+  "netflix_title_ar": "",
+  "tmdb_tv": 101857,
+  "tmdb_name": "Do You Like Brahms?",
+  "tmdb_popularity": 6.1908,
+  "tmdb_genres": [
+    "Drama"
+  ],
+  "lang": "ar-SA",
+  "built_at": "2026-12-12T09:08:43+00:00",
+  "show_match": {
+    "how": "wikidata",
+    "name_sim": 1.0
+  },
+  "episode_match": {
+    "agree": 0,
+    "disagree": 0,
+    "comparable": 0,
+    "pairs": 16,
+    "method": "season_episode_exact"
+  },
+  "stats": {
+    "to_fill": 16,
+    "already_on_tmdb": 0,
+    "crunchyroll_priority": 0,
+    "no_arabic_text": 0,
+    "netflix_episodes": 16,
+    "mapped": 16
+  },
+  "entries": [
+    {
+      "tmdb_tv": 101857,
+      "season": 1,
+      "episode": 1,
+      "netflix_episode_id": 81404916,
+      "nf_season": 1,
+      "nf_episode": 1,
+      "nf_title_en": "Episode 1",
+      "tmdb_name_en": "Träumerei: Dream",
+      "tmdb_air_date": "2020-08-31",
+      "ar_name": "",
+      "ar_overview": "تبدأ \"تشاي سونغ آه\" دراستها الجامعية متأخرة، لكنها تجد أن حلمها بأن تصبح موسيقية يواجه تحديات صعبة. ثم تلتقي بـ\"بارك جون يونغ\"، عازف البيانو الذي يعيش الحلم الذي لطالما راودها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 101857,
+      "season": 1,
+      "episode": 2,
+      "netflix_episode_id": 81404917,
+      "nf_season": 1,
+      "nf_episode": 2,
+      "nf_title_en": "Episode 2",
+      "tmdb_name_en": "Poco a Poco: Slowly, Gradually",
+      "tmdb_air_date": "2020-09-01",
+      "ar_name": "",
+      "ar_overview": "أثناء استقبال صديقيهما، يلتقي \"سونغ آه\" و\"جون يونغ\" مصادفة في المطار، فيحوّل هذا اللقاء المُحرج المناسبة السعيدة إلى لحظة متوترة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 101857,
+      "season": 1,
+      "episode": 3,
+      "netflix_episode_id": 81404918,
+      "nf_season": 1,
+      "nf_episode": 3,
+      "nf_title_en": "Episode 3",
+      "tmdb_name_en": "Innig: Heartfelt",
+      "tmdb_air_date": "2020-09-07",
+      "ar_name": "",
+      "ar_overview": "بعد أن تتقرب \"سونغ آه\" من \"جون يونغ\"، تشعر أنها بدأت تفهم سبب عدم حبه للموسيقار \"برامز\". وفي الوقت نفسه، يسمع \"جون يونغ\" حديثًا خاصًا للغاية.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 101857,
+      "season": 1,
+      "episode": 4,
+      "netflix_episode_id": 81404919,
+      "nf_season": 1,
+      "nf_episode": 4,
+      "nf_title_en": "Episode 4",
+      "tmdb_name_en": "Non Troppo: Not Too Much",
+      "tmdb_air_date": "2020-09-08",
+      "ar_name": "",
+      "ar_overview": "يدرك \"هيون هو\" أن ثمة شيئًا بين \"جون يونغ\" و\"جيونغ غيونغ\" لم يكن على علم به، بينما تتلقى \"سونغ آه\" خبرًا صادمًا من أحد أصدقائها.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 101857,
+      "season": 1,
+      "episode": 5,
+      "netflix_episode_id": 81404920,
+      "nf_season": 1,
+      "nf_episode": 5,
+      "nf_title_en": "Episode 5",
+      "tmdb_name_en": "Accelerando: Accelerating",
+      "tmdb_air_date": "2020-09-14",
+      "ar_name": "",
+      "ar_overview": "تقترح \"جيونغ غيونغ\" طريقة لتغيير الوضع، لكن \"جون يونغ\" لا يقتنع بها. وفي الأثناء، يتسبب حديث ما في خلاف بين \"سونغ آه\" و\"جون يونغ\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 101857,
+      "season": 1,
+      "episode": 6,
+      "netflix_episode_id": 81404921,
+      "nf_season": 1,
+      "nf_episode": 6,
+      "nf_title_en": "Episode 6",
+      "tmdb_name_en": "Raffrenando: Controlling One's Pace",
+      "tmdb_air_date": "2020-09-15",
+      "ar_name": "",
+      "ar_overview": "يسود التوتر لقاءات \"جيونغ غيونغ\" و\"هيون هو\"، بينما ترغب \"سونغ آه\" في مشاركة خبر مثير، لكن \"جون يونغ\" يختفي عن الأنظار.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 101857,
+      "season": 1,
+      "episode": 7,
+      "netflix_episode_id": 81404922,
+      "nf_season": 1,
+      "nf_episode": 7,
+      "nf_title_en": "Episode 7",
+      "tmdb_name_en": "Inquieto: Restless, Unstable",
+      "tmdb_air_date": "2020-09-21",
+      "ar_name": "",
+      "ar_overview": "يطلب \"جون يونغ\" نصيحة الأستاذ \"يو\" بشأن وضعه الصعب، بينما تكتشف \"سونغ آه\" أخيرًا وجهتها المهنية وحقيقة مشاعرها تجاه \"جون يونغ\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 101857,
+      "season": 1,
+      "episode": 8,
+      "netflix_episode_id": 81404923,
+      "nf_season": 1,
+      "nf_episode": 8,
+      "nf_title_en": "Episode 8",
+      "tmdb_name_en": "Con Fermezza: Firmly, Clearly",
+      "tmdb_air_date": "2020-09-22",
+      "ar_name": "",
+      "ar_overview": "تستاء \"جيونغ غيونغ\" عندما تتفوّه الأستاذة \"سونغ\" بكلام جارح عن \"سونغ آه\" خلال درس موسيقي متقدم، بينما ينزعج \"جون يونغ\" من أسئلة متطفلة خلال مقابلة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 101857,
+      "season": 1,
+      "episode": 9,
+      "netflix_episode_id": 81404924,
+      "nf_season": 1,
+      "nf_episode": 9,
+      "nf_title_en": "Episode 9",
+      "tmdb_name_en": "Dolce: Sweetly",
+      "tmdb_air_date": "2020-09-28",
+      "ar_name": "",
+      "ar_overview": "تستمتع \"سونغ آه\" و\"جون يونغ\" بوقتهما معًا وهما يتحدثان عن المصاحبة الموسيقية، بينما تشعر \"تشا يونغ إن\" بالأسى بعد اكتشاف أمر يتعلق بفرقة \"سونغ آه\" لموسيقى الحجرة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 101857,
+      "season": 1,
+      "episode": 10,
+      "netflix_episode_id": 81404925,
+      "nf_season": 1,
+      "nf_episode": 10,
+      "nf_title_en": "Episode 10",
+      "tmdb_name_en": "Sotto Voce: In a Whisper",
+      "tmdb_air_date": "2020-09-29",
+      "ar_name": "",
+      "ar_overview": "تدرك \"مين سيونغ\"، وقد أصابها الارتباك، أنها لا تعرف كل شيء عن \"سونغ آه\" كما كانت تظن. وفي المقابل، يشعر \"جون يونغ\" بالإهانة من اقتراح \"سيونغ جاي\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 101857,
+      "season": 1,
+      "episode": 11,
+      "netflix_episode_id": 81404926,
+      "nf_season": 1,
+      "nf_episode": 11,
+      "nf_title_en": "Episode 11",
+      "tmdb_name_en": "Fermata: Hold, Pause",
+      "tmdb_air_date": "2020-10-05",
+      "ar_name": "",
+      "ar_overview": "تنزعج \"سونغ آه\" عندما ترى \"جون يونغ\" و\"جيونغ غيونغ\" يعزفان معًا، بينما يلفت \"جون يونغ\" انتباه \"هيون هو\" إلى إفراط \"جيونغ غيونغ\" في الشرب.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 101857,
+      "season": 1,
+      "episode": 12,
+      "netflix_episode_id": 81404927,
+      "nf_season": 1,
+      "nf_episode": 12,
+      "nf_title_en": "Episode 12",
+      "tmdb_name_en": "Da Capo: From the Beginning",
+      "tmdb_air_date": "2020-10-06",
+      "ar_name": "",
+      "ar_overview": "أثناء توصيل \"سونغ آه\" إلى منزلها، يصادف \"جون يونغ\" عائلتها ويلحظ مدى اختلافها عن عائلته، بينما تتواجه \"جيونغ غيونغ\" و\"هيون هو\" مجددًا.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 101857,
+      "season": 1,
+      "episode": 13,
+      "netflix_episode_id": 81404928,
+      "nf_season": 1,
+      "nf_episode": 13,
+      "nf_title_en": "Episode 13",
+      "tmdb_name_en": "Arpeggio: A Broken Chord",
+      "tmdb_air_date": "2020-10-12",
+      "ar_name": "",
+      "ar_overview": "تهزّ كلمات الأستاذة \"لي\" كيان \"سونغ آه\"، وتذرف الدموع بعد أن ترى \"جون يونغ\" برفقة \"جيونغ غيونغ\"، بينما يشعر \"جون يونغ\" بخيبة أمل تجاه والديه.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 101857,
+      "season": 1,
+      "episode": 14,
+      "netflix_episode_id": 81404929,
+      "nf_season": 1,
+      "nf_episode": 14,
+      "nf_title_en": "Episode 14",
+      "tmdb_name_en": "A Tempo: In Time Return to Original Speed",
+      "tmdb_air_date": "2020-10-13",
+      "ar_name": "",
+      "ar_overview": "يشعر \"جون يونغ\" بأن الأستاذ \"يو\" قد خانه، ويحاول تدارك الموقف ولكن دون جدوى. وفي طريقها إلى منزل \"جون يونغ\"، تلتقي \"جيونغ غيونغ\" بـ\"سونغ آه\" مصادفة.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 101857,
+      "season": 1,
+      "episode": 15,
+      "netflix_episode_id": 81404930,
+      "nf_season": 1,
+      "nf_episode": 15,
+      "nf_title_en": "Episode 15",
+      "tmdb_name_en": "General Pause, G.P.: Stop Abruptly and All Rest",
+      "tmdb_air_date": "2020-10-19",
+      "ar_name": "",
+      "ar_overview": "يعلن \"جون يونغ\" اعتزاله بعد أن يقطع علاقته بالأستاذ \"يو\"، ويبدأ في التعبير عن رأيه بصراحة... بما في ذلك مشاعره تجاه \"سونغ آه\".",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    },
+    {
+      "tmdb_tv": 101857,
+      "season": 1,
+      "episode": 16,
+      "netflix_episode_id": 81404931,
+      "nf_season": 1,
+      "nf_episode": 16,
+      "nf_title_en": "Episode 16",
+      "tmdb_name_en": "Crescendo: Gradually Louder",
+      "tmdb_air_date": "2020-10-20",
+      "ar_name": "",
+      "ar_overview": "لا مزيد من الندم... يعتلي أربعة عازفين المسرح في حفل تأبين كان من المقرر أن يشارك فيه ثلاثة فقط، بينما يترقّب \"جون يونغ\" حضور \"سونغ آه\" إلى حفل تخرّجه الموسيقي.",
+      "match_method": "season_episode_exact",
+      "fill": [
+        "overview"
+      ]
+    }
+  ]
+}
