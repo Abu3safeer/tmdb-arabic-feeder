@@ -4,20 +4,20 @@
   "state": "running",
   "shows_pending": 1876,
   "episodes_pending_at_start": 26880,
-  "filled": 0,
-  "failed": 30,
-  "remaining": 26850,
+  "filled": 11,
+  "failed": 34,
+  "remaining": 26835,
   "current_show": {
-    "title": "Rescue Me",
-    "tmdb_tv": 4344,
-    "plan": "plans/netflix/rescue-me-70140429.json",
+    "title": "TIGER & BUNNY",
+    "tmdb_tv": 39659,
+    "plan": "plans/netflix/tiger-and-bunny-80039972.json",
     "title_ar": ""
   },
-  "attempted": 30,
+  "attempted": 45,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "4344 S1E6",
+    "episode": "39659 S1E1",
     "result": "failed",
-    "at": "2026-12-12T21:37:06+00:00"
+    "at": "2026-12-12T21:42:35+00:00"
   }
 }

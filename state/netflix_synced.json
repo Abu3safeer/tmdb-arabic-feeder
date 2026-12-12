@@ -35017,6 +35017,133 @@
       "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/4344/season/1/episode/6/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/4344-rescue-me?language=ar-SA title='ترجمة مسلسل تلفزيوني - Rescue Me — The Movie Database (TMDB)' h2='Rescue Me' forms=['search_form']\")",
       "updated_at": "2026-12-12T21:37:06+00:00",
       "permanent": true
+    },
+    "1950:1:4:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/1950/season/1/episode/4/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/1950-everwood?language=ar-SA title='ترجمة مسلسل تلفزيوني - Everwood — The Movie Database (TMDB)' h2='Everwood' forms=['search_form']\")",
+      "updated_at": "2026-12-12T21:38:07+00:00",
+      "permanent": true
+    },
+    "1950:1:5:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/1950/season/1/episode/5/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/1950-everwood?language=ar-SA title='ترجمة مسلسل تلفزيوني - Everwood — The Movie Database (TMDB)' h2='Everwood' forms=['search_form']\")",
+      "updated_at": "2026-12-12T21:39:06+00:00",
+      "permanent": true
+    },
+    "1950:1:6:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/1950/season/1/episode/6/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/1950-everwood?language=ar-SA title='ترجمة مسلسل تلفزيوني - Everwood — The Movie Database (TMDB)' h2='Everwood' forms=['search_form']\")",
+      "updated_at": "2026-12-12T21:40:05+00:00",
+      "permanent": true
+    },
+    "75450:4:2:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-12T21:40:11+00:00"
+    },
+    "75450:4:3:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-12T21:40:19+00:00"
+    },
+    "75450:4:4:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-12T21:40:28+00:00"
+    },
+    "75450:4:5:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-12T21:40:36+00:00"
+    },
+    "75450:4:6:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-12T21:40:44+00:00"
+    },
+    "75450:4:7:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-12T21:40:53+00:00"
+    },
+    "75450:4:8:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-12T21:41:01+00:00"
+    },
+    "75450:4:9:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-12T21:41:10+00:00"
+    },
+    "75450:4:10:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-12T21:41:19+00:00"
+    },
+    "75450:4:11:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-12T21:41:27+00:00"
+    },
+    "75450:4:12:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-12T21:41:36+00:00"
+    },
+    "39659:1:1:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/39659/season/1/episode/1/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/39659-tiger-bunny?language=ar-SA title='ترجمة مسلسل تلفزيوني - TIGER & BUNNY — The Movie Database (TMDB)' h2='TIGER & BUNNY' forms=['search_form']\")",
+      "updated_at": "2026-12-12T21:42:35+00:00",
+      "permanent": true
     }
   }
 }
