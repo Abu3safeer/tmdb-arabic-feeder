@@ -1,22 +1,24 @@
 {
   "started_at": "2026-12-13T06:16:26+00:00",
   "run_id": "49075746932",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 904,
   "episodes_pending_at_start": 13214,
   "filled": 0,
-  "failed": 60,
-  "remaining": 13154,
+  "failed": 61,
+  "remaining": 13153,
   "current_show": {
-    "title": "BLASSREITER",
-    "tmdb_tv": 34216,
-    "plan": "plans/crunchyroll/blassreiter.json"
+    "title": "Anne Shirley",
+    "tmdb_tv": 277665,
+    "plan": "plans/crunchyroll/anne-shirley.json"
   },
-  "attempted": 60,
+  "attempted": 61,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "34216 S1E6",
+    "episode": "277665 S1E1",
     "result": "failed",
-    "at": "2026-12-13T07:15:20+00:00"
-  }
+    "at": "2026-12-13T07:16:35+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-13T07:16:38+00:00"
 }

@@ -45137,6 +45137,13 @@
       "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/34216/season/1/episode/6/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/34216-blassreiter?language=ar-SA title='ترجمة مسلسل تلفزيوني - Blassreiter — The Movie Database (TMDB)' h2='Blassreiter' forms=['search_form']\")",
       "updated_at": "2026-12-13T07:15:20+00:00",
       "permanent": true
+    },
+    "277665:1:1:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/277665/season/1/episode/1/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/277665?language=ar-SA title='ترجمة مسلسل تلفزيوني - Anne Shirley — The Movie Database (TMDB)' h2='Anne Shirley' forms=['search_form']\")",
+      "updated_at": "2026-12-13T07:16:35+00:00",
+      "permanent": true
     }
   }
 }
