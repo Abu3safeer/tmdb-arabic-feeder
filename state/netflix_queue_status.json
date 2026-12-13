@@ -1,23 +1,25 @@
 {
   "started_at": "2026-12-13T14:23:00+00:00",
   "run_id": "49120979707",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 1840,
   "episodes_pending_at_start": 25038,
-  "filled": 36,
+  "filled": 48,
   "failed": 54,
-  "remaining": 24948,
+  "remaining": 24936,
   "current_show": {
-    "title": "Weak Hero",
-    "tmdb_tv": 200709,
-    "plan": "plans/netflix/weak-hero-81742615.json",
+    "title": "Grizzy and the Lemmings",
+    "tmdb_tv": 74415,
+    "plan": "plans/netflix/grizzy-and-the-lemmings-81154166.json",
     "title_ar": ""
   },
-  "attempted": 90,
+  "attempted": 102,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "200709 S2E1",
+    "episode": "74415 S1E5",
     "result": "filled",
-    "at": "2026-12-13T15:21:21+00:00"
-  }
+    "at": "2026-12-13T15:23:02+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-13T15:23:05+00:00"
 }
