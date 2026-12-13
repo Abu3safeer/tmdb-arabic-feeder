@@ -4,19 +4,19 @@
   "state": "running",
   "shows_pending": 880,
   "episodes_pending_at_start": 12673,
-  "filled": 0,
-  "failed": 45,
-  "remaining": 12628,
+  "filled": 3,
+  "failed": 57,
+  "remaining": 12613,
   "current_show": {
-    "title": "Promise of Wizard",
-    "tmdb_tv": 258578,
-    "plan": "plans/crunchyroll/promise-of-wizard.json"
+    "title": "mono",
+    "tmdb_tv": 249854,
+    "plan": "plans/crunchyroll/mono.json"
   },
-  "attempted": 45,
+  "attempted": 60,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "258578 S1E9",
-    "result": "failed",
-    "at": "2026-12-13T13:07:52+00:00"
+    "episode": "249854 S1E3",
+    "result": "filled",
+    "at": "2026-12-13T13:19:57+00:00"
   }
 }
