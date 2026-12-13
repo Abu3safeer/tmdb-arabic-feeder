@@ -4,19 +4,19 @@
   "state": "running",
   "shows_pending": 926,
   "episodes_pending_at_start": 13780,
-  "filled": 0,
-  "failed": 45,
-  "remaining": 13735,
+  "filled": 6,
+  "failed": 54,
+  "remaining": 13720,
   "current_show": {
-    "title": "Digimon Ghost Game",
-    "tmdb_tv": 134843,
-    "plan": "plans/crunchyroll/digimon-ghost-game.json"
+    "title": "Gachiakuta",
+    "tmdb_tv": 256721,
+    "plan": "plans/crunchyroll/gachiakuta.json"
   },
-  "attempted": 45,
+  "attempted": 60,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "134843 S1E7",
-    "result": "failed",
-    "at": "2026-12-13T00:55:29+00:00"
+    "episode": "256721 S1E19",
+    "result": "filled",
+    "at": "2026-12-13T01:05:07+00:00"
   }
 }
