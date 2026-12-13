@@ -4,20 +4,20 @@
   "state": "running",
   "shows_pending": 1835,
   "episodes_pending_at_start": 24821,
-  "filled": 0,
-  "failed": 45,
-  "remaining": 24776,
+  "filled": 12,
+  "failed": 48,
+  "remaining": 24761,
   "current_show": {
-    "title": "BASTARD‼ -Heavy Metal, Dark Fantasy-",
-    "tmdb_tv": 156898,
-    "plan": "plans/netflix/bastard-heavy-metal-dark-fantasy-81281582.json",
+    "title": "Grizzy and the Lemmings",
+    "tmdb_tv": 74415,
+    "plan": "plans/netflix/grizzy-and-the-lemmings-81154166.json",
     "title_ar": ""
   },
-  "attempted": 45,
+  "attempted": 60,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "156898 S1E24",
-    "result": "failed",
-    "at": "2026-12-13T17:09:06+00:00"
+    "episode": "74415 S2E3",
+    "result": "filled",
+    "at": "2026-12-13T17:13:49+00:00"
   }
 }
