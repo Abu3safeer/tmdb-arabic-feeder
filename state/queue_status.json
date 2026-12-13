@@ -4,19 +4,19 @@
   "state": "running",
   "shows_pending": 841,
   "episodes_pending_at_start": 11693,
-  "filled": 0,
-  "failed": 45,
-  "remaining": 11648,
+  "filled": 14,
+  "failed": 46,
+  "remaining": 11633,
   "current_show": {
-    "title": "IDOLiSH7",
-    "tmdb_tv": 76128,
-    "plan": "plans/crunchyroll/idolish7.json"
+    "title": "I'm Standing on a Million Lives",
+    "tmdb_tv": 99995,
+    "plan": "plans/crunchyroll/im-standing-on-a-million-lives.json"
   },
-  "attempted": 45,
+  "attempted": 60,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "76128 S1E8",
-    "result": "failed",
-    "at": "2026-12-13T23:18:41+00:00"
+    "episode": "99995 S1E9",
+    "result": "filled",
+    "at": "2026-12-13T23:21:29+00:00"
   }
 }
