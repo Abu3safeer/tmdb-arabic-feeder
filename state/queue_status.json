@@ -1,24 +1,22 @@
 {
-  "started_at": "2026-12-13T08:18:40+00:00",
-  "run_id": "49086304820",
-  "state": "stopped_deadline",
-  "shows_pending": 895,
-  "episodes_pending_at_start": 13050,
-  "filled": 100,
-  "failed": 47,
-  "remaining": 12903,
+  "started_at": "2026-12-13T09:20:14+00:00",
+  "run_id": "49091956632",
+  "state": "running",
+  "shows_pending": 890,
+  "episodes_pending_at_start": 12903,
+  "filled": 0,
+  "failed": 15,
+  "remaining": 12888,
   "current_show": {
-    "title": "Lycoris Recoil",
-    "tmdb_tv": 154494,
-    "plan": "plans/crunchyroll/lycoris-recoil.json"
+    "title": "As a Reincarnated Aristocrat, I'll Use My Appraisal Skill to Rise in the World",
+    "tmdb_tv": 237150,
+    "plan": "plans/crunchyroll/as-a-reincarnated-aristocrat-ill-use-my-appraisal-skill-to-rise-in-the-world.json"
   },
-  "attempted": 147,
+  "attempted": 15,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "154494 S1E1",
+    "episode": "237150 S1E21",
     "result": "failed",
-    "at": "2026-12-13T09:19:06+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-13T09:19:09+00:00"
+    "at": "2026-12-13T09:35:00+00:00"
+  }
 }
