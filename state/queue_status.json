@@ -1,22 +1,24 @@
 {
   "started_at": "2026-12-13T14:26:25+00:00",
   "run_id": "49121343224",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 874,
   "episodes_pending_at_start": 12519,
-  "filled": 43,
-  "failed": 47,
-  "remaining": 12429,
+  "filled": 48,
+  "failed": 54,
+  "remaining": 12417,
   "current_show": {
-    "title": "Isekai Quartet",
-    "tmdb_tv": 87478,
-    "plan": "plans/crunchyroll/isekai-quartet.json"
+    "title": "Sonny Boy",
+    "tmdb_tv": 124396,
+    "plan": "plans/crunchyroll/sonny-boy.json"
   },
-  "attempted": 90,
+  "attempted": 102,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "87478 S3E6",
-    "result": "filled",
-    "at": "2026-12-13T15:18:48+00:00"
-  }
+    "episode": "124396 S1E1",
+    "result": "failed",
+    "at": "2026-12-13T15:26:24+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-13T15:26:27+00:00"
 }
