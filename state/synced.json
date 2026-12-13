@@ -48855,6 +48855,22 @@
       "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/62569/season/1/episode/2/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/62569-go?language=ar-SA title='ترجمة مسلسل تلفزيوني - Go! Princess PreCure — The Movie Database (TMDB)' h2='Go! Princess PreCure' forms=['search_form']\")",
       "updated_at": "2026-12-13T12:21:49+00:00",
       "permanent": true
+    },
+    "62569:1:3:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/62569/season/1/episode/3/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/62569-go?language=ar-SA title='ترجمة مسلسل تلفزيوني - Go! Princess PreCure — The Movie Database (TMDB)' h2='Go! Princess PreCure' forms=['search_form']\")",
+      "updated_at": "2026-12-13T12:23:05+00:00",
+      "permanent": true
+    },
+    "99778:1:9:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-13T12:23:10+00:00"
     }
   }
 }
