@@ -4,20 +4,20 @@
   "state": "running",
   "shows_pending": 1863,
   "episodes_pending_at_start": 26442,
-  "filled": 10,
+  "filled": 25,
   "failed": 50,
-  "remaining": 26382,
+  "remaining": 26367,
   "current_show": {
-    "title": "Designated Survivor",
-    "tmdb_tv": 67026,
-    "plan": "plans/netflix/designated-survivor-80113647.json",
+    "title": "Avatar: The Last Airbender",
+    "tmdb_tv": 246,
+    "plan": "plans/netflix/avatar-the-last-airbender-70142405.json",
     "title_ar": ""
   },
-  "attempted": 60,
+  "attempted": 75,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "67026 S2E19",
+    "episode": "246 S1E6",
     "result": "filled",
-    "at": "2026-12-13T01:00:23+00:00"
+    "at": "2026-12-13T01:02:44+00:00"
   }
 }
