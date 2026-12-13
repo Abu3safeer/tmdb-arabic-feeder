@@ -1,23 +1,25 @@
 {
   "started_at": "2026-12-13T09:18:05+00:00",
   "run_id": "49091787449",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 1845,
   "episodes_pending_at_start": 25399,
   "filled": 8,
-  "failed": 52,
-  "remaining": 25339,
+  "failed": 60,
+  "remaining": 25331,
   "current_show": {
-    "title": "Fauda",
-    "tmdb_tv": 69557,
-    "plan": "plans/netflix/fauda-80113612.json",
+    "title": "Sneaky Pete",
+    "tmdb_tv": 64199,
+    "plan": "plans/netflix/sneaky-pete-80095702.json",
     "title_ar": ""
   },
-  "attempted": 60,
+  "attempted": 68,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "69557 S1E1",
+    "episode": "61864 S1E3",
     "result": "failed",
-    "at": "2026-12-13T10:10:22+00:00"
-  }
+    "at": "2026-12-13T10:18:26+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-13T10:18:27+00:00"
 }
