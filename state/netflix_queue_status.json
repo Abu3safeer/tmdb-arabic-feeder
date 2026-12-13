@@ -4,20 +4,20 @@
   "state": "running",
   "shows_pending": 1816,
   "episodes_pending_at_start": 24005,
-  "filled": 0,
-  "failed": 45,
-  "remaining": 23960,
+  "filled": 6,
+  "failed": 54,
+  "remaining": 23945,
   "current_show": {
-    "title": "Travelers",
-    "tmdb_tv": 67683,
-    "plan": "plans/netflix/travelers-80105699.json",
+    "title": "DOTA: Dragon's Blood",
+    "tmdb_tv": 118956,
+    "plan": "plans/netflix/dota-dragon-s-blood-80994336.json",
     "title_ar": ""
   },
-  "attempted": 45,
+  "attempted": 60,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "67683 S1E7",
-    "result": "failed",
-    "at": "2026-12-13T23:14:02+00:00"
+    "episode": "118956 S2E6",
+    "result": "filled",
+    "at": "2026-12-13T23:23:35+00:00"
   }
 }
