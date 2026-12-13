@@ -1,24 +1,22 @@
 {
-  "started_at": "2026-12-13T13:25:15+00:00",
-  "run_id": "49115103546",
-  "state": "stopped_deadline",
-  "shows_pending": 878,
-  "episodes_pending_at_start": 12601,
-  "filled": 24,
-  "failed": 58,
-  "remaining": 12519,
+  "started_at": "2026-12-13T14:26:25+00:00",
+  "run_id": "49121343224",
+  "state": "running",
+  "shows_pending": 874,
+  "episodes_pending_at_start": 12519,
+  "filled": 0,
+  "failed": 15,
+  "remaining": 12504,
   "current_show": {
-    "title": "Honey Lemon Soda",
-    "tmdb_tv": 247859,
-    "plan": "plans/crunchyroll/honey-lemon-soda.json"
+    "title": "Star Detective Precure!",
+    "tmdb_tv": 306721,
+    "plan": "plans/crunchyroll/star-detective-precure.json"
   },
-  "attempted": 82,
+  "attempted": 15,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "247859 S1E2",
+    "episode": "306721 S1E29",
     "result": "failed",
-    "at": "2026-12-13T14:25:40+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-13T14:25:44+00:00"
+    "at": "2026-12-13T14:41:11+00:00"
+  }
 }
