@@ -1,22 +1,24 @@
 {
   "started_at": "2026-12-13T08:18:40+00:00",
   "run_id": "49086304820",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 895,
   "episodes_pending_at_start": 13050,
-  "filled": 92,
-  "failed": 43,
-  "remaining": 12915,
+  "filled": 100,
+  "failed": 47,
+  "remaining": 12903,
   "current_show": {
-    "title": "Dorohedoro",
-    "tmdb_tv": 94404,
-    "plan": "plans/crunchyroll/dorohedoro.json"
+    "title": "Lycoris Recoil",
+    "tmdb_tv": 154494,
+    "plan": "plans/crunchyroll/lycoris-recoil.json"
   },
-  "attempted": 135,
+  "attempted": 147,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "94404 S2E3",
-    "result": "filled",
-    "at": "2026-12-13T09:14:02+00:00"
-  }
+    "episode": "154494 S1E1",
+    "result": "failed",
+    "at": "2026-12-13T09:19:06+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-13T09:19:09+00:00"
 }
