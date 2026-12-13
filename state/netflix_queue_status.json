@@ -1,23 +1,25 @@
 {
   "started_at": "2026-12-13T13:22:07+00:00",
   "run_id": "49114782048",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 1843,
   "episodes_pending_at_start": 25127,
-  "filled": 19,
+  "filled": 33,
   "failed": 56,
-  "remaining": 25052,
+  "remaining": 25038,
   "current_show": {
     "title": "Anne with an E",
     "tmdb_tv": 70785,
     "plan": "plans/netflix/anne-with-an-e-80136311.json",
     "title_ar": ""
   },
-  "attempted": 75,
+  "attempted": 89,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "70785 S2E3",
+    "episode": "70785 S3E7",
     "result": "filled",
-    "at": "2026-12-13T14:20:05+00:00"
-  }
+    "at": "2026-12-13T14:22:07+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-13T14:22:11+00:00"
 }
