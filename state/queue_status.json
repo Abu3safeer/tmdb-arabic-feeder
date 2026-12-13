@@ -1,24 +1,22 @@
 {
-  "started_at": "2026-12-13T10:21:50+00:00",
-  "run_id": "49097693322",
-  "state": "stopped_deadline",
-  "shows_pending": 884,
-  "episodes_pending_at_start": 12797,
+  "started_at": "2026-12-13T11:23:04+00:00",
+  "run_id": "49103386259",
+  "state": "running",
+  "shows_pending": 883,
+  "episodes_pending_at_start": 12735,
   "filled": 0,
-  "failed": 62,
-  "remaining": 12735,
+  "failed": 15,
+  "remaining": 12720,
   "current_show": {
-    "title": "Tenchi Muyo! Ryo-Ohki",
-    "tmdb_tv": 43004,
-    "plan": "plans/crunchyroll/tenchi-muyo-ryo-ohki.json"
+    "title": "Cardfight!! Vanguard overDress",
+    "tmdb_tv": 106301,
+    "plan": "plans/crunchyroll/cardfight-vanguard-overdress.json"
   },
-  "attempted": 62,
+  "attempted": 15,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "43004 S4E2",
+    "episode": "106301 S1E24",
     "result": "failed",
-    "at": "2026-12-13T11:22:19+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-13T11:22:22+00:00"
+    "at": "2026-12-13T11:37:51+00:00"
+  }
 }
