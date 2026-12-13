@@ -38774,6 +38774,131 @@
       "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/62117/season/1/episode/4/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/62117-younger?language=ar-SA title='ترجمة مسلسل تلفزيوني - Younger — The Movie Database (TMDB)' h2='Younger' forms=['search_form']\")",
       "updated_at": "2026-12-13T00:54:03+00:00",
       "permanent": true
+    },
+    "62117:1:5:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/62117/season/1/episode/5/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/62117-younger?language=ar-SA title='ترجمة مسلسل تلفزيوني - Younger — The Movie Database (TMDB)' h2='Younger' forms=['search_form']\")",
+      "updated_at": "2026-12-13T00:55:07+00:00",
+      "permanent": true
+    },
+    "62117:1:6:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/62117/season/1/episode/6/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/62117-younger?language=ar-SA title='ترجمة مسلسل تلفزيوني - Younger — The Movie Database (TMDB)' h2='Younger' forms=['search_form']\")",
+      "updated_at": "2026-12-13T00:56:07+00:00",
+      "permanent": true
+    },
+    "31251:1:4:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/31251/season/1/episode/4/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/31251-victorious?language=ar-SA title='ترجمة مسلسل تلفزيوني - Victorious — The Movie Database (TMDB)' h2='Victorious' forms=['search_form']\")",
+      "updated_at": "2026-12-13T00:57:03+00:00",
+      "permanent": true
+    },
+    "31251:1:5:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/31251/season/1/episode/5/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/31251-victorious?language=ar-SA title='ترجمة مسلسل تلفزيوني - Victorious — The Movie Database (TMDB)' h2='Victorious' forms=['search_form']\")",
+      "updated_at": "2026-12-13T00:58:02+00:00",
+      "permanent": true
+    },
+    "31251:1:6:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/31251/season/1/episode/6/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/31251-victorious?language=ar-SA title='ترجمة مسلسل تلفزيوني - Victorious — The Movie Database (TMDB)' h2='Victorious' forms=['search_form']\")",
+      "updated_at": "2026-12-13T00:59:02+00:00",
+      "permanent": true
+    },
+    "67026:2:10:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-13T00:59:07+00:00"
+    },
+    "67026:2:11:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-13T00:59:16+00:00"
+    },
+    "67026:2:12:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-13T00:59:24+00:00"
+    },
+    "67026:2:13:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-13T00:59:33+00:00"
+    },
+    "67026:2:14:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-13T00:59:41+00:00"
+    },
+    "67026:2:15:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-13T00:59:49+00:00"
+    },
+    "67026:2:16:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-13T00:59:58+00:00"
+    },
+    "67026:2:17:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-13T01:00:06+00:00"
+    },
+    "67026:2:18:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-13T01:00:15+00:00"
+    },
+    "67026:2:19:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-13T01:00:23+00:00"
     }
   }
 }

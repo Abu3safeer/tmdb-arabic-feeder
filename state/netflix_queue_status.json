@@ -4,20 +4,20 @@
   "state": "running",
   "shows_pending": 1863,
   "episodes_pending_at_start": 26442,
-  "filled": 0,
-  "failed": 45,
-  "remaining": 26397,
+  "filled": 10,
+  "failed": 50,
+  "remaining": 26382,
   "current_show": {
-    "title": "Younger",
-    "tmdb_tv": 62117,
-    "plan": "plans/netflix/younger-80031533.json",
+    "title": "Designated Survivor",
+    "tmdb_tv": 67026,
+    "plan": "plans/netflix/designated-survivor-80113647.json",
     "title_ar": ""
   },
-  "attempted": 45,
+  "attempted": 60,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "62117 S1E4",
-    "result": "failed",
-    "at": "2026-12-13T00:54:03+00:00"
+    "episode": "67026 S2E19",
+    "result": "filled",
+    "at": "2026-12-13T01:00:23+00:00"
   }
 }
