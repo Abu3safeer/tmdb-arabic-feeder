@@ -1,25 +1,23 @@
 {
-  "started_at": "2026-12-13T16:24:48+00:00",
-  "run_id": "49133792133",
-  "state": "stopped_deadline",
-  "shows_pending": 1835,
-  "episodes_pending_at_start": 24821,
-  "filled": 85,
-  "failed": 48,
-  "remaining": 24688,
+  "started_at": "2026-12-13T17:25:48+00:00",
+  "run_id": "49140274406",
+  "state": "running",
+  "shows_pending": 1834,
+  "episodes_pending_at_start": 24688,
+  "filled": 0,
+  "failed": 15,
+  "remaining": 24673,
   "current_show": {
-    "title": "Southland",
-    "tmdb_tv": 17611,
-    "plan": "plans/netflix/southland-70157249.json",
+    "title": "Parenthood",
+    "tmdb_tv": 21762,
+    "plan": "plans/netflix/parenthood-70157304.json",
     "title_ar": ""
   },
-  "attempted": 133,
+  "attempted": 15,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "74415 S2E78",
-    "result": "filled",
-    "at": "2026-12-13T17:24:54+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-13T17:24:57+00:00"
+    "episode": "21762 S4E15",
+    "result": "failed",
+    "at": "2026-12-13T17:40:37+00:00"
+  }
 }
