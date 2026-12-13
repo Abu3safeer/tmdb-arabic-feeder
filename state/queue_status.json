@@ -1,22 +1,24 @@
 {
   "started_at": "2026-12-13T07:17:20+00:00",
   "run_id": "49080953018",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 900,
   "episodes_pending_at_start": 13153,
-  "filled": 39,
-  "failed": 51,
-  "remaining": 13063,
+  "filled": 49,
+  "failed": 54,
+  "remaining": 13050,
   "current_show": {
-    "title": "Digimon Beatbreak",
-    "tmdb_tv": 286791,
-    "plan": "plans/crunchyroll/digimon-beatbreak.json"
+    "title": "Demon Slayer: Kimetsu no Yaiba",
+    "tmdb_tv": 85937,
+    "plan": "plans/crunchyroll/demon-slayer-kimetsu-no-yaiba.json"
   },
-  "attempted": 90,
+  "attempted": 103,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "286791 S1E39",
-    "result": "filled",
-    "at": "2026-12-13T08:13:27+00:00"
-  }
+    "episode": "212963 S1E3",
+    "result": "failed",
+    "at": "2026-12-13T08:17:58+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-13T08:17:58+00:00"
 }
