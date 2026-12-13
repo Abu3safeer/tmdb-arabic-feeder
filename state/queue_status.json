@@ -1,22 +1,24 @@
 {
   "started_at": "2026-12-13T22:34:40+00:00",
   "run_id": "49173220195",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 841,
   "episodes_pending_at_start": 11693,
-  "filled": 56,
-  "failed": 49,
-  "remaining": 11588,
+  "filled": 65,
+  "failed": 52,
+  "remaining": 11576,
   "current_show": {
-    "title": "TSUKIMICHI -Moonlit Fantasy-",
-    "tmdb_tv": 111819,
-    "plan": "plans/crunchyroll/tsukimichi--moonlit-fantasy-.json"
+    "title": "RADIANT",
+    "tmdb_tv": 82879,
+    "plan": "plans/crunchyroll/radiant.json"
   },
-  "attempted": 105,
+  "attempted": 117,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "111819 S2E18",
+    "episode": "82879 S1E2",
     "result": "filled",
-    "at": "2026-12-13T23:30:33+00:00"
-  }
+    "at": "2026-12-13T23:34:42+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-13T23:34:45+00:00"
 }
