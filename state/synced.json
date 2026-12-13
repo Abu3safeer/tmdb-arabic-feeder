@@ -49959,6 +49959,65 @@
       ],
       "locked": [],
       "updated_at": "2026-12-13T14:22:56+00:00"
+    },
+    "82822:2:8:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-13T14:23:09+00:00"
+    },
+    "82822:2:9:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-13T14:23:17+00:00"
+    },
+    "82822:2:10:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-13T14:23:26+00:00"
+    },
+    "82822:2:11:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-13T14:23:33+00:00"
+    },
+    "82822:2:12:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-13T14:23:42+00:00"
+    },
+    "247859:1:1:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/247859/season/1/episode/1/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/247859-honey-lemon-soda?language=ar-SA title='ترجمة مسلسل تلفزيوني - Honey Lemon Soda — The Movie Database (TMDB)' h2='Honey Lemon Soda' forms=['search_form']\")",
+      "updated_at": "2026-12-13T14:24:41+00:00",
+      "permanent": true
+    },
+    "247859:1:2:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/247859/season/1/episode/2/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/247859-honey-lemon-soda?language=ar-SA title='ترجمة مسلسل تلفزيوني - Honey Lemon Soda — The Movie Database (TMDB)' h2='Honey Lemon Soda' forms=['search_form']\")",
+      "updated_at": "2026-12-13T14:25:40+00:00",
+      "permanent": true
     }
   }
 }

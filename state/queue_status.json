@@ -1,22 +1,24 @@
 {
   "started_at": "2026-12-13T13:25:15+00:00",
   "run_id": "49115103546",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 878,
   "episodes_pending_at_start": 12601,
-  "filled": 19,
-  "failed": 56,
-  "remaining": 12526,
+  "filled": 24,
+  "failed": 58,
+  "remaining": 12519,
   "current_show": {
-    "title": "ZOMBIE LAND SAGA",
-    "tmdb_tv": 82822,
-    "plan": "plans/crunchyroll/zombie-land-saga.json"
+    "title": "Honey Lemon Soda",
+    "tmdb_tv": 247859,
+    "plan": "plans/crunchyroll/honey-lemon-soda.json"
   },
-  "attempted": 75,
+  "attempted": 82,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "82822 S2E7",
-    "result": "filled",
-    "at": "2026-12-13T14:22:56+00:00"
-  }
+    "episode": "247859 S1E2",
+    "result": "failed",
+    "at": "2026-12-13T14:25:40+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-13T14:25:44+00:00"
 }
