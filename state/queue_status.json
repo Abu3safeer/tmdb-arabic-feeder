@@ -1,22 +1,24 @@
 {
   "started_at": "2026-12-13T21:33:54+00:00",
   "run_id": "49166766711",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 845,
   "episodes_pending_at_start": 11816,
-  "filled": 70,
+  "filled": 73,
   "failed": 50,
-  "remaining": 11696,
+  "remaining": 11693,
   "current_show": {
     "title": "LINK CLICK",
     "tmdb_tv": 123542,
     "plan": "plans/crunchyroll/link-click.json"
   },
-  "attempted": 120,
+  "attempted": 123,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "123542 S3E6",
+    "episode": "123542 S4E3",
     "result": "filled",
-    "at": "2026-12-13T22:33:22+00:00"
-  }
+    "at": "2026-12-13T22:33:57+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-13T22:34:01+00:00"
 }
