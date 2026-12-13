@@ -1,24 +1,22 @@
 {
-  "started_at": "2026-12-13T21:33:54+00:00",
-  "run_id": "49166766711",
-  "state": "stopped_deadline",
-  "shows_pending": 845,
-  "episodes_pending_at_start": 11816,
-  "filled": 73,
-  "failed": 50,
-  "remaining": 11693,
+  "started_at": "2026-12-13T22:34:40+00:00",
+  "run_id": "49173220195",
+  "state": "running",
+  "shows_pending": 841,
+  "episodes_pending_at_start": 11693,
+  "filled": 0,
+  "failed": 15,
+  "remaining": 11678,
   "current_show": {
-    "title": "LINK CLICK",
-    "tmdb_tv": 123542,
-    "plan": "plans/crunchyroll/link-click.json"
+    "title": "The Faraway Paladin",
+    "tmdb_tv": 123525,
+    "plan": "plans/crunchyroll/the-faraway-paladin.json"
   },
-  "attempted": 123,
+  "attempted": 15,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "123542 S4E3",
-    "result": "filled",
-    "at": "2026-12-13T22:33:57+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-13T22:34:01+00:00"
+    "episode": "123525 S2E11",
+    "result": "failed",
+    "at": "2026-12-13T22:49:25+00:00"
+  }
 }
