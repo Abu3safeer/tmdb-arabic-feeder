@@ -1,24 +1,22 @@
 {
-  "started_at": "2026-12-13T14:26:25+00:00",
-  "run_id": "49121343224",
-  "state": "stopped_deadline",
-  "shows_pending": 874,
-  "episodes_pending_at_start": 12519,
-  "filled": 48,
-  "failed": 54,
-  "remaining": 12417,
+  "started_at": "2026-12-13T15:27:19+00:00",
+  "run_id": "49127701754",
+  "state": "running",
+  "shows_pending": 869,
+  "episodes_pending_at_start": 12417,
+  "filled": 0,
+  "failed": 15,
+  "remaining": 12402,
   "current_show": {
-    "title": "Sonny Boy",
-    "tmdb_tv": 124396,
-    "plan": "plans/crunchyroll/sonny-boy.json"
+    "title": "Star Detective Precure!",
+    "tmdb_tv": 306721,
+    "plan": "plans/crunchyroll/star-detective-precure.json"
   },
-  "attempted": 102,
+  "attempted": 15,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "124396 S1E1",
+    "episode": "306721 S1E33",
     "result": "failed",
-    "at": "2026-12-13T15:26:24+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-13T15:26:27+00:00"
+    "at": "2026-12-13T15:42:10+00:00"
+  }
 }
