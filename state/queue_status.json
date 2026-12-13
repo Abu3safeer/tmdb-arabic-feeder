@@ -4,19 +4,19 @@
   "state": "running",
   "shows_pending": 895,
   "episodes_pending_at_start": 13050,
-  "filled": 19,
-  "failed": 41,
-  "remaining": 12990,
+  "filled": 32,
+  "failed": 43,
+  "remaining": 12975,
   "current_show": {
-    "title": "Arknights",
-    "tmdb_tv": 137065,
-    "plan": "plans/crunchyroll/arknights.json"
+    "title": "The Daily Life of the Immortal King",
+    "tmdb_tv": 98123,
+    "plan": "plans/crunchyroll/the-daily-life-of-the-immortal-king.json"
   },
-  "attempted": 60,
+  "attempted": 75,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "137065 S1E1",
-    "result": "failed",
-    "at": "2026-12-13T09:01:23+00:00"
+    "episode": "98123 S2E3",
+    "result": "filled",
+    "at": "2026-12-13T09:05:23+00:00"
   }
 }
