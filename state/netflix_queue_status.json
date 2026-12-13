@@ -1,25 +1,23 @@
 {
-  "started_at": "2026-12-13T08:17:03+00:00",
-  "run_id": "49086160242",
-  "state": "stopped_deadline",
-  "shows_pending": 1846,
-  "episodes_pending_at_start": 25520,
-  "filled": 70,
-  "failed": 51,
-  "remaining": 25399,
+  "started_at": "2026-12-13T09:18:05+00:00",
+  "run_id": "49091787449",
+  "state": "running",
+  "shows_pending": 1845,
+  "episodes_pending_at_start": 25399,
+  "filled": 0,
+  "failed": 15,
+  "remaining": 25384,
   "current_show": {
-    "title": "Virgin River",
-    "tmdb_tv": 88324,
-    "plan": "plans/netflix/virgin-river-80240027.json",
+    "title": "Heartland",
+    "tmdb_tv": 14929,
+    "plan": "plans/netflix/heartland-70171946.json",
     "title_ar": ""
   },
-  "attempted": 121,
+  "attempted": 15,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "88324 S7E2",
-    "result": "filled",
-    "at": "2026-12-13T09:17:19+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-13T09:17:23+00:00"
+    "episode": "14929 S9E15",
+    "result": "failed",
+    "at": "2026-12-13T09:32:54+00:00"
+  }
 }
