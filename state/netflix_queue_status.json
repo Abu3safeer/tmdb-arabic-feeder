@@ -1,23 +1,25 @@
 {
   "started_at": "2026-12-12T23:09:13+00:00",
   "run_id": "49038383998",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 1865,
   "episodes_pending_at_start": 26561,
-  "filled": 54,
+  "filled": 68,
   "failed": 51,
-  "remaining": 26456,
+  "remaining": 26442,
   "current_show": {
     "title": "Designated Survivor",
     "tmdb_tv": 67026,
     "plan": "plans/netflix/designated-survivor-80113647.json",
     "title_ar": ""
   },
-  "attempted": 105,
+  "attempted": 119,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "67026 S1E16",
+    "episode": "67026 S2E9",
     "result": "filled",
-    "at": "2026-12-13T00:07:14+00:00"
-  }
+    "at": "2026-12-13T00:09:19+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-13T00:09:22+00:00"
 }
