@@ -1,24 +1,22 @@
 {
-  "started_at": "2026-12-13T16:28:02+00:00",
-  "run_id": "49134143255",
-  "state": "stopped_deadline",
-  "shows_pending": 868,
-  "episodes_pending_at_start": 12352,
-  "filled": 19,
-  "failed": 59,
-  "remaining": 12274,
+  "started_at": "2026-12-13T17:29:38+00:00",
+  "run_id": "49140692529",
+  "state": "running",
+  "shows_pending": 864,
+  "episodes_pending_at_start": 12274,
+  "filled": 0,
+  "failed": 15,
+  "remaining": 12259,
   "current_show": {
-    "title": "Kono Oto Tomare!: Sounds of Life",
-    "tmdb_tv": 85843,
-    "plan": "plans/crunchyroll/kono-oto-tomare-sounds-of-life.json"
+    "title": "Star Detective Precure!",
+    "tmdb_tv": 306721,
+    "plan": "plans/crunchyroll/star-detective-precure.json"
   },
-  "attempted": 78,
+  "attempted": 15,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "85843 S1E1",
+    "episode": "306721 S1E39",
     "result": "failed",
-    "at": "2026-12-13T17:28:53+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-13T17:28:56+00:00"
+    "at": "2026-12-13T17:44:20+00:00"
+  }
 }
