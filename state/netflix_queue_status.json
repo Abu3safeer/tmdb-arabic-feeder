@@ -1,25 +1,23 @@
 {
-  "started_at": "2026-12-13T04:13:28+00:00",
-  "run_id": "49065458217",
-  "state": "stopped_deadline",
-  "shows_pending": 1854,
-  "episodes_pending_at_start": 25977,
-  "filled": 47,
-  "failed": 54,
-  "remaining": 25876,
+  "started_at": "2026-12-13T05:14:11+00:00",
+  "run_id": "49070549376",
+  "state": "running",
+  "shows_pending": 1852,
+  "episodes_pending_at_start": 25876,
+  "filled": 0,
+  "failed": 15,
+  "remaining": 25861,
   "current_show": {
-    "title": "All The Love Our Hearts Carry",
-    "tmdb_tv": 233732,
-    "plan": "plans/netflix/all-the-love-our-hearts-carry-81495981.json",
+    "title": "Heartland",
+    "tmdb_tv": 14929,
+    "plan": "plans/netflix/heartland-70171946.json",
     "title_ar": ""
   },
-  "attempted": 101,
+  "attempted": 15,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "233732 S1E3",
-    "result": "filled",
-    "at": "2026-12-13T05:13:29+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-13T05:13:32+00:00"
+    "episode": "14929 S9E3",
+    "result": "failed",
+    "at": "2026-12-13T05:28:55+00:00"
+  }
 }
