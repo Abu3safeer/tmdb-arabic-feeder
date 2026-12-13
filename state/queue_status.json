@@ -4,19 +4,19 @@
   "state": "running",
   "shows_pending": 864,
   "episodes_pending_at_start": 12274,
-  "filled": 0,
-  "failed": 45,
-  "remaining": 12229,
+  "filled": 9,
+  "failed": 51,
+  "remaining": 12214,
   "current_show": {
-    "title": "The Faraway Paladin",
-    "tmdb_tv": 123525,
-    "plan": "plans/crunchyroll/the-faraway-paladin.json"
+    "title": "My Home Hero",
+    "tmdb_tv": 204412,
+    "plan": "plans/crunchyroll/my-home-hero.json"
   },
-  "attempted": 45,
+  "attempted": 60,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "123525 S1E9",
-    "result": "failed",
-    "at": "2026-12-13T18:13:36+00:00"
+    "episode": "204412 S1E9",
+    "result": "filled",
+    "at": "2026-12-13T18:20:40+00:00"
   }
 }
