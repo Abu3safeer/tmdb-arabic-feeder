@@ -1,24 +1,22 @@
 {
-  "started_at": "2026-12-13T19:31:24+00:00",
-  "run_id": "49153680146",
-  "state": "stopped_deadline",
-  "shows_pending": 854,
-  "episodes_pending_at_start": 12085,
-  "filled": 57,
-  "failed": 53,
-  "remaining": 11975,
+  "started_at": "2026-12-13T20:32:21+00:00",
+  "run_id": "49160129817",
+  "state": "running",
+  "shows_pending": 850,
+  "episodes_pending_at_start": 11975,
+  "filled": 0,
+  "failed": 15,
+  "remaining": 11960,
   "current_show": {
-    "title": "Boruto بوروتو: الأجيال القادمة من ناروتو",
-    "tmdb_tv": 70881,
-    "plan": "plans/crunchyroll/boruto-naruto-next-generations.json"
+    "title": "Gundam Build Fighters",
+    "tmdb_tv": 60667,
+    "plan": "plans/crunchyroll/gundam-build-fighters.json"
   },
-  "attempted": 110,
+  "attempted": 15,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "70881 S1E228",
-    "result": "filled",
-    "at": "2026-12-13T20:31:21+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-13T20:31:25+00:00"
+    "episode": "60667 S2E8",
+    "result": "failed",
+    "at": "2026-12-13T20:47:01+00:00"
+  }
 }
