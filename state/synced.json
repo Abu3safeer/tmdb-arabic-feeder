@@ -43268,6 +43268,34 @@
       "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/107208/season/1/episode/2/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/107208?language=ar-SA title='ترجمة مسلسل تلفزيوني - Scared Rider Xechs — The Movie Database (TMDB)' h2='Scared Rider Xechs' forms=['search_form']\")",
       "updated_at": "2026-12-13T04:09:48+00:00",
       "permanent": true
+    },
+    "107208:1:3:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/107208/season/1/episode/3/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/107208?language=ar-SA title='ترجمة مسلسل تلفزيوني - Scared Rider Xechs — The Movie Database (TMDB)' h2='Scared Rider Xechs' forms=['search_form']\")",
+      "updated_at": "2026-12-13T04:10:53+00:00",
+      "permanent": true
+    },
+    "115694:1:1:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound('https://www.themoviedb.org/tv/115694/season/1/episode/1/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/115694?language=ar-SA title=\"ترجمة مسلسل تلفزيوني - Shikimori\\'s Not Just a Cutie — The Movie Database (TMDB)\" h2=\"Shikimori\\'s Not Just a Cutie\" forms=[\\'search_form\\']')",
+      "updated_at": "2026-12-13T04:11:50+00:00",
+      "permanent": true
+    },
+    "115694:1:2:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound('https://www.themoviedb.org/tv/115694/season/1/episode/2/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/115694?language=ar-SA title=\"ترجمة مسلسل تلفزيوني - Shikimori\\'s Not Just a Cutie — The Movie Database (TMDB)\" h2=\"Shikimori\\'s Not Just a Cutie\" forms=[\\'search_form\\']')",
+      "updated_at": "2026-12-13T04:12:49+00:00",
+      "permanent": true
+    },
+    "115694:1:3:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound('https://www.themoviedb.org/tv/115694/season/1/episode/3/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/115694?language=ar-SA title=\"ترجمة مسلسل تلفزيوني - Shikimori\\'s Not Just a Cutie — The Movie Database (TMDB)\" h2=\"Shikimori\\'s Not Just a Cutie\" forms=[\\'search_form\\']')",
+      "updated_at": "2026-12-13T04:13:49+00:00",
+      "permanent": true
     }
   }
 }
