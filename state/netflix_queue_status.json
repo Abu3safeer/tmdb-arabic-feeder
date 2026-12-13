@@ -1,7 +1,7 @@
 {
   "started_at": "2026-12-13T06:15:14+00:00",
   "run_id": "49075618475",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 1849,
   "episodes_pending_at_start": 25760,
   "filled": 69,
@@ -19,5 +19,7 @@
     "episode": "58981 S4E21",
     "result": "filled",
     "at": "2026-12-13T07:15:14+00:00"
-  }
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-13T07:15:19+00:00"
 }
