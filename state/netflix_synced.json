@@ -52659,6 +52659,115 @@
       "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/61864/season/4/episode/2/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/61864-good-witch?language=ar-SA title='ترجمة مسلسل تلفزيوني - Good Witch — The Movie Database (TMDB)' h2='Good Witch' forms=['search_form']\")",
       "updated_at": "2026-12-13T18:10:03+00:00",
       "permanent": true
+    },
+    "61864:4:3:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/61864/season/4/episode/3/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/61864-good-witch?language=ar-SA title='ترجمة مسلسل تلفزيوني - Good Witch — The Movie Database (TMDB)' h2='Good Witch' forms=['search_form']\")",
+      "updated_at": "2026-12-13T18:11:09+00:00",
+      "permanent": true
+    },
+    "17611:1:2:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/17611/season/1/episode/2/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/17611-southland?language=ar-SA title='ترجمة مسلسل تلفزيوني - Southland — The Movie Database (TMDB)' h2='Southland' forms=['search_form']\")",
+      "updated_at": "2026-12-13T18:12:05+00:00",
+      "permanent": true
+    },
+    "17611:1:3:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/17611/season/1/episode/3/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/17611-southland?language=ar-SA title='ترجمة مسلسل تلفزيوني - Southland — The Movie Database (TMDB)' h2='Southland' forms=['search_form']\")",
+      "updated_at": "2026-12-13T18:13:05+00:00",
+      "permanent": true
+    },
+    "17611:1:4:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/17611/season/1/episode/4/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/17611-southland?language=ar-SA title='ترجمة مسلسل تلفزيوني - Southland — The Movie Database (TMDB)' h2='Southland' forms=['search_form']\")",
+      "updated_at": "2026-12-13T18:14:04+00:00",
+      "permanent": true
+    },
+    "207250:1:2:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-13T18:14:10+00:00"
+    },
+    "207250:1:6:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-13T18:14:19+00:00"
+    },
+    "207250:1:8:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-13T18:14:26+00:00"
+    },
+    "207250:1:9:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-13T18:14:35+00:00"
+    },
+    "207250:1:17:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-13T18:14:43+00:00"
+    },
+    "239287:1:1:ar-SA": {
+      "status": "complete",
+      "filled": [],
+      "via": "api",
+      "updated_at": "2026-12-13T18:14:47+00:00"
+    },
+    "239287:1:2:ar-SA": {
+      "status": "complete",
+      "filled": [],
+      "via": "api",
+      "updated_at": "2026-12-13T18:14:47+00:00"
+    },
+    "239287:1:3:ar-SA": {
+      "status": "complete",
+      "filled": [],
+      "via": "api",
+      "updated_at": "2026-12-13T18:14:47+00:00"
+    },
+    "239287:1:4:ar-SA": {
+      "status": "complete",
+      "filled": [],
+      "via": "api",
+      "updated_at": "2026-12-13T18:14:47+00:00"
+    },
+    "239287:1:5:ar-SA": {
+      "status": "complete",
+      "filled": [],
+      "via": "api",
+      "updated_at": "2026-12-13T18:14:47+00:00"
+    },
+    "239287:1:6:ar-SA": {
+      "status": "complete",
+      "filled": [],
+      "via": "api",
+      "updated_at": "2026-12-13T18:14:47+00:00"
     }
   }
 }
