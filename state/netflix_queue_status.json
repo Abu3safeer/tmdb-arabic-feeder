@@ -4,20 +4,20 @@
   "state": "running",
   "shows_pending": 1852,
   "episodes_pending_at_start": 25876,
-  "filled": 0,
-  "failed": 45,
-  "remaining": 25831,
+  "filled": 8,
+  "failed": 52,
+  "remaining": 25816,
   "current_show": {
-    "title": "Younger",
-    "tmdb_tv": 62117,
-    "plan": "plans/netflix/younger-80031533.json",
+    "title": "Kung Fu Panda: The Dragon Knight",
+    "tmdb_tv": 129959,
+    "plan": "plans/netflix/kung-fu-panda-the-dragon-knight-81227574.json",
     "title_ar": ""
   },
-  "attempted": 45,
+  "attempted": 60,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "62117 S2E9",
-    "result": "failed",
-    "at": "2026-12-13T05:58:07+00:00"
+    "episode": "129959 S1E4",
+    "result": "filled",
+    "at": "2026-12-13T06:06:01+00:00"
   }
 }
