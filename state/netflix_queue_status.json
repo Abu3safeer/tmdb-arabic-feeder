@@ -1,25 +1,23 @@
 {
-  "started_at": "2026-12-13T18:26:29+00:00",
-  "run_id": "49146756427",
-  "state": "stopped_deadline",
-  "shows_pending": 1830,
-  "episodes_pending_at_start": 24553,
-  "filled": 94,
-  "failed": 48,
-  "remaining": 24411,
+  "started_at": "2026-12-13T19:27:29+00:00",
+  "run_id": "49153218353",
+  "state": "running",
+  "shows_pending": 1827,
+  "episodes_pending_at_start": 24411,
+  "filled": 0,
+  "failed": 15,
+  "remaining": 24396,
   "current_show": {
-    "title": "The Smurfs",
-    "tmdb_tv": 123591,
-    "plan": "plans/netflix/the-smurfs-81330960.json",
+    "title": "Grace and Frankie",
+    "tmdb_tv": 62320,
+    "plan": "plans/netflix/grace-and-frankie-80017537.json",
     "title_ar": ""
   },
-  "attempted": 142,
+  "attempted": 15,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "123591 S1E43",
-    "result": "filled",
-    "at": "2026-12-13T19:26:27+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-13T19:26:30+00:00"
+    "episode": "62320 S6E8",
+    "result": "failed",
+    "at": "2026-12-13T19:42:09+00:00"
+  }
 }
