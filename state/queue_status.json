@@ -1,24 +1,22 @@
 {
-  "started_at": "2026-12-13T12:23:53+00:00",
-  "run_id": "49109061982",
-  "state": "stopped_deadline",
-  "shows_pending": 880,
-  "episodes_pending_at_start": 12673,
-  "filled": 11,
-  "failed": 60,
-  "remaining": 12601,
+  "started_at": "2026-12-13T13:25:15+00:00",
+  "run_id": "49115103546",
+  "state": "running",
+  "shows_pending": 878,
+  "episodes_pending_at_start": 12601,
+  "filled": 0,
+  "failed": 15,
+  "remaining": 12586,
   "current_show": {
-    "title": "ZOMBIE LAND SAGA",
-    "tmdb_tv": 82822,
-    "plan": "plans/crunchyroll/zombie-land-saga.json"
+    "title": "Cardfight!! Vanguard overDress",
+    "tmdb_tv": 106301,
+    "plan": "plans/crunchyroll/cardfight-vanguard-overdress.json"
   },
-  "attempted": 72,
+  "attempted": 15,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "79166 S2E3",
+    "episode": "106301 S2E6",
     "result": "failed",
-    "at": "2026-12-13T13:24:32+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-13T13:24:32+00:00"
+    "at": "2026-12-13T13:39:59+00:00"
+  }
 }
