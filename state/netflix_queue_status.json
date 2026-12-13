@@ -4,20 +4,20 @@
   "state": "running",
   "shows_pending": 1819,
   "episodes_pending_at_start": 24093,
-  "filled": 3,
-  "failed": 42,
-  "remaining": 24048,
+  "filled": 11,
+  "failed": 49,
+  "remaining": 24033,
   "current_show": {
-    "title": "A Series of Unfortunate Events",
-    "tmdb_tv": 65294,
-    "plan": "plans/netflix/a-series-of-unfortunate-events-80050008.json",
+    "title": "Pursuit of Jade",
+    "tmdb_tv": 279388,
+    "plan": "plans/netflix/pursuit-of-jade-82706180.json",
     "title_ar": ""
   },
-  "attempted": 45,
+  "attempted": 60,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "65294 S2E9",
-    "result": "filled",
-    "at": "2026-12-13T22:10:17+00:00"
+    "episode": "279388 S1E1",
+    "result": "failed",
+    "at": "2026-12-13T22:18:12+00:00"
   }
 }
