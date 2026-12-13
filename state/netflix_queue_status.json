@@ -4,20 +4,20 @@
   "state": "running",
   "shows_pending": 1861,
   "episodes_pending_at_start": 26317,
-  "filled": 0,
-  "failed": 45,
-  "remaining": 26272,
+  "filled": 12,
+  "failed": 48,
+  "remaining": 26257,
   "current_show": {
-    "title": "Younger",
-    "tmdb_tv": 62117,
-    "plan": "plans/netflix/younger-80031533.json",
+    "title": "SpongeBob SquarePants",
+    "tmdb_tv": 387,
+    "plan": "plans/netflix/spongebob-squarepants-70155547.json",
     "title_ar": ""
   },
-  "attempted": 45,
+  "attempted": 60,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "62117 S1E9",
-    "result": "failed",
-    "at": "2026-12-13T01:54:35+00:00"
+    "episode": "387 S9E11",
+    "result": "filled",
+    "at": "2026-12-13T01:59:06+00:00"
   }
 }
