@@ -4,20 +4,20 @@
   "state": "running",
   "shows_pending": 1845,
   "episodes_pending_at_start": 25399,
-  "filled": 0,
-  "failed": 45,
-  "remaining": 25354,
+  "filled": 8,
+  "failed": 52,
+  "remaining": 25339,
   "current_show": {
-    "title": "Younger",
-    "tmdb_tv": 62117,
-    "plan": "plans/netflix/younger-80031533.json",
+    "title": "Fauda",
+    "tmdb_tv": 69557,
+    "plan": "plans/netflix/fauda-80113612.json",
     "title_ar": ""
   },
-  "attempted": 45,
+  "attempted": 60,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "62117 S3E9",
+    "episode": "69557 S1E1",
     "result": "failed",
-    "at": "2026-12-13T10:02:20+00:00"
+    "at": "2026-12-13T10:10:22+00:00"
   }
 }
