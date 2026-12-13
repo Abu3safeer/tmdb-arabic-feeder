@@ -1,22 +1,24 @@
 {
   "started_at": "2026-12-13T04:14:31+00:00",
   "run_id": "49065545750",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 910,
   "episodes_pending_at_start": 13397,
-  "filled": 18,
+  "filled": 31,
   "failed": 57,
-  "remaining": 13322,
+  "remaining": 13309,
   "current_show": {
     "title": "Seirei Gensouki: Spirit Chronicles",
     "tmdb_tv": 113808,
     "plan": "plans/crunchyroll/seirei-gensouki-spirit-chronicles.json"
   },
-  "attempted": 75,
+  "attempted": 88,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "113808 S1E5",
+    "episode": "113808 S2E6",
     "result": "filled",
-    "at": "2026-12-13T05:12:43+00:00"
-  }
+    "at": "2026-12-13T05:14:30+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-13T05:14:34+00:00"
 }
