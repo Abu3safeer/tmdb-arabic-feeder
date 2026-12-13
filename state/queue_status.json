@@ -4,19 +4,19 @@
   "state": "running",
   "shows_pending": 900,
   "episodes_pending_at_start": 13153,
-  "filled": 0,
-  "failed": 45,
-  "remaining": 13108,
+  "filled": 9,
+  "failed": 51,
+  "remaining": 13093,
   "current_show": {
-    "title": "Horimiya",
-    "tmdb_tv": 110070,
-    "plan": "plans/crunchyroll/horimiya.json"
+    "title": "Digimon Beatbreak",
+    "tmdb_tv": 286791,
+    "plan": "plans/crunchyroll/digimon-beatbreak.json"
   },
-  "attempted": 45,
+  "attempted": 60,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "110070 S1E7",
-    "result": "failed",
-    "at": "2026-12-13T08:01:34+00:00"
+    "episode": "286791 S1E9",
+    "result": "filled",
+    "at": "2026-12-13T08:08:47+00:00"
   }
 }
