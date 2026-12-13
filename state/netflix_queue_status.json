@@ -1,23 +1,25 @@
 {
   "started_at": "2026-12-13T04:13:28+00:00",
   "run_id": "49065458217",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 1854,
   "episodes_pending_at_start": 25977,
-  "filled": 36,
+  "filled": 47,
   "failed": 54,
-  "remaining": 25887,
+  "remaining": 25876,
   "current_show": {
-    "title": "Baki Hanma",
-    "tmdb_tv": 129600,
-    "plan": "plans/netflix/baki-hanma-81236338.json",
+    "title": "All The Love Our Hearts Carry",
+    "tmdb_tv": 233732,
+    "plan": "plans/netflix/all-the-love-our-hearts-carry-81495981.json",
     "title_ar": ""
   },
-  "attempted": 90,
+  "attempted": 101,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "129600 S2E19",
+    "episode": "233732 S1E3",
     "result": "filled",
-    "at": "2026-12-13T05:11:54+00:00"
-  }
+    "at": "2026-12-13T05:13:29+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-13T05:13:32+00:00"
 }
