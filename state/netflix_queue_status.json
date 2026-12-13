@@ -1,23 +1,25 @@
 {
   "started_at": "2026-12-13T20:28:15+00:00",
   "run_id": "49159700065",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 1822,
   "episodes_pending_at_start": 24259,
-  "filled": 123,
+  "filled": 124,
   "failed": 42,
-  "remaining": 24094,
+  "remaining": 24093,
   "current_show": {
     "title": "A Series of Unfortunate Events",
     "tmdb_tv": 65294,
     "plan": "plans/netflix/a-series-of-unfortunate-events-80050008.json",
     "title_ar": ""
   },
-  "attempted": 165,
+  "attempted": 166,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "65294 S2E5",
+    "episode": "65294 S2E6",
     "result": "filled",
-    "at": "2026-12-13T21:28:06+00:00"
-  }
+    "at": "2026-12-13T21:28:20+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-13T21:28:23+00:00"
 }
