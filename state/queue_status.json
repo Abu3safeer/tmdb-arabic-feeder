@@ -4,19 +4,19 @@
   "state": "running",
   "shows_pending": 895,
   "episodes_pending_at_start": 13050,
-  "filled": 0,
-  "failed": 30,
-  "remaining": 13020,
+  "filled": 5,
+  "failed": 40,
+  "remaining": 13005,
   "current_show": {
-    "title": "Horimiya",
-    "tmdb_tv": 110070,
-    "plan": "plans/crunchyroll/horimiya.json"
+    "title": "Demon Slayer: Kimetsu no Yaiba",
+    "tmdb_tv": 85937,
+    "plan": "plans/crunchyroll/demon-slayer-kimetsu-no-yaiba.json"
   },
-  "attempted": 30,
+  "attempted": 45,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "110070 S1E9",
-    "result": "failed",
-    "at": "2026-12-13T08:48:04+00:00"
+    "episode": "85937 S4E5",
+    "result": "filled",
+    "at": "2026-12-13T08:58:31+00:00"
   }
 }
