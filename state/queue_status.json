@@ -1,24 +1,22 @@
 {
-  "started_at": "2026-12-13T02:12:56+00:00",
-  "run_id": "49055106369",
-  "state": "stopped_deadline",
-  "shows_pending": 920,
-  "episodes_pending_at_start": 13601,
-  "filled": 58,
-  "failed": 52,
-  "remaining": 13491,
+  "started_at": "2026-12-13T03:13:45+00:00",
+  "run_id": "49060376720",
+  "state": "running",
+  "shows_pending": 915,
+  "episodes_pending_at_start": 13491,
+  "filled": 0,
+  "failed": 15,
+  "remaining": 13476,
   "current_show": {
-    "title": "Saga of Tanya the Evil",
-    "tmdb_tv": 69346,
-    "plan": "plans/crunchyroll/saga-of-tanya-the-evil.json"
+    "title": "Sacrificial Princess and the King of Beasts",
+    "tmdb_tv": 117024,
+    "plan": "plans/crunchyroll/sacrificial-princess-and-the-king-of-beasts.json"
   },
-  "attempted": 110,
+  "attempted": 15,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "69346 S2E9",
-    "result": "filled",
-    "at": "2026-12-13T03:12:59+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-13T03:13:02+00:00"
+    "episode": "117024 S1E24",
+    "result": "failed",
+    "at": "2026-12-13T03:28:34+00:00"
+  }
 }
