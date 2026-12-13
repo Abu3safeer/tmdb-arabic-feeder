@@ -1,22 +1,24 @@
 {
   "started_at": "2026-12-13T17:29:38+00:00",
   "run_id": "49140692529",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 864,
   "episodes_pending_at_start": 12274,
-  "filled": 18,
+  "filled": 30,
   "failed": 57,
-  "remaining": 12199,
+  "remaining": 12187,
   "current_show": {
     "title": "The Beginning After the End",
     "tmdb_tv": 274671,
     "plan": "plans/crunchyroll/the-beginning-after-the-end.json"
   },
-  "attempted": 75,
+  "attempted": 87,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "274671 S1E6",
+    "episode": "274671 S2E6",
     "result": "filled",
-    "at": "2026-12-13T18:27:56+00:00"
-  }
+    "at": "2026-12-13T18:29:38+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-13T18:29:42+00:00"
 }
