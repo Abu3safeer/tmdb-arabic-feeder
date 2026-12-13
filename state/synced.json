@@ -47994,6 +47994,13 @@
       "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/77694/season/2/episode/1/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/77694-uma-musume-pretty-derby?language=ar-SA title='ترجمة مسلسل تلفزيوني - Umamusume: Pretty Derby — The Movie Database (TMDB)' h2='Umamusume: Pretty Derby' forms=['search_form']\")",
       "updated_at": "2026-12-13T10:19:36+00:00",
       "permanent": true
+    },
+    "77694:2:2:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/77694/season/2/episode/2/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/77694-uma-musume-pretty-derby?language=ar-SA title='ترجمة مسلسل تلفزيوني - Umamusume: Pretty Derby — The Movie Database (TMDB)' h2='Umamusume: Pretty Derby' forms=['search_form']\")",
+      "updated_at": "2026-12-13T10:20:41+00:00",
+      "permanent": true
     }
   }
 }

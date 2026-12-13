@@ -1,22 +1,24 @@
 {
   "started_at": "2026-12-13T09:20:14+00:00",
   "run_id": "49091956632",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 890,
   "episodes_pending_at_start": 12903,
   "filled": 52,
-  "failed": 53,
-  "remaining": 12798,
+  "failed": 54,
+  "remaining": 12797,
   "current_show": {
     "title": "Umamusume: Pretty Derby",
     "tmdb_tv": 77694,
     "plan": "plans/crunchyroll/umamusume-pretty-derby.json"
   },
-  "attempted": 105,
+  "attempted": 106,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "77694 S2E1",
+    "episode": "77694 S2E2",
     "result": "failed",
-    "at": "2026-12-13T10:19:36+00:00"
-  }
+    "at": "2026-12-13T10:20:41+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-13T10:20:44+00:00"
 }
