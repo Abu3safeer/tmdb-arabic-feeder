@@ -1,22 +1,24 @@
 {
   "started_at": "2026-12-13T19:31:24+00:00",
   "run_id": "49153680146",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 854,
   "episodes_pending_at_start": 12085,
-  "filled": 52,
+  "filled": 57,
   "failed": 53,
-  "remaining": 11980,
+  "remaining": 11975,
   "current_show": {
     "title": "Boruto بوروتو: الأجيال القادمة من ناروتو",
     "tmdb_tv": 70881,
     "plan": "plans/crunchyroll/boruto-naruto-next-generations.json"
   },
-  "attempted": 105,
+  "attempted": 110,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "70881 S1E223",
+    "episode": "70881 S1E228",
     "result": "filled",
-    "at": "2026-12-13T20:30:40+00:00"
-  }
+    "at": "2026-12-13T20:31:21+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-13T20:31:25+00:00"
 }
