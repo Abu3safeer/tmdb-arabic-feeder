@@ -1,24 +1,22 @@
 {
-  "started_at": "2026-12-13T00:11:23+00:00",
-  "run_id": "49044209097",
-  "state": "stopped_deadline",
-  "shows_pending": 926,
-  "episodes_pending_at_start": 13780,
-  "filled": 28,
-  "failed": 57,
-  "remaining": 13695,
+  "started_at": "2026-12-13T01:12:06+00:00",
+  "run_id": "49049755730",
+  "state": "running",
+  "shows_pending": 924,
+  "episodes_pending_at_start": 13695,
+  "filled": 0,
+  "failed": 15,
+  "remaining": 13680,
   "current_show": {
-    "title": "Samurai Champloo",
-    "tmdb_tv": 1063,
-    "plan": "plans/crunchyroll/samurai-champloo.json"
+    "title": "NieR:Automata Ver1.1a",
+    "tmdb_tv": 158373,
+    "plan": "plans/crunchyroll/nierautomata-ver11a.json"
   },
-  "attempted": 85,
+  "attempted": 15,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "1063 S1E18",
-    "result": "filled",
-    "at": "2026-12-13T01:11:27+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-13T01:11:30+00:00"
+    "episode": "158373 S1E22",
+    "result": "failed",
+    "at": "2026-12-13T01:26:49+00:00"
+  }
 }
