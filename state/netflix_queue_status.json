@@ -4,20 +4,20 @@
   "state": "running",
   "shows_pending": 1816,
   "episodes_pending_at_start": 24005,
-  "filled": 6,
+  "filled": 21,
   "failed": 54,
-  "remaining": 23945,
+  "remaining": 23930,
   "current_show": {
-    "title": "DOTA: Dragon's Blood",
-    "tmdb_tv": 118956,
-    "plan": "plans/netflix/dota-dragon-s-blood-80994336.json",
+    "title": "Vikings: Valhalla",
+    "tmdb_tv": 116135,
+    "plan": "plans/netflix/vikings-valhalla-81149450.json",
     "title_ar": ""
   },
-  "attempted": 60,
+  "attempted": 75,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "118956 S2E6",
+    "episode": "116135 S2E5",
     "result": "filled",
-    "at": "2026-12-13T23:23:35+00:00"
+    "at": "2026-12-13T23:25:49+00:00"
   }
 }
