@@ -1,23 +1,25 @@
 {
   "started_at": "2026-12-13T22:29:59+00:00",
   "run_id": "49172706909",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 1816,
   "episodes_pending_at_start": 24005,
-  "filled": 21,
-  "failed": 54,
-  "remaining": 23930,
+  "filled": 32,
+  "failed": 57,
+  "remaining": 23916,
   "current_show": {
-    "title": "Vikings: Valhalla",
-    "tmdb_tv": 116135,
-    "plan": "plans/netflix/vikings-valhalla-81149450.json",
+    "title": "Guardian: The Lonely and Great God",
+    "tmdb_tv": 67915,
+    "plan": "plans/netflix/guardian-the-lonely-and-great-god-81012510.json",
     "title_ar": ""
   },
-  "attempted": 75,
+  "attempted": 89,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "116135 S2E5",
-    "result": "filled",
-    "at": "2026-12-13T23:25:49+00:00"
-  }
+    "episode": "95594 S1E3",
+    "result": "failed",
+    "at": "2026-12-13T23:30:17+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-13T23:30:17+00:00"
 }
