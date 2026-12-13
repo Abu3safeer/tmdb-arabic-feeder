@@ -1,23 +1,25 @@
 {
   "started_at": "2026-12-13T08:17:03+00:00",
   "run_id": "49086160242",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 1846,
   "episodes_pending_at_start": 25520,
-  "filled": 69,
+  "filled": 70,
   "failed": 51,
-  "remaining": 25400,
+  "remaining": 25399,
   "current_show": {
     "title": "Virgin River",
     "tmdb_tv": 88324,
     "plan": "plans/netflix/virgin-river-80240027.json",
     "title_ar": ""
   },
-  "attempted": 120,
+  "attempted": 121,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "88324 S7E1",
+    "episode": "88324 S7E2",
     "result": "filled",
-    "at": "2026-12-13T09:16:58+00:00"
-  }
+    "at": "2026-12-13T09:17:19+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-13T09:17:23+00:00"
 }
