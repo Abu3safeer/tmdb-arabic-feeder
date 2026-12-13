@@ -5,18 +5,18 @@
   "shows_pending": 859,
   "episodes_pending_at_start": 12187,
   "filled": 0,
-  "failed": 30,
-  "remaining": 12157,
+  "failed": 45,
+  "remaining": 12142,
   "current_show": {
-    "title": "Unnamed Memory",
-    "tmdb_tv": 216272,
-    "plan": "plans/crunchyroll/unnamed-memory.json"
+    "title": "FLCL",
+    "tmdb_tv": 5895,
+    "plan": "plans/crunchyroll/flcl.json"
   },
-  "attempted": 30,
+  "attempted": 45,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "216272 S1E11",
+    "episode": "5895 S2E5",
     "result": "failed",
-    "at": "2026-12-13T19:00:02+00:00"
+    "at": "2026-12-13T19:14:44+00:00"
   }
 }
