@@ -4,20 +4,20 @@
   "state": "running",
   "shows_pending": 1854,
   "episodes_pending_at_start": 25977,
-  "filled": 0,
-  "failed": 45,
-  "remaining": 25932,
+  "filled": 6,
+  "failed": 54,
+  "remaining": 25917,
   "current_show": {
-    "title": "Younger",
-    "tmdb_tv": 62117,
-    "plan": "plans/netflix/younger-80031533.json",
+    "title": "Baki Hanma",
+    "tmdb_tv": 129600,
+    "plan": "plans/netflix/baki-hanma-81236338.json",
     "title_ar": ""
   },
-  "attempted": 45,
+  "attempted": 60,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "62117 S2E6",
-    "result": "failed",
-    "at": "2026-12-13T04:57:41+00:00"
+    "episode": "129600 S1E1",
+    "result": "filled",
+    "at": "2026-12-13T05:07:21+00:00"
   }
 }
