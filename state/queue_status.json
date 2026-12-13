@@ -1,22 +1,24 @@
 {
   "started_at": "2026-12-12T23:10:41+00:00",
   "run_id": "49038537145",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 928,
   "episodes_pending_at_start": 13901,
-  "filled": 69,
+  "filled": 70,
   "failed": 51,
-  "remaining": 13781,
+  "remaining": 13780,
   "current_show": {
     "title": "The Outcast",
     "tmdb_tv": 67063,
     "plan": "plans/crunchyroll/the-outcast.json"
   },
-  "attempted": 120,
+  "attempted": 121,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "67063 S1E6",
+    "episode": "67063 S1E7",
     "result": "filled",
-    "at": "2026-12-13T00:10:18+00:00"
-  }
+    "at": "2026-12-13T00:10:42+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-13T00:10:45+00:00"
 }
