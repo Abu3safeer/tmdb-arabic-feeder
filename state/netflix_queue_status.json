@@ -4,20 +4,20 @@
   "state": "running",
   "shows_pending": 1843,
   "episodes_pending_at_start": 25127,
-  "filled": 4,
+  "filled": 19,
   "failed": 56,
-  "remaining": 25067,
+  "remaining": 25052,
   "current_show": {
-    "title": "Sneaky Pete",
-    "tmdb_tv": 64199,
-    "plan": "plans/netflix/sneaky-pete-80095702.json",
+    "title": "Anne with an E",
+    "tmdb_tv": 70785,
+    "plan": "plans/netflix/anne-with-an-e-80136311.json",
     "title_ar": ""
   },
-  "attempted": 60,
+  "attempted": 75,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "64199 S3E8",
+    "episode": "70785 S2E3",
     "result": "filled",
-    "at": "2026-12-13T14:17:41+00:00"
+    "at": "2026-12-13T14:20:05+00:00"
   }
 }
