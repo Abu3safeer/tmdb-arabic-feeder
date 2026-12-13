@@ -1,23 +1,25 @@
 {
   "started_at": "2026-12-13T02:12:02+00:00",
   "run_id": "49055041495",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 1857,
   "episodes_pending_at_start": 26182,
-  "filled": 36,
+  "filled": 50,
   "failed": 54,
-  "remaining": 26092,
+  "remaining": 26078,
   "current_show": {
-    "title": "Killing Eve",
-    "tmdb_tv": 72750,
-    "plan": "plans/netflix/killing-eve-80177090.json",
+    "title": "Van Helsing",
+    "tmdb_tv": 65820,
+    "plan": "plans/netflix/van-helsing-80121349.json",
     "title_ar": ""
   },
-  "attempted": 90,
+  "attempted": 104,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "72750 S4E7",
+    "episode": "65820 S1E13",
     "result": "filled",
-    "at": "2026-12-13T03:10:00+00:00"
-  }
+    "at": "2026-12-13T03:11:59+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-13T03:12:02+00:00"
 }
