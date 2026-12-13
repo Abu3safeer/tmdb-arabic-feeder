@@ -1,22 +1,24 @@
 {
   "started_at": "2026-12-13T15:27:19+00:00",
   "run_id": "49127701754",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 869,
   "episodes_pending_at_start": 12417,
-  "filled": 0,
+  "filled": 5,
   "failed": 60,
-  "remaining": 12357,
+  "remaining": 12352,
   "current_show": {
-    "title": "The Faraway Paladin",
-    "tmdb_tv": 123525,
-    "plan": "plans/crunchyroll/the-faraway-paladin.json"
+    "title": "The Angel Next Door Spoils Me Rotten",
+    "tmdb_tv": 154743,
+    "plan": "plans/crunchyroll/the-angel-next-door-spoils-me-rotten.json"
   },
-  "attempted": 60,
+  "attempted": 65,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "123525 S1E3",
-    "result": "failed",
-    "at": "2026-12-13T16:26:23+00:00"
-  }
+    "episode": "154743 S1E5",
+    "result": "filled",
+    "at": "2026-12-13T16:27:19+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-13T16:27:22+00:00"
 }
