@@ -1,22 +1,24 @@
 {
   "started_at": "2026-12-13T20:32:21+00:00",
   "run_id": "49160129817",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 850,
   "episodes_pending_at_start": 11975,
-  "filled": 105,
-  "failed": 45,
-  "remaining": 11825,
+  "filled": 113,
+  "failed": 46,
+  "remaining": 11816,
   "current_show": {
-    "title": "My Love Story with Yamada-kun at Lv999",
-    "tmdb_tv": 208067,
-    "plan": "plans/crunchyroll/my-love-story-with-yamada-kun-at-lv999.json"
+    "title": "Summer Pockets",
+    "tmdb_tv": 271576,
+    "plan": "plans/crunchyroll/summer-pockets.json"
   },
-  "attempted": 150,
+  "attempted": 159,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "208067 S1E5",
-    "result": "filled",
-    "at": "2026-12-13T21:31:07+00:00"
-  }
+    "episode": "271576 S1E1",
+    "result": "failed",
+    "at": "2026-12-13T21:33:12+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-13T21:33:15+00:00"
 }
