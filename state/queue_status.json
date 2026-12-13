@@ -1,24 +1,22 @@
 {
-  "started_at": "2026-12-13T15:27:19+00:00",
-  "run_id": "49127701754",
-  "state": "stopped_deadline",
-  "shows_pending": 869,
-  "episodes_pending_at_start": 12417,
-  "filled": 5,
-  "failed": 60,
-  "remaining": 12352,
+  "started_at": "2026-12-13T16:28:02+00:00",
+  "run_id": "49134143255",
+  "state": "running",
+  "shows_pending": 868,
+  "episodes_pending_at_start": 12352,
+  "filled": 0,
+  "failed": 15,
+  "remaining": 12337,
   "current_show": {
-    "title": "The Angel Next Door Spoils Me Rotten",
-    "tmdb_tv": 154743,
-    "plan": "plans/crunchyroll/the-angel-next-door-spoils-me-rotten.json"
+    "title": "Star Detective Precure!",
+    "tmdb_tv": 306721,
+    "plan": "plans/crunchyroll/star-detective-precure.json"
   },
-  "attempted": 65,
+  "attempted": 15,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "154743 S1E5",
-    "result": "filled",
-    "at": "2026-12-13T16:27:19+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-13T16:27:22+00:00"
+    "episode": "306721 S1E36",
+    "result": "failed",
+    "at": "2026-12-13T16:42:49+00:00"
+  }
 }
