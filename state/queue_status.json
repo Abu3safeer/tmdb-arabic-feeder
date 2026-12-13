@@ -1,24 +1,22 @@
 {
-  "started_at": "2026-12-13T11:23:04+00:00",
-  "run_id": "49103386259",
-  "state": "stopped_deadline",
-  "shows_pending": 883,
-  "episodes_pending_at_start": 12735,
-  "filled": 1,
-  "failed": 61,
-  "remaining": 12673,
+  "started_at": "2026-12-13T12:23:53+00:00",
+  "run_id": "49109061982",
+  "state": "running",
+  "shows_pending": 880,
+  "episodes_pending_at_start": 12673,
+  "filled": 0,
+  "failed": 15,
+  "remaining": 12658,
   "current_show": {
-    "title": "mono",
-    "tmdb_tv": 249854,
-    "plan": "plans/crunchyroll/mono.json"
+    "title": "Cardfight!! Vanguard overDress",
+    "tmdb_tv": 106301,
+    "plan": "plans/crunchyroll/cardfight-vanguard-overdress.json"
   },
-  "attempted": 62,
+  "attempted": 15,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "99778 S1E9",
-    "result": "filled",
-    "at": "2026-12-13T12:23:10+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-13T12:23:13+00:00"
+    "episode": "106301 S2E3",
+    "result": "failed",
+    "at": "2026-12-13T12:38:37+00:00"
+  }
 }
