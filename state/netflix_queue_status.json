@@ -4,20 +4,20 @@
   "state": "running",
   "shows_pending": 1857,
   "episodes_pending_at_start": 26182,
-  "filled": 6,
+  "filled": 21,
   "failed": 54,
-  "remaining": 26122,
+  "remaining": 26107,
   "current_show": {
     "title": "Killing Eve",
     "tmdb_tv": 72750,
     "plan": "plans/netflix/killing-eve-80177090.json",
     "title_ar": ""
   },
-  "attempted": 60,
+  "attempted": 75,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "72750 S1E1",
+    "episode": "72750 S2E8",
     "result": "filled",
-    "at": "2026-12-13T03:05:35+00:00"
+    "at": "2026-12-13T03:07:53+00:00"
   }
 }
