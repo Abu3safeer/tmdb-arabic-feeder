@@ -47863,6 +47863,137 @@
       "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/241811/season/1/episode/2/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/241811?language=ar-SA title='ترجمة مسلسل تلفزيوني - Puniru Is a Kawaii Slime — The Movie Database (TMDB)' h2='Puniru Is a Kawaii Slime' forms=['search_form']\")",
       "updated_at": "2026-12-13T10:15:46+00:00",
       "permanent": true
+    },
+    "241811:1:3:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/241811/season/1/episode/3/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/241811?language=ar-SA title='ترجمة مسلسل تلفزيوني - Puniru Is a Kawaii Slime — The Movie Database (TMDB)' h2='Puniru Is a Kawaii Slime' forms=['search_form']\")",
+      "updated_at": "2026-12-13T10:16:51+00:00",
+      "permanent": true
+    },
+    "99084:1:5:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-13T10:16:56+00:00"
+    },
+    "99084:2:1:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-13T10:17:05+00:00"
+    },
+    "99084:2:2:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-13T10:17:13+00:00"
+    },
+    "99084:2:3:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-13T10:17:22+00:00"
+    },
+    "99084:2:4:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-13T10:17:30+00:00"
+    },
+    "99084:2:5:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-13T10:17:38+00:00"
+    },
+    "99084:2:6:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-13T10:17:47+00:00"
+    },
+    "99084:2:7:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-13T10:17:55+00:00"
+    },
+    "99084:2:8:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-13T10:18:04+00:00"
+    },
+    "99084:2:9:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-13T10:18:12+00:00"
+    },
+    "99084:2:10:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-13T10:18:20+00:00"
+    },
+    "99084:2:11:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-13T10:18:28+00:00"
+    },
+    "99084:2:12:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-13T10:18:36+00:00"
+    },
+    "77694:2:1:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/77694/season/2/episode/1/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/77694-uma-musume-pretty-derby?language=ar-SA title='ترجمة مسلسل تلفزيوني - Umamusume: Pretty Derby — The Movie Database (TMDB)' h2='Umamusume: Pretty Derby' forms=['search_form']\")",
+      "updated_at": "2026-12-13T10:19:36+00:00",
+      "permanent": true
     }
   }
 }
