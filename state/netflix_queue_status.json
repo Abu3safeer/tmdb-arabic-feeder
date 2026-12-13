@@ -1,25 +1,23 @@
 {
-  "started_at": "2026-12-13T21:29:01+00:00",
-  "run_id": "49166238027",
-  "state": "stopped_deadline",
-  "shows_pending": 1819,
-  "episodes_pending_at_start": 24093,
-  "filled": 31,
-  "failed": 57,
-  "remaining": 24005,
+  "started_at": "2026-12-13T22:29:59+00:00",
+  "run_id": "49172706909",
+  "state": "running",
+  "shows_pending": 1816,
+  "episodes_pending_at_start": 24005,
+  "filled": 0,
+  "failed": 15,
+  "remaining": 23990,
   "current_show": {
-    "title": "DOTA: Dragon's Blood",
-    "tmdb_tv": 118956,
-    "plan": "plans/netflix/dota-dragon-s-blood-80994336.json",
+    "title": "Grace and Frankie",
+    "tmdb_tv": 62320,
+    "plan": "plans/netflix/grace-and-frankie-80017537.json",
     "title_ar": ""
   },
-  "attempted": 88,
+  "attempted": 15,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "118956 S1E8",
-    "result": "filled",
-    "at": "2026-12-13T22:29:11+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-13T22:29:14+00:00"
+    "episode": "62320 S7E6",
+    "result": "failed",
+    "at": "2026-12-13T22:44:44+00:00"
+  }
 }
