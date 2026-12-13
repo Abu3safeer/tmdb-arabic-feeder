@@ -1,24 +1,22 @@
 {
-  "started_at": "2026-12-13T09:20:14+00:00",
-  "run_id": "49091956632",
-  "state": "stopped_deadline",
-  "shows_pending": 890,
-  "episodes_pending_at_start": 12903,
-  "filled": 52,
-  "failed": 54,
-  "remaining": 12797,
+  "started_at": "2026-12-13T10:21:50+00:00",
+  "run_id": "49097693322",
+  "state": "running",
+  "shows_pending": 884,
+  "episodes_pending_at_start": 12797,
+  "filled": 0,
+  "failed": 15,
+  "remaining": 12782,
   "current_show": {
-    "title": "Umamusume: Pretty Derby",
-    "tmdb_tv": 77694,
-    "plan": "plans/crunchyroll/umamusume-pretty-derby.json"
+    "title": "As a Reincarnated Aristocrat, I'll Use My Appraisal Skill to Rise in the World",
+    "tmdb_tv": 237150,
+    "plan": "plans/crunchyroll/as-a-reincarnated-aristocrat-ill-use-my-appraisal-skill-to-rise-in-the-world.json"
   },
-  "attempted": 106,
+  "attempted": 15,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "77694 S2E2",
+    "episode": "237150 S1E25",
     "result": "failed",
-    "at": "2026-12-13T10:20:41+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-13T10:20:44+00:00"
+    "at": "2026-12-13T10:36:29+00:00"
+  }
 }
