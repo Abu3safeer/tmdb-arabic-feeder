@@ -1,22 +1,24 @@
 {
   "started_at": "2026-12-13T00:11:23+00:00",
   "run_id": "49044209097",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 926,
   "episodes_pending_at_start": 13780,
-  "filled": 18,
+  "filled": 28,
   "failed": 57,
-  "remaining": 13705,
+  "remaining": 13695,
   "current_show": {
     "title": "Samurai Champloo",
     "tmdb_tv": 1063,
     "plan": "plans/crunchyroll/samurai-champloo.json"
   },
-  "attempted": 75,
+  "attempted": 85,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "1063 S1E8",
+    "episode": "1063 S1E18",
     "result": "filled",
-    "at": "2026-12-13T01:09:57+00:00"
-  }
+    "at": "2026-12-13T01:11:27+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-13T01:11:30+00:00"
 }
