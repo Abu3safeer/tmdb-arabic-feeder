@@ -1,23 +1,25 @@
 {
   "started_at": "2026-12-13T21:29:01+00:00",
   "run_id": "49166238027",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 1819,
   "episodes_pending_at_start": 24093,
-  "filled": 21,
-  "failed": 54,
-  "remaining": 24018,
+  "filled": 31,
+  "failed": 57,
+  "remaining": 24005,
   "current_show": {
-    "title": "The Seven Deadly Sins: Four Knights of the Apocalypse",
-    "tmdb_tv": 218843,
-    "plan": "plans/netflix/the-seven-deadly-sins-four-knights-of-the-apocalypse-81562396.json",
+    "title": "DOTA: Dragon's Blood",
+    "tmdb_tv": 118956,
+    "plan": "plans/netflix/dota-dragon-s-blood-80994336.json",
     "title_ar": ""
   },
-  "attempted": 75,
+  "attempted": 88,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "218843 S1E34",
+    "episode": "118956 S1E8",
     "result": "filled",
-    "at": "2026-12-13T22:24:32+00:00"
-  }
+    "at": "2026-12-13T22:29:11+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-13T22:29:14+00:00"
 }
