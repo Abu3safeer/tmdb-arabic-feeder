@@ -1,22 +1,24 @@
 {
   "started_at": "2026-12-13T02:12:56+00:00",
   "run_id": "49055106369",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 920,
   "episodes_pending_at_start": 13601,
-  "filled": 53,
+  "filled": 58,
   "failed": 52,
-  "remaining": 13496,
+  "remaining": 13491,
   "current_show": {
     "title": "Saga of Tanya the Evil",
     "tmdb_tv": 69346,
     "plan": "plans/crunchyroll/saga-of-tanya-the-evil.json"
   },
-  "attempted": 105,
+  "attempted": 110,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "69346 S2E4",
+    "episode": "69346 S2E9",
     "result": "filled",
-    "at": "2026-12-13T03:12:10+00:00"
-  }
+    "at": "2026-12-13T03:12:59+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-13T03:13:02+00:00"
 }
