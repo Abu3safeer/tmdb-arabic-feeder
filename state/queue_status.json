@@ -1,22 +1,24 @@
 {
   "started_at": "2026-12-13T18:30:29+00:00",
   "run_id": "49147154228",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 859,
   "episodes_pending_at_start": 12187,
-  "filled": 41,
-  "failed": 49,
-  "remaining": 12097,
+  "filled": 48,
+  "failed": 54,
+  "remaining": 12085,
   "current_show": {
-    "title": "Mobile Suit Gundam",
-    "tmdb_tv": 21731,
-    "plan": "plans/crunchyroll/mobile-suit-gundam.json"
+    "title": "The Saint's Magic Power is Omnipotent",
+    "tmdb_tv": 115236,
+    "plan": "plans/crunchyroll/the-saints-magic-power-is-omnipotent.json"
   },
-  "attempted": 90,
+  "attempted": 102,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "21731 S1E36",
-    "result": "filled",
-    "at": "2026-12-13T19:24:45+00:00"
-  }
+    "episode": "115236 S1E2",
+    "result": "failed",
+    "at": "2026-12-13T19:30:42+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-13T19:30:46+00:00"
 }
