@@ -1,25 +1,23 @@
 {
-  "started_at": "2026-12-13T15:24:01+00:00",
-  "run_id": "49127343465",
-  "state": "stopped_deadline",
-  "shows_pending": 1837,
-  "episodes_pending_at_start": 24936,
-  "filled": 63,
-  "failed": 52,
-  "remaining": 24821,
+  "started_at": "2026-12-13T16:24:48+00:00",
+  "run_id": "49133792133",
+  "state": "running",
+  "shows_pending": 1835,
+  "episodes_pending_at_start": 24821,
+  "filled": 0,
+  "failed": 15,
+  "remaining": 24806,
   "current_show": {
-    "title": "Grizzy and the Lemmings",
-    "tmdb_tv": 74415,
-    "plan": "plans/netflix/grizzy-and-the-lemmings-81154166.json",
+    "title": "Heartland",
+    "tmdb_tv": 14929,
+    "plan": "plans/netflix/heartland-70171946.json",
     "title_ar": ""
   },
-  "attempted": 115,
+  "attempted": 15,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "74415 S1E68",
-    "result": "filled",
-    "at": "2026-12-13T16:24:01+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-13T16:24:04+00:00"
+    "episode": "14929 S10E18",
+    "result": "failed",
+    "at": "2026-12-13T16:39:38+00:00"
+  }
 }
