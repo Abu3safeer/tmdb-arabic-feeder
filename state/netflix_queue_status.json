@@ -1,25 +1,23 @@
 {
-  "started_at": "2026-12-13T03:12:44+00:00",
-  "run_id": "49060291205",
-  "state": "stopped_deadline",
+  "started_at": "2026-12-13T04:13:28+00:00",
+  "run_id": "49065458217",
+  "state": "running",
   "shows_pending": 1854,
-  "episodes_pending_at_start": 26078,
-  "filled": 47,
-  "failed": 54,
-  "remaining": 25977,
+  "episodes_pending_at_start": 25977,
+  "filled": 0,
+  "failed": 15,
+  "remaining": 25962,
   "current_show": {
-    "title": "Van Helsing",
-    "tmdb_tv": 65820,
-    "plan": "plans/netflix/van-helsing-80121349.json",
+    "title": "Heartland",
+    "tmdb_tv": 14929,
+    "plan": "plans/netflix/heartland-70171946.json",
     "title_ar": ""
   },
-  "attempted": 101,
+  "attempted": 15,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "65820 S5E8",
-    "result": "filled",
-    "at": "2026-12-13T04:12:45+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-13T04:12:48+00:00"
+    "episode": "14929 S8E18",
+    "result": "failed",
+    "at": "2026-12-13T04:28:16+00:00"
+  }
 }
