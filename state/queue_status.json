@@ -4,19 +4,19 @@
   "state": "running",
   "shows_pending": 850,
   "episodes_pending_at_start": 11975,
-  "filled": 63,
-  "failed": 42,
-  "remaining": 11870,
+  "filled": 76,
+  "failed": 44,
+  "remaining": 11855,
   "current_show": {
-    "title": "Boruto بوروتو: الأجيال القادمة من ناروتو",
-    "tmdb_tv": 70881,
-    "plan": "plans/crunchyroll/boruto-naruto-next-generations.json"
+    "title": "The Fire Hunter",
+    "tmdb_tv": 156688,
+    "plan": "plans/crunchyroll/the-fire-hunter.json"
   },
-  "attempted": 105,
+  "attempted": 120,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "70881 S1E291",
-    "result": "filled",
-    "at": "2026-12-13T21:22:13+00:00"
+    "episode": "156688 S1E2",
+    "result": "failed",
+    "at": "2026-12-13T21:26:01+00:00"
   }
 }
