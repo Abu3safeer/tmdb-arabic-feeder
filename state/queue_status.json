@@ -1,24 +1,22 @@
 {
-  "started_at": "2026-12-13T20:32:21+00:00",
-  "run_id": "49160129817",
-  "state": "stopped_deadline",
-  "shows_pending": 850,
-  "episodes_pending_at_start": 11975,
-  "filled": 113,
-  "failed": 46,
-  "remaining": 11816,
+  "started_at": "2026-12-13T21:33:54+00:00",
+  "run_id": "49166766711",
+  "state": "running",
+  "shows_pending": 845,
+  "episodes_pending_at_start": 11816,
+  "filled": 0,
+  "failed": 15,
+  "remaining": 11801,
   "current_show": {
-    "title": "Summer Pockets",
-    "tmdb_tv": 271576,
-    "plan": "plans/crunchyroll/summer-pockets.json"
+    "title": "Unnamed Memory",
+    "tmdb_tv": 216272,
+    "plan": "plans/crunchyroll/unnamed-memory.json"
   },
-  "attempted": 159,
+  "attempted": 15,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "271576 S1E1",
+    "episode": "216272 S1E19",
     "result": "failed",
-    "at": "2026-12-13T21:33:12+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-13T21:33:15+00:00"
+    "at": "2026-12-13T21:48:37+00:00"
+  }
 }
