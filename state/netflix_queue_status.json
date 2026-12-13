@@ -4,20 +4,20 @@
   "state": "running",
   "shows_pending": 1854,
   "episodes_pending_at_start": 25977,
-  "filled": 6,
+  "filled": 21,
   "failed": 54,
-  "remaining": 25917,
+  "remaining": 25902,
   "current_show": {
     "title": "Baki Hanma",
     "tmdb_tv": 129600,
     "plan": "plans/netflix/baki-hanma-81236338.json",
     "title_ar": ""
   },
-  "attempted": 60,
+  "attempted": 75,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "129600 S1E1",
+    "episode": "129600 S2E4",
     "result": "filled",
-    "at": "2026-12-13T05:07:21+00:00"
+    "at": "2026-12-13T05:09:44+00:00"
   }
 }
