@@ -4,19 +4,19 @@
   "state": "running",
   "shows_pending": 874,
   "episodes_pending_at_start": 12519,
-  "filled": 13,
+  "filled": 28,
   "failed": 47,
-  "remaining": 12459,
+  "remaining": 12444,
   "current_show": {
     "title": "Ace Attorney",
     "tmdb_tv": 66103,
     "plan": "plans/crunchyroll/ace-attorney.json"
   },
-  "attempted": 60,
+  "attempted": 75,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "66103 S1E1",
+    "episode": "66103 S2E3",
     "result": "filled",
-    "at": "2026-12-13T15:14:22+00:00"
+    "at": "2026-12-13T15:16:40+00:00"
   }
 }
