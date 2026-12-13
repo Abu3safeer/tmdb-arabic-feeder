@@ -1,24 +1,22 @@
 {
-  "started_at": "2026-12-13T05:15:08+00:00",
-  "run_id": "49070633081",
-  "state": "stopped_deadline",
-  "shows_pending": 908,
-  "episodes_pending_at_start": 13309,
-  "filled": 39,
-  "failed": 56,
-  "remaining": 13214,
+  "started_at": "2026-12-13T06:16:26+00:00",
+  "run_id": "49075746932",
+  "state": "running",
+  "shows_pending": 904,
+  "episodes_pending_at_start": 13214,
+  "filled": 0,
+  "failed": 15,
+  "remaining": 13199,
   "current_show": {
-    "title": "Horimiya",
-    "tmdb_tv": 110070,
-    "plan": "plans/crunchyroll/horimiya.json"
+    "title": "Free!",
+    "tmdb_tv": 61456,
+    "plan": "plans/crunchyroll/free.json"
   },
-  "attempted": 95,
+  "attempted": 15,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "110070 S1E1",
+    "episode": "61456 S3E5",
     "result": "failed",
-    "at": "2026-12-13T06:15:39+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-13T06:15:42+00:00"
+    "at": "2026-12-13T06:31:14+00:00"
+  }
 }
