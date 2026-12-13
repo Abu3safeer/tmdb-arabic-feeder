@@ -1,25 +1,23 @@
 {
-  "started_at": "2026-12-13T06:15:14+00:00",
-  "run_id": "49075618475",
-  "state": "stopped_deadline",
+  "started_at": "2026-12-13T07:16:21+00:00",
+  "run_id": "49080838512",
+  "state": "running",
   "shows_pending": 1849,
-  "episodes_pending_at_start": 25760,
-  "filled": 69,
-  "failed": 51,
-  "remaining": 25640,
+  "episodes_pending_at_start": 25640,
+  "filled": 0,
+  "failed": 15,
+  "remaining": 25625,
   "current_show": {
-    "title": "The Thundermans",
-    "tmdb_tv": 58981,
-    "plan": "plans/netflix/the-thundermans-81186615.json",
+    "title": "Heartland",
+    "tmdb_tv": 14929,
+    "plan": "plans/netflix/heartland-70171946.json",
     "title_ar": ""
   },
-  "attempted": 120,
+  "attempted": 15,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "58981 S4E21",
-    "result": "filled",
-    "at": "2026-12-13T07:15:14+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-13T07:15:19+00:00"
+    "episode": "14929 S9E9",
+    "result": "failed",
+    "at": "2026-12-13T07:31:08+00:00"
+  }
 }
