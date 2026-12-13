@@ -1,23 +1,25 @@
 {
   "started_at": "2026-12-13T19:27:29+00:00",
   "run_id": "49153218353",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 1827,
   "episodes_pending_at_start": 24411,
-  "filled": 103,
+  "filled": 105,
   "failed": 47,
-  "remaining": 24261,
+  "remaining": 24259,
   "current_show": {
     "title": "The Sinner",
     "tmdb_tv": 39852,
     "plan": "plans/netflix/the-sinner-80175802.json",
     "title_ar": ""
   },
-  "attempted": 150,
+  "attempted": 152,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "39852 S1E2",
+    "episode": "39852 S1E4",
     "result": "filled",
-    "at": "2026-12-13T20:27:06+00:00"
-  }
+    "at": "2026-12-13T20:27:27+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-13T20:27:30+00:00"
 }
