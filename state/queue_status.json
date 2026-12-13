@@ -1,22 +1,24 @@
 {
   "started_at": "2026-12-13T12:23:53+00:00",
   "run_id": "49109061982",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 880,
   "episodes_pending_at_start": 12673,
-  "filled": 3,
-  "failed": 57,
-  "remaining": 12613,
+  "filled": 11,
+  "failed": 60,
+  "remaining": 12601,
   "current_show": {
-    "title": "mono",
-    "tmdb_tv": 249854,
-    "plan": "plans/crunchyroll/mono.json"
+    "title": "ZOMBIE LAND SAGA",
+    "tmdb_tv": 82822,
+    "plan": "plans/crunchyroll/zombie-land-saga.json"
   },
-  "attempted": 60,
+  "attempted": 72,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "249854 S1E3",
-    "result": "filled",
-    "at": "2026-12-13T13:19:57+00:00"
-  }
+    "episode": "79166 S2E3",
+    "result": "failed",
+    "at": "2026-12-13T13:24:32+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-13T13:24:32+00:00"
 }
