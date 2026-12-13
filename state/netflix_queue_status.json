@@ -4,20 +4,20 @@
   "state": "running",
   "shows_pending": 1857,
   "episodes_pending_at_start": 26182,
-  "filled": 0,
-  "failed": 45,
-  "remaining": 26137,
+  "filled": 6,
+  "failed": 54,
+  "remaining": 26122,
   "current_show": {
-    "title": "Younger",
-    "tmdb_tv": 62117,
-    "plan": "plans/netflix/younger-80031533.json",
+    "title": "Killing Eve",
+    "tmdb_tv": 72750,
+    "plan": "plans/netflix/killing-eve-80177090.json",
     "title_ar": ""
   },
-  "attempted": 45,
+  "attempted": 60,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "62117 S1E12",
-    "result": "failed",
-    "at": "2026-12-13T02:56:00+00:00"
+    "episode": "72750 S1E1",
+    "result": "filled",
+    "at": "2026-12-13T03:05:35+00:00"
   }
 }
