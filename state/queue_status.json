@@ -4,19 +4,19 @@
   "state": "running",
   "shows_pending": 878,
   "episodes_pending_at_start": 12601,
-  "filled": 0,
-  "failed": 45,
-  "remaining": 12556,
+  "filled": 4,
+  "failed": 56,
+  "remaining": 12541,
   "current_show": {
-    "title": "The Greatest Demon Lord Is Reborn as a Typical Nobody",
-    "tmdb_tv": 120155,
-    "plan": "plans/crunchyroll/the-greatest-demon-lord-is-reborn-as-a-typical-nobody.json"
+    "title": "ZOMBIE LAND SAGA",
+    "tmdb_tv": 82822,
+    "plan": "plans/crunchyroll/zombie-land-saga.json"
   },
-  "attempted": 45,
+  "attempted": 60,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "120155 S1E12",
-    "result": "failed",
-    "at": "2026-12-13T14:09:18+00:00"
+    "episode": "82822 S1E4",
+    "result": "filled",
+    "at": "2026-12-13T14:20:37+00:00"
   }
 }
