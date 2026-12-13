@@ -4,20 +4,20 @@
   "state": "running",
   "shows_pending": 1840,
   "episodes_pending_at_start": 25038,
-  "filled": 6,
+  "filled": 21,
   "failed": 54,
-  "remaining": 24978,
+  "remaining": 24963,
   "current_show": {
     "title": "Hospital Playlist",
     "tmdb_tv": 96102,
     "plan": "plans/netflix/hospital-playlist-81239224.json",
     "title_ar": ""
   },
-  "attempted": 60,
+  "attempted": 75,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "96102 S1E3",
+    "episode": "96102 S2E6",
     "result": "filled",
-    "at": "2026-12-13T15:16:55+00:00"
+    "at": "2026-12-13T15:19:13+00:00"
   }
 }
