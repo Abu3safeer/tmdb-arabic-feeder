@@ -4,20 +4,20 @@
   "state": "running",
   "shows_pending": 1827,
   "episodes_pending_at_start": 24411,
-  "filled": 0,
-  "failed": 30,
-  "remaining": 24381,
+  "filled": 1,
+  "failed": 44,
+  "remaining": 24366,
   "current_show": {
-    "title": "Chelsea",
-    "tmdb_tv": 66488,
-    "plan": "plans/netflix/chelsea-80049872.json",
+    "title": "The Smurfs",
+    "tmdb_tv": 123591,
+    "plan": "plans/netflix/the-smurfs-81330960.json",
     "title_ar": ""
   },
-  "attempted": 30,
+  "attempted": 45,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "66488 S2E28",
-    "result": "failed",
-    "at": "2026-12-13T19:56:42+00:00"
+    "episode": "123591 S1E44",
+    "result": "filled",
+    "at": "2026-12-13T20:10:25+00:00"
   }
 }
