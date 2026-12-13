@@ -1,24 +1,22 @@
 {
-  "started_at": "2026-12-13T07:17:20+00:00",
-  "run_id": "49080953018",
-  "state": "stopped_deadline",
-  "shows_pending": 900,
-  "episodes_pending_at_start": 13153,
-  "filled": 49,
-  "failed": 54,
-  "remaining": 13050,
+  "started_at": "2026-12-13T08:18:40+00:00",
+  "run_id": "49086304820",
+  "state": "running",
+  "shows_pending": 895,
+  "episodes_pending_at_start": 13050,
+  "filled": 0,
+  "failed": 15,
+  "remaining": 13035,
   "current_show": {
-    "title": "Demon Slayer: Kimetsu no Yaiba",
-    "tmdb_tv": 85937,
-    "plan": "plans/crunchyroll/demon-slayer-kimetsu-no-yaiba.json"
+    "title": "Digimon Ghost Game",
+    "tmdb_tv": 134843,
+    "plan": "plans/crunchyroll/digimon-ghost-game.json"
   },
-  "attempted": 103,
+  "attempted": 15,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "212963 S1E3",
+    "episode": "134843 S1E31",
     "result": "failed",
-    "at": "2026-12-13T08:17:58+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-13T08:17:58+00:00"
+    "at": "2026-12-13T08:33:26+00:00"
+  }
 }
