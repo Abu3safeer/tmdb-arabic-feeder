@@ -1,22 +1,24 @@
 {
   "started_at": "2026-12-13T10:21:50+00:00",
   "run_id": "49097693322",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 884,
   "episodes_pending_at_start": 12797,
   "filled": 0,
-  "failed": 60,
-  "remaining": 12737,
+  "failed": 62,
+  "remaining": 12735,
   "current_show": {
-    "title": "Gundam Build Fighters",
-    "tmdb_tv": 60667,
-    "plan": "plans/crunchyroll/gundam-build-fighters.json"
+    "title": "Tenchi Muyo! Ryo-Ohki",
+    "tmdb_tv": 43004,
+    "plan": "plans/crunchyroll/tenchi-muyo-ryo-ohki.json"
   },
-  "attempted": 60,
+  "attempted": 62,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "60667 S1E3",
+    "episode": "43004 S4E2",
     "result": "failed",
-    "at": "2026-12-13T11:20:09+00:00"
-  }
+    "at": "2026-12-13T11:22:19+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-13T11:22:22+00:00"
 }
