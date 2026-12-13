@@ -1,24 +1,22 @@
 {
-  "started_at": "2026-12-13T03:13:45+00:00",
-  "run_id": "49060376720",
-  "state": "stopped_deadline",
-  "shows_pending": 915,
-  "episodes_pending_at_start": 13491,
-  "filled": 39,
-  "failed": 55,
-  "remaining": 13397,
+  "started_at": "2026-12-13T04:14:31+00:00",
+  "run_id": "49065545750",
+  "state": "running",
+  "shows_pending": 910,
+  "episodes_pending_at_start": 13397,
+  "filled": 0,
+  "failed": 15,
+  "remaining": 13382,
   "current_show": {
-    "title": "SHADOWS HOUSE",
-    "tmdb_tv": 111576,
-    "plan": "plans/crunchyroll/shadows-house.json"
+    "title": "The Duke of Death and His Maid",
+    "tmdb_tv": 117992,
+    "plan": "plans/crunchyroll/the-duke-of-death-and-his-maid.json"
   },
-  "attempted": 94,
+  "attempted": 15,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "115694 S1E3",
+    "episode": "117992 S1E24",
     "result": "failed",
-    "at": "2026-12-13T04:13:49+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-13T04:13:49+00:00"
+    "at": "2026-12-13T04:29:15+00:00"
+  }
 }
