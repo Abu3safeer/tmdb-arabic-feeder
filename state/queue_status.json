@@ -4,19 +4,19 @@
   "state": "running",
   "shows_pending": 915,
   "episodes_pending_at_start": 13491,
-  "filled": 26,
-  "failed": 49,
-  "remaining": 13416,
+  "filled": 39,
+  "failed": 51,
+  "remaining": 13401,
   "current_show": {
-    "title": "Knights of Sidonia",
-    "tmdb_tv": 60831,
-    "plan": "plans/crunchyroll/knights-of-sidonia.json"
+    "title": "Scar-red Rider XechS",
+    "tmdb_tv": 107208,
+    "plan": "plans/crunchyroll/scar-red-rider-xechs.json"
   },
-  "attempted": 75,
+  "attempted": 90,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "60831 S1E11",
-    "result": "filled",
-    "at": "2026-12-13T04:05:55+00:00"
+    "episode": "107208 S1E2",
+    "result": "failed",
+    "at": "2026-12-13T04:09:48+00:00"
   }
 }
