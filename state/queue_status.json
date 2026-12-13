@@ -4,19 +4,19 @@
   "state": "running",
   "shows_pending": 915,
   "episodes_pending_at_start": 13491,
-  "filled": 11,
+  "filled": 26,
   "failed": 49,
-  "remaining": 13431,
+  "remaining": 13416,
   "current_show": {
-    "title": "BOCCHI THE ROCK!",
-    "tmdb_tv": 119100,
-    "plan": "plans/crunchyroll/bocchi-the-rock.json"
+    "title": "Knights of Sidonia",
+    "tmdb_tv": 60831,
+    "plan": "plans/crunchyroll/knights-of-sidonia.json"
   },
-  "attempted": 60,
+  "attempted": 75,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "119100 S1E8",
+    "episode": "60831 S1E11",
     "result": "filled",
-    "at": "2026-12-13T04:03:33+00:00"
+    "at": "2026-12-13T04:05:55+00:00"
   }
 }
