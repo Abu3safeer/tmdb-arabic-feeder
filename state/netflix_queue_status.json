@@ -1,23 +1,25 @@
 {
   "started_at": "2026-12-13T03:12:44+00:00",
   "run_id": "49060291205",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 1854,
   "episodes_pending_at_start": 26078,
-  "filled": 36,
+  "filled": 47,
   "failed": 54,
-  "remaining": 25988,
+  "remaining": 25977,
   "current_show": {
     "title": "Van Helsing",
     "tmdb_tv": 65820,
     "plan": "plans/netflix/van-helsing-80121349.json",
     "title_ar": ""
   },
-  "attempted": 90,
+  "attempted": 101,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "65820 S4E10",
+    "episode": "65820 S5E8",
     "result": "filled",
-    "at": "2026-12-13T04:11:07+00:00"
-  }
+    "at": "2026-12-13T04:12:45+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-13T04:12:48+00:00"
 }
