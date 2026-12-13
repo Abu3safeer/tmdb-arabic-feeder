@@ -4,20 +4,20 @@
   "state": "running",
   "shows_pending": 1843,
   "episodes_pending_at_start": 25127,
-  "filled": 0,
-  "failed": 45,
-  "remaining": 25082,
+  "filled": 4,
+  "failed": 56,
+  "remaining": 25067,
   "current_show": {
-    "title": "Chelsea",
-    "tmdb_tv": 66488,
-    "plan": "plans/netflix/chelsea-80049872.json",
+    "title": "Sneaky Pete",
+    "tmdb_tv": 64199,
+    "plan": "plans/netflix/sneaky-pete-80095702.json",
     "title_ar": ""
   },
-  "attempted": 45,
+  "attempted": 60,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "66488 S2E10",
-    "result": "failed",
-    "at": "2026-12-13T14:06:19+00:00"
+    "episode": "64199 S3E8",
+    "result": "filled",
+    "at": "2026-12-13T14:17:41+00:00"
   }
 }
