@@ -1,23 +1,25 @@
 {
   "started_at": "2026-12-13T00:10:01+00:00",
   "run_id": "49044077315",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 1863,
   "episodes_pending_at_start": 26442,
-  "filled": 70,
+  "filled": 75,
   "failed": 50,
-  "remaining": 26322,
+  "remaining": 26317,
   "current_show": {
     "title": "Avatar: The Last Airbender",
     "tmdb_tv": 246,
     "plan": "plans/netflix/avatar-the-last-airbender-70142405.json",
     "title_ar": ""
   },
-  "attempted": 120,
+  "attempted": 125,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "246 S3E11",
+    "episode": "246 S3E16",
     "result": "filled",
-    "at": "2026-12-13T01:09:06+00:00"
-  }
+    "at": "2026-12-13T01:10:00+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-13T01:10:03+00:00"
 }
