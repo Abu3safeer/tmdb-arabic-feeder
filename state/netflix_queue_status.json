@@ -4,20 +4,20 @@
   "state": "running",
   "shows_pending": 1849,
   "episodes_pending_at_start": 25760,
-  "filled": 0,
-  "failed": 45,
-  "remaining": 25715,
+  "filled": 9,
+  "failed": 51,
+  "remaining": 25700,
   "current_show": {
-    "title": "Younger",
-    "tmdb_tv": 62117,
-    "plan": "plans/netflix/younger-80031533.json",
+    "title": "The Thundermans",
+    "tmdb_tv": 58981,
+    "plan": "plans/netflix/the-thundermans-81186615.json",
     "title_ar": ""
   },
-  "attempted": 45,
+  "attempted": 60,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "62117 S2E12",
-    "result": "failed",
-    "at": "2026-12-13T06:59:21+00:00"
+    "episode": "58981 S2E8",
+    "result": "filled",
+    "at": "2026-12-13T07:06:30+00:00"
   }
 }
