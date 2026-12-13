@@ -4,19 +4,19 @@
   "state": "running",
   "shows_pending": 908,
   "episodes_pending_at_start": 13309,
-  "filled": 0,
-  "failed": 45,
-  "remaining": 13264,
+  "filled": 8,
+  "failed": 52,
+  "remaining": 13249,
   "current_show": {
-    "title": "Shikimori's Not Just a Cutie",
-    "tmdb_tv": 115694,
-    "plan": "plans/crunchyroll/shikimoris-not-just-a-cutie.json"
+    "title": "The Elusive Samurai",
+    "tmdb_tv": 222623,
+    "plan": "plans/crunchyroll/the-elusive-samurai.json"
   },
-  "attempted": 45,
+  "attempted": 60,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "115694 S1E8",
-    "result": "failed",
-    "at": "2026-12-13T05:59:08+00:00"
+    "episode": "222623 S1E2",
+    "result": "filled",
+    "at": "2026-12-13T06:07:04+00:00"
   }
 }
