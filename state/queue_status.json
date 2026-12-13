@@ -4,19 +4,19 @@
   "state": "running",
   "shows_pending": 915,
   "episodes_pending_at_start": 13491,
-  "filled": 0,
-  "failed": 45,
-  "remaining": 13446,
+  "filled": 11,
+  "failed": 49,
+  "remaining": 13431,
   "current_show": {
-    "title": "Spice and Wolf: MERCHANT MEETS THE WISE WOLF",
-    "tmdb_tv": 229676,
-    "plan": "plans/crunchyroll/spice-and-wolf-merchant-meets-the-wise-wolf.json"
+    "title": "BOCCHI THE ROCK!",
+    "tmdb_tv": 119100,
+    "plan": "plans/crunchyroll/bocchi-the-rock.json"
   },
-  "attempted": 45,
+  "attempted": 60,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "229676 S1E5",
-    "result": "failed",
-    "at": "2026-12-13T03:58:01+00:00"
+    "episode": "119100 S1E8",
+    "result": "filled",
+    "at": "2026-12-13T04:03:33+00:00"
   }
 }
