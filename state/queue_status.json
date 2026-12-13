@@ -1,22 +1,24 @@
 {
   "started_at": "2026-12-13T01:12:06+00:00",
   "run_id": "49049755730",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 924,
   "episodes_pending_at_start": 13695,
-  "filled": 34,
+  "filled": 38,
   "failed": 56,
-  "remaining": 13605,
+  "remaining": 13601,
   "current_show": {
     "title": "The 100 Girlfriends Who Really, Really, Really, Really, REALLY Love You",
     "tmdb_tv": 223564,
     "plan": "plans/crunchyroll/the-100-girlfriends-who-really-really-really-really-really-love-you.json"
   },
-  "attempted": 90,
+  "attempted": 94,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "223564 S1E27",
+    "episode": "223564 S1E31",
     "result": "filled",
-    "at": "2026-12-13T02:11:34+00:00"
-  }
+    "at": "2026-12-13T02:12:09+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-13T02:12:12+00:00"
 }
