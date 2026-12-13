@@ -4,19 +4,19 @@
   "state": "running",
   "shows_pending": 895,
   "episodes_pending_at_start": 13050,
-  "filled": 5,
-  "failed": 40,
-  "remaining": 13005,
+  "filled": 19,
+  "failed": 41,
+  "remaining": 12990,
   "current_show": {
-    "title": "Demon Slayer: Kimetsu no Yaiba",
-    "tmdb_tv": 85937,
-    "plan": "plans/crunchyroll/demon-slayer-kimetsu-no-yaiba.json"
+    "title": "Arknights",
+    "tmdb_tv": 137065,
+    "plan": "plans/crunchyroll/arknights.json"
   },
-  "attempted": 45,
+  "attempted": 60,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "85937 S4E5",
-    "result": "filled",
-    "at": "2026-12-13T08:58:31+00:00"
+    "episode": "137065 S1E1",
+    "result": "failed",
+    "at": "2026-12-13T09:01:23+00:00"
   }
 }
