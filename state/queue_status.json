@@ -4,19 +4,19 @@
   "state": "running",
   "shows_pending": 910,
   "episodes_pending_at_start": 13397,
-  "filled": 0,
-  "failed": 45,
-  "remaining": 13352,
+  "filled": 6,
+  "failed": 54,
+  "remaining": 13337,
   "current_show": {
-    "title": "As a Reincarnated Aristocrat, I'll Use My Appraisal Skill to Rise in the World",
-    "tmdb_tv": 237150,
-    "plan": "plans/crunchyroll/as-a-reincarnated-aristocrat-ill-use-my-appraisal-skill-to-rise-in-the-world.json"
+    "title": "MEGALOBOX",
+    "tmdb_tv": 77939,
+    "plan": "plans/crunchyroll/megalobox.json"
   },
-  "attempted": 45,
+  "attempted": 60,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "237150 S1E6",
-    "result": "failed",
-    "at": "2026-12-13T04:58:28+00:00"
+    "episode": "77939 S2E6",
+    "result": "filled",
+    "at": "2026-12-13T05:07:59+00:00"
   }
 }
