@@ -1,22 +1,24 @@
 {
   "started_at": "2026-12-13T05:15:08+00:00",
   "run_id": "49070633081",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 908,
   "episodes_pending_at_start": 13309,
-  "filled": 35,
-  "failed": 55,
-  "remaining": 13219,
+  "filled": 39,
+  "failed": 56,
+  "remaining": 13214,
   "current_show": {
-    "title": "Dragon Ball Super: Beerus",
-    "tmdb_tv": 312359,
-    "plan": "plans/crunchyroll/dragon-ball-super-beerus.json"
+    "title": "Horimiya",
+    "tmdb_tv": 110070,
+    "plan": "plans/crunchyroll/horimiya.json"
   },
-  "attempted": 90,
+  "attempted": 95,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "312359 S1E5",
-    "result": "filled",
-    "at": "2026-12-13T06:14:02+00:00"
-  }
+    "episode": "110070 S1E1",
+    "result": "failed",
+    "at": "2026-12-13T06:15:39+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-13T06:15:42+00:00"
 }
