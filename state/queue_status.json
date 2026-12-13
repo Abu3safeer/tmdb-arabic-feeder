@@ -4,19 +4,19 @@
   "state": "running",
   "shows_pending": 924,
   "episodes_pending_at_start": 13695,
-  "filled": 0,
-  "failed": 45,
-  "remaining": 13650,
+  "filled": 4,
+  "failed": 56,
+  "remaining": 13635,
   "current_show": {
-    "title": "Raven of the Inner Palace",
-    "tmdb_tv": 153482,
-    "plan": "plans/crunchyroll/raven-of-the-inner-palace.json"
+    "title": "Samurai Champloo",
+    "tmdb_tv": 1063,
+    "plan": "plans/crunchyroll/samurai-champloo.json"
   },
-  "attempted": 45,
+  "attempted": 60,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "153482 S1E7",
-    "result": "failed",
-    "at": "2026-12-13T01:56:00+00:00"
+    "episode": "1063 S1E23",
+    "result": "filled",
+    "at": "2026-12-13T02:07:15+00:00"
   }
 }
