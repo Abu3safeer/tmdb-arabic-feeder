@@ -4,20 +4,20 @@
   "state": "running",
   "shows_pending": 1783,
   "episodes_pending_at_start": 22844,
-  "filled": 56,
-  "failed": 49,
-  "remaining": 22739,
+  "filled": 70,
+  "failed": 50,
+  "remaining": 22724,
   "current_show": {
-    "title": "Extraordinary Attorney Woo",
-    "tmdb_tv": 197067,
-    "plan": "plans/netflix/extraordinary-attorney-woo-81518991.json",
+    "title": "Lego Dreamzzz",
+    "tmdb_tv": 225320,
+    "plan": "plans/netflix/lego-dreamzzz-81628818.json",
     "title_ar": ""
   },
-  "attempted": 105,
+  "attempted": 120,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "197067 S1E2",
-    "result": "filled",
-    "at": "2026-12-14T09:35:27+00:00"
+    "episode": "225320 S1E1",
+    "result": "failed",
+    "at": "2026-12-14T09:38:21+00:00"
   }
 }
