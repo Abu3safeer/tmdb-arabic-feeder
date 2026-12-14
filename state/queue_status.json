@@ -1,24 +1,22 @@
 {
-  "started_at": "2026-12-14T00:36:31+00:00",
-  "run_id": "49186063540",
-  "state": "stopped_deadline",
-  "shows_pending": 832,
-  "episodes_pending_at_start": 11470,
-  "filled": 31,
-  "failed": 57,
-  "remaining": 11382,
+  "started_at": "2026-12-14T01:37:08+00:00",
+  "run_id": "49192843568",
+  "state": "running",
+  "shows_pending": 831,
+  "episodes_pending_at_start": 11382,
+  "filled": 0,
+  "failed": 15,
+  "remaining": 11367,
   "current_show": {
-    "title": "Dragon Raja",
-    "tmdb_tv": 107255,
-    "plan": "plans/crunchyroll/dragon-raja.json"
+    "title": "You and I Are Polar Opposites",
+    "tmdb_tv": 278043,
+    "plan": "plans/crunchyroll/you-and-i-are-polar-opposites.json"
   },
-  "attempted": 88,
+  "attempted": 15,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "107255 S2E20",
-    "result": "filled",
-    "at": "2026-12-14T01:36:31+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-14T01:36:34+00:00"
+    "episode": "278043 S1E24",
+    "result": "failed",
+    "at": "2026-12-14T01:51:51+00:00"
+  }
 }
