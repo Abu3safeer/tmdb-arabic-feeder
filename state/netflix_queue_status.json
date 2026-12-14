@@ -1,23 +1,25 @@
 {
   "started_at": "2026-12-14T20:54:16+00:00",
   "run_id": "49390154600",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 1753,
   "episodes_pending_at_start": 21810,
-  "filled": 17,
+  "filled": 18,
   "failed": 58,
-  "remaining": 21735,
+  "remaining": 21734,
   "current_show": {
     "title": "Reply 1988",
     "tmdb_tv": 64010,
     "plan": "plans/netflix/reply-1988-80188351.json",
     "title_ar": ""
   },
-  "attempted": 75,
+  "attempted": 76,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "64010 S1E15",
+    "episode": "64010 S1E16",
     "result": "filled",
-    "at": "2026-12-14T21:53:34+00:00"
-  }
+    "at": "2026-12-14T21:54:13+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-14T21:54:17+00:00"
 }
