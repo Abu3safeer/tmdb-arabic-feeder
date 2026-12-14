@@ -4,19 +4,19 @@
   "state": "running",
   "shows_pending": 760,
   "episodes_pending_at_start": 9868,
-  "filled": 0,
-  "failed": 45,
-  "remaining": 9823,
+  "filled": 14,
+  "failed": 46,
+  "remaining": 9808,
   "current_show": {
-    "title": "Tying the Knot with an Amagami Sister",
-    "tmdb_tv": 234910,
-    "plan": "plans/crunchyroll/tying-the-knot-with-an-amagami-sister.json"
+    "title": "NEW GAME!",
+    "tmdb_tv": 67012,
+    "plan": "plans/crunchyroll/new-game.json"
   },
-  "attempted": 45,
+  "attempted": 60,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "234910 S1E2",
-    "result": "failed",
-    "at": "2026-12-14T20:43:25+00:00"
+    "episode": "67012 S2E3",
+    "result": "filled",
+    "at": "2026-12-14T20:46:23+00:00"
   }
 }
