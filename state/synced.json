@@ -61131,6 +61131,41 @@
       "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/80713/season/2/episode/1/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/80713?language=ar-SA title='ترجمة مسلسل تلفزيوني - Drop Kick on My Devil!! — The Movie Database (TMDB)' h2='Drop Kick on My Devil!!' forms=['search_form']\")",
       "updated_at": "2026-12-14T04:34:29+00:00",
       "permanent": true
+    },
+    "80713:3:2:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/80713/season/3/episode/2/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/80713?language=ar-SA title='ترجمة مسلسل تلفزيوني - Drop Kick on My Devil!! — The Movie Database (TMDB)' h2='Drop Kick on My Devil!!' forms=['search_form']\")",
+      "updated_at": "2026-12-14T04:35:34+00:00",
+      "permanent": true
+    },
+    "80713:3:3:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/80713/season/3/episode/3/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/80713?language=ar-SA title='ترجمة مسلسل تلفزيوني - Drop Kick on My Devil!! — The Movie Database (TMDB)' h2='Drop Kick on My Devil!!' forms=['search_form']\")",
+      "updated_at": "2026-12-14T04:36:33+00:00",
+      "permanent": true
+    },
+    "95550:1:1:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound('https://www.themoviedb.org/tv/95550/season/1/episode/1/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/95550?language=ar-SA title=\\'ترجمة مسلسل تلفزيوني - SING \"YESTERDAY\" FOR ME — The Movie Database (TMDB)\\' h2=\\'SING \"YESTERDAY\" FOR ME\\' forms=[\\'search_form\\']')",
+      "updated_at": "2026-12-14T04:37:30+00:00",
+      "permanent": true
+    },
+    "95550:1:2:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound('https://www.themoviedb.org/tv/95550/season/1/episode/2/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/95550?language=ar-SA title=\\'ترجمة مسلسل تلفزيوني - SING \"YESTERDAY\" FOR ME — The Movie Database (TMDB)\\' h2=\\'SING \"YESTERDAY\" FOR ME\\' forms=[\\'search_form\\']')",
+      "updated_at": "2026-12-14T04:38:29+00:00",
+      "permanent": true
+    },
+    "95550:1:3:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound('https://www.themoviedb.org/tv/95550/season/1/episode/3/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/95550?language=ar-SA title=\\'ترجمة مسلسل تلفزيوني - SING \"YESTERDAY\" FOR ME — The Movie Database (TMDB)\\' h2=\\'SING \"YESTERDAY\" FOR ME\\' forms=[\\'search_form\\']')",
+      "updated_at": "2026-12-14T04:39:29+00:00",
+      "permanent": true
     }
   }
 }

@@ -1,22 +1,24 @@
 {
   "started_at": "2026-12-14T03:38:37+00:00",
   "run_id": "49206671904",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 826,
   "episodes_pending_at_start": 11216,
   "filled": 57,
-  "failed": 48,
-  "remaining": 11111,
+  "failed": 53,
+  "remaining": 11106,
   "current_show": {
-    "title": "Dropkick on My Devil!",
-    "tmdb_tv": 80713,
-    "plan": "plans/crunchyroll/dropkick-on-my-devil.json"
+    "title": "Let This Grieving Soul Retire",
+    "tmdb_tv": 258579,
+    "plan": "plans/crunchyroll/let-this-grieving-soul-retire.json"
   },
-  "attempted": 105,
+  "attempted": 110,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "80713 S2E1",
+    "episode": "95550 S1E3",
     "result": "failed",
-    "at": "2026-12-14T04:34:29+00:00"
-  }
+    "at": "2026-12-14T04:39:29+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-14T04:39:29+00:00"
 }
