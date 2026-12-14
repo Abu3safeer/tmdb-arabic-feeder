@@ -1,22 +1,24 @@
 {
   "started_at": "2026-12-14T13:51:22+00:00",
   "run_id": "49301563066",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 784,
   "episodes_pending_at_start": 10392,
-  "filled": 18,
+  "filled": 23,
   "failed": 57,
-  "remaining": 10317,
+  "remaining": 10312,
   "current_show": {
     "title": "The Count of Monte Cristo - Gankutsuou",
     "tmdb_tv": 9543,
     "plan": "plans/crunchyroll/the-count-of-monte-cristo---gankutsuou.json"
   },
-  "attempted": 75,
+  "attempted": 80,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "9543 S1E12",
+    "episode": "9543 S1E17",
     "result": "filled",
-    "at": "2026-12-14T14:50:33+00:00"
-  }
+    "at": "2026-12-14T14:51:21+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-14T14:51:25+00:00"
 }
