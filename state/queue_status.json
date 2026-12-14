@@ -1,22 +1,24 @@
 {
   "started_at": "2026-12-14T05:41:10+00:00",
   "run_id": "49221193979",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 817,
   "episodes_pending_at_start": 11020,
   "filled": 24,
-  "failed": 51,
-  "remaining": 10945,
+  "failed": 58,
+  "remaining": 10938,
   "current_show": {
-    "title": "By the Grace of the Gods",
-    "tmdb_tv": 102086,
-    "plan": "plans/crunchyroll/by-the-grace-of-the-gods.json"
+    "title": "takt op.Destiny",
+    "tmdb_tv": 121787,
+    "plan": "plans/crunchyroll/takt-opdestiny.json"
   },
-  "attempted": 75,
+  "attempted": 82,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "102086 S2E12",
-    "result": "filled",
-    "at": "2026-12-14T06:35:01+00:00"
-  }
+    "episode": "121787 S1E1",
+    "result": "failed",
+    "at": "2026-12-14T06:41:53+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-14T06:41:57+00:00"
 }
