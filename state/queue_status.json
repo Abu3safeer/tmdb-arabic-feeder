@@ -1,24 +1,22 @@
 {
-  "started_at": "2026-12-14T19:59:16+00:00",
-  "run_id": "49379066107",
-  "state": "stopped_deadline",
-  "shows_pending": 760,
-  "episodes_pending_at_start": 9868,
-  "filled": 23,
-  "failed": 58,
-  "remaining": 9787,
+  "started_at": "2026-12-14T21:00:24+00:00",
+  "run_id": "49391438551",
+  "state": "running",
+  "shows_pending": 753,
+  "episodes_pending_at_start": 9787,
+  "filled": 0,
+  "failed": 15,
+  "remaining": 9772,
   "current_show": {
-    "title": "BIRDIE WING -Golf Girls' Story-",
-    "tmdb_tv": 137390,
-    "plan": "plans/crunchyroll/birdie-wing--golf-girls-story-.json"
+    "title": "Burst Angel",
+    "tmdb_tv": 31701,
+    "plan": "plans/crunchyroll/burst-angel.json"
   },
-  "attempted": 81,
+  "attempted": 15,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "121702 S1E3",
+    "episode": "31701 S1E16",
     "result": "failed",
-    "at": "2026-12-14T20:59:36+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-14T20:59:36+00:00"
+    "at": "2026-12-14T21:15:10+00:00"
+  }
 }
