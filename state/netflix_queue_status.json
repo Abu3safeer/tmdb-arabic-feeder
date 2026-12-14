@@ -4,20 +4,20 @@
   "state": "running",
   "shows_pending": 1768,
   "episodes_pending_at_start": 22513,
-  "filled": 0,
-  "failed": 45,
-  "remaining": 22468,
+  "filled": 9,
+  "failed": 51,
+  "remaining": 22453,
   "current_show": {
-    "title": "The Upshaws",
-    "tmdb_tv": 121509,
-    "plan": "plans/netflix/the-upshaws-81028174.json",
+    "title": "The Boss Baby: Back in Business",
+    "tmdb_tv": 77606,
+    "plan": "plans/netflix/the-boss-baby-back-in-business-80178943.json",
     "title_ar": ""
   },
-  "attempted": 45,
+  "attempted": 60,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "121509 S1E9",
-    "result": "failed",
-    "at": "2026-12-14T12:27:42+00:00"
+    "episode": "77606 S3E8",
+    "result": "filled",
+    "at": "2026-12-14T12:34:48+00:00"
   }
 }
