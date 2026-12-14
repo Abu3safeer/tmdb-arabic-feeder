@@ -4,20 +4,20 @@
   "state": "running",
   "shows_pending": 1800,
   "episodes_pending_at_start": 23472,
-  "filled": 0,
-  "failed": 45,
-  "remaining": 23427,
+  "filled": 12,
+  "failed": 48,
+  "remaining": 23412,
   "current_show": {
-    "title": "Atlanta",
-    "tmdb_tv": 65495,
-    "plan": "plans/netflix/atlanta-80123779.json",
+    "title": "Danger Mouse",
+    "tmdb_tv": 64092,
+    "plan": "plans/netflix/danger-mouse-80045820.json",
     "title_ar": ""
   },
-  "attempted": 45,
+  "attempted": 60,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "65495 S1E9",
-    "result": "failed",
-    "at": "2026-12-14T04:18:56+00:00"
+    "episode": "64092 S1E43",
+    "result": "filled",
+    "at": "2026-12-14T04:23:31+00:00"
   }
 }
