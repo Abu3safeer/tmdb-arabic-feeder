@@ -4,19 +4,19 @@
   "state": "running",
   "shows_pending": 826,
   "episodes_pending_at_start": 11216,
-  "filled": 0,
-  "failed": 30,
-  "remaining": 11186,
+  "filled": 1,
+  "failed": 44,
+  "remaining": 11171,
   "current_show": {
-    "title": "MIX MEISEI STORY",
-    "tmdb_tv": 87456,
-    "plan": "plans/crunchyroll/mix-meisei-story.json"
+    "title": "Fairy Princess Minky Momo",
+    "tmdb_tv": 35871,
+    "plan": "plans/crunchyroll/fairy-princess-minky-momo.json"
   },
-  "attempted": 30,
+  "attempted": 45,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "87456 S2E17",
-    "result": "failed",
-    "at": "2026-12-14T04:08:12+00:00"
+    "episode": "35871 S1E51",
+    "result": "filled",
+    "at": "2026-12-14T04:22:04+00:00"
   }
 }
