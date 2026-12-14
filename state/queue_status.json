@@ -4,19 +4,19 @@
   "state": "running",
   "shows_pending": 832,
   "episodes_pending_at_start": 11470,
-  "filled": 6,
-  "failed": 54,
-  "remaining": 11410,
+  "filled": 18,
+  "failed": 57,
+  "remaining": 11395,
   "current_show": {
-    "title": "Dance Dance Danseur",
-    "tmdb_tv": 122826,
-    "plan": "plans/crunchyroll/dance-dance-danseur.json"
+    "title": "Dragon Raja",
+    "tmdb_tv": 107255,
+    "plan": "plans/crunchyroll/dragon-raja.json"
   },
-  "attempted": 60,
+  "attempted": 75,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "122826 S1E6",
+    "episode": "107255 S2E7",
     "result": "filled",
-    "at": "2026-12-14T01:30:04+00:00"
+    "at": "2026-12-14T01:34:46+00:00"
   }
 }
