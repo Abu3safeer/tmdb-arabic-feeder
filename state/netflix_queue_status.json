@@ -1,23 +1,25 @@
 {
   "started_at": "2026-12-14T12:44:27+00:00",
   "run_id": "49288993879",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 1767,
   "episodes_pending_at_start": 22428,
-  "filled": 3,
-  "failed": 57,
-  "remaining": 22368,
+  "filled": 14,
+  "failed": 59,
+  "remaining": 22355,
   "current_show": {
-    "title": "Inside Job",
-    "tmdb_tv": 97727,
-    "plan": "plans/netflix/inside-job-80995819.json",
+    "title": "F is for Family",
+    "tmdb_tv": 63522,
+    "plan": "plans/netflix/f-is-for-family-80028732.json",
     "title_ar": ""
   },
-  "attempted": 60,
+  "attempted": 73,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "97727 S1E7",
-    "result": "filled",
-    "at": "2026-12-14T13:40:51+00:00"
-  }
+    "episode": "63522 S1E2",
+    "result": "failed",
+    "at": "2026-12-14T13:44:39+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-14T13:44:43+00:00"
 }
