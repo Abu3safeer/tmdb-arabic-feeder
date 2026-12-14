@@ -1,22 +1,24 @@
 {
   "started_at": "2026-12-14T10:47:05+00:00",
   "run_id": "49268478864",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 799,
   "episodes_pending_at_start": 10634,
   "filled": 27,
-  "failed": 48,
-  "remaining": 10559,
+  "failed": 58,
+  "remaining": 10549,
   "current_show": {
-    "title": "Bottom-Tier Character Tomozaki",
-    "tmdb_tv": 99083,
-    "plan": "plans/crunchyroll/bottom-tier-character-tomozaki.json"
+    "title": "The Café Terrace and Its Goddesses",
+    "tmdb_tv": 209707,
+    "plan": "plans/crunchyroll/the-caf-terrace-and-its-goddesses.json"
   },
-  "attempted": 75,
+  "attempted": 85,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "99083 S1E2",
+    "episode": "112138 S1E3",
     "result": "failed",
-    "at": "2026-12-14T11:37:57+00:00"
-  }
+    "at": "2026-12-14T11:47:46+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-14T11:47:46+00:00"
 }
