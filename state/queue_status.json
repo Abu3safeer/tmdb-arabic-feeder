@@ -1,24 +1,22 @@
 {
-  "started_at": "2026-12-14T03:38:37+00:00",
-  "run_id": "49206671904",
-  "state": "stopped_deadline",
-  "shows_pending": 826,
-  "episodes_pending_at_start": 11216,
-  "filled": 57,
-  "failed": 53,
-  "remaining": 11106,
+  "started_at": "2026-12-14T04:40:10+00:00",
+  "run_id": "49213843880",
+  "state": "running",
+  "shows_pending": 822,
+  "episodes_pending_at_start": 11106,
+  "filled": 0,
+  "failed": 15,
+  "remaining": 11091,
   "current_show": {
-    "title": "Let This Grieving Soul Retire",
-    "tmdb_tv": 258579,
-    "plan": "plans/crunchyroll/let-this-grieving-soul-retire.json"
+    "title": "Summer Pockets",
+    "tmdb_tv": 271576,
+    "plan": "plans/crunchyroll/summer-pockets.json"
   },
-  "attempted": 110,
+  "attempted": 15,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "95550 S1E3",
+    "episode": "271576 S1E23",
     "result": "failed",
-    "at": "2026-12-14T04:39:29+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-14T04:39:29+00:00"
+    "at": "2026-12-14T04:54:57+00:00"
+  }
 }
