@@ -4,20 +4,20 @@
   "state": "running",
   "shows_pending": 1756,
   "episodes_pending_at_start": 21948,
-  "filled": 0,
-  "failed": 45,
-  "remaining": 21903,
+  "filled": 1,
+  "failed": 59,
+  "remaining": 21888,
   "current_show": {
-    "title": "Human Resources",
-    "tmdb_tv": 94252,
-    "plan": "plans/netflix/human-resources-81092963.json",
+    "title": "Blood of Zeus",
+    "tmdb_tv": 111111,
+    "plan": "plans/netflix/blood-of-zeus-81001988.json",
     "title_ar": ""
   },
-  "attempted": 45,
+  "attempted": 60,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "94252 S1E7",
-    "result": "failed",
-    "at": "2026-12-14T19:36:06+00:00"
+    "episode": "111111 S3E1",
+    "result": "filled",
+    "at": "2026-12-14T19:49:58+00:00"
   }
 }
