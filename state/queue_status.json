@@ -1,22 +1,24 @@
 {
   "started_at": "2026-12-14T08:45:35+00:00",
   "run_id": "49247084542",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 806,
   "episodes_pending_at_start": 10801,
-  "filled": 0,
+  "filled": 8,
   "failed": 60,
-  "remaining": 10741,
+  "remaining": 10733,
   "current_show": {
-    "title": "I've Been Killing Slimes For 300 Years And Maxed Out My Level",
-    "tmdb_tv": 99073,
-    "plan": "plans/crunchyroll/ive-been-killing-slimes-for-300-years-and-maxed-out-my-level.json"
+    "title": "Fire Force",
+    "tmdb_tv": 88046,
+    "plan": "plans/crunchyroll/fire-force.json"
   },
-  "attempted": 60,
+  "attempted": 68,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "99073 S1E3",
-    "result": "failed",
-    "at": "2026-12-14T09:44:22+00:00"
-  }
+    "episode": "88046 S1E9",
+    "result": "filled",
+    "at": "2026-12-14T09:45:40+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-14T09:45:43+00:00"
 }
