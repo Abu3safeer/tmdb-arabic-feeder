@@ -1,23 +1,25 @@
 {
   "started_at": "2026-12-14T13:45:37+00:00",
   "run_id": "49300463551",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 1766,
   "episodes_pending_at_start": 22355,
   "filled": 0,
-  "failed": 60,
-  "remaining": 22295,
+  "failed": 62,
+  "remaining": 22293,
   "current_show": {
-    "title": "F is for Family",
-    "tmdb_tv": 63522,
-    "plan": "plans/netflix/f-is-for-family-80028732.json",
+    "title": "The Naked Director",
+    "tmdb_tv": 90955,
+    "plan": "plans/netflix/the-naked-director-80239462.json",
     "title_ar": ""
   },
-  "attempted": 60,
+  "attempted": 62,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "63522 S1E5",
+    "episode": "90955 S1E2",
     "result": "failed",
-    "at": "2026-12-14T14:44:11+00:00"
-  }
+    "at": "2026-12-14T14:46:22+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-14T14:46:26+00:00"
 }

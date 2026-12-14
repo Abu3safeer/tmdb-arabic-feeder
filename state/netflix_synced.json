@@ -71386,6 +71386,20 @@
       "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/63522/season/1/episode/5/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/63522-f-is-for-family?language=ar-SA title='ترجمة مسلسل تلفزيوني - F is for Family — The Movie Database (TMDB)' h2='F is for Family' forms=['search_form']\")",
       "updated_at": "2026-12-14T14:44:11+00:00",
       "permanent": true
+    },
+    "90955:1:1:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/90955/season/1/episode/1/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/90955-the-naked-director?language=ar-SA title='ترجمة مسلسل تلفزيوني - The Naked Director — The Movie Database (TMDB)' h2='The Naked Director' forms=['search_form']\")",
+      "updated_at": "2026-12-14T14:45:23+00:00",
+      "permanent": true
+    },
+    "90955:1:2:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/90955/season/1/episode/2/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/90955-the-naked-director?language=ar-SA title='ترجمة مسلسل تلفزيوني - The Naked Director — The Movie Database (TMDB)' h2='The Naked Director' forms=['search_form']\")",
+      "updated_at": "2026-12-14T14:46:22+00:00",
+      "permanent": true
     }
   }
 }
