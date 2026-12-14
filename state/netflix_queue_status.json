@@ -1,23 +1,25 @@
 {
   "started_at": "2026-12-14T15:48:43+00:00",
   "run_id": "49326386717",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 1764,
   "episodes_pending_at_start": 22231,
-  "filled": 52,
+  "filled": 55,
   "failed": 53,
-  "remaining": 22126,
+  "remaining": 22123,
   "current_show": {
     "title": "The Circle",
     "tmdb_tv": 97083,
     "plan": "plans/netflix/the-circle-81044551.json",
     "title_ar": ""
   },
-  "attempted": 105,
+  "attempted": 108,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "97083 S4E10",
+    "episode": "97083 S4E13",
     "result": "filled",
-    "at": "2026-12-14T16:48:18+00:00"
-  }
+    "at": "2026-12-14T16:48:45+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-14T16:48:48+00:00"
 }
