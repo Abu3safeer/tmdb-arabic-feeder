@@ -1,23 +1,25 @@
 {
   "started_at": "2026-12-14T03:34:57+00:00",
   "run_id": "49206257588",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 1800,
   "episodes_pending_at_start": 23472,
-  "filled": 69,
+  "filled": 72,
   "failed": 51,
-  "remaining": 23352,
+  "remaining": 23349,
   "current_show": {
     "title": "Where the Mask Ends",
     "tmdb_tv": 300146,
     "plan": "plans/netflix/where-the-mask-ends-83150089.json",
     "title_ar": ""
   },
-  "attempted": 120,
+  "attempted": 123,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "300146 S1E11",
+    "episode": "300146 S1E14",
     "result": "filled",
-    "at": "2026-12-14T04:34:21+00:00"
-  }
+    "at": "2026-12-14T04:34:56+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-14T04:34:59+00:00"
 }
