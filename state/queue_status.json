@@ -1,22 +1,24 @@
 {
   "started_at": "2026-12-14T11:48:32+00:00",
   "run_id": "49279151900",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 795,
   "episodes_pending_at_start": 10549,
-  "filled": 6,
-  "failed": 54,
-  "remaining": 10489,
+  "filled": 15,
+  "failed": 59,
+  "remaining": 10475,
   "current_show": {
-    "title": "Peacemaker",
-    "tmdb_tv": 21788,
-    "plan": "plans/crunchyroll/peacemaker.json"
+    "title": "Ping Pong the Animation",
+    "tmdb_tv": 60811,
+    "plan": "plans/crunchyroll/ping-pong-the-animation.json"
   },
-  "attempted": 60,
+  "attempted": 74,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "21788 S1E9",
-    "result": "filled",
-    "at": "2026-12-14T12:42:24+00:00"
-  }
+    "episode": "60811 S1E2",
+    "result": "failed",
+    "at": "2026-12-14T12:48:50+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-14T12:48:53+00:00"
 }
