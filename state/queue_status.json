@@ -1,22 +1,24 @@
 {
   "started_at": "2026-12-14T12:49:44+00:00",
   "run_id": "49289941985",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 787,
   "episodes_pending_at_start": 10475,
   "filled": 25,
-  "failed": 50,
-  "remaining": 10400,
+  "failed": 58,
+  "remaining": 10392,
   "current_show": {
-    "title": "A Sign of Affection",
-    "tmdb_tv": 230059,
-    "plan": "plans/crunchyroll/a-sign-of-affection.json"
+    "title": "Takopi's Original Sin",
+    "tmdb_tv": 284445,
+    "plan": "plans/crunchyroll/takopis-original-sin.json"
   },
-  "attempted": 75,
+  "attempted": 83,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "230059 S1E1",
+    "episode": "156218 S1E3",
     "result": "failed",
-    "at": "2026-12-14T13:42:28+00:00"
-  }
+    "at": "2026-12-14T13:50:20+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-14T13:50:21+00:00"
 }
