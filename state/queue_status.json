@@ -1,24 +1,22 @@
 {
-  "started_at": "2026-12-14T14:52:20+00:00",
-  "run_id": "49314093828",
-  "state": "stopped_deadline",
-  "shows_pending": 782,
-  "episodes_pending_at_start": 10312,
-  "filled": 31,
-  "failed": 57,
-  "remaining": 10224,
+  "started_at": "2026-12-14T15:53:43+00:00",
+  "run_id": "49327455703",
+  "state": "running",
+  "shows_pending": 776,
+  "episodes_pending_at_start": 10224,
+  "filled": 0,
+  "failed": 15,
+  "remaining": 10209,
   "current_show": {
-    "title": "Victoria of Many Faces",
-    "tmdb_tv": 302519,
-    "plan": "plans/crunchyroll/victoria-of-many-faces.json"
+    "title": "شينوبي نوبوناغا",
+    "tmdb_tv": 68146,
+    "plan": "plans/crunchyroll/ninja-girl--samurai-master.json"
   },
-  "attempted": 88,
+  "attempted": 15,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "302519 S1E1",
+    "episode": "68146 S2E6",
     "result": "failed",
-    "at": "2026-12-14T15:52:51+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-14T15:52:54+00:00"
+    "at": "2026-12-14T16:08:25+00:00"
+  }
 }
