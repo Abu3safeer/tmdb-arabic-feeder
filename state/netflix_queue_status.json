@@ -1,25 +1,23 @@
 {
-  "started_at": "2026-12-14T08:39:54+00:00",
-  "run_id": "49246174670",
-  "state": "stopped_deadline",
-  "shows_pending": 1783,
-  "episodes_pending_at_start": 22844,
-  "filled": 70,
-  "failed": 52,
-  "remaining": 22722,
+  "started_at": "2026-12-14T09:41:40+00:00",
+  "run_id": "49256703895",
+  "state": "running",
+  "shows_pending": 1774,
+  "episodes_pending_at_start": 22722,
+  "filled": 0,
+  "failed": 15,
+  "remaining": 22707,
   "current_show": {
-    "title": "Borgen",
-    "tmdb_tv": 42445,
-    "plan": "plans/netflix/borgen-70302482.json",
+    "title": "Pursuit of Jade",
+    "tmdb_tv": 279388,
+    "plan": "plans/netflix/pursuit-of-jade-82706180.json",
     "title_ar": ""
   },
-  "attempted": 122,
+  "attempted": 15,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "225320 S1E3",
+    "episode": "279388 S1E39",
     "result": "failed",
-    "at": "2026-12-14T09:40:31+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-14T09:40:32+00:00"
+    "at": "2026-12-14T09:56:27+00:00"
+  }
 }
