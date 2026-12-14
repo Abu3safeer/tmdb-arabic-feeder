@@ -1,25 +1,23 @@
 {
-  "started_at": "2026-12-14T07:39:03+00:00",
-  "run_id": "49236921575",
-  "state": "stopped_deadline",
-  "shows_pending": 1786,
-  "episodes_pending_at_start": 22968,
-  "filled": 73,
-  "failed": 51,
-  "remaining": 22844,
+  "started_at": "2026-12-14T08:39:54+00:00",
+  "run_id": "49246174670",
+  "state": "running",
+  "shows_pending": 1783,
+  "episodes_pending_at_start": 22844,
+  "filled": 0,
+  "failed": 15,
+  "remaining": 22829,
   "current_show": {
-    "title": "The Cuphead Show!",
-    "tmdb_tv": 103786,
-    "plan": "plans/netflix/the-cuphead-show-80242531.json",
+    "title": "Trailer Park Boys",
+    "tmdb_tv": 3796,
+    "plan": "plans/netflix/trailer-park-boys-70153385.json",
     "title_ar": ""
   },
-  "attempted": 124,
+  "attempted": 15,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "103786 S2E10",
-    "result": "filled",
-    "at": "2026-12-14T08:39:07+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-14T08:39:11+00:00"
+    "episode": "3796 S6E3",
+    "result": "failed",
+    "at": "2026-12-14T08:54:35+00:00"
+  }
 }
