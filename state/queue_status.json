@@ -4,19 +4,19 @@
   "state": "running",
   "shows_pending": 835,
   "episodes_pending_at_start": 11576,
-  "filled": 15,
+  "filled": 30,
   "failed": 45,
-  "remaining": 11516,
+  "remaining": 11501,
   "current_show": {
     "title": "RADIANT",
     "tmdb_tv": 82879,
     "plan": "plans/crunchyroll/radiant.json"
   },
-  "attempted": 60,
+  "attempted": 75,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "82879 S1E17",
+    "episode": "82879 S2E11",
     "result": "filled",
-    "at": "2026-12-14T00:21:33+00:00"
+    "at": "2026-12-14T00:23:45+00:00"
   }
 }
