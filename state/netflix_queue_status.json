@@ -4,20 +4,20 @@
   "state": "running",
   "shows_pending": 1750,
   "episodes_pending_at_start": 21734,
-  "filled": 4,
-  "failed": 56,
-  "remaining": 21674,
+  "filled": 16,
+  "failed": 59,
+  "remaining": 21659,
   "current_show": {
-    "title": "Sullivan's Crossing",
-    "tmdb_tv": 211564,
-    "plan": "plans/netflix/sullivan-s-crossing-81738319.json",
+    "title": "Shadow and Bone",
+    "tmdb_tv": 85720,
+    "plan": "plans/netflix/shadow-and-bone-80236319.json",
     "title_ar": ""
   },
-  "attempted": 60,
+  "attempted": 75,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "211564 S1E3",
-    "result": "failed",
-    "at": "2026-12-14T22:50:08+00:00"
+    "episode": "85720 S2E4",
+    "result": "filled",
+    "at": "2026-12-14T22:54:51+00:00"
   }
 }
