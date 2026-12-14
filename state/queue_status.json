@@ -1,24 +1,22 @@
 {
-  "started_at": "2026-12-14T06:42:42+00:00",
-  "run_id": "49229108754",
-  "state": "stopped_deadline",
-  "shows_pending": 812,
-  "episodes_pending_at_start": 10938,
+  "started_at": "2026-12-14T07:44:38+00:00",
+  "run_id": "49237673960",
+  "state": "running",
+  "shows_pending": 810,
+  "episodes_pending_at_start": 10876,
   "filled": 0,
-  "failed": 62,
-  "remaining": 10876,
+  "failed": 15,
+  "remaining": 10861,
   "current_show": {
-    "title": "Apocalypse Hotel",
-    "tmdb_tv": 262929,
-    "plan": "plans/crunchyroll/apocalypse-hotel.json"
+    "title": "Wonderful Precure!",
+    "tmdb_tv": 243216,
+    "plan": "plans/crunchyroll/wonderful-precure.json"
   },
-  "attempted": 62,
+  "attempted": 15,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "262929 S1E2",
+    "episode": "243216 S1E25",
     "result": "failed",
-    "at": "2026-12-14T07:43:32+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-14T07:43:35+00:00"
+    "at": "2026-12-14T07:59:20+00:00"
+  }
 }
