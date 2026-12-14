@@ -1,24 +1,22 @@
 {
-  "started_at": "2026-12-14T02:37:52+00:00",
-  "run_id": "49199666214",
-  "state": "stopped_deadline",
-  "shows_pending": 830,
-  "episodes_pending_at_start": 11313,
-  "filled": 42,
-  "failed": 55,
-  "remaining": 11216,
+  "started_at": "2026-12-14T03:38:37+00:00",
+  "run_id": "49206671904",
+  "state": "running",
+  "shows_pending": 826,
+  "episodes_pending_at_start": 11216,
+  "filled": 0,
+  "failed": 15,
+  "remaining": 11201,
   "current_show": {
-    "title": "Fairy Princess Minky Momo",
-    "tmdb_tv": 35871,
-    "plan": "plans/crunchyroll/fairy-princess-minky-momo.json"
+    "title": "Mobile Fighter G Gundam",
+    "tmdb_tv": 30093,
+    "plan": "plans/crunchyroll/mobile-fighter-g-gundam.json"
   },
-  "attempted": 97,
+  "attempted": 15,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "35871 S1E50",
-    "result": "filled",
-    "at": "2026-12-14T03:37:50+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-14T03:37:53+00:00"
+    "episode": "30093 S1E26",
+    "result": "failed",
+    "at": "2026-12-14T03:53:29+00:00"
+  }
 }
