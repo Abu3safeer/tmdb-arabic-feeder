@@ -5,18 +5,18 @@
   "shows_pending": 765,
   "episodes_pending_at_start": 9998,
   "filled": 0,
-  "failed": 15,
-  "remaining": 9983,
+  "failed": 30,
+  "remaining": 9968,
   "current_show": {
-    "title": "The Vampire Dies in No Time",
-    "tmdb_tv": 112624,
-    "plan": "plans/crunchyroll/the-vampire-dies-in-no-time.json"
+    "title": "Kemono Jihen",
+    "tmdb_tv": 100022,
+    "plan": "plans/crunchyroll/kemono-jihen.json"
   },
-  "attempted": 15,
+  "attempted": 30,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "112624 S2E9",
+    "episode": "100022 S1E11",
     "result": "failed",
-    "at": "2026-12-14T19:12:21+00:00"
+    "at": "2026-12-14T19:27:00+00:00"
   }
 }
