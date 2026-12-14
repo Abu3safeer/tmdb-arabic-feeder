@@ -4,20 +4,20 @@
   "state": "running",
   "shows_pending": 1800,
   "episodes_pending_at_start": 23472,
-  "filled": 12,
+  "filled": 27,
   "failed": 48,
-  "remaining": 23412,
+  "remaining": 23397,
   "current_show": {
-    "title": "Danger Mouse",
-    "tmdb_tv": 64092,
-    "plan": "plans/netflix/danger-mouse-80045820.json",
+    "title": "Alchemy of Souls",
+    "tmdb_tv": 135157,
+    "plan": "plans/netflix/alchemy-of-souls-81517188.json",
     "title_ar": ""
   },
-  "attempted": 60,
+  "attempted": 75,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "64092 S1E43",
+    "episode": "135157 S1E9",
     "result": "filled",
-    "at": "2026-12-14T04:23:31+00:00"
+    "at": "2026-12-14T04:25:44+00:00"
   }
 }
