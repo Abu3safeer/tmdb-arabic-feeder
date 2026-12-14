@@ -1,22 +1,24 @@
 {
   "started_at": "2026-12-14T17:56:24+00:00",
   "run_id": "49353821158",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 769,
   "episodes_pending_at_start": 10070,
-  "filled": 7,
-  "failed": 53,
-  "remaining": 10010,
+  "filled": 13,
+  "failed": 59,
+  "remaining": 9998,
   "current_show": {
-    "title": "Wandering Witch: The Journey of Elaina",
-    "tmdb_tv": 94693,
-    "plan": "plans/crunchyroll/wandering-witch-the-journey-of-elaina.json"
+    "title": "Gintama غينتاما",
+    "tmdb_tv": 57041,
+    "plan": "plans/crunchyroll/gintama.json"
   },
-  "attempted": 60,
+  "attempted": 72,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "94693 S1E7",
+    "episode": "57041 S7E1",
     "result": "filled",
-    "at": "2026-12-14T18:49:27+00:00"
-  }
+    "at": "2026-12-14T18:56:24+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-14T18:56:28+00:00"
 }
