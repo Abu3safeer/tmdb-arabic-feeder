@@ -4,20 +4,20 @@
   "state": "running",
   "shows_pending": 1786,
   "episodes_pending_at_start": 22968,
-  "filled": 0,
-  "failed": 45,
-  "remaining": 22923,
+  "filled": 13,
+  "failed": 47,
+  "remaining": 22908,
   "current_show": {
-    "title": "Absentia",
-    "tmdb_tv": 72755,
-    "plan": "plans/netflix/absentia-80192909.json",
+    "title": "Too Hot to Handle",
+    "tmdb_tv": 102085,
+    "plan": "plans/netflix/too-hot-to-handle-80241027.json",
     "title_ar": ""
   },
-  "attempted": 45,
+  "attempted": 60,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "72755 S1E9",
+    "episode": "102085 S1E2",
     "result": "failed",
-    "at": "2026-12-14T08:23:09+00:00"
+    "at": "2026-12-14T08:26:53+00:00"
   }
 }
