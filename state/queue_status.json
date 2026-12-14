@@ -1,24 +1,22 @@
 {
-  "started_at": "2026-12-14T05:41:10+00:00",
-  "run_id": "49221193979",
-  "state": "stopped_deadline",
-  "shows_pending": 817,
-  "episodes_pending_at_start": 11020,
-  "filled": 24,
-  "failed": 58,
-  "remaining": 10938,
+  "started_at": "2026-12-14T06:42:42+00:00",
+  "run_id": "49229108754",
+  "state": "running",
+  "shows_pending": 812,
+  "episodes_pending_at_start": 10938,
+  "filled": 0,
+  "failed": 15,
+  "remaining": 10923,
   "current_show": {
-    "title": "takt op.Destiny",
-    "tmdb_tv": 121787,
-    "plan": "plans/crunchyroll/takt-opdestiny.json"
+    "title": "IDOLiSH7",
+    "tmdb_tv": 76128,
+    "plan": "plans/crunchyroll/idolish7.json"
   },
-  "attempted": 82,
+  "attempted": 15,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "121787 S1E1",
+    "episode": "76128 S3E1",
     "result": "failed",
-    "at": "2026-12-14T06:41:53+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-14T06:41:57+00:00"
+    "at": "2026-12-14T06:57:27+00:00"
+  }
 }
