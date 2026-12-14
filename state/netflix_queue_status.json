@@ -4,20 +4,20 @@
   "state": "running",
   "shows_pending": 1808,
   "episodes_pending_at_start": 23796,
-  "filled": 0,
-  "failed": 45,
-  "remaining": 23751,
+  "filled": 12,
+  "failed": 48,
+  "remaining": 23736,
   "current_show": {
-    "title": "Comedians in Cars Getting Coffee",
-    "tmdb_tv": 59717,
-    "plan": "plans/netflix/comedians-in-cars-getting-coffee-80171362.json",
+    "title": "The Devil's Plan",
+    "tmdb_tv": 214582,
+    "plan": "plans/netflix/the-devil-s-plan-81653386.json",
     "title_ar": ""
   },
-  "attempted": 45,
+  "attempted": 60,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "59717 S2E4",
-    "result": "failed",
-    "at": "2026-12-14T01:16:14+00:00"
+    "episode": "214582 S2E2",
+    "result": "filled",
+    "at": "2026-12-14T01:20:48+00:00"
   }
 }
