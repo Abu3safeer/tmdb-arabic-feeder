@@ -1,25 +1,23 @@
 {
-  "started_at": "2026-12-14T20:54:16+00:00",
-  "run_id": "49390154600",
-  "state": "stopped_deadline",
-  "shows_pending": 1753,
-  "episodes_pending_at_start": 21810,
-  "filled": 18,
-  "failed": 58,
-  "remaining": 21734,
+  "started_at": "2026-12-14T21:55:00+00:00",
+  "run_id": "49402391894",
+  "state": "running",
+  "shows_pending": 1750,
+  "episodes_pending_at_start": 21734,
+  "filled": 0,
+  "failed": 15,
+  "remaining": 21719,
   "current_show": {
-    "title": "Reply 1988",
-    "tmdb_tv": 64010,
-    "plan": "plans/netflix/reply-1988-80188351.json",
+    "title": "Too Hot to Handle",
+    "tmdb_tv": 102085,
+    "plan": "plans/netflix/too-hot-to-handle-80241027.json",
     "title_ar": ""
   },
-  "attempted": 76,
+  "attempted": 15,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "64010 S1E16",
-    "result": "filled",
-    "at": "2026-12-14T21:54:13+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-14T21:54:17+00:00"
+    "episode": "102085 S5E4",
+    "result": "failed",
+    "at": "2026-12-14T22:09:41+00:00"
+  }
 }
