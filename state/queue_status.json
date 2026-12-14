@@ -4,19 +4,19 @@
   "state": "running",
   "shows_pending": 826,
   "episodes_pending_at_start": 11216,
-  "filled": 46,
-  "failed": 44,
-  "remaining": 11126,
+  "filled": 57,
+  "failed": 48,
+  "remaining": 11111,
   "current_show": {
-    "title": "Fairy Princess Minky Momo",
-    "tmdb_tv": 35871,
-    "plan": "plans/crunchyroll/fairy-princess-minky-momo.json"
+    "title": "Dropkick on My Devil!",
+    "tmdb_tv": 80713,
+    "plan": "plans/crunchyroll/dropkick-on-my-devil.json"
   },
-  "attempted": 90,
+  "attempted": 105,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "35871 S2E37",
-    "result": "filled",
-    "at": "2026-12-14T04:28:55+00:00"
+    "episode": "80713 S2E1",
+    "result": "failed",
+    "at": "2026-12-14T04:34:29+00:00"
   }
 }
