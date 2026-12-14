@@ -71820,6 +71820,20 @@
       "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/90955/season/1/episode/3/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/90955-the-naked-director?language=ar-SA title='ترجمة مسلسل تلفزيوني - The Naked Director — The Movie Database (TMDB)' h2='The Naked Director' forms=['search_form']\")",
       "updated_at": "2026-12-14T15:45:43+00:00",
       "permanent": true
+    },
+    "90955:1:4:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/90955/season/1/episode/4/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/90955-the-naked-director?language=ar-SA title='ترجمة مسلسل تلفزيوني - The Naked Director — The Movie Database (TMDB)' h2='The Naked Director' forms=['search_form']\")",
+      "updated_at": "2026-12-14T15:46:58+00:00",
+      "permanent": true
+    },
+    "90955:1:5:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/90955/season/1/episode/5/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/90955-the-naked-director?language=ar-SA title='ترجمة مسلسل تلفزيوني - The Naked Director — The Movie Database (TMDB)' h2='The Naked Director' forms=['search_form']\")",
+      "updated_at": "2026-12-14T15:47:57+00:00",
+      "permanent": true
     }
   }
 }
