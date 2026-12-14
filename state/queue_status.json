@@ -1,24 +1,22 @@
 {
-  "started_at": "2026-12-14T07:44:38+00:00",
-  "run_id": "49237673960",
-  "state": "stopped_deadline",
-  "shows_pending": 810,
-  "episodes_pending_at_start": 10876,
-  "filled": 16,
-  "failed": 59,
-  "remaining": 10801,
+  "started_at": "2026-12-14T08:45:35+00:00",
+  "run_id": "49247084542",
+  "state": "running",
+  "shows_pending": 806,
+  "episodes_pending_at_start": 10801,
+  "filled": 0,
+  "failed": 15,
+  "remaining": 10786,
   "current_show": {
-    "title": "Akebi's Sailor Uniform",
-    "tmdb_tv": 121792,
-    "plan": "plans/crunchyroll/akebis-sailor-uniform.json"
+    "title": "Wonderful Precure!",
+    "tmdb_tv": 243216,
+    "plan": "plans/crunchyroll/wonderful-precure.json"
   },
-  "attempted": 75,
+  "attempted": 15,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "121792 S1E1",
+    "episode": "243216 S1E30",
     "result": "failed",
-    "at": "2026-12-14T08:44:37+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-14T08:44:42+00:00"
+    "at": "2026-12-14T09:00:21+00:00"
+  }
 }
