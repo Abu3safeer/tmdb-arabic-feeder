@@ -1,22 +1,24 @@
 {
   "started_at": "2026-12-14T04:40:10+00:00",
   "run_id": "49213843880",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 822,
   "episodes_pending_at_start": 11106,
-  "filled": 24,
-  "failed": 51,
-  "remaining": 11031,
+  "filled": 29,
+  "failed": 57,
+  "remaining": 11020,
   "current_show": {
-    "title": "Solty Rei",
-    "tmdb_tv": 26674,
-    "plan": "plans/crunchyroll/solty-rei.json"
+    "title": "Engage Kiss",
+    "tmdb_tv": 196040,
+    "plan": "plans/crunchyroll/engage-kiss.json"
   },
-  "attempted": 75,
+  "attempted": 86,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "26674 S1E19",
-    "result": "filled",
-    "at": "2026-12-14T05:33:46+00:00"
-  }
+    "episode": "122369 S1E3",
+    "result": "failed",
+    "at": "2026-12-14T05:40:25+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-14T05:40:25+00:00"
 }
