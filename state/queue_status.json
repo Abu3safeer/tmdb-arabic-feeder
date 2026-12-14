@@ -1,22 +1,24 @@
 {
   "started_at": "2026-12-14T15:53:43+00:00",
   "run_id": "49327455703",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 776,
   "episodes_pending_at_start": 10224,
   "filled": 0,
-  "failed": 60,
-  "remaining": 10164,
+  "failed": 62,
+  "remaining": 10162,
   "current_show": {
-    "title": "BACK ARROW",
-    "tmdb_tv": 96942,
-    "plan": "plans/crunchyroll/back-arrow.json"
+    "title": "Digimon Data Squad",
+    "tmdb_tv": 39980,
+    "plan": "plans/crunchyroll/digimon-data-squad.json"
   },
-  "attempted": 60,
+  "attempted": 62,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "96942 S1E3",
+    "episode": "39980 S1E4",
     "result": "failed",
-    "at": "2026-12-14T16:52:08+00:00"
-  }
+    "at": "2026-12-14T16:54:20+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-14T16:54:23+00:00"
 }

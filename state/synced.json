@@ -68209,6 +68209,20 @@
       "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/96942/season/1/episode/3/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/96942?language=ar-SA title='ترجمة مسلسل تلفزيوني - BACK ARROW — The Movie Database (TMDB)' h2='BACK ARROW' forms=['search_form']\")",
       "updated_at": "2026-12-14T16:52:08+00:00",
       "permanent": true
+    },
+    "39980:1:3:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/39980/season/1/episode/3/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/39980-digimon-data-squad?language=ar-SA title='ترجمة مسلسل تلفزيوني - Digimon Data Squad — The Movie Database (TMDB)' h2='Digimon Data Squad' forms=['search_form']\")",
+      "updated_at": "2026-12-14T16:53:21+00:00",
+      "permanent": true
+    },
+    "39980:1:4:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/39980/season/1/episode/4/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/39980-digimon-data-squad?language=ar-SA title='ترجمة مسلسل تلفزيوني - Digimon Data Squad — The Movie Database (TMDB)' h2='Digimon Data Squad' forms=['search_form']\")",
+      "updated_at": "2026-12-14T16:54:20+00:00",
+      "permanent": true
     }
   }
 }
