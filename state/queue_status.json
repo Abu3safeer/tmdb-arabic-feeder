@@ -4,19 +4,19 @@
   "state": "running",
   "shows_pending": 835,
   "episodes_pending_at_start": 11576,
-  "filled": 0,
+  "filled": 15,
   "failed": 45,
-  "remaining": 11531,
+  "remaining": 11516,
   "current_show": {
-    "title": "MIX MEISEI STORY",
-    "tmdb_tv": 87456,
-    "plan": "plans/crunchyroll/mix-meisei-story.json"
+    "title": "RADIANT",
+    "tmdb_tv": 82879,
+    "plan": "plans/crunchyroll/radiant.json"
   },
-  "attempted": 45,
+  "attempted": 60,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "87456 S2E6",
-    "result": "failed",
-    "at": "2026-12-14T00:19:27+00:00"
+    "episode": "82879 S1E17",
+    "result": "filled",
+    "at": "2026-12-14T00:21:33+00:00"
   }
 }
