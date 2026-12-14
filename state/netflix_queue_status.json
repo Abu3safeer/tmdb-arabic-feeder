@@ -4,20 +4,20 @@
   "state": "running",
   "shows_pending": 1804,
   "episodes_pending_at_start": 23567,
-  "filled": 8,
-  "failed": 52,
-  "remaining": 23507,
+  "filled": 20,
+  "failed": 55,
+  "remaining": 23492,
   "current_show": {
-    "title": "All of Us Are Dead",
-    "tmdb_tv": 99966,
-    "plan": "plans/netflix/all-of-us-are-dead-81237994.json",
+    "title": "Danger Mouse",
+    "tmdb_tv": 64092,
+    "plan": "plans/netflix/danger-mouse-80045820.json",
     "title_ar": ""
   },
-  "attempted": 60,
+  "attempted": 75,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "99966 S1E10",
+    "episode": "64092 S1E10",
     "result": "filled",
-    "at": "2026-12-14T03:26:28+00:00"
+    "at": "2026-12-14T03:31:22+00:00"
   }
 }
