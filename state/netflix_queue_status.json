@@ -1,23 +1,25 @@
 {
   "started_at": "2026-12-14T06:38:17+00:00",
   "run_id": "49228490352",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 1790,
   "episodes_pending_at_start": 23092,
-  "filled": 69,
+  "filled": 73,
   "failed": 51,
-  "remaining": 22972,
+  "remaining": 22968,
   "current_show": {
     "title": "Scissor Seven",
     "tmdb_tv": 79141,
     "plan": "plans/netflix/scissor-seven-81156880.json",
     "title_ar": ""
   },
-  "attempted": 120,
+  "attempted": 124,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "79141 S3E3",
+    "episode": "79141 S3E7",
     "result": "filled",
-    "at": "2026-12-14T07:37:33+00:00"
-  }
+    "at": "2026-12-14T07:38:17+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-14T07:38:21+00:00"
 }
