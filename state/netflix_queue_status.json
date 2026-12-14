@@ -1,23 +1,25 @@
 {
   "started_at": "2026-12-14T02:34:18+00:00",
   "run_id": "49199252260",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 1804,
   "episodes_pending_at_start": 23567,
-  "filled": 35,
+  "filled": 40,
   "failed": 55,
-  "remaining": 23477,
+  "remaining": 23472,
   "current_show": {
     "title": "Danger Mouse",
     "tmdb_tv": 64092,
     "plan": "plans/netflix/danger-mouse-80045820.json",
     "title_ar": ""
   },
-  "attempted": 90,
+  "attempted": 95,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "64092 S1E25",
+    "episode": "64092 S1E31",
     "result": "filled",
-    "at": "2026-12-14T03:33:31+00:00"
-  }
+    "at": "2026-12-14T03:34:18+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-14T03:34:22+00:00"
 }
