@@ -4,20 +4,20 @@
   "state": "running",
   "shows_pending": 1761,
   "episodes_pending_at_start": 22123,
-  "filled": 25,
-  "failed": 50,
-  "remaining": 22048,
+  "filled": 39,
+  "failed": 51,
+  "remaining": 22033,
   "current_show": {
-    "title": "The Circle",
-    "tmdb_tv": 97083,
-    "plan": "plans/netflix/the-circle-81044551.json",
+    "title": "Human Resources",
+    "tmdb_tv": 94252,
+    "plan": "plans/netflix/human-resources-81092963.json",
     "title_ar": ""
   },
-  "attempted": 75,
+  "attempted": 90,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "97083 S6E12",
-    "result": "filled",
-    "at": "2026-12-14T17:42:59+00:00"
+    "episode": "94252 S1E1",
+    "result": "failed",
+    "at": "2026-12-14T17:46:02+00:00"
   }
 }
