@@ -4,20 +4,20 @@
   "state": "running",
   "shows_pending": 1792,
   "episodes_pending_at_start": 23224,
-  "filled": 0,
-  "failed": 45,
-  "remaining": 23179,
+  "filled": 14,
+  "failed": 46,
+  "remaining": 23164,
   "current_show": {
-    "title": "Sex/Life",
-    "tmdb_tv": 126280,
-    "plan": "plans/netflix/sex-life-80991848.json",
+    "title": "Gabby's Dollhouse",
+    "tmdb_tv": 111474,
+    "plan": "plans/netflix/gabby-s-dollhouse-81009946.json",
     "title_ar": ""
   },
-  "attempted": 45,
+  "attempted": 60,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "126280 S1E5",
-    "result": "failed",
-    "at": "2026-12-14T06:21:26+00:00"
+    "episode": "111474 S5E6",
+    "result": "filled",
+    "at": "2026-12-14T06:24:24+00:00"
   }
 }
