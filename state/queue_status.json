@@ -4,19 +4,19 @@
   "state": "running",
   "shows_pending": 799,
   "episodes_pending_at_start": 10634,
-  "filled": 0,
-  "failed": 30,
-  "remaining": 10604,
+  "filled": 5,
+  "failed": 40,
+  "remaining": 10589,
   "current_show": {
-    "title": "KIRA KIRA☆PRECURE A LA MODE",
-    "tmdb_tv": 69289,
-    "plan": "plans/crunchyroll/kira-kiraprecure-a-la-mode.json"
+    "title": "MY love STORY!!",
+    "tmdb_tv": 62565,
+    "plan": "plans/crunchyroll/my-love-story.json"
   },
-  "attempted": 30,
+  "attempted": 45,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "69289 S1E19",
-    "result": "failed",
-    "at": "2026-12-14T11:16:26+00:00"
+    "episode": "62565 S1E7",
+    "result": "filled",
+    "at": "2026-12-14T11:26:52+00:00"
   }
 }
