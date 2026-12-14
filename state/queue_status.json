@@ -1,22 +1,24 @@
 {
   "started_at": "2026-12-14T14:52:20+00:00",
   "run_id": "49314093828",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 782,
   "episodes_pending_at_start": 10312,
-  "filled": 19,
-  "failed": 56,
-  "remaining": 10237,
+  "filled": 31,
+  "failed": 57,
+  "remaining": 10224,
   "current_show": {
-    "title": "Cautious Hero: The Hero is Overpowered but Overly Cautious",
-    "tmdb_tv": 93256,
-    "plan": "plans/crunchyroll/cautious-hero-the-hero-is-overpowered-but-overly-cautious.json"
+    "title": "Victoria of Many Faces",
+    "tmdb_tv": 302519,
+    "plan": "plans/crunchyroll/victoria-of-many-faces.json"
   },
-  "attempted": 75,
+  "attempted": 88,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "93256 S1E3",
+    "episode": "302519 S1E1",
     "result": "failed",
-    "at": "2026-12-14T15:50:11+00:00"
-  }
+    "at": "2026-12-14T15:52:51+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-14T15:52:54+00:00"
 }
