@@ -4,20 +4,20 @@
   "state": "running",
   "shows_pending": 1767,
   "episodes_pending_at_start": 22428,
-  "filled": 0,
-  "failed": 45,
-  "remaining": 22383,
+  "filled": 3,
+  "failed": 57,
+  "remaining": 22368,
   "current_show": {
-    "title": "The Upshaws",
-    "tmdb_tv": 121509,
-    "plan": "plans/netflix/the-upshaws-81028174.json",
+    "title": "Inside Job",
+    "tmdb_tv": 97727,
+    "plan": "plans/netflix/inside-job-80995819.json",
     "title_ar": ""
   },
-  "attempted": 45,
+  "attempted": 60,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "121509 S2E2",
-    "result": "failed",
-    "at": "2026-12-14T13:28:41+00:00"
+    "episode": "97727 S1E7",
+    "result": "filled",
+    "at": "2026-12-14T13:40:51+00:00"
   }
 }
