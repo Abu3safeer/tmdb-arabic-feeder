@@ -1,22 +1,24 @@
 {
   "started_at": "2026-12-14T09:46:24+00:00",
   "run_id": "49257642797",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 806,
   "episodes_pending_at_start": 10733,
-  "filled": 35,
+  "filled": 44,
   "failed": 55,
-  "remaining": 10643,
+  "remaining": 10634,
   "current_show": {
-    "title": "Fire Force",
-    "tmdb_tv": 88046,
-    "plan": "plans/crunchyroll/fire-force.json"
+    "title": "MY love STORY!!",
+    "tmdb_tv": 62565,
+    "plan": "plans/crunchyroll/my-love-story.json"
   },
-  "attempted": 90,
+  "attempted": 99,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "88046 S2E20",
+    "episode": "62565 S1E2",
     "result": "filled",
-    "at": "2026-12-14T10:45:09+00:00"
-  }
+    "at": "2026-12-14T10:46:24+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-14T10:46:27+00:00"
 }
