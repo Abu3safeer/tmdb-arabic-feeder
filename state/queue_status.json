@@ -1,22 +1,24 @@
 {
   "started_at": "2026-12-14T18:57:35+00:00",
   "run_id": "49366375296",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 765,
   "episodes_pending_at_start": 9998,
-  "filled": 71,
-  "failed": 49,
-  "remaining": 9878,
+  "filled": 80,
+  "failed": 50,
+  "remaining": 9868,
   "current_show": {
-    "title": "Gintama غينتاما",
-    "tmdb_tv": 57041,
-    "plan": "plans/crunchyroll/gintama.json"
+    "title": "WITCH WATCH",
+    "tmdb_tv": 261868,
+    "plan": "plans/crunchyroll/witch-watch.json"
   },
-  "attempted": 120,
+  "attempted": 130,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "57041 S11E5",
-    "result": "filled",
-    "at": "2026-12-14T19:55:59+00:00"
-  }
+    "episode": "261868 S1E1",
+    "result": "failed",
+    "at": "2026-12-14T19:58:25+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-14T19:58:28+00:00"
 }
