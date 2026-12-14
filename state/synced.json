@@ -59444,6 +59444,81 @@
       ],
       "locked": [],
       "updated_at": "2026-12-14T02:33:07+00:00"
+    },
+    "139130:1:1:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/139130/season/1/episode/1/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/139130?language=ar-SA title='ترجمة مسلسل تلفزيوني - Skip and Loafer — The Movie Database (TMDB)' h2='Skip and Loafer' forms=['search_form']\")",
+      "updated_at": "2026-12-14T02:34:23+00:00",
+      "permanent": true
+    },
+    "139130:1:2:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/139130/season/1/episode/2/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/139130?language=ar-SA title='ترجمة مسلسل تلفزيوني - Skip and Loafer — The Movie Database (TMDB)' h2='Skip and Loafer' forms=['search_form']\")",
+      "updated_at": "2026-12-14T02:35:22+00:00",
+      "permanent": true
+    },
+    "139130:1:3:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/139130/season/1/episode/3/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/139130?language=ar-SA title='ترجمة مسلسل تلفزيوني - Skip and Loafer — The Movie Database (TMDB)' h2='Skip and Loafer' forms=['search_form']\")",
+      "updated_at": "2026-12-14T02:36:21+00:00",
+      "permanent": true
+    },
+    "35871:1:1:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-14T02:36:26+00:00"
+    },
+    "35871:1:2:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-14T02:36:35+00:00"
+    },
+    "35871:1:3:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-14T02:36:42+00:00"
+    },
+    "35871:1:4:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-14T02:36:51+00:00"
+    },
+    "35871:1:5:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-14T02:36:58+00:00"
+    },
+    "35871:1:6:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-14T02:37:07+00:00"
     }
   }
 }

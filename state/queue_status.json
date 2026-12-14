@@ -1,22 +1,24 @@
 {
   "started_at": "2026-12-14T01:37:08+00:00",
   "run_id": "49192843568",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 831,
   "episodes_pending_at_start": 11382,
-  "filled": 3,
-  "failed": 57,
-  "remaining": 11322,
+  "filled": 9,
+  "failed": 60,
+  "remaining": 11313,
   "current_show": {
-    "title": "Dragon Raja",
-    "tmdb_tv": 107255,
-    "plan": "plans/crunchyroll/dragon-raja.json"
+    "title": "Fairy Princess Minky Momo",
+    "tmdb_tv": 35871,
+    "plan": "plans/crunchyroll/fairy-princess-minky-momo.json"
   },
-  "attempted": 60,
+  "attempted": 69,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "107255 S2E24",
+    "episode": "35871 S1E6",
     "result": "filled",
-    "at": "2026-12-14T02:33:07+00:00"
-  }
+    "at": "2026-12-14T02:37:07+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-14T02:37:10+00:00"
 }
