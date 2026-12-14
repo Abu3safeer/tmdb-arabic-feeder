@@ -4,19 +4,19 @@
   "state": "running",
   "shows_pending": 832,
   "episodes_pending_at_start": 11470,
-  "filled": 0,
-  "failed": 45,
-  "remaining": 11425,
+  "filled": 6,
+  "failed": 54,
+  "remaining": 11410,
   "current_show": {
-    "title": "Journal with Witch",
-    "tmdb_tv": 253476,
-    "plan": "plans/crunchyroll/journal-with-witch.json"
+    "title": "Dance Dance Danseur",
+    "tmdb_tv": 122826,
+    "plan": "plans/crunchyroll/dance-dance-danseur.json"
   },
-  "attempted": 45,
+  "attempted": 60,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "253476 S1E6",
-    "result": "failed",
-    "at": "2026-12-14T01:20:31+00:00"
+    "episode": "122826 S1E6",
+    "result": "filled",
+    "at": "2026-12-14T01:30:04+00:00"
   }
 }
