@@ -4,19 +4,19 @@
   "state": "running",
   "shows_pending": 830,
   "episodes_pending_at_start": 11313,
-  "filled": 0,
-  "failed": 45,
-  "remaining": 11268,
+  "filled": 5,
+  "failed": 55,
+  "remaining": 11253,
   "current_show": {
-    "title": "Wonderful Precure!",
-    "tmdb_tv": 243216,
-    "plan": "plans/crunchyroll/wonderful-precure.json"
+    "title": "Fairy Princess Minky Momo",
+    "tmdb_tv": 35871,
+    "plan": "plans/crunchyroll/fairy-princess-minky-momo.json"
   },
-  "attempted": 45,
+  "attempted": 60,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "243216 S1E11",
-    "result": "failed",
-    "at": "2026-12-14T03:21:55+00:00"
+    "episode": "35871 S1E12",
+    "result": "filled",
+    "at": "2026-12-14T03:32:23+00:00"
   }
 }
