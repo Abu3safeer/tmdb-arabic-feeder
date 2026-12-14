@@ -4,19 +4,19 @@
   "state": "running",
   "shows_pending": 787,
   "episodes_pending_at_start": 10475,
-  "filled": 0,
-  "failed": 45,
-  "remaining": 10430,
+  "filled": 11,
+  "failed": 49,
+  "remaining": 10415,
   "current_show": {
-    "title": "Kuma Kuma Kuma Bear",
-    "tmdb_tv": 97782,
-    "plan": "plans/crunchyroll/kuma-kuma-kuma-bear.json"
+    "title": "Banished from the Hero's Party, I Decided to Live a Quiet Life in the Countryside",
+    "tmdb_tv": 113256,
+    "plan": "plans/crunchyroll/banished-from-the-heros-party-i-decided-to-live-a-quiet-life-in-the-countryside.json"
   },
-  "attempted": 45,
+  "attempted": 60,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "97782 S1E2",
-    "result": "failed",
-    "at": "2026-12-14T13:33:50+00:00"
+    "episode": "113256 S1E11",
+    "result": "filled",
+    "at": "2026-12-14T13:39:19+00:00"
   }
 }
