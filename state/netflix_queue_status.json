@@ -1,23 +1,25 @@
 {
   "started_at": "2026-12-14T19:53:00+00:00",
   "run_id": "49377841853",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 1753,
   "episodes_pending_at_start": 21880,
-  "filled": 0,
+  "filled": 10,
   "failed": 60,
-  "remaining": 21820,
+  "remaining": 21810,
   "current_show": {
-    "title": "Slasher",
-    "tmdb_tv": 65784,
-    "plan": "plans/netflix/slasher-80105452.json",
+    "title": "Alpha Males",
+    "tmdb_tv": 215092,
+    "plan": "plans/netflix/alpha-males-81559021.json",
     "title_ar": ""
   },
-  "attempted": 60,
+  "attempted": 70,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "65784 S1E3",
-    "result": "failed",
-    "at": "2026-12-14T20:51:30+00:00"
-  }
+    "episode": "215092 S5E4",
+    "result": "filled",
+    "at": "2026-12-14T20:53:02+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-14T20:53:06+00:00"
 }
