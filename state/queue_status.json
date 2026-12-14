@@ -4,19 +4,19 @@
   "state": "running",
   "shows_pending": 787,
   "episodes_pending_at_start": 10475,
-  "filled": 11,
-  "failed": 49,
-  "remaining": 10415,
+  "filled": 25,
+  "failed": 50,
+  "remaining": 10400,
   "current_show": {
-    "title": "Banished from the Hero's Party, I Decided to Live a Quiet Life in the Countryside",
-    "tmdb_tv": 113256,
-    "plan": "plans/crunchyroll/banished-from-the-heros-party-i-decided-to-live-a-quiet-life-in-the-countryside.json"
+    "title": "A Sign of Affection",
+    "tmdb_tv": 230059,
+    "plan": "plans/crunchyroll/a-sign-of-affection.json"
   },
-  "attempted": 60,
+  "attempted": 75,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "113256 S1E11",
-    "result": "filled",
-    "at": "2026-12-14T13:39:19+00:00"
+    "episode": "230059 S1E1",
+    "result": "failed",
+    "at": "2026-12-14T13:42:28+00:00"
   }
 }
