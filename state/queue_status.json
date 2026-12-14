@@ -1,24 +1,22 @@
 {
-  "started_at": "2026-12-13T23:35:21+00:00",
-  "run_id": "49179572683",
-  "state": "stopped_deadline",
-  "shows_pending": 835,
-  "episodes_pending_at_start": 11576,
-  "filled": 52,
-  "failed": 54,
-  "remaining": 11470,
+  "started_at": "2026-12-14T00:36:31+00:00",
+  "run_id": "49186063540",
+  "state": "running",
+  "shows_pending": 832,
+  "episodes_pending_at_start": 11470,
+  "filled": 0,
+  "failed": 15,
+  "remaining": 11455,
   "current_show": {
-    "title": "A Place Further Than the Universe",
-    "tmdb_tv": 76059,
-    "plan": "plans/crunchyroll/a-place-further-than-the-universe.json"
+    "title": "You and I Are Polar Opposites",
+    "tmdb_tv": 278043,
+    "plan": "plans/crunchyroll/you-and-i-are-polar-opposites.json"
   },
-  "attempted": 106,
+  "attempted": 15,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "243216 S1E3",
+    "episode": "278043 S1E21",
     "result": "failed",
-    "at": "2026-12-14T00:35:50+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-14T00:35:50+00:00"
+    "at": "2026-12-14T00:51:16+00:00"
+  }
 }
