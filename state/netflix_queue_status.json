@@ -1,23 +1,25 @@
 {
   "started_at": "2026-12-14T05:37:21+00:00",
   "run_id": "49220666839",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 1792,
   "episodes_pending_at_start": 23224,
-  "filled": 71,
+  "filled": 83,
   "failed": 49,
-  "remaining": 23104,
+  "remaining": 23092,
   "current_show": {
     "title": "The Penthouse: War in Life",
     "tmdb_tv": 99489,
     "plan": "plans/netflix/the-penthouse-war-in-life-81552562.json",
     "title_ar": ""
   },
-  "attempted": 120,
+  "attempted": 132,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "99489 S1E6",
+    "episode": "99489 S1E18",
     "result": "filled",
-    "at": "2026-12-14T06:35:31+00:00"
-  }
+    "at": "2026-12-14T06:37:20+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-14T06:37:23+00:00"
 }
