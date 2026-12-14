@@ -68118,6 +68118,20 @@
       "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/225320/season/1/episode/1/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/225320-lego-dreamzzz-trials-of-the-dream-chasers?language=ar-SA title='ترجمة مسلسل تلفزيوني - LEGO DREAMZzz — The Movie Database (TMDB)' h2='LEGO DREAMZzz' forms=['search_form']\")",
       "updated_at": "2026-12-14T09:38:21+00:00",
       "permanent": true
+    },
+    "225320:1:2:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/225320/season/1/episode/2/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/225320-lego-dreamzzz-trials-of-the-dream-chasers?language=ar-SA title='ترجمة مسلسل تلفزيوني - LEGO DREAMZzz — The Movie Database (TMDB)' h2='LEGO DREAMZzz' forms=['search_form']\")",
+      "updated_at": "2026-12-14T09:39:32+00:00",
+      "permanent": true
+    },
+    "225320:1:3:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/225320/season/1/episode/3/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/225320-lego-dreamzzz-trials-of-the-dream-chasers?language=ar-SA title='ترجمة مسلسل تلفزيوني - LEGO DREAMZzz — The Movie Database (TMDB)' h2='LEGO DREAMZzz' forms=['search_form']\")",
+      "updated_at": "2026-12-14T09:40:31+00:00",
+      "permanent": true
     }
   }
 }
