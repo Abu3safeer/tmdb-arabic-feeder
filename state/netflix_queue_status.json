@@ -5,19 +5,19 @@
   "shows_pending": 1783,
   "episodes_pending_at_start": 22844,
   "filled": 0,
-  "failed": 15,
-  "remaining": 22829,
+  "failed": 30,
+  "remaining": 22814,
   "current_show": {
-    "title": "Trailer Park Boys",
-    "tmdb_tv": 3796,
-    "plan": "plans/netflix/trailer-park-boys-70153385.json",
+    "title": "Atlanta",
+    "tmdb_tv": 65495,
+    "plan": "plans/netflix/atlanta-80123779.json",
     "title_ar": ""
   },
-  "attempted": 15,
+  "attempted": 30,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "3796 S6E3",
+    "episode": "65495 S3E1",
     "result": "failed",
-    "at": "2026-12-14T08:54:35+00:00"
+    "at": "2026-12-14T09:09:12+00:00"
   }
 }
