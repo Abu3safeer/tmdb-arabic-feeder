@@ -4,19 +4,19 @@
   "state": "running",
   "shows_pending": 765,
   "episodes_pending_at_start": 9998,
-  "filled": 0,
-  "failed": 45,
-  "remaining": 9953,
+  "filled": 11,
+  "failed": 49,
+  "remaining": 9938,
   "current_show": {
-    "title": "Burst Angel",
-    "tmdb_tv": 31701,
-    "plan": "plans/crunchyroll/burst-angel.json"
+    "title": "Gintama غينتاما",
+    "tmdb_tv": 57041,
+    "plan": "plans/crunchyroll/gintama.json"
   },
-  "attempted": 45,
+  "attempted": 60,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "31701 S1E5",
-    "result": "failed",
-    "at": "2026-12-14T19:41:39+00:00"
+    "episode": "57041 S7E13",
+    "result": "filled",
+    "at": "2026-12-14T19:47:06+00:00"
   }
 }

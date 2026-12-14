@@ -69780,6 +69780,132 @@
       "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/31701/season/1/episode/5/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/31701-burst-angel?language=ar-SA title='ترجمة مسلسل تلفزيوني - Burst Angel — The Movie Database (TMDB)' h2='Burst Angel' forms=['search_form']\")",
       "updated_at": "2026-12-14T19:41:38+00:00",
       "permanent": true
+    },
+    "31701:1:6:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/31701/season/1/episode/6/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/31701-burst-angel?language=ar-SA title='ترجمة مسلسل تلفزيوني - Burst Angel — The Movie Database (TMDB)' h2='Burst Angel' forms=['search_form']\")",
+      "updated_at": "2026-12-14T19:42:43+00:00",
+      "permanent": true
+    },
+    "204266:1:4:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/204266/season/1/episode/4/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/204266-trigun-stampede?language=ar-SA title='ترجمة مسلسل تلفزيوني - TRIGUN STAMPEDE — The Movie Database (TMDB)' h2='TRIGUN STAMPEDE' forms=['search_form']\")",
+      "updated_at": "2026-12-14T19:43:39+00:00",
+      "permanent": true
+    },
+    "204266:1:5:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/204266/season/1/episode/5/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/204266-trigun-stampede?language=ar-SA title='ترجمة مسلسل تلفزيوني - TRIGUN STAMPEDE — The Movie Database (TMDB)' h2='TRIGUN STAMPEDE' forms=['search_form']\")",
+      "updated_at": "2026-12-14T19:44:38+00:00",
+      "permanent": true
+    },
+    "204266:1:6:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/204266/season/1/episode/6/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/204266-trigun-stampede?language=ar-SA title='ترجمة مسلسل تلفزيوني - TRIGUN STAMPEDE — The Movie Database (TMDB)' h2='TRIGUN STAMPEDE' forms=['search_form']\")",
+      "updated_at": "2026-12-14T19:45:38+00:00",
+      "permanent": true
+    },
+    "57041:7:2:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-14T19:45:43+00:00"
+    },
+    "57041:7:3:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-14T19:45:52+00:00"
+    },
+    "57041:7:4:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-14T19:45:59+00:00"
+    },
+    "57041:7:6:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-14T19:46:08+00:00"
+    },
+    "57041:7:7:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-14T19:46:16+00:00"
+    },
+    "57041:7:8:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-14T19:46:24+00:00"
+    },
+    "57041:7:9:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-14T19:46:33+00:00"
+    },
+    "57041:7:10:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-14T19:46:41+00:00"
+    },
+    "57041:7:11:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-14T19:46:49+00:00"
+    },
+    "57041:7:12:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-14T19:46:57+00:00"
+    },
+    "57041:7:13:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-14T19:47:06+00:00"
     }
   }
 }
