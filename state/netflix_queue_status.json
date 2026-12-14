@@ -4,20 +4,20 @@
   "state": "running",
   "shows_pending": 1797,
   "episodes_pending_at_start": 23349,
-  "filled": 0,
-  "failed": 45,
-  "remaining": 23304,
+  "filled": 12,
+  "failed": 48,
+  "remaining": 23289,
   "current_show": {
-    "title": "Monster High",
-    "tmdb_tv": 131532,
-    "plan": "plans/netflix/monster-high-81728020.json",
+    "title": "Where the Mask Ends",
+    "tmdb_tv": 300146,
+    "plan": "plans/netflix/where-the-mask-ends-83150089.json",
     "title_ar": ""
   },
-  "attempted": 45,
+  "attempted": 60,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "131532 S2E34",
-    "result": "failed",
-    "at": "2026-12-14T05:19:55+00:00"
+    "episode": "300146 S1E26",
+    "result": "filled",
+    "at": "2026-12-14T05:24:25+00:00"
   }
 }
