@@ -4,19 +4,19 @@
   "state": "running",
   "shows_pending": 784,
   "episodes_pending_at_start": 10392,
-  "filled": 0,
-  "failed": 45,
-  "remaining": 10347,
+  "filled": 6,
+  "failed": 54,
+  "remaining": 10332,
   "current_show": {
-    "title": "My Senpai Is Annoying",
-    "tmdb_tv": 105511,
-    "plan": "plans/crunchyroll/my-senpai-is-annoying.json"
+    "title": "Takopi's Original Sin",
+    "tmdb_tv": 284445,
+    "plan": "plans/crunchyroll/takopis-original-sin.json"
   },
-  "attempted": 45,
+  "attempted": 60,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "105511 S1E6",
-    "result": "failed",
-    "at": "2026-12-14T14:35:49+00:00"
+    "episode": "284445 S1E6",
+    "result": "filled",
+    "at": "2026-12-14T14:45:34+00:00"
   }
 }
