@@ -68925,6 +68925,20 @@
       ],
       "locked": [],
       "updated_at": "2026-12-14T17:53:41+00:00"
+    },
+    "61423:1:1:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/61423/season/1/episode/1/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/61423?language=ar-SA title='ترجمة مسلسل تلفزيوني - When Supernatural Battles Became Commonplace — The Movie ' h2='When Supernatural Battles Became Commonplace' forms=['search_form']\")",
+      "updated_at": "2026-12-14T17:54:42+00:00",
+      "permanent": true
+    },
+    "61423:1:2:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/61423/season/1/episode/2/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/61423?language=ar-SA title='ترجمة مسلسل تلفزيوني - When Supernatural Battles Became Commonplace — The Movie ' h2='When Supernatural Battles Became Commonplace' forms=['search_form']\")",
+      "updated_at": "2026-12-14T17:55:41+00:00",
+      "permanent": true
     }
   }
 }

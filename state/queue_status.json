@@ -1,22 +1,24 @@
 {
   "started_at": "2026-12-14T16:55:13+00:00",
   "run_id": "49340847093",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 772,
   "episodes_pending_at_start": 10162,
   "filled": 36,
-  "failed": 54,
-  "remaining": 10072,
+  "failed": 56,
+  "remaining": 10070,
   "current_show": {
-    "title": "Daemons of the Shadow Realm",
-    "tmdb_tv": 260463,
-    "plan": "plans/crunchyroll/daemons-of-the-shadow-realm.json"
+    "title": "When Supernatural Battles Became Commonplace",
+    "tmdb_tv": 61423,
+    "plan": "plans/crunchyroll/when-supernatural-battles-became-commonplace.json"
   },
-  "attempted": 90,
+  "attempted": 92,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "260463 S1E24",
-    "result": "filled",
-    "at": "2026-12-14T17:53:41+00:00"
-  }
+    "episode": "61423 S1E2",
+    "result": "failed",
+    "at": "2026-12-14T17:55:41+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-14T17:55:44+00:00"
 }
