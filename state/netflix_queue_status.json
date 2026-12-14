@@ -1,23 +1,25 @@
 {
   "started_at": "2026-12-14T10:42:25+00:00",
   "run_id": "49267642978",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 1771,
   "episodes_pending_at_start": 22632,
-  "filled": 53,
+  "filled": 67,
   "failed": 52,
-  "remaining": 22527,
+  "remaining": 22513,
   "current_show": {
     "title": "The Boss Baby: Back in Business",
     "tmdb_tv": 77606,
     "plan": "plans/netflix/the-boss-baby-back-in-business-80178943.json",
     "title_ar": ""
   },
-  "attempted": 105,
+  "attempted": 119,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "77606 S1E11",
+    "episode": "77606 S2E12",
     "result": "filled",
-    "at": "2026-12-14T11:40:31+00:00"
-  }
+    "at": "2026-12-14T11:42:25+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-14T11:42:28+00:00"
 }
