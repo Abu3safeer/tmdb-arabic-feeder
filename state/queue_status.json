@@ -1,24 +1,22 @@
 {
-  "started_at": "2026-12-14T12:49:44+00:00",
-  "run_id": "49289941985",
-  "state": "stopped_deadline",
-  "shows_pending": 787,
-  "episodes_pending_at_start": 10475,
-  "filled": 25,
-  "failed": 58,
-  "remaining": 10392,
+  "started_at": "2026-12-14T13:51:22+00:00",
+  "run_id": "49301563066",
+  "state": "running",
+  "shows_pending": 784,
+  "episodes_pending_at_start": 10392,
+  "filled": 0,
+  "failed": 15,
+  "remaining": 10377,
   "current_show": {
-    "title": "Takopi's Original Sin",
-    "tmdb_tv": 284445,
-    "plan": "plans/crunchyroll/takopis-original-sin.json"
+    "title": "Solo Camping for Two",
+    "tmdb_tv": 281044,
+    "plan": "plans/crunchyroll/solo-camping-for-two.json"
   },
-  "attempted": 83,
+  "attempted": 15,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "156218 S1E3",
+    "episode": "281044 S1E12",
     "result": "failed",
-    "at": "2026-12-14T13:50:20+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-14T13:50:21+00:00"
+    "at": "2026-12-14T14:06:16+00:00"
+  }
 }
