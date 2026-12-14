@@ -4,19 +4,19 @@
   "state": "running",
   "shows_pending": 799,
   "episodes_pending_at_start": 10634,
-  "filled": 20,
-  "failed": 40,
-  "remaining": 10574,
+  "filled": 27,
+  "failed": 48,
+  "remaining": 10559,
   "current_show": {
-    "title": "MY love STORY!!",
-    "tmdb_tv": 62565,
-    "plan": "plans/crunchyroll/my-love-story.json"
+    "title": "Bottom-Tier Character Tomozaki",
+    "tmdb_tv": 99083,
+    "plan": "plans/crunchyroll/bottom-tier-character-tomozaki.json"
   },
-  "attempted": 60,
+  "attempted": 75,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "62565 S1E22",
-    "result": "filled",
-    "at": "2026-12-14T11:29:00+00:00"
+    "episode": "99083 S1E2",
+    "result": "failed",
+    "at": "2026-12-14T11:37:57+00:00"
   }
 }
