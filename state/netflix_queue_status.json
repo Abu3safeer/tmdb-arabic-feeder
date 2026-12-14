@@ -1,25 +1,23 @@
 {
-  "started_at": "2026-12-14T04:36:07+00:00",
-  "run_id": "49213324428",
-  "state": "stopped_deadline",
-  "shows_pending": 1797,
-  "episodes_pending_at_start": 23349,
-  "filled": 74,
-  "failed": 51,
-  "remaining": 23224,
+  "started_at": "2026-12-14T05:37:21+00:00",
+  "run_id": "49220666839",
+  "state": "running",
+  "shows_pending": 1792,
+  "episodes_pending_at_start": 23224,
+  "filled": 0,
+  "failed": 15,
+  "remaining": 23209,
   "current_show": {
-    "title": "Gabby's Dollhouse",
-    "tmdb_tv": 111474,
-    "plan": "plans/netflix/gabby-s-dollhouse-81009946.json",
+    "title": "Southland",
+    "tmdb_tv": 17611,
+    "plan": "plans/netflix/southland-70157249.json",
     "title_ar": ""
   },
-  "attempted": 125,
+  "attempted": 15,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "111474 S3E7",
-    "result": "filled",
-    "at": "2026-12-14T05:36:12+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-14T05:36:15+00:00"
+    "episode": "17611 S5E6",
+    "result": "failed",
+    "at": "2026-12-14T05:52:07+00:00"
+  }
 }
