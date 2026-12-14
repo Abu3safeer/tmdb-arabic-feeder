@@ -73408,6 +73408,128 @@
       "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/94252/season/1/episode/1/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/94252-human-resources?language=ar-SA title='ترجمة مسلسل تلفزيوني - Human Resources — The Movie Database (TMDB)' h2='Human Resources' forms=['search_form']\")",
       "updated_at": "2026-12-14T17:46:01+00:00",
       "permanent": true
+    },
+    "94252:1:2:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/94252/season/1/episode/2/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/94252-human-resources?language=ar-SA title='ترجمة مسلسل تلفزيوني - Human Resources — The Movie Database (TMDB)' h2='Human Resources' forms=['search_form']\")",
+      "updated_at": "2026-12-14T17:47:03+00:00",
+      "permanent": true
+    },
+    "94252:1:3:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/94252/season/1/episode/3/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/94252-human-resources?language=ar-SA title='ترجمة مسلسل تلفزيوني - Human Resources — The Movie Database (TMDB)' h2='Human Resources' forms=['search_form']\")",
+      "updated_at": "2026-12-14T17:48:03+00:00",
+      "permanent": true
+    },
+    "115577:1:1:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-14T17:48:09+00:00"
+    },
+    "115577:1:2:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-14T17:48:18+00:00"
+    },
+    "115577:1:3:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-14T17:48:26+00:00"
+    },
+    "115577:1:4:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-14T17:48:35+00:00"
+    },
+    "115577:1:5:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-14T17:48:44+00:00"
+    },
+    "115577:1:6:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-14T17:48:53+00:00"
+    },
+    "115577:1:7:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-14T17:49:01+00:00"
+    },
+    "115577:1:8:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-14T17:49:10+00:00"
+    },
+    "115577:2:1:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-14T17:49:19+00:00"
+    },
+    "115577:2:2:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-14T17:49:28+00:00"
+    },
+    "115577:2:3:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-14T17:49:37+00:00"
+    },
+    "115577:2:4:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-14T17:49:46+00:00"
     }
   }
 }

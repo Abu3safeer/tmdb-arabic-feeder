@@ -1,23 +1,25 @@
 {
   "started_at": "2026-12-14T16:49:48+00:00",
   "run_id": "49339651612",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 1761,
   "episodes_pending_at_start": 22123,
-  "filled": 39,
-  "failed": 51,
-  "remaining": 22033,
+  "filled": 51,
+  "failed": 53,
+  "remaining": 22019,
   "current_show": {
-    "title": "Human Resources",
-    "tmdb_tv": 94252,
-    "plan": "plans/netflix/human-resources-81092963.json",
+    "title": "Sonic Prime",
+    "tmdb_tv": 115577,
+    "plan": "plans/netflix/sonic-prime-81294811.json",
     "title_ar": ""
   },
-  "attempted": 90,
+  "attempted": 104,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "94252 S1E1",
-    "result": "failed",
-    "at": "2026-12-14T17:46:02+00:00"
-  }
+    "episode": "115577 S2E4",
+    "result": "filled",
+    "at": "2026-12-14T17:49:46+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-14T17:49:49+00:00"
 }
