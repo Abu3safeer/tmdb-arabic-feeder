@@ -4,19 +4,19 @@
   "state": "running",
   "shows_pending": 772,
   "episodes_pending_at_start": 10162,
-  "filled": 9,
-  "failed": 51,
-  "remaining": 10102,
+  "filled": 21,
+  "failed": 54,
+  "remaining": 10087,
   "current_show": {
-    "title": "The Slime Diaries",
-    "tmdb_tv": 118541,
-    "plan": "plans/crunchyroll/the-slime-diaries.json"
+    "title": "Daemons of the Shadow Realm",
+    "tmdb_tv": 260463,
+    "plan": "plans/crunchyroll/daemons-of-the-shadow-realm.json"
   },
-  "attempted": 60,
+  "attempted": 75,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "118541 S1E9",
+    "episode": "260463 S1E9",
     "result": "filled",
-    "at": "2026-12-14T17:46:06+00:00"
+    "at": "2026-12-14T17:50:54+00:00"
   }
 }
