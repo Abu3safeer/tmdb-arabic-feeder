@@ -1,23 +1,25 @@
 {
   "started_at": "2026-12-14T00:31:59+00:00",
   "run_id": "49185558009",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 1808,
   "episodes_pending_at_start": 23796,
-  "filled": 72,
-  "failed": 48,
-  "remaining": 23676,
+  "filled": 85,
+  "failed": 49,
+  "remaining": 23662,
   "current_show": {
-    "title": "Jurassic World Camp Cretaceous",
-    "tmdb_tv": 93741,
-    "plan": "plans/netflix/jurassic-world-camp-cretaceous-81009646.json",
+    "title": "Sunshine Through the Rain",
+    "tmdb_tv": 307853,
+    "plan": "plans/netflix/sunshine-through-the-rain-83112494.json",
     "title_ar": ""
   },
-  "attempted": 120,
+  "attempted": 134,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "93741 S4E10",
-    "result": "filled",
-    "at": "2026-12-14T01:29:33+00:00"
-  }
+    "episode": "307853 S1E1",
+    "result": "failed",
+    "at": "2026-12-14T01:32:37+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-14T01:32:40+00:00"
 }
