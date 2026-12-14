@@ -1,25 +1,23 @@
 {
-  "started_at": "2026-12-14T15:48:43+00:00",
-  "run_id": "49326386717",
-  "state": "stopped_deadline",
-  "shows_pending": 1764,
-  "episodes_pending_at_start": 22231,
-  "filled": 55,
-  "failed": 53,
-  "remaining": 22123,
+  "started_at": "2026-12-14T16:49:48+00:00",
+  "run_id": "49339651612",
+  "state": "running",
+  "shows_pending": 1761,
+  "episodes_pending_at_start": 22123,
+  "filled": 0,
+  "failed": 15,
+  "remaining": 22108,
   "current_show": {
-    "title": "The Circle",
-    "tmdb_tv": 97083,
-    "plan": "plans/netflix/the-circle-81044551.json",
+    "title": "Comedians in Cars Getting Coffee",
+    "tmdb_tv": 59717,
+    "plan": "plans/netflix/comedians-in-cars-getting-coffee-80171362.json",
     "title_ar": ""
   },
-  "attempted": 108,
+  "attempted": 15,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "97083 S4E13",
-    "result": "filled",
-    "at": "2026-12-14T16:48:45+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-14T16:48:48+00:00"
+    "episode": "59717 S10E8",
+    "result": "failed",
+    "at": "2026-12-14T17:04:39+00:00"
+  }
 }
