@@ -1,22 +1,24 @@
 {
   "started_at": "2026-12-14T19:59:16+00:00",
   "run_id": "49379066107",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 760,
   "episodes_pending_at_start": 9868,
   "filled": 23,
-  "failed": 52,
-  "remaining": 9793,
+  "failed": 58,
+  "remaining": 9787,
   "current_show": {
-    "title": "YU-NO: A Girl Who Chants Love at the Bound of This World",
-    "tmdb_tv": 87142,
-    "plan": "plans/crunchyroll/yu-no-a-girl-who-chants-love-at-the-bound-of-this-world.json"
+    "title": "BIRDIE WING -Golf Girls' Story-",
+    "tmdb_tv": 137390,
+    "plan": "plans/crunchyroll/birdie-wing--golf-girls-story-.json"
   },
-  "attempted": 75,
+  "attempted": 81,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "87142 S1E3",
+    "episode": "121702 S1E3",
     "result": "failed",
-    "at": "2026-12-14T20:53:42+00:00"
-  }
+    "at": "2026-12-14T20:59:36+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-14T20:59:36+00:00"
 }
