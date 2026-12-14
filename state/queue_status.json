@@ -1,22 +1,24 @@
 {
   "started_at": "2026-12-14T22:01:30+00:00",
   "run_id": "49403629611",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 750,
   "episodes_pending_at_start": 9705,
-  "filled": 17,
+  "filled": 21,
   "failed": 58,
-  "remaining": 9630,
+  "remaining": 9626,
   "current_show": {
     "title": "Chillin' in Another World with Level 2 Super Cheat Powers",
     "tmdb_tv": 237233,
     "plan": "plans/crunchyroll/chillin-in-another-world-with-level-2-super-cheat-powers.json"
   },
-  "attempted": 75,
+  "attempted": 79,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "237233 S1E5",
+    "episode": "237233 S1E9",
     "result": "filled",
-    "at": "2026-12-14T23:00:52+00:00"
-  }
+    "at": "2026-12-14T23:01:30+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-14T23:01:33+00:00"
 }
