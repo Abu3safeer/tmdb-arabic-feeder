@@ -4,20 +4,20 @@
   "state": "running",
   "shows_pending": 1771,
   "episodes_pending_at_start": 22632,
-  "filled": 0,
-  "failed": 45,
-  "remaining": 22587,
+  "filled": 8,
+  "failed": 52,
+  "remaining": 22572,
   "current_show": {
-    "title": "The Upshaws",
-    "tmdb_tv": 121509,
-    "plan": "plans/netflix/the-upshaws-81028174.json",
+    "title": "Vincenzo",
+    "tmdb_tv": 117376,
+    "plan": "plans/netflix/vincenzo-81365087.json",
     "title_ar": ""
   },
-  "attempted": 45,
+  "attempted": 60,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "121509 S1E5",
-    "result": "failed",
-    "at": "2026-12-14T11:26:25+00:00"
+    "episode": "117376 S1E16",
+    "result": "filled",
+    "at": "2026-12-14T11:34:17+00:00"
   }
 }
