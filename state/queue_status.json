@@ -4,19 +4,19 @@
   "state": "running",
   "shows_pending": 782,
   "episodes_pending_at_start": 10312,
-  "filled": 7,
-  "failed": 53,
-  "remaining": 10252,
+  "filled": 19,
+  "failed": 56,
+  "remaining": 10237,
   "current_show": {
-    "title": "Chrono Crusade",
-    "tmdb_tv": 34061,
-    "plan": "plans/crunchyroll/chrono-crusade.json"
+    "title": "Cautious Hero: The Hero is Overpowered but Overly Cautious",
+    "tmdb_tv": 93256,
+    "plan": "plans/crunchyroll/cautious-hero-the-hero-is-overpowered-but-overly-cautious.json"
   },
-  "attempted": 60,
+  "attempted": 75,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "34061 S1E5",
+    "episode": "93256 S1E3",
     "result": "failed",
-    "at": "2026-12-14T15:45:23+00:00"
+    "at": "2026-12-14T15:50:11+00:00"
   }
 }
