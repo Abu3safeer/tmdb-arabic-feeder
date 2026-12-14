@@ -1,23 +1,25 @@
 {
   "started_at": "2026-12-14T04:36:07+00:00",
   "run_id": "49213324428",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 1797,
   "episodes_pending_at_start": 23349,
-  "filled": 69,
+  "filled": 74,
   "failed": 51,
-  "remaining": 23229,
+  "remaining": 23224,
   "current_show": {
     "title": "Gabby's Dollhouse",
     "tmdb_tv": 111474,
     "plan": "plans/netflix/gabby-s-dollhouse-81009946.json",
     "title_ar": ""
   },
-  "attempted": 120,
+  "attempted": 125,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "111474 S3E2",
+    "episode": "111474 S3E7",
     "result": "filled",
-    "at": "2026-12-14T05:35:17+00:00"
-  }
+    "at": "2026-12-14T05:36:12+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-14T05:36:15+00:00"
 }
