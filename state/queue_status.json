@@ -4,19 +4,19 @@
   "state": "running",
   "shows_pending": 769,
   "episodes_pending_at_start": 10070,
-  "filled": 0,
-  "failed": 45,
-  "remaining": 10025,
+  "filled": 7,
+  "failed": 53,
+  "remaining": 10010,
   "current_show": {
-    "title": "Digimon Data Squad",
-    "tmdb_tv": 39980,
-    "plan": "plans/crunchyroll/digimon-data-squad.json"
+    "title": "Wandering Witch: The Journey of Elaina",
+    "tmdb_tv": 94693,
+    "plan": "plans/crunchyroll/wandering-witch-the-journey-of-elaina.json"
   },
-  "attempted": 45,
+  "attempted": 60,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "39980 S1E16",
-    "result": "failed",
-    "at": "2026-12-14T18:40:39+00:00"
+    "episode": "94693 S1E7",
+    "result": "filled",
+    "at": "2026-12-14T18:49:27+00:00"
   }
 }
