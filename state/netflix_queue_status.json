@@ -1,23 +1,25 @@
 {
   "started_at": "2026-12-14T18:51:55+00:00",
   "run_id": "49365250283",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 1756,
   "episodes_pending_at_start": 21948,
-  "filled": 1,
-  "failed": 59,
-  "remaining": 21888,
+  "filled": 8,
+  "failed": 60,
+  "remaining": 21880,
   "current_show": {
-    "title": "Blood of Zeus",
-    "tmdb_tv": 111111,
-    "plan": "plans/netflix/blood-of-zeus-81001988.json",
+    "title": "Mr. Sunshine",
+    "tmdb_tv": 75820,
+    "plan": "plans/netflix/mr-sunshine-80991107.json",
     "title_ar": ""
   },
-  "attempted": 60,
+  "attempted": 68,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "111111 S3E1",
-    "result": "filled",
-    "at": "2026-12-14T19:49:58+00:00"
-  }
+    "episode": "75820 S1E1",
+    "result": "failed",
+    "at": "2026-12-14T19:52:13+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-14T19:52:17+00:00"
 }
