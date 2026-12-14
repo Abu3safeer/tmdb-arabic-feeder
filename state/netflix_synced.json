@@ -68447,6 +68447,130 @@
       "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/42445/season/1/episode/1/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/42445-borgen?language=ar-SA title='ترجمة مسلسل تلفزيوني - Borgen — The Movie Database (TMDB)' h2='Borgen' forms=['search_form']\")",
       "updated_at": "2026-12-14T10:25:50+00:00",
       "permanent": true
+    },
+    "42445:1:2:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/42445/season/1/episode/2/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/42445-borgen?language=ar-SA title='ترجمة مسلسل تلفزيوني - Borgen — The Movie Database (TMDB)' h2='Borgen' forms=['search_form']\")",
+      "updated_at": "2026-12-14T10:26:55+00:00",
+      "permanent": true
+    },
+    "42445:1:3:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/42445/season/1/episode/3/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/42445-borgen?language=ar-SA title='ترجمة مسلسل تلفزيوني - Borgen — The Movie Database (TMDB)' h2='Borgen' forms=['search_form']\")",
+      "updated_at": "2026-12-14T10:27:54+00:00",
+      "permanent": true
+    },
+    "261145:1:8:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-14T10:27:59+00:00"
+    },
+    "261145:1:9:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-14T10:28:07+00:00"
+    },
+    "121509:1:1:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/121509/season/1/episode/1/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/121509-the-upshaws?language=ar-SA title='ترجمة مسلسل تلفزيوني - The Upshaws — The Movie Database (TMDB)' h2='The Upshaws' forms=['search_form']\")",
+      "updated_at": "2026-12-14T10:29:07+00:00",
+      "permanent": true
+    },
+    "121509:1:2:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/121509/season/1/episode/2/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/121509-the-upshaws?language=ar-SA title='ترجمة مسلسل تلفزيوني - The Upshaws — The Movie Database (TMDB)' h2='The Upshaws' forms=['search_form']\")",
+      "updated_at": "2026-12-14T10:30:06+00:00",
+      "permanent": true
+    },
+    "121509:1:3:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/121509/season/1/episode/3/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/121509-the-upshaws?language=ar-SA title='ترجمة مسلسل تلفزيوني - The Upshaws — The Movie Database (TMDB)' h2='The Upshaws' forms=['search_form']\")",
+      "updated_at": "2026-12-14T10:31:05+00:00",
+      "permanent": true
+    },
+    "62455:1:1:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-14T10:31:11+00:00"
+    },
+    "62455:1:2:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-14T10:31:19+00:00"
+    },
+    "62455:1:3:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-14T10:31:27+00:00"
+    },
+    "62455:1:4:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-14T10:31:35+00:00"
+    },
+    "62455:1:5:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-14T10:31:44+00:00"
+    },
+    "62455:1:6:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-14T10:31:52+00:00"
+    },
+    "62455:1:7:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-14T10:32:01+00:00"
+    },
+    "62455:1:8:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-14T10:32:09+00:00"
     }
   }
 }
