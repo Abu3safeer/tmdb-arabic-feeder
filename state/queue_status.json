@@ -1,24 +1,22 @@
 {
-  "started_at": "2026-12-14T13:51:22+00:00",
-  "run_id": "49301563066",
-  "state": "stopped_deadline",
-  "shows_pending": 784,
-  "episodes_pending_at_start": 10392,
-  "filled": 23,
-  "failed": 57,
-  "remaining": 10312,
+  "started_at": "2026-12-14T14:52:20+00:00",
+  "run_id": "49314093828",
+  "state": "running",
+  "shows_pending": 782,
+  "episodes_pending_at_start": 10312,
+  "filled": 0,
+  "failed": 15,
+  "remaining": 10297,
   "current_show": {
-    "title": "The Count of Monte Cristo - Gankutsuou",
-    "tmdb_tv": 9543,
-    "plan": "plans/crunchyroll/the-count-of-monte-cristo---gankutsuou.json"
+    "title": "شينوبي نوبوناغا",
+    "tmdb_tv": 68146,
+    "plan": "plans/crunchyroll/ninja-girl--samurai-master.json"
   },
-  "attempted": 80,
+  "attempted": 15,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "9543 S1E17",
-    "result": "filled",
-    "at": "2026-12-14T14:51:21+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-14T14:51:25+00:00"
+    "episode": "68146 S2E2",
+    "result": "failed",
+    "at": "2026-12-14T15:07:07+00:00"
+  }
 }
