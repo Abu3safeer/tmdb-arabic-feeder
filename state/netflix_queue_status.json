@@ -4,20 +4,20 @@
   "state": "running",
   "shows_pending": 1761,
   "episodes_pending_at_start": 22123,
-  "filled": 0,
-  "failed": 45,
-  "remaining": 22078,
+  "filled": 10,
+  "failed": 50,
+  "remaining": 22063,
   "current_show": {
-    "title": "F is for Family",
-    "tmdb_tv": 63522,
-    "plan": "plans/netflix/f-is-for-family-80028732.json",
+    "title": "The Circle",
+    "tmdb_tv": 97083,
+    "plan": "plans/netflix/the-circle-81044551.json",
     "title_ar": ""
   },
-  "attempted": 45,
+  "attempted": 60,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "63522 S2E6",
-    "result": "failed",
-    "at": "2026-12-14T17:34:08+00:00"
+    "episode": "97083 S5E10",
+    "result": "filled",
+    "at": "2026-12-14T17:40:31+00:00"
   }
 }
