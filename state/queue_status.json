@@ -1,22 +1,24 @@
 {
   "started_at": "2026-12-14T00:36:31+00:00",
   "run_id": "49186063540",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 832,
   "episodes_pending_at_start": 11470,
-  "filled": 18,
+  "filled": 31,
   "failed": 57,
-  "remaining": 11395,
+  "remaining": 11382,
   "current_show": {
     "title": "Dragon Raja",
     "tmdb_tv": 107255,
     "plan": "plans/crunchyroll/dragon-raja.json"
   },
-  "attempted": 75,
+  "attempted": 88,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "107255 S2E7",
+    "episode": "107255 S2E20",
     "result": "filled",
-    "at": "2026-12-14T01:34:46+00:00"
-  }
+    "at": "2026-12-14T01:36:31+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-14T01:36:34+00:00"
 }
