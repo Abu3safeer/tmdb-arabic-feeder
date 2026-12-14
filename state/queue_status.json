@@ -1,22 +1,24 @@
 {
   "started_at": "2026-12-14T06:42:42+00:00",
   "run_id": "49229108754",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 812,
   "episodes_pending_at_start": 10938,
   "filled": 0,
-  "failed": 60,
-  "remaining": 10878,
+  "failed": 62,
+  "remaining": 10876,
   "current_show": {
-    "title": "The Foolish Angel Dances with the Devil",
-    "tmdb_tv": 231357,
-    "plan": "plans/crunchyroll/the-foolish-angel-dances-with-the-devil.json"
+    "title": "Apocalypse Hotel",
+    "tmdb_tv": 262929,
+    "plan": "plans/crunchyroll/apocalypse-hotel.json"
   },
-  "attempted": 60,
+  "attempted": 62,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "231357 S1E3",
+    "episode": "262929 S1E2",
     "result": "failed",
-    "at": "2026-12-14T07:41:22+00:00"
-  }
+    "at": "2026-12-14T07:43:32+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-14T07:43:35+00:00"
 }
