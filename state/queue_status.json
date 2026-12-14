@@ -1,24 +1,22 @@
 {
-  "started_at": "2026-12-14T18:57:35+00:00",
-  "run_id": "49366375296",
-  "state": "stopped_deadline",
-  "shows_pending": 765,
-  "episodes_pending_at_start": 9998,
-  "filled": 80,
-  "failed": 50,
-  "remaining": 9868,
+  "started_at": "2026-12-14T19:59:16+00:00",
+  "run_id": "49379066107",
+  "state": "running",
+  "shows_pending": 760,
+  "episodes_pending_at_start": 9868,
+  "filled": 0,
+  "failed": 15,
+  "remaining": 9853,
   "current_show": {
-    "title": "WITCH WATCH",
-    "tmdb_tv": 261868,
-    "plan": "plans/crunchyroll/witch-watch.json"
+    "title": "Lucifer and the Biscuit Hammer",
+    "tmdb_tv": 156218,
+    "plan": "plans/crunchyroll/lucifer-and-the-biscuit-hammer.json"
   },
-  "attempted": 130,
+  "attempted": 15,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "261868 S1E1",
+    "episode": "156218 S1E24",
     "result": "failed",
-    "at": "2026-12-14T19:58:25+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-14T19:58:28+00:00"
+    "at": "2026-12-14T20:14:05+00:00"
+  }
 }
