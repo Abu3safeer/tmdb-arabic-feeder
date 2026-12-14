@@ -4,20 +4,20 @@
   "state": "running",
   "shows_pending": 1753,
   "episodes_pending_at_start": 21810,
-  "filled": 2,
+  "filled": 17,
   "failed": 58,
-  "remaining": 21750,
+  "remaining": 21735,
   "current_show": {
-    "title": "Alpha Males",
-    "tmdb_tv": 215092,
-    "plan": "plans/netflix/alpha-males-81559021.json",
+    "title": "Reply 1988",
+    "tmdb_tv": 64010,
+    "plan": "plans/netflix/reply-1988-80188351.json",
     "title_ar": ""
   },
-  "attempted": 60,
+  "attempted": 75,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "215092 S5E6",
+    "episode": "64010 S1E15",
     "result": "filled",
-    "at": "2026-12-14T21:51:21+00:00"
+    "at": "2026-12-14T21:53:34+00:00"
   }
 }
