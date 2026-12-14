@@ -4,19 +4,19 @@
   "state": "running",
   "shows_pending": 817,
   "episodes_pending_at_start": 11020,
-  "filled": 0,
-  "failed": 45,
-  "remaining": 10975,
+  "filled": 9,
+  "failed": 51,
+  "remaining": 10960,
   "current_show": {
-    "title": "I Was Reincarnated as the 7th Prince so I Can Take My Time Perfecting My Magical Ability",
-    "tmdb_tv": 213830,
-    "plan": "plans/crunchyroll/i-was-reincarnated-as-the-7th-prince-so-i-can-take-my-time-perfecting-my-magical-ability.json"
+    "title": "By the Grace of the Gods",
+    "tmdb_tv": 102086,
+    "plan": "plans/crunchyroll/by-the-grace-of-the-gods.json"
   },
-  "attempted": 45,
+  "attempted": 60,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "213830 S1E6",
-    "result": "failed",
-    "at": "2026-12-14T06:25:27+00:00"
+    "episode": "102086 S1E9",
+    "result": "filled",
+    "at": "2026-12-14T06:32:37+00:00"
   }
 }
