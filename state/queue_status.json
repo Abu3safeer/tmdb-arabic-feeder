@@ -1,24 +1,22 @@
 {
-  "started_at": "2026-12-14T21:00:24+00:00",
-  "run_id": "49391438551",
-  "state": "stopped_deadline",
-  "shows_pending": 753,
-  "episodes_pending_at_start": 9787,
-  "filled": 24,
-  "failed": 58,
-  "remaining": 9705,
+  "started_at": "2026-12-14T22:01:30+00:00",
+  "run_id": "49403629611",
+  "state": "running",
+  "shows_pending": 750,
+  "episodes_pending_at_start": 9705,
+  "filled": 0,
+  "failed": 15,
+  "remaining": 9690,
   "current_show": {
-    "title": "After School Dice Club",
-    "tmdb_tv": 91026,
-    "plan": "plans/crunchyroll/after-school-dice-club.json"
+    "title": "WITCH WATCH",
+    "tmdb_tv": 261868,
+    "plan": "plans/crunchyroll/witch-watch.json"
   },
-  "attempted": 82,
+  "attempted": 15,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "156563 S1E3",
+    "episode": "261868 S1E9",
     "result": "failed",
-    "at": "2026-12-14T22:00:44+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-14T22:00:44+00:00"
+    "at": "2026-12-14T22:16:16+00:00"
+  }
 }
