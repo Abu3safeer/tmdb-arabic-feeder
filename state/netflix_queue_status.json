@@ -4,20 +4,20 @@
   "state": "running",
   "shows_pending": 1747,
   "episodes_pending_at_start": 21658,
-  "filled": 0,
-  "failed": 45,
-  "remaining": 21613,
+  "filled": 4,
+  "failed": 56,
+  "remaining": 21598,
   "current_show": {
-    "title": "Slasher",
-    "tmdb_tv": 65784,
-    "plan": "plans/netflix/slasher-80105452.json",
+    "title": "The Worst Witch",
+    "tmdb_tv": 69581,
+    "plan": "plans/netflix/the-worst-witch-80130521.json",
     "title_ar": ""
   },
-  "attempted": 45,
+  "attempted": 60,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "65784 S2E2",
-    "result": "failed",
-    "at": "2026-12-14T23:39:40+00:00"
+    "episode": "69581 S1E3",
+    "result": "filled",
+    "at": "2026-12-14T23:50:57+00:00"
   }
 }
