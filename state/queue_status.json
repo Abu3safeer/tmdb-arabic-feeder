@@ -4,19 +4,19 @@
   "state": "running",
   "shows_pending": 822,
   "episodes_pending_at_start": 11106,
-  "filled": 0,
-  "failed": 45,
-  "remaining": 11061,
+  "filled": 9,
+  "failed": 51,
+  "remaining": 11046,
   "current_show": {
-    "title": "SING \"YESTERDAY\" FOR ME",
-    "tmdb_tv": 95550,
-    "plan": "plans/crunchyroll/sing-yesterday-for-me.json"
+    "title": "Solty Rei",
+    "tmdb_tv": 26674,
+    "plan": "plans/crunchyroll/solty-rei.json"
   },
-  "attempted": 45,
+  "attempted": 60,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "95550 S1E6",
-    "result": "failed",
-    "at": "2026-12-14T05:24:18+00:00"
+    "episode": "26674 S1E4",
+    "result": "filled",
+    "at": "2026-12-14T05:31:26+00:00"
   }
 }
