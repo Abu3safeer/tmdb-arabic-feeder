@@ -1,22 +1,24 @@
 {
   "started_at": "2026-12-14T21:00:24+00:00",
   "run_id": "49391438551",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 753,
   "episodes_pending_at_start": 9787,
   "filled": 24,
-  "failed": 51,
-  "remaining": 9712,
+  "failed": 58,
+  "remaining": 9705,
   "current_show": {
-    "title": "Gundam Build Divers",
-    "tmdb_tv": 76821,
-    "plan": "plans/crunchyroll/gundam-build-divers.json"
+    "title": "After School Dice Club",
+    "tmdb_tv": 91026,
+    "plan": "plans/crunchyroll/after-school-dice-club.json"
   },
-  "attempted": 75,
+  "attempted": 82,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "76821 S1E3",
+    "episode": "156563 S1E3",
     "result": "failed",
-    "at": "2026-12-14T21:53:51+00:00"
-  }
+    "at": "2026-12-14T22:00:44+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-14T22:00:44+00:00"
 }
