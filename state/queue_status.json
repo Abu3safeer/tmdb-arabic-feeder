@@ -1,22 +1,24 @@
 {
   "started_at": "2026-12-14T02:37:52+00:00",
   "run_id": "49199666214",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 830,
   "episodes_pending_at_start": 11313,
-  "filled": 35,
+  "filled": 42,
   "failed": 55,
-  "remaining": 11223,
+  "remaining": 11216,
   "current_show": {
     "title": "Fairy Princess Minky Momo",
     "tmdb_tv": 35871,
     "plan": "plans/crunchyroll/fairy-princess-minky-momo.json"
   },
-  "attempted": 90,
+  "attempted": 97,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "35871 S1E43",
+    "episode": "35871 S1E50",
     "result": "filled",
-    "at": "2026-12-14T03:36:51+00:00"
-  }
+    "at": "2026-12-14T03:37:50+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-14T03:37:53+00:00"
 }
