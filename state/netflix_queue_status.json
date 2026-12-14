@@ -4,20 +4,20 @@
   "state": "running",
   "shows_pending": 1771,
   "episodes_pending_at_start": 22632,
-  "filled": 8,
+  "filled": 23,
   "failed": 52,
-  "remaining": 22572,
+  "remaining": 22557,
   "current_show": {
-    "title": "Vincenzo",
-    "tmdb_tv": 117376,
-    "plan": "plans/netflix/vincenzo-81365087.json",
+    "title": "Sam & Cat",
+    "tmdb_tv": 45666,
+    "plan": "plans/netflix/sam-and-cat-80027564.json",
     "title_ar": ""
   },
-  "attempted": 60,
+  "attempted": 75,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "117376 S1E16",
+    "episode": "45666 S1E13",
     "result": "filled",
-    "at": "2026-12-14T11:34:17+00:00"
+    "at": "2026-12-14T11:36:30+00:00"
   }
 }
