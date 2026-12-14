@@ -1,22 +1,24 @@
 {
   "started_at": "2026-12-13T23:35:21+00:00",
   "run_id": "49179572683",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 835,
   "episodes_pending_at_start": 11576,
   "filled": 52,
-  "failed": 53,
-  "remaining": 11471,
+  "failed": 54,
+  "remaining": 11470,
   "current_show": {
-    "title": "Wonderful Precure!",
-    "tmdb_tv": 243216,
-    "plan": "plans/crunchyroll/wonderful-precure.json"
+    "title": "A Place Further Than the Universe",
+    "tmdb_tv": 76059,
+    "plan": "plans/crunchyroll/a-place-further-than-the-universe.json"
   },
-  "attempted": 105,
+  "attempted": 106,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "243216 S1E2",
+    "episode": "243216 S1E3",
     "result": "failed",
-    "at": "2026-12-14T00:34:44+00:00"
-  }
+    "at": "2026-12-14T00:35:50+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-14T00:35:50+00:00"
 }

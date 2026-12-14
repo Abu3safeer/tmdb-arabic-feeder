@@ -58366,6 +58366,13 @@
       "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/243216/season/1/episode/2/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/243216?language=ar-SA title='ترجمة مسلسل تلفزيوني - Wonderful Precure! — The Movie Database (TMDB)' h2='Wonderful Precure!' forms=['search_form']\")",
       "updated_at": "2026-12-14T00:34:44+00:00",
       "permanent": true
+    },
+    "243216:1:3:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/243216/season/1/episode/3/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/243216?language=ar-SA title='ترجمة مسلسل تلفزيوني - Wonderful Precure! — The Movie Database (TMDB)' h2='Wonderful Precure!' forms=['search_form']\")",
+      "updated_at": "2026-12-14T00:35:50+00:00",
+      "permanent": true
     }
   }
 }
