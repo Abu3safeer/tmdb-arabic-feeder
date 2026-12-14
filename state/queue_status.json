@@ -4,19 +4,19 @@
   "state": "running",
   "shows_pending": 810,
   "episodes_pending_at_start": 10876,
-  "filled": 4,
-  "failed": 56,
-  "remaining": 10816,
+  "filled": 16,
+  "failed": 59,
+  "remaining": 10801,
   "current_show": {
-    "title": "Science Fell in Love, So I Tried to Prove It",
-    "tmdb_tv": 90999,
-    "plan": "plans/crunchyroll/science-fell-in-love-so-i-tried-to-prove-it.json"
+    "title": "Akebi's Sailor Uniform",
+    "tmdb_tv": 121792,
+    "plan": "plans/crunchyroll/akebis-sailor-uniform.json"
   },
-  "attempted": 60,
+  "attempted": 75,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "90999 S1E7",
-    "result": "filled",
-    "at": "2026-12-14T08:39:46+00:00"
+    "episode": "121792 S1E1",
+    "result": "failed",
+    "at": "2026-12-14T08:44:37+00:00"
   }
 }
