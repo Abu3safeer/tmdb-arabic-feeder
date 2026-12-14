@@ -1,24 +1,22 @@
 {
-  "started_at": "2026-12-14T15:53:43+00:00",
-  "run_id": "49327455703",
-  "state": "stopped_deadline",
-  "shows_pending": 776,
-  "episodes_pending_at_start": 10224,
+  "started_at": "2026-12-14T16:55:13+00:00",
+  "run_id": "49340847093",
+  "state": "running",
+  "shows_pending": 772,
+  "episodes_pending_at_start": 10162,
   "filled": 0,
-  "failed": 62,
-  "remaining": 10162,
+  "failed": 15,
+  "remaining": 10147,
   "current_show": {
-    "title": "Digimon Data Squad",
-    "tmdb_tv": 39980,
-    "plan": "plans/crunchyroll/digimon-data-squad.json"
+    "title": "The Café Terrace and Its Goddesses",
+    "tmdb_tv": 209707,
+    "plan": "plans/crunchyroll/the-caf-terrace-and-its-goddesses.json"
   },
-  "attempted": 62,
+  "attempted": 15,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "39980 S1E4",
+    "episode": "209707 S2E6",
     "result": "failed",
-    "at": "2026-12-14T16:54:20+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-14T16:54:23+00:00"
+    "at": "2026-12-14T17:09:54+00:00"
+  }
 }
