@@ -4,20 +4,20 @@
   "state": "running",
   "shows_pending": 1759,
   "episodes_pending_at_start": 22019,
-  "filled": 0,
-  "failed": 45,
-  "remaining": 21974,
+  "filled": 10,
+  "failed": 50,
+  "remaining": 21959,
   "current_show": {
-    "title": "The Naked Director",
-    "tmdb_tv": 90955,
-    "plan": "plans/netflix/the-naked-director-80239462.json",
+    "title": "Sonic Prime",
+    "tmdb_tv": 115577,
+    "plan": "plans/netflix/sonic-prime-81294811.json",
     "title_ar": ""
   },
-  "attempted": 45,
+  "attempted": 60,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "90955 S2E4",
-    "result": "failed",
-    "at": "2026-12-14T18:34:38+00:00"
+    "episode": "115577 S3E6",
+    "result": "filled",
+    "at": "2026-12-14T18:40:52+00:00"
   }
 }
