@@ -1,23 +1,25 @@
 {
   "started_at": "2026-12-14T01:33:25+00:00",
   "run_id": "49192413086",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 1806,
   "episodes_pending_at_start": 23662,
-  "filled": 35,
+  "filled": 40,
   "failed": 55,
-  "remaining": 23572,
+  "remaining": 23567,
   "current_show": {
-    "title": "Love Is Blind",
-    "tmdb_tv": 99353,
-    "plan": "plans/netflix/love-is-blind-80996601.json",
+    "title": "All of Us Are Dead",
+    "tmdb_tv": 99966,
+    "plan": "plans/netflix/all-of-us-are-dead-81237994.json",
     "title_ar": ""
   },
-  "attempted": 90,
+  "attempted": 95,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "99353 S11E10",
+    "episode": "99966 S1E2",
     "result": "filled",
-    "at": "2026-12-14T02:32:43+00:00"
-  }
+    "at": "2026-12-14T02:33:27+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-14T02:33:30+00:00"
 }
