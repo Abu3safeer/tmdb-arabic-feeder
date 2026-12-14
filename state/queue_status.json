@@ -4,19 +4,19 @@
   "state": "running",
   "shows_pending": 782,
   "episodes_pending_at_start": 10312,
-  "filled": 0,
-  "failed": 45,
-  "remaining": 10267,
+  "filled": 7,
+  "failed": 53,
+  "remaining": 10252,
   "current_show": {
-    "title": "Lucifer and the Biscuit Hammer",
-    "tmdb_tv": 156218,
-    "plan": "plans/crunchyroll/lucifer-and-the-biscuit-hammer.json"
+    "title": "Chrono Crusade",
+    "tmdb_tv": 34061,
+    "plan": "plans/crunchyroll/chrono-crusade.json"
   },
-  "attempted": 45,
+  "attempted": 60,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "156218 S1E7",
+    "episode": "34061 S1E5",
     "result": "failed",
-    "at": "2026-12-14T15:36:30+00:00"
+    "at": "2026-12-14T15:45:23+00:00"
   }
 }
