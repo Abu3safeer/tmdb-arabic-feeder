@@ -1,24 +1,22 @@
 {
-  "started_at": "2026-12-15T18:28:51+00:00",
-  "run_id": "49615200122",
-  "state": "stopped_deadline",
-  "shows_pending": 650,
-  "episodes_pending_at_start": 8149,
+  "started_at": "2026-12-15T19:30:27+00:00",
+  "run_id": "49627790787",
+  "state": "running",
+  "shows_pending": 646,
+  "episodes_pending_at_start": 8088,
   "filled": 0,
-  "failed": 61,
-  "remaining": 8088,
+  "failed": 15,
+  "remaining": 8073,
   "current_show": {
-    "title": "Tawawa on Monday",
-    "tmdb_tv": 68455,
-    "plan": "plans/crunchyroll/tawawa-on-monday.json"
+    "title": "PreCure Splash Star",
+    "tmdb_tv": 36324,
+    "plan": "plans/crunchyroll/precure-splash-star.json"
   },
-  "attempted": 61,
+  "attempted": 15,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "68455 S2E1",
+    "episode": "36324 S1E17",
     "result": "failed",
-    "at": "2026-12-15T19:29:07+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-15T19:29:10+00:00"
+    "at": "2026-12-15T19:45:13+00:00"
+  }
 }
