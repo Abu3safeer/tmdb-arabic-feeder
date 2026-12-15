@@ -1,22 +1,24 @@
 {
   "started_at": "2026-12-15T22:34:55+00:00",
   "run_id": "49664516535",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 636,
   "episodes_pending_at_start": 7893,
   "filled": 0,
-  "failed": 60,
-  "remaining": 7833,
+  "failed": 61,
+  "remaining": 7832,
   "current_show": {
-    "title": "ATRI -My Dear Moments-",
-    "tmdb_tv": 210875,
-    "plan": "plans/crunchyroll/atri--my-dear-moments-.json"
+    "title": "The Tower of DRUAGA",
+    "tmdb_tv": 37517,
+    "plan": "plans/crunchyroll/the-tower-of-druaga.json"
   },
-  "attempted": 60,
+  "attempted": 61,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "210875 S1E2",
+    "episode": "210875 S1E3",
     "result": "failed",
-    "at": "2026-12-15T23:33:46+00:00"
-  }
+    "at": "2026-12-15T23:35:01+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-15T23:35:01+00:00"
 }
