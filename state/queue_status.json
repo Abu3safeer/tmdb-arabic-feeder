@@ -4,19 +4,19 @@
   "state": "running",
   "shows_pending": 743,
   "episodes_pending_at_start": 9562,
-  "filled": 0,
-  "failed": 45,
-  "remaining": 9517,
+  "filled": 9,
+  "failed": 51,
+  "remaining": 9502,
   "current_show": {
-    "title": "Cultural Exchange with a Game Centre Girl",
-    "tmdb_tv": 279220,
-    "plan": "plans/crunchyroll/cultural-exchange-with-a-game-centre-girl.json"
+    "title": "Our Last Crusade or the Rise of a New World",
+    "tmdb_tv": 101972,
+    "plan": "plans/crunchyroll/our-last-crusade-or-the-rise-of-a-new-world.json"
   },
-  "attempted": 45,
+  "attempted": 60,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "279220 S1E6",
-    "result": "failed",
-    "at": "2026-12-15T00:47:05+00:00"
+    "episode": "101972 S2E9",
+    "result": "filled",
+    "at": "2026-12-15T00:54:06+00:00"
   }
 }
