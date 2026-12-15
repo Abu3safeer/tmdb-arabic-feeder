@@ -4,19 +4,19 @@
   "state": "running",
   "shows_pending": 715,
   "episodes_pending_at_start": 9088,
-  "filled": 5,
+  "filled": 20,
   "failed": 55,
-  "remaining": 9028,
+  "remaining": 9013,
   "current_show": {
     "title": "Berserk (2016)",
     "tmdb_tv": 66053,
     "plan": "plans/crunchyroll/berserk-2016.json"
   },
-  "attempted": 60,
+  "attempted": 75,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "66053 S1E6",
+    "episode": "66053 S2E11",
     "result": "filled",
-    "at": "2026-12-15T07:05:33+00:00"
+    "at": "2026-12-15T07:07:49+00:00"
   }
 }
