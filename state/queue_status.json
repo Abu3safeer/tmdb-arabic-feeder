@@ -1,24 +1,22 @@
 {
-  "started_at": "2026-12-15T06:11:04+00:00",
-  "run_id": "49476972376",
-  "state": "stopped_deadline",
-  "shows_pending": 715,
-  "episodes_pending_at_start": 9088,
-  "filled": 21,
-  "failed": 59,
-  "remaining": 9008,
+  "started_at": "2026-12-15T07:12:36+00:00",
+  "run_id": "49485840532",
+  "state": "running",
+  "shows_pending": 711,
+  "episodes_pending_at_start": 9008,
+  "filled": 0,
+  "failed": 15,
+  "remaining": 8993,
   "current_show": {
-    "title": "Tales of Wedding Rings",
-    "tmdb_tv": 218493,
-    "plan": "plans/crunchyroll/tales-of-wedding-rings.json"
+    "title": "Malevolent Spirits: Mononogatari",
+    "tmdb_tv": 138948,
+    "plan": "plans/crunchyroll/malevolent-spirits-mononogatari.json"
   },
-  "attempted": 80,
+  "attempted": 15,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "218493 S1E4",
+    "episode": "138948 S1E18",
     "result": "failed",
-    "at": "2026-12-15T07:11:52+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-15T07:11:55+00:00"
+    "at": "2026-12-15T07:27:18+00:00"
+  }
 }
