@@ -4,20 +4,20 @@
   "state": "running",
   "shows_pending": 1665,
   "episodes_pending_at_start": 19735,
-  "filled": 0,
-  "failed": 45,
-  "remaining": 19690,
+  "filled": 14,
+  "failed": 46,
+  "remaining": 19675,
   "current_show": {
-    "title": "The Club",
-    "tmdb_tv": 63314,
-    "plan": "plans/netflix/the-club-80030346.json",
+    "title": "Love (ft. Marriage and Divorce)",
+    "tmdb_tv": 116041,
+    "plan": "plans/netflix/love-ft-marriage-and-divorce-81362748.json",
     "title_ar": ""
   },
-  "attempted": 45,
+  "attempted": 60,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "63314 S1E4",
-    "result": "failed",
-    "at": "2026-12-15T17:00:00+00:00"
+    "episode": "116041 S1E14",
+    "result": "filled",
+    "at": "2026-12-15T17:02:53+00:00"
   }
 }
