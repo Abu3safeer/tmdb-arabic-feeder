@@ -4,19 +4,19 @@
   "state": "running",
   "shows_pending": 653,
   "episodes_pending_at_start": 8219,
-  "filled": 0,
-  "failed": 45,
-  "remaining": 8174,
+  "filled": 9,
+  "failed": 51,
+  "remaining": 8159,
   "current_show": {
-    "title": "LOVE ALL PLAY",
-    "tmdb_tv": 130765,
-    "plan": "plans/crunchyroll/love-all-play.json"
+    "title": "Sleepy Princess in the Demon Castle",
+    "tmdb_tv": 97923,
+    "plan": "plans/crunchyroll/sleepy-princess-in-the-demon-castle.json"
   },
-  "attempted": 45,
+  "attempted": 60,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "130765 S1E6",
-    "result": "failed",
-    "at": "2026-12-15T18:11:47+00:00"
+    "episode": "97923 S1E11",
+    "result": "filled",
+    "at": "2026-12-15T18:18:51+00:00"
   }
 }
