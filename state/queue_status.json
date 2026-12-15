@@ -1,24 +1,22 @@
 {
-  "started_at": "2026-12-15T10:17:41+00:00",
-  "run_id": "49516758975",
-  "state": "stopped_deadline",
-  "shows_pending": 692,
-  "episodes_pending_at_start": 8762,
-  "filled": 49,
-  "failed": 55,
-  "remaining": 8658,
+  "started_at": "2026-12-15T11:19:06+00:00",
+  "run_id": "49527821470",
+  "state": "running",
+  "shows_pending": 687,
+  "episodes_pending_at_start": 8658,
+  "filled": 0,
+  "failed": 15,
+  "remaining": 8643,
   "current_show": {
-    "title": "ODDTAXI",
-    "tmdb_tv": 116727,
-    "plan": "plans/crunchyroll/oddtaxi.json"
+    "title": "Love Live! Nijigasaki High School Idol Club",
+    "tmdb_tv": 103511,
+    "plan": "plans/crunchyroll/love-live-nijigasaki-high-school-idol-club.json"
   },
-  "attempted": 104,
+  "attempted": 15,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "116727 S1E1",
+    "episode": "103511 S2E10",
     "result": "failed",
-    "at": "2026-12-15T11:18:16+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-15T11:18:19+00:00"
+    "at": "2026-12-15T11:33:50+00:00"
+  }
 }
