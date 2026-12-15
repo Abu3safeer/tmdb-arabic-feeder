@@ -4,19 +4,19 @@
   "state": "running",
   "shows_pending": 672,
   "episodes_pending_at_start": 8445,
-  "filled": 0,
-  "failed": 45,
-  "remaining": 8400,
+  "filled": 2,
+  "failed": 58,
+  "remaining": 8385,
   "current_show": {
-    "title": "Watari-kun's ****** Is about to Collapse",
-    "tmdb_tv": 285356,
-    "plan": "plans/crunchyroll/watari-kuns--is-about-to-collapse.json"
+    "title": "Days With My Stepsister",
+    "tmdb_tv": 206629,
+    "plan": "plans/crunchyroll/days-with-my-stepsister.json"
   },
-  "attempted": 45,
+  "attempted": 60,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "285356 S1E5",
-    "result": "failed",
-    "at": "2026-12-15T15:07:14+00:00"
+    "episode": "206629 S1E2",
+    "result": "filled",
+    "at": "2026-12-15T15:20:10+00:00"
   }
 }
