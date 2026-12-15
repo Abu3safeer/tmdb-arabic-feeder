@@ -1,24 +1,22 @@
 {
-  "started_at": "2026-12-15T21:33:39+00:00",
-  "run_id": "49652679313",
-  "state": "stopped_deadline",
-  "shows_pending": 638,
-  "episodes_pending_at_start": 7965,
-  "filled": 12,
-  "failed": 60,
-  "remaining": 7893,
+  "started_at": "2026-12-15T22:34:55+00:00",
+  "run_id": "49664516535",
+  "state": "running",
+  "shows_pending": 636,
+  "episodes_pending_at_start": 7893,
+  "filled": 0,
+  "failed": 15,
+  "remaining": 7878,
   "current_show": {
-    "title": "Active Raid",
-    "tmdb_tv": 65214,
-    "plan": "plans/crunchyroll/active-raid.json"
+    "title": "LOVE ALL PLAY",
+    "tmdb_tv": 130765,
+    "plan": "plans/crunchyroll/love-all-play.json"
   },
-  "attempted": 72,
+  "attempted": 15,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "65214 S1E1",
+    "episode": "130765 S1E20",
     "result": "failed",
-    "at": "2026-12-15T22:34:05+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-15T22:34:08+00:00"
+    "at": "2026-12-15T22:49:41+00:00"
+  }
 }
