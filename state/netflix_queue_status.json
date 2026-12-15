@@ -1,25 +1,23 @@
 {
-  "started_at": "2026-12-15T09:07:59+00:00",
-  "run_id": "49504269676",
-  "state": "stopped_deadline",
-  "shows_pending": 1700,
-  "episodes_pending_at_start": 20511,
-  "filled": 22,
-  "failed": 58,
-  "remaining": 20431,
+  "started_at": "2026-12-15T10:08:55+00:00",
+  "run_id": "49515217997",
+  "state": "running",
+  "shows_pending": 1696,
+  "episodes_pending_at_start": 20431,
+  "filled": 0,
+  "failed": 15,
+  "remaining": 20416,
   "current_show": {
-    "title": "Take Charge of My Heart",
-    "tmdb_tv": 289423,
-    "plan": "plans/netflix/take-charge-of-my-heart-82016402.json",
+    "title": "Danger Mouse: Classic Collection",
+    "tmdb_tv": 3474,
+    "plan": "plans/netflix/danger-mouse-classic-collection-70177040.json",
     "title_ar": ""
   },
-  "attempted": 80,
+  "attempted": 15,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "289423 S1E6",
-    "result": "filled",
-    "at": "2026-12-15T10:08:02+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-15T10:08:05+00:00"
+    "episode": "3474 S4E2",
+    "result": "failed",
+    "at": "2026-12-15T10:23:41+00:00"
+  }
 }
