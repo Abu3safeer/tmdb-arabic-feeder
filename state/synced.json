@@ -75805,6 +75805,20 @@
       "error": "FieldsNotFound('https://www.themoviedb.org/tv/245561/season/1/episode/3/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/245561-okinawa-de-suki-ni-natta-ko-ga-hogen-sugite-tsurasugiru?language=ar-SA title=\\'ترجمة مسلسل تلفزيوني - OKITSURA: Fell in Love with an Okinawan Girl, but I Just \\' h2=\"OKITSURA: Fell in Love with an Okinawan Girl, but I Just Wish I Know What She\\'s Saying\" forms=[\\'search_form\\']')",
       "updated_at": "2026-12-15T05:06:28+00:00",
       "permanent": true
+    },
+    "296101:1:1:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/296101/season/1/episode/1/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/296101?language=ar-SA title='ترجمة مسلسل تلفزيوني - Grow Up Show — The Movie Database (TMDB)' h2='Grow Up Show' forms=['search_form']\")",
+      "updated_at": "2026-12-15T05:07:41+00:00",
+      "permanent": true
+    },
+    "296101:1:2:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/296101/season/1/episode/2/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/296101?language=ar-SA title='ترجمة مسلسل تلفزيوني - Grow Up Show — The Movie Database (TMDB)' h2='Grow Up Show' forms=['search_form']\")",
+      "updated_at": "2026-12-15T05:08:40+00:00",
+      "permanent": true
     }
   }
 }

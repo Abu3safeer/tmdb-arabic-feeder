@@ -1,22 +1,24 @@
 {
   "started_at": "2026-12-15T04:07:50+00:00",
   "run_id": "49460449389",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 723,
   "episodes_pending_at_start": 9223,
   "filled": 0,
-  "failed": 60,
-  "remaining": 9163,
+  "failed": 62,
+  "remaining": 9161,
   "current_show": {
-    "title": "OKITSURA - Okinawa de Suki ni Nattako ga Hougen Sugite Tsura Sugiru",
-    "tmdb_tv": 245561,
-    "plan": "plans/crunchyroll/okitsura---okinawa-de-suki-ni-nattako-ga-hougen-sugite-tsura-sugiru.json"
+    "title": "Grow Up Show",
+    "tmdb_tv": 296101,
+    "plan": "plans/crunchyroll/grow-up-show.json"
   },
-  "attempted": 60,
+  "attempted": 62,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "245561 S1E3",
+    "episode": "296101 S1E2",
     "result": "failed",
-    "at": "2026-12-15T05:06:28+00:00"
-  }
+    "at": "2026-12-15T05:08:40+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-15T05:08:43+00:00"
 }
