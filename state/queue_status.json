@@ -1,24 +1,22 @@
 {
-  "started_at": "2026-12-15T00:03:15+00:00",
-  "run_id": "49425293315",
-  "state": "stopped_deadline",
-  "shows_pending": 743,
-  "episodes_pending_at_start": 9562,
-  "filled": 24,
-  "failed": 58,
-  "remaining": 9480,
+  "started_at": "2026-12-15T01:04:03+00:00",
+  "run_id": "49434783827",
+  "state": "running",
+  "shows_pending": 737,
+  "episodes_pending_at_start": 9480,
+  "filled": 0,
+  "failed": 15,
+  "remaining": 9465,
   "current_show": {
-    "title": "A Condition Called Love",
-    "tmdb_tv": 239214,
-    "plan": "plans/crunchyroll/a-condition-called-love.json"
+    "title": "YU-NO: A Girl Who Chants Love at the Bound of This World",
+    "tmdb_tv": 87142,
+    "plan": "plans/crunchyroll/yu-no-a-girl-who-chants-love-at-the-bound-of-this-world.json"
   },
-  "attempted": 82,
+  "attempted": 15,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "239214 S1E1",
+    "episode": "87142 S1E16",
     "result": "failed",
-    "at": "2026-12-15T01:03:14+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-15T01:03:17+00:00"
+    "at": "2026-12-15T01:18:47+00:00"
+  }
 }
