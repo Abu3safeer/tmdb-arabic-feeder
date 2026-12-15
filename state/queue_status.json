@@ -1,22 +1,24 @@
 {
   "started_at": "2026-12-15T09:16:17+00:00",
   "run_id": "49505724183",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 700,
   "episodes_pending_at_start": 8865,
-  "filled": 39,
-  "failed": 51,
-  "remaining": 8775,
+  "filled": 49,
+  "failed": 54,
+  "remaining": 8762,
   "current_show": {
-    "title": "New Saga",
-    "tmdb_tv": 212766,
-    "plan": "plans/crunchyroll/new-saga.json"
+    "title": "Kakushigoto",
+    "tmdb_tv": 95433,
+    "plan": "plans/crunchyroll/kakushigoto.json"
   },
-  "attempted": 90,
+  "attempted": 103,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "212766 S1E2",
-    "result": "filled",
-    "at": "2026-12-15T10:12:10+00:00"
-  }
+    "episode": "296286 S1E3",
+    "result": "failed",
+    "at": "2026-12-15T10:16:40+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-15T10:16:40+00:00"
 }
