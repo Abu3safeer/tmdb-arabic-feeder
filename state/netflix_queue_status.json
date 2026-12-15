@@ -1,23 +1,25 @@
 {
   "started_at": "2026-12-15T21:22:03+00:00",
   "run_id": "49650322716",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 1635,
   "episodes_pending_at_start": 19000,
   "filled": 59,
-  "failed": 46,
-  "remaining": 18895,
+  "failed": 53,
+  "remaining": 18888,
   "current_show": {
-    "title": "Dark Desire",
-    "tmdb_tv": 105214,
-    "plan": "plans/netflix/dark-desire-81090319.json",
+    "title": "War Sailor",
+    "tmdb_tv": 220538,
+    "plan": "plans/netflix/war-sailor-81643922.json",
     "title_ar": ""
   },
-  "attempted": 105,
+  "attempted": 112,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "105214 S1E2",
+    "episode": "90293 S1E3",
     "result": "failed",
-    "at": "2026-12-15T22:15:45+00:00"
-  }
+    "at": "2026-12-15T22:22:38+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-15T22:22:38+00:00"
 }
