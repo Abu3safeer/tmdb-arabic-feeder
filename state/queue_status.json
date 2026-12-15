@@ -1,7 +1,7 @@
 {
   "started_at": "2026-12-15T15:23:59+00:00",
   "run_id": "49575147701",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 666,
   "episodes_pending_at_start": 8366,
   "filled": 15,
@@ -18,5 +18,7 @@
     "episode": "113137 S1E2",
     "result": "failed",
     "at": "2026-12-15T16:24:43+00:00"
-  }
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-15T16:24:48+00:00"
 }
