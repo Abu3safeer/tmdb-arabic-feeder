@@ -1,23 +1,25 @@
 {
   "started_at": "2026-12-15T20:20:46+00:00",
   "run_id": "49638101364",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 1640,
   "episodes_pending_at_start": 19124,
-  "filled": 69,
+  "filled": 73,
   "failed": 51,
-  "remaining": 19004,
+  "remaining": 19000,
   "current_show": {
     "title": "Chainsmoker Cat",
     "tmdb_tv": 312949,
     "plan": "plans/netflix/chainsmoker-cat-82760630.json",
     "title_ar": ""
   },
-  "attempted": 120,
+  "attempted": 124,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "312949 S1E7",
+    "episode": "312949 S1E11",
     "result": "filled",
-    "at": "2026-12-15T21:20:02+00:00"
-  }
+    "at": "2026-12-15T21:20:49+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-15T21:20:52+00:00"
 }
