@@ -1,23 +1,25 @@
 {
   "started_at": "2026-12-15T18:17:29+00:00",
   "run_id": "49612849618",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 1653,
   "episodes_pending_at_start": 19419,
-  "filled": 112,
-  "failed": 38,
-  "remaining": 19269,
+  "filled": 114,
+  "failed": 46,
+  "remaining": 19259,
   "current_show": {
-    "title": "W",
-    "tmdb_tv": 66330,
-    "plan": "plans/netflix/w-81042230.json",
+    "title": "StoryBots: Answer Time",
+    "tmdb_tv": 213573,
+    "plan": "plans/netflix/storybots-answer-time-81091578.json",
     "title_ar": ""
   },
-  "attempted": 150,
+  "attempted": 160,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "66330 S1E14",
-    "result": "filled",
-    "at": "2026-12-15T19:10:11+00:00"
-  }
+    "episode": "213573 S1E2",
+    "result": "failed",
+    "at": "2026-12-15T19:18:15+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-15T19:18:18+00:00"
 }
