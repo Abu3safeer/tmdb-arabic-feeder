@@ -1,22 +1,24 @@
 {
   "started_at": "2026-12-15T17:27:54+00:00",
   "run_id": "49602438879",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 653,
   "episodes_pending_at_start": 8219,
-  "filled": 9,
-  "failed": 51,
-  "remaining": 8159,
+  "filled": 10,
+  "failed": 60,
+  "remaining": 8149,
   "current_show": {
-    "title": "Sleepy Princess in the Demon Castle",
-    "tmdb_tv": 97923,
-    "plan": "plans/crunchyroll/sleepy-princess-in-the-demon-castle.json"
+    "title": "Fate/strange Fake",
+    "tmdb_tv": 229858,
+    "plan": "plans/crunchyroll/fatestrange-fake.json"
   },
-  "attempted": 60,
+  "attempted": 70,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "97923 S1E11",
-    "result": "filled",
-    "at": "2026-12-15T18:18:51+00:00"
-  }
+    "episode": "216523 S1E3",
+    "result": "failed",
+    "at": "2026-12-15T18:27:58+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-15T18:27:58+00:00"
 }
