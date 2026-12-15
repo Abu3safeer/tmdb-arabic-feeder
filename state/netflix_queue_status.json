@@ -4,20 +4,20 @@
   "state": "running",
   "shows_pending": 1640,
   "episodes_pending_at_start": 19124,
-  "filled": 12,
+  "filled": 27,
   "failed": 48,
-  "remaining": 19064,
+  "remaining": 19049,
   "current_show": {
-    "title": "Another Self",
-    "tmdb_tv": 206180,
-    "plan": "plans/netflix/another-self-81380432.json",
+    "title": "Ada Twist, Scientist",
+    "tmdb_tv": 129604,
+    "plan": "plans/netflix/ada-twist-scientist-80198673.json",
     "title_ar": ""
   },
-  "attempted": 60,
+  "attempted": 75,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "206180 S2E4",
+    "episode": "129604 S1E3",
     "result": "filled",
-    "at": "2026-12-15T21:09:22+00:00"
+    "at": "2026-12-15T21:11:32+00:00"
   }
 }
