@@ -87672,6 +87672,135 @@
       "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/76148/season/2/episode/3/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/76148-derry-girls?language=ar-SA title='ترجمة مسلسل تلفزيوني - Derry Girls — The Movie Database (TMDB)' h2='Derry Girls' forms=['search_form']\")",
       "updated_at": "2026-12-15T12:55:02+00:00",
       "permanent": true
+    },
+    "129888:1:4:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/129888/season/1/episode/4/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/129888?language=ar-SA title='ترجمة مسلسل تلفزيوني - Twenty Five Twenty One — The Movie Database (TMDB)' h2='Twenty Five Twenty One' forms=['search_form']\")",
+      "updated_at": "2026-12-15T12:56:03+00:00",
+      "permanent": true
+    },
+    "129888:1:5:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/129888/season/1/episode/5/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/129888?language=ar-SA title='ترجمة مسلسل تلفزيوني - Twenty Five Twenty One — The Movie Database (TMDB)' h2='Twenty Five Twenty One' forms=['search_form']\")",
+      "updated_at": "2026-12-15T12:57:02+00:00",
+      "permanent": true
+    },
+    "129888:1:6:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/129888/season/1/episode/6/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/129888?language=ar-SA title='ترجمة مسلسل تلفزيوني - Twenty Five Twenty One — The Movie Database (TMDB)' h2='Twenty Five Twenty One' forms=['search_form']\")",
+      "updated_at": "2026-12-15T12:58:01+00:00",
+      "permanent": true
+    },
+    "83639:1:3:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-15T12:58:07+00:00"
+    },
+    "83639:1:4:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-15T12:58:15+00:00"
+    },
+    "83639:1:5:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-15T12:58:23+00:00"
+    },
+    "83639:1:6:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-15T12:58:32+00:00"
+    },
+    "83639:1:7:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-15T12:58:40+00:00"
+    },
+    "83639:1:8:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-15T12:58:48+00:00"
+    },
+    "83639:1:9:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-15T12:58:56+00:00"
+    },
+    "83639:1:10:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-15T12:59:04+00:00"
+    },
+    "83639:1:11:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-15T12:59:12+00:00"
+    },
+    "83639:1:12:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-15T12:59:20+00:00"
+    },
+    "83639:1:13:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-15T12:59:28+00:00"
+    },
+    "83639:2:1:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-15T12:59:37+00:00"
     }
   }
 }
