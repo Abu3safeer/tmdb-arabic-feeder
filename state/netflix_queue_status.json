@@ -1,25 +1,23 @@
 {
-  "started_at": "2026-12-15T04:01:09+00:00",
-  "run_id": "49459519425",
-  "state": "stopped_deadline",
-  "shows_pending": 1729,
-  "episodes_pending_at_start": 21132,
-  "filled": 74,
-  "failed": 50,
-  "remaining": 21007,
+  "started_at": "2026-12-15T05:02:25+00:00",
+  "run_id": "49467676896",
+  "state": "running",
+  "shows_pending": 1721,
+  "episodes_pending_at_start": 21007,
+  "filled": 0,
+  "failed": 15,
+  "remaining": 20992,
   "current_show": {
-    "title": "The Good Detective",
-    "tmdb_tv": 99480,
-    "plan": "plans/netflix/the-good-detective-81323914.json",
+    "title": "The Upshaws",
+    "tmdb_tv": 121509,
+    "plan": "plans/netflix/the-upshaws-81028174.json",
     "title_ar": ""
   },
-  "attempted": 125,
-  "skipped_already_on_tmdb": 1,
+  "attempted": 15,
+  "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "99480 S1E2",
+    "episode": "121509 S5E12",
     "result": "failed",
-    "at": "2026-12-15T05:01:40+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-15T05:01:43+00:00"
+    "at": "2026-12-15T05:17:14+00:00"
+  }
 }
