@@ -4,20 +4,20 @@
   "state": "running",
   "shows_pending": 1696,
   "episodes_pending_at_start": 20431,
-  "filled": 0,
-  "failed": 45,
-  "remaining": 20386,
+  "filled": 4,
+  "failed": 51,
+  "remaining": 20371,
   "current_show": {
-    "title": "Our Blues",
-    "tmdb_tv": 135840,
-    "plan": "plans/netflix/our-blues-81568842.json",
+    "title": "Alicia's Law",
+    "tmdb_tv": 338562,
+    "plan": "plans/netflix/alicia-s-law-82013594.json",
     "title_ar": ""
   },
-  "attempted": 45,
-  "skipped_already_on_tmdb": 0,
+  "attempted": 60,
+  "skipped_already_on_tmdb": 5,
   "last": {
-    "episode": "135840 S1E9",
-    "result": "failed",
-    "at": "2026-12-15T10:53:00+00:00"
+    "episode": "338562 S1E15",
+    "result": "complete",
+    "at": "2026-12-15T10:59:27+00:00"
   }
 }
