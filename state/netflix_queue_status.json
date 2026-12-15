@@ -1,23 +1,25 @@
 {
   "started_at": "2026-12-15T09:07:59+00:00",
   "run_id": "49504269676",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 1700,
   "episodes_pending_at_start": 20511,
-  "filled": 17,
+  "filled": 22,
   "failed": 58,
-  "remaining": 20436,
+  "remaining": 20431,
   "current_show": {
     "title": "Take Charge of My Heart",
     "tmdb_tv": 289423,
     "plan": "plans/netflix/take-charge-of-my-heart-82016402.json",
     "title_ar": ""
   },
-  "attempted": 75,
+  "attempted": 80,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "289423 S1E1",
+    "episode": "289423 S1E6",
     "result": "filled",
-    "at": "2026-12-15T10:07:17+00:00"
-  }
+    "at": "2026-12-15T10:08:02+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-15T10:08:05+00:00"
 }
