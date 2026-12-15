@@ -1,25 +1,23 @@
 {
-  "started_at": "2026-12-15T05:02:25+00:00",
-  "run_id": "49467676896",
-  "state": "stopped_deadline",
-  "shows_pending": 1721,
-  "episodes_pending_at_start": 21007,
-  "filled": 96,
-  "failed": 47,
-  "remaining": 20864,
+  "started_at": "2026-12-15T06:03:20+00:00",
+  "run_id": "49475920203",
+  "state": "running",
+  "shows_pending": 1715,
+  "episodes_pending_at_start": 20864,
+  "filled": 0,
+  "failed": 15,
+  "remaining": 20849,
   "current_show": {
-    "title": "Marcella",
-    "tmdb_tv": 66023,
-    "plan": "plans/netflix/marcella-80094728.json",
+    "title": "Wakfu",
+    "tmdb_tv": 64414,
+    "plan": "plans/netflix/wakfu-80003196.json",
     "title_ar": ""
   },
-  "attempted": 143,
+  "attempted": 15,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "110534 S1E3",
+    "episode": "64414 S3E6",
     "result": "failed",
-    "at": "2026-12-15T06:02:36+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-15T06:02:37+00:00"
+    "at": "2026-12-15T06:18:06+00:00"
+  }
 }
