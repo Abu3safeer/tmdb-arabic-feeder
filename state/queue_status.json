@@ -4,19 +4,19 @@
   "state": "running",
   "shows_pending": 705,
   "episodes_pending_at_start": 8946,
-  "filled": 14,
-  "failed": 46,
-  "remaining": 8886,
+  "filled": 24,
+  "failed": 51,
+  "remaining": 8871,
   "current_show": {
-    "title": "Handyman Saitou in Another World",
-    "tmdb_tv": 155942,
-    "plan": "plans/crunchyroll/handyman-saitou-in-another-world.json"
+    "title": "Love Live! Nijigasaki High School Idol Club",
+    "tmdb_tv": 103511,
+    "plan": "plans/crunchyroll/love-live-nijigasaki-high-school-idol-club.json"
   },
-  "attempted": 60,
+  "attempted": 75,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "155942 S1E2",
-    "result": "filled",
-    "at": "2026-12-15T09:02:48+00:00"
+    "episode": "103511 S2E2",
+    "result": "failed",
+    "at": "2026-12-15T09:09:26+00:00"
   }
 }
