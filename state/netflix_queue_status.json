@@ -1,23 +1,25 @@
 {
   "started_at": "2026-12-15T16:15:48+00:00",
   "run_id": "49586614561",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 1665,
   "episodes_pending_at_start": 19735,
-  "filled": 104,
+  "filled": 107,
   "failed": 46,
-  "remaining": 19585,
+  "remaining": 19582,
   "current_show": {
     "title": "Young Lady and Gentleman",
     "tmdb_tv": 129473,
     "plan": "plans/netflix/young-lady-and-gentleman-81609154.json",
     "title_ar": ""
   },
-  "attempted": 150,
+  "attempted": 153,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "129473 S1E25",
+    "episode": "129473 S1E28",
     "result": "filled",
-    "at": "2026-12-15T17:15:25+00:00"
-  }
+    "at": "2026-12-15T17:15:51+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-15T17:15:54+00:00"
 }
