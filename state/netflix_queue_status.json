@@ -1,23 +1,25 @@
 {
   "started_at": "2026-12-15T15:13:41+00:00",
   "run_id": "49572883803",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 1671,
   "episodes_pending_at_start": 19864,
-  "filled": 77,
-  "failed": 43,
-  "remaining": 19744,
+  "filled": 78,
+  "failed": 51,
+  "remaining": 19735,
   "current_show": {
-    "title": "King the Land",
-    "tmdb_tv": 198004,
-    "plan": "plans/netflix/king-the-land-81671440.json",
+    "title": "The Club",
+    "tmdb_tv": 63314,
+    "plan": "plans/netflix/the-club-80030346.json",
     "title_ar": ""
   },
-  "attempted": 120,
+  "attempted": 129,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "198004 S1E15",
-    "result": "filled",
-    "at": "2026-12-15T16:06:22+00:00"
-  }
+    "episode": "63314 S1E2",
+    "result": "failed",
+    "at": "2026-12-15T16:14:33+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-15T16:14:37+00:00"
 }
