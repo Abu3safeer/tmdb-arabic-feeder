@@ -4,20 +4,20 @@
   "state": "running",
   "shows_pending": 1635,
   "episodes_pending_at_start": 19000,
-  "filled": 46,
-  "failed": 44,
-  "remaining": 18910,
+  "filled": 59,
+  "failed": 46,
+  "remaining": 18895,
   "current_show": {
-    "title": "7SEEDS",
-    "tmdb_tv": 85940,
-    "plan": "plans/netflix/7seeds-80183051.json",
+    "title": "Dark Desire",
+    "tmdb_tv": 105214,
+    "plan": "plans/netflix/dark-desire-81090319.json",
     "title_ar": ""
   },
-  "attempted": 90,
+  "attempted": 105,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "85940 S1E11",
-    "result": "filled",
-    "at": "2026-12-15T22:11:55+00:00"
+    "episode": "105214 S1E2",
+    "result": "failed",
+    "at": "2026-12-15T22:15:45+00:00"
   }
 }
