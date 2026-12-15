@@ -1,24 +1,22 @@
 {
-  "started_at": "2026-12-15T08:15:20+00:00",
-  "run_id": "49495239469",
-  "state": "stopped_deadline",
-  "shows_pending": 705,
-  "episodes_pending_at_start": 8946,
-  "filled": 24,
-  "failed": 57,
-  "remaining": 8865,
+  "started_at": "2026-12-15T09:16:17+00:00",
+  "run_id": "49505724183",
+  "state": "running",
+  "shows_pending": 700,
+  "episodes_pending_at_start": 8865,
+  "filled": 0,
+  "failed": 15,
+  "remaining": 8850,
   "current_show": {
-    "title": "My Clueless First Friend",
-    "tmdb_tv": 214547,
-    "plan": "plans/crunchyroll/my-clueless-first-friend.json"
+    "title": "In the Heart of Kunoichi Tsubaki",
+    "tmdb_tv": 138180,
+    "plan": "plans/crunchyroll/in-the-heart-of-kunoichi-tsubaki.json"
   },
-  "attempted": 81,
+  "attempted": 15,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "214547 S1E2",
+    "episode": "138180 S1E12",
     "result": "failed",
-    "at": "2026-12-15T09:15:24+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-15T09:15:27+00:00"
+    "at": "2026-12-15T09:31:04+00:00"
+  }
 }
