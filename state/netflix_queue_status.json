@@ -1,23 +1,25 @@
 {
   "started_at": "2026-12-15T14:12:56+00:00",
   "run_id": "49559862857",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 1676,
   "episodes_pending_at_start": 19986,
-  "filled": 70,
+  "filled": 72,
   "failed": 50,
-  "remaining": 19866,
+  "remaining": 19864,
   "current_show": {
-    "title": "Fate: The Winx Saga",
-    "tmdb_tv": 97175,
-    "plan": "plans/netflix/fate-the-winx-saga-80220679.json",
+    "title": "Hometown Cha-Cha-Cha",
+    "tmdb_tv": 128883,
+    "plan": "plans/netflix/hometown-cha-cha-cha-81473182.json",
     "title_ar": ""
   },
-  "attempted": 120,
+  "attempted": 122,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "97175 S2E6",
+    "episode": "128883 S1E1",
     "result": "filled",
-    "at": "2026-12-15T15:12:24+00:00"
-  }
+    "at": "2026-12-15T15:12:54+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-15T15:12:57+00:00"
 }
