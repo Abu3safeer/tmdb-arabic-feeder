@@ -1,22 +1,24 @@
 {
   "started_at": "2026-12-15T20:31:57+00:00",
   "run_id": "49640288052",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 642,
   "episodes_pending_at_start": 8027,
   "filled": 0,
-  "failed": 60,
-  "remaining": 7967,
+  "failed": 62,
+  "remaining": 7965,
   "current_show": {
-    "title": "Deaimon: Recipe for Happiness",
-    "tmdb_tv": 123818,
-    "plan": "plans/crunchyroll/deaimon-recipe-for-happiness.json"
+    "title": "ZatsuTabi: That's Journey",
+    "tmdb_tv": 254853,
+    "plan": "plans/crunchyroll/zatsutabi-thats-journey.json"
   },
-  "attempted": 60,
+  "attempted": 62,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "123818 S1E1",
+    "episode": "123818 S1E3",
     "result": "failed",
-    "at": "2026-12-15T21:30:31+00:00"
-  }
+    "at": "2026-12-15T21:32:43+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-15T21:32:44+00:00"
 }
