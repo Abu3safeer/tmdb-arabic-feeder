@@ -1,24 +1,22 @@
 {
-  "started_at": "2026-12-15T19:30:27+00:00",
-  "run_id": "49627790787",
-  "state": "stopped_deadline",
-  "shows_pending": 646,
-  "episodes_pending_at_start": 8088,
+  "started_at": "2026-12-15T20:31:57+00:00",
+  "run_id": "49640288052",
+  "state": "running",
+  "shows_pending": 642,
+  "episodes_pending_at_start": 8027,
   "filled": 0,
-  "failed": 61,
-  "remaining": 8027,
+  "failed": 15,
+  "remaining": 8012,
   "current_show": {
-    "title": "Sugar Apple Fairy Tale",
-    "tmdb_tv": 135335,
-    "plan": "plans/crunchyroll/sugar-apple-fairy-tale.json"
+    "title": "PreCure Splash Star",
+    "tmdb_tv": 36324,
+    "plan": "plans/crunchyroll/precure-splash-star.json"
   },
-  "attempted": 61,
+  "attempted": 15,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "135335 S1E2",
+    "episode": "36324 S1E20",
     "result": "failed",
-    "at": "2026-12-15T20:30:28+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-15T20:30:31+00:00"
+    "at": "2026-12-15T20:46:40+00:00"
+  }
 }
