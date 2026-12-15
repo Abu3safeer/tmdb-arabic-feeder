@@ -4,19 +4,19 @@
   "state": "running",
   "shows_pending": 692,
   "episodes_pending_at_start": 8762,
-  "filled": 12,
-  "failed": 48,
-  "remaining": 8702,
+  "filled": 21,
+  "failed": 54,
+  "remaining": 8687,
   "current_show": {
-    "title": "Shenmue the Animation",
-    "tmdb_tv": 108891,
-    "plan": "plans/crunchyroll/shenmue-the-animation.json"
+    "title": "Undead Murder Farce",
+    "tmdb_tv": 222785,
+    "plan": "plans/crunchyroll/undead-murder-farce.json"
   },
-  "attempted": 60,
+  "attempted": 75,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "108891 S1E3",
-    "result": "failed",
-    "at": "2026-12-15T11:06:06+00:00"
+    "episode": "222785 S1E9",
+    "result": "filled",
+    "at": "2026-12-15T11:13:15+00:00"
   }
 }

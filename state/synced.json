@@ -79270,6 +79270,129 @@
       "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/108891/season/1/episode/3/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/108891-shenmue-the-animation?language=ar-SA title='ترجمة مسلسل تلفزيوني - Shenmue the Animation — The Movie Database (TMDB)' h2='Shenmue the Animation' forms=['search_form']\")",
       "updated_at": "2026-12-15T11:06:06+00:00",
       "permanent": true
+    },
+    "101099:1:1:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/101099/season/1/episode/1/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/101099?language=ar-SA title='ترجمة مسلسل تلفزيوني - Fairies Album — The Movie Database (TMDB)' h2='Fairies Album' forms=['search_form']\")",
+      "updated_at": "2026-12-15T11:07:14+00:00",
+      "permanent": true
+    },
+    "101099:1:2:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/101099/season/1/episode/2/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/101099?language=ar-SA title='ترجمة مسلسل تلفزيوني - Fairies Album — The Movie Database (TMDB)' h2='Fairies Album' forms=['search_form']\")",
+      "updated_at": "2026-12-15T11:08:13+00:00",
+      "permanent": true
+    },
+    "101099:1:3:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/101099/season/1/episode/3/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/101099?language=ar-SA title='ترجمة مسلسل تلفزيوني - Fairies Album — The Movie Database (TMDB)' h2='Fairies Album' forms=['search_form']\")",
+      "updated_at": "2026-12-15T11:09:12+00:00",
+      "permanent": true
+    },
+    "199920:1:1:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/199920/season/1/episode/1/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/199920?language=ar-SA title='ترجمة مسلسل تلفزيوني - KamiKatsu: Working for God in a Godless World — The Movie' h2='KamiKatsu: Working for God in a Godless World' forms=['search_form']\")",
+      "updated_at": "2026-12-15T11:10:08+00:00",
+      "permanent": true
+    },
+    "199920:1:2:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/199920/season/1/episode/2/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/199920?language=ar-SA title='ترجمة مسلسل تلفزيوني - KamiKatsu: Working for God in a Godless World — The Movie' h2='KamiKatsu: Working for God in a Godless World' forms=['search_form']\")",
+      "updated_at": "2026-12-15T11:11:07+00:00",
+      "permanent": true
+    },
+    "199920:1:3:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/199920/season/1/episode/3/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/199920?language=ar-SA title='ترجمة مسلسل تلفزيوني - KamiKatsu: Working for God in a Godless World — The Movie' h2='KamiKatsu: Working for God in a Godless World' forms=['search_form']\")",
+      "updated_at": "2026-12-15T11:12:06+00:00",
+      "permanent": true
+    },
+    "222785:1:1:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-15T11:12:11+00:00"
+    },
+    "222785:1:2:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-15T11:12:18+00:00"
+    },
+    "222785:1:3:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-15T11:12:26+00:00"
+    },
+    "222785:1:4:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-15T11:12:34+00:00"
+    },
+    "222785:1:5:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-15T11:12:42+00:00"
+    },
+    "222785:1:6:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-15T11:12:50+00:00"
+    },
+    "222785:1:7:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-15T11:12:58+00:00"
+    },
+    "222785:1:8:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-15T11:13:07+00:00"
+    },
+    "222785:1:9:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-15T11:13:15+00:00"
     }
   }
 }
