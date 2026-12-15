@@ -4,19 +4,19 @@
   "state": "running",
   "shows_pending": 737,
   "episodes_pending_at_start": 9480,
-  "filled": 0,
-  "failed": 45,
-  "remaining": 9435,
+  "filled": 9,
+  "failed": 51,
+  "remaining": 9420,
   "current_show": {
-    "title": "Eden of the East",
-    "tmdb_tv": 21750,
-    "plan": "plans/crunchyroll/eden-of-the-east.json"
+    "title": "I Got a Cheat Skill in Another World and Became Unrivaled in The Real World, Too",
+    "tmdb_tv": 208493,
+    "plan": "plans/crunchyroll/i-got-a-cheat-skill-in-another-world-and-became-unrivaled-in-the-real-world-too.json"
   },
-  "attempted": 45,
+  "attempted": 60,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "21750 S1E6",
-    "result": "failed",
-    "at": "2026-12-15T01:48:06+00:00"
+    "episode": "208493 S1E9",
+    "result": "filled",
+    "at": "2026-12-15T01:55:09+00:00"
   }
 }

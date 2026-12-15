@@ -73743,6 +73743,129 @@
       "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/21750/season/1/episode/6/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/21750-eden-of-the-east?language=ar-SA title='ترجمة مسلسل تلفزيوني - Eden of the East — The Movie Database (TMDB)' h2='Eden of the East' forms=['search_form']\")",
       "updated_at": "2026-12-15T01:48:06+00:00",
       "permanent": true
+    },
+    "239214:1:2:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/239214/season/1/episode/2/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/239214-a-condition-called-love?language=ar-SA title='ترجمة مسلسل تلفزيوني - A Condition Called Love — The Movie Database (TMDB)' h2='A Condition Called Love' forms=['search_form']\")",
+      "updated_at": "2026-12-15T01:49:07+00:00",
+      "permanent": true
+    },
+    "239214:1:3:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/239214/season/1/episode/3/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/239214-a-condition-called-love?language=ar-SA title='ترجمة مسلسل تلفزيوني - A Condition Called Love — The Movie Database (TMDB)' h2='A Condition Called Love' forms=['search_form']\")",
+      "updated_at": "2026-12-15T01:50:07+00:00",
+      "permanent": true
+    },
+    "239214:1:4:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/239214/season/1/episode/4/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/239214-a-condition-called-love?language=ar-SA title='ترجمة مسلسل تلفزيوني - A Condition Called Love — The Movie Database (TMDB)' h2='A Condition Called Love' forms=['search_form']\")",
+      "updated_at": "2026-12-15T01:51:06+00:00",
+      "permanent": true
+    },
+    "107001:1:1:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/107001/season/1/episode/1/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/107001?language=ar-SA title='ترجمة مسلسل تلفزيوني - The Idaten Deities Know Only Peace — The Movie Database (' h2='The Idaten Deities Know Only Peace' forms=['search_form']\")",
+      "updated_at": "2026-12-15T01:52:02+00:00",
+      "permanent": true
+    },
+    "107001:1:2:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/107001/season/1/episode/2/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/107001?language=ar-SA title='ترجمة مسلسل تلفزيوني - The Idaten Deities Know Only Peace — The Movie Database (' h2='The Idaten Deities Know Only Peace' forms=['search_form']\")",
+      "updated_at": "2026-12-15T01:53:01+00:00",
+      "permanent": true
+    },
+    "107001:1:3:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/107001/season/1/episode/3/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/107001?language=ar-SA title='ترجمة مسلسل تلفزيوني - The Idaten Deities Know Only Peace — The Movie Database (' h2='The Idaten Deities Know Only Peace' forms=['search_form']\")",
+      "updated_at": "2026-12-15T01:54:01+00:00",
+      "permanent": true
+    },
+    "208493:1:1:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-15T01:54:06+00:00"
+    },
+    "208493:1:2:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-15T01:54:14+00:00"
+    },
+    "208493:1:3:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-15T01:54:22+00:00"
+    },
+    "208493:1:4:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-15T01:54:30+00:00"
+    },
+    "208493:1:5:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-15T01:54:37+00:00"
+    },
+    "208493:1:6:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-15T01:54:46+00:00"
+    },
+    "208493:1:7:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-15T01:54:54+00:00"
+    },
+    "208493:1:8:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-15T01:55:02+00:00"
+    },
+    "208493:1:9:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-15T01:55:09+00:00"
     }
   }
 }
