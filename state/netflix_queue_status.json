@@ -5,19 +5,19 @@
   "shows_pending": 1700,
   "episodes_pending_at_start": 20511,
   "filled": 0,
-  "failed": 15,
-  "remaining": 20496,
+  "failed": 30,
+  "remaining": 20481,
   "current_show": {
-    "title": "Queer Eye",
-    "tmdb_tv": 76922,
-    "plan": "plans/netflix/queer-eye-80160037.json",
+    "title": "The Good Detective",
+    "tmdb_tv": 99480,
+    "plan": "plans/netflix/the-good-detective-81323914.json",
     "title_ar": ""
   },
-  "attempted": 15,
+  "attempted": 30,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "76922 S3E7",
+    "episode": "99480 S1E16",
     "result": "failed",
-    "at": "2026-12-15T09:22:45+00:00"
+    "at": "2026-12-15T09:37:26+00:00"
   }
 }
