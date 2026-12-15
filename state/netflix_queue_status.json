@@ -1,23 +1,25 @@
 {
   "started_at": "2026-12-15T13:12:04+00:00",
   "run_id": "49547918407",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 1680,
   "episodes_pending_at_start": 20120,
-  "filled": 72,
+  "filled": 86,
   "failed": 48,
-  "remaining": 20000,
+  "remaining": 19986,
   "current_show": {
-    "title": "Love Next Door",
-    "tmdb_tv": 241454,
-    "plan": "plans/netflix/love-next-door-81739044.json",
+    "title": "La Reina del Sur",
+    "tmdb_tv": 31586,
+    "plan": "plans/netflix/la-reina-del-sur-70205672.json",
     "title_ar": ""
   },
-  "attempted": 120,
+  "attempted": 134,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "241454 S1E14",
+    "episode": "31586 S2E12",
     "result": "filled",
-    "at": "2026-12-15T14:09:57+00:00"
-  }
+    "at": "2026-12-15T14:12:04+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-15T14:12:07+00:00"
 }
