@@ -1,22 +1,24 @@
 {
   "started_at": "2026-12-15T06:11:04+00:00",
   "run_id": "49476972376",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 715,
   "episodes_pending_at_start": 9088,
-  "filled": 20,
-  "failed": 55,
-  "remaining": 9013,
+  "filled": 21,
+  "failed": 59,
+  "remaining": 9008,
   "current_show": {
-    "title": "Berserk (2016)",
-    "tmdb_tv": 66053,
-    "plan": "plans/crunchyroll/berserk-2016.json"
+    "title": "Tales of Wedding Rings",
+    "tmdb_tv": 218493,
+    "plan": "plans/crunchyroll/tales-of-wedding-rings.json"
   },
-  "attempted": 75,
+  "attempted": 80,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "66053 S2E11",
-    "result": "filled",
-    "at": "2026-12-15T07:07:49+00:00"
-  }
+    "episode": "218493 S1E4",
+    "result": "failed",
+    "at": "2026-12-15T07:11:52+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-15T07:11:55+00:00"
 }
