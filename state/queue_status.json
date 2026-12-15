@@ -1,22 +1,24 @@
 {
   "started_at": "2026-12-15T10:17:41+00:00",
   "run_id": "49516758975",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 692,
   "episodes_pending_at_start": 8762,
-  "filled": 36,
-  "failed": 54,
-  "remaining": 8672,
+  "filled": 49,
+  "failed": 55,
+  "remaining": 8658,
   "current_show": {
-    "title": "Tokyo Ravens",
-    "tmdb_tv": 67395,
-    "plan": "plans/crunchyroll/tokyo-ravens.json"
+    "title": "ODDTAXI",
+    "tmdb_tv": 116727,
+    "plan": "plans/crunchyroll/oddtaxi.json"
   },
-  "attempted": 90,
+  "attempted": 104,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "67395 S1E11",
-    "result": "filled",
-    "at": "2026-12-15T11:15:31+00:00"
-  }
+    "episode": "116727 S1E1",
+    "result": "failed",
+    "at": "2026-12-15T11:18:16+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-15T11:18:19+00:00"
 }
