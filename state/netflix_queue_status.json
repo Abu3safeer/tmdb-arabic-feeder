@@ -1,25 +1,23 @@
 {
-  "started_at": "2026-12-15T03:00:02+00:00",
-  "run_id": "49451272499",
-  "state": "stopped_deadline",
-  "shows_pending": 1736,
-  "episodes_pending_at_start": 21234,
-  "filled": 47,
-  "failed": 55,
-  "remaining": 21132,
+  "started_at": "2026-12-15T04:01:09+00:00",
+  "run_id": "49459519425",
+  "state": "running",
+  "shows_pending": 1729,
+  "episodes_pending_at_start": 21132,
+  "filled": 0,
+  "failed": 15,
+  "remaining": 21117,
   "current_show": {
-    "title": "The Order",
-    "tmdb_tv": 82104,
-    "plan": "plans/netflix/the-order-80238357.json",
+    "title": "Lego Dreamzzz",
+    "tmdb_tv": 225320,
+    "plan": "plans/netflix/lego-dreamzzz-81628818.json",
     "title_ar": ""
   },
-  "attempted": 102,
+  "attempted": 15,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "82104 S1E2",
+    "episode": "225320 S3E19",
     "result": "failed",
-    "at": "2026-12-15T04:00:11+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-15T04:00:15+00:00"
+    "at": "2026-12-15T04:15:59+00:00"
+  }
 }
