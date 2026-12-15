@@ -1,25 +1,23 @@
 {
-  "started_at": "2026-12-15T12:10:57+00:00",
-  "run_id": "49536799296",
-  "state": "stopped_deadline",
-  "shows_pending": 1686,
-  "episodes_pending_at_start": 20227,
-  "filled": 53,
-  "failed": 54,
-  "remaining": 20120,
+  "started_at": "2026-12-15T13:12:04+00:00",
+  "run_id": "49547918407",
+  "state": "running",
+  "shows_pending": 1680,
+  "episodes_pending_at_start": 20120,
+  "filled": 0,
+  "failed": 15,
+  "remaining": 20105,
   "current_show": {
-    "title": "Dew Drop Diaries",
-    "tmdb_tv": 218577,
-    "plan": "plans/netflix/dew-drop-diaries-81296783.json",
+    "title": "The Good Detective",
+    "tmdb_tv": 99480,
+    "plan": "plans/netflix/the-good-detective-81323914.json",
     "title_ar": ""
   },
-  "attempted": 107,
+  "attempted": 15,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "88728 S1E3",
+    "episode": "99480 S2E13",
     "result": "failed",
-    "at": "2026-12-15T13:11:17+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-15T13:11:17+00:00"
+    "at": "2026-12-15T13:26:52+00:00"
+  }
 }
