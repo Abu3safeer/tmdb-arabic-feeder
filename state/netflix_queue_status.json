@@ -4,20 +4,20 @@
   "state": "running",
   "shows_pending": 1659,
   "episodes_pending_at_start": 19582,
-  "filled": 60,
+  "filled": 75,
   "failed": 45,
-  "remaining": 19477,
+  "remaining": 19462,
   "current_show": {
-    "title": "The Rain",
-    "tmdb_tv": 76719,
-    "plan": "plans/netflix/the-rain-80154610.json",
+    "title": "Princess Power",
+    "tmdb_tv": 209708,
+    "plan": "plans/netflix/princess-power-80222411.json",
     "title_ar": ""
   },
-  "attempted": 105,
+  "attempted": 120,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "76719 S2E6",
+    "episode": "209708 S1E9",
     "result": "filled",
-    "at": "2026-12-15T18:08:31+00:00"
+    "at": "2026-12-15T18:10:33+00:00"
   }
 }
