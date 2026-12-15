@@ -1,23 +1,25 @@
 {
   "started_at": "2026-12-15T07:04:59+00:00",
   "run_id": "49484683159",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 1708,
   "episodes_pending_at_start": 20738,
-  "filled": 87,
+  "filled": 88,
   "failed": 48,
-  "remaining": 20603,
+  "remaining": 20602,
   "current_show": {
     "title": "It's Okay to Not Be Okay",
     "tmdb_tv": 96462,
     "plan": "plans/netflix/it-s-okay-to-not-be-okay-81243992.json",
     "title_ar": ""
   },
-  "attempted": 135,
+  "attempted": 136,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "96462 S1E13",
+    "episode": "96462 S1E14",
     "result": "filled",
-    "at": "2026-12-15T08:04:54+00:00"
-  }
+    "at": "2026-12-15T08:05:05+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-15T08:05:08+00:00"
 }
