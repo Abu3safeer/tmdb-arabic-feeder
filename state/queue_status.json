@@ -4,19 +4,19 @@
   "state": "running",
   "shows_pending": 700,
   "episodes_pending_at_start": 8865,
-  "filled": 15,
-  "failed": 45,
-  "remaining": 8805,
+  "filled": 27,
+  "failed": 48,
+  "remaining": 8790,
   "current_show": {
-    "title": "Clevatess",
-    "tmdb_tv": 258348,
-    "plan": "plans/crunchyroll/clevatess.json"
+    "title": "A Galaxy Next Door",
+    "tmdb_tv": 200732,
+    "plan": "plans/crunchyroll/a-galaxy-next-door.json"
   },
-  "attempted": 60,
+  "attempted": 75,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "258348 S2E3",
+    "episode": "200732 S1E2",
     "result": "filled",
-    "at": "2026-12-15T10:02:41+00:00"
+    "at": "2026-12-15T10:07:29+00:00"
   }
 }
