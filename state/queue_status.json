@@ -4,19 +4,19 @@
   "state": "running",
   "shows_pending": 680,
   "episodes_pending_at_start": 8596,
-  "filled": 0,
-  "failed": 45,
-  "remaining": 8551,
+  "filled": 12,
+  "failed": 48,
+  "remaining": 8536,
   "current_show": {
-    "title": "Secrets of the Silent Witch",
-    "tmdb_tv": 281058,
-    "plan": "plans/crunchyroll/secrets-of-the-silent-witch.json"
+    "title": "Saki",
+    "tmdb_tv": 29884,
+    "plan": "plans/crunchyroll/saki.json"
   },
-  "attempted": 45,
+  "attempted": 60,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "281058 S1E6",
-    "result": "failed",
-    "at": "2026-12-15T13:04:38+00:00"
+    "episode": "29884 S1E15",
+    "result": "filled",
+    "at": "2026-12-15T13:09:11+00:00"
   }
 }

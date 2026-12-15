@@ -80401,6 +80401,135 @@
       "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/281058/season/1/episode/6/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/281058-silent-witch?language=ar-SA title='ترجمة مسلسل تلفزيوني - Secrets of the Silent Witch — The Movie Database (TMDB)' h2='Secrets of the Silent Witch' forms=['search_form']\")",
       "updated_at": "2026-12-15T13:04:38+00:00",
       "permanent": true
+    },
+    "118821:1:1:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound('https://www.themoviedb.org/tv/118821/season/1/episode/1/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/118821?language=ar-SA title=\"ترجمة مسلسل تلفزيوني - The World\\'s Finest Assassin Gets Reincarnated in Another \" h2=\"The World\\'s Finest Assassin Gets Reincarnated in Another World as an Aristocrat\" forms=[\\'search_form\\']')",
+      "updated_at": "2026-12-15T13:05:38+00:00",
+      "permanent": true
+    },
+    "118821:1:2:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound('https://www.themoviedb.org/tv/118821/season/1/episode/2/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/118821?language=ar-SA title=\"ترجمة مسلسل تلفزيوني - The World\\'s Finest Assassin Gets Reincarnated in Another \" h2=\"The World\\'s Finest Assassin Gets Reincarnated in Another World as an Aristocrat\" forms=[\\'search_form\\']')",
+      "updated_at": "2026-12-15T13:06:37+00:00",
+      "permanent": true
+    },
+    "118821:1:5:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound('https://www.themoviedb.org/tv/118821/season/1/episode/5/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/118821?language=ar-SA title=\"ترجمة مسلسل تلفزيوني - The World\\'s Finest Assassin Gets Reincarnated in Another \" h2=\"The World\\'s Finest Assassin Gets Reincarnated in Another World as an Aristocrat\" forms=[\\'search_form\\']')",
+      "updated_at": "2026-12-15T13:07:36+00:00",
+      "permanent": true
+    },
+    "29884:1:3:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-15T13:07:42+00:00"
+    },
+    "29884:1:4:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-15T13:07:50+00:00"
+    },
+    "29884:1:5:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-15T13:07:58+00:00"
+    },
+    "29884:1:6:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-15T13:08:06+00:00"
+    },
+    "29884:1:7:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-15T13:08:14+00:00"
+    },
+    "29884:1:8:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-15T13:08:22+00:00"
+    },
+    "29884:1:10:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-15T13:08:30+00:00"
+    },
+    "29884:1:11:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-15T13:08:38+00:00"
+    },
+    "29884:1:12:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-15T13:08:46+00:00"
+    },
+    "29884:1:13:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-15T13:08:55+00:00"
+    },
+    "29884:1:14:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-15T13:09:03+00:00"
+    },
+    "29884:1:15:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-15T13:09:11+00:00"
     }
   }
 }
