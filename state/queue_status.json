@@ -1,22 +1,24 @@
 {
   "started_at": "2026-12-15T14:23:06+00:00",
   "run_id": "49562020307",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 672,
   "episodes_pending_at_start": 8445,
-  "filled": 17,
+  "filled": 21,
   "failed": 58,
-  "remaining": 8370,
+  "remaining": 8366,
   "current_show": {
     "title": "TRINITY SEVEN",
     "tmdb_tv": 61460,
     "plan": "plans/crunchyroll/trinity-seven.json"
   },
-  "attempted": 75,
+  "attempted": 79,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "61460 S1E5",
+    "episode": "61460 S1E9",
     "result": "filled",
-    "at": "2026-12-15T15:22:31+00:00"
-  }
+    "at": "2026-12-15T15:23:06+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-15T15:23:09+00:00"
 }
