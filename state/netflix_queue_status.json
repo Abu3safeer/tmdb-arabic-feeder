@@ -4,20 +4,20 @@
   "state": "running",
   "shows_pending": 1743,
   "episodes_pending_at_start": 21462,
-  "filled": 0,
-  "failed": 45,
-  "remaining": 21417,
+  "filled": 8,
+  "failed": 52,
+  "remaining": 21402,
   "current_show": {
-    "title": "Slasher",
-    "tmdb_tv": 65784,
-    "plan": "plans/netflix/slasher-80105452.json",
+    "title": "The Empress Ki",
+    "tmdb_tv": 61148,
+    "plan": "plans/netflix/the-empress-ki-80093324.json",
     "title_ar": ""
   },
-  "attempted": 45,
+  "attempted": 60,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "65784 S3E2",
-    "result": "failed",
-    "at": "2026-12-15T01:41:46+00:00"
+    "episode": "61148 S1E28",
+    "result": "filled",
+    "at": "2026-12-15T01:49:38+00:00"
   }
 }
