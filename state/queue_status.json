@@ -1,22 +1,24 @@
 {
   "started_at": "2026-12-15T03:06:32+00:00",
   "run_id": "49452216825",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 729,
   "episodes_pending_at_start": 9305,
-  "filled": 19,
-  "failed": 56,
-  "remaining": 9230,
+  "filled": 24,
+  "failed": 58,
+  "remaining": 9223,
   "current_show": {
-    "title": "Fena: Pirate Princess",
-    "tmdb_tv": 106480,
-    "plan": "plans/crunchyroll/fena-pirate-princess.json"
+    "title": "Tsuredure Children",
+    "tmdb_tv": 72509,
+    "plan": "plans/crunchyroll/tsuredure-children.json"
   },
-  "attempted": 75,
+  "attempted": 82,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "106480 S1E7",
-    "result": "filled",
-    "at": "2026-12-15T04:04:19+00:00"
-  }
+    "episode": "72509 S1E2",
+    "result": "failed",
+    "at": "2026-12-15T04:07:01+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-15T04:07:04+00:00"
 }
