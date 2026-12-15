@@ -4,20 +4,20 @@
   "state": "running",
   "shows_pending": 1721,
   "episodes_pending_at_start": 21007,
-  "filled": 0,
-  "failed": 30,
-  "remaining": 20977,
+  "filled": 4,
+  "failed": 41,
+  "remaining": 20962,
   "current_show": {
-    "title": "The Order",
-    "tmdb_tv": 82104,
-    "plan": "plans/netflix/the-order-80238357.json",
+    "title": "Cable Girls",
+    "tmdb_tv": 71225,
+    "plan": "plans/netflix/cable-girls-80100929.json",
     "title_ar": ""
   },
-  "attempted": 30,
+  "attempted": 45,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "82104 S1E6",
-    "result": "failed",
-    "at": "2026-12-15T05:31:55+00:00"
+    "episode": "71225 S1E4",
+    "result": "filled",
+    "at": "2026-12-15T05:43:18+00:00"
   }
 }
