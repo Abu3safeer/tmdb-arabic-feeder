@@ -1,24 +1,22 @@
 {
-  "started_at": "2026-12-15T13:21:46+00:00",
-  "run_id": "49549763384",
-  "state": "stopped_deadline",
-  "shows_pending": 674,
-  "episodes_pending_at_start": 8507,
+  "started_at": "2026-12-15T14:23:06+00:00",
+  "run_id": "49562020307",
+  "state": "running",
+  "shows_pending": 672,
+  "episodes_pending_at_start": 8445,
   "filled": 0,
-  "failed": 62,
-  "remaining": 8445,
+  "failed": 15,
+  "remaining": 8430,
   "current_show": {
-    "title": "If It's for My Daughter, I'd Even Defeat a Demon Lord",
-    "tmdb_tv": 88804,
-    "plan": "plans/crunchyroll/if-its-for-my-daughter-id-even-defeat-a-demon-lord.json"
+    "title": "MAGICAL CIRCLE GURU-GURU (2017)",
+    "tmdb_tv": 72788,
+    "plan": "plans/crunchyroll/magical-circle-guru-guru-2017.json"
   },
-  "attempted": 62,
+  "attempted": 15,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "69286 S1E3",
+    "episode": "72788 S1E11",
     "result": "failed",
-    "at": "2026-12-15T14:22:28+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-15T14:22:28+00:00"
+    "at": "2026-12-15T14:37:54+00:00"
+  }
 }
