@@ -4,19 +4,19 @@
   "state": "running",
   "shows_pending": 658,
   "episodes_pending_at_start": 8291,
-  "filled": 0,
-  "failed": 45,
-  "remaining": 8246,
+  "filled": 1,
+  "failed": 59,
+  "remaining": 8231,
   "current_show": {
-    "title": "Girlfriend, Girlfriend",
-    "tmdb_tv": 113137,
-    "plan": "plans/crunchyroll/girlfriend-girlfriend.json"
+    "title": "Tomodachi Game",
+    "tmdb_tv": 137718,
+    "plan": "plans/crunchyroll/tomodachi-game.json"
   },
-  "attempted": 45,
+  "attempted": 60,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "113137 S1E3",
-    "result": "failed",
-    "at": "2026-12-15T17:10:22+00:00"
+    "episode": "137718 S1E1",
+    "result": "filled",
+    "at": "2026-12-15T17:24:04+00:00"
   }
 }
