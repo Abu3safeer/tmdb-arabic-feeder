@@ -80072,6 +80072,20 @@
       "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/281058/season/1/episode/1/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/281058-silent-witch?language=ar-SA title='ترجمة مسلسل تلفزيوني - Secrets of the Silent Witch — The Movie Database (TMDB)' h2='Secrets of the Silent Witch' forms=['search_form']\")",
       "updated_at": "2026-12-15T12:17:38+00:00",
       "permanent": true
+    },
+    "281058:1:2:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/281058/season/1/episode/2/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/281058-silent-witch?language=ar-SA title='ترجمة مسلسل تلفزيوني - Secrets of the Silent Witch — The Movie Database (TMDB)' h2='Secrets of the Silent Witch' forms=['search_form']\")",
+      "updated_at": "2026-12-15T12:18:52+00:00",
+      "permanent": true
+    },
+    "281058:1:3:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/281058/season/1/episode/3/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/281058-silent-witch?language=ar-SA title='ترجمة مسلسل تلفزيوني - Secrets of the Silent Witch — The Movie Database (TMDB)' h2='Secrets of the Silent Witch' forms=['search_form']\")",
+      "updated_at": "2026-12-15T12:19:51+00:00",
+      "permanent": true
     }
   }
 }
