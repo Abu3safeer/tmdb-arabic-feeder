@@ -1,22 +1,24 @@
 {
   "started_at": "2026-12-15T07:12:36+00:00",
   "run_id": "49485840532",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 711,
   "episodes_pending_at_start": 9008,
   "filled": 0,
-  "failed": 60,
-  "remaining": 8948,
+  "failed": 62,
+  "remaining": 8946,
   "current_show": {
-    "title": "The Masterful Cat Is Depressed Again Today",
-    "tmdb_tv": 202821,
-    "plan": "plans/crunchyroll/the-masterful-cat-is-depressed-again-today.json"
+    "title": "Miss Shachiku and the Little Baby Ghost",
+    "tmdb_tv": 127327,
+    "plan": "plans/crunchyroll/miss-shachiku-and-the-little-baby-ghost.json"
   },
-  "attempted": 60,
+  "attempted": 62,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "202821 S1E3",
+    "episode": "127327 S1E2",
     "result": "failed",
-    "at": "2026-12-15T08:11:07+00:00"
-  }
+    "at": "2026-12-15T08:13:18+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-15T08:13:21+00:00"
 }

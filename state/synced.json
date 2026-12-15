@@ -77378,6 +77378,20 @@
       "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/202821/season/1/episode/3/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/202821?language=ar-SA title='ترجمة مسلسل تلفزيوني - The Masterful Cat Is Depressed Again Today — The Movie Da' h2='The Masterful Cat Is Depressed Again Today' forms=['search_form']\")",
       "updated_at": "2026-12-15T08:11:07+00:00",
       "permanent": true
+    },
+    "127327:1:1:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/127327/season/1/episode/1/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/127327?language=ar-SA title='ترجمة مسلسل تلفزيوني - Miss Shachiku and the Little Baby Ghost — The Movie Datab' h2='Miss Shachiku and the Little Baby Ghost' forms=['search_form']\")",
+      "updated_at": "2026-12-15T08:12:19+00:00",
+      "permanent": true
+    },
+    "127327:1:2:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/127327/season/1/episode/2/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/127327?language=ar-SA title='ترجمة مسلسل تلفزيوني - Miss Shachiku and the Little Baby Ghost — The Movie Datab' h2='Miss Shachiku and the Little Baby Ghost' forms=['search_form']\")",
+      "updated_at": "2026-12-15T08:13:18+00:00",
+      "permanent": true
     }
   }
 }
