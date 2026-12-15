@@ -82416,6 +82416,67 @@
       ],
       "locked": [],
       "updated_at": "2026-12-15T05:58:56+00:00"
+    },
+    "212204:1:12:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-15T05:59:06+00:00"
+    },
+    "212204:1:13:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-15T05:59:14+00:00"
+    },
+    "212204:1:14:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-15T05:59:22+00:00"
+    },
+    "212204:1:15:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-15T05:59:30+00:00"
+    },
+    "212204:1:16:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-15T05:59:38+00:00"
+    },
+    "110534:1:1:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/110534/season/1/episode/1/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/110534-d-p?language=ar-SA title='ترجمة مسلسل تلفزيوني - D.P. — The Movie Database (TMDB)' h2='D.P.' forms=['search_form']\")",
+      "updated_at": "2026-12-15T06:00:37+00:00",
+      "permanent": true
+    },
+    "110534:1:2:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/110534/season/1/episode/2/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/110534-d-p?language=ar-SA title='ترجمة مسلسل تلفزيوني - D.P. — The Movie Database (TMDB)' h2='D.P.' forms=['search_form']\")",
+      "updated_at": "2026-12-15T06:01:37+00:00",
+      "permanent": true
+    },
+    "110534:1:3:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/110534/season/1/episode/3/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/110534-d-p?language=ar-SA title='ترجمة مسلسل تلفزيوني - D.P. — The Movie Database (TMDB)' h2='D.P.' forms=['search_form']\")",
+      "updated_at": "2026-12-15T06:02:36+00:00",
+      "permanent": true
     }
   }
 }

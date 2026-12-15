@@ -1,23 +1,25 @@
 {
   "started_at": "2026-12-15T05:02:25+00:00",
   "run_id": "49467676896",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 1721,
   "episodes_pending_at_start": 21007,
-  "filled": 91,
-  "failed": 44,
-  "remaining": 20872,
+  "filled": 96,
+  "failed": 47,
+  "remaining": 20864,
   "current_show": {
-    "title": "Twinkling Watermelon",
-    "tmdb_tv": 212204,
-    "plan": "plans/netflix/twinkling-watermelon-82006291.json",
+    "title": "Marcella",
+    "tmdb_tv": 66023,
+    "plan": "plans/netflix/marcella-80094728.json",
     "title_ar": ""
   },
-  "attempted": 135,
+  "attempted": 143,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "212204 S1E11",
-    "result": "filled",
-    "at": "2026-12-15T05:58:56+00:00"
-  }
+    "episode": "110534 S1E3",
+    "result": "failed",
+    "at": "2026-12-15T06:02:36+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-15T06:02:37+00:00"
 }
