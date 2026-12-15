@@ -4,20 +4,20 @@
   "state": "running",
   "shows_pending": 1715,
   "episodes_pending_at_start": 20864,
-  "filled": 0,
+  "filled": 15,
   "failed": 45,
-  "remaining": 20819,
+  "remaining": 20804,
   "current_show": {
-    "title": "Marcella",
-    "tmdb_tv": 66023,
-    "plan": "plans/netflix/marcella-80094728.json",
+    "title": "Kakegurui",
+    "tmdb_tv": 72305,
+    "plan": "plans/netflix/kakegurui-80175351.json",
     "title_ar": ""
   },
-  "attempted": 45,
+  "attempted": 60,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "66023 S1E3",
-    "result": "failed",
-    "at": "2026-12-15T06:47:26+00:00"
+    "episode": "72305 S1E3",
+    "result": "filled",
+    "at": "2026-12-15T06:49:25+00:00"
   }
 }
