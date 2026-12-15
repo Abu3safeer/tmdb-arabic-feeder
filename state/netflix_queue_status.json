@@ -1,23 +1,25 @@
 {
   "started_at": "2026-12-14T23:56:53+00:00",
   "run_id": "49424183761",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 1745,
   "episodes_pending_at_start": 21566,
-  "filled": 36,
+  "filled": 50,
   "failed": 54,
-  "remaining": 21476,
+  "remaining": 21462,
   "current_show": {
     "title": "The Empress Ki",
     "tmdb_tv": 61148,
     "plan": "plans/netflix/the-empress-ki-80093324.json",
     "title_ar": ""
   },
-  "attempted": 90,
+  "attempted": 104,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "61148 S1E6",
+    "episode": "61148 S1E20",
     "result": "filled",
-    "at": "2026-12-15T00:54:57+00:00"
-  }
+    "at": "2026-12-15T00:56:53+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-15T00:56:56+00:00"
 }
