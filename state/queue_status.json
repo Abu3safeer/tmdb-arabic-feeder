@@ -1,22 +1,24 @@
 {
   "started_at": "2026-12-15T02:05:19+00:00",
   "run_id": "49443623885",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 732,
   "episodes_pending_at_start": 9375,
   "filled": 10,
-  "failed": 50,
-  "remaining": 9315,
+  "failed": 60,
+  "remaining": 9305,
   "current_show": {
-    "title": "Myriad Colors Phantom World",
-    "tmdb_tv": 65333,
-    "plan": "plans/crunchyroll/myriad-colors-phantom-world.json"
+    "title": "DECA-DENCE",
+    "tmdb_tv": 92588,
+    "plan": "plans/crunchyroll/deca-dence.json"
   },
-  "attempted": 60,
+  "attempted": 70,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "65333 S1E2",
+    "episode": "195966 S1E3",
     "result": "failed",
-    "at": "2026-12-15T02:55:45+00:00"
-  }
+    "at": "2026-12-15T03:05:43+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-15T03:05:44+00:00"
 }
