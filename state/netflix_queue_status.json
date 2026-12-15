@@ -4,20 +4,20 @@
   "state": "running",
   "shows_pending": 1708,
   "episodes_pending_at_start": 20738,
-  "filled": 0,
-  "failed": 45,
-  "remaining": 20693,
+  "filled": 12,
+  "failed": 48,
+  "remaining": 20678,
   "current_show": {
-    "title": "Love Life",
-    "tmdb_tv": 102316,
-    "plan": "plans/netflix/love-life-81453839.json",
+    "title": "My Love from the Star",
+    "tmdb_tv": 60957,
+    "plan": "plans/netflix/my-love-from-the-star-80025266.json",
     "title_ar": ""
   },
-  "attempted": 45,
+  "attempted": 60,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "102316 S1E6",
-    "result": "failed",
-    "at": "2026-12-15T07:49:14+00:00"
+    "episode": "60957 S1E12",
+    "result": "filled",
+    "at": "2026-12-15T07:53:50+00:00"
   }
 }
