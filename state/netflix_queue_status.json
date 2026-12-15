@@ -4,20 +4,20 @@
   "state": "running",
   "shows_pending": 1704,
   "episodes_pending_at_start": 20602,
-  "filled": 9,
+  "filled": 24,
   "failed": 51,
-  "remaining": 20542,
+  "remaining": 20527,
   "current_show": {
-    "title": "Hotel Del Luna",
-    "tmdb_tv": 90447,
-    "plan": "plans/netflix/hotel-del-luna-81205849.json",
+    "title": "What's Wrong with Secretary Kim",
+    "tmdb_tv": 79434,
+    "plan": "plans/netflix/what-s-wrong-with-secretary-kim-81030241.json",
     "title_ar": ""
   },
-  "attempted": 60,
+  "attempted": 75,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "90447 S1E7",
+    "episode": "79434 S1E6",
     "result": "filled",
-    "at": "2026-12-15T08:57:38+00:00"
+    "at": "2026-12-15T08:59:48+00:00"
   }
 }
