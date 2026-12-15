@@ -4,19 +4,19 @@
   "state": "running",
   "shows_pending": 705,
   "episodes_pending_at_start": 8946,
-  "filled": 0,
-  "failed": 45,
-  "remaining": 8901,
+  "filled": 14,
+  "failed": 46,
+  "remaining": 8886,
   "current_show": {
-    "title": "Miss Shachiku and the Little Baby Ghost",
-    "tmdb_tv": 127327,
-    "plan": "plans/crunchyroll/miss-shachiku-and-the-little-baby-ghost.json"
+    "title": "Handyman Saitou in Another World",
+    "tmdb_tv": 155942,
+    "plan": "plans/crunchyroll/handyman-saitou-in-another-world.json"
   },
-  "attempted": 45,
+  "attempted": 60,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "127327 S1E4",
-    "result": "failed",
-    "at": "2026-12-15T08:59:43+00:00"
+    "episode": "155942 S1E2",
+    "result": "filled",
+    "at": "2026-12-15T09:02:48+00:00"
   }
 }
