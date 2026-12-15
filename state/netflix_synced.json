@@ -87325,6 +87325,38 @@
       "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/129888/season/1/episode/1/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/129888?language=ar-SA title='ترجمة مسلسل تلفزيوني - Twenty Five Twenty One — The Movie Database (TMDB)' h2='Twenty Five Twenty One' forms=['search_form']\")",
       "updated_at": "2026-12-15T12:07:58+00:00",
       "permanent": true
+    },
+    "129888:1:2:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/129888/season/1/episode/2/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/129888?language=ar-SA title='ترجمة مسلسل تلفزيوني - Twenty Five Twenty One — The Movie Database (TMDB)' h2='Twenty Five Twenty One' forms=['search_form']\")",
+      "updated_at": "2026-12-15T12:08:59+00:00",
+      "permanent": true
+    },
+    "129888:1:3:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/129888/season/1/episode/3/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/129888?language=ar-SA title='ترجمة مسلسل تلفزيوني - Twenty Five Twenty One — The Movie Database (TMDB)' h2='Twenty Five Twenty One' forms=['search_form']\")",
+      "updated_at": "2026-12-15T12:09:58+00:00",
+      "permanent": true
+    },
+    "83639:1:1:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-15T12:10:03+00:00"
+    },
+    "83639:1:2:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-15T12:10:11+00:00"
     }
   }
 }

@@ -1,23 +1,25 @@
 {
   "started_at": "2026-12-15T11:10:08+00:00",
   "run_id": "49526164403",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 1691,
   "episodes_pending_at_start": 20336,
-  "filled": 53,
-  "failed": 52,
-  "remaining": 20231,
+  "filled": 55,
+  "failed": 54,
+  "remaining": 20227,
   "current_show": {
-    "title": "Twenty Five Twenty One",
-    "tmdb_tv": 129888,
-    "plan": "plans/netflix/twenty-five-twenty-one-81517168.json",
+    "title": "Girl from Nowhere",
+    "tmdb_tv": 83639,
+    "plan": "plans/netflix/girl-from-nowhere-80241947.json",
     "title_ar": ""
   },
-  "attempted": 105,
+  "attempted": 109,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "129888 S1E1",
-    "result": "failed",
-    "at": "2026-12-15T12:07:58+00:00"
-  }
+    "episode": "83639 S1E2",
+    "result": "filled",
+    "at": "2026-12-15T12:10:11+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-15T12:10:14+00:00"
 }
