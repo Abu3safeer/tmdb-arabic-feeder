@@ -4,20 +4,20 @@
   "state": "running",
   "shows_pending": 1644,
   "episodes_pending_at_start": 19259,
-  "filled": 20,
-  "failed": 40,
-  "remaining": 19199,
+  "filled": 34,
+  "failed": 41,
+  "remaining": 19184,
   "current_show": {
-    "title": "Ask the StoryBots",
-    "tmdb_tv": 70437,
-    "plan": "plans/netflix/ask-the-storybots-80108159.json",
+    "title": "El Dragón: Return of a Warrior",
+    "tmdb_tv": 94154,
+    "plan": "plans/netflix/el-dragon-return-of-a-warrior-81098497.json",
     "title_ar": ""
   },
-  "attempted": 60,
+  "attempted": 75,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "70437 S3E6",
-    "result": "filled",
-    "at": "2026-12-15T20:01:06+00:00"
+    "episode": "94154 S1E1",
+    "result": "failed",
+    "at": "2026-12-15T20:04:12+00:00"
   }
 }
