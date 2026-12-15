@@ -94007,6 +94007,126 @@
       "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/63314/season/1/episode/9/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/63314-club-de-cuervos?language=ar-SA title='ترجمة مسلسل تلفزيوني - Club de Cuervos — The Movie Database (TMDB)' h2='Club de Cuervos' forms=['search_form']\")",
       "updated_at": "2026-12-15T18:46:53+00:00",
       "permanent": true
+    },
+    "63314:1:10:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/63314/season/1/episode/10/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/63314-club-de-cuervos?language=ar-SA title='ترجمة مسلسل تلفزيوني - Club de Cuervos — The Movie Database (TMDB)' h2='Club de Cuervos' forms=['search_form']\")",
+      "updated_at": "2026-12-15T18:47:58+00:00",
+      "permanent": true
+    },
+    "63314:1:11:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/63314/season/1/episode/11/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/63314-club-de-cuervos?language=ar-SA title='ترجمة مسلسل تلفزيوني - Club de Cuervos — The Movie Database (TMDB)' h2='Club de Cuervos' forms=['search_form']\")",
+      "updated_at": "2026-12-15T18:48:57+00:00",
+      "permanent": true
+    },
+    "116983:1:4:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/116983/season/1/episode/4/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/116983?language=ar-SA title='ترجمة مسلسل تلفزيوني - Blue Period — The Movie Database (TMDB)' h2='Blue Period' forms=['search_form']\")",
+      "updated_at": "2026-12-15T18:49:53+00:00",
+      "permanent": true
+    },
+    "116983:1:5:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/116983/season/1/episode/5/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/116983?language=ar-SA title='ترجمة مسلسل تلفزيوني - Blue Period — The Movie Database (TMDB)' h2='Blue Period' forms=['search_form']\")",
+      "updated_at": "2026-12-15T18:50:52+00:00",
+      "permanent": true
+    },
+    "116983:1:6:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/116983/season/1/episode/6/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/116983?language=ar-SA title='ترجمة مسلسل تلفزيوني - Blue Period — The Movie Database (TMDB)' h2='Blue Period' forms=['search_form']\")",
+      "updated_at": "2026-12-15T18:51:52+00:00",
+      "permanent": true
+    },
+    "235355:1:8:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-15T18:51:56+00:00"
+    },
+    "235355:1:9:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-15T18:52:04+00:00"
+    },
+    "235355:1:10:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-15T18:52:12+00:00"
+    },
+    "235355:1:11:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-15T18:52:19+00:00"
+    },
+    "235355:1:12:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-15T18:52:27+00:00"
+    },
+    "42025:1:1:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-15T18:52:35+00:00"
+    },
+    "42025:1:2:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-15T18:52:43+00:00"
+    },
+    "42025:1:3:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-15T18:52:51+00:00"
+    },
+    "42025:1:4:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-15T18:52:59+00:00"
+    },
+    "42025:1:5:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-15T18:53:08+00:00"
     }
   }
 }
