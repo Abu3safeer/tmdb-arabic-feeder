@@ -1,24 +1,22 @@
 {
-  "started_at": "2026-12-14T23:02:17+00:00",
-  "run_id": "49414979549",
-  "state": "stopped_deadline",
-  "shows_pending": 747,
-  "episodes_pending_at_start": 9626,
-  "filled": 3,
-  "failed": 61,
-  "remaining": 9562,
+  "started_at": "2026-12-15T00:03:15+00:00",
+  "run_id": "49425293315",
+  "state": "running",
+  "shows_pending": 743,
+  "episodes_pending_at_start": 9562,
+  "filled": 0,
+  "failed": 15,
+  "remaining": 9547,
   "current_show": {
-    "title": "The Iceblade Sorcerer Shall Rule the World",
-    "tmdb_tv": 200777,
-    "plan": "plans/crunchyroll/the-iceblade-sorcerer-shall-rule-the-world.json"
+    "title": "Tying the Knot with an Amagami Sister",
+    "tmdb_tv": 234910,
+    "plan": "plans/crunchyroll/tying-the-knot-with-an-amagami-sister.json"
   },
-  "attempted": 64,
+  "attempted": 15,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "200777 S1E1",
+    "episode": "234910 S1E13",
     "result": "failed",
-    "at": "2026-12-15T00:02:34+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-15T00:02:37+00:00"
+    "at": "2026-12-15T00:17:55+00:00"
+  }
 }
