@@ -4,20 +4,20 @@
   "state": "running",
   "shows_pending": 1696,
   "episodes_pending_at_start": 20431,
-  "filled": 4,
+  "filled": 14,
   "failed": 51,
-  "remaining": 20371,
+  "remaining": 20356,
   "current_show": {
-    "title": "Alicia's Law",
-    "tmdb_tv": 338562,
-    "plan": "plans/netflix/alicia-s-law-82013594.json",
+    "title": "The Chestnut Man",
+    "tmdb_tv": 127865,
+    "plan": "plans/netflix/the-chestnut-man-81039388.json",
     "title_ar": ""
   },
-  "attempted": 60,
-  "skipped_already_on_tmdb": 5,
+  "attempted": 75,
+  "skipped_already_on_tmdb": 10,
   "last": {
-    "episode": "338562 S1E15",
-    "result": "complete",
-    "at": "2026-12-15T10:59:27+00:00"
+    "episode": "127865 S2E4",
+    "result": "filled",
+    "at": "2026-12-15T11:01:08+00:00"
   }
 }
