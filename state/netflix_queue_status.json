@@ -1,23 +1,25 @@
 {
   "started_at": "2026-12-15T08:06:25+00:00",
   "run_id": "49493916022",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 1704,
   "episodes_pending_at_start": 20602,
   "filled": 34,
-  "failed": 56,
-  "remaining": 20512,
+  "failed": 57,
+  "remaining": 20511,
   "current_show": {
-    "title": "Our Blues",
-    "tmdb_tv": 135840,
-    "plan": "plans/netflix/our-blues-81568842.json",
+    "title": "Descendants of the Sun",
+    "tmdb_tv": 65143,
+    "plan": "plans/netflix/descendants-of-the-sun-80123798.json",
     "title_ar": ""
   },
-  "attempted": 90,
+  "attempted": 91,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "135840 S1E2",
+    "episode": "135840 S1E3",
     "result": "failed",
-    "at": "2026-12-15T09:06:06+00:00"
-  }
+    "at": "2026-12-15T09:07:11+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-15T09:07:11+00:00"
 }
