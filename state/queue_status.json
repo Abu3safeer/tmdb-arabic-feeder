@@ -1,22 +1,24 @@
 {
   "started_at": "2026-12-15T08:15:20+00:00",
   "run_id": "49495239469",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 705,
   "episodes_pending_at_start": 8946,
   "filled": 24,
-  "failed": 51,
-  "remaining": 8871,
+  "failed": 57,
+  "remaining": 8865,
   "current_show": {
-    "title": "Love Live! Nijigasaki High School Idol Club",
-    "tmdb_tv": 103511,
-    "plan": "plans/crunchyroll/love-live-nijigasaki-high-school-idol-club.json"
+    "title": "My Clueless First Friend",
+    "tmdb_tv": 214547,
+    "plan": "plans/crunchyroll/my-clueless-first-friend.json"
   },
-  "attempted": 75,
+  "attempted": 81,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "103511 S2E2",
+    "episode": "214547 S1E2",
     "result": "failed",
-    "at": "2026-12-15T09:09:26+00:00"
-  }
+    "at": "2026-12-15T09:15:24+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-15T09:15:27+00:00"
 }
