@@ -1,7 +1,7 @@
 {
   "started_at": "2026-12-15T00:57:44+00:00",
   "run_id": "49433809638",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 1743,
   "episodes_pending_at_start": 21462,
   "filled": 68,
@@ -19,5 +19,7 @@
     "episode": "195407 S7E7",
     "result": "filled",
     "at": "2026-12-15T01:57:46+00:00"
-  }
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-15T01:57:54+00:00"
 }
