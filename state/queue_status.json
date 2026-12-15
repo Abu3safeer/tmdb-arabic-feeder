@@ -1,24 +1,22 @@
 {
-  "started_at": "2026-12-15T09:16:17+00:00",
-  "run_id": "49505724183",
-  "state": "stopped_deadline",
-  "shows_pending": 700,
-  "episodes_pending_at_start": 8865,
-  "filled": 49,
-  "failed": 54,
-  "remaining": 8762,
+  "started_at": "2026-12-15T10:17:41+00:00",
+  "run_id": "49516758975",
+  "state": "running",
+  "shows_pending": 692,
+  "episodes_pending_at_start": 8762,
+  "filled": 0,
+  "failed": 15,
+  "remaining": 8747,
   "current_show": {
-    "title": "Kakushigoto",
-    "tmdb_tv": 95433,
-    "plan": "plans/crunchyroll/kakushigoto.json"
+    "title": "Agents of the Four Seasons Dance of Spring",
+    "tmdb_tv": 288659,
+    "plan": "plans/crunchyroll/agents-of-the-four-seasons-dance-of-spring.json"
   },
-  "attempted": 103,
+  "attempted": 15,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "296286 S1E3",
+    "episode": "288659 S1E12",
     "result": "failed",
-    "at": "2026-12-15T10:16:40+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-15T10:16:40+00:00"
+    "at": "2026-12-15T10:32:24+00:00"
+  }
 }
