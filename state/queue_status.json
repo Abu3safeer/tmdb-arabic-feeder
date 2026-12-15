@@ -1,22 +1,24 @@
 {
   "started_at": "2026-12-15T16:26:33+00:00",
   "run_id": "49588882398",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 658,
   "episodes_pending_at_start": 8291,
-  "filled": 1,
-  "failed": 59,
-  "remaining": 8231,
+  "filled": 12,
+  "failed": 60,
+  "remaining": 8219,
   "current_show": {
-    "title": "Tomodachi Game",
-    "tmdb_tv": 137718,
-    "plan": "plans/crunchyroll/tomodachi-game.json"
+    "title": "The Demon Prince of Momochi House",
+    "tmdb_tv": 230823,
+    "plan": "plans/crunchyroll/the-demon-prince-of-momochi-house.json"
   },
-  "attempted": 60,
+  "attempted": 72,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "137718 S1E1",
-    "result": "filled",
-    "at": "2026-12-15T17:24:04+00:00"
-  }
+    "episode": "230823 S1E1",
+    "result": "failed",
+    "at": "2026-12-15T17:26:45+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-15T17:26:48+00:00"
 }
