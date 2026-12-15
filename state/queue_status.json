@@ -1,22 +1,24 @@
 {
   "started_at": "2026-12-15T12:20:37+00:00",
   "run_id": "49538485768",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 680,
   "episodes_pending_at_start": 8596,
-  "filled": 27,
-  "failed": 48,
-  "remaining": 8521,
+  "filled": 32,
+  "failed": 57,
+  "remaining": 8507,
   "current_show": {
-    "title": "Saki",
-    "tmdb_tv": 29884,
-    "plan": "plans/crunchyroll/saki.json"
+    "title": "The Little Lies We All Tell",
+    "tmdb_tv": 196369,
+    "plan": "plans/crunchyroll/the-little-lies-we-all-tell.json"
   },
-  "attempted": 75,
+  "attempted": 89,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "29884 S2E8",
-    "result": "filled",
-    "at": "2026-12-15T13:11:26+00:00"
-  }
+    "episode": "308874 S1E3",
+    "result": "failed",
+    "at": "2026-12-15T13:20:58+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-15T13:20:58+00:00"
 }
