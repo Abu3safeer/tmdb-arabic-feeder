@@ -1,24 +1,22 @@
 {
-  "started_at": "2026-12-15T14:23:06+00:00",
-  "run_id": "49562020307",
-  "state": "stopped_deadline",
-  "shows_pending": 672,
-  "episodes_pending_at_start": 8445,
-  "filled": 21,
-  "failed": 58,
-  "remaining": 8366,
+  "started_at": "2026-12-15T15:23:59+00:00",
+  "run_id": "49575147701",
+  "state": "running",
+  "shows_pending": 666,
+  "episodes_pending_at_start": 8366,
+  "filled": 0,
+  "failed": 15,
+  "remaining": 8351,
   "current_show": {
-    "title": "TRINITY SEVEN",
-    "tmdb_tv": 61460,
-    "plan": "plans/crunchyroll/trinity-seven.json"
+    "title": "Mistress Kanan is Devilishly Easy",
+    "tmdb_tv": 285818,
+    "plan": "plans/crunchyroll/mistress-kanan-is-devilishly-easy.json"
   },
-  "attempted": 79,
+  "attempted": 15,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "61460 S1E9",
-    "result": "filled",
-    "at": "2026-12-15T15:23:06+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-15T15:23:09+00:00"
+    "episode": "285818 S1E12",
+    "result": "failed",
+    "at": "2026-12-15T15:38:50+00:00"
+  }
 }
