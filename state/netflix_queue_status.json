@@ -4,20 +4,20 @@
   "state": "running",
   "shows_pending": 1635,
   "episodes_pending_at_start": 19000,
-  "filled": 16,
+  "filled": 31,
   "failed": 44,
-  "remaining": 18940,
+  "remaining": 18925,
   "current_show": {
     "title": "Hilda",
     "tmdb_tv": 82456,
     "plan": "plans/netflix/hilda-80115346.json",
     "title_ar": ""
   },
-  "attempted": 60,
+  "attempted": 75,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "82456 S2E2",
+    "episode": "82456 S3E4",
     "result": "filled",
-    "at": "2026-12-15T22:07:29+00:00"
+    "at": "2026-12-15T22:09:48+00:00"
   }
 }
