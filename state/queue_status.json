@@ -1,7 +1,7 @@
 {
   "started_at": "2026-12-15T01:04:03+00:00",
   "run_id": "49434783827",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 737,
   "episodes_pending_at_start": 9480,
   "filled": 51,
@@ -18,5 +18,7 @@
     "episode": "272059 S1E14",
     "result": "filled",
     "at": "2026-12-15T02:04:02+00:00"
-  }
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-15T02:04:07+00:00"
 }
