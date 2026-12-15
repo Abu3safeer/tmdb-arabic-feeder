@@ -1,24 +1,22 @@
 {
-  "started_at": "2026-12-15T03:06:32+00:00",
-  "run_id": "49452216825",
-  "state": "stopped_deadline",
-  "shows_pending": 729,
-  "episodes_pending_at_start": 9305,
-  "filled": 24,
-  "failed": 58,
-  "remaining": 9223,
+  "started_at": "2026-12-15T04:07:50+00:00",
+  "run_id": "49460449389",
+  "state": "running",
+  "shows_pending": 723,
+  "episodes_pending_at_start": 9223,
+  "filled": 0,
+  "failed": 15,
+  "remaining": 9208,
   "current_show": {
-    "title": "Tsuredure Children",
-    "tmdb_tv": 72509,
-    "plan": "plans/crunchyroll/tsuredure-children.json"
+    "title": "OneRoom",
+    "tmdb_tv": 69298,
+    "plan": "plans/crunchyroll/oneroom.json"
   },
-  "attempted": 82,
+  "attempted": 15,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "72509 S1E2",
+    "episode": "69298 S2E4",
     "result": "failed",
-    "at": "2026-12-15T04:07:01+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-15T04:07:04+00:00"
+    "at": "2026-12-15T04:22:33+00:00"
+  }
 }
