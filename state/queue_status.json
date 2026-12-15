@@ -1,24 +1,22 @@
 {
-  "started_at": "2026-12-15T20:31:57+00:00",
-  "run_id": "49640288052",
-  "state": "stopped_deadline",
-  "shows_pending": 642,
-  "episodes_pending_at_start": 8027,
+  "started_at": "2026-12-15T21:33:39+00:00",
+  "run_id": "49652679313",
+  "state": "running",
+  "shows_pending": 638,
+  "episodes_pending_at_start": 7965,
   "filled": 0,
-  "failed": 62,
-  "remaining": 7965,
+  "failed": 15,
+  "remaining": 7950,
   "current_show": {
-    "title": "ZatsuTabi: That's Journey",
-    "tmdb_tv": 254853,
-    "plan": "plans/crunchyroll/zatsutabi-thats-journey.json"
+    "title": "Girlfriend, Girlfriend",
+    "tmdb_tv": 113137,
+    "plan": "plans/crunchyroll/girlfriend-girlfriend.json"
   },
-  "attempted": 62,
+  "attempted": 15,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "123818 S1E3",
+    "episode": "113137 S2E6",
     "result": "failed",
-    "at": "2026-12-15T21:32:43+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-15T21:32:44+00:00"
+    "at": "2026-12-15T21:48:22+00:00"
+  }
 }
