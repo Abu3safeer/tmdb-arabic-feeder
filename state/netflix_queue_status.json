@@ -1,25 +1,23 @@
 {
-  "started_at": "2026-12-15T10:08:55+00:00",
-  "run_id": "49515217997",
-  "state": "stopped_deadline",
-  "shows_pending": 1696,
-  "episodes_pending_at_start": 20431,
-  "filled": 28,
-  "failed": 57,
-  "remaining": 20336,
+  "started_at": "2026-12-15T11:10:08+00:00",
+  "run_id": "49526164403",
+  "state": "running",
+  "shows_pending": 1691,
+  "episodes_pending_at_start": 20336,
+  "filled": 0,
+  "failed": 15,
+  "remaining": 20321,
   "current_show": {
-    "title": "The Polygamist",
-    "tmdb_tv": 322430,
-    "plan": "plans/netflix/the-polygamist-81687036.json",
+    "title": "Family Reunion",
+    "tmdb_tv": 87093,
+    "plan": "plans/netflix/family-reunion-80234451.json",
     "title_ar": ""
   },
-  "attempted": 95,
-  "skipped_already_on_tmdb": 10,
+  "attempted": 15,
+  "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "322430 S1E12",
-    "result": "filled",
-    "at": "2026-12-15T11:08:56+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-15T11:09:00+00:00"
+    "episode": "87093 S2E5",
+    "result": "failed",
+    "at": "2026-12-15T11:24:48+00:00"
+  }
 }
