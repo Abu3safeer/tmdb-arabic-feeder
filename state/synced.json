@@ -72778,6 +72778,34 @@
       "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/279220/season/1/episode/3/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/279220?language=ar-SA title='ترجمة مسلسل تلفزيوني - Cultural Exchange with a Game Centre Girl — The Movie Dat' h2='Cultural Exchange with a Game Centre Girl' forms=['search_form']\")",
       "updated_at": "2026-12-14T23:58:29+00:00",
       "permanent": true
+    },
+    "69298:1:1:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/69298/season/1/episode/1/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/69298-one-room?language=ar-SA title='ترجمة مسلسل تلفزيوني - One Room — The Movie Database (TMDB)' h2='One Room' forms=['search_form']\")",
+      "updated_at": "2026-12-14T23:59:39+00:00",
+      "permanent": true
+    },
+    "69298:1:2:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/69298/season/1/episode/2/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/69298-one-room?language=ar-SA title='ترجمة مسلسل تلفزيوني - One Room — The Movie Database (TMDB)' h2='One Room' forms=['search_form']\")",
+      "updated_at": "2026-12-15T00:00:38+00:00",
+      "permanent": true
+    },
+    "69298:1:3:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/69298/season/1/episode/3/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/69298-one-room?language=ar-SA title='ترجمة مسلسل تلفزيوني - One Room — The Movie Database (TMDB)' h2='One Room' forms=['search_form']\")",
+      "updated_at": "2026-12-15T00:01:38+00:00",
+      "permanent": true
+    },
+    "200777:1:1:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/200777/season/1/episode/1/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/200777?language=ar-SA title='ترجمة مسلسل تلفزيوني - The Iceblade Sorcerer Shall Rule the World — The Movie Da' h2='The Iceblade Sorcerer Shall Rule the World' forms=['search_form']\")",
+      "updated_at": "2026-12-15T00:02:34+00:00",
+      "permanent": true
     }
   }
 }

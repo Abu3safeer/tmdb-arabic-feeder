@@ -1,22 +1,24 @@
 {
   "started_at": "2026-12-14T23:02:17+00:00",
   "run_id": "49414979549",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 747,
   "episodes_pending_at_start": 9626,
   "filled": 3,
-  "failed": 57,
-  "remaining": 9566,
+  "failed": 61,
+  "remaining": 9562,
   "current_show": {
-    "title": "Cultural Exchange with a Game Centre Girl",
-    "tmdb_tv": 279220,
-    "plan": "plans/crunchyroll/cultural-exchange-with-a-game-centre-girl.json"
+    "title": "The Iceblade Sorcerer Shall Rule the World",
+    "tmdb_tv": 200777,
+    "plan": "plans/crunchyroll/the-iceblade-sorcerer-shall-rule-the-world.json"
   },
-  "attempted": 60,
+  "attempted": 64,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "279220 S1E3",
+    "episode": "200777 S1E1",
     "result": "failed",
-    "at": "2026-12-14T23:58:29+00:00"
-  }
+    "at": "2026-12-15T00:02:34+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-15T00:02:37+00:00"
 }
