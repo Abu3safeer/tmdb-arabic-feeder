@@ -4,19 +4,19 @@
   "state": "running",
   "shows_pending": 715,
   "episodes_pending_at_start": 9088,
-  "filled": 0,
-  "failed": 45,
-  "remaining": 9043,
+  "filled": 5,
+  "failed": 55,
+  "remaining": 9028,
   "current_show": {
-    "title": "Grow Up Show",
-    "tmdb_tv": 296101,
-    "plan": "plans/crunchyroll/grow-up-show.json"
+    "title": "Berserk (2016)",
+    "tmdb_tv": 66053,
+    "plan": "plans/crunchyroll/berserk-2016.json"
   },
-  "attempted": 45,
+  "attempted": 60,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "296101 S1E7",
-    "result": "failed",
-    "at": "2026-12-15T06:55:07+00:00"
+    "episode": "66053 S1E6",
+    "result": "filled",
+    "at": "2026-12-15T07:05:33+00:00"
   }
 }
