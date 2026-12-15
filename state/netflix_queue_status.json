@@ -4,20 +4,20 @@
   "state": "running",
   "shows_pending": 1659,
   "episodes_pending_at_start": 19582,
-  "filled": 0,
-  "failed": 30,
-  "remaining": 19552,
+  "filled": 3,
+  "failed": 42,
+  "remaining": 19537,
   "current_show": {
-    "title": "I Think You Should Leave with Tim Robinson",
-    "tmdb_tv": 88728,
-    "plan": "plans/netflix/i-think-you-should-leave-with-tim-robinson-80986854.json",
+    "title": "Young Lady and Gentleman",
+    "tmdb_tv": 129473,
+    "plan": "plans/netflix/young-lady-and-gentleman-81609154.json",
     "title_ar": ""
   },
-  "attempted": 30,
+  "attempted": 45,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "88728 S3E6",
-    "result": "failed",
-    "at": "2026-12-15T17:45:47+00:00"
+    "episode": "129473 S1E31",
+    "result": "filled",
+    "at": "2026-12-15T17:57:47+00:00"
   }
 }
