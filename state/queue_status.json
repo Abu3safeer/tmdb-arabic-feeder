@@ -4,19 +4,19 @@
   "state": "running",
   "shows_pending": 700,
   "episodes_pending_at_start": 8865,
-  "filled": 27,
-  "failed": 48,
-  "remaining": 8790,
+  "filled": 39,
+  "failed": 51,
+  "remaining": 8775,
   "current_show": {
-    "title": "A Galaxy Next Door",
-    "tmdb_tv": 200732,
-    "plan": "plans/crunchyroll/a-galaxy-next-door.json"
+    "title": "New Saga",
+    "tmdb_tv": 212766,
+    "plan": "plans/crunchyroll/new-saga.json"
   },
-  "attempted": 75,
+  "attempted": 90,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "200732 S1E2",
+    "episode": "212766 S1E2",
     "result": "filled",
-    "at": "2026-12-15T10:07:29+00:00"
+    "at": "2026-12-15T10:12:10+00:00"
   }
 }
