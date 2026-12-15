@@ -1,22 +1,24 @@
 {
   "started_at": "2026-12-15T21:33:39+00:00",
   "run_id": "49652679313",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 638,
   "episodes_pending_at_start": 7965,
-  "filled": 7,
-  "failed": 53,
-  "remaining": 7905,
+  "filled": 12,
+  "failed": 60,
+  "remaining": 7893,
   "current_show": {
-    "title": "Grisaia Phantom Trigger",
-    "tmdb_tv": 280906,
-    "plan": "plans/crunchyroll/grisaia-phantom-trigger.json"
+    "title": "Active Raid",
+    "tmdb_tv": 65214,
+    "plan": "plans/crunchyroll/active-raid.json"
   },
-  "attempted": 60,
+  "attempted": 72,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "280906 S1E8",
-    "result": "filled",
-    "at": "2026-12-15T22:26:22+00:00"
-  }
+    "episode": "65214 S1E1",
+    "result": "failed",
+    "at": "2026-12-15T22:34:05+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-15T22:34:08+00:00"
 }
