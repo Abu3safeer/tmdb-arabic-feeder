@@ -79461,6 +79461,27 @@
       ],
       "locked": [],
       "updated_at": "2026-12-15T02:56:01+00:00"
+    },
+    "76922:1:1:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/76922/season/1/episode/1/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/76922-queer-eye?language=ar-SA title='ترجمة مسلسل تلفزيوني - Queer Eye — The Movie Database (TMDB)' h2='Queer Eye' forms=['search_form']\")",
+      "updated_at": "2026-12-15T02:57:05+00:00",
+      "permanent": true
+    },
+    "76922:1:2:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/76922/season/1/episode/2/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/76922-queer-eye?language=ar-SA title='ترجمة مسلسل تلفزيوني - Queer Eye — The Movie Database (TMDB)' h2='Queer Eye' forms=['search_form']\")",
+      "updated_at": "2026-12-15T02:58:04+00:00",
+      "permanent": true
+    },
+    "76922:1:3:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/76922/season/1/episode/3/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/76922-queer-eye?language=ar-SA title='ترجمة مسلسل تلفزيوني - Queer Eye — The Movie Database (TMDB)' h2='Queer Eye' forms=['search_form']\")",
+      "updated_at": "2026-12-15T02:59:03+00:00",
+      "permanent": true
     }
   }
 }

@@ -1,23 +1,25 @@
 {
   "started_at": "2026-12-15T01:58:35+00:00",
   "run_id": "49442739025",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 1741,
   "episodes_pending_at_start": 21342,
   "filled": 54,
-  "failed": 51,
-  "remaining": 21237,
+  "failed": 54,
+  "remaining": 21234,
   "current_show": {
-    "title": "Gantz",
-    "tmdb_tv": 11279,
-    "plan": "plans/netflix/gantz-80133769.json",
+    "title": "Russian Doll",
+    "tmdb_tv": 84977,
+    "plan": "plans/netflix/russian-doll-80211627.json",
     "title_ar": ""
   },
-  "attempted": 105,
+  "attempted": 108,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "11279 S2E13",
-    "result": "filled",
-    "at": "2026-12-15T02:56:01+00:00"
-  }
+    "episode": "76922 S1E3",
+    "result": "failed",
+    "at": "2026-12-15T02:59:03+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-15T02:59:04+00:00"
 }
