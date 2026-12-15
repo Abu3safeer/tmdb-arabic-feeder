@@ -1,23 +1,25 @@
 {
   "started_at": "2026-12-15T03:00:02+00:00",
   "run_id": "49451272499",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 1736,
   "episodes_pending_at_start": 21234,
-  "filled": 43,
-  "failed": 47,
-  "remaining": 21144,
+  "filled": 47,
+  "failed": 55,
+  "remaining": 21132,
   "current_show": {
-    "title": "Carmen Sandiego",
-    "tmdb_tv": 74728,
-    "plan": "plans/netflix/carmen-sandiego-80167821.json",
+    "title": "The Order",
+    "tmdb_tv": 82104,
+    "plan": "plans/netflix/the-order-80238357.json",
     "title_ar": ""
   },
-  "attempted": 90,
+  "attempted": 102,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "74728 S4E4",
-    "result": "filled",
-    "at": "2026-12-15T03:51:49+00:00"
-  }
+    "episode": "82104 S1E2",
+    "result": "failed",
+    "at": "2026-12-15T04:00:11+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-15T04:00:15+00:00"
 }
