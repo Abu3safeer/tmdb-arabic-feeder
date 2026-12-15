@@ -4,20 +4,20 @@
   "state": "running",
   "shows_pending": 1691,
   "episodes_pending_at_start": 20336,
-  "filled": 39,
-  "failed": 51,
-  "remaining": 20246,
+  "filled": 53,
+  "failed": 52,
+  "remaining": 20231,
   "current_show": {
-    "title": "Vagabond",
-    "tmdb_tv": 92983,
-    "plan": "plans/netflix/vagabond-81095101.json",
+    "title": "Twenty Five Twenty One",
+    "tmdb_tv": 129888,
+    "plan": "plans/netflix/twenty-five-twenty-one-81517168.json",
     "title_ar": ""
   },
-  "attempted": 90,
+  "attempted": 105,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "92983 S1E10",
-    "result": "filled",
-    "at": "2026-12-15T12:05:08+00:00"
+    "episode": "129888 S1E1",
+    "result": "failed",
+    "at": "2026-12-15T12:07:58+00:00"
   }
 }
