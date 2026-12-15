@@ -1,25 +1,23 @@
 {
-  "started_at": "2026-12-15T22:23:23+00:00",
-  "run_id": "49662398740",
-  "state": "stopped_deadline",
-  "shows_pending": 1631,
-  "episodes_pending_at_start": 18888,
-  "filled": 38,
-  "failed": 56,
-  "remaining": 18794,
+  "started_at": "2026-12-15T23:24:04+00:00",
+  "run_id": "49673255520",
+  "state": "running",
+  "shows_pending": 1628,
+  "episodes_pending_at_start": 18794,
+  "filled": 0,
+  "failed": 15,
+  "remaining": 18779,
   "current_show": {
-    "title": "Spirit Riding Free",
-    "tmdb_tv": 71680,
-    "plan": "plans/netflix/spirit-riding-free-80115432.json",
+    "title": "The Club",
+    "tmdb_tv": 63314,
+    "plan": "plans/netflix/the-club-80030346.json",
     "title_ar": ""
   },
-  "attempted": 94,
+  "attempted": 15,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "71680 S5E1",
-    "result": "filled",
-    "at": "2026-12-15T23:23:22+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-15T23:23:25+00:00"
+    "episode": "63314 S3E3",
+    "result": "failed",
+    "at": "2026-12-15T23:38:47+00:00"
+  }
 }
