@@ -84241,6 +84241,13 @@
       "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/135335/season/1/episode/1/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/135335?language=ar-SA title='ترجمة مسلسل تلفزيوني - Sugar Apple Fairy Tale — The Movie Database (TMDB)' h2='Sugar Apple Fairy Tale' forms=['search_form']\")",
       "updated_at": "2026-12-15T20:29:13+00:00",
       "permanent": true
+    },
+    "135335:1:2:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/135335/season/1/episode/2/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/135335?language=ar-SA title='ترجمة مسلسل تلفزيوني - Sugar Apple Fairy Tale — The Movie Database (TMDB)' h2='Sugar Apple Fairy Tale' forms=['search_form']\")",
+      "updated_at": "2026-12-15T20:30:28+00:00",
+      "permanent": true
     }
   }
 }
