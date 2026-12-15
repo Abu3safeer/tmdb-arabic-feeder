@@ -4,19 +4,19 @@
   "state": "running",
   "shows_pending": 737,
   "episodes_pending_at_start": 9480,
-  "filled": 24,
-  "failed": 51,
-  "remaining": 9405,
+  "filled": 37,
+  "failed": 53,
+  "remaining": 9390,
   "current_show": {
-    "title": "Skeleton Knight in Another World",
-    "tmdb_tv": 123528,
-    "plan": "plans/crunchyroll/skeleton-knight-in-another-world.json"
+    "title": "Firefighter Daigo: Rescuer in Orange",
+    "tmdb_tv": 223780,
+    "plan": "plans/crunchyroll/firefighter-daigo-rescuer-in-orange.json"
   },
-  "attempted": 75,
+  "attempted": 90,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "123528 S1E11",
-    "result": "filled",
-    "at": "2026-12-15T01:57:26+00:00"
+    "episode": "223780 S1E2",
+    "result": "failed",
+    "at": "2026-12-15T02:01:11+00:00"
   }
 }
