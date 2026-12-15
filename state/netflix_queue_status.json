@@ -1,25 +1,23 @@
 {
-  "started_at": "2026-12-15T18:17:29+00:00",
-  "run_id": "49612849618",
-  "state": "stopped_deadline",
-  "shows_pending": 1653,
-  "episodes_pending_at_start": 19419,
-  "filled": 114,
-  "failed": 46,
-  "remaining": 19259,
+  "started_at": "2026-12-15T19:19:02+00:00",
+  "run_id": "49625563942",
+  "state": "running",
+  "shows_pending": 1644,
+  "episodes_pending_at_start": 19259,
+  "filled": 0,
+  "failed": 15,
+  "remaining": 19244,
   "current_show": {
-    "title": "StoryBots: Answer Time",
-    "tmdb_tv": 213573,
-    "plan": "plans/netflix/storybots-answer-time-81091578.json",
+    "title": "Veil of Shadows",
+    "tmdb_tv": 278275,
+    "plan": "plans/netflix/veil-of-shadows-82788167.json",
     "title_ar": ""
   },
-  "attempted": 160,
+  "attempted": 15,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "213573 S1E2",
+    "episode": "278275 S1E23",
     "result": "failed",
-    "at": "2026-12-15T19:18:15+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-15T19:18:18+00:00"
+    "at": "2026-12-15T19:33:48+00:00"
+  }
 }
