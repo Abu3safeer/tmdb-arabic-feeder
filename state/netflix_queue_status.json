@@ -4,20 +4,20 @@
   "state": "running",
   "shows_pending": 1671,
   "episodes_pending_at_start": 19864,
-  "filled": 0,
-  "failed": 30,
-  "remaining": 19834,
+  "filled": 2,
+  "failed": 43,
+  "remaining": 19819,
   "current_show": {
-    "title": "Derry Girls",
-    "tmdb_tv": 76148,
-    "plan": "plans/netflix/derry-girls-80238565.json",
+    "title": "Hometown Cha-Cha-Cha",
+    "tmdb_tv": 128883,
+    "plan": "plans/netflix/hometown-cha-cha-cha-81473182.json",
     "title_ar": ""
   },
-  "attempted": 30,
+  "attempted": 45,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "76148 S3E6",
-    "result": "failed",
-    "at": "2026-12-15T15:43:03+00:00"
+    "episode": "128883 S1E3",
+    "result": "filled",
+    "at": "2026-12-15T15:55:58+00:00"
   }
 }
