@@ -1,23 +1,25 @@
 {
   "started_at": "2026-12-15T22:23:23+00:00",
   "run_id": "49662398740",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 1631,
   "episodes_pending_at_start": 18888,
-  "filled": 34,
+  "filled": 38,
   "failed": 56,
-  "remaining": 18798,
+  "remaining": 18794,
   "current_show": {
     "title": "Spirit Riding Free",
     "tmdb_tv": 71680,
     "plan": "plans/netflix/spirit-riding-free-80115432.json",
     "title_ar": ""
   },
-  "attempted": 90,
+  "attempted": 94,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "71680 S4E3",
+    "episode": "71680 S5E1",
     "result": "filled",
-    "at": "2026-12-15T23:22:48+00:00"
-  }
+    "at": "2026-12-15T23:23:22+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-15T23:23:25+00:00"
 }
