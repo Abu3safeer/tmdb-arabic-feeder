@@ -1,22 +1,24 @@
 {
   "started_at": "2026-12-15T18:28:51+00:00",
   "run_id": "49615200122",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 650,
   "episodes_pending_at_start": 8149,
   "filled": 0,
-  "failed": 60,
-  "remaining": 8089,
+  "failed": 61,
+  "remaining": 8088,
   "current_show": {
-    "title": "A Returner's Magic Should Be Special",
-    "tmdb_tv": 230050,
-    "plan": "plans/crunchyroll/a-returners-magic-should-be-special.json"
+    "title": "Tawawa on Monday",
+    "tmdb_tv": 68455,
+    "plan": "plans/crunchyroll/tawawa-on-monday.json"
   },
-  "attempted": 60,
+  "attempted": 61,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "230050 S1E3",
+    "episode": "68455 S2E1",
     "result": "failed",
-    "at": "2026-12-15T19:27:55+00:00"
-  }
+    "at": "2026-12-15T19:29:07+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-15T19:29:10+00:00"
 }

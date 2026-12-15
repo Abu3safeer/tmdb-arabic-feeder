@@ -83814,6 +83814,13 @@
       "error": "FieldsNotFound('https://www.themoviedb.org/tv/230050/season/1/episode/3/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/230050?language=ar-SA title=\"ترجمة مسلسل تلفزيوني - A Returner\\'s Magic Should Be Special — The Movie Database\" h2=\"A Returner\\'s Magic Should Be Special\" forms=[\\'search_form\\']')",
       "updated_at": "2026-12-15T19:27:55+00:00",
       "permanent": true
+    },
+    "68455:2:1:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/68455/season/2/episode/1/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/68455?language=ar-SA title='ترجمة مسلسل تلفزيوني - Tawawa on Monday — The Movie Database (TMDB)' h2='Tawawa on Monday' forms=['search_form']\")",
+      "updated_at": "2026-12-15T19:29:07+00:00",
+      "permanent": true
     }
   }
 }
