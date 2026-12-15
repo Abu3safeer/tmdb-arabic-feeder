@@ -1,22 +1,24 @@
 {
   "started_at": "2026-12-15T05:09:23+00:00",
   "run_id": "49468607310",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 718,
   "episodes_pending_at_start": 9161,
-  "filled": 8,
-  "failed": 52,
-  "remaining": 9101,
+  "filled": 13,
+  "failed": 60,
+  "remaining": 9088,
   "current_show": {
-    "title": "Metallic Rouge",
-    "tmdb_tv": 222787,
-    "plan": "plans/crunchyroll/metallic-rouge.json"
+    "title": "In the Heart of Kunoichi Tsubaki",
+    "tmdb_tv": 138180,
+    "plan": "plans/crunchyroll/in-the-heart-of-kunoichi-tsubaki.json"
   },
-  "attempted": 60,
+  "attempted": 73,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "222787 S1E8",
-    "result": "filled",
-    "at": "2026-12-15T06:01:16+00:00"
-  }
+    "episode": "138180 S1E2",
+    "result": "failed",
+    "at": "2026-12-15T06:10:04+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-15T06:10:07+00:00"
 }
