@@ -1,25 +1,23 @@
 {
-  "started_at": "2026-12-15T06:03:20+00:00",
-  "run_id": "49475920203",
-  "state": "stopped_deadline",
-  "shows_pending": 1715,
-  "episodes_pending_at_start": 20864,
-  "filled": 75,
-  "failed": 51,
-  "remaining": 20738,
+  "started_at": "2026-12-15T07:04:59+00:00",
+  "run_id": "49484683159",
+  "state": "running",
+  "shows_pending": 1708,
+  "episodes_pending_at_start": 20738,
+  "filled": 0,
+  "failed": 15,
+  "remaining": 20723,
   "current_show": {
-    "title": "My Love from the Star",
-    "tmdb_tv": 60957,
-    "plan": "plans/netflix/my-love-from-the-star-80025266.json",
+    "title": "Perfect Match",
+    "tmdb_tv": 254821,
+    "plan": "plans/netflix/perfect-match-81927382.json",
     "title_ar": ""
   },
-  "attempted": 126,
+  "attempted": 15,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "51078 S1E3",
+    "episode": "254821 S1E30",
     "result": "failed",
-    "at": "2026-12-15T07:04:11+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-15T07:04:11+00:00"
+    "at": "2026-12-15T07:19:48+00:00"
+  }
 }
