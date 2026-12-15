@@ -4,20 +4,20 @@
   "state": "running",
   "shows_pending": 1729,
   "episodes_pending_at_start": 21132,
-  "filled": 0,
-  "failed": 30,
-  "remaining": 21102,
+  "filled": 2,
+  "failed": 42,
+  "remaining": 21087,
   "current_show": {
-    "title": "The Serpent",
-    "tmdb_tv": 93454,
-    "plan": "plans/netflix/the-serpent-80206099.json",
+    "title": "Dinner Time Live With David Chang",
+    "tmdb_tv": 244587,
+    "plan": "plans/netflix/dinner-time-live-with-david-chang-81748864.json",
     "title_ar": ""
   },
-  "attempted": 30,
-  "skipped_already_on_tmdb": 0,
+  "attempted": 45,
+  "skipped_already_on_tmdb": 1,
   "last": {
-    "episode": "93454 S1E8",
-    "result": "failed",
-    "at": "2026-12-15T04:30:43+00:00"
+    "episode": "244587 S3E2",
+    "result": "filled",
+    "at": "2026-12-15T04:42:49+00:00"
   }
 }
