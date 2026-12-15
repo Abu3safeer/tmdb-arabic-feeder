@@ -1,24 +1,22 @@
 {
-  "started_at": "2026-12-15T05:09:23+00:00",
-  "run_id": "49468607310",
-  "state": "stopped_deadline",
-  "shows_pending": 718,
-  "episodes_pending_at_start": 9161,
-  "filled": 13,
-  "failed": 60,
-  "remaining": 9088,
+  "started_at": "2026-12-15T06:11:04+00:00",
+  "run_id": "49476972376",
+  "state": "running",
+  "shows_pending": 715,
+  "episodes_pending_at_start": 9088,
+  "filled": 0,
+  "failed": 15,
+  "remaining": 9073,
   "current_show": {
-    "title": "In the Heart of Kunoichi Tsubaki",
-    "tmdb_tv": 138180,
-    "plan": "plans/crunchyroll/in-the-heart-of-kunoichi-tsubaki.json"
+    "title": "Firefighter Daigo: Rescuer in Orange",
+    "tmdb_tv": 223780,
+    "plan": "plans/crunchyroll/firefighter-daigo-rescuer-in-orange.json"
   },
-  "attempted": 73,
+  "attempted": 15,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "138180 S1E2",
+    "episode": "223780 S1E18",
     "result": "failed",
-    "at": "2026-12-15T06:10:04+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-15T06:10:07+00:00"
+    "at": "2026-12-15T06:25:48+00:00"
+  }
 }
