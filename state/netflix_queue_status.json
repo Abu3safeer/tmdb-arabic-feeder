@@ -4,20 +4,20 @@
   "state": "running",
   "shows_pending": 1644,
   "episodes_pending_at_start": 19259,
-  "filled": 0,
-  "failed": 30,
-  "remaining": 19229,
+  "filled": 5,
+  "failed": 40,
+  "remaining": 19214,
   "current_show": {
-    "title": "Itaewon Class",
-    "tmdb_tv": 96162,
-    "plan": "plans/netflix/itaewon-class-81193309.json",
+    "title": "Ask the StoryBots",
+    "tmdb_tv": 70437,
+    "plan": "plans/netflix/ask-the-storybots-80108159.json",
     "title_ar": ""
   },
-  "attempted": 30,
+  "attempted": 45,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "96162 S1E5",
-    "result": "failed",
-    "at": "2026-12-15T19:48:29+00:00"
+    "episode": "70437 S1E5",
+    "result": "filled",
+    "at": "2026-12-15T19:58:58+00:00"
   }
 }
