@@ -1,23 +1,25 @@
 {
   "started_at": "2026-12-15T10:08:55+00:00",
   "run_id": "49515217997",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 1696,
   "episodes_pending_at_start": 20431,
-  "filled": 23,
+  "filled": 28,
   "failed": 57,
-  "remaining": 20341,
+  "remaining": 20336,
   "current_show": {
     "title": "The Polygamist",
     "tmdb_tv": 322430,
     "plan": "plans/netflix/the-polygamist-81687036.json",
     "title_ar": ""
   },
-  "attempted": 90,
+  "attempted": 95,
   "skipped_already_on_tmdb": 10,
   "last": {
-    "episode": "322430 S1E7",
+    "episode": "322430 S1E12",
     "result": "filled",
-    "at": "2026-12-15T11:08:11+00:00"
-  }
+    "at": "2026-12-15T11:08:56+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-15T11:09:00+00:00"
 }
