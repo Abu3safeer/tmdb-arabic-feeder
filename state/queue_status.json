@@ -1,24 +1,22 @@
 {
-  "started_at": "2026-12-15T17:27:54+00:00",
-  "run_id": "49602438879",
-  "state": "stopped_deadline",
-  "shows_pending": 653,
-  "episodes_pending_at_start": 8219,
-  "filled": 10,
-  "failed": 60,
-  "remaining": 8149,
+  "started_at": "2026-12-15T18:28:51+00:00",
+  "run_id": "49615200122",
+  "state": "running",
+  "shows_pending": 650,
+  "episodes_pending_at_start": 8149,
+  "filled": 0,
+  "failed": 15,
+  "remaining": 8134,
   "current_show": {
-    "title": "Fate/strange Fake",
-    "tmdb_tv": 229858,
-    "plan": "plans/crunchyroll/fatestrange-fake.json"
+    "title": "The Fruit of Evolution: Before I Knew It, My Life Had It Made",
+    "tmdb_tv": 117706,
+    "plan": "plans/crunchyroll/the-fruit-of-evolution-before-i-knew-it-my-life-had-it-made.json"
   },
-  "attempted": 70,
+  "attempted": 15,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "216523 S1E3",
+    "episode": "117706 S1E12",
     "result": "failed",
-    "at": "2026-12-15T18:27:58+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-15T18:27:58+00:00"
+    "at": "2026-12-15T18:43:40+00:00"
+  }
 }
