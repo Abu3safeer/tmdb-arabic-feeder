@@ -4,19 +4,19 @@
   "state": "running",
   "shows_pending": 718,
   "episodes_pending_at_start": 9161,
-  "filled": 0,
-  "failed": 45,
-  "remaining": 9116,
+  "filled": 8,
+  "failed": 52,
+  "remaining": 9101,
   "current_show": {
-    "title": "Reborn to Master the Blade: From Hero-King to Extraordinary Squire",
-    "tmdb_tv": 194718,
-    "plan": "plans/crunchyroll/reborn-to-master-the-blade-from-hero-king-to-extraordinary-squire.json"
+    "title": "Metallic Rouge",
+    "tmdb_tv": 222787,
+    "plan": "plans/crunchyroll/metallic-rouge.json"
   },
-  "attempted": 45,
+  "attempted": 60,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "194718 S1E5",
-    "result": "failed",
-    "at": "2026-12-15T05:53:23+00:00"
+    "episode": "222787 S1E8",
+    "result": "filled",
+    "at": "2026-12-15T06:01:16+00:00"
   }
 }
