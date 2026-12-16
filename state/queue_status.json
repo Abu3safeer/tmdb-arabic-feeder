@@ -1,24 +1,22 @@
 {
-  "started_at": "2026-12-16T07:46:50+00:00",
-  "run_id": "49746779325",
-  "state": "stopped_deadline",
-  "shows_pending": 596,
-  "episodes_pending_at_start": 7298,
+  "started_at": "2026-12-16T08:48:27+00:00",
+  "run_id": "49756861884",
+  "state": "running",
+  "shows_pending": 594,
+  "episodes_pending_at_start": 7236,
   "filled": 0,
-  "failed": 62,
-  "remaining": 7236,
+  "failed": 15,
+  "remaining": 7221,
   "current_show": {
-    "title": "Rainy Cocoa",
-    "tmdb_tv": 68482,
-    "plan": "plans/crunchyroll/rainy-cocoa.json"
+    "title": "KAGINADO",
+    "tmdb_tv": 123684,
+    "plan": "plans/crunchyroll/kaginado.json"
   },
-  "attempted": 62,
+  "attempted": 15,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "68482 S5E1",
+    "episode": "123684 S1E11",
     "result": "failed",
-    "at": "2026-12-16T08:47:28+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-16T08:47:31+00:00"
+    "at": "2026-12-16T09:03:16+00:00"
+  }
 }
