@@ -1,23 +1,25 @@
 {
   "started_at": "2026-12-16T10:37:19+00:00",
   "run_id": "49776687735",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 1587,
   "episodes_pending_at_start": 17770,
-  "filled": 38,
-  "failed": 52,
-  "remaining": 17680,
+  "filled": 47,
+  "failed": 55,
+  "remaining": 17668,
   "current_show": {
-    "title": "Wizards: Tales of Arcadia",
-    "tmdb_tv": 105797,
-    "plan": "plans/netflix/wizards-tales-of-arcadia-80218108.json",
+    "title": "Dr. Storks",
+    "tmdb_tv": 64649,
+    "plan": "plans/netflix/dr-storks-81717172.json",
     "title_ar": ""
   },
-  "attempted": 90,
+  "attempted": 102,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "105797 S1E1",
-    "result": "filled",
-    "at": "2026-12-16T11:33:53+00:00"
-  }
+    "episode": "81686 S1E3",
+    "result": "failed",
+    "at": "2026-12-16T11:38:10+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-16T11:38:10+00:00"
 }
