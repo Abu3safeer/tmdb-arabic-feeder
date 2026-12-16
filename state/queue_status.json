@@ -1,22 +1,24 @@
 {
   "started_at": "2026-12-16T15:58:35+00:00",
   "run_id": "49839533133",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 556,
   "episodes_pending_at_start": 6738,
   "filled": 2,
-  "failed": 58,
-  "remaining": 6678,
+  "failed": 61,
+  "remaining": 6675,
   "current_show": {
-    "title": "The Honor at Magic High School",
-    "tmdb_tv": 115312,
-    "plan": "plans/crunchyroll/the-honor-at-magic-high-school.json"
+    "title": "SI-VIS: The Sound of Heroes",
+    "tmdb_tv": 296851,
+    "plan": "plans/crunchyroll/si-vis-the-sound-of-heroes.json"
   },
-  "attempted": 60,
+  "attempted": 63,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "115312 S1E2",
+    "episode": "296851 S1E2",
     "result": "failed",
-    "at": "2026-12-16T16:55:52+00:00"
-  }
+    "at": "2026-12-16T16:59:03+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-16T16:59:06+00:00"
 }

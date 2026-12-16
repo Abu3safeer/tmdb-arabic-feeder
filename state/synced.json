@@ -93945,6 +93945,27 @@
       "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/115312/season/1/episode/2/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/115312?language=ar-SA title='ترجمة مسلسل تلفزيوني - The Honor at Magic High School — The Movie Database (TMDB' h2='The Honor at Magic High School' forms=['search_form']\")",
       "updated_at": "2026-12-16T16:55:51+00:00",
       "permanent": true
+    },
+    "115312:1:3:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/115312/season/1/episode/3/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/115312?language=ar-SA title='ترجمة مسلسل تلفزيوني - The Honor at Magic High School — The Movie Database (TMDB' h2='The Honor at Magic High School' forms=['search_form']\")",
+      "updated_at": "2026-12-16T16:57:07+00:00",
+      "permanent": true
+    },
+    "296851:1:1:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/296851/season/1/episode/1/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/296851-si-vis-the-sound-of-heroes?language=ar-SA title='ترجمة مسلسل تلفزيوني - SI-VIS: The Sound of Heroes — The Movie Database (TMDB)' h2='SI-VIS: The Sound of Heroes' forms=['search_form']\")",
+      "updated_at": "2026-12-16T16:58:03+00:00",
+      "permanent": true
+    },
+    "296851:1:2:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/296851/season/1/episode/2/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/296851-si-vis-the-sound-of-heroes?language=ar-SA title='ترجمة مسلسل تلفزيوني - SI-VIS: The Sound of Heroes — The Movie Database (TMDB)' h2='SI-VIS: The Sound of Heroes' forms=['search_form']\")",
+      "updated_at": "2026-12-16T16:59:03+00:00",
+      "permanent": true
     }
   }
 }
