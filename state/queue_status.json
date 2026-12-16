@@ -1,22 +1,24 @@
 {
   "started_at": "2026-12-16T19:03:02+00:00",
   "run_id": "49879277179",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 540,
   "episodes_pending_at_start": 6531,
   "filled": 0,
-  "failed": 60,
-  "remaining": 6471,
+  "failed": 61,
+  "remaining": 6470,
   "current_show": {
-    "title": "The Maid I Hired Recently Is Mysterious",
-    "tmdb_tv": 202160,
-    "plan": "plans/crunchyroll/the-maid-i-hired-recently-is-mysterious.json"
+    "title": "See You Tomorrow at the Food Court",
+    "tmdb_tv": 280366,
+    "plan": "plans/crunchyroll/see-you-tomorrow-at-the-food-court.json"
   },
-  "attempted": 60,
+  "attempted": 61,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "202160 S1E3",
+    "episode": "280366 S1E1",
     "result": "failed",
-    "at": "2026-12-16T20:01:55+00:00"
-  }
+    "at": "2026-12-16T20:03:09+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-16T20:03:12+00:00"
 }

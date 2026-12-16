@@ -95423,6 +95423,13 @@
       "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/202160/season/1/episode/3/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/202160?language=ar-SA title='ترجمة مسلسل تلفزيوني - The Maid I Hired Recently Is Mysterious — The Movie Datab' h2='The Maid I Hired Recently Is Mysterious' forms=['search_form']\")",
       "updated_at": "2026-12-16T20:01:55+00:00",
       "permanent": true
+    },
+    "280366:1:1:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/280366/season/1/episode/1/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/280366-see-you-tomorrow-at-the-food-court?language=ar-SA title='ترجمة مسلسل تلفزيوني - See You Tomorrow at the Food Court — The Movie Database (' h2='See You Tomorrow at the Food Court' forms=['search_form']\")",
+      "updated_at": "2026-12-16T20:03:09+00:00",
+      "permanent": true
     }
   }
 }
