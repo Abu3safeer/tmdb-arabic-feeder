@@ -1,24 +1,22 @@
 {
-  "started_at": "2026-12-16T04:43:05+00:00",
-  "run_id": "49720383169",
-  "state": "stopped_deadline",
-  "shows_pending": 611,
-  "episodes_pending_at_start": 7503,
-  "filled": 12,
-  "failed": 60,
-  "remaining": 7431,
+  "started_at": "2026-12-16T05:44:38+00:00",
+  "run_id": "49728828733",
+  "state": "running",
+  "shows_pending": 607,
+  "episodes_pending_at_start": 7431,
+  "filled": 0,
+  "failed": 15,
+  "remaining": 7416,
   "current_show": {
-    "title": "#COMPASS2.0 ANIMATION PROJECT",
-    "tmdb_tv": 215615,
-    "plan": "plans/crunchyroll/compass20-animation-project.json"
+    "title": "BUILD-DIVIDE",
+    "tmdb_tv": 123670,
+    "plan": "plans/crunchyroll/build-divide.json"
   },
-  "attempted": 72,
+  "attempted": 15,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "215615 S1E1",
+    "episode": "123670 S2E1",
     "result": "failed",
-    "at": "2026-12-16T05:43:47+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-16T05:43:50+00:00"
+    "at": "2026-12-16T05:59:24+00:00"
+  }
 }
