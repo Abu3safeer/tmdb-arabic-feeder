@@ -1,23 +1,25 @@
 {
   "started_at": "2026-12-16T12:40:07+00:00",
   "run_id": "49798669508",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 1574,
   "episodes_pending_at_start": 17568,
-  "filled": 38,
-  "failed": 52,
-  "remaining": 17478,
+  "filled": 46,
+  "failed": 55,
+  "remaining": 17467,
   "current_show": {
-    "title": "Start-Up",
-    "tmdb_tv": 99048,
-    "plan": "plans/netflix/start-up-81290293.json",
+    "title": "Unnatural",
+    "tmdb_tv": 75701,
+    "plan": "plans/netflix/unnatural-81714729.json",
     "title_ar": ""
   },
-  "attempted": 90,
+  "attempted": 101,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "99048 S1E8",
-    "result": "filled",
-    "at": "2026-12-16T13:36:10+00:00"
-  }
+    "episode": "300507 S1E3",
+    "result": "failed",
+    "at": "2026-12-16T13:40:14+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-16T13:40:14+00:00"
 }
