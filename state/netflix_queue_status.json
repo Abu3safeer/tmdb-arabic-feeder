@@ -4,20 +4,20 @@
   "state": "running",
   "shows_pending": 1574,
   "episodes_pending_at_start": 17568,
-  "filled": 0,
-  "failed": 45,
-  "remaining": 17523,
+  "filled": 11,
+  "failed": 49,
+  "remaining": 17508,
   "current_show": {
-    "title": "Greenhouse Academy",
-    "tmdb_tv": 73602,
-    "plan": "plans/netflix/greenhouse-academy-80095435.json",
+    "title": "Tales of the City",
+    "tmdb_tv": 87731,
+    "plan": "plans/netflix/tales-of-the-city-80211563.json",
     "title_ar": ""
   },
-  "attempted": 45,
+  "attempted": 60,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "73602 S1E4",
-    "result": "failed",
-    "at": "2026-12-16T13:24:00+00:00"
+    "episode": "87731 S1E3",
+    "result": "filled",
+    "at": "2026-12-16T13:29:22+00:00"
   }
 }
