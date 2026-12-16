@@ -1,25 +1,23 @@
 {
-  "started_at": "2026-12-16T07:33:45+00:00",
-  "run_id": "49744763224",
-  "state": "stopped_deadline",
-  "shows_pending": 1602,
-  "episodes_pending_at_start": 18022,
-  "filled": 20,
-  "failed": 58,
-  "remaining": 17944,
+  "started_at": "2026-12-16T08:34:42+00:00",
+  "run_id": "49754546514",
+  "state": "running",
+  "shows_pending": 1598,
+  "episodes_pending_at_start": 17944,
+  "filled": 0,
+  "failed": 15,
+  "remaining": 17929,
   "current_show": {
-    "title": "Masters of the Universe: Revelation",
-    "tmdb_tv": 96658,
-    "plan": "plans/netflix/masters-of-the-universe-revelation-81154670.json",
+    "title": "Skylanders Academy",
+    "tmdb_tv": 68435,
+    "plan": "plans/netflix/skylanders-academy-80113201.json",
     "title_ar": ""
   },
-  "attempted": 78,
+  "attempted": 15,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "96658 S1E2",
+    "episode": "68435 S3E8",
     "result": "failed",
-    "at": "2026-12-16T08:33:49+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-16T08:33:53+00:00"
+    "at": "2026-12-16T08:49:31+00:00"
+  }
 }
