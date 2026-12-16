@@ -1,25 +1,23 @@
 {
-  "started_at": "2026-12-16T19:49:19+00:00",
-  "run_id": "49888939385",
-  "state": "stopped_deadline",
-  "shows_pending": 1541,
-  "episodes_pending_at_start": 16930,
-  "filled": 26,
-  "failed": 57,
-  "remaining": 16847,
+  "started_at": "2026-12-16T20:50:28+00:00",
+  "run_id": "49901503382",
+  "state": "running",
+  "shows_pending": 1540,
+  "episodes_pending_at_start": 16847,
+  "filled": 0,
+  "failed": 15,
+  "remaining": 16832,
   "current_show": {
-    "title": "Bee and PuppyCat",
-    "tmdb_tv": 205783,
-    "plan": "plans/netflix/bee-and-puppycat-81245457.json",
+    "title": "Aggretsuko",
+    "tmdb_tv": 78941,
+    "plan": "plans/netflix/aggretsuko-80198505.json",
     "title_ar": ""
   },
-  "attempted": 83,
+  "attempted": 15,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "205783 S1E12",
-    "result": "filled",
-    "at": "2026-12-16T20:49:19+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-16T20:49:22+00:00"
+    "episode": "78941 S5E2",
+    "result": "failed",
+    "at": "2026-12-16T21:05:26+00:00"
+  }
 }
