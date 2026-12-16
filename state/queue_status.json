@@ -4,19 +4,19 @@
   "state": "running",
   "shows_pending": 607,
   "episodes_pending_at_start": 7431,
-  "filled": 0,
-  "failed": 45,
-  "remaining": 7386,
+  "filled": 3,
+  "failed": 57,
+  "remaining": 7371,
   "current_show": {
-    "title": "Beast Tamer",
-    "tmdb_tv": 203780,
-    "plan": "plans/crunchyroll/beast-tamer.json"
+    "title": "7th Time Loop: The Villainess Enjoys a Carefree Life Married to Her Worst Enemy!",
+    "tmdb_tv": 232926,
+    "plan": "plans/crunchyroll/7th-time-loop-the-villainess-enjoys-a-carefree-life-married-to-her-worst-enemy.json"
   },
-  "attempted": 45,
+  "attempted": 60,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "203780 S1E6",
-    "result": "failed",
-    "at": "2026-12-16T06:28:42+00:00"
+    "episode": "232926 S1E3",
+    "result": "filled",
+    "at": "2026-12-16T06:40:46+00:00"
   }
 }
