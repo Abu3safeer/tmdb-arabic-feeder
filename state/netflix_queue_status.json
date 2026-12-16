@@ -4,20 +4,20 @@
   "state": "running",
   "shows_pending": 1526,
   "episodes_pending_at_start": 16676,
-  "filled": 0,
-  "failed": 30,
-  "remaining": 16646,
+  "filled": 2,
+  "failed": 43,
+  "remaining": 16631,
   "current_show": {
-    "title": "What/If",
-    "tmdb_tv": 81940,
-    "plan": "plans/netflix/what-if-80197889.json",
+    "title": "One the Woman",
+    "tmdb_tv": 129479,
+    "plan": "plans/netflix/one-the-woman-81628902.json",
     "title_ar": ""
   },
-  "attempted": 30,
+  "attempted": 45,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "81940 S1E5",
-    "result": "failed",
-    "at": "2026-12-16T23:22:51+00:00"
+    "episode": "129479 S1E2",
+    "result": "filled",
+    "at": "2026-12-16T23:35:56+00:00"
   }
 }
