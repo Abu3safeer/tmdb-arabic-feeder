@@ -1,22 +1,24 @@
 {
   "started_at": "2026-12-16T12:54:07+00:00",
   "run_id": "49801211147",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 575,
   "episodes_pending_at_start": 6926,
   "filled": 0,
-  "failed": 60,
-  "remaining": 6866,
+  "failed": 62,
+  "remaining": 6864,
   "current_show": {
-    "title": "Inexpressive Kashiwada and Expressive Oota",
-    "tmdb_tv": 286388,
-    "plan": "plans/crunchyroll/inexpressive-kashiwada-and-expressive-oota.json"
+    "title": "Fractale",
+    "tmdb_tv": 38270,
+    "plan": "plans/crunchyroll/fractale.json"
   },
-  "attempted": 60,
+  "attempted": 62,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "286388 S1E2",
+    "episode": "38270 S1E1",
     "result": "failed",
-    "at": "2026-12-16T13:52:50+00:00"
-  }
+    "at": "2026-12-16T13:55:00+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-16T13:55:03+00:00"
 }
