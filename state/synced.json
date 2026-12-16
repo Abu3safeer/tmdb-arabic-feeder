@@ -87441,6 +87441,13 @@
       "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/207965/season/1/episode/3/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/207965?language=ar-SA title='ترجمة مسلسل تلفزيوني - The Magical Revolution of the Reincarnated Princess and t' h2='The Magical Revolution of the Reincarnated Princess and the Genius Young Lady' forms=['search_form']\")",
       "updated_at": "2026-12-16T03:39:22+00:00",
       "permanent": true
+    },
+    "3251:1:1:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/3251/season/1/episode/1/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/3251-x?language=ar-SA title='ترجمة مسلسل تلفزيوني - X — The Movie Database (TMDB)' h2='X' forms=['search_form']\")",
+      "updated_at": "2026-12-16T03:40:33+00:00",
+      "permanent": true
     }
   }
 }
