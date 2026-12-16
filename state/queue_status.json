@@ -1,22 +1,24 @@
 {
   "started_at": "2026-12-16T21:05:15+00:00",
   "run_id": "49904440140",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 535,
   "episodes_pending_at_start": 6400,
   "filled": 26,
-  "failed": 49,
-  "remaining": 6325,
+  "failed": 57,
+  "remaining": 6317,
   "current_show": {
-    "title": "Katana Maidens ~ Toji No Miko",
-    "tmdb_tv": 75864,
-    "plan": "plans/crunchyroll/katana-maidens--toji-no-miko.json"
+    "title": "Deep Insanity THE LOST CHILD",
+    "tmdb_tv": 128118,
+    "plan": "plans/crunchyroll/deep-insanity-the-lost-child.json"
   },
-  "attempted": 75,
+  "attempted": 83,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "75864 S1E2",
+    "episode": "128118 S1E1",
     "result": "failed",
-    "at": "2026-12-16T21:57:23+00:00"
-  }
+    "at": "2026-12-16T22:05:13+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-16T22:05:16+00:00"
 }
