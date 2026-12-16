@@ -1,24 +1,22 @@
 {
-  "started_at": "2026-12-16T16:59:51+00:00",
-  "run_id": "49853100575",
-  "state": "stopped_deadline",
-  "shows_pending": 553,
-  "episodes_pending_at_start": 6675,
-  "filled": 12,
-  "failed": 60,
-  "remaining": 6603,
+  "started_at": "2026-12-16T18:01:21+00:00",
+  "run_id": "49866268317",
+  "state": "running",
+  "shows_pending": 544,
+  "episodes_pending_at_start": 6603,
+  "filled": 0,
+  "failed": 15,
+  "remaining": 6588,
   "current_show": {
-    "title": "Hello, I am a Witch and my Crush Wants me to Make a Love Potion!",
-    "tmdb_tv": 313068,
-    "plan": "plans/crunchyroll/hello-i-am-a-witch-and-my-crush-wants-me-to-make-a-love-potion.json"
+    "title": "Requiem of the Rose King",
+    "tmdb_tv": 109934,
+    "plan": "plans/crunchyroll/requiem-of-the-rose-king.json"
   },
-  "attempted": 72,
+  "attempted": 15,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "313068 S1E1",
+    "episode": "109934 S1E10",
     "result": "failed",
-    "at": "2026-12-16T18:00:24+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-16T18:00:27+00:00"
+    "at": "2026-12-16T18:16:09+00:00"
+  }
 }
