@@ -4,20 +4,20 @@
   "state": "running",
   "shows_pending": 1552,
   "episodes_pending_at_start": 17147,
-  "filled": 0,
-  "failed": 45,
-  "remaining": 17102,
+  "filled": 8,
+  "failed": 52,
+  "remaining": 17087,
   "current_show": {
-    "title": "The New Legends of Monkey",
-    "tmdb_tv": 71577,
-    "plan": "plans/netflix/the-new-legends-of-monkey-80184682.json",
+    "title": "The Protector",
+    "tmdb_tv": 79026,
+    "plan": "plans/netflix/the-protector-80189829.json",
     "title_ar": ""
   },
-  "attempted": 45,
+  "attempted": 60,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "71577 S1E5",
-    "result": "failed",
-    "at": "2026-12-16T18:31:00+00:00"
+    "episode": "79026 S3E3",
+    "result": "filled",
+    "at": "2026-12-16T18:38:55+00:00"
   }
 }
