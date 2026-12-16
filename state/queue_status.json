@@ -1,24 +1,22 @@
 {
-  "started_at": "2026-12-16T01:38:26+00:00",
-  "run_id": "49694399373",
-  "state": "stopped_deadline",
-  "shows_pending": 623,
-  "episodes_pending_at_start": 7698,
+  "started_at": "2026-12-16T02:40:23+00:00",
+  "run_id": "49703410297",
+  "state": "running",
+  "shows_pending": 618,
+  "episodes_pending_at_start": 7636,
   "filled": 0,
-  "failed": 62,
-  "remaining": 7636,
+  "failed": 15,
+  "remaining": 7621,
   "current_show": {
-    "title": "Police in a Pod",
-    "tmdb_tv": 130266,
-    "plan": "plans/crunchyroll/police-in-a-pod.json"
+    "title": "Let's Make a Mug Too",
+    "tmdb_tv": 106611,
+    "plan": "plans/crunchyroll/lets-make-a-mug-too.json"
   },
-  "attempted": 62,
+  "attempted": 15,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "130266 S1E1",
+    "episode": "106611 S2E9",
     "result": "failed",
-    "at": "2026-12-16T02:39:16+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-16T02:39:19+00:00"
+    "at": "2026-12-16T02:55:12+00:00"
+  }
 }
