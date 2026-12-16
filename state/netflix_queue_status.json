@@ -1,25 +1,23 @@
 {
-  "started_at": "2026-12-16T09:35:38+00:00",
-  "run_id": "49765373688",
-  "state": "stopped_deadline",
-  "shows_pending": 1592,
-  "episodes_pending_at_start": 17857,
-  "filled": 30,
-  "failed": 57,
-  "remaining": 17770,
+  "started_at": "2026-12-16T10:37:19+00:00",
+  "run_id": "49776687735",
+  "state": "running",
+  "shows_pending": 1587,
+  "episodes_pending_at_start": 17770,
+  "filled": 0,
+  "failed": 15,
+  "remaining": 17755,
   "current_show": {
-    "title": "The Politician",
-    "tmdb_tv": 83127,
-    "plan": "plans/netflix/the-politician-80241248.json",
+    "title": "Heartbreak High",
+    "tmdb_tv": 158154,
+    "plan": "plans/netflix/heartbreak-high-81342553.json",
     "title_ar": ""
   },
-  "attempted": 87,
+  "attempted": 15,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "83127 S1E2",
+    "episode": "158154 S3E5",
     "result": "failed",
-    "at": "2026-12-16T10:36:14+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-16T10:36:17+00:00"
+    "at": "2026-12-16T10:52:06+00:00"
+  }
 }
