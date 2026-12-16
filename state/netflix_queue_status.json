@@ -1,23 +1,25 @@
 {
   "started_at": "2026-12-16T08:34:42+00:00",
   "run_id": "49754546514",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 1598,
   "episodes_pending_at_start": 17944,
-  "filled": 22,
-  "failed": 53,
-  "remaining": 17869,
+  "filled": 30,
+  "failed": 57,
+  "remaining": 17857,
   "current_show": {
-    "title": "Suburra: Blood on Rome",
-    "tmdb_tv": 73671,
-    "plan": "plans/netflix/suburra-blood-on-rome-80081537.json",
+    "title": "Black Summer",
+    "tmdb_tv": 88052,
+    "plan": "plans/netflix/black-summer-80198988.json",
     "title_ar": ""
   },
-  "attempted": 75,
+  "attempted": 87,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "73671 S1E2",
-    "result": "failed",
-    "at": "2026-12-16T09:29:44+00:00"
-  }
+    "episode": "88052 S1E2",
+    "result": "filled",
+    "at": "2026-12-16T09:34:40+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-16T09:34:44+00:00"
 }
