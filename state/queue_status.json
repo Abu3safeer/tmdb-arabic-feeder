@@ -4,19 +4,19 @@
   "state": "running",
   "shows_pending": 560,
   "episodes_pending_at_start": 6801,
-  "filled": 0,
-  "failed": 45,
-  "remaining": 6756,
+  "filled": 2,
+  "failed": 58,
+  "remaining": 6741,
   "current_show": {
-    "title": "Bye Bye, Earth",
-    "tmdb_tv": 214587,
-    "plan": "plans/crunchyroll/bye-bye-earth.json"
+    "title": "Zenshu",
+    "tmdb_tv": 249882,
+    "plan": "plans/crunchyroll/zenshu.json"
   },
-  "attempted": 45,
+  "attempted": 60,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "214587 S1E6",
+    "episode": "249882 S1E1",
     "result": "failed",
-    "at": "2026-12-16T15:41:25+00:00"
+    "at": "2026-12-16T15:54:19+00:00"
   }
 }
