@@ -1,22 +1,24 @@
 {
   "started_at": "2026-12-16T05:44:38+00:00",
   "run_id": "49728828733",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 607,
   "episodes_pending_at_start": 7431,
-  "filled": 3,
-  "failed": 57,
-  "remaining": 7371,
+  "filled": 12,
+  "failed": 60,
+  "remaining": 7359,
   "current_show": {
-    "title": "7th Time Loop: The Villainess Enjoys a Carefree Life Married to Her Worst Enemy!",
-    "tmdb_tv": 232926,
-    "plan": "plans/crunchyroll/7th-time-loop-the-villainess-enjoys-a-carefree-life-married-to-her-worst-enemy.json"
+    "title": "Boogiepop and Others",
+    "tmdb_tv": 84163,
+    "plan": "plans/crunchyroll/boogiepop-and-others.json"
   },
-  "attempted": 60,
+  "attempted": 72,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "232926 S1E3",
-    "result": "filled",
-    "at": "2026-12-16T06:40:46+00:00"
-  }
+    "episode": "20450 S1E3",
+    "result": "failed",
+    "at": "2026-12-16T06:45:13+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-16T06:45:13+00:00"
 }
