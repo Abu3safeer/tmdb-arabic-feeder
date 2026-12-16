@@ -1,22 +1,24 @@
 {
   "started_at": "2026-12-16T01:38:26+00:00",
   "run_id": "49694399373",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 623,
   "episodes_pending_at_start": 7698,
   "filled": 0,
-  "failed": 60,
-  "remaining": 7638,
+  "failed": 62,
+  "remaining": 7636,
   "current_show": {
-    "title": "Taisho Otome Fairy Tale",
-    "tmdb_tv": 114937,
-    "plan": "plans/crunchyroll/taisho-otome-fairy-tale.json"
+    "title": "Police in a Pod",
+    "tmdb_tv": 130266,
+    "plan": "plans/crunchyroll/police-in-a-pod.json"
   },
-  "attempted": 60,
+  "attempted": 62,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "114937 S1E2",
+    "episode": "130266 S1E1",
     "result": "failed",
-    "at": "2026-12-16T02:37:04+00:00"
-  }
+    "at": "2026-12-16T02:39:16+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-16T02:39:19+00:00"
 }
