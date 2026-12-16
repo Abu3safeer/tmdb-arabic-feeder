@@ -1,22 +1,24 @@
 {
   "started_at": "2026-12-16T22:06:19+00:00",
   "run_id": "49916528213",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 527,
   "episodes_pending_at_start": 6317,
   "filled": 0,
-  "failed": 60,
-  "remaining": 6257,
+  "failed": 61,
+  "remaining": 6256,
   "current_show": {
-    "title": "Private Tutor to the Duke's Daughter",
-    "tmdb_tv": 284448,
-    "plan": "plans/crunchyroll/private-tutor-to-the-dukes-daughter.json"
+    "title": "My One-Hit Kill Sister",
+    "tmdb_tv": 194829,
+    "plan": "plans/crunchyroll/my-one-hit-kill-sister.json"
   },
-  "attempted": 60,
+  "attempted": 61,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "284448 S1E6",
+    "episode": "284448 S1E7",
     "result": "failed",
-    "at": "2026-12-16T23:05:30+00:00"
-  }
+    "at": "2026-12-16T23:06:45+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-16T23:06:45+00:00"
 }
