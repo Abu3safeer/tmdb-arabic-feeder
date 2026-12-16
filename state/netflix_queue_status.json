@@ -4,20 +4,20 @@
   "state": "running",
   "shows_pending": 1602,
   "episodes_pending_at_start": 18022,
-  "filled": 0,
-  "failed": 45,
-  "remaining": 17977,
+  "filled": 10,
+  "failed": 50,
+  "remaining": 17962,
   "current_show": {
-    "title": "The Real Has Come!",
-    "tmdb_tv": 214422,
-    "plan": "plans/netflix/the-real-has-come-81683746.json",
+    "title": "Mulligan",
+    "tmdb_tv": 100349,
+    "plan": "plans/netflix/mulligan-81214194.json",
     "title_ar": ""
   },
-  "attempted": 45,
+  "attempted": 60,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "214422 S1E7",
-    "result": "failed",
-    "at": "2026-12-16T08:17:56+00:00"
+    "episode": "100349 S1E10",
+    "result": "filled",
+    "at": "2026-12-16T08:24:17+00:00"
   }
 }
