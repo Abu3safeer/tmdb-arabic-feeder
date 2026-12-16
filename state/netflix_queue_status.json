@@ -1,25 +1,23 @@
 {
-  "started_at": "2026-12-16T15:43:55+00:00",
-  "run_id": "49836298022",
-  "state": "stopped_deadline",
-  "shows_pending": 1563,
-  "episodes_pending_at_start": 17329,
-  "filled": 24,
-  "failed": 58,
-  "remaining": 17247,
+  "started_at": "2026-12-16T16:45:23+00:00",
+  "run_id": "49850004778",
+  "state": "running",
+  "shows_pending": 1555,
+  "episodes_pending_at_start": 17247,
+  "filled": 0,
+  "failed": 15,
+  "remaining": 17232,
   "current_show": {
-    "title": "Designated Survivor: 60 Days",
-    "tmdb_tv": 86824,
-    "plan": "plans/netflix/designated-survivor-60-days-81072109.json",
+    "title": "Aggretsuko",
+    "tmdb_tv": 78941,
+    "plan": "plans/netflix/aggretsuko-80198505.json",
     "title_ar": ""
   },
-  "attempted": 82,
+  "attempted": 15,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "86824 S1E1",
+    "episode": "78941 S3E10",
     "result": "failed",
-    "at": "2026-12-16T16:44:30+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-16T16:44:34+00:00"
+    "at": "2026-12-16T17:00:05+00:00"
+  }
 }
