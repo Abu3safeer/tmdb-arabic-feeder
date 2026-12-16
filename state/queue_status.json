@@ -1,24 +1,22 @@
 {
-  "started_at": "2026-12-16T08:48:27+00:00",
-  "run_id": "49756861884",
-  "state": "stopped_deadline",
-  "shows_pending": 594,
-  "episodes_pending_at_start": 7236,
-  "filled": 25,
-  "failed": 58,
-  "remaining": 7153,
+  "started_at": "2026-12-16T09:49:44+00:00",
+  "run_id": "49767991285",
+  "state": "running",
+  "shows_pending": 588,
+  "episodes_pending_at_start": 7153,
+  "filled": 0,
+  "failed": 15,
+  "remaining": 7138,
   "current_show": {
-    "title": "Astro Note",
-    "tmdb_tv": 240682,
-    "plan": "plans/crunchyroll/astro-note.json"
+    "title": "Witchblade",
+    "tmdb_tv": 20450,
+    "plan": "plans/crunchyroll/witchblade.json"
   },
-  "attempted": 83,
+  "attempted": 15,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "96139 S2E3",
+    "episode": "20450 S1E15",
     "result": "failed",
-    "at": "2026-12-16T09:49:06+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-16T09:49:06+00:00"
+    "at": "2026-12-16T10:04:25+00:00"
+  }
 }
