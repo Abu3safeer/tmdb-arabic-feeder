@@ -1,24 +1,22 @@
 {
-  "started_at": "2026-12-16T12:54:07+00:00",
-  "run_id": "49801211147",
-  "state": "stopped_deadline",
-  "shows_pending": 575,
-  "episodes_pending_at_start": 6926,
+  "started_at": "2026-12-16T13:55:44+00:00",
+  "run_id": "49813089322",
+  "state": "running",
+  "shows_pending": 566,
+  "episodes_pending_at_start": 6864,
   "filled": 0,
-  "failed": 62,
-  "remaining": 6864,
+  "failed": 15,
+  "remaining": 6849,
   "current_show": {
-    "title": "Fractale",
-    "tmdb_tv": 38270,
-    "plan": "plans/crunchyroll/fractale.json"
+    "title": "Kemono Friends",
+    "tmdb_tv": 69288,
+    "plan": "plans/crunchyroll/kemono-friends.json"
   },
-  "attempted": 62,
+  "attempted": 15,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "38270 S1E1",
+    "episode": "69288 S1E11",
     "result": "failed",
-    "at": "2026-12-16T13:55:00+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-16T13:55:03+00:00"
+    "at": "2026-12-16T14:10:27+00:00"
+  }
 }
