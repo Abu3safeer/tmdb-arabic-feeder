@@ -1,24 +1,22 @@
 {
-  "started_at": "2026-12-15T23:35:38+00:00",
-  "run_id": "49675186688",
-  "state": "stopped_deadline",
-  "shows_pending": 632,
-  "episodes_pending_at_start": 7832,
+  "started_at": "2026-12-16T00:37:26+00:00",
+  "run_id": "49685014856",
+  "state": "running",
+  "shows_pending": 627,
+  "episodes_pending_at_start": 7770,
   "filled": 0,
-  "failed": 62,
-  "remaining": 7770,
+  "failed": 15,
+  "remaining": 7755,
   "current_show": {
-    "title": "Train to the End of the World",
-    "tmdb_tv": 212273,
-    "plan": "plans/crunchyroll/train-to-the-end-of-the-world.json"
+    "title": "Restaurant to Another World",
+    "tmdb_tv": 72425,
+    "plan": "plans/crunchyroll/restaurant-to-another-world.json"
   },
-  "attempted": 62,
+  "attempted": 15,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "212273 S1E1",
+    "episode": "72425 S2E6",
     "result": "failed",
-    "at": "2026-12-16T00:36:32+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-16T00:36:35+00:00"
+    "at": "2026-12-16T00:52:07+00:00"
+  }
 }
