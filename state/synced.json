@@ -89440,6 +89440,13 @@
       "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/115911/season/1/episode/1/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/115911?language=ar-SA title='ترجمة مسلسل تلفزيوني - Orient — The Movie Database (TMDB)' h2='Orient' forms=['search_form']\")",
       "updated_at": "2026-12-16T07:44:53+00:00",
       "permanent": true
+    },
+    "115911:1:2:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/115911/season/1/episode/2/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/115911?language=ar-SA title='ترجمة مسلسل تلفزيوني - Orient — The Movie Database (TMDB)' h2='Orient' forms=['search_form']\")",
+      "updated_at": "2026-12-16T07:46:09+00:00",
+      "permanent": true
     }
   }
 }

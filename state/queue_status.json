@@ -1,22 +1,24 @@
 {
   "started_at": "2026-12-16T06:46:09+00:00",
   "run_id": "49737617110",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 599,
   "episodes_pending_at_start": 7359,
   "filled": 0,
-  "failed": 60,
-  "remaining": 7299,
+  "failed": 61,
+  "remaining": 7298,
   "current_show": {
     "title": "ORIENT",
     "tmdb_tv": 115911,
     "plan": "plans/crunchyroll/orient.json"
   },
-  "attempted": 60,
+  "attempted": 61,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "115911 S1E1",
+    "episode": "115911 S1E2",
     "result": "failed",
-    "at": "2026-12-16T07:44:53+00:00"
-  }
+    "at": "2026-12-16T07:46:09+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-16T07:46:12+00:00"
 }
