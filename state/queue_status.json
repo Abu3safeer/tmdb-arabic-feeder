@@ -1,22 +1,24 @@
 {
   "started_at": "2026-12-16T09:49:44+00:00",
   "run_id": "49767991285",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 588,
   "episodes_pending_at_start": 7153,
   "filled": 37,
-  "failed": 53,
-  "remaining": 7063,
+  "failed": 57,
+  "remaining": 7059,
   "current_show": {
-    "title": "Combatants Will Be Dispatched!",
-    "tmdb_tv": 100567,
-    "plan": "plans/crunchyroll/combatants-will-be-dispatched.json"
+    "title": "Draw This, Then Die",
+    "tmdb_tv": 287028,
+    "plan": "plans/crunchyroll/draw-this-then-die.json"
   },
-  "attempted": 90,
+  "attempted": 94,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "100567 S1E2",
+    "episode": "96150 S1E3",
     "result": "failed",
-    "at": "2026-12-16T10:46:37+00:00"
-  }
+    "at": "2026-12-16T10:50:32+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-16T10:50:32+00:00"
 }
