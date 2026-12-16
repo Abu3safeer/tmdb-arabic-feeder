@@ -1,23 +1,25 @@
 {
   "started_at": "2026-12-16T05:31:10+00:00",
   "run_id": "49726923694",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 1608,
   "episodes_pending_at_start": 18190,
-  "filled": 3,
-  "failed": 57,
-  "remaining": 18130,
+  "filled": 8,
+  "failed": 60,
+  "remaining": 18122,
   "current_show": {
-    "title": "Turn of the Tide",
-    "tmdb_tv": 202577,
-    "plan": "plans/netflix/turn-of-the-tide-81410976.json",
+    "title": "The Blue Road",
+    "tmdb_tv": 300523,
+    "plan": "plans/netflix/the-blue-road-81941626.json",
     "title_ar": ""
   },
-  "attempted": 60,
+  "attempted": 68,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "202577 S3E3",
+    "episode": "300523 S1E2",
     "result": "filled",
-    "at": "2026-12-16T06:27:27+00:00"
-  }
+    "at": "2026-12-16T06:31:15+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-16T06:31:18+00:00"
 }
