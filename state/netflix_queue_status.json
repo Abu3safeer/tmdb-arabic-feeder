@@ -4,20 +4,20 @@
   "state": "running",
   "shows_pending": 1598,
   "episodes_pending_at_start": 17944,
-  "filled": 0,
-  "failed": 45,
-  "remaining": 17899,
+  "filled": 9,
+  "failed": 51,
+  "remaining": 17884,
   "current_show": {
-    "title": "Aggretsuko",
-    "tmdb_tv": 78941,
-    "plan": "plans/netflix/aggretsuko-80198505.json",
+    "title": "The World of the Married",
+    "tmdb_tv": 96164,
+    "plan": "plans/netflix/the-world-of-the-married-81287006.json",
     "title_ar": ""
   },
-  "attempted": 45,
+  "attempted": 60,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "78941 S1E6",
-    "result": "failed",
-    "at": "2026-12-16T09:18:52+00:00"
+    "episode": "96164 S1E9",
+    "result": "filled",
+    "at": "2026-12-16T09:25:53+00:00"
   }
 }
