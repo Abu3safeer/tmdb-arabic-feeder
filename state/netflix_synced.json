@@ -99395,6 +99395,66 @@
       ],
       "locked": [],
       "updated_at": "2026-12-16T00:18:04+00:00"
+    },
+    "71680:8:5:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-16T00:18:15+00:00"
+    },
+    "71680:8:6:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-16T00:18:23+00:00"
+    },
+    "61967:1:1:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/61967/season/1/episode/1/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/61967-wet-hot-american-summer?language=ar-SA title='ترجمة مسلسل تلفزيوني - Wet Hot American Summer: First Day of Camp — The Movie Da' h2='Wet Hot American Summer: First Day of Camp' forms=['search_form']\")",
+      "updated_at": "2026-12-16T00:19:22+00:00",
+      "permanent": true
+    },
+    "61967:1:2:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/61967/season/1/episode/2/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/61967-wet-hot-american-summer?language=ar-SA title='ترجمة مسلسل تلفزيوني - Wet Hot American Summer: First Day of Camp — The Movie Da' h2='Wet Hot American Summer: First Day of Camp' forms=['search_form']\")",
+      "updated_at": "2026-12-16T00:20:21+00:00",
+      "permanent": true
+    },
+    "61967:1:3:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/61967/season/1/episode/3/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/61967-wet-hot-american-summer?language=ar-SA title='ترجمة مسلسل تلفزيوني - Wet Hot American Summer: First Day of Camp — The Movie Da' h2='Wet Hot American Summer: First Day of Camp' forms=['search_form']\")",
+      "updated_at": "2026-12-16T00:21:20+00:00",
+      "permanent": true
+    },
+    "218521:1:1:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/218521/season/1/episode/1/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/218521-perfect-match?language=ar-SA title='ترجمة مسلسل تلفزيوني - Perfect Match — The Movie Database (TMDB)' h2='Perfect Match' forms=['search_form']\")",
+      "updated_at": "2026-12-16T00:22:16+00:00",
+      "permanent": true
+    },
+    "218521:1:2:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/218521/season/1/episode/2/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/218521-perfect-match?language=ar-SA title='ترجمة مسلسل تلفزيوني - Perfect Match — The Movie Database (TMDB)' h2='Perfect Match' forms=['search_form']\")",
+      "updated_at": "2026-12-16T00:23:15+00:00",
+      "permanent": true
+    },
+    "218521:1:3:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/218521/season/1/episode/3/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/218521-perfect-match?language=ar-SA title='ترجمة مسلسل تلفزيوني - Perfect Match — The Movie Database (TMDB)' h2='Perfect Match' forms=['search_form']\")",
+      "updated_at": "2026-12-16T00:24:14+00:00",
+      "permanent": true
     }
   }
 }
