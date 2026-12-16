@@ -1,25 +1,23 @@
 {
-  "started_at": "2026-12-16T17:46:51+00:00",
-  "run_id": "49863161830",
-  "state": "stopped_deadline",
-  "shows_pending": 1552,
-  "episodes_pending_at_start": 17147,
-  "filled": 50,
-  "failed": 54,
-  "remaining": 17043,
+  "started_at": "2026-12-16T18:47:52+00:00",
+  "run_id": "49876072240",
+  "state": "running",
+  "shows_pending": 1546,
+  "episodes_pending_at_start": 17043,
+  "filled": 0,
+  "failed": 15,
+  "remaining": 17028,
   "current_show": {
-    "title": "We Are All Trying Here",
-    "tmdb_tv": 289424,
-    "plan": "plans/netflix/we-are-all-trying-here-82189639.json",
+    "title": "Aggretsuko",
+    "tmdb_tv": 78941,
+    "plan": "plans/netflix/aggretsuko-80198505.json",
     "title_ar": ""
   },
-  "attempted": 104,
+  "attempted": 15,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "289424 S1E5",
-    "result": "filled",
-    "at": "2026-12-16T18:46:49+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-16T18:46:52+00:00"
+    "episode": "78941 S4E6",
+    "result": "failed",
+    "at": "2026-12-16T19:02:37+00:00"
+  }
 }
