@@ -1,24 +1,22 @@
 {
-  "started_at": "2026-12-16T20:04:12+00:00",
-  "run_id": "49892038887",
-  "state": "stopped_deadline",
-  "shows_pending": 540,
-  "episodes_pending_at_start": 6470,
-  "filled": 11,
-  "failed": 59,
-  "remaining": 6400,
+  "started_at": "2026-12-16T21:05:15+00:00",
+  "run_id": "49904440140",
+  "state": "running",
+  "shows_pending": 535,
+  "episodes_pending_at_start": 6400,
+  "filled": 0,
+  "failed": 15,
+  "remaining": 6385,
   "current_show": {
-    "title": "TRILLION GAME",
-    "tmdb_tv": 240125,
-    "plan": "plans/crunchyroll/trillion-game.json"
+    "title": "SI-VIS: The Sound of Heroes",
+    "tmdb_tv": 296851,
+    "plan": "plans/crunchyroll/si-vis-the-sound-of-heroes.json"
   },
-  "attempted": 70,
+  "attempted": 15,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "240125 S1E11",
-    "result": "filled",
-    "at": "2026-12-16T21:04:10+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-16T21:04:13+00:00"
+    "episode": "296851 S1E17",
+    "result": "failed",
+    "at": "2026-12-16T21:20:06+00:00"
+  }
 }
