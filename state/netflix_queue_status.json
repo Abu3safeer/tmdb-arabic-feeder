@@ -1,23 +1,25 @@
 {
   "started_at": "2026-12-16T19:49:19+00:00",
   "run_id": "49888939385",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 1541,
   "episodes_pending_at_start": 16930,
-  "filled": 18,
+  "filled": 26,
   "failed": 57,
-  "remaining": 16855,
+  "remaining": 16847,
   "current_show": {
     "title": "Bee and PuppyCat",
     "tmdb_tv": 205783,
     "plan": "plans/netflix/bee-and-puppycat-81245457.json",
     "title_ar": ""
   },
-  "attempted": 75,
+  "attempted": 83,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "205783 S1E4",
+    "episode": "205783 S1E12",
     "result": "filled",
-    "at": "2026-12-16T20:48:11+00:00"
-  }
+    "at": "2026-12-16T20:49:19+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-16T20:49:22+00:00"
 }
