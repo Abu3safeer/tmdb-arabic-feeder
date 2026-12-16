@@ -112541,6 +112541,128 @@
       "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/97219/season/1/episode/9/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/97219?language=ar-SA title='ترجمة مسلسل تلفزيوني - Hi Bye, Mama! — The Movie Database (TMDB)' h2='Hi Bye, Mama!' forms=['search_form']\")",
       "updated_at": "2026-12-16T19:31:55+00:00",
       "permanent": true
+    },
+    "68467:1:7:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/68467/season/1/episode/7/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/68467-3?language=ar-SA title='ترجمة مسلسل تلفزيوني - 3% — The Movie Database (TMDB)' h2='3%' forms=['search_form']\")",
+      "updated_at": "2026-12-16T19:32:56+00:00",
+      "permanent": true
+    },
+    "68467:1:8:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/68467/season/1/episode/8/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/68467-3?language=ar-SA title='ترجمة مسلسل تلفزيوني - 3% — The Movie Database (TMDB)' h2='3%' forms=['search_form']\")",
+      "updated_at": "2026-12-16T19:33:55+00:00",
+      "permanent": true
+    },
+    "68467:2:1:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/68467/season/2/episode/1/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/68467-3?language=ar-SA title='ترجمة مسلسل تلفزيوني - 3% — The Movie Database (TMDB)' h2='3%' forms=['search_form']\")",
+      "updated_at": "2026-12-16T19:34:54+00:00",
+      "permanent": true
+    },
+    "289424:1:6:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-16T19:34:59+00:00"
+    },
+    "289424:1:7:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-16T19:35:07+00:00"
+    },
+    "289424:1:8:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-16T19:35:15+00:00"
+    },
+    "289424:1:9:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-16T19:35:23+00:00"
+    },
+    "289424:1:10:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-16T19:35:31+00:00"
+    },
+    "289424:1:11:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-16T19:35:39+00:00"
+    },
+    "289424:1:12:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-16T19:35:46+00:00"
+    },
+    "234586:2:1:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-16T19:35:54+00:00"
+    },
+    "234586:2:2:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-16T19:36:02+00:00"
+    },
+    "234586:2:3:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-16T19:36:10+00:00"
+    },
+    "234586:2:4:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-16T19:36:18+00:00"
+    },
+    "234586:2:5:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-16T19:36:26+00:00"
     }
   }
 }
