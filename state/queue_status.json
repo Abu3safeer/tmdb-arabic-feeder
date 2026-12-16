@@ -4,19 +4,19 @@
   "state": "running",
   "shows_pending": 566,
   "episodes_pending_at_start": 6864,
-  "filled": 0,
-  "failed": 45,
-  "remaining": 6819,
+  "filled": 1,
+  "failed": 59,
+  "remaining": 6804,
   "current_show": {
-    "title": "Persona4 the Golden ANIMATION",
-    "tmdb_tv": 61465,
-    "plan": "plans/crunchyroll/persona4-the-golden-animation.json"
+    "title": "Magical Destroyers",
+    "tmdb_tv": 133282,
+    "plan": "plans/crunchyroll/magical-destroyers.json"
   },
-  "attempted": 45,
+  "attempted": 60,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "61465 S1E2",
+    "episode": "133282 S1E1",
     "result": "failed",
-    "at": "2026-12-16T14:39:42+00:00"
+    "at": "2026-12-16T14:53:29+00:00"
   }
 }
