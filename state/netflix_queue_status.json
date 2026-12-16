@@ -1,23 +1,25 @@
 {
   "started_at": "2026-12-16T07:33:45+00:00",
   "run_id": "49744763224",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 1602,
   "episodes_pending_at_start": 18022,
   "filled": 20,
-  "failed": 55,
-  "remaining": 17947,
+  "failed": 58,
+  "remaining": 17944,
   "current_show": {
-    "title": "Golden Kamuy -The Hunt of Prisoners in Hokkaido-",
-    "tmdb_tv": 259882,
-    "plan": "plans/netflix/golden-kamuy-the-hunt-of-prisoners-in-hokkaido-81907789.json",
+    "title": "Masters of the Universe: Revelation",
+    "tmdb_tv": 96658,
+    "plan": "plans/netflix/masters-of-the-universe-revelation-81154670.json",
     "title_ar": ""
   },
-  "attempted": 75,
+  "attempted": 78,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "259882 S1E2",
+    "episode": "96658 S1E2",
     "result": "failed",
-    "at": "2026-12-16T08:30:48+00:00"
-  }
+    "at": "2026-12-16T08:33:49+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-16T08:33:53+00:00"
 }
