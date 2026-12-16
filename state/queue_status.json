@@ -1,24 +1,22 @@
 {
-  "started_at": "2026-12-16T09:49:44+00:00",
-  "run_id": "49767991285",
-  "state": "stopped_deadline",
-  "shows_pending": 588,
-  "episodes_pending_at_start": 7153,
-  "filled": 37,
-  "failed": 57,
-  "remaining": 7059,
+  "started_at": "2026-12-16T10:51:23+00:00",
+  "run_id": "49779231382",
+  "state": "running",
+  "shows_pending": 581,
+  "episodes_pending_at_start": 7059,
+  "filled": 0,
+  "failed": 15,
+  "remaining": 7044,
   "current_show": {
-    "title": "Draw This, Then Die",
-    "tmdb_tv": 287028,
-    "plan": "plans/crunchyroll/draw-this-then-die.json"
+    "title": "Boogiepop and Others",
+    "tmdb_tv": 84163,
+    "plan": "plans/crunchyroll/boogiepop-and-others.json"
   },
-  "attempted": 94,
+  "attempted": 15,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "96150 S1E3",
+    "episode": "84163 S1E13",
     "result": "failed",
-    "at": "2026-12-16T10:50:32+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-16T10:50:32+00:00"
+    "at": "2026-12-16T11:06:15+00:00"
+  }
 }
