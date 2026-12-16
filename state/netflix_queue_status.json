@@ -1,25 +1,23 @@
 {
-  "started_at": "2026-12-16T06:32:11+00:00",
-  "run_id": "49735597790",
-  "state": "stopped_deadline",
-  "shows_pending": 1605,
-  "episodes_pending_at_start": 18122,
-  "filled": 45,
-  "failed": 55,
-  "remaining": 18022,
+  "started_at": "2026-12-16T07:33:45+00:00",
+  "run_id": "49744763224",
+  "state": "running",
+  "shows_pending": 1602,
+  "episodes_pending_at_start": 18022,
+  "filled": 0,
+  "failed": 15,
+  "remaining": 18007,
   "current_show": {
-    "title": "Mulligan",
-    "tmdb_tv": 100349,
-    "plan": "plans/netflix/mulligan-81214194.json",
+    "title": "Dark Desire",
+    "tmdb_tv": 105214,
+    "plan": "plans/netflix/dark-desire-81090319.json",
     "title_ar": ""
   },
-  "attempted": 100,
+  "attempted": 15,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "79356 S1E3",
+    "episode": "105214 S2E14",
     "result": "failed",
-    "at": "2026-12-16T07:32:55+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-16T07:32:55+00:00"
+    "at": "2026-12-16T07:48:32+00:00"
+  }
 }
