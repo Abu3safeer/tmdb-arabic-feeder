@@ -1,23 +1,25 @@
 {
   "started_at": "2026-12-16T09:35:38+00:00",
   "run_id": "49765373688",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 1592,
   "episodes_pending_at_start": 17857,
-  "filled": 26,
-  "failed": 49,
-  "remaining": 17782,
+  "filled": 30,
+  "failed": 57,
+  "remaining": 17770,
   "current_show": {
-    "title": "Doctor Slump",
-    "tmdb_tv": 222233,
-    "plan": "plans/netflix/doctor-slump-81697985.json",
+    "title": "The Politician",
+    "tmdb_tv": 83127,
+    "plan": "plans/netflix/the-politician-80241248.json",
     "title_ar": ""
   },
-  "attempted": 75,
+  "attempted": 87,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "222233 S1E12",
-    "result": "filled",
-    "at": "2026-12-16T10:27:48+00:00"
-  }
+    "episode": "83127 S1E2",
+    "result": "failed",
+    "at": "2026-12-16T10:36:14+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-16T10:36:17+00:00"
 }
