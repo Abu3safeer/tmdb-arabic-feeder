@@ -4,19 +4,19 @@
   "state": "running",
   "shows_pending": 581,
   "episodes_pending_at_start": 7059,
-  "filled": 0,
-  "failed": 45,
-  "remaining": 7014,
+  "filled": 7,
+  "failed": 53,
+  "remaining": 6999,
   "current_show": {
-    "title": "The Aristocrat's Otherworldly Adventure: Serving Gods Who Go Too Far",
-    "tmdb_tv": 207493,
-    "plan": "plans/crunchyroll/the-aristocrats-otherworldly-adventure-serving-gods-who-go-too-far.json"
+    "title": "الوشم المحرم",
+    "tmdb_tv": 66992,
+    "plan": "plans/crunchyroll/taboo-tattoo.json"
   },
-  "attempted": 45,
+  "attempted": 60,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "207493 S1E1",
-    "result": "failed",
-    "at": "2026-12-16T11:35:47+00:00"
+    "episode": "66992 S1E7",
+    "result": "filled",
+    "at": "2026-12-16T11:44:42+00:00"
   }
 }
