@@ -4,20 +4,20 @@
   "state": "running",
   "shows_pending": 1563,
   "episodes_pending_at_start": 17329,
-  "filled": 8,
-  "failed": 52,
-  "remaining": 17269,
+  "filled": 18,
+  "failed": 57,
+  "remaining": 17254,
   "current_show": {
-    "title": "Defendant",
-    "tmdb_tv": 68890,
-    "plan": "plans/netflix/defendant-80999070.json",
+    "title": "Undercover Miss Hong",
+    "tmdb_tv": 293608,
+    "plan": "plans/netflix/undercover-miss-hong-82632108.json",
     "title_ar": ""
   },
-  "attempted": 60,
+  "attempted": 75,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "68890 S1E1",
-    "result": "failed",
-    "at": "2026-12-16T16:36:12+00:00"
+    "episode": "293608 S1E10",
+    "result": "filled",
+    "at": "2026-12-16T16:42:39+00:00"
   }
 }
