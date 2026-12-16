@@ -1,25 +1,23 @@
 {
-  "started_at": "2026-12-16T21:51:42+00:00",
-  "run_id": "49913673566",
-  "state": "stopped_deadline",
-  "shows_pending": 1534,
-  "episodes_pending_at_start": 16756,
-  "filled": 23,
-  "failed": 57,
-  "remaining": 16676,
+  "started_at": "2026-12-16T22:53:06+00:00",
+  "run_id": "49925370650",
+  "state": "running",
+  "shows_pending": 1526,
+  "episodes_pending_at_start": 16676,
+  "filled": 0,
+  "failed": 15,
+  "remaining": 16661,
   "current_show": {
-    "title": "Ingobernable",
-    "tmdb_tv": 70897,
-    "plan": "plans/netflix/ingobernable-80066429.json",
+    "title": "Greenhouse Academy",
+    "tmdb_tv": 73602,
+    "plan": "plans/netflix/greenhouse-academy-80095435.json",
     "title_ar": ""
   },
-  "attempted": 80,
+  "attempted": 15,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "70897 S1E2",
+    "episode": "73602 S4E2",
     "result": "failed",
-    "at": "2026-12-16T22:51:50+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-16T22:51:54+00:00"
+    "at": "2026-12-16T23:08:00+00:00"
+  }
 }
