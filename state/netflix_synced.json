@@ -102218,6 +102218,137 @@
       "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/84646/season/1/episode/7/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/84646-hero-mask?language=ar-SA title='ترجمة مسلسل تلفزيوني - Hero Mask — The Movie Database (TMDB)' h2='Hero Mask' forms=['search_form']\")",
       "updated_at": "2026-12-16T04:12:17+00:00",
       "permanent": true
+    },
+    "84646:1:8:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/84646/season/1/episode/8/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/84646-hero-mask?language=ar-SA title='ترجمة مسلسل تلفزيوني - Hero Mask — The Movie Database (TMDB)' h2='Hero Mask' forms=['search_form']\")",
+      "updated_at": "2026-12-16T04:13:22+00:00",
+      "permanent": true
+    },
+    "84646:1:9:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/84646/season/1/episode/9/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/84646-hero-mask?language=ar-SA title='ترجمة مسلسل تلفزيوني - Hero Mask — The Movie Database (TMDB)' h2='Hero Mask' forms=['search_form']\")",
+      "updated_at": "2026-12-16T04:14:22+00:00",
+      "permanent": true
+    },
+    "138523:3:20:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-16T04:14:28+00:00"
+    },
+    "138523:3:21:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-16T04:14:36+00:00"
+    },
+    "138523:3:22:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-16T04:14:45+00:00"
+    },
+    "138523:3:23:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-16T04:14:54+00:00"
+    },
+    "138523:3:24:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-16T04:15:02+00:00"
+    },
+    "138523:3:25:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-16T04:15:11+00:00"
+    },
+    "138523:3:26:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-16T04:15:20+00:00"
+    },
+    "138523:4:1:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-16T04:15:28+00:00"
+    },
+    "138523:4:2:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-16T04:15:37+00:00"
+    },
+    "138523:4:3:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-16T04:15:46+00:00"
+    },
+    "138523:4:4:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-16T04:15:54+00:00"
+    },
+    "138523:4:5:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-16T04:16:03+00:00"
+    },
+    "138523:4:6:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-16T04:16:12+00:00"
     }
   }
 }
