@@ -4,20 +4,20 @@
   "state": "running",
   "shows_pending": 1574,
   "episodes_pending_at_start": 17568,
-  "filled": 11,
-  "failed": 49,
-  "remaining": 17508,
+  "filled": 24,
+  "failed": 51,
+  "remaining": 17493,
   "current_show": {
-    "title": "Tales of the City",
-    "tmdb_tv": 87731,
-    "plan": "plans/netflix/tales-of-the-city-80211563.json",
+    "title": "Romantic Killer",
+    "tmdb_tv": 208730,
+    "plan": "plans/netflix/romantic-killer-81318888.json",
     "title_ar": ""
   },
-  "attempted": 60,
+  "attempted": 75,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "87731 S1E3",
-    "result": "filled",
-    "at": "2026-12-16T13:29:22+00:00"
+    "episode": "208730 S1E2",
+    "result": "failed",
+    "at": "2026-12-16T13:33:19+00:00"
   }
 }
