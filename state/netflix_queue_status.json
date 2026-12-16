@@ -1,23 +1,25 @@
 {
   "started_at": "2026-12-16T04:29:09+00:00",
   "run_id": "49718496321",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 1612,
   "episodes_pending_at_start": 18269,
-  "filled": 19,
-  "failed": 56,
-  "remaining": 18194,
+  "filled": 20,
+  "failed": 59,
+  "remaining": 18190,
   "current_show": {
-    "title": "BONDING",
-    "tmdb_tv": 88512,
-    "plan": "plans/netflix/bonding-81004814.json",
+    "title": "Baby",
+    "tmdb_tv": 82700,
+    "plan": "plans/netflix/baby-80211634.json",
     "title_ar": ""
   },
-  "attempted": 75,
+  "attempted": 79,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "88512 S2E7",
-    "result": "filled",
-    "at": "2026-12-16T05:26:44+00:00"
-  }
+    "episode": "73411 S1E3",
+    "result": "failed",
+    "at": "2026-12-16T05:29:52+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-16T05:29:52+00:00"
 }
