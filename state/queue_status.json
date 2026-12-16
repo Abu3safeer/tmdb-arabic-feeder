@@ -4,19 +4,19 @@
   "state": "running",
   "shows_pending": 611,
   "episodes_pending_at_start": 7503,
-  "filled": 0,
-  "failed": 45,
-  "remaining": 7458,
+  "filled": 1,
+  "failed": 59,
+  "remaining": 7443,
   "current_show": {
-    "title": "Tomo-chan Is a Girl!",
-    "tmdb_tv": 205308,
-    "plan": "plans/crunchyroll/tomo-chan-is-a-girl.json"
+    "title": "Smile Down the Runway",
+    "tmdb_tv": 93688,
+    "plan": "plans/crunchyroll/smile-down-the-runway.json"
   },
-  "attempted": 45,
+  "attempted": 60,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "205308 S1E4",
-    "result": "failed",
-    "at": "2026-12-16T05:27:15+00:00"
+    "episode": "93688 S1E1",
+    "result": "filled",
+    "at": "2026-12-16T05:41:07+00:00"
   }
 }
