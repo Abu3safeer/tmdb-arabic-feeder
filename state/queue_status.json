@@ -5,18 +5,18 @@
   "shows_pending": 607,
   "episodes_pending_at_start": 7431,
   "filled": 0,
-  "failed": 15,
-  "remaining": 7416,
+  "failed": 30,
+  "remaining": 7401,
   "current_show": {
-    "title": "BUILD-DIVIDE",
-    "tmdb_tv": 123670,
-    "plan": "plans/crunchyroll/build-divide.json"
+    "title": "X",
+    "tmdb_tv": 3251,
+    "plan": "plans/crunchyroll/x.json"
   },
-  "attempted": 15,
+  "attempted": 30,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "123670 S2E1",
+    "episode": "3251 S1E10",
     "result": "failed",
-    "at": "2026-12-16T05:59:24+00:00"
+    "at": "2026-12-16T06:14:04+00:00"
   }
 }
