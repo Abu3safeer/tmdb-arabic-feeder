@@ -1,25 +1,23 @@
 {
-  "started_at": "2026-12-15T23:24:04+00:00",
-  "run_id": "49673255520",
-  "state": "stopped_deadline",
-  "shows_pending": 1628,
-  "episodes_pending_at_start": 18794,
-  "filled": 25,
-  "failed": 58,
-  "remaining": 18711,
+  "started_at": "2026-12-16T00:25:05+00:00",
+  "run_id": "49683050909",
+  "state": "running",
+  "shows_pending": 1626,
+  "episodes_pending_at_start": 18711,
+  "filled": 0,
+  "failed": 15,
+  "remaining": 18696,
   "current_show": {
-    "title": "Money Heist: Korea - Joint Economic Area",
-    "tmdb_tv": 112836,
-    "plan": "plans/netflix/money-heist-korea-joint-economic-area-80997343.json",
+    "title": "The Club",
+    "tmdb_tv": 63314,
+    "plan": "plans/netflix/the-club-80030346.json",
     "title_ar": ""
   },
-  "attempted": 83,
+  "attempted": 15,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "218521 S1E3",
+    "episode": "63314 S3E6",
     "result": "failed",
-    "at": "2026-12-16T00:24:14+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-16T00:24:15+00:00"
+    "at": "2026-12-16T00:39:51+00:00"
+  }
 }
