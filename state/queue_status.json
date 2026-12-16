@@ -1,22 +1,24 @@
 {
   "started_at": "2026-12-16T13:55:44+00:00",
   "run_id": "49813089322",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 566,
   "episodes_pending_at_start": 6864,
   "filled": 1,
-  "failed": 59,
-  "remaining": 6804,
+  "failed": 62,
+  "remaining": 6801,
   "current_show": {
-    "title": "Magical Destroyers",
-    "tmdb_tv": 133282,
-    "plan": "plans/crunchyroll/magical-destroyers.json"
+    "title": "Super Cub",
+    "tmdb_tv": 95631,
+    "plan": "plans/crunchyroll/super-cub.json"
   },
-  "attempted": 60,
+  "attempted": 63,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "133282 S1E1",
+    "episode": "95631 S1E1",
     "result": "failed",
-    "at": "2026-12-16T14:53:29+00:00"
-  }
+    "at": "2026-12-16T14:56:38+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-16T14:56:41+00:00"
 }
