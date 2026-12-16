@@ -106367,6 +106367,133 @@
       "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/73671/season/1/episode/5/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/73671-suburra-la-serie?language=ar-SA title='ترجمة مسلسل تلفزيوني - Suburra: Blood on Rome — The Movie Database (TMDB)' h2='Suburra: Blood on Rome' forms=['search_form']\")",
       "updated_at": "2026-12-16T10:20:00+00:00",
       "permanent": true
+    },
+    "73671:1:6:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/73671/season/1/episode/6/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/73671-suburra-la-serie?language=ar-SA title='ترجمة مسلسل تلفزيوني - Suburra: Blood on Rome — The Movie Database (TMDB)' h2='Suburra: Blood on Rome' forms=['search_form']\")",
+      "updated_at": "2026-12-16T10:21:05+00:00",
+      "permanent": true
+    },
+    "129478:1:4:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound('https://www.themoviedb.org/tv/129478/season/1/episode/4/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/129478?language=ar-SA title=\"ترجمة مسلسل تلفزيوني - The King\\'s Affection — The Movie Database (TMDB)\" h2=\"The King\\'s Affection\" forms=[\\'search_form\\']')",
+      "updated_at": "2026-12-16T10:22:01+00:00",
+      "permanent": true
+    },
+    "129478:1:5:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound('https://www.themoviedb.org/tv/129478/season/1/episode/5/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/129478?language=ar-SA title=\"ترجمة مسلسل تلفزيوني - The King\\'s Affection — The Movie Database (TMDB)\" h2=\"The King\\'s Affection\" forms=[\\'search_form\\']')",
+      "updated_at": "2026-12-16T10:23:01+00:00",
+      "permanent": true
+    },
+    "129478:1:6:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound('https://www.themoviedb.org/tv/129478/season/1/episode/6/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/129478?language=ar-SA title=\"ترجمة مسلسل تلفزيوني - The King\\'s Affection — The Movie Database (TMDB)\" h2=\"The King\\'s Affection\" forms=[\\'search_form\\']')",
+      "updated_at": "2026-12-16T10:24:00+00:00",
+      "permanent": true
+    },
+    "88052:1:3:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-16T10:24:05+00:00"
+    },
+    "88052:1:4:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-16T10:24:14+00:00"
+    },
+    "88052:1:5:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-16T10:24:23+00:00"
+    },
+    "88052:1:6:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-16T10:24:32+00:00"
+    },
+    "88052:1:7:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-16T10:24:40+00:00"
+    },
+    "88052:1:8:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-16T10:24:49+00:00"
+    },
+    "88052:2:1:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-16T10:24:58+00:00"
+    },
+    "88052:2:2:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-16T10:25:06+00:00"
+    },
+    "88052:2:3:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-16T10:25:14+00:00"
+    },
+    "88052:2:4:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-16T10:25:23+00:00"
+    },
+    "88052:2:5:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-16T10:25:32+00:00"
     }
   }
 }
