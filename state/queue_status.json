@@ -1,24 +1,22 @@
 {
-  "started_at": "2026-12-16T06:46:09+00:00",
-  "run_id": "49737617110",
-  "state": "stopped_deadline",
-  "shows_pending": 599,
-  "episodes_pending_at_start": 7359,
+  "started_at": "2026-12-16T07:46:50+00:00",
+  "run_id": "49746779325",
+  "state": "running",
+  "shows_pending": 596,
+  "episodes_pending_at_start": 7298,
   "filled": 0,
-  "failed": 61,
-  "remaining": 7298,
+  "failed": 15,
+  "remaining": 7283,
   "current_show": {
-    "title": "ORIENT",
-    "tmdb_tv": 115911,
-    "plan": "plans/crunchyroll/orient.json"
+    "title": "Air Master",
+    "tmdb_tv": 34698,
+    "plan": "plans/crunchyroll/air-master.json"
   },
-  "attempted": 61,
+  "attempted": 15,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "115911 S1E2",
+    "episode": "34698 S1E11",
     "result": "failed",
-    "at": "2026-12-16T07:46:09+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-16T07:46:12+00:00"
+    "at": "2026-12-16T08:01:32+00:00"
+  }
 }
