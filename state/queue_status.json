@@ -1,22 +1,24 @@
 {
   "started_at": "2026-12-16T00:37:26+00:00",
   "run_id": "49685014856",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 627,
   "episodes_pending_at_start": 7770,
-  "filled": 0,
+  "filled": 12,
   "failed": 60,
-  "remaining": 7710,
+  "remaining": 7698,
   "current_show": {
-    "title": "Dragonaut -THE RESONANCE-",
-    "tmdb_tv": 31687,
-    "plan": "plans/crunchyroll/dragonaut--the-resonance-.json"
+    "title": "Akashic Records of Bastard Magic Instructor",
+    "tmdb_tv": 70637,
+    "plan": "plans/crunchyroll/akashic-records-of-bastard-magic-instructor.json"
   },
-  "attempted": 60,
+  "attempted": 72,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "31687 S1E3",
-    "result": "failed",
-    "at": "2026-12-16T01:35:50+00:00"
-  }
+    "episode": "91343 S1E12",
+    "result": "filled",
+    "at": "2026-12-16T01:37:31+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-16T01:37:34+00:00"
 }
