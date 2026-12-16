@@ -1,24 +1,22 @@
 {
-  "started_at": "2026-12-16T10:51:23+00:00",
-  "run_id": "49779231382",
-  "state": "stopped_deadline",
-  "shows_pending": 581,
-  "episodes_pending_at_start": 7059,
-  "filled": 12,
-  "failed": 59,
-  "remaining": 6988,
+  "started_at": "2026-12-16T11:52:45+00:00",
+  "run_id": "49790056863",
+  "state": "running",
+  "shows_pending": 577,
+  "episodes_pending_at_start": 6988,
+  "filled": 0,
+  "failed": 15,
+  "remaining": 6973,
   "current_show": {
-    "title": "GAMERS!",
-    "tmdb_tv": 72426,
-    "plan": "plans/crunchyroll/gamers.json"
+    "title": "Boogiepop and Others",
+    "tmdb_tv": 84163,
+    "plan": "plans/crunchyroll/boogiepop-and-others.json"
   },
-  "attempted": 71,
+  "attempted": 15,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "69288 S1E3",
+    "episode": "84163 S1E18",
     "result": "failed",
-    "at": "2026-12-16T11:51:37+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-16T11:51:37+00:00"
+    "at": "2026-12-16T12:07:25+00:00"
+  }
 }
