@@ -1,25 +1,23 @@
 {
-  "started_at": "2026-12-16T18:47:52+00:00",
-  "run_id": "49876072240",
-  "state": "stopped_deadline",
-  "shows_pending": 1546,
-  "episodes_pending_at_start": 17043,
-  "filled": 60,
-  "failed": 53,
-  "remaining": 16930,
+  "started_at": "2026-12-16T19:49:19+00:00",
+  "run_id": "49888939385",
+  "state": "running",
+  "shows_pending": 1541,
+  "episodes_pending_at_start": 16930,
+  "filled": 0,
+  "failed": 15,
+  "remaining": 16915,
   "current_show": {
-    "title": "The Law According to Lidia Poët",
-    "tmdb_tv": 218896,
-    "plan": "plans/netflix/the-law-according-to-lidia-poet-81414644.json",
+    "title": "Aggretsuko",
+    "tmdb_tv": 78941,
+    "plan": "plans/netflix/aggretsuko-80198505.json",
     "title_ar": ""
   },
-  "attempted": 113,
+  "attempted": 15,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "218896 S1E2",
+    "episode": "78941 S4E9",
     "result": "failed",
-    "at": "2026-12-16T19:48:10+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-16T19:48:13+00:00"
+    "at": "2026-12-16T20:04:12+00:00"
+  }
 }
