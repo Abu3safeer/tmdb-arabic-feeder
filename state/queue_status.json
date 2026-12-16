@@ -4,19 +4,19 @@
   "state": "running",
   "shows_pending": 535,
   "episodes_pending_at_start": 6400,
-  "filled": 13,
-  "failed": 47,
-  "remaining": 6340,
+  "filled": 26,
+  "failed": 49,
+  "remaining": 6325,
   "current_show": {
-    "title": "TRILLION GAME",
-    "tmdb_tv": 240125,
-    "plan": "plans/crunchyroll/trillion-game.json"
+    "title": "Katana Maidens ~ Toji No Miko",
+    "tmdb_tv": 75864,
+    "plan": "plans/crunchyroll/katana-maidens--toji-no-miko.json"
   },
-  "attempted": 60,
+  "attempted": 75,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "240125 S1E24",
-    "result": "filled",
-    "at": "2026-12-16T21:53:21+00:00"
+    "episode": "75864 S1E2",
+    "result": "failed",
+    "at": "2026-12-16T21:57:23+00:00"
   }
 }
