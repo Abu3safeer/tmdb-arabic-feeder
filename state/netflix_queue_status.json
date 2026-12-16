@@ -1,23 +1,25 @@
 {
   "started_at": "2026-12-16T01:25:53+00:00",
   "run_id": "49692563587",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 1622,
   "episodes_pending_at_start": 18613,
-  "filled": 17,
+  "filled": 21,
   "failed": 58,
-  "remaining": 18538,
+  "remaining": 18534,
   "current_show": {
     "title": "Thomas & Friends: All Engines Go",
     "tmdb_tv": 138523,
     "plan": "plans/netflix/thomas-and-friends-all-engines-go-81553278.json",
     "title_ar": ""
   },
-  "attempted": 75,
+  "attempted": 79,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "138523 S1E5",
+    "episode": "138523 S1E9",
     "result": "filled",
-    "at": "2026-12-16T02:25:14+00:00"
-  }
+    "at": "2026-12-16T02:25:55+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-16T02:25:58+00:00"
 }
