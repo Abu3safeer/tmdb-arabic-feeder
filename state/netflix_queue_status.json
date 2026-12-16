@@ -1,23 +1,25 @@
 {
   "started_at": "2026-12-16T16:45:23+00:00",
   "run_id": "49850004778",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 1555,
   "episodes_pending_at_start": 17247,
-  "filled": 35,
+  "filled": 45,
   "failed": 55,
-  "remaining": 17157,
+  "remaining": 17147,
   "current_show": {
     "title": "The Protector",
     "tmdb_tv": 79026,
     "plan": "plans/netflix/the-protector-80189829.json",
     "title_ar": ""
   },
-  "attempted": 90,
+  "attempted": 100,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "79026 S1E3",
+    "episode": "79026 S2E3",
     "result": "filled",
-    "at": "2026-12-16T17:44:00+00:00"
-  }
+    "at": "2026-12-16T17:45:26+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-16T17:45:29+00:00"
 }
