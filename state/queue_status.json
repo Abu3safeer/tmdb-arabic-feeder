@@ -1,22 +1,24 @@
 {
   "started_at": "2026-12-16T16:59:51+00:00",
   "run_id": "49853100575",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 553,
   "episodes_pending_at_start": 6675,
-  "filled": 7,
-  "failed": 53,
-  "remaining": 6615,
+  "filled": 12,
+  "failed": 60,
+  "remaining": 6603,
   "current_show": {
-    "title": "Welcome to Japan, Ms. Elf",
-    "tmdb_tv": 249031,
-    "plan": "plans/crunchyroll/welcome-to-japan-ms-elf.json"
+    "title": "Hello, I am a Witch and my Crush Wants me to Make a Love Potion!",
+    "tmdb_tv": 313068,
+    "plan": "plans/crunchyroll/hello-i-am-a-witch-and-my-crush-wants-me-to-make-a-love-potion.json"
   },
-  "attempted": 60,
+  "attempted": 72,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "249031 S1E7",
-    "result": "filled",
-    "at": "2026-12-16T17:52:40+00:00"
-  }
+    "episode": "313068 S1E1",
+    "result": "failed",
+    "at": "2026-12-16T18:00:24+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-16T18:00:27+00:00"
 }
