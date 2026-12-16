@@ -4,20 +4,20 @@
   "state": "running",
   "shows_pending": 1563,
   "episodes_pending_at_start": 17329,
-  "filled": 0,
-  "failed": 45,
-  "remaining": 17284,
+  "filled": 8,
+  "failed": 52,
+  "remaining": 17269,
   "current_show": {
-    "title": "Aquarius",
-    "tmdb_tv": 61239,
-    "plan": "plans/netflix/aquarius-80026224.json",
+    "title": "Defendant",
+    "tmdb_tv": 68890,
+    "plan": "plans/netflix/defendant-80999070.json",
     "title_ar": ""
   },
-  "attempted": 45,
+  "attempted": 60,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "61239 S1E8",
+    "episode": "68890 S1E1",
     "result": "failed",
-    "at": "2026-12-16T16:28:15+00:00"
+    "at": "2026-12-16T16:36:12+00:00"
   }
 }
