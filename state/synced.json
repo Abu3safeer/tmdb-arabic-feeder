@@ -89867,6 +89867,20 @@
       "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/244617/season/1/episode/2/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/244617-mayonaka-punch?language=ar-SA title='ترجمة مسلسل تلفزيوني - MAYONAKA PUNCH — The Movie Database (TMDB)' h2='MAYONAKA PUNCH' forms=['search_form']\")",
       "updated_at": "2026-12-16T08:45:17+00:00",
       "permanent": true
+    },
+    "244617:1:3:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/244617/season/1/episode/3/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/244617-mayonaka-punch?language=ar-SA title='ترجمة مسلسل تلفزيوني - MAYONAKA PUNCH — The Movie Database (TMDB)' h2='MAYONAKA PUNCH' forms=['search_form']\")",
+      "updated_at": "2026-12-16T08:46:32+00:00",
+      "permanent": true
+    },
+    "68482:5:1:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/68482/season/5/episode/1/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/68482?language=ar-SA title='ترجمة مسلسل تلفزيوني - Rainy Cocoa — The Movie Database (TMDB)' h2='Rainy Cocoa' forms=['search_form']\")",
+      "updated_at": "2026-12-16T08:47:28+00:00",
+      "permanent": true
     }
   }
 }

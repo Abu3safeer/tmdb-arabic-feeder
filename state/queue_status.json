@@ -1,22 +1,24 @@
 {
   "started_at": "2026-12-16T07:46:50+00:00",
   "run_id": "49746779325",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 596,
   "episodes_pending_at_start": 7298,
   "filled": 0,
-  "failed": 60,
-  "remaining": 7238,
+  "failed": 62,
+  "remaining": 7236,
   "current_show": {
-    "title": "MAYONAKA PUNCH",
-    "tmdb_tv": 244617,
-    "plan": "plans/crunchyroll/mayonaka-punch.json"
+    "title": "Rainy Cocoa",
+    "tmdb_tv": 68482,
+    "plan": "plans/crunchyroll/rainy-cocoa.json"
   },
-  "attempted": 60,
+  "attempted": 62,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "244617 S1E2",
+    "episode": "68482 S5E1",
     "result": "failed",
-    "at": "2026-12-16T08:45:17+00:00"
-  }
+    "at": "2026-12-16T08:47:28+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-16T08:47:31+00:00"
 }
