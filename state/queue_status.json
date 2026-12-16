@@ -1,24 +1,22 @@
 {
-  "started_at": "2026-12-16T02:40:23+00:00",
-  "run_id": "49703410297",
-  "state": "stopped_deadline",
-  "shows_pending": 618,
-  "episodes_pending_at_start": 7636,
+  "started_at": "2026-12-16T03:41:27+00:00",
+  "run_id": "49711993195",
+  "state": "running",
+  "shows_pending": 616,
+  "episodes_pending_at_start": 7575,
   "filled": 0,
-  "failed": 61,
-  "remaining": 7575,
+  "failed": 15,
+  "remaining": 7560,
   "current_show": {
-    "title": "X",
-    "tmdb_tv": 3251,
-    "plan": "plans/crunchyroll/x.json"
+    "title": "Sasaki and Peeps",
+    "tmdb_tv": 206630,
+    "plan": "plans/crunchyroll/sasaki-and-peeps.json"
   },
-  "attempted": 61,
+  "attempted": 15,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "3251 S1E1",
+    "episode": "206630 S2E5",
     "result": "failed",
-    "at": "2026-12-16T03:40:33+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-16T03:40:36+00:00"
+    "at": "2026-12-16T03:56:15+00:00"
+  }
 }
