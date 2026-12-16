@@ -109622,6 +109622,20 @@
       ],
       "locked": [],
       "updated_at": "2026-12-16T14:39:17+00:00"
+    },
+    "61239:1:1:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/61239/season/1/episode/1/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/61239-aquarius?language=ar-SA title='ترجمة مسلسل تلفزيوني - Aquarius — The Movie Database (TMDB)' h2='Aquarius' forms=['search_form']\")",
+      "updated_at": "2026-12-16T14:40:18+00:00",
+      "permanent": true
+    },
+    "61239:1:2:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/61239/season/1/episode/2/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/61239-aquarius?language=ar-SA title='ترجمة مسلسل تلفزيوني - Aquarius — The Movie Database (TMDB)' h2='Aquarius' forms=['search_form']\")",
+      "updated_at": "2026-12-16T14:41:18+00:00",
+      "permanent": true
     }
   }
 }

@@ -1,23 +1,25 @@
 {
   "started_at": "2026-12-16T13:40:59+00:00",
   "run_id": "49810186065",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 1568,
   "episodes_pending_at_start": 17467,
   "filled": 18,
-  "failed": 57,
-  "remaining": 17392,
+  "failed": 59,
+  "remaining": 17390,
   "current_show": {
-    "title": "The Apartment Job",
-    "tmdb_tv": 300727,
-    "plan": "plans/netflix/the-apartment-job-82755552.json",
+    "title": "Aquarius",
+    "tmdb_tv": 61239,
+    "plan": "plans/netflix/aquarius-80026224.json",
     "title_ar": ""
   },
-  "attempted": 75,
+  "attempted": 77,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "300727 S1E12",
-    "result": "filled",
-    "at": "2026-12-16T14:39:17+00:00"
-  }
+    "episode": "61239 S1E2",
+    "result": "failed",
+    "at": "2026-12-16T14:41:18+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-16T14:41:21+00:00"
 }
