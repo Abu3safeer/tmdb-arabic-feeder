@@ -1,24 +1,22 @@
 {
-  "started_at": "2026-12-16T00:37:26+00:00",
-  "run_id": "49685014856",
-  "state": "stopped_deadline",
-  "shows_pending": 627,
-  "episodes_pending_at_start": 7770,
-  "filled": 12,
-  "failed": 60,
-  "remaining": 7698,
+  "started_at": "2026-12-16T01:38:26+00:00",
+  "run_id": "49694399373",
+  "state": "running",
+  "shows_pending": 623,
+  "episodes_pending_at_start": 7698,
+  "filled": 0,
+  "failed": 15,
+  "remaining": 7683,
   "current_show": {
-    "title": "Akashic Records of Bastard Magic Instructor",
-    "tmdb_tv": 70637,
-    "plan": "plans/crunchyroll/akashic-records-of-bastard-magic-instructor.json"
+    "title": "A3!",
+    "tmdb_tv": 96860,
+    "plan": "plans/crunchyroll/a3.json"
   },
-  "attempted": 72,
+  "attempted": 15,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "91343 S1E12",
-    "result": "filled",
-    "at": "2026-12-16T01:37:31+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-16T01:37:34+00:00"
+    "episode": "96860 S2E5",
+    "result": "failed",
+    "at": "2026-12-16T01:53:13+00:00"
+  }
 }
