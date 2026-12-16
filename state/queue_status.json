@@ -1,22 +1,24 @@
 {
   "started_at": "2026-12-16T18:01:21+00:00",
   "run_id": "49866268317",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 544,
   "episodes_pending_at_start": 6603,
   "filled": 12,
-  "failed": 48,
-  "remaining": 6543,
+  "failed": 60,
+  "remaining": 6531,
   "current_show": {
-    "title": "In the Land of Leadale",
-    "tmdb_tv": 119335,
-    "plan": "plans/crunchyroll/in-the-land-of-leadale.json"
+    "title": "Oblivion Battery",
+    "tmdb_tv": 231873,
+    "plan": "plans/crunchyroll/oblivion-battery.json"
   },
-  "attempted": 60,
+  "attempted": 72,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "119335 S1E1",
+    "episode": "231873 S1E1",
     "result": "failed",
-    "at": "2026-12-16T18:50:13+00:00"
-  }
+    "at": "2026-12-16T19:02:09+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-16T19:02:13+00:00"
 }
