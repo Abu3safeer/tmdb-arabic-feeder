@@ -4,20 +4,20 @@
   "state": "running",
   "shows_pending": 1526,
   "episodes_pending_at_start": 16676,
-  "filled": 16,
-  "failed": 44,
-  "remaining": 16616,
+  "filled": 29,
+  "failed": 46,
+  "remaining": 16601,
   "current_show": {
-    "title": "Troy: Fall of a City",
-    "tmdb_tv": 71181,
-    "plan": "plans/netflix/troy-fall-of-a-city-80175352.json",
+    "title": "Kid Cosmic",
+    "tmdb_tv": 116249,
+    "plan": "plans/netflix/kid-cosmic-80244340.json",
     "title_ar": ""
   },
-  "attempted": 60,
+  "attempted": 75,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "71181 S1E1",
-    "result": "failed",
-    "at": "2026-12-16T23:38:53+00:00"
+    "episode": "116249 S1E5",
+    "result": "filled",
+    "at": "2026-12-16T23:42:57+00:00"
   }
 }
