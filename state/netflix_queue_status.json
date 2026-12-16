@@ -1,25 +1,23 @@
 {
-  "started_at": "2026-12-16T04:29:09+00:00",
-  "run_id": "49718496321",
-  "state": "stopped_deadline",
-  "shows_pending": 1612,
-  "episodes_pending_at_start": 18269,
-  "filled": 20,
-  "failed": 59,
-  "remaining": 18190,
+  "started_at": "2026-12-16T05:31:10+00:00",
+  "run_id": "49726923694",
+  "state": "running",
+  "shows_pending": 1608,
+  "episodes_pending_at_start": 18190,
+  "filled": 0,
+  "failed": 15,
+  "remaining": 18175,
   "current_show": {
-    "title": "Baby",
-    "tmdb_tv": 82700,
-    "plan": "plans/netflix/baby-80211634.json",
+    "title": "Degrassi: Next Class",
+    "tmdb_tv": 65152,
+    "plan": "plans/netflix/degrassi-next-class-80062047.json",
     "title_ar": ""
   },
-  "attempted": 79,
+  "attempted": 15,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "73411 S1E3",
+    "episode": "65152 S4E6",
     "result": "failed",
-    "at": "2026-12-16T05:29:52+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-16T05:29:52+00:00"
+    "at": "2026-12-16T05:45:57+00:00"
+  }
 }
