@@ -1,22 +1,24 @@
 {
   "started_at": "2026-12-16T20:04:12+00:00",
   "run_id": "49892038887",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 540,
   "episodes_pending_at_start": 6470,
-  "filled": 1,
+  "filled": 11,
   "failed": 59,
-  "remaining": 6410,
+  "remaining": 6400,
   "current_show": {
     "title": "TRILLION GAME",
     "tmdb_tv": 240125,
     "plan": "plans/crunchyroll/trillion-game.json"
   },
-  "attempted": 60,
+  "attempted": 70,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "240125 S1E1",
+    "episode": "240125 S1E11",
     "result": "filled",
-    "at": "2026-12-16T21:02:29+00:00"
-  }
+    "at": "2026-12-16T21:04:10+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-16T21:04:13+00:00"
 }
