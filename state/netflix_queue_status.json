@@ -4,20 +4,20 @@
   "state": "running",
   "shows_pending": 1526,
   "episodes_pending_at_start": 16676,
-  "filled": 2,
-  "failed": 43,
-  "remaining": 16631,
+  "filled": 16,
+  "failed": 44,
+  "remaining": 16616,
   "current_show": {
-    "title": "One the Woman",
-    "tmdb_tv": 129479,
-    "plan": "plans/netflix/one-the-woman-81628902.json",
+    "title": "Troy: Fall of a City",
+    "tmdb_tv": 71181,
+    "plan": "plans/netflix/troy-fall-of-a-city-80175352.json",
     "title_ar": ""
   },
-  "attempted": 45,
+  "attempted": 60,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "129479 S1E2",
-    "result": "filled",
-    "at": "2026-12-16T23:35:56+00:00"
+    "episode": "71181 S1E1",
+    "result": "failed",
+    "at": "2026-12-16T23:38:53+00:00"
   }
 }
