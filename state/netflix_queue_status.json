@@ -4,20 +4,20 @@
   "state": "running",
   "shows_pending": 1626,
   "episodes_pending_at_start": 18711,
-  "filled": 0,
-  "failed": 45,
-  "remaining": 18666,
+  "filled": 5,
+  "failed": 55,
+  "remaining": 18651,
   "current_show": {
-    "title": "The Early Spring",
-    "tmdb_tv": 299952,
-    "plan": "plans/netflix/the-early-spring-83067197.json",
+    "title": "Money Heist: Korea - Joint Economic Area",
+    "tmdb_tv": 112836,
+    "plan": "plans/netflix/money-heist-korea-joint-economic-area-80997343.json",
     "title_ar": ""
   },
-  "attempted": 45,
+  "attempted": 60,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "299952 S1E8",
-    "result": "failed",
-    "at": "2026-12-16T01:09:12+00:00"
+    "episode": "112836 S1E5",
+    "result": "filled",
+    "at": "2026-12-16T01:19:39+00:00"
   }
 }
