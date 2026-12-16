@@ -1,24 +1,22 @@
 {
-  "started_at": "2026-12-16T21:05:15+00:00",
-  "run_id": "49904440140",
-  "state": "stopped_deadline",
-  "shows_pending": 535,
-  "episodes_pending_at_start": 6400,
-  "filled": 26,
-  "failed": 57,
-  "remaining": 6317,
+  "started_at": "2026-12-16T22:06:19+00:00",
+  "run_id": "49916528213",
+  "state": "running",
+  "shows_pending": 527,
+  "episodes_pending_at_start": 6317,
+  "filled": 0,
+  "failed": 15,
+  "remaining": 6302,
   "current_show": {
-    "title": "Deep Insanity THE LOST CHILD",
-    "tmdb_tv": 128118,
-    "plan": "plans/crunchyroll/deep-insanity-the-lost-child.json"
+    "title": "Genesis Climber MOSPEADA",
+    "tmdb_tv": 13511,
+    "plan": "plans/crunchyroll/genesis-climber-mospeada.json"
   },
-  "attempted": 83,
+  "attempted": 15,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "128118 S1E1",
+    "episode": "13511 S1E21",
     "result": "failed",
-    "at": "2026-12-16T22:05:13+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-16T22:05:16+00:00"
+    "at": "2026-12-16T22:21:12+00:00"
+  }
 }
