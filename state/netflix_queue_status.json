@@ -4,20 +4,20 @@
   "state": "running",
   "shows_pending": 1608,
   "episodes_pending_at_start": 18190,
-  "filled": 0,
-  "failed": 45,
-  "remaining": 18145,
+  "filled": 3,
+  "failed": 57,
+  "remaining": 18130,
   "current_show": {
-    "title": "Survival of the Thickest",
-    "tmdb_tv": 227139,
-    "plan": "plans/netflix/survival-of-the-thickest-81354524.json",
+    "title": "Turn of the Tide",
+    "tmdb_tv": 202577,
+    "plan": "plans/netflix/turn-of-the-tide-81410976.json",
     "title_ar": ""
   },
-  "attempted": 45,
+  "attempted": 60,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "227139 S1E6",
-    "result": "failed",
-    "at": "2026-12-16T06:15:17+00:00"
+    "episode": "202577 S3E3",
+    "result": "filled",
+    "at": "2026-12-16T06:27:27+00:00"
   }
 }
