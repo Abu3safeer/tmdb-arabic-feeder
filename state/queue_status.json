@@ -1,22 +1,24 @@
 {
   "started_at": "2026-12-16T14:57:26+00:00",
   "run_id": "49826027769",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 560,
   "episodes_pending_at_start": 6801,
   "filled": 2,
-  "failed": 58,
-  "remaining": 6741,
+  "failed": 61,
+  "remaining": 6738,
   "current_show": {
-    "title": "Zenshu",
-    "tmdb_tv": 249882,
-    "plan": "plans/crunchyroll/zenshu.json"
+    "title": "Please Excuse My Younger Brothers",
+    "tmdb_tv": 307585,
+    "plan": "plans/crunchyroll/please-excuse-my-younger-brothers.json"
   },
-  "attempted": 60,
+  "attempted": 63,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "249882 S1E1",
+    "episode": "307585 S1E1",
     "result": "failed",
-    "at": "2026-12-16T15:54:19+00:00"
-  }
+    "at": "2026-12-16T15:57:30+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-16T15:57:33+00:00"
 }

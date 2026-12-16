@@ -93500,6 +93500,27 @@
       "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/249882/season/1/episode/1/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/249882?language=ar-SA title='ترجمة مسلسل تلفزيوني - ZENSHU — The Movie Database (TMDB)' h2='ZENSHU' forms=['search_form']\")",
       "updated_at": "2026-12-16T15:54:19+00:00",
       "permanent": true
+    },
+    "249882:1:2:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/249882/season/1/episode/2/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/249882?language=ar-SA title='ترجمة مسلسل تلفزيوني - ZENSHU — The Movie Database (TMDB)' h2='ZENSHU' forms=['search_form']\")",
+      "updated_at": "2026-12-16T15:55:34+00:00",
+      "permanent": true
+    },
+    "249882:1:3:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/249882/season/1/episode/3/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/249882?language=ar-SA title='ترجمة مسلسل تلفزيوني - ZENSHU — The Movie Database (TMDB)' h2='ZENSHU' forms=['search_form']\")",
+      "updated_at": "2026-12-16T15:56:34+00:00",
+      "permanent": true
+    },
+    "307585:1:1:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/307585/season/1/episode/1/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/307585?language=ar-SA title='ترجمة مسلسل تلفزيوني - Please Excuse My Younger Brothers — The Movie Database (T' h2='Please Excuse My Younger Brothers' forms=['search_form']\")",
+      "updated_at": "2026-12-16T15:57:30+00:00",
+      "permanent": true
     }
   }
 }
