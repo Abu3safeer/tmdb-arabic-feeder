@@ -4,19 +4,19 @@
   "state": "running",
   "shows_pending": 553,
   "episodes_pending_at_start": 6675,
-  "filled": 0,
-  "failed": 45,
-  "remaining": 6630,
+  "filled": 7,
+  "failed": 53,
+  "remaining": 6615,
   "current_show": {
-    "title": "Red River",
-    "tmdb_tv": 314054,
-    "plan": "plans/crunchyroll/red-river.json"
+    "title": "Welcome to Japan, Ms. Elf",
+    "tmdb_tv": 249031,
+    "plan": "plans/crunchyroll/welcome-to-japan-ms-elf.json"
   },
-  "attempted": 45,
+  "attempted": 60,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "314054 S1E4",
-    "result": "failed",
-    "at": "2026-12-16T17:43:54+00:00"
+    "episode": "249031 S1E7",
+    "result": "filled",
+    "at": "2026-12-16T17:52:40+00:00"
   }
 }
