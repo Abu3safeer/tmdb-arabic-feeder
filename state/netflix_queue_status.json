@@ -1,23 +1,25 @@
 {
   "started_at": "2026-12-16T06:32:11+00:00",
   "run_id": "49735597790",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 1605,
   "episodes_pending_at_start": 18122,
-  "filled": 38,
-  "failed": 52,
-  "remaining": 18032,
+  "filled": 45,
+  "failed": 55,
+  "remaining": 18022,
   "current_show": {
-    "title": "Spirit Rangers",
-    "tmdb_tv": 119847,
-    "plan": "plans/netflix/spirit-rangers-81098500.json",
+    "title": "Mulligan",
+    "tmdb_tv": 100349,
+    "plan": "plans/netflix/mulligan-81214194.json",
     "title_ar": ""
   },
-  "attempted": 90,
+  "attempted": 100,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "119847 S3E12",
-    "result": "filled",
-    "at": "2026-12-16T07:28:54+00:00"
-  }
+    "episode": "79356 S1E3",
+    "result": "failed",
+    "at": "2026-12-16T07:32:55+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-16T07:32:55+00:00"
 }
