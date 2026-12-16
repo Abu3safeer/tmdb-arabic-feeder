@@ -4,19 +4,19 @@
   "state": "running",
   "shows_pending": 544,
   "episodes_pending_at_start": 6603,
-  "filled": 0,
-  "failed": 45,
-  "remaining": 6558,
+  "filled": 12,
+  "failed": 48,
+  "remaining": 6543,
   "current_show": {
-    "title": "Love of Kill",
-    "tmdb_tv": 114396,
-    "plan": "plans/crunchyroll/love-of-kill.json"
+    "title": "In the Land of Leadale",
+    "tmdb_tv": 119335,
+    "plan": "plans/crunchyroll/in-the-land-of-leadale.json"
   },
-  "attempted": 45,
+  "attempted": 60,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "114396 S1E1",
+    "episode": "119335 S1E1",
     "result": "failed",
-    "at": "2026-12-16T18:45:35+00:00"
+    "at": "2026-12-16T18:50:13+00:00"
   }
 }
