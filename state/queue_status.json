@@ -1,24 +1,22 @@
 {
-  "started_at": "2026-12-16T03:41:27+00:00",
-  "run_id": "49711993195",
-  "state": "stopped_deadline",
-  "shows_pending": 616,
-  "episodes_pending_at_start": 7575,
-  "filled": 12,
-  "failed": 60,
-  "remaining": 7503,
+  "started_at": "2026-12-16T04:43:05+00:00",
+  "run_id": "49720383169",
+  "state": "running",
+  "shows_pending": 611,
+  "episodes_pending_at_start": 7503,
+  "filled": 0,
+  "failed": 15,
+  "remaining": 7488,
   "current_show": {
-    "title": "The Red Ranger Becomes an Adventurer in Another World",
-    "tmdb_tv": 261148,
-    "plan": "plans/crunchyroll/the-red-ranger-becomes-an-adventurer-in-another-world.json"
+    "title": "THE IDOLM@STER",
+    "tmdb_tv": 248086,
+    "plan": "plans/crunchyroll/the-idolmster-gkeh2g0zk.json"
   },
-  "attempted": 72,
+  "attempted": 15,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "313346 S1E3",
+    "episode": "248086 S2E6",
     "result": "failed",
-    "at": "2026-12-16T04:42:20+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-16T04:42:20+00:00"
+    "at": "2026-12-16T04:57:52+00:00"
+  }
 }
