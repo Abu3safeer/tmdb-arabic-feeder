@@ -1,25 +1,23 @@
 {
-  "started_at": "2026-12-16T05:31:10+00:00",
-  "run_id": "49726923694",
-  "state": "stopped_deadline",
-  "shows_pending": 1608,
-  "episodes_pending_at_start": 18190,
-  "filled": 8,
-  "failed": 60,
-  "remaining": 18122,
+  "started_at": "2026-12-16T06:32:11+00:00",
+  "run_id": "49735597790",
+  "state": "running",
+  "shows_pending": 1605,
+  "episodes_pending_at_start": 18122,
+  "filled": 0,
+  "failed": 15,
+  "remaining": 18107,
   "current_show": {
-    "title": "The Blue Road",
-    "tmdb_tv": 300523,
-    "plan": "plans/netflix/the-blue-road-81941626.json",
+    "title": "El Dragón: Return of a Warrior",
+    "tmdb_tv": 94154,
+    "plan": "plans/netflix/el-dragon-return-of-a-warrior-81098497.json",
     "title_ar": ""
   },
-  "attempted": 68,
+  "attempted": 15,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "300523 S1E2",
-    "result": "filled",
-    "at": "2026-12-16T06:31:15+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-16T06:31:18+00:00"
+    "episode": "94154 S1E35",
+    "result": "failed",
+    "at": "2026-12-16T06:46:59+00:00"
+  }
 }
