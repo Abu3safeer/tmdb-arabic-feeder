@@ -114989,6 +114989,47 @@
       ],
       "locked": [],
       "updated_at": "2026-12-16T22:49:20+00:00"
+    },
+    "241269:2:5:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-16T22:49:32+00:00"
+    },
+    "241269:2:6:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-16T22:49:41+00:00"
+    },
+    "241269:2:7:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-16T22:49:50+00:00"
+    },
+    "70897:1:1:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/70897/season/1/episode/1/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/70897-ingobernable?language=ar-SA title='ترجمة مسلسل تلفزيوني - Ingobernable — The Movie Database (TMDB)' h2='Ingobernable' forms=['search_form']\")",
+      "updated_at": "2026-12-16T22:50:50+00:00",
+      "permanent": true
+    },
+    "70897:1:2:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/70897/season/1/episode/2/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/70897-ingobernable?language=ar-SA title='ترجمة مسلسل تلفزيوني - Ingobernable — The Movie Database (TMDB)' h2='Ingobernable' forms=['search_form']\")",
+      "updated_at": "2026-12-16T22:51:50+00:00",
+      "permanent": true
     }
   }
 }

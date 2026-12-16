@@ -1,23 +1,25 @@
 {
   "started_at": "2026-12-16T21:51:42+00:00",
   "run_id": "49913673566",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 1534,
   "episodes_pending_at_start": 16756,
-  "filled": 20,
-  "failed": 55,
-  "remaining": 16681,
+  "filled": 23,
+  "failed": 57,
+  "remaining": 16676,
   "current_show": {
-    "title": "Bandidos",
-    "tmdb_tv": 241269,
-    "plan": "plans/netflix/bandidos-81026305.json",
+    "title": "Ingobernable",
+    "tmdb_tv": 70897,
+    "plan": "plans/netflix/ingobernable-80066429.json",
     "title_ar": ""
   },
-  "attempted": 75,
+  "attempted": 80,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "241269 S2E4",
-    "result": "filled",
-    "at": "2026-12-16T22:49:21+00:00"
-  }
+    "episode": "70897 S1E2",
+    "result": "failed",
+    "at": "2026-12-16T22:51:50+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-16T22:51:54+00:00"
 }
