@@ -1,24 +1,22 @@
 {
-  "started_at": "2026-12-16T11:52:45+00:00",
-  "run_id": "49790056863",
-  "state": "stopped_deadline",
-  "shows_pending": 577,
-  "episodes_pending_at_start": 6988,
+  "started_at": "2026-12-16T12:54:07+00:00",
+  "run_id": "49801211147",
+  "state": "running",
+  "shows_pending": 575,
+  "episodes_pending_at_start": 6926,
   "filled": 0,
-  "failed": 62,
-  "remaining": 6926,
+  "failed": 15,
+  "remaining": 6911,
   "current_show": {
-    "title": "Yano-kun's Ordinary Days",
-    "tmdb_tv": 276349,
-    "plan": "plans/crunchyroll/yano-kuns-ordinary-days.json"
+    "title": "HYPNOSISMIC -Division Rap Battle- Rhyme Anima",
+    "tmdb_tv": 96139,
+    "plan": "plans/crunchyroll/hypnosismic--division-rap-battle--rhyme-anima.json"
   },
-  "attempted": 62,
+  "attempted": 15,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "276349 S1E1",
+    "episode": "96139 S2E13",
     "result": "failed",
-    "at": "2026-12-16T12:53:17+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-16T12:53:21+00:00"
+    "at": "2026-12-16T13:08:52+00:00"
+  }
 }
