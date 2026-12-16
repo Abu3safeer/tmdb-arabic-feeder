@@ -1,22 +1,24 @@
 {
   "started_at": "2026-12-16T03:41:27+00:00",
   "run_id": "49711993195",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 616,
   "episodes_pending_at_start": 7575,
-  "filled": 3,
-  "failed": 57,
-  "remaining": 7515,
+  "filled": 12,
+  "failed": 60,
+  "remaining": 7503,
   "current_show": {
-    "title": "Ramen Akaneko",
-    "tmdb_tv": 241628,
-    "plan": "plans/crunchyroll/ramen-akaneko.json"
+    "title": "The Red Ranger Becomes an Adventurer in Another World",
+    "tmdb_tv": 261148,
+    "plan": "plans/crunchyroll/the-red-ranger-becomes-an-adventurer-in-another-world.json"
   },
-  "attempted": 60,
+  "attempted": 72,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "241628 S1E3",
-    "result": "filled",
-    "at": "2026-12-16T04:37:50+00:00"
-  }
+    "episode": "313346 S1E3",
+    "result": "failed",
+    "at": "2026-12-16T04:42:20+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-16T04:42:20+00:00"
 }
