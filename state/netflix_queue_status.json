@@ -1,23 +1,25 @@
 {
   "started_at": "2026-12-16T20:50:28+00:00",
   "run_id": "49901503382",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 1540,
   "episodes_pending_at_start": 16847,
-  "filled": 35,
+  "filled": 36,
   "failed": 55,
-  "remaining": 16757,
+  "remaining": 16756,
   "current_show": {
-    "title": "Destined with You",
-    "tmdb_tv": 215001,
-    "plan": "plans/netflix/destined-with-you-81669779.json",
+    "title": "Super Monsters",
+    "tmdb_tv": 74495,
+    "plan": "plans/netflix/super-monsters-80124711.json",
     "title_ar": ""
   },
-  "attempted": 90,
+  "attempted": 91,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "215001 S1E15",
+    "episode": "215001 S1E16",
     "result": "filled",
-    "at": "2026-12-16T21:50:19+00:00"
-  }
+    "at": "2026-12-16T21:50:34+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-16T21:50:37+00:00"
 }
