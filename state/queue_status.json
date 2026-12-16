@@ -1,22 +1,24 @@
 {
   "started_at": "2026-12-16T08:48:27+00:00",
   "run_id": "49756861884",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 594,
   "episodes_pending_at_start": 7236,
-  "filled": 20,
-  "failed": 55,
-  "remaining": 7161,
+  "filled": 25,
+  "failed": 58,
+  "remaining": 7153,
   "current_show": {
-    "title": "Dr. STONE",
-    "tmdb_tv": 86031,
-    "plan": "plans/crunchyroll/dr-stone.json"
+    "title": "Astro Note",
+    "tmdb_tv": 240682,
+    "plan": "plans/crunchyroll/astro-note.json"
   },
-  "attempted": 75,
+  "attempted": 83,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "86031 S4E32",
-    "result": "filled",
-    "at": "2026-12-16T09:45:24+00:00"
-  }
+    "episode": "96139 S2E3",
+    "result": "failed",
+    "at": "2026-12-16T09:49:06+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-16T09:49:06+00:00"
 }
