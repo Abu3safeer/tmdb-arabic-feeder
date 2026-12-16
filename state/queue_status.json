@@ -1,24 +1,22 @@
 {
-  "started_at": "2026-12-16T19:03:02+00:00",
-  "run_id": "49879277179",
-  "state": "stopped_deadline",
+  "started_at": "2026-12-16T20:04:12+00:00",
+  "run_id": "49892038887",
+  "state": "running",
   "shows_pending": 540,
-  "episodes_pending_at_start": 6531,
+  "episodes_pending_at_start": 6470,
   "filled": 0,
-  "failed": 61,
-  "remaining": 6470,
+  "failed": 15,
+  "remaining": 6455,
   "current_show": {
-    "title": "See You Tomorrow at the Food Court",
-    "tmdb_tv": 280366,
-    "plan": "plans/crunchyroll/see-you-tomorrow-at-the-food-court.json"
+    "title": "Red River",
+    "tmdb_tv": 314054,
+    "plan": "plans/crunchyroll/red-river.json"
   },
-  "attempted": 61,
+  "attempted": 15,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "280366 S1E1",
+    "episode": "314054 S1E13",
     "result": "failed",
-    "at": "2026-12-16T20:03:09+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-16T20:03:12+00:00"
+    "at": "2026-12-16T20:19:03+00:00"
+  }
 }
