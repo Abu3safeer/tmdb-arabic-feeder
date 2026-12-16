@@ -1,23 +1,25 @@
 {
   "started_at": "2026-12-16T15:43:55+00:00",
   "run_id": "49836298022",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 1563,
   "episodes_pending_at_start": 17329,
-  "filled": 18,
-  "failed": 57,
-  "remaining": 17254,
+  "filled": 24,
+  "failed": 58,
+  "remaining": 17247,
   "current_show": {
-    "title": "Undercover Miss Hong",
-    "tmdb_tv": 293608,
-    "plan": "plans/netflix/undercover-miss-hong-82632108.json",
+    "title": "Designated Survivor: 60 Days",
+    "tmdb_tv": 86824,
+    "plan": "plans/netflix/designated-survivor-60-days-81072109.json",
     "title_ar": ""
   },
-  "attempted": 75,
+  "attempted": 82,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "293608 S1E10",
-    "result": "filled",
-    "at": "2026-12-16T16:42:39+00:00"
-  }
+    "episode": "86824 S1E1",
+    "result": "failed",
+    "at": "2026-12-16T16:44:30+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-16T16:44:34+00:00"
 }
