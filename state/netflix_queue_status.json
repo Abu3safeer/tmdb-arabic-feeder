@@ -4,20 +4,20 @@
   "state": "running",
   "shows_pending": 1534,
   "episodes_pending_at_start": 16756,
-  "filled": 0,
-  "failed": 45,
-  "remaining": 16711,
+  "filled": 5,
+  "failed": 55,
+  "remaining": 16696,
   "current_show": {
-    "title": "Super Monsters",
-    "tmdb_tv": 74495,
-    "plan": "plans/netflix/super-monsters-80124711.json",
+    "title": "Fight for My Way",
+    "tmdb_tv": 70813,
+    "plan": "plans/netflix/fight-for-my-way-81093126.json",
     "title_ar": ""
   },
-  "attempted": 45,
+  "attempted": 60,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "74495 S3E6",
-    "result": "failed",
-    "at": "2026-12-16T22:36:23+00:00"
+    "episode": "70813 S1E5",
+    "result": "filled",
+    "at": "2026-12-16T22:47:00+00:00"
   }
 }
