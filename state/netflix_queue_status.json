@@ -1,23 +1,25 @@
 {
   "started_at": "2026-12-16T22:53:06+00:00",
   "run_id": "49925370650",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 1526,
   "episodes_pending_at_start": 16676,
   "filled": 59,
-  "failed": 46,
-  "remaining": 16571,
+  "failed": 52,
+  "remaining": 16565,
   "current_show": {
-    "title": "Rise of Empires: Ottoman",
-    "tmdb_tv": 96481,
-    "plan": "plans/netflix/rise-of-empires-ottoman-80990771.json",
+    "title": "Beauty and Mr. Romantic",
+    "tmdb_tv": 242503,
+    "plan": "plans/netflix/beauty-and-mr-romantic-81768970.json",
     "title_ar": ""
   },
-  "attempted": 105,
+  "attempted": 111,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "96481 S2E6",
-    "result": "filled",
-    "at": "2026-12-16T23:47:17+00:00"
-  }
+    "episode": "231394 S1E3",
+    "result": "failed",
+    "at": "2026-12-16T23:53:15+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-16T23:53:15+00:00"
 }
