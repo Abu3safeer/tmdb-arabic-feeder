@@ -1,23 +1,25 @@
 {
   "started_at": "2026-12-16T03:27:51+00:00",
   "run_id": "49710093398",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 1617,
   "episodes_pending_at_start": 18398,
-  "filled": 73,
-  "failed": 47,
-  "remaining": 18278,
+  "filled": 80,
+  "failed": 49,
+  "remaining": 18269,
   "current_show": {
-    "title": "Strong Girl Nam-soon",
-    "tmdb_tv": 203164,
-    "plan": "plans/netflix/strong-girl-nam-soon-81697981.json",
+    "title": "Heartbreak High",
+    "tmdb_tv": 158154,
+    "plan": "plans/netflix/heartbreak-high-81342553.json",
     "title_ar": ""
   },
-  "attempted": 120,
+  "attempted": 129,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "203164 S1E9",
-    "result": "filled",
-    "at": "2026-12-16T04:24:59+00:00"
-  }
+    "episode": "158154 S1E2",
+    "result": "failed",
+    "at": "2026-12-16T04:28:11+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-16T04:28:14+00:00"
 }
