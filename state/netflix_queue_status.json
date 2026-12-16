@@ -4,20 +4,20 @@
   "state": "running",
   "shows_pending": 1592,
   "episodes_pending_at_start": 17857,
-  "filled": 11,
+  "filled": 26,
   "failed": 49,
-  "remaining": 17797,
+  "remaining": 17782,
   "current_show": {
-    "title": "Black Summer",
-    "tmdb_tv": 88052,
-    "plan": "plans/netflix/black-summer-80198988.json",
+    "title": "Doctor Slump",
+    "tmdb_tv": 222233,
+    "plan": "plans/netflix/doctor-slump-81697985.json",
     "title_ar": ""
   },
-  "attempted": 60,
+  "attempted": 75,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "88052 S2E5",
+    "episode": "222233 S1E12",
     "result": "filled",
-    "at": "2026-12-16T10:25:32+00:00"
+    "at": "2026-12-16T10:27:48+00:00"
   }
 }
