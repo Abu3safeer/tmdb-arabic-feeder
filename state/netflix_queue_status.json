@@ -1,23 +1,25 @@
 {
   "started_at": "2026-12-16T14:42:34+00:00",
   "run_id": "49822753013",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 1566,
   "episodes_pending_at_start": 17390,
   "filled": 0,
-  "failed": 60,
-  "remaining": 17330,
+  "failed": 61,
+  "remaining": 17329,
   "current_show": {
     "title": "Sky Rojo",
     "tmdb_tv": 117023,
     "plan": "plans/netflix/sky-rojo-81012637.json",
     "title_ar": ""
   },
-  "attempted": 60,
+  "attempted": 61,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "117023 S1E1",
+    "episode": "117023 S1E2",
     "result": "failed",
-    "at": "2026-12-16T15:41:24+00:00"
-  }
+    "at": "2026-12-16T15:42:42+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-16T15:42:45+00:00"
 }

@@ -110056,6 +110056,13 @@
       "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/117023/season/1/episode/1/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/117023-sky-rojo?language=ar-SA title='ترجمة مسلسل تلفزيوني - Sky Rojo — The Movie Database (TMDB)' h2='Sky Rojo' forms=['search_form']\")",
       "updated_at": "2026-12-16T15:41:24+00:00",
       "permanent": true
+    },
+    "117023:1:2:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/117023/season/1/episode/2/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/117023-sky-rojo?language=ar-SA title='ترجمة مسلسل تلفزيوني - Sky Rojo — The Movie Database (TMDB)' h2='Sky Rojo' forms=['search_form']\")",
+      "updated_at": "2026-12-16T15:42:42+00:00",
+      "permanent": true
     }
   }
 }
