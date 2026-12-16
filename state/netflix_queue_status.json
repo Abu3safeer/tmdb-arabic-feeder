@@ -1,23 +1,25 @@
 {
   "started_at": "2026-12-16T18:47:52+00:00",
   "run_id": "49876072240",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 1546,
   "episodes_pending_at_start": 17043,
-  "filled": 54,
-  "failed": 51,
-  "remaining": 16938,
+  "filled": 60,
+  "failed": 53,
+  "remaining": 16930,
   "current_show": {
-    "title": "Lawmen: Bass Reeves",
-    "tmdb_tv": 157732,
-    "plan": "plans/netflix/lawmen-bass-reeves-82621149.json",
+    "title": "The Law According to Lidia Poët",
+    "tmdb_tv": 218896,
+    "plan": "plans/netflix/the-law-according-to-lidia-poet-81414644.json",
     "title_ar": ""
   },
-  "attempted": 105,
+  "attempted": 113,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "157732 S1E2",
-    "result": "filled",
-    "at": "2026-12-16T19:45:20+00:00"
-  }
+    "episode": "218896 S1E2",
+    "result": "failed",
+    "at": "2026-12-16T19:48:10+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-16T19:48:13+00:00"
 }
