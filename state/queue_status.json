@@ -1,22 +1,24 @@
 {
   "started_at": "2026-12-16T04:43:05+00:00",
   "run_id": "49720383169",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 611,
   "episodes_pending_at_start": 7503,
-  "filled": 1,
-  "failed": 59,
-  "remaining": 7443,
+  "filled": 12,
+  "failed": 60,
+  "remaining": 7431,
   "current_show": {
-    "title": "Smile Down the Runway",
-    "tmdb_tv": 93688,
-    "plan": "plans/crunchyroll/smile-down-the-runway.json"
+    "title": "#COMPASS2.0 ANIMATION PROJECT",
+    "tmdb_tv": 215615,
+    "plan": "plans/crunchyroll/compass20-animation-project.json"
   },
-  "attempted": 60,
+  "attempted": 72,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "93688 S1E1",
-    "result": "filled",
-    "at": "2026-12-16T05:41:07+00:00"
-  }
+    "episode": "215615 S1E1",
+    "result": "failed",
+    "at": "2026-12-16T05:43:47+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-16T05:43:50+00:00"
 }
