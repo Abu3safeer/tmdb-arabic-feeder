@@ -4,19 +4,19 @@
   "state": "running",
   "shows_pending": 535,
   "episodes_pending_at_start": 6400,
-  "filled": 0,
-  "failed": 45,
-  "remaining": 6355,
+  "filled": 13,
+  "failed": 47,
+  "remaining": 6340,
   "current_show": {
-    "title": "The Maid I Hired Recently Is Mysterious",
-    "tmdb_tv": 202160,
-    "plan": "plans/crunchyroll/the-maid-i-hired-recently-is-mysterious.json"
+    "title": "TRILLION GAME",
+    "tmdb_tv": 240125,
+    "plan": "plans/crunchyroll/trillion-game.json"
   },
-  "attempted": 45,
+  "attempted": 60,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "202160 S1E9",
-    "result": "failed",
-    "at": "2026-12-16T21:49:33+00:00"
+    "episode": "240125 S1E24",
+    "result": "filled",
+    "at": "2026-12-16T21:53:21+00:00"
   }
 }
