@@ -1,22 +1,24 @@
 {
   "started_at": "2026-12-16T23:07:33+00:00",
   "run_id": "49928032184",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 523,
   "episodes_pending_at_start": 6256,
-  "filled": 1,
+  "filled": 14,
   "failed": 59,
-  "remaining": 6196,
+  "remaining": 6183,
   "current_show": {
     "title": "I Left my A-Rank Party to Help My Former Students Reach the Dungeon Depths!",
     "tmdb_tv": 270487,
     "plan": "plans/crunchyroll/i-left-my-a-rank-party-to-help-my-former-students-reach-the-dungeon-depths.json"
   },
-  "attempted": 60,
+  "attempted": 73,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "270487 S1E1",
+    "episode": "270487 S1E14",
     "result": "filled",
-    "at": "2026-12-17T00:05:30+00:00"
-  }
+    "at": "2026-12-17T00:07:33+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-17T00:07:36+00:00"
 }
