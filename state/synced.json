@@ -98470,6 +98470,13 @@
       "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/297557/season/1/episode/1/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/297557?language=ar-SA title='ترجمة مسلسل تلفزيوني - The Classroom of a Black Cat and a Witch — The Movie Data' h2='The Classroom of a Black Cat and a Witch' forms=['search_form']\")",
       "updated_at": "2026-12-17T02:10:09+00:00",
       "permanent": true
+    },
+    "297557:1:2:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/297557/season/1/episode/2/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/297557?language=ar-SA title='ترجمة مسلسل تلفزيوني - The Classroom of a Black Cat and a Witch — The Movie Data' h2='The Classroom of a Black Cat and a Witch' forms=['search_form']\")",
+      "updated_at": "2026-12-17T02:11:25+00:00",
+      "permanent": true
     }
   }
 }

@@ -1,22 +1,24 @@
 {
   "started_at": "2026-12-17T01:10:46+00:00",
   "run_id": "49948085904",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 517,
   "episodes_pending_at_start": 6113,
   "filled": 0,
-  "failed": 60,
-  "remaining": 6053,
+  "failed": 61,
+  "remaining": 6052,
   "current_show": {
     "title": "The Classroom of a Black Cat and a Witch",
     "tmdb_tv": 297557,
     "plan": "plans/crunchyroll/the-classroom-of-a-black-cat-and-a-witch.json"
   },
-  "attempted": 60,
+  "attempted": 61,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "297557 S1E1",
+    "episode": "297557 S1E2",
     "result": "failed",
-    "at": "2026-12-17T02:10:09+00:00"
-  }
+    "at": "2026-12-17T02:11:25+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-17T02:11:28+00:00"
 }
