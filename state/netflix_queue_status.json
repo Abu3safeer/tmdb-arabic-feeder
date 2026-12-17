@@ -4,20 +4,20 @@
   "state": "running",
   "shows_pending": 1471,
   "episodes_pending_at_start": 15687,
-  "filled": 0,
-  "failed": 45,
-  "remaining": 15642,
+  "filled": 7,
+  "failed": 53,
+  "remaining": 15627,
   "current_show": {
-    "title": "The Joel McHale Show with Joel McHale",
-    "tmdb_tv": 77076,
-    "plan": "plans/netflix/the-joel-mchale-show-with-joel-mchale-80211384.json",
+    "title": "Samurai Rabbit: The Usagi Chronicles",
+    "tmdb_tv": 195926,
+    "plan": "plans/netflix/samurai-rabbit-the-usagi-chronicles-81038163.json",
     "title_ar": ""
   },
-  "attempted": 45,
+  "attempted": 60,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "77076 S1E4",
-    "result": "failed",
-    "at": "2026-12-17T09:54:17+00:00"
+    "episode": "195926 S1E7",
+    "result": "filled",
+    "at": "2026-12-17T10:03:09+00:00"
   }
 }
