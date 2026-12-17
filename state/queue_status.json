@@ -1,22 +1,24 @@
 {
   "started_at": "2026-12-17T12:26:53+00:00",
   "run_id": "50052463931",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 465,
   "episodes_pending_at_start": 5352,
   "filled": 0,
-  "failed": 60,
-  "remaining": 5292,
+  "failed": 61,
+  "remaining": 5291,
   "current_show": {
-    "title": "My Stepmom's Daughter Is My Ex",
-    "tmdb_tv": 129516,
-    "plan": "plans/crunchyroll/my-stepmoms-daughter-is-my-ex.json"
+    "title": "Chaika –– أميرة التابوت ––",
+    "tmdb_tv": 60825,
+    "plan": "plans/crunchyroll/chaika--the-coffin-princess-.json"
   },
-  "attempted": 60,
+  "attempted": 61,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "129516 S1E3",
+    "episode": "60825 S1E1",
     "result": "failed",
-    "at": "2026-12-17T13:25:53+00:00"
-  }
+    "at": "2026-12-17T13:27:05+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-17T13:27:08+00:00"
 }

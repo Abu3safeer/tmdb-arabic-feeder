@@ -103990,6 +103990,13 @@
       "error": "FieldsNotFound('https://www.themoviedb.org/tv/129516/season/1/episode/3/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/129516?language=ar-SA title=\"ترجمة مسلسل تلفزيوني - My Stepmom\\'s Daughter Is My Ex — The Movie Database (TMDB\" h2=\"My Stepmom\\'s Daughter Is My Ex\" forms=[\\'search_form\\']')",
       "updated_at": "2026-12-17T13:25:53+00:00",
       "permanent": true
+    },
+    "60825:1:1:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/60825/season/1/episode/1/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/60825-hitsugi-no-chaika?language=ar-SA title='ترجمة مسلسل تلفزيوني - Chaika - The Coffin Princess — The Movie Database (TMDB)' h2='Chaika - The Coffin Princess' forms=['search_form']\")",
+      "updated_at": "2026-12-17T13:27:05+00:00",
+      "permanent": true
     }
   }
 }
