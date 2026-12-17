@@ -121835,6 +121835,40 @@
       ],
       "locked": [],
       "updated_at": "2026-12-17T08:04:34+00:00"
+    },
+    "156934:2:8:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-17T08:04:48+00:00"
+    },
+    "156934:2:9:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-17T08:04:56+00:00"
+    },
+    "156934:2:10:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-17T08:05:04+00:00"
+    },
+    "115857:1:1:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/115857/season/1/episode/1/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/115857-madre-solo-hay-dos?language=ar-SA title='ترجمة مسلسل تلفزيوني - Daughter from Another Mother — The Movie Database (TMDB)' h2='Daughter from Another Mother' forms=['search_form']\")",
+      "updated_at": "2026-12-17T08:06:04+00:00",
+      "permanent": true
     }
   }
 }

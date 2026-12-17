@@ -1,23 +1,25 @@
 {
   "started_at": "2026-12-17T07:05:49+00:00",
   "run_id": "49997468640",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 1487,
   "episodes_pending_at_start": 15933,
-  "filled": 105,
-  "failed": 45,
-  "remaining": 15783,
+  "filled": 108,
+  "failed": 46,
+  "remaining": 15779,
   "current_show": {
-    "title": "Daniel Spellbound",
-    "tmdb_tv": 156934,
-    "plan": "plans/netflix/daniel-spellbound-80234642.json",
+    "title": "Daughter From Another Mother",
+    "tmdb_tv": 115857,
+    "plan": "plans/netflix/daughter-from-another-mother-81002483.json",
     "title_ar": ""
   },
-  "attempted": 150,
+  "attempted": 154,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "156934 S2E7",
-    "result": "filled",
-    "at": "2026-12-17T08:04:34+00:00"
-  }
+    "episode": "115857 S1E1",
+    "result": "failed",
+    "at": "2026-12-17T08:06:04+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-17T08:06:07+00:00"
 }
