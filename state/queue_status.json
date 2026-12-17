@@ -1,22 +1,24 @@
 {
   "started_at": "2026-12-17T11:25:54+00:00",
   "run_id": "50041734980",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 466,
   "episodes_pending_at_start": 5413,
   "filled": 0,
-  "failed": 60,
-  "remaining": 5353,
+  "failed": 61,
+  "remaining": 5352,
   "current_show": {
-    "title": "NANBAKA",
-    "tmdb_tv": 68115,
-    "plan": "plans/crunchyroll/nanbaka.json"
+    "title": "My Stepmom's Daughter Is My Ex",
+    "tmdb_tv": 129516,
+    "plan": "plans/crunchyroll/my-stepmoms-daughter-is-my-ex.json"
   },
-  "attempted": 60,
+  "attempted": 61,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "68115 S1E2",
+    "episode": "68115 S1E3",
     "result": "failed",
-    "at": "2026-12-17T12:24:45+00:00"
-  }
+    "at": "2026-12-17T12:26:01+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-17T12:26:01+00:00"
 }
