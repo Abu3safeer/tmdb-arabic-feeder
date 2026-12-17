@@ -4,19 +4,19 @@
   "state": "running",
   "shows_pending": 523,
   "episodes_pending_at_start": 6256,
-  "filled": 0,
-  "failed": 45,
-  "remaining": 6211,
+  "filled": 1,
+  "failed": 59,
+  "remaining": 6196,
   "current_show": {
-    "title": "Atelier Ryza: Ever Darkness & the Secret Hideout The Animation",
-    "tmdb_tv": 222625,
-    "plan": "plans/crunchyroll/atelier-ryza-ever-darkness--the-secret-hideout-the-animation.json"
+    "title": "I Left my A-Rank Party to Help My Former Students Reach the Dungeon Depths!",
+    "tmdb_tv": 270487,
+    "plan": "plans/crunchyroll/i-left-my-a-rank-party-to-help-my-former-students-reach-the-dungeon-depths.json"
   },
-  "attempted": 45,
+  "attempted": 60,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "222625 S1E4",
-    "result": "failed",
-    "at": "2026-12-16T23:51:40+00:00"
+    "episode": "270487 S1E1",
+    "result": "filled",
+    "at": "2026-12-17T00:05:30+00:00"
   }
 }
