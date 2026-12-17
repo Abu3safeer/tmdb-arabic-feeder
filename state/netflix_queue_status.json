@@ -1,23 +1,25 @@
 {
   "started_at": "2026-12-16T23:54:11+00:00",
   "run_id": "49935970563",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 1519,
   "episodes_pending_at_start": 16565,
   "filled": 72,
-  "failed": 48,
-  "remaining": 16445,
+  "failed": 52,
+  "remaining": 16441,
   "current_show": {
-    "title": "MIU404",
-    "tmdb_tv": 106524,
-    "plan": "plans/netflix/miu404-81423571.json",
+    "title": "SWORDGAI The Animation",
+    "tmdb_tv": 78239,
+    "plan": "plans/netflix/swordgai-the-animation-80175350.json",
     "title_ar": ""
   },
-  "attempted": 120,
+  "attempted": 124,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "106524 S1E1",
+    "episode": "78239 S1E2",
     "result": "failed",
-    "at": "2026-12-17T00:50:50+00:00"
-  }
+    "at": "2026-12-17T00:54:57+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-17T00:55:00+00:00"
 }
