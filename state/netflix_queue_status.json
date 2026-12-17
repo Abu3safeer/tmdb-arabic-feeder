@@ -4,20 +4,20 @@
   "state": "running",
   "shows_pending": 1492,
   "episodes_pending_at_start": 16104,
-  "filled": 0,
-  "failed": 45,
-  "remaining": 16059,
+  "filled": 5,
+  "failed": 55,
+  "remaining": 16044,
   "current_show": {
-    "title": "Mystic Pop-up Bar",
-    "tmdb_tv": 99491,
-    "plan": "plans/netflix/mystic-pop-up-bar-81264882.json",
+    "title": "The Tailor",
+    "tmdb_tv": 214079,
+    "plan": "plans/netflix/the-tailor-81590491.json",
     "title_ar": ""
   },
-  "attempted": 45,
+  "attempted": 60,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "99491 S1E9",
-    "result": "failed",
-    "at": "2026-12-17T05:46:52+00:00"
+    "episode": "214079 S1E7",
+    "result": "filled",
+    "at": "2026-12-17T05:57:19+00:00"
   }
 }
