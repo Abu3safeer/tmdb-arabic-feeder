@@ -1,24 +1,22 @@
 {
-  "started_at": "2026-12-17T10:24:46+00:00",
-  "run_id": "50030842144",
-  "state": "stopped_deadline",
-  "shows_pending": 472,
-  "episodes_pending_at_start": 5484,
-  "filled": 12,
-  "failed": 59,
-  "remaining": 5413,
+  "started_at": "2026-12-17T11:25:54+00:00",
+  "run_id": "50041734980",
+  "state": "running",
+  "shows_pending": 466,
+  "episodes_pending_at_start": 5413,
+  "filled": 0,
+  "failed": 15,
+  "remaining": 5398,
   "current_show": {
-    "title": "Pumpkin Scissors",
-    "tmdb_tv": 31712,
-    "plan": "plans/crunchyroll/pumpkin-scissors.json"
+    "title": "The tale of outcasts",
+    "tmdb_tv": 205111,
+    "plan": "plans/crunchyroll/the-tale-of-outcasts.json"
   },
-  "attempted": 71,
+  "attempted": 15,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "31712 S1E2",
+    "episode": "205111 S1E8",
     "result": "failed",
-    "at": "2026-12-17T11:24:54+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-17T11:24:57+00:00"
+    "at": "2026-12-17T11:40:41+00:00"
+  }
 }
