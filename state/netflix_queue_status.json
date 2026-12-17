@@ -1,23 +1,25 @@
 {
   "started_at": "2026-12-17T11:12:35+00:00",
   "run_id": "50039344745",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 1467,
   "episodes_pending_at_start": 15548,
   "filled": 20,
-  "failed": 55,
-  "remaining": 15473,
+  "failed": 58,
+  "remaining": 15470,
   "current_show": {
-    "title": "AJ and the Queen",
-    "tmdb_tv": 84896,
-    "plan": "plans/netflix/aj-and-the-queen-80237329.json",
+    "title": "YG Future Strategy Office",
+    "tmdb_tv": 82834,
+    "plan": "plans/netflix/yg-future-strategy-office-80220650.json",
     "title_ar": ""
   },
-  "attempted": 75,
+  "attempted": 78,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "84896 S1E2",
+    "episode": "82834 S1E2",
     "result": "failed",
-    "at": "2026-12-17T12:10:08+00:00"
-  }
+    "at": "2026-12-17T12:13:13+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-17T12:13:17+00:00"
 }
