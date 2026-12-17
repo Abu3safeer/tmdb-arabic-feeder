@@ -1,22 +1,24 @@
 {
   "started_at": "2026-12-17T10:24:46+00:00",
   "run_id": "50030842144",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 472,
   "episodes_pending_at_start": 5484,
   "filled": 12,
-  "failed": 48,
-  "remaining": 5424,
+  "failed": 59,
+  "remaining": 5413,
   "current_show": {
-    "title": "Dropout Idol Fruit Tart",
-    "tmdb_tv": 95909,
-    "plan": "plans/crunchyroll/dropout-idol-fruit-tart.json"
+    "title": "Pumpkin Scissors",
+    "tmdb_tv": 31712,
+    "plan": "plans/crunchyroll/pumpkin-scissors.json"
   },
-  "attempted": 60,
+  "attempted": 71,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "95909 S1E3",
+    "episode": "31712 S1E2",
     "result": "failed",
-    "at": "2026-12-17T11:13:53+00:00"
-  }
+    "at": "2026-12-17T11:24:54+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-17T11:24:57+00:00"
 }
