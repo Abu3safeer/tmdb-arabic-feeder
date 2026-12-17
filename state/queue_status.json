@@ -4,19 +4,19 @@
   "state": "running",
   "shows_pending": 493,
   "episodes_pending_at_start": 5788,
-  "filled": 0,
-  "failed": 45,
-  "remaining": 5743,
+  "filled": 11,
+  "failed": 49,
+  "remaining": 5728,
   "current_show": {
-    "title": "MAGATSU WAHRHEIT",
-    "tmdb_tv": 102432,
-    "plan": "plans/crunchyroll/magatsu-wahrheit.json"
+    "title": "KILL BLUE",
+    "tmdb_tv": 300131,
+    "plan": "plans/crunchyroll/kill-blue.json"
   },
-  "attempted": 45,
+  "attempted": 60,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "102432 S1E2",
-    "result": "failed",
-    "at": "2026-12-17T07:02:53+00:00"
+    "episode": "300131 S1E11",
+    "result": "filled",
+    "at": "2026-12-17T07:08:21+00:00"
   }
 }
