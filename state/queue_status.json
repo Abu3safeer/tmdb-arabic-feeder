@@ -1,22 +1,24 @@
 {
   "started_at": "2026-12-17T06:18:32+00:00",
   "run_id": "49990704470",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 493,
   "episodes_pending_at_start": 5788,
   "filled": 22,
-  "failed": 53,
-  "remaining": 5713,
+  "failed": 58,
+  "remaining": 5708,
   "current_show": {
-    "title": "Bungo Stray Dogs WAN!",
-    "tmdb_tv": 110837,
-    "plan": "plans/crunchyroll/bungo-stray-dogs-wan.json"
+    "title": "The Most Notorious \"Talker\" Runs the World’s Greatest Clan",
+    "tmdb_tv": 258580,
+    "plan": "plans/crunchyroll/the-most-notorious-talker-runs-the-worlds-greatest-clan.json"
   },
-  "attempted": 75,
+  "attempted": 80,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "110837 S1E1",
+    "episode": "124363 S1E3",
     "result": "failed",
-    "at": "2026-12-17T07:14:03+00:00"
-  }
+    "at": "2026-12-17T07:19:00+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-17T07:19:00+00:00"
 }
