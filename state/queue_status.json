@@ -1,24 +1,22 @@
 {
-  "started_at": "2026-12-17T04:15:56+00:00",
-  "run_id": "49974198170",
-  "state": "stopped_deadline",
-  "shows_pending": 502,
-  "episodes_pending_at_start": 5921,
+  "started_at": "2026-12-17T05:16:50+00:00",
+  "run_id": "49982271336",
+  "state": "running",
+  "shows_pending": 500,
+  "episodes_pending_at_start": 5860,
   "filled": 0,
-  "failed": 61,
-  "remaining": 5860,
+  "failed": 15,
+  "remaining": 5845,
   "current_show": {
-    "title": "You are Ms. Servant",
-    "tmdb_tv": 242143,
-    "plan": "plans/crunchyroll/you-are-ms-servant.json"
+    "title": "VTuber Legend: How I Went Viral after Forgetting to Turn Off My Stream",
+    "tmdb_tv": 229743,
+    "plan": "plans/crunchyroll/vtuber-legend-how-i-went-viral-after-forgetting-to-turn-off-my-stream.json"
   },
-  "attempted": 61,
+  "attempted": 15,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "72502 S1E3",
+    "episode": "229743 S1E11",
     "result": "failed",
-    "at": "2026-12-17T05:15:57+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-17T05:15:57+00:00"
+    "at": "2026-12-17T05:31:37+00:00"
+  }
 }
