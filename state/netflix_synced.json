@@ -124556,6 +124556,13 @@
       "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/83125/season/1/episode/2/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/83125-cursed?language=ar-SA title='ترجمة مسلسل تلفزيوني - Cursed — The Movie Database (TMDB)' h2='Cursed' forms=['search_form']\")",
       "updated_at": "2026-12-17T13:13:30+00:00",
       "permanent": true
+    },
+    "83125:1:3:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/83125/season/1/episode/3/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/83125-cursed?language=ar-SA title='ترجمة مسلسل تلفزيوني - Cursed — The Movie Database (TMDB)' h2='Cursed' forms=['search_form']\")",
+      "updated_at": "2026-12-17T13:14:47+00:00",
+      "permanent": true
     }
   }
 }

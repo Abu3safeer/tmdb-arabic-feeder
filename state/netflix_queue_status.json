@@ -1,23 +1,25 @@
 {
   "started_at": "2026-12-17T12:14:21+00:00",
   "run_id": "50050153212",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 1462,
   "episodes_pending_at_start": 15470,
   "filled": 0,
-  "failed": 60,
-  "remaining": 15410,
+  "failed": 61,
+  "remaining": 15409,
   "current_show": {
-    "title": "Cursed",
-    "tmdb_tv": 83125,
-    "plan": "plans/netflix/cursed-80199393.json",
+    "title": "Love & Anarchy",
+    "tmdb_tv": 111743,
+    "plan": "plans/netflix/love-and-anarchy-81069541.json",
     "title_ar": ""
   },
-  "attempted": 60,
+  "attempted": 61,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "83125 S1E2",
+    "episode": "83125 S1E3",
     "result": "failed",
-    "at": "2026-12-17T13:13:30+00:00"
-  }
+    "at": "2026-12-17T13:14:47+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-17T13:14:48+00:00"
 }
