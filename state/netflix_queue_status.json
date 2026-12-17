@@ -1,23 +1,25 @@
 {
   "started_at": "2026-12-17T09:09:58+00:00",
   "run_id": "50017337144",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 1471,
   "episodes_pending_at_start": 15687,
   "filled": 20,
-  "failed": 55,
-  "remaining": 15612,
+  "failed": 58,
+  "remaining": 15609,
   "current_show": {
-    "title": "Kakegurui",
-    "tmdb_tv": 76409,
-    "plan": "plans/netflix/kakegurui-80233218.json",
+    "title": "Ghost Wars",
+    "tmdb_tv": 72752,
+    "plan": "plans/netflix/ghost-wars-80190931.json",
     "title_ar": ""
   },
-  "attempted": 75,
+  "attempted": 78,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "76409 S1E2",
+    "episode": "72752 S1E2",
     "result": "failed",
-    "at": "2026-12-17T10:07:10+00:00"
-  }
+    "at": "2026-12-17T10:10:08+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-17T10:10:12+00:00"
 }

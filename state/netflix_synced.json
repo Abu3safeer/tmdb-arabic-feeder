@@ -123122,6 +123122,27 @@
       "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/76409/season/1/episode/2/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/76409-kakegurui-live-action?language=ar-SA title='ترجمة مسلسل تلفزيوني - Kakegurui — The Movie Database (TMDB)' h2='Kakegurui' forms=['search_form']\")",
       "updated_at": "2026-12-17T10:07:10+00:00",
       "permanent": true
+    },
+    "76409:1:3:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/76409/season/1/episode/3/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/76409-kakegurui-live-action?language=ar-SA title='ترجمة مسلسل تلفزيوني - Kakegurui — The Movie Database (TMDB)' h2='Kakegurui' forms=['search_form']\")",
+      "updated_at": "2026-12-17T10:08:12+00:00",
+      "permanent": true
+    },
+    "72752:1:1:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/72752/season/1/episode/1/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/72752-ghost-wars?language=ar-SA title='ترجمة مسلسل تلفزيوني - Ghost Wars — The Movie Database (TMDB)' h2='Ghost Wars' forms=['search_form']\")",
+      "updated_at": "2026-12-17T10:09:09+00:00",
+      "permanent": true
+    },
+    "72752:1:2:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/72752/season/1/episode/2/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/72752-ghost-wars?language=ar-SA title='ترجمة مسلسل تلفزيوني - Ghost Wars — The Movie Database (TMDB)' h2='Ghost Wars' forms=['search_form']\")",
+      "updated_at": "2026-12-17T10:10:08+00:00",
+      "permanent": true
     }
   }
 }
