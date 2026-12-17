@@ -1,25 +1,23 @@
 {
-  "started_at": "2026-12-17T07:05:49+00:00",
-  "run_id": "49997468640",
-  "state": "stopped_deadline",
-  "shows_pending": 1487,
-  "episodes_pending_at_start": 15933,
-  "filled": 108,
-  "failed": 46,
-  "remaining": 15779,
+  "started_at": "2026-12-17T08:08:15+00:00",
+  "run_id": "50006724988",
+  "state": "running",
+  "shows_pending": 1476,
+  "episodes_pending_at_start": 15779,
+  "filled": 0,
+  "failed": 15,
+  "remaining": 15764,
   "current_show": {
-    "title": "Daughter From Another Mother",
-    "tmdb_tv": 115857,
-    "plan": "plans/netflix/daughter-from-another-mother-81002483.json",
+    "title": "Beat Bugs",
+    "tmdb_tv": 67264,
+    "plan": "plans/netflix/beat-bugs-80057611.json",
     "title_ar": ""
   },
-  "attempted": 154,
+  "attempted": 15,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "115857 S1E1",
+    "episode": "67264 S3E15",
     "result": "failed",
-    "at": "2026-12-17T08:06:04+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-17T08:06:07+00:00"
+    "at": "2026-12-17T08:23:09+00:00"
+  }
 }
