@@ -4,20 +4,20 @@
   "state": "running",
   "shows_pending": 1519,
   "episodes_pending_at_start": 16565,
-  "filled": 58,
-  "failed": 47,
-  "remaining": 16460,
+  "filled": 72,
+  "failed": 48,
+  "remaining": 16445,
   "current_show": {
-    "title": "See You in My 19th Life",
-    "tmdb_tv": 154824,
-    "plan": "plans/netflix/see-you-in-my-19th-life-81671426.json",
+    "title": "MIU404",
+    "tmdb_tv": 106524,
+    "plan": "plans/netflix/miu404-81423571.json",
     "title_ar": ""
   },
-  "attempted": 105,
+  "attempted": 120,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "154824 S1E8",
-    "result": "filled",
-    "at": "2026-12-17T00:47:58+00:00"
+    "episode": "106524 S1E1",
+    "result": "failed",
+    "at": "2026-12-17T00:50:50+00:00"
   }
 }
