@@ -1,23 +1,25 @@
 {
   "started_at": "2026-12-17T06:04:42+00:00",
   "run_id": "49988719012",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 1489,
   "episodes_pending_at_start": 16024,
-  "filled": 35,
+  "filled": 36,
   "failed": 55,
-  "remaining": 15934,
+  "remaining": 15933,
   "current_show": {
     "title": "Word Party",
     "tmdb_tv": 67059,
     "plan": "plans/netflix/word-party-80063705.json",
     "title_ar": ""
   },
-  "attempted": 90,
+  "attempted": 91,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "67059 S3E9",
+    "episode": "67059 S3E10",
     "result": "filled",
-    "at": "2026-12-17T07:04:30+00:00"
-  }
+    "at": "2026-12-17T07:04:45+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-17T07:04:48+00:00"
 }
