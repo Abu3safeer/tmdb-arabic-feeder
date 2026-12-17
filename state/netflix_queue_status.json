@@ -1,16 +1,16 @@
 {
   "started_at": "2026-12-17T03:00:05+00:00",
   "run_id": "49963770989",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 1498,
   "episodes_pending_at_start": 16241,
   "filled": 16,
   "failed": 59,
   "remaining": 16166,
   "current_show": {
-    "title": "Mystic Pop-up Bar",
-    "tmdb_tv": 99491,
-    "plan": "plans/netflix/mystic-pop-up-bar-81264882.json",
+    "title": "Good Morning Call",
+    "tmdb_tv": 65693,
+    "plan": "plans/netflix/good-morning-call-80092878.json",
     "title_ar": ""
   },
   "attempted": 75,
@@ -19,5 +19,7 @@
     "episode": "99491 S1E3",
     "result": "failed",
     "at": "2026-12-17T04:00:37+00:00"
-  }
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-17T04:00:43+00:00"
 }
