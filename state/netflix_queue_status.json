@@ -1,25 +1,23 @@
 {
-  "started_at": "2026-12-17T04:01:49+00:00",
-  "run_id": "49972216239",
-  "state": "stopped_deadline",
-  "shows_pending": 1493,
-  "episodes_pending_at_start": 16166,
-  "filled": 2,
-  "failed": 60,
-  "remaining": 16104,
+  "started_at": "2026-12-17T05:02:42+00:00",
+  "run_id": "49980326692",
+  "state": "running",
+  "shows_pending": 1492,
+  "episodes_pending_at_start": 16104,
+  "filled": 0,
+  "failed": 15,
+  "remaining": 16089,
   "current_show": {
-    "title": "The Tailor",
-    "tmdb_tv": 214079,
-    "plan": "plans/netflix/the-tailor-81590491.json",
+    "title": "SWORDGAI The Animation",
+    "tmdb_tv": 78239,
+    "plan": "plans/netflix/swordgai-the-animation-80175350.json",
     "title_ar": ""
   },
-  "attempted": 62,
+  "attempted": 15,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "214079 S1E2",
-    "result": "filled",
-    "at": "2026-12-17T05:01:50+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-17T05:01:53+00:00"
+    "episode": "78239 S2E5",
+    "result": "failed",
+    "at": "2026-12-17T05:17:31+00:00"
+  }
 }
