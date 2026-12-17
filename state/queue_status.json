@@ -1,24 +1,22 @@
 {
-  "started_at": "2026-12-17T08:21:57+00:00",
-  "run_id": "50009165274",
-  "state": "stopped_deadline",
-  "shows_pending": 486,
-  "episodes_pending_at_start": 5636,
-  "filled": 23,
-  "failed": 58,
-  "remaining": 5555,
+  "started_at": "2026-12-17T09:23:24+00:00",
+  "run_id": "50019743535",
+  "state": "running",
+  "shows_pending": 479,
+  "episodes_pending_at_start": 5555,
+  "filled": 0,
+  "failed": 15,
+  "remaining": 5540,
   "current_show": {
-    "title": "given",
-    "tmdb_tv": 88040,
-    "plan": "plans/crunchyroll/given.json"
+    "title": "Hanaori-san Still Wants to Fight in the Next Life",
+    "tmdb_tv": 312266,
+    "plan": "plans/crunchyroll/hanaori-san-still-wants-to-fight-in-the-next-life.json"
   },
-  "attempted": 81,
+  "attempted": 15,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "88040 S1E2",
+    "episode": "312266 S1E10",
     "result": "failed",
-    "at": "2026-12-17T09:22:18+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-17T09:22:21+00:00"
+    "at": "2026-12-17T09:38:19+00:00"
+  }
 }
