@@ -4,19 +4,19 @@
   "state": "running",
   "shows_pending": 486,
   "episodes_pending_at_start": 5636,
-  "filled": 0,
-  "failed": 45,
-  "remaining": 5591,
+  "filled": 10,
+  "failed": 50,
+  "remaining": 5576,
   "current_show": {
-    "title": "WorldEnd: What are you doing at the end of the world? Are you busy? Will you save us?",
-    "tmdb_tv": 70639,
-    "plan": "plans/crunchyroll/worldend-what-are-you-doing-at-the-end-of-the-world-are-you-busy-will-you-save-us.json"
+    "title": "HOTEL INHUMANS",
+    "tmdb_tv": 276288,
+    "plan": "plans/crunchyroll/hotel-inhumans.json"
   },
-  "attempted": 45,
+  "attempted": 60,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "70639 S1E4",
-    "result": "failed",
-    "at": "2026-12-17T09:06:10+00:00"
+    "episode": "276288 S1E10",
+    "result": "filled",
+    "at": "2026-12-17T09:12:29+00:00"
   }
 }
