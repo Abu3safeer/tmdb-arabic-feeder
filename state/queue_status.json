@@ -4,19 +4,19 @@
   "state": "running",
   "shows_pending": 486,
   "episodes_pending_at_start": 5636,
-  "filled": 10,
-  "failed": 50,
-  "remaining": 5576,
+  "filled": 23,
+  "failed": 52,
+  "remaining": 5561,
   "current_show": {
-    "title": "HOTEL INHUMANS",
-    "tmdb_tv": 276288,
-    "plan": "plans/crunchyroll/hotel-inhumans.json"
+    "title": "D4DJ",
+    "tmdb_tv": 102655,
+    "plan": "plans/crunchyroll/d4dj.json"
   },
-  "attempted": 60,
+  "attempted": 75,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "276288 S1E10",
-    "result": "filled",
-    "at": "2026-12-17T09:12:29+00:00"
+    "episode": "102655 S1E2",
+    "result": "failed",
+    "at": "2026-12-17T09:16:26+00:00"
   }
 }
