@@ -1,24 +1,22 @@
 {
-  "started_at": "2026-12-17T11:25:54+00:00",
-  "run_id": "50041734980",
-  "state": "stopped_deadline",
-  "shows_pending": 466,
-  "episodes_pending_at_start": 5413,
+  "started_at": "2026-12-17T12:26:53+00:00",
+  "run_id": "50052463931",
+  "state": "running",
+  "shows_pending": 465,
+  "episodes_pending_at_start": 5352,
   "filled": 0,
-  "failed": 61,
-  "remaining": 5352,
+  "failed": 15,
+  "remaining": 5337,
   "current_show": {
-    "title": "My Stepmom's Daughter Is My Ex",
-    "tmdb_tv": 129516,
-    "plan": "plans/crunchyroll/my-stepmoms-daughter-is-my-ex.json"
+    "title": "شوارتزيس ماركن - العلامات السوداء",
+    "tmdb_tv": 65837,
+    "plan": "plans/crunchyroll/schwarzes-marken.json"
   },
-  "attempted": 61,
+  "attempted": 15,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "68115 S1E3",
+    "episode": "65837 S1E10",
     "result": "failed",
-    "at": "2026-12-17T12:26:01+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-17T12:26:01+00:00"
+    "at": "2026-12-17T12:41:39+00:00"
+  }
 }
