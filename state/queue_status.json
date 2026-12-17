@@ -1,24 +1,22 @@
 {
-  "started_at": "2026-12-17T07:20:00+00:00",
-  "run_id": "49999610253",
-  "state": "stopped_deadline",
-  "shows_pending": 489,
-  "episodes_pending_at_start": 5708,
-  "filled": 12,
-  "failed": 60,
-  "remaining": 5636,
+  "started_at": "2026-12-17T08:21:57+00:00",
+  "run_id": "50009165274",
+  "state": "running",
+  "shows_pending": 486,
+  "episodes_pending_at_start": 5636,
+  "filled": 0,
+  "failed": 15,
+  "remaining": 5621,
   "current_show": {
-    "title": "HOTEL INHUMANS",
-    "tmdb_tv": 276288,
-    "plan": "plans/crunchyroll/hotel-inhumans.json"
+    "title": "Glass Fleet",
+    "tmdb_tv": 26383,
+    "plan": "plans/crunchyroll/glass-fleet.json"
   },
-  "attempted": 72,
+  "attempted": 15,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "239764 S1E3",
+    "episode": "26383 S1E21",
     "result": "failed",
-    "at": "2026-12-17T08:20:56+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-17T08:20:57+00:00"
+    "at": "2026-12-17T08:36:44+00:00"
+  }
 }
