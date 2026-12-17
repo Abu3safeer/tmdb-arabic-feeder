@@ -99219,6 +99219,131 @@
       "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/306121/season/1/episode/6/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/306121-the-drops-of-god?language=ar-SA title='ترجمة مسلسل تلفزيوني - The Drops of God — The Movie Database (TMDB)' h2='The Drops of God' forms=['search_form']\")",
       "updated_at": "2026-12-17T03:58:47+00:00",
       "permanent": true
+    },
+    "26383:1:4:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/26383/season/1/episode/4/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/26383-glass-fleet?language=ar-SA title='ترجمة مسلسل تلفزيوني - Glass Fleet — The Movie Database (TMDB)' h2='Glass Fleet' forms=['search_form']\")",
+      "updated_at": "2026-12-17T03:59:50+00:00",
+      "permanent": true
+    },
+    "26383:1:5:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/26383/season/1/episode/5/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/26383-glass-fleet?language=ar-SA title='ترجمة مسلسل تلفزيوني - Glass Fleet — The Movie Database (TMDB)' h2='Glass Fleet' forms=['search_form']\")",
+      "updated_at": "2026-12-17T04:00:50+00:00",
+      "permanent": true
+    },
+    "26383:1:6:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/26383/season/1/episode/6/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/26383-glass-fleet?language=ar-SA title='ترجمة مسلسل تلفزيوني - Glass Fleet — The Movie Database (TMDB)' h2='Glass Fleet' forms=['search_form']\")",
+      "updated_at": "2026-12-17T04:01:50+00:00",
+      "permanent": true
+    },
+    "99779:1:4:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-17T04:01:55+00:00"
+    },
+    "99779:1:5:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-17T04:02:04+00:00"
+    },
+    "99779:1:6:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-17T04:02:12+00:00"
+    },
+    "99779:1:7:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-17T04:02:20+00:00"
+    },
+    "99779:1:8:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-17T04:02:28+00:00"
+    },
+    "99779:1:9:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-17T04:02:36+00:00"
+    },
+    "99779:1:10:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-17T04:02:44+00:00"
+    },
+    "99779:1:11:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-17T04:02:52+00:00"
+    },
+    "99779:1:12:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-17T04:03:01+00:00"
+    },
+    "99779:1:13:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-17T04:03:09+00:00"
+    },
+    "61534:1:1:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/61534/season/1/episode/1/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/61534?language=ar-SA title='ترجمة مسلسل تلفزيوني - Love Stage!! — The Movie Database (TMDB)' h2='Love Stage!!' forms=['search_form']\")",
+      "updated_at": "2026-12-17T04:04:08+00:00",
+      "permanent": true
+    },
+    "61534:1:2:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/61534/season/1/episode/2/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/61534?language=ar-SA title='ترجمة مسلسل تلفزيوني - Love Stage!! — The Movie Database (TMDB)' h2='Love Stage!!' forms=['search_form']\")",
+      "updated_at": "2026-12-17T04:05:08+00:00",
+      "permanent": true
     }
   }
 }
