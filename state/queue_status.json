@@ -4,19 +4,19 @@
   "state": "running",
   "shows_pending": 522,
   "episodes_pending_at_start": 6183,
-  "filled": 0,
-  "failed": 45,
-  "remaining": 6138,
+  "filled": 8,
+  "failed": 52,
+  "remaining": 6123,
   "current_show": {
-    "title": "My One-Hit Kill Sister",
-    "tmdb_tv": 194829,
-    "plan": "plans/crunchyroll/my-one-hit-kill-sister.json"
+    "title": "I Left my A-Rank Party to Help My Former Students Reach the Dungeon Depths!",
+    "tmdb_tv": 270487,
+    "plan": "plans/crunchyroll/i-left-my-a-rank-party-to-help-my-former-students-reach-the-dungeon-depths.json"
   },
-  "attempted": 45,
+  "attempted": 60,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "194829 S1E5",
-    "result": "failed",
-    "at": "2026-12-17T00:53:15+00:00"
+    "episode": "270487 S1E22",
+    "result": "filled",
+    "at": "2026-12-17T01:01:16+00:00"
   }
 }
