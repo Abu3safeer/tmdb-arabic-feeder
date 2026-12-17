@@ -1,25 +1,23 @@
 {
-  "started_at": "2026-12-17T01:58:01+00:00",
-  "run_id": "49955064302",
-  "state": "stopped_deadline",
-  "shows_pending": 1502,
-  "episodes_pending_at_start": 16331,
-  "filled": 33,
-  "failed": 57,
-  "remaining": 16241,
+  "started_at": "2026-12-17T03:00:05+00:00",
+  "run_id": "49963770989",
+  "state": "running",
+  "shows_pending": 1498,
+  "episodes_pending_at_start": 16241,
+  "filled": 0,
+  "failed": 15,
+  "remaining": 16226,
   "current_show": {
-    "title": "Crash Course in Romance",
-    "tmdb_tv": 202318,
-    "plan": "plans/netflix/crash-course-in-romance-81649877.json",
+    "title": "Norsemen",
+    "tmdb_tv": 68126,
+    "plan": "plans/netflix/norsemen-80180182.json",
     "title_ar": ""
   },
-  "attempted": 90,
+  "attempted": 15,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "86640 S1E3",
+    "episode": "68126 S3E6",
     "result": "failed",
-    "at": "2026-12-17T02:58:53+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-17T02:58:59+00:00"
+    "at": "2026-12-17T03:15:00+00:00"
+  }
 }
