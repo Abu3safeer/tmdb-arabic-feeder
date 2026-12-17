@@ -4,20 +4,20 @@
   "state": "running",
   "shows_pending": 1467,
   "episodes_pending_at_start": 15548,
-  "filled": 0,
-  "failed": 45,
-  "remaining": 15503,
+  "filled": 7,
+  "failed": 53,
+  "remaining": 15488,
   "current_show": {
-    "title": "Kakegurui",
-    "tmdb_tv": 76409,
-    "plan": "plans/netflix/kakegurui-80233218.json",
+    "title": "Sold Out on You",
+    "tmdb_tv": 287011,
+    "plan": "plans/netflix/sold-out-on-you-82175564.json",
     "title_ar": ""
   },
-  "attempted": 45,
+  "attempted": 60,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "76409 S1E8",
-    "result": "failed",
-    "at": "2026-12-17T11:57:12+00:00"
+    "episode": "287011 S1E7",
+    "result": "filled",
+    "at": "2026-12-17T12:06:06+00:00"
   }
 }
