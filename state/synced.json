@@ -98897,6 +98897,13 @@
       "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/26383/season/1/episode/2/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/26383-glass-fleet?language=ar-SA title='ترجمة مسلسل تلفزيوني - Glass Fleet — The Movie Database (TMDB)' h2='Glass Fleet' forms=['search_form']\")",
       "updated_at": "2026-12-17T03:12:02+00:00",
       "permanent": true
+    },
+    "26383:1:3:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/26383/season/1/episode/3/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/26383-glass-fleet?language=ar-SA title='ترجمة مسلسل تلفزيوني - Glass Fleet — The Movie Database (TMDB)' h2='Glass Fleet' forms=['search_form']\")",
+      "updated_at": "2026-12-17T03:13:18+00:00",
+      "permanent": true
     }
   }
 }

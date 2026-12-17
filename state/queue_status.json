@@ -1,22 +1,24 @@
 {
   "started_at": "2026-12-17T02:12:34+00:00",
   "run_id": "49957152809",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 510,
   "episodes_pending_at_start": 6052,
   "filled": 0,
-  "failed": 60,
-  "remaining": 5992,
+  "failed": 61,
+  "remaining": 5991,
   "current_show": {
-    "title": "Glass Fleet",
-    "tmdb_tv": 26383,
-    "plan": "plans/crunchyroll/glass-fleet.json"
+    "title": "Noblesse",
+    "tmdb_tv": 99779,
+    "plan": "plans/crunchyroll/noblesse.json"
   },
-  "attempted": 60,
+  "attempted": 61,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "26383 S1E2",
+    "episode": "26383 S1E3",
     "result": "failed",
-    "at": "2026-12-17T03:12:02+00:00"
-  }
+    "at": "2026-12-17T03:13:18+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-17T03:13:18+00:00"
 }
