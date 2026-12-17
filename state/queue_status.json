@@ -1,24 +1,22 @@
 {
-  "started_at": "2026-12-17T00:08:47+00:00",
-  "run_id": "49938278518",
-  "state": "stopped_deadline",
-  "shows_pending": 522,
-  "episodes_pending_at_start": 6183,
-  "filled": 10,
-  "failed": 60,
-  "remaining": 6113,
+  "started_at": "2026-12-17T01:10:46+00:00",
+  "run_id": "49948085904",
+  "state": "running",
+  "shows_pending": 517,
+  "episodes_pending_at_start": 6113,
+  "filled": 0,
+  "failed": 15,
+  "remaining": 6098,
   "current_show": {
-    "title": "KING's RAID: Successors of the Will",
-    "tmdb_tv": 102871,
-    "plan": "plans/crunchyroll/kings-raid-successors-of-the-will.json"
+    "title": "Hakuoki ~Demon of the Fleeting Blossom~",
+    "tmdb_tv": 44318,
+    "plan": "plans/crunchyroll/hakuoki-demon-of-the-fleeting-blossom.json"
   },
-  "attempted": 70,
+  "attempted": 15,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "102871 S1E2",
+    "episode": "44318 S3E2",
     "result": "failed",
-    "at": "2026-12-17T01:09:38+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-17T01:09:42+00:00"
+    "at": "2026-12-17T01:25:43+00:00"
+  }
 }
