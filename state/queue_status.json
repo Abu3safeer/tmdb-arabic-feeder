@@ -1,22 +1,24 @@
 {
   "started_at": "2026-12-17T07:20:00+00:00",
   "run_id": "49999610253",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 489,
   "episodes_pending_at_start": 5708,
-  "filled": 6,
-  "failed": 54,
-  "remaining": 5648,
+  "filled": 12,
+  "failed": 60,
+  "remaining": 5636,
   "current_show": {
-    "title": "The Most Notorious \"Talker\" Runs the World’s Greatest Clan",
-    "tmdb_tv": 258580,
-    "plan": "plans/crunchyroll/the-most-notorious-talker-runs-the-worlds-greatest-clan.json"
+    "title": "HOTEL INHUMANS",
+    "tmdb_tv": 276288,
+    "plan": "plans/crunchyroll/hotel-inhumans.json"
   },
-  "attempted": 60,
+  "attempted": 72,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "258580 S1E6",
-    "result": "filled",
-    "at": "2026-12-17T08:13:57+00:00"
-  }
+    "episode": "239764 S1E3",
+    "result": "failed",
+    "at": "2026-12-17T08:20:56+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-17T08:20:57+00:00"
 }
