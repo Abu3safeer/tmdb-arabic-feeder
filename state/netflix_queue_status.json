@@ -1,23 +1,25 @@
 {
   "started_at": "2026-12-17T04:01:49+00:00",
   "run_id": "49972216239",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 1493,
   "episodes_pending_at_start": 16166,
-  "filled": 0,
+  "filled": 2,
   "failed": 60,
-  "remaining": 16106,
+  "remaining": 16104,
   "current_show": {
-    "title": "Behind Her Eyes",
-    "tmdb_tv": 97173,
-    "plan": "plans/netflix/behind-her-eyes-80244630.json",
+    "title": "The Tailor",
+    "tmdb_tv": 214079,
+    "plan": "plans/netflix/the-tailor-81590491.json",
     "title_ar": ""
   },
-  "attempted": 60,
+  "attempted": 62,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "97173 S1E3",
-    "result": "failed",
-    "at": "2026-12-17T05:01:20+00:00"
-  }
+    "episode": "214079 S1E2",
+    "result": "filled",
+    "at": "2026-12-17T05:01:50+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-17T05:01:53+00:00"
 }
