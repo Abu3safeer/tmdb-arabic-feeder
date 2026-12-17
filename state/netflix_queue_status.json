@@ -1,25 +1,23 @@
 {
-  "started_at": "2026-12-17T03:00:05+00:00",
-  "run_id": "49963770989",
-  "state": "stopped_deadline",
-  "shows_pending": 1498,
-  "episodes_pending_at_start": 16241,
-  "filled": 16,
-  "failed": 59,
-  "remaining": 16166,
+  "started_at": "2026-12-17T04:01:49+00:00",
+  "run_id": "49972216239",
+  "state": "running",
+  "shows_pending": 1493,
+  "episodes_pending_at_start": 16166,
+  "filled": 0,
+  "failed": 15,
+  "remaining": 16151,
   "current_show": {
-    "title": "Good Morning Call",
-    "tmdb_tv": 65693,
-    "plan": "plans/netflix/good-morning-call-80092878.json",
+    "title": "SWORDGAI The Animation",
+    "tmdb_tv": 78239,
+    "plan": "plans/netflix/swordgai-the-animation-80175350.json",
     "title_ar": ""
   },
-  "attempted": 75,
+  "attempted": 15,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "99491 S1E3",
+    "episode": "78239 S2E2",
     "result": "failed",
-    "at": "2026-12-17T04:00:37+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-17T04:00:43+00:00"
+    "at": "2026-12-17T04:16:48+00:00"
+  }
 }
