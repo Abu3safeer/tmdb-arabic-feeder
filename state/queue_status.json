@@ -1,24 +1,22 @@
 {
-  "started_at": "2026-12-16T23:07:33+00:00",
-  "run_id": "49928032184",
-  "state": "stopped_deadline",
-  "shows_pending": 523,
-  "episodes_pending_at_start": 6256,
-  "filled": 14,
-  "failed": 59,
-  "remaining": 6183,
+  "started_at": "2026-12-17T00:08:47+00:00",
+  "run_id": "49938278518",
+  "state": "running",
+  "shows_pending": 522,
+  "episodes_pending_at_start": 6183,
+  "filled": 0,
+  "failed": 15,
+  "remaining": 6168,
   "current_show": {
-    "title": "I Left my A-Rank Party to Help My Former Students Reach the Dungeon Depths!",
-    "tmdb_tv": 270487,
-    "plan": "plans/crunchyroll/i-left-my-a-rank-party-to-help-my-former-students-reach-the-dungeon-depths.json"
+    "title": "Once Upon a Witch's Death",
+    "tmdb_tv": 258055,
+    "plan": "plans/crunchyroll/once-upon-a-witchs-death.json"
   },
-  "attempted": 73,
+  "attempted": 15,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "270487 S1E14",
-    "result": "filled",
-    "at": "2026-12-17T00:07:33+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-17T00:07:36+00:00"
+    "episode": "258055 S1E10",
+    "result": "failed",
+    "at": "2026-12-17T00:23:40+00:00"
+  }
 }
