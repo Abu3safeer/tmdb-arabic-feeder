@@ -1,23 +1,25 @@
 {
   "started_at": "2026-12-17T08:08:15+00:00",
   "run_id": "50006724988",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 1476,
   "episodes_pending_at_start": 15779,
   "filled": 36,
-  "failed": 54,
-  "remaining": 15689,
+  "failed": 56,
+  "remaining": 15687,
   "current_show": {
-    "title": "Welcome to Eden",
-    "tmdb_tv": 128010,
-    "plan": "plans/netflix/welcome-to-eden-81211710.json",
+    "title": "Samurai Rabbit: The Usagi Chronicles",
+    "tmdb_tv": 195926,
+    "plan": "plans/netflix/samurai-rabbit-the-usagi-chronicles-81038163.json",
     "title_ar": ""
   },
-  "attempted": 90,
+  "attempted": 92,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "128010 S1E1",
+    "episode": "128010 S1E3",
     "result": "failed",
-    "at": "2026-12-17T09:06:52+00:00"
-  }
+    "at": "2026-12-17T09:08:57+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-17T09:08:57+00:00"
 }

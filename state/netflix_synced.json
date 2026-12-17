@@ -122543,6 +122543,20 @@
       "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/128010/season/1/episode/1/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/128010-bienvenidos-a-eden?language=ar-SA title='ترجمة مسلسل تلفزيوني - Welcome to Eden — The Movie Database (TMDB)' h2='Welcome to Eden' forms=['search_form']\")",
       "updated_at": "2026-12-17T09:06:52+00:00",
       "permanent": true
+    },
+    "128010:1:2:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/128010/season/1/episode/2/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/128010-bienvenidos-a-eden?language=ar-SA title='ترجمة مسلسل تلفزيوني - Welcome to Eden — The Movie Database (TMDB)' h2='Welcome to Eden' forms=['search_form']\")",
+      "updated_at": "2026-12-17T09:07:57+00:00",
+      "permanent": true
+    },
+    "128010:1:3:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/128010/season/1/episode/3/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/128010-bienvenidos-a-eden?language=ar-SA title='ترجمة مسلسل تلفزيوني - Welcome to Eden — The Movie Database (TMDB)' h2='Welcome to Eden' forms=['search_form']\")",
+      "updated_at": "2026-12-17T09:08:57+00:00",
+      "permanent": true
     }
   }
 }
