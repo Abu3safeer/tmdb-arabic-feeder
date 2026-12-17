@@ -1,24 +1,22 @@
 {
-  "started_at": "2026-12-17T05:16:50+00:00",
-  "run_id": "49982271336",
-  "state": "stopped_deadline",
-  "shows_pending": 500,
-  "episodes_pending_at_start": 5860,
-  "filled": 12,
-  "failed": 60,
-  "remaining": 5788,
+  "started_at": "2026-12-17T06:18:32+00:00",
+  "run_id": "49990704470",
+  "state": "running",
+  "shows_pending": 493,
+  "episodes_pending_at_start": 5788,
+  "filled": 0,
+  "failed": 15,
+  "remaining": 5773,
   "current_show": {
-    "title": "Blue Reflection Ray",
-    "tmdb_tv": 118610,
-    "plan": "plans/crunchyroll/blue-reflection-ray.json"
+    "title": "The Drops of God",
+    "tmdb_tv": 306121,
+    "plan": "plans/crunchyroll/the-drops-of-god.json"
   },
-  "attempted": 72,
+  "attempted": 15,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "118610 S1E2",
+    "episode": "306121 S1E15",
     "result": "failed",
-    "at": "2026-12-17T06:17:28+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-17T06:17:31+00:00"
+    "at": "2026-12-17T06:33:23+00:00"
+  }
 }
