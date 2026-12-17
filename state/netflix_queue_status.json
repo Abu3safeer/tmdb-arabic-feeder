@@ -4,20 +4,20 @@
   "state": "running",
   "shows_pending": 1514,
   "episodes_pending_at_start": 16441,
-  "filled": 3,
+  "filled": 18,
   "failed": 42,
-  "remaining": 16396,
+  "remaining": 16381,
   "current_show": {
-    "title": "Dracula",
-    "tmdb_tv": 86850,
-    "plan": "plans/netflix/dracula-80997687.json",
+    "title": "You Are My Spring",
+    "tmdb_tv": 126698,
+    "plan": "plans/netflix/you-are-my-spring-81473201.json",
     "title_ar": ""
   },
-  "attempted": 45,
+  "attempted": 60,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "86850 S1E3",
+    "episode": "126698 S1E13",
     "result": "filled",
-    "at": "2026-12-17T01:38:07+00:00"
+    "at": "2026-12-17T01:40:14+00:00"
   }
 }
