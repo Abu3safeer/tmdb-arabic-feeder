@@ -1,24 +1,22 @@
 {
-  "started_at": "2026-12-17T02:12:34+00:00",
-  "run_id": "49957152809",
-  "state": "stopped_deadline",
-  "shows_pending": 510,
-  "episodes_pending_at_start": 6052,
+  "started_at": "2026-12-17T03:14:22+00:00",
+  "run_id": "49965783604",
+  "state": "running",
+  "shows_pending": 505,
+  "episodes_pending_at_start": 5991,
   "filled": 0,
-  "failed": 61,
-  "remaining": 5991,
+  "failed": 15,
+  "remaining": 5976,
   "current_show": {
-    "title": "Noblesse",
-    "tmdb_tv": 99779,
-    "plan": "plans/crunchyroll/noblesse.json"
+    "title": "Technoroid OVERMIND",
+    "tmdb_tv": 137811,
+    "plan": "plans/crunchyroll/technoroid-overmind.json"
   },
-  "attempted": 61,
+  "attempted": 15,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "26383 S1E3",
+    "episode": "137811 S1E12",
     "result": "failed",
-    "at": "2026-12-17T03:13:18+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-17T03:13:18+00:00"
+    "at": "2026-12-17T03:29:15+00:00"
+  }
 }
