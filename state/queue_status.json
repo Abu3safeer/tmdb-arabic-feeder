@@ -1,22 +1,24 @@
 {
   "started_at": "2026-12-17T08:21:57+00:00",
   "run_id": "50009165274",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 486,
   "episodes_pending_at_start": 5636,
   "filled": 23,
-  "failed": 52,
-  "remaining": 5561,
+  "failed": 58,
+  "remaining": 5555,
   "current_show": {
-    "title": "D4DJ",
-    "tmdb_tv": 102655,
-    "plan": "plans/crunchyroll/d4dj.json"
+    "title": "given",
+    "tmdb_tv": 88040,
+    "plan": "plans/crunchyroll/given.json"
   },
-  "attempted": 75,
+  "attempted": 81,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "102655 S1E2",
+    "episode": "88040 S1E2",
     "result": "failed",
-    "at": "2026-12-17T09:16:26+00:00"
-  }
+    "at": "2026-12-17T09:22:18+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-17T09:22:21+00:00"
 }
