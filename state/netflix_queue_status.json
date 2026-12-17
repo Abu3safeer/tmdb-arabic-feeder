@@ -1,23 +1,25 @@
 {
   "started_at": "2026-12-17T05:02:42+00:00",
   "run_id": "49980326692",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 1492,
   "episodes_pending_at_start": 16104,
-  "filled": 20,
-  "failed": 55,
-  "remaining": 16029,
+  "filled": 21,
+  "failed": 59,
+  "remaining": 16024,
   "current_show": {
-    "title": "The Tailor",
-    "tmdb_tv": 214079,
-    "plan": "plans/netflix/the-tailor-81590491.json",
+    "title": "That Winter, the Wind Blows",
+    "tmdb_tv": 47091,
+    "plan": "plans/netflix/that-winter-the-wind-blows-70296735.json",
     "title_ar": ""
   },
-  "attempted": 75,
+  "attempted": 80,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "214079 S3E7",
-    "result": "filled",
-    "at": "2026-12-17T05:59:31+00:00"
-  }
+    "episode": "47091 S1E1",
+    "result": "failed",
+    "at": "2026-12-17T06:03:35+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-17T06:03:38+00:00"
 }
