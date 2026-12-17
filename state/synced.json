@@ -97976,6 +97976,80 @@
       ],
       "locked": [],
       "updated_at": "2026-12-17T01:01:16+00:00"
+    },
+    "270487:1:23:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-17T01:01:39+00:00"
+    },
+    "270487:1:24:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "name",
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-17T01:01:47+00:00"
+    },
+    "230697:1:1:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/230697/season/1/episode/1/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/230697?language=ar-SA title='ترجمة مسلسل تلفزيوني - Love Is Indivisible by Twins — The Movie Database (TMDB)' h2='Love Is Indivisible by Twins' forms=['search_form']\")",
+      "updated_at": "2026-12-17T01:02:47+00:00",
+      "permanent": true
+    },
+    "230697:1:2:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/230697/season/1/episode/2/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/230697?language=ar-SA title='ترجمة مسلسل تلفزيوني - Love Is Indivisible by Twins — The Movie Database (TMDB)' h2='Love Is Indivisible by Twins' forms=['search_form']\")",
+      "updated_at": "2026-12-17T01:03:46+00:00",
+      "permanent": true
+    },
+    "230697:1:3:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/230697/season/1/episode/3/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/230697?language=ar-SA title='ترجمة مسلسل تلفزيوني - Love Is Indivisible by Twins — The Movie Database (TMDB)' h2='Love Is Indivisible by Twins' forms=['search_form']\")",
+      "updated_at": "2026-12-17T01:04:46+00:00",
+      "permanent": true
+    },
+    "137811:1:1:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/137811/season/1/episode/1/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/137811?language=ar-SA title='ترجمة مسلسل تلفزيوني - Technoroid OVERMIND — The Movie Database (TMDB)' h2='Technoroid OVERMIND' forms=['search_form']\")",
+      "updated_at": "2026-12-17T01:05:43+00:00",
+      "permanent": true
+    },
+    "137811:1:2:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/137811/season/1/episode/2/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/137811?language=ar-SA title='ترجمة مسلسل تلفزيوني - Technoroid OVERMIND — The Movie Database (TMDB)' h2='Technoroid OVERMIND' forms=['search_form']\")",
+      "updated_at": "2026-12-17T01:06:42+00:00",
+      "permanent": true
+    },
+    "137811:1:3:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/137811/season/1/episode/3/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/137811?language=ar-SA title='ترجمة مسلسل تلفزيوني - Technoroid OVERMIND — The Movie Database (TMDB)' h2='Technoroid OVERMIND' forms=['search_form']\")",
+      "updated_at": "2026-12-17T01:07:42+00:00",
+      "permanent": true
+    },
+    "102871:1:1:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound('https://www.themoviedb.org/tv/102871/season/1/episode/1/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/102871?language=ar-SA title=\"ترجمة مسلسل تلفزيوني - King\\'s Raid: Successors of the Will — The Movie Database \" h2=\"King\\'s Raid: Successors of the Will\" forms=[\\'search_form\\']')",
+      "updated_at": "2026-12-17T01:08:39+00:00",
+      "permanent": true
+    },
+    "102871:1:2:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound('https://www.themoviedb.org/tv/102871/season/1/episode/2/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/102871?language=ar-SA title=\"ترجمة مسلسل تلفزيوني - King\\'s Raid: Successors of the Will — The Movie Database \" h2=\"King\\'s Raid: Successors of the Will\" forms=[\\'search_form\\']')",
+      "updated_at": "2026-12-17T01:09:38+00:00",
+      "permanent": true
     }
   }
 }
