@@ -4,20 +4,20 @@
   "state": "running",
   "shows_pending": 1487,
   "episodes_pending_at_start": 15933,
-  "filled": 51,
-  "failed": 39,
-  "remaining": 15843,
+  "filled": 60,
+  "failed": 45,
+  "remaining": 15828,
   "current_show": {
-    "title": "Ethos",
-    "tmdb_tv": 112745,
-    "plan": "plans/netflix/ethos-81106900.json",
+    "title": "Iron Family",
+    "tmdb_tv": 250385,
+    "plan": "plans/netflix/iron-family-81919984.json",
     "title_ar": ""
   },
-  "attempted": 90,
+  "attempted": 105,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "112745 S2E3",
+    "episode": "250385 S1E8",
     "result": "filled",
-    "at": "2026-12-17T07:51:21+00:00"
+    "at": "2026-12-17T07:58:26+00:00"
   }
 }
