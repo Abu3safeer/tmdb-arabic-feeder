@@ -1,22 +1,24 @@
 {
   "started_at": "2026-12-17T09:23:24+00:00",
   "run_id": "50019743535",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 479,
   "episodes_pending_at_start": 5555,
-  "filled": 4,
-  "failed": 56,
-  "remaining": 5495,
+  "filled": 12,
+  "failed": 59,
+  "remaining": 5484,
   "current_show": {
-    "title": "Detectives These Days Are Crazy!",
-    "tmdb_tv": 262377,
-    "plan": "plans/crunchyroll/detectives-these-days-are-crazy.json"
+    "title": "Junji Ito Collection",
+    "tmdb_tv": 75775,
+    "plan": "plans/crunchyroll/junji-ito-collection.json"
   },
-  "attempted": 60,
+  "attempted": 71,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "262377 S1E4",
-    "result": "filled",
-    "at": "2026-12-17T10:19:19+00:00"
-  }
+    "episode": "93649 S1E3",
+    "result": "failed",
+    "at": "2026-12-17T10:23:41+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-17T10:23:42+00:00"
 }
