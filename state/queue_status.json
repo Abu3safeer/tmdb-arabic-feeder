@@ -1,22 +1,24 @@
 {
   "started_at": "2026-12-17T03:14:22+00:00",
   "run_id": "49965783604",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 505,
   "episodes_pending_at_start": 5991,
   "filled": 10,
-  "failed": 50,
-  "remaining": 5931,
+  "failed": 60,
+  "remaining": 5921,
   "current_show": {
-    "title": "Love Stage!!",
-    "tmdb_tv": 61534,
-    "plan": "plans/crunchyroll/love-stage.json"
+    "title": "Healer Girl",
+    "tmdb_tv": 124572,
+    "plan": "plans/crunchyroll/healer-girl.json"
   },
-  "attempted": 60,
+  "attempted": 70,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "61534 S1E2",
+    "episode": "122287 S1E3",
     "result": "failed",
-    "at": "2026-12-17T04:05:08+00:00"
-  }
+    "at": "2026-12-17T04:15:14+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-17T04:15:14+00:00"
 }
