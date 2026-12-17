@@ -4,20 +4,20 @@
   "state": "running",
   "shows_pending": 1492,
   "episodes_pending_at_start": 16104,
-  "filled": 5,
+  "filled": 20,
   "failed": 55,
-  "remaining": 16044,
+  "remaining": 16029,
   "current_show": {
     "title": "The Tailor",
     "tmdb_tv": 214079,
     "plan": "plans/netflix/the-tailor-81590491.json",
     "title_ar": ""
   },
-  "attempted": 60,
+  "attempted": 75,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "214079 S1E7",
+    "episode": "214079 S3E7",
     "result": "filled",
-    "at": "2026-12-17T05:57:19+00:00"
+    "at": "2026-12-17T05:59:31+00:00"
   }
 }
