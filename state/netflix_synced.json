@@ -117663,6 +117663,44 @@
       ],
       "locked": [],
       "updated_at": "2026-12-17T01:54:25+00:00"
+    },
+    "37636:1:18:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-17T01:54:36+00:00"
+    },
+    "37636:1:19:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-17T01:54:44+00:00"
+    },
+    "37636:1:20:ar-SA": {
+      "status": "filled",
+      "filled": [
+        "overview"
+      ],
+      "locked": [],
+      "updated_at": "2026-12-17T01:54:53+00:00"
+    },
+    "76305:1:1:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/76305/season/1/episode/1/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/76305-somebody-feed-phil?language=ar-SA title='ترجمة مسلسل تلفزيوني - Somebody Feed Phil — The Movie Database (TMDB)' h2='Somebody Feed Phil' forms=['search_form']\")",
+      "updated_at": "2026-12-17T01:55:53+00:00",
+      "permanent": true
+    },
+    "76305:1:2:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/76305/season/1/episode/2/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/76305-somebody-feed-phil?language=ar-SA title='ترجمة مسلسل تلفزيوني - Somebody Feed Phil — The Movie Database (TMDB)' h2='Somebody Feed Phil' forms=['search_form']\")",
+      "updated_at": "2026-12-17T01:56:52+00:00",
+      "permanent": true
     }
   }
 }

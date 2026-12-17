@@ -1,23 +1,25 @@
 {
   "started_at": "2026-12-17T00:56:02+00:00",
   "run_id": "49945838253",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 1514,
   "episodes_pending_at_start": 16441,
-  "filled": 54,
-  "failed": 51,
-  "remaining": 16336,
+  "filled": 57,
+  "failed": 53,
+  "remaining": 16331,
   "current_show": {
-    "title": "Secret Garden",
-    "tmdb_tv": 37636,
-    "plan": "plans/netflix/secret-garden-70215459.json",
+    "title": "Somebody Feed Phil",
+    "tmdb_tv": 76305,
+    "plan": "plans/netflix/somebody-feed-phil-80146601.json",
     "title_ar": ""
   },
-  "attempted": 105,
+  "attempted": 110,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "37636 S1E17",
-    "result": "filled",
-    "at": "2026-12-17T01:54:26+00:00"
-  }
+    "episode": "76305 S1E2",
+    "result": "failed",
+    "at": "2026-12-17T01:56:53+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-17T01:56:56+00:00"
 }
