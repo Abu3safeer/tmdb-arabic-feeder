@@ -4,20 +4,20 @@
   "state": "running",
   "shows_pending": 1502,
   "episodes_pending_at_start": 16331,
-  "filled": 16,
-  "failed": 44,
-  "remaining": 16271,
+  "filled": 27,
+  "failed": 48,
+  "remaining": 16256,
   "current_show": {
-    "title": "Our Beloved Summer",
-    "tmdb_tv": 135897,
-    "plan": "plans/netflix/our-beloved-summer-81486372.json",
+    "title": "Lockwood & Co.",
+    "tmdb_tv": 213241,
+    "plan": "plans/netflix/lockwood-and-co-81116060.json",
     "title_ar": ""
   },
-  "attempted": 60,
+  "attempted": 75,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "135897 S1E2",
-    "result": "failed",
-    "at": "2026-12-17T02:43:35+00:00"
+    "episode": "213241 S1E2",
+    "result": "filled",
+    "at": "2026-12-17T02:49:10+00:00"
   }
 }
