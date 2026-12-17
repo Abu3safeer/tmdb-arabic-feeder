@@ -99834,6 +99834,13 @@
       "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/72502/season/1/episode/2/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/72502?language=ar-SA title='ترجمة مسلسل تلفزيوني - AHO-GIRL — The Movie Database (TMDB)' h2='AHO-GIRL' forms=['search_form']\")",
       "updated_at": "2026-12-17T05:14:40+00:00",
       "permanent": true
+    },
+    "72502:1:3:ar-SA": {
+      "failures": 3,
+      "status": "failed",
+      "error": "FieldsNotFound(\"https://www.themoviedb.org/tv/72502/season/1/episode/3/edit?active_nav_item=primary_facts&language=ar-SA :: url=https://www.themoviedb.org/translate/tv/72502?language=ar-SA title='ترجمة مسلسل تلفزيوني - AHO-GIRL — The Movie Database (TMDB)' h2='AHO-GIRL' forms=['search_form']\")",
+      "updated_at": "2026-12-17T05:15:57+00:00",
+      "permanent": true
     }
   }
 }
