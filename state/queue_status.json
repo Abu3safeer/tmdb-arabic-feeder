@@ -1,22 +1,24 @@
 {
   "started_at": "2026-12-17T05:16:50+00:00",
   "run_id": "49982271336",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 500,
   "episodes_pending_at_start": 5860,
-  "filled": 2,
-  "failed": 58,
-  "remaining": 5800,
+  "filled": 12,
+  "failed": 60,
+  "remaining": 5788,
   "current_show": {
-    "title": "SHIBOYUGI: Playing Death Games to Put Food on the Table",
-    "tmdb_tv": 263330,
-    "plan": "plans/crunchyroll/shiboyugi-playing-death-games-to-put-food-on-the-table.json"
+    "title": "Blue Reflection Ray",
+    "tmdb_tv": 118610,
+    "plan": "plans/crunchyroll/blue-reflection-ray.json"
   },
-  "attempted": 60,
+  "attempted": 72,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "263330 S1E2",
-    "result": "filled",
-    "at": "2026-12-17T06:13:58+00:00"
-  }
+    "episode": "118610 S1E2",
+    "result": "failed",
+    "at": "2026-12-17T06:17:28+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-17T06:17:31+00:00"
 }
