@@ -4,20 +4,20 @@
   "state": "running",
   "shows_pending": 1502,
   "episodes_pending_at_start": 16331,
-  "filled": 27,
-  "failed": 48,
-  "remaining": 16256,
+  "filled": 33,
+  "failed": 57,
+  "remaining": 16241,
   "current_show": {
-    "title": "Lockwood & Co.",
-    "tmdb_tv": 213241,
-    "plan": "plans/netflix/lockwood-and-co-81116060.json",
+    "title": "Possessed",
+    "tmdb_tv": 86640,
+    "plan": "plans/netflix/possessed-81087764.json",
     "title_ar": ""
   },
-  "attempted": 75,
+  "attempted": 90,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "213241 S1E2",
-    "result": "filled",
-    "at": "2026-12-17T02:49:10+00:00"
+    "episode": "86640 S1E3",
+    "result": "failed",
+    "at": "2026-12-17T02:58:53+00:00"
   }
 }
