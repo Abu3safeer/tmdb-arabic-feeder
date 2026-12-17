@@ -1,16 +1,16 @@
 {
   "started_at": "2026-12-17T01:58:01+00:00",
   "run_id": "49955064302",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 1502,
   "episodes_pending_at_start": 16331,
   "filled": 33,
   "failed": 57,
   "remaining": 16241,
   "current_show": {
-    "title": "Possessed",
-    "tmdb_tv": 86640,
-    "plan": "plans/netflix/possessed-81087764.json",
+    "title": "Crash Course in Romance",
+    "tmdb_tv": 202318,
+    "plan": "plans/netflix/crash-course-in-romance-81649877.json",
     "title_ar": ""
   },
   "attempted": 90,
@@ -19,5 +19,7 @@
     "episode": "86640 S1E3",
     "result": "failed",
     "at": "2026-12-17T02:58:53+00:00"
-  }
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-17T02:58:59+00:00"
 }
