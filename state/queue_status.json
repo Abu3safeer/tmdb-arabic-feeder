@@ -1,24 +1,22 @@
 {
-  "started_at": "2026-12-17T01:10:46+00:00",
-  "run_id": "49948085904",
-  "state": "stopped_deadline",
-  "shows_pending": 517,
-  "episodes_pending_at_start": 6113,
+  "started_at": "2026-12-17T02:12:34+00:00",
+  "run_id": "49957152809",
+  "state": "running",
+  "shows_pending": 510,
+  "episodes_pending_at_start": 6052,
   "filled": 0,
-  "failed": 61,
-  "remaining": 6052,
+  "failed": 15,
+  "remaining": 6037,
   "current_show": {
-    "title": "The Classroom of a Black Cat and a Witch",
-    "tmdb_tv": 297557,
-    "plan": "plans/crunchyroll/the-classroom-of-a-black-cat-and-a-witch.json"
+    "title": "My One-Hit Kill Sister",
+    "tmdb_tv": 194829,
+    "plan": "plans/crunchyroll/my-one-hit-kill-sister.json"
   },
-  "attempted": 61,
+  "attempted": 15,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "297557 S1E2",
+    "episode": "194829 S1E11",
     "result": "failed",
-    "at": "2026-12-17T02:11:25+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-17T02:11:28+00:00"
+    "at": "2026-12-17T02:27:31+00:00"
+  }
 }
