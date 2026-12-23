@@ -1,0 +1,23 @@
+{
+  "started_at": "2026-12-23T14:56:44+00:00",
+  "shard": "3/7",
+  "run_id": "51361985316",
+  "state": "running",
+  "shows_pending": 104,
+  "episodes_pending_at_start": 1413,
+  "filled": 6,
+  "failed": 0,
+  "remaining": 1398,
+  "current_show": {
+    "title": "Go! Princess Precure",
+    "tmdb_tv": 62569,
+    "plan": "plans/crunchyroll/go-princess-precure.json"
+  },
+  "attempted": 15,
+  "skipped_already_on_tmdb": 0,
+  "last": {
+    "episode": "62569 S1E15",
+    "result": "filled",
+    "at": "2026-12-23T14:58:15+00:00"
+  }
+}
