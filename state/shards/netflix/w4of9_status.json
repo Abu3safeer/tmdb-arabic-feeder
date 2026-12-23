@@ -4,23 +4,25 @@
   "part": 0,
   "split_gen": 1,
   "run_id": "51413217301",
-  "state": "running",
+  "state": "finished",
   "shows_pending": 26,
   "episodes_pending_at_start": 206,
-  "filled": 195,
+  "filled": 206,
   "failed": 0,
-  "remaining": 11,
+  "remaining": 0,
   "current_show": {
-    "title": "AIR: All India Rankers",
-    "tmdb_tv": 312961,
-    "plan": "plans/netflix/air-all-india-rankers-82640275.json",
+    "title": "Beauty and the Bester",
+    "tmdb_tv": 298867,
+    "plan": "plans/netflix/beauty-and-the-bester-81713096.json",
     "title_ar": ""
   },
-  "attempted": 195,
+  "attempted": 206,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "312961 S1E7",
+    "episode": "298867 S1E3",
     "result": "filled",
-    "at": "2026-12-23T19:28:52+00:00"
-  }
+    "at": "2026-12-23T19:30:25+00:00"
+  },
+  "stop_reason": "",
+  "finished_at": "2026-12-23T19:30:29+00:00"
 }
