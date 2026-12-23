@@ -5,19 +5,19 @@
   "state": "running",
   "shows_pending": 7,
   "episodes_pending_at_start": 70,
-  "filled": 15,
+  "filled": 30,
   "failed": 0,
-  "remaining": 55,
+  "remaining": 40,
   "current_show": {
-    "title": "MUTEKING THE Dancing HERO",
-    "tmdb_tv": 121947,
-    "plan": "plans/crunchyroll/muteking-the-dancing-hero.json"
+    "title": "A Certain Scientific Accelerator",
+    "tmdb_tv": 90546,
+    "plan": "plans/crunchyroll/a-certain-scientific-accelerator.json"
   },
-  "attempted": 15,
+  "attempted": 30,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "121947 S1E6",
+    "episode": "90546 S1E9",
     "result": "filled",
-    "at": "2026-12-23T17:24:14+00:00"
+    "at": "2026-12-23T17:26:26+00:00"
   }
 }
