@@ -2,22 +2,24 @@
   "started_at": "2026-12-23T16:19:47+00:00",
   "shard": "3/9",
   "run_id": "51379909541",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 74,
   "episodes_pending_at_start": 970,
-  "filled": 390,
+  "filled": 404,
   "failed": 0,
-  "remaining": 580,
+  "remaining": 566,
   "current_show": {
-    "title": "ETOTAMA",
-    "tmdb_tv": 76494,
-    "plan": "plans/crunchyroll/etotama.json"
+    "title": "Grandpa and Grandma Turn Young Again",
+    "tmdb_tv": 239853,
+    "plan": "plans/crunchyroll/grandpa-and-grandma-turn-young-again.json"
   },
-  "attempted": 390,
+  "attempted": 404,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "76494 S1E7",
+    "episode": "239853 S1E10",
     "result": "filled",
-    "at": "2026-12-23T17:17:43+00:00"
-  }
+    "at": "2026-12-23T17:19:45+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-23T17:19:48+00:00"
 }
