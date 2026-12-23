@@ -4,7 +4,7 @@
   "part": 1,
   "split_gen": 1,
   "run_id": "51413597396",
-  "state": "running",
+  "state": "stopped_split_changed",
   "shows_pending": 44,
   "episodes_pending_at_start": 306,
   "filled": 105,
@@ -22,5 +22,7 @@
     "episode": "218184 S2E4",
     "result": "filled",
     "at": "2026-12-23T19:17:42+00:00"
-  }
+  },
+  "stop_reason": "split_changed",
+  "finished_at": "2026-12-23T19:17:48+00:00"
 }
