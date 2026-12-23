@@ -198,8 +198,9 @@ class Editor:
 
     def __init__(self, ctx, synced, lang="ar-SA", min_delay=3.0, max_delay=3.0, deadline=None,
                  on_save=None, max_episodes=0, synced_path=None, session=None, api=None,
-                 recycle_every=60, max_consecutive=6):
+                 recycle_every=60, max_consecutive=6, state_writer=None):
         self._ctx, self.session, self.api = ctx, session, api
+        self.state_writer = state_writer  # shard workers: save only into their own shard file
         self.synced, self.lang = synced, lang
         self.synced_path = synced_path  # None -> state/synced.json (Crunchyroll); Netflix uses its own file
         self.min_delay, self.max_delay = min_delay, max(max_delay, min_delay)
@@ -342,7 +343,9 @@ class Editor:
                 log.error("FAILED S%sE%s%s: %s", p["s"], p["n"], " (permanent, skipped from now on)" if permanent else "",
                           repr(err)[:300])
             self.synced["episodes"][p["key"]] = rec
-            if self.synced_path:
+            if self.state_writer:
+                self.state_writer(self.synced)
+            elif self.synced_path:
                 save_json(self.synced_path, self.synced)
             else:
                 save_synced(self.synced)

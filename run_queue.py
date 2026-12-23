@@ -23,6 +23,7 @@ from run_plan import plan_items
 
 log = logging.getLogger("sync")
 STATUS = os.path.join(ROOT, "state", "queue_status.json")
+LEGACY_PAUSE = os.path.join(ROOT, "state", "legacy_queue_paused.json")
 
 
 def pending(index, synced):
@@ -55,13 +56,36 @@ def main():
     ap.add_argument("--max-minutes", type=float, default=60)
     ap.add_argument("--commit-every", type=int, default=15)
     ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--shard", type=int, default=0, help="this worker's shard index (0..shards-1)")
+    ap.add_argument("--shards", type=int, default=1, help="number of parallel workers for this platform (1 = classic single queue)")
     a = ap.parse_args()
     setup_logging()
-    synced = load_synced()
+    if a.shards <= 1 and os.path.exists(LEGACY_PAUSE) and not a.dry_run:
+        # the classic single queue is paused while sharded workers run (prevents double writes)
+        log.warning("classic Crunchyroll queue is paused (%s exists) -> exiting without editing", LEGACY_PAUSE)
+        write_outputs(remaining=0, stop="paused", filled=0, progress=0)
+        return
+    from core import shards as sh
+    sharded = a.shards > 1
+    if sharded and not 0 <= a.shard < a.shards:
+        raise SystemExit("--shard must be in 0..%d" % (a.shards - 1))
+    writer = None
+    if sharded:
+        synced = sh.load_merged("crunchyroll")
+        writer = sh.ShardWriter("crunchyroll", a.shard, a.shards)
+        writer.snapshot(synced)
+    else:
+        synced = sh.load_merged("crunchyroll")  # base + shard records, so episodes filled by shards are never redone
     index = load_json(os.path.join(ROOT, a.index), {"shows": []})
     work = pending(index, synced)
+    if sharded:
+        work = [(row, items) for row, items in work if sh.owns(row["tmdb_tv"], a.shard, a.shards)]
     total = sum(len(i) for _, i in work)
-    status = {"started_at": now(), "run_id": os.environ.get("GITHUB_RUN_ID", "local"), "state": "starting",
+    if sharded:
+        global STATUS
+        STATUS = os.path.join(ROOT, sh.shard_status_rel("crunchyroll", a.shard, a.shards))
+    status = {"started_at": now(), "shard": "%d/%d" % (a.shard, a.shards) if sharded else "single",
+              "run_id": os.environ.get("GITHUB_RUN_ID", "local"), "state": "starting",
               "shows_pending": len(work), "episodes_pending_at_start": total, "filled": 0, "failed": 0,
               "remaining": total}
     save_json(STATUS, status)
@@ -74,15 +98,25 @@ def main():
         write_outputs(remaining=total, stop=status["state"], filled=0)
         return
 
+    own_paths = None
+    label = "state: queue"
+    if sharded:
+        own_paths = [sh.shard_synced_rel("crunchyroll", a.shard, a.shards), sh.shard_status_rel("crunchyroll", a.shard, a.shards)]
+        label = "state: queue shard %d/%d" % (a.shard, a.shards)
+
     def checkpoint(msg):
-        refresh_dashboard()
-        gitsync.commit_state(msg)
+        if not sharded:
+            refresh_dashboard()
+        gitsync.commit_state(msg, paths=own_paths)
 
     stop, ed = None, None
     try:
-        stop, ed = run_batches(work, synced, total, status, STATUS, checkpoint, a, "state: queue")
+        stop, ed = run_batches(work, synced, total, status, STATUS, checkpoint, a, label, state_writer=writer)
     finally:  # ALWAYS: final status + dashboard + commit/push, even on crash / cancel
-        remaining = sum(len(i) for _, i in pending(index, synced))
+        left = pending(index, synced)
+        if sharded:
+            left = [(row, items) for row, items in left if sh.owns(row["tmdb_tv"], a.shard, a.shards)]
+        remaining = sum(len(i) for _, i in left)
         status.update(state="stopped_" + stop if stop else "finished", stop_reason=stop or "",
                       filled=ed.filled if ed else 0, failed=ed.failed if ed else 0,
                       remaining=remaining, finished_at=now())

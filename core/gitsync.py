@@ -89,6 +89,7 @@ def _commit_state(message, paths, retries):
             _git("add", "--", p)
     if own:  # the Crunchyroll runner never commits Netflix-owned files
         _git("reset", "-q", "--", *NETFLIX_OWNED)
+        _git("reset", "-q", "--", "state/shards")  # shard workers own their shard files
     if _git("diff", "--cached", "--quiet").returncode != 0:
         r = _git("commit", "-q", "-m", message + " [skip ci]")
         if r.returncode != 0:

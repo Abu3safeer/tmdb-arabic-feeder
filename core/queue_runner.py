@@ -43,7 +43,7 @@ def _sigterm(*_):
 
 
 def run_batches(work, synced, total, status, status_path, checkpoint, a, label, synced_path=None,
-                max_episodes=0, show_extra=None):
+                max_episodes=0, show_extra=None, state_writer=None):
     """Returns (stop_reason | None, editor | None). checkpoint(msg) = refresh dashboard + commit/push."""
     from playwright.sync_api import sync_playwright
     try:
@@ -87,7 +87,7 @@ def run_batches(work, synced, total, status, status_path, checkpoint, a, label, 
                     save_json(status_path, status)
                     ed = Editor(None, synced, min_delay=a.min_delay, max_delay=a.max_delay, deadline=deadline,
                                 on_save=on_save, max_episodes=max_episodes, synced_path=synced_path,
-                                session=sess, api=api_client())
+                                session=sess, api=api_client(), state_writer=state_writer)
                     holder["ed"] = ed
                     start_watchdog(lambda: holder["ed"], on_hang)
                     for row, items in work:
