@@ -4,23 +4,25 @@
   "part": 0,
   "split_gen": 1,
   "run_id": "51413264883",
-  "state": "running",
+  "state": "finished",
   "shows_pending": 14,
   "episodes_pending_at_start": 128,
-  "filled": 120,
+  "filled": 128,
   "failed": 0,
-  "remaining": 8,
+  "remaining": 0,
   "current_show": {
-    "title": "Holiday Home Makeover with Mr. Christmas",
-    "tmdb_tv": 112869,
-    "plan": "plans/netflix/holiday-home-makeover-with-mr-christmas-81090012.json",
+    "title": "Byron Baes",
+    "tmdb_tv": 158634,
+    "plan": "plans/netflix/byron-baes-81383117.json",
     "title_ar": ""
   },
-  "attempted": 120,
+  "attempted": 128,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "112869 S1E4",
+    "episode": "158634 S1E8",
     "result": "filled",
-    "at": "2026-12-23T19:18:58+00:00"
-  }
+    "at": "2026-12-23T19:20:18+00:00"
+  },
+  "stop_reason": "",
+  "finished_at": "2026-12-23T19:20:21+00:00"
 }
