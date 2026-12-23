@@ -7,20 +7,20 @@
   "state": "running",
   "shows_pending": 42,
   "episodes_pending_at_start": 345,
-  "filled": 285,
+  "filled": 300,
   "failed": 0,
-  "remaining": 60,
+  "remaining": 45,
   "current_show": {
-    "title": "Baking Impossible",
-    "tmdb_tv": 133090,
-    "plan": "plans/netflix/baking-impossible-81152744.json",
+    "title": "Historical Roasts",
+    "tmdb_tv": 89755,
+    "plan": "plans/netflix/historical-roasts-80994222.json",
     "title_ar": ""
   },
-  "attempted": 285,
+  "attempted": 300,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "133090 S1E3",
+    "episode": "89755 S1E3",
     "result": "filled",
-    "at": "2026-12-23T19:27:30+00:00"
+    "at": "2026-12-23T19:29:46+00:00"
   }
 }
