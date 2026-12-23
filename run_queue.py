@@ -69,6 +69,14 @@ def main():
     sharded = a.shards > 1
     if sharded and not 0 <= a.shard < a.shards:
         raise SystemExit("--shard must be in 0..%d" % (a.shards - 1))
+    if sharded:
+        ctrl = load_json(os.path.join(ROOT, "state", "shard_control.json"), None)
+        if ctrl is not None and int((ctrl.get("active") or {}).get("crunchyroll", 0)) != a.shards:
+            # this shard layout is no longer the active one (level changed / stopped) -> exit, do not chain
+            log.warning("shard layout %d is not active for crunchyroll -> exiting without editing", a.shards)
+            from core.queue_runner import write_outputs as _wo2
+            _wo2(remaining=0, stop="inactive_layout", filled=0, progress=0)
+            return
     writer = None
     if sharded:
         synced = sh.load_merged("crunchyroll")
