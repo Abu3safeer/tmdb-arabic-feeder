@@ -75,6 +75,25 @@ def page_diag(page):
     return " ".join(bits)
 
 
+
+def _challenge_title(title):
+    """True only for a Cloudflare / TMDB block page title.
+
+    Episode edit pages put the episode name in the title, and some episode names
+    contain the same words ("Just A Moment, Please", "Access Denied"). Those titles
+    start with the show name, so a substring match would stop the worker by mistake.
+    """
+    t = " ".join((title or "").lower().split())
+    if not t:
+        return False
+    for phrase in CHALLENGE_TITLES:
+        if t == phrase or t.startswith(phrase + "...") or t.startswith(phrase + "…"):
+            return True
+        if t.startswith(phrase + "!") or t.startswith(phrase + " -") or t.startswith(phrase + " —") or t.startswith(phrase + " |"):
+            return True
+    return t.startswith("attention required")
+
+
 def _check_response(page, resp):
     """Raise RateLimited / FieldsNotFound for HTTP answers that are not an edit form."""
     status = resp.status if resp is not None else 0
@@ -83,7 +102,7 @@ def _check_response(page, resp):
         title = (page.title() or "").lower()
     except Exception:  # noqa: BLE001
         pass
-    if status == 429 or any(t in title for t in CHALLENGE_TITLES):
+    if status == 429 or _challenge_title(title):
         raise RateLimited("HTTP %s %r" % (status, title[:60]))
     if status == 404:
         raise FieldsNotFound("HTTP 404 (episode edit page does not exist) %s" % page.url)
