@@ -5,19 +5,19 @@
   "state": "running",
   "shows_pending": 84,
   "episodes_pending_at_start": 1113,
-  "filled": 15,
+  "filled": 30,
   "failed": 0,
-  "remaining": 1098,
+  "remaining": 1083,
   "current_show": {
-    "title": "RE-MAIN",
-    "tmdb_tv": 120013,
-    "plan": "plans/crunchyroll/re-main.json"
+    "title": "Chrono Crusade",
+    "tmdb_tv": 34061,
+    "plan": "plans/crunchyroll/chrono-crusade.json"
   },
-  "attempted": 15,
+  "attempted": 30,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "120013 S1E3",
+    "episode": "34061 S1E9",
     "result": "filled",
-    "at": "2026-12-23T15:10:00+00:00"
+    "at": "2026-12-23T15:12:13+00:00"
   }
 }
