@@ -2,23 +2,25 @@
   "started_at": "2026-12-23T15:19:08+00:00",
   "shard": "2/9",
   "run_id": "51366852785",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 179,
   "episodes_pending_at_start": 2155,
-  "filled": 389,
+  "filled": 403,
   "failed": 0,
-  "remaining": 1765,
+  "remaining": 1751,
   "current_show": {
     "title": "Valeria",
     "tmdb_tv": 101918,
     "plan": "plans/netflix/valeria-80212986.json",
     "title_ar": ""
   },
-  "attempted": 390,
+  "attempted": 404,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "101918 S1E3",
+    "episode": "101918 S3E1",
     "result": "filled",
-    "at": "2026-12-23T16:17:07+00:00"
-  }
+    "at": "2026-12-23T16:19:11+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-23T16:19:14+00:00"
 }
