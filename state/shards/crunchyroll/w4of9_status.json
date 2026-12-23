@@ -5,19 +5,19 @@
   "state": "running",
   "shows_pending": 24,
   "episodes_pending_at_start": 256,
-  "filled": 240,
+  "filled": 255,
   "failed": 0,
-  "remaining": 16,
+  "remaining": 1,
   "current_show": {
-    "title": "Wagamama High Spec",
-    "tmdb_tv": 66298,
-    "plan": "plans/crunchyroll/wagamama-high-spec.json"
+    "title": "That is the Bottleneck",
+    "tmdb_tv": 109786,
+    "plan": "plans/crunchyroll/that-is-the-bottleneck.json"
   },
-  "attempted": 240,
+  "attempted": 255,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "66298 S1E5",
+    "episode": "109786 S1E8",
     "result": "filled",
-    "at": "2026-12-23T17:58:11+00:00"
+    "at": "2026-12-23T18:00:43+00:00"
   }
 }
