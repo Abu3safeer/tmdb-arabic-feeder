@@ -1,0 +1,23 @@
+{
+  "started_at": "2026-12-23T14:35:14+00:00",
+  "shard": "3/5",
+  "run_id": "51357342032",
+  "state": "running",
+  "shows_pending": 172,
+  "episodes_pending_at_start": 2363,
+  "filled": 14,
+  "failed": 0,
+  "remaining": 2348,
+  "current_show": {
+    "title": "Higurashi: When They Cry",
+    "tmdb_tv": 100988,
+    "plan": "plans/crunchyroll/higurashi-when-they-cry.json"
+  },
+  "attempted": 15,
+  "skipped_already_on_tmdb": 0,
+  "last": {
+    "episode": "100988 S1E10",
+    "result": "filled",
+    "at": "2026-12-23T14:37:22+00:00"
+  }
+}
