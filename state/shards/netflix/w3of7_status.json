@@ -5,20 +5,20 @@
   "state": "running",
   "shows_pending": 242,
   "episodes_pending_at_start": 3072,
-  "filled": 15,
+  "filled": 30,
   "failed": 0,
-  "remaining": 3057,
+  "remaining": 3042,
   "current_show": {
     "title": "Atlanta",
     "tmdb_tv": 65495,
     "plan": "plans/netflix/atlanta-80123779.json",
     "title_ar": ""
   },
-  "attempted": 15,
+  "attempted": 30,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "65495 S1E9",
+    "episode": "65495 S3E3",
     "result": "filled",
-    "at": "2026-12-23T14:59:31+00:00"
+    "at": "2026-12-23T15:01:46+00:00"
   }
 }
