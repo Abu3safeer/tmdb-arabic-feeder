@@ -1,28 +1,8 @@
 {
-  "started_at": "2026-12-23T18:04:19+00:00",
+  "started_at": "2026-12-23T19:10:03+00:00",
   "shard": "1/9",
   "part": 1,
   "split_gen": 1,
-  "run_id": "51401802103",
-  "state": "stopped_deadline",
-  "shows_pending": 56,
-  "episodes_pending_at_start": 497,
-  "filled": 419,
-  "failed": 0,
-  "remaining": 78,
-  "current_show": {
-    "title": "Surviving Paradise",
-    "tmdb_tv": 235441,
-    "plan": "plans/netflix/surviving-paradise-81266827.json",
-    "title_ar": ""
-  },
-  "attempted": 419,
-  "skipped_already_on_tmdb": 0,
-  "last": {
-    "episode": "235441 S1E1",
-    "result": "filled",
-    "at": "2026-12-23T19:04:18+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-23T19:04:21+00:00"
+  "run_id": "51414198577",
+  "state": "waiting_handoff"
 }
