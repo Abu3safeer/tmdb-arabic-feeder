@@ -1,8 +1,26 @@
 {
-  "started_at": "2026-12-23T19:00:09+00:00",
+  "started_at": "2026-12-23T19:00:20+00:00",
   "shard": "6/9",
   "part": 0,
   "split_gen": 1,
   "run_id": "51413137914",
-  "state": "waiting_handoff"
+  "state": "running",
+  "shows_pending": 48,
+  "episodes_pending_at_start": 370,
+  "filled": 15,
+  "failed": 0,
+  "remaining": 355,
+  "current_show": {
+    "title": "Riding A Unicorn",
+    "tmdb_tv": 204027,
+    "plan": "plans/netflix/riding-a-unicorn-81713989.json",
+    "title_ar": ""
+  },
+  "attempted": 15,
+  "skipped_already_on_tmdb": 0,
+  "last": {
+    "episode": "204027 S1E2",
+    "result": "filled",
+    "at": "2026-12-23T19:02:27+00:00"
+  }
 }
