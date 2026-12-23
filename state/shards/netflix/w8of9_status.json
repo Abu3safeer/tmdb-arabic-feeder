@@ -1,28 +1,8 @@
 {
-  "started_at": "2026-12-23T17:59:25+00:00",
+  "started_at": "2026-12-23T19:00:31+00:00",
   "shard": "8/9",
   "part": 0,
   "split_gen": 1,
-  "run_id": "51400680978",
-  "state": "stopped_deadline",
-  "shows_pending": 69,
-  "episodes_pending_at_start": 681,
-  "filled": 413,
-  "failed": 0,
-  "remaining": 268,
-  "current_show": {
-    "title": "Big Timber",
-    "tmdb_tv": 114992,
-    "plan": "plans/netflix/big-timber-81349493.json",
-    "title_ar": ""
-  },
-  "attempted": 413,
-  "skipped_already_on_tmdb": 0,
-  "last": {
-    "episode": "114992 S2E1",
-    "result": "filled",
-    "at": "2026-12-23T18:59:30+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-23T18:59:34+00:00"
+  "run_id": "51413201062",
+  "state": "waiting_handoff"
 }
