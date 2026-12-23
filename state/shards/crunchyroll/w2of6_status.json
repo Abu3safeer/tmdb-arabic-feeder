@@ -5,19 +5,19 @@
   "state": "running",
   "shows_pending": 119,
   "episodes_pending_at_start": 1601,
-  "filled": 14,
+  "filled": 28,
   "failed": 0,
-  "remaining": 1586,
+  "remaining": 1571,
   "current_show": {
-    "title": "Grand Blue Dreaming",
-    "tmdb_tv": 79166,
-    "plan": "plans/crunchyroll/grand-blue-dreaming.json"
+    "title": "Unnamed Memory",
+    "tmdb_tv": 216272,
+    "plan": "plans/crunchyroll/unnamed-memory.json"
   },
-  "attempted": 15,
+  "attempted": 30,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "79166 S2E10",
-    "result": "filled",
-    "at": "2026-12-23T14:48:34+00:00"
+    "episode": "216272 S1E7",
+    "result": "complete",
+    "at": "2026-12-23T14:50:36+00:00"
   }
 }
