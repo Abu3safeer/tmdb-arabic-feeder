@@ -4,23 +4,25 @@
   "part": 2,
   "split_gen": 2,
   "run_id": "51416619039",
-  "state": "running",
+  "state": "finished",
   "shows_pending": 23,
   "episodes_pending_at_start": 160,
-  "filled": 150,
+  "filled": 160,
   "failed": 0,
-  "remaining": 10,
+  "remaining": 0,
   "current_show": {
-    "title": "Dance 100",
-    "tmdb_tv": 220650,
-    "plan": "plans/netflix/dance-100-81127121.json",
+    "title": "Dating Around: Brazil",
+    "tmdb_tv": 105846,
+    "plan": "plans/netflix/dating-around-brazil-81144196.json",
     "title_ar": ""
   },
-  "attempted": 150,
+  "attempted": 160,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "220650 S1E2",
+    "episode": "105846 S1E6",
     "result": "filled",
-    "at": "2026-12-23T19:40:52+00:00"
-  }
+    "at": "2026-12-23T19:42:20+00:00"
+  },
+  "stop_reason": "",
+  "finished_at": "2026-12-23T19:42:24+00:00"
 }
