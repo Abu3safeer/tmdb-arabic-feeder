@@ -2,22 +2,24 @@
   "started_at": "2026-12-23T15:18:40+00:00",
   "shard": "1/9",
   "run_id": "51366752954",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 81,
   "episodes_pending_at_start": 1023,
-  "filled": 418,
+  "filled": 419,
   "failed": 0,
-  "remaining": 603,
+  "remaining": 602,
   "current_show": {
-    "title": "Comic Girls",
-    "tmdb_tv": 77698,
-    "plan": "plans/crunchyroll/comic-girls.json"
+    "title": "Love Stage!!",
+    "tmdb_tv": 61534,
+    "plan": "plans/crunchyroll/love-stage.json"
   },
-  "attempted": 420,
+  "attempted": 421,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "77698 S1E12",
+    "episode": "61534 S1E1",
     "result": "filled",
-    "at": "2026-12-23T16:18:25+00:00"
-  }
+    "at": "2026-12-23T16:18:50+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-23T16:18:53+00:00"
 }
