@@ -1,25 +1,23 @@
 {
-  "started_at": "2026-12-23T17:20:42+00:00",
+  "started_at": "2026-12-23T18:21:41+00:00",
   "shard": "3/9",
-  "run_id": "51392805586",
-  "state": "stopped_deadline",
-  "shows_pending": 44,
-  "episodes_pending_at_start": 566,
-  "filled": 399,
+  "run_id": "51405395415",
+  "state": "running",
+  "shows_pending": 8,
+  "episodes_pending_at_start": 167,
+  "filled": 15,
   "failed": 0,
-  "remaining": 167,
+  "remaining": 152,
   "current_show": {
     "title": "Shonen Ashibe GO! GO! Goma-chan",
     "tmdb_tv": 66999,
     "plan": "plans/crunchyroll/shonen-ashibe-go-go-goma-chan.json"
   },
-  "attempted": 399,
+  "attempted": 15,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "66999 S1E4",
+    "episode": "66999 S1E19",
     "result": "filled",
-    "at": "2026-12-23T18:20:41+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-23T18:20:44+00:00"
+    "at": "2026-12-23T18:23:52+00:00"
+  }
 }
