@@ -1,0 +1,24 @@
+{
+  "started_at": "2026-12-23T15:19:33+00:00",
+  "shard": "7/9",
+  "run_id": "51366899667",
+  "state": "running",
+  "shows_pending": 160,
+  "episodes_pending_at_start": 1985,
+  "filled": 13,
+  "failed": 0,
+  "remaining": 1970,
+  "current_show": {
+    "title": "Trailer Park Boys",
+    "tmdb_tv": 3796,
+    "plan": "plans/netflix/trailer-park-boys-70153385.json",
+    "title_ar": ""
+  },
+  "attempted": 15,
+  "skipped_already_on_tmdb": 0,
+  "last": {
+    "episode": "3796 S9E5",
+    "result": "filled",
+    "at": "2026-12-23T15:21:41+00:00"
+  }
+}
