@@ -1,28 +1,8 @@
 {
-  "started_at": "2026-12-23T18:01:20+00:00",
+  "started_at": "2026-12-23T19:02:32+00:00",
   "shard": "3/9",
   "part": 1,
   "split_gen": 1,
-  "run_id": "51401162892",
-  "state": "stopped_deadline",
-  "shows_pending": 60,
-  "episodes_pending_at_start": 544,
-  "filled": 402,
-  "failed": 0,
-  "remaining": 142,
-  "current_show": {
-    "title": "Justice Served",
-    "tmdb_tv": 205788,
-    "plan": "plans/netflix/justice-served-81287440.json",
-    "title_ar": ""
-  },
-  "attempted": 402,
-  "skipped_already_on_tmdb": 0,
-  "last": {
-    "episode": "205788 S1E1",
-    "result": "filled",
-    "at": "2026-12-23T19:01:21+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-23T19:01:25+00:00"
+  "run_id": "51413610684",
+  "state": "waiting_handoff"
 }
