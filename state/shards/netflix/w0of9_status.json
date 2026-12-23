@@ -1,28 +1,8 @@
 {
-  "started_at": "2026-12-23T17:59:43+00:00",
+  "started_at": "2026-12-23T19:02:17+00:00",
   "shard": "0/9",
   "part": 0,
   "split_gen": 1,
-  "run_id": "51400756947",
-  "state": "stopped_deadline",
-  "shows_pending": 64,
-  "episodes_pending_at_start": 532,
-  "filled": 403,
-  "failed": 0,
-  "remaining": 128,
-  "current_show": {
-    "title": "The Echoes of Survivors: Inside Korea’s Tragedies",
-    "tmdb_tv": 290682,
-    "plan": "plans/netflix/the-echoes-of-survivors-inside-korea-s-tragedies-81740073.json",
-    "title_ar": ""
-  },
-  "attempted": 404,
-  "skipped_already_on_tmdb": 0,
-  "last": {
-    "episode": "290682 S1E2",
-    "result": "filled",
-    "at": "2026-12-23T18:59:47+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-23T18:59:50+00:00"
+  "run_id": "51413264883",
+  "state": "waiting_handoff"
 }
