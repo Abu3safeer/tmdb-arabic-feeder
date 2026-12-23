@@ -1,26 +1,24 @@
 {
-  "started_at": "2026-12-23T15:19:49+00:00",
+  "started_at": "2026-12-23T16:20:48+00:00",
   "shard": "5/9",
-  "run_id": "51366879341",
-  "state": "stopped_deadline",
-  "shows_pending": 176,
-  "episodes_pending_at_start": 1872,
-  "filled": 410,
+  "run_id": "51380098421",
+  "state": "running",
+  "shows_pending": 152,
+  "episodes_pending_at_start": 1461,
+  "filled": 15,
   "failed": 0,
-  "remaining": 1461,
+  "remaining": 1446,
   "current_show": {
-    "title": "A Different World",
-    "tmdb_tv": 305357,
-    "plan": "plans/netflix/a-different-world-81747525.json",
+    "title": "Doctor Cha",
+    "tmdb_tv": 214997,
+    "plan": "plans/netflix/doctor-cha-81682438.json",
     "title_ar": ""
   },
-  "attempted": 411,
+  "attempted": 15,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "305357 S1E2",
+    "episode": "214997 S1E7",
     "result": "filled",
-    "at": "2026-12-23T16:19:50+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-23T16:19:53+00:00"
+    "at": "2026-12-23T16:23:02+00:00"
+  }
 }
