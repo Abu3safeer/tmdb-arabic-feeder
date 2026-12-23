@@ -1,24 +1,22 @@
 {
-  "started_at": "2026-12-17T12:26:53+00:00",
-  "run_id": "50052463931",
-  "state": "stopped_deadline",
-  "shows_pending": 465,
-  "episodes_pending_at_start": 5352,
-  "filled": 0,
-  "failed": 61,
-  "remaining": 5291,
+  "started_at": "2026-12-23T12:51:17+00:00",
+  "run_id": "51336423266",
+  "state": "running",
+  "shows_pending": 819,
+  "episodes_pending_at_start": 11871,
+  "filled": 15,
+  "failed": 0,
+  "remaining": 11856,
   "current_show": {
-    "title": "Chaika –– أميرة التابوت ––",
-    "tmdb_tv": 60825,
-    "plan": "plans/crunchyroll/chaika--the-coffin-princess-.json"
+    "title": "Saiyuki Reload",
+    "tmdb_tv": 34660,
+    "plan": "plans/crunchyroll/saiyuki-reload.json"
   },
-  "attempted": 61,
+  "attempted": 15,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "60825 S1E1",
-    "result": "failed",
-    "at": "2026-12-17T13:27:05+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-17T13:27:08+00:00"
+    "episode": "34660 S4E4",
+    "result": "filled",
+    "at": "2026-12-23T12:53:30+00:00"
+  }
 }
