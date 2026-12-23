@@ -1,28 +1,8 @@
 {
-  "started_at": "2026-12-23T18:02:04+00:00",
+  "started_at": "2026-12-23T19:03:10+00:00",
   "shard": "0/9",
   "part": 1,
   "split_gen": 1,
-  "run_id": "51401158944",
-  "state": "stopped_deadline",
-  "shows_pending": 69,
-  "episodes_pending_at_start": 589,
-  "filled": 390,
-  "failed": 0,
-  "remaining": 199,
-  "current_show": {
-    "title": "Move",
-    "tmdb_tv": 111726,
-    "plan": "plans/netflix/move-81013100.json",
-    "title_ar": ""
-  },
-  "attempted": 390,
-  "skipped_already_on_tmdb": 0,
-  "last": {
-    "episode": "111726 S1E3",
-    "result": "filled",
-    "at": "2026-12-23T19:02:04+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-23T19:02:12+00:00"
+  "run_id": "51413755989",
+  "state": "waiting_handoff"
 }
