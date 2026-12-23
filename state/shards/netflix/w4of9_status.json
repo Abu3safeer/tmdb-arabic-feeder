@@ -1,0 +1,24 @@
+{
+  "started_at": "2026-12-23T15:19:53+00:00",
+  "shard": "4/9",
+  "run_id": "51366870645",
+  "state": "running",
+  "shows_pending": 183,
+  "episodes_pending_at_start": 2248,
+  "filled": 15,
+  "failed": 0,
+  "remaining": 2233,
+  "current_show": {
+    "title": "Human Resources",
+    "tmdb_tv": 94252,
+    "plan": "plans/netflix/human-resources-81092963.json",
+    "title_ar": ""
+  },
+  "attempted": 15,
+  "skipped_already_on_tmdb": 0,
+  "last": {
+    "episode": "94252 S2E5",
+    "result": "filled",
+    "at": "2026-12-23T15:22:06+00:00"
+  }
+}
