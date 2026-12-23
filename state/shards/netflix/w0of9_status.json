@@ -1,24 +1,8 @@
 {
-  "started_at": "2026-12-23T17:21:27+00:00",
+  "started_at": "2026-12-23T17:59:38+00:00",
   "shard": "0/9",
-  "run_id": "51392895304",
-  "state": "running",
-  "shows_pending": 148,
-  "episodes_pending_at_start": 1372,
-  "filled": 251,
-  "failed": 0,
-  "remaining": 1121,
-  "current_show": {
-    "title": "Snabba Cash",
-    "tmdb_tv": 119565,
-    "plan": "plans/netflix/snabba-cash-81128450.json",
-    "title_ar": ""
-  },
-  "attempted": 251,
-  "skipped_already_on_tmdb": 0,
-  "last": {
-    "episode": "119565 S1E6",
-    "result": "filled",
-    "at": "2026-12-23T17:58:40+00:00"
-  }
+  "part": 0,
+  "split_gen": 1,
+  "run_id": "51400756947",
+  "state": "waiting_handoff"
 }
