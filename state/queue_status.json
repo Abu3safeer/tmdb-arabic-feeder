@@ -1,7 +1,7 @@
 {
   "started_at": "2026-12-23T12:51:17+00:00",
   "run_id": "51336423266",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 819,
   "episodes_pending_at_start": 11871,
   "filled": 420,
@@ -18,5 +18,7 @@
     "episode": "117024 S1E12",
     "result": "filled",
     "at": "2026-12-23T13:51:15+00:00"
-  }
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-23T13:51:22+00:00"
 }
