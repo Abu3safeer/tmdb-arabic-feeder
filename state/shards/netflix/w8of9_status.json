@@ -2,23 +2,25 @@
   "started_at": "2026-12-23T15:20:07+00:00",
   "shard": "8/9",
   "run_id": "51366906462",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 192,
   "episodes_pending_at_start": 2438,
-  "filled": 405,
+  "filled": 415,
   "failed": 0,
-  "remaining": 2033,
+  "remaining": 2023,
   "current_show": {
     "title": "Skylanders Academy",
     "tmdb_tv": 68435,
     "plan": "plans/netflix/skylanders-academy-80113201.json",
     "title_ar": ""
   },
-  "attempted": 405,
+  "attempted": 415,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "68435 S1E9",
+    "episode": "68435 S2E7",
     "result": "filled",
-    "at": "2026-12-23T16:18:39+00:00"
-  }
+    "at": "2026-12-23T16:20:05+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-23T16:20:08+00:00"
 }
