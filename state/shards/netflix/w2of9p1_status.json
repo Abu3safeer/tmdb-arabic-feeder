@@ -1,8 +1,26 @@
 {
-  "started_at": "2026-12-23T19:14:59+00:00",
+  "started_at": "2026-12-23T19:15:04+00:00",
   "shard": "2/9",
   "part": 1,
   "split_gen": 2,
   "run_id": "51416152407",
-  "state": "waiting_handoff"
+  "state": "running",
+  "shows_pending": 24,
+  "episodes_pending_at_start": 187,
+  "filled": 15,
+  "failed": 0,
+  "remaining": 172,
+  "current_show": {
+    "title": "Buying Beverly Hills",
+    "tmdb_tv": 212060,
+    "plan": "plans/netflix/buying-beverly-hills-80993568.json",
+    "title_ar": ""
+  },
+  "attempted": 15,
+  "skipped_already_on_tmdb": 0,
+  "last": {
+    "episode": "212060 S2E2",
+    "result": "filled",
+    "at": "2026-12-23T19:17:17+00:00"
+  }
 }
