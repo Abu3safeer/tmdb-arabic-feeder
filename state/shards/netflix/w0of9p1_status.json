@@ -4,23 +4,25 @@
   "part": 1,
   "split_gen": 1,
   "run_id": "51413755989",
-  "state": "running",
+  "state": "finished",
   "shows_pending": 29,
   "episodes_pending_at_start": 199,
-  "filled": 195,
+  "filled": 199,
   "failed": 0,
-  "remaining": 4,
+  "remaining": 0,
   "current_show": {
     "title": "Raw Weekly Recap",
     "tmdb_tv": 310302,
     "plan": "plans/netflix/raw-weekly-recap-82666777.json",
     "title_ar": ""
   },
-  "attempted": 195,
+  "attempted": 199,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "310302 S2E11",
+    "episode": "310302 S2E15",
     "result": "filled",
-    "at": "2026-12-23T19:31:30+00:00"
-  }
+    "at": "2026-12-23T19:32:09+00:00"
+  },
+  "stop_reason": "",
+  "finished_at": "2026-12-23T19:32:13+00:00"
 }
