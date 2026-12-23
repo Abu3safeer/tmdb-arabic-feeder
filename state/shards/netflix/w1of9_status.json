@@ -1,26 +1,24 @@
 {
-  "started_at": "2026-12-23T15:19:43+00:00",
+  "started_at": "2026-12-23T16:25:24+00:00",
   "shard": "1/9",
-  "run_id": "51366842500",
-  "state": "stopped_deadline",
-  "shows_pending": 167,
-  "episodes_pending_at_start": 2050,
-  "filled": 409,
+  "run_id": "51380069962",
+  "state": "running",
+  "shows_pending": 153,
+  "episodes_pending_at_start": 1640,
+  "filled": 15,
   "failed": 0,
-  "remaining": 1640,
+  "remaining": 1625,
   "current_show": {
-    "title": "Designated Survivor: 60 Days",
-    "tmdb_tv": 86824,
-    "plan": "plans/netflix/designated-survivor-60-days-81072109.json",
+    "title": "Hi Bye, Mama!",
+    "tmdb_tv": 97219,
+    "plan": "plans/netflix/hi-bye-mama-81243996.json",
     "title_ar": ""
   },
-  "attempted": 410,
+  "attempted": 15,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "86824 S1E2",
+    "episode": "97219 S1E1",
     "result": "filled",
-    "at": "2026-12-23T16:19:42+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-23T16:19:45+00:00"
+    "at": "2026-12-23T16:27:46+00:00"
+  }
 }
