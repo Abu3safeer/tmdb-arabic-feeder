@@ -2,22 +2,24 @@
   "started_at": "2026-12-23T17:20:47+00:00",
   "shard": "0/9",
   "run_id": "51392797158",
-  "state": "running",
+  "state": "finished",
   "shows_pending": 13,
   "episodes_pending_at_start": 141,
-  "filled": 135,
+  "filled": 141,
   "failed": 0,
-  "remaining": 6,
+  "remaining": 0,
   "current_show": {
     "title": "Drowning Sorrows in Raging Fire",
     "tmdb_tv": 134928,
     "plan": "plans/crunchyroll/drowning-sorrows-in-raging-fire.json"
   },
-  "attempted": 135,
+  "attempted": 141,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "134928 S1E6",
+    "episode": "134928 S1E12",
     "result": "filled",
-    "at": "2026-12-23T17:41:06+00:00"
-  }
+    "at": "2026-12-23T17:42:02+00:00"
+  },
+  "stop_reason": "",
+  "finished_at": "2026-12-23T17:42:05+00:00"
 }
