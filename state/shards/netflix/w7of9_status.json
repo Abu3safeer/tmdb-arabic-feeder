@@ -2,23 +2,25 @@
   "started_at": "2026-12-23T15:19:33+00:00",
   "shard": "7/9",
   "run_id": "51366899667",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 160,
   "episodes_pending_at_start": 1985,
-  "filled": 387,
+  "filled": 398,
   "failed": 0,
-  "remaining": 1595,
+  "remaining": 1584,
   "current_show": {
-    "title": "Fishbowl Wives",
-    "tmdb_tv": 154861,
-    "plan": "plans/netflix/fishbowl-wives-81312809.json",
+    "title": "Away",
+    "tmdb_tv": 89233,
+    "plan": "plans/netflix/away-80214512.json",
     "title_ar": ""
   },
-  "attempted": 390,
+  "attempted": 401,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "154861 S1E5",
+    "episode": "89233 S1E8",
     "result": "filled",
-    "at": "2026-12-23T16:17:51+00:00"
-  }
+    "at": "2026-12-23T16:19:32+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-23T16:19:35+00:00"
 }
