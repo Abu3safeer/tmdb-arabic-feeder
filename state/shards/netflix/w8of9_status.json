@@ -4,23 +4,25 @@
   "part": 0,
   "split_gen": 1,
   "run_id": "51413201062",
-  "state": "running",
+  "state": "finished",
   "shows_pending": 32,
   "episodes_pending_at_start": 268,
-  "filled": 255,
+  "filled": 268,
   "failed": 0,
-  "remaining": 13,
+  "remaining": 0,
   "current_show": {
-    "title": "The Big Day",
-    "tmdb_tv": 118754,
-    "plan": "plans/netflix/the-big-day-81161576.json",
+    "title": "Mighty Little Bheem: Diwali",
+    "tmdb_tv": 94661,
+    "plan": "plans/netflix/mighty-little-bheem-diwali-81020066.json",
     "title_ar": ""
   },
-  "attempted": 255,
+  "attempted": 268,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "118754 S2E1",
+    "episode": "94661 S1E3",
     "result": "filled",
-    "at": "2026-12-23T19:39:31+00:00"
-  }
+    "at": "2026-12-23T19:41:31+00:00"
+  },
+  "stop_reason": "",
+  "finished_at": "2026-12-23T19:41:34+00:00"
 }
