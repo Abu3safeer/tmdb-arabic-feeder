@@ -4,23 +4,25 @@
   "part": 1,
   "split_gen": 1,
   "run_id": "51413610684",
-  "state": "running",
+  "state": "finished",
   "shows_pending": 20,
   "episodes_pending_at_start": 142,
-  "filled": 135,
+  "filled": 142,
   "failed": 0,
-  "remaining": 7,
+  "remaining": 0,
   "current_show": {
     "title": "Karma's World Music Videos",
     "tmdb_tv": 158511,
     "plan": "plans/netflix/karma-s-world-music-videos-81516765.json",
     "title_ar": ""
   },
-  "attempted": 135,
+  "attempted": 142,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "158511 S1E3",
+    "episode": "158511 S2E5",
     "result": "filled",
-    "at": "2026-12-23T19:23:37+00:00"
-  }
+    "at": "2026-12-23T19:24:40+00:00"
+  },
+  "stop_reason": "",
+  "finished_at": "2026-12-23T19:24:43+00:00"
 }
