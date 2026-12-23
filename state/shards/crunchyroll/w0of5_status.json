@@ -5,19 +5,19 @@
   "state": "running",
   "shows_pending": 165,
   "episodes_pending_at_start": 2280,
-  "filled": 45,
+  "filled": 60,
   "failed": 0,
-  "remaining": 2235,
+  "remaining": 2220,
   "current_show": {
-    "title": "Horimiya",
-    "tmdb_tv": 110070,
-    "plan": "plans/crunchyroll/horimiya.json"
+    "title": "Anne Shirley",
+    "tmdb_tv": 277665,
+    "plan": "plans/crunchyroll/anne-shirley.json"
   },
-  "attempted": 45,
+  "attempted": 60,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "110070 S1E11",
+    "episode": "277665 S1E13",
     "result": "filled",
-    "at": "2026-12-23T14:41:03+00:00"
+    "at": "2026-12-23T14:43:16+00:00"
   }
 }
