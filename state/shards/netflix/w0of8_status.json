@@ -1,0 +1,24 @@
+{
+  "started_at": "2026-12-23T15:07:53+00:00",
+  "shard": "0/8",
+  "run_id": "51364276569",
+  "state": "running",
+  "shows_pending": 223,
+  "episodes_pending_at_start": 2728,
+  "filled": 13,
+  "failed": 0,
+  "remaining": 2713,
+  "current_show": {
+    "title": "Chelsea",
+    "tmdb_tv": 66488,
+    "plan": "plans/netflix/chelsea-80049872.json",
+    "title_ar": ""
+  },
+  "attempted": 15,
+  "skipped_already_on_tmdb": 0,
+  "last": {
+    "episode": "66488 S1E77",
+    "result": "filled",
+    "at": "2026-12-23T15:09:56+00:00"
+  }
+}
