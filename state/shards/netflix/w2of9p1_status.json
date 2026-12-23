@@ -4,23 +4,25 @@
   "part": 1,
   "split_gen": 1,
   "run_id": "51400016298",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 77,
   "episodes_pending_at_start": 810,
-  "filled": 404,
+  "filled": 413,
   "failed": 0,
-  "remaining": 405,
+  "remaining": 396,
   "current_show": {
     "title": "Magic for Humans",
     "tmdb_tv": 81704,
     "plan": "plans/netflix/magic-for-humans-80190510.json",
     "title_ar": ""
   },
-  "attempted": 405,
+  "attempted": 414,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "81704 S1E2",
+    "episode": "81704 S2E5",
     "result": "filled",
-    "at": "2026-12-23T18:54:13+00:00"
-  }
+    "at": "2026-12-23T18:55:34+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-23T18:55:37+00:00"
 }
