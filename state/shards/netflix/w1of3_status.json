@@ -1,0 +1,24 @@
+{
+  "started_at": "2026-12-23T14:15:20+00:00",
+  "shard": "1/3",
+  "run_id": "51353283602",
+  "state": "running",
+  "shows_pending": 520,
+  "episodes_pending_at_start": 6926,
+  "filled": 14,
+  "failed": 0,
+  "remaining": 6911,
+  "current_show": {
+    "title": "LEGO® Ninjago Dragons Rising",
+    "tmdb_tv": 212989,
+    "plan": "plans/netflix/lego-ninjago-dragons-rising-81519765.json",
+    "title_ar": ""
+  },
+  "attempted": 15,
+  "skipped_already_on_tmdb": 0,
+  "last": {
+    "episode": "212989 S4E3",
+    "result": "filled",
+    "at": "2026-12-23T14:17:27+00:00"
+  }
+}
