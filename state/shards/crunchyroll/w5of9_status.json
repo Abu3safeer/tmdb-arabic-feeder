@@ -1,25 +1,23 @@
 {
-  "started_at": "2026-12-23T16:19:50+00:00",
+  "started_at": "2026-12-23T17:20:35+00:00",
   "shard": "5/9",
-  "run_id": "51379898207",
-  "state": "stopped_deadline",
-  "shows_pending": 40,
-  "episodes_pending_at_start": 464,
-  "filled": 412,
+  "run_id": "51392826459",
+  "state": "running",
+  "shows_pending": 6,
+  "episodes_pending_at_start": 52,
+  "filled": 15,
   "failed": 0,
-  "remaining": 52,
+  "remaining": 37,
   "current_show": {
-    "title": "Disgaea",
-    "tmdb_tv": 35897,
-    "plan": "plans/crunchyroll/disgaea.json"
+    "title": "OZMAFIA!!",
+    "tmdb_tv": 67019,
+    "plan": "plans/crunchyroll/ozmafia.json"
   },
-  "attempted": 412,
+  "attempted": 15,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "35897 S1E10",
+    "episode": "67019 S1E1",
     "result": "filled",
-    "at": "2026-12-23T17:19:51+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-23T17:19:54+00:00"
+    "at": "2026-12-23T17:22:49+00:00"
+  }
 }
