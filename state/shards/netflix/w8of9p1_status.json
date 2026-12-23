@@ -1,8 +1,26 @@
 {
-  "started_at": "2026-12-23T19:02:19+00:00",
+  "started_at": "2026-12-23T19:02:33+00:00",
   "shard": "8/9",
   "part": 1,
   "split_gen": 1,
   "run_id": "51413617855",
-  "state": "waiting_handoff"
+  "state": "running",
+  "shows_pending": 36,
+  "episodes_pending_at_start": 274,
+  "filled": 15,
+  "failed": 0,
+  "remaining": 259,
+  "current_show": {
+    "title": "Drug Squad: Costa del Sol",
+    "tmdb_tv": 89171,
+    "plan": "plans/netflix/drug-squad-costa-del-sol-81010786.json",
+    "title_ar": ""
+  },
+  "attempted": 15,
+  "skipped_already_on_tmdb": 0,
+  "last": {
+    "episode": "89171 S1E10",
+    "result": "filled",
+    "at": "2026-12-23T19:04:47+00:00"
+  }
 }
