@@ -1,16 +1,16 @@
 {
-  "started_at": "2026-12-12T06:12:08+00:00",
+  "started_at": "2026-12-23T19:59:08+00:00",
   "plans": [
-    "plans/black_clover.json"
+    "plans/cr_missed/part1.json",
+    "plans/cr_missed/part2.json"
   ],
-  "state": "finished",
-  "filled": 68,
+  "state": "running",
+  "filled": 20,
   "failed": 0,
-  "total": 68,
+  "total": 1827,
   "last": {
-    "episode": "S2E10",
+    "episode": "S1E19",
     "result": "filled",
-    "at": "2026-12-12T06:21:35+00:00"
-  },
-  "finished_at": "2026-12-12T06:21:39+00:00"
+    "at": "2026-12-23T20:01:56+00:00"
+  }
 }
