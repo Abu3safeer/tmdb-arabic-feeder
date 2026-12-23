@@ -1,8 +1,26 @@
 {
-  "started_at": "2026-12-23T17:59:18+00:00",
+  "started_at": "2026-12-23T17:59:25+00:00",
   "shard": "8/9",
   "part": 0,
   "split_gen": 1,
   "run_id": "51400680978",
-  "state": "waiting_handoff"
+  "state": "running",
+  "shows_pending": 69,
+  "episodes_pending_at_start": 681,
+  "filled": 15,
+  "failed": 0,
+  "remaining": 666,
+  "current_show": {
+    "title": "Kian’s Bizarre B&B",
+    "tmdb_tv": 256355,
+    "plan": "plans/netflix/kian-s-bizarre-b-and-b-81902047.json",
+    "title_ar": ""
+  },
+  "attempted": 15,
+  "skipped_already_on_tmdb": 0,
+  "last": {
+    "episode": "256355 S1E5",
+    "result": "filled",
+    "at": "2026-12-23T18:01:32+00:00"
+  }
 }
