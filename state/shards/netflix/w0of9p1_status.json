@@ -1,8 +1,26 @@
 {
-  "started_at": "2026-12-23T19:03:10+00:00",
+  "started_at": "2026-12-23T19:03:16+00:00",
   "shard": "0/9",
   "part": 1,
   "split_gen": 1,
   "run_id": "51413755989",
-  "state": "waiting_handoff"
+  "state": "running",
+  "shows_pending": 29,
+  "episodes_pending_at_start": 199,
+  "filled": 15,
+  "failed": 0,
+  "remaining": 184,
+  "current_show": {
+    "title": "Futmalls.com",
+    "tmdb_tv": 113823,
+    "plan": "plans/netflix/futmalls-com-81312762.json",
+    "title_ar": ""
+  },
+  "attempted": 15,
+  "skipped_already_on_tmdb": 0,
+  "last": {
+    "episode": "113823 S1E5",
+    "result": "filled",
+    "at": "2026-12-23T19:05:26+00:00"
+  }
 }
