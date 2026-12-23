@@ -1,0 +1,24 @@
+{
+  "started_at": "2026-12-23T14:46:39+00:00",
+  "shard": "2/6",
+  "run_id": "51359855186",
+  "state": "running",
+  "shows_pending": 276,
+  "episodes_pending_at_start": 3698,
+  "filled": 15,
+  "failed": 0,
+  "remaining": 3683,
+  "current_show": {
+    "title": "Dynasty",
+    "tmdb_tv": 72002,
+    "plan": "plans/netflix/dynasty-80179394.json",
+    "title_ar": ""
+  },
+  "attempted": 15,
+  "skipped_already_on_tmdb": 0,
+  "last": {
+    "episode": "72002 S1E15",
+    "result": "filled",
+    "at": "2026-12-23T14:48:57+00:00"
+  }
+}
