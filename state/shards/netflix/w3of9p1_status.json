@@ -1,8 +1,26 @@
 {
-  "started_at": "2026-12-23T19:02:32+00:00",
+  "started_at": "2026-12-23T19:02:43+00:00",
   "shard": "3/9",
   "part": 1,
   "split_gen": 1,
   "run_id": "51413610684",
-  "state": "waiting_handoff"
+  "state": "running",
+  "shows_pending": 20,
+  "episodes_pending_at_start": 142,
+  "filled": 15,
+  "failed": 0,
+  "remaining": 127,
+  "current_show": {
+    "title": "The Big Flower Fight",
+    "tmdb_tv": 103035,
+    "plan": "plans/netflix/the-big-flower-fight-81046153.json",
+    "title_ar": ""
+  },
+  "attempted": 15,
+  "skipped_already_on_tmdb": 0,
+  "last": {
+    "episode": "103035 S1E4",
+    "result": "filled",
+    "at": "2026-12-23T19:04:59+00:00"
+  }
 }
