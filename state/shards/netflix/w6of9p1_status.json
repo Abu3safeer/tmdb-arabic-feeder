@@ -1,28 +1,8 @@
 {
-  "started_at": "2026-12-23T18:01:22+00:00",
+  "started_at": "2026-12-23T19:02:21+00:00",
   "shard": "6/9",
   "part": 1,
   "split_gen": 1,
-  "run_id": "51401143483",
-  "state": "stopped_deadline",
-  "shows_pending": 76,
-  "episodes_pending_at_start": 705,
-  "filled": 398,
-  "failed": 0,
-  "remaining": 306,
-  "current_show": {
-    "title": "Transformers: BotBots",
-    "tmdb_tv": 125574,
-    "plan": "plans/netflix/transformers-botbots-81112503.json",
-    "title_ar": ""
-  },
-  "attempted": 399,
-  "skipped_already_on_tmdb": 0,
-  "last": {
-    "episode": "252591 S1E4",
-    "result": "filled",
-    "at": "2026-12-23T19:01:19+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-23T19:01:23+00:00"
+  "run_id": "51413597396",
+  "state": "waiting_handoff"
 }
