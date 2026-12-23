@@ -1,0 +1,24 @@
+{
+  "started_at": "2026-12-23T15:07:20+00:00",
+  "shard": "2/8",
+  "run_id": "51364300385",
+  "state": "running",
+  "shows_pending": 203,
+  "episodes_pending_at_start": 2753,
+  "filled": 15,
+  "failed": 0,
+  "remaining": 2738,
+  "current_show": {
+    "title": "Fast & Furious Spy Racers",
+    "tmdb_tv": 95594,
+    "plan": "plans/netflix/fast-and-furious-spy-racers-80225085.json",
+    "title_ar": ""
+  },
+  "attempted": 15,
+  "skipped_already_on_tmdb": 0,
+  "last": {
+    "episode": "95594 S2E7",
+    "result": "filled",
+    "at": "2026-12-23T15:09:30+00:00"
+  }
+}
