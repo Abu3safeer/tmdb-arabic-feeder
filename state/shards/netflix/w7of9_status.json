@@ -1,28 +1,8 @@
 {
-  "started_at": "2026-12-23T18:22:31+00:00",
+  "started_at": "2026-12-23T19:23:20+00:00",
   "shard": "7/9",
   "part": 0,
   "split_gen": 1,
-  "run_id": "51405582307",
-  "state": "stopped_deadline",
-  "shows_pending": 44,
-  "episodes_pending_at_start": 424,
-  "filled": 409,
-  "failed": 0,
-  "remaining": 15,
-  "current_show": {
-    "title": "REA(L)OVE",
-    "tmdb_tv": 79099,
-    "plan": "plans/netflix/rea-l-ove-80226927.json",
-    "title_ar": ""
-  },
-  "attempted": 409,
-  "skipped_already_on_tmdb": 0,
-  "last": {
-    "episode": "79099 S1E3",
-    "result": "filled",
-    "at": "2026-12-23T19:22:30+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-23T19:22:33+00:00"
+  "run_id": "51417905445",
+  "state": "waiting_handoff"
 }
