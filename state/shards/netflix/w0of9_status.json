@@ -1,0 +1,24 @@
+{
+  "started_at": "2026-12-23T15:19:14+00:00",
+  "shard": "0/9",
+  "run_id": "51366833026",
+  "state": "running",
+  "shows_pending": 189,
+  "episodes_pending_at_start": 2184,
+  "filled": 15,
+  "failed": 0,
+  "remaining": 2169,
+  "current_show": {
+    "title": "The Upshaws",
+    "tmdb_tv": 121509,
+    "plan": "plans/netflix/the-upshaws-81028174.json",
+    "title_ar": ""
+  },
+  "attempted": 15,
+  "skipped_already_on_tmdb": 0,
+  "last": {
+    "episode": "121509 S2E5",
+    "result": "filled",
+    "at": "2026-12-23T15:21:29+00:00"
+  }
+}
