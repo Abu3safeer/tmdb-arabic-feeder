@@ -1,23 +1,25 @@
 {
   "started_at": "2026-12-23T12:50:51+00:00",
   "run_id": "51336433243",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 1635,
   "episodes_pending_at_start": 21477,
-  "filled": 405,
+  "filled": 416,
   "failed": 0,
-  "remaining": 21072,
+  "remaining": 21061,
   "current_show": {
     "title": "The King of Queens",
     "tmdb_tv": 4238,
     "plan": "plans/netflix/the-king-of-queens-70155573.json",
     "title_ar": ""
   },
-  "attempted": 405,
+  "attempted": 416,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "4238 S3E1",
+    "episode": "4238 S3E12",
     "result": "filled",
-    "at": "2026-12-23T13:49:18+00:00"
-  }
+    "at": "2026-12-23T13:50:53+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-23T13:50:56+00:00"
 }
