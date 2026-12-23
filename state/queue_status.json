@@ -1,24 +1,22 @@
 {
-  "started_at": "2026-12-23T12:51:17+00:00",
-  "run_id": "51336423266",
-  "state": "stopped_deadline",
-  "shows_pending": 819,
-  "episodes_pending_at_start": 11871,
-  "filled": 420,
+  "started_at": "2026-12-23T13:52:16+00:00",
+  "run_id": "51348543756",
+  "state": "running",
+  "shows_pending": 802,
+  "episodes_pending_at_start": 11451,
+  "filled": 15,
   "failed": 0,
-  "remaining": 11451,
+  "remaining": 11436,
   "current_show": {
-    "title": "Sacrificial Princess and the King of Beasts",
-    "tmdb_tv": 117024,
-    "plan": "plans/crunchyroll/sacrificial-princess-and-the-king-of-beasts.json"
+    "title": "The Duke of Death and His Maid",
+    "tmdb_tv": 117992,
+    "plan": "plans/crunchyroll/the-duke-of-death-and-his-maid.json"
   },
-  "attempted": 420,
+  "attempted": 15,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "117024 S1E12",
+    "episode": "117992 S1E3",
     "result": "filled",
-    "at": "2026-12-23T13:51:15+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-23T13:51:22+00:00"
+    "at": "2026-12-23T13:54:33+00:00"
+  }
 }
