@@ -2,23 +2,25 @@
   "started_at": "2026-12-23T16:20:17+00:00",
   "shard": "3/9",
   "run_id": "51379996395",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 161,
   "episodes_pending_at_start": 1711,
-  "filled": 405,
+  "filled": 412,
   "failed": 0,
-  "remaining": 1306,
+  "remaining": 1299,
   "current_show": {
-    "title": "Go! Live Your Way",
-    "tmdb_tv": 87024,
-    "plan": "plans/netflix/go-live-your-way-80220541.json",
+    "title": "Anaesthesia",
+    "tmdb_tv": 312006,
+    "plan": "plans/netflix/anaesthesia-81707669.json",
     "title_ar": ""
   },
-  "attempted": 405,
+  "attempted": 412,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "87024 S2E9",
+    "episode": "312006 S1E1",
     "result": "filled",
-    "at": "2026-12-23T17:19:17+00:00"
-  }
+    "at": "2026-12-23T17:20:19+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-23T17:20:22+00:00"
 }
