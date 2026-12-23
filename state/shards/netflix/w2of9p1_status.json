@@ -1,28 +1,8 @@
 {
-  "started_at": "2026-12-23T18:56:36+00:00",
+  "started_at": "2026-12-23T19:14:59+00:00",
   "shard": "2/9",
   "part": 1,
-  "split_gen": 1,
-  "run_id": "51412439957",
-  "state": "stopped_split_changed",
-  "shows_pending": 47,
-  "episodes_pending_at_start": 396,
-  "filled": 120,
-  "failed": 0,
-  "remaining": 276,
-  "current_show": {
-    "title": "Bake Squad",
-    "tmdb_tv": 129674,
-    "plan": "plans/netflix/bake-squad-81218438.json",
-    "title_ar": ""
-  },
-  "attempted": 120,
-  "skipped_already_on_tmdb": 0,
-  "last": {
-    "episode": "129674 S1E6",
-    "result": "filled",
-    "at": "2026-12-23T19:13:54+00:00"
-  },
-  "stop_reason": "split_changed",
-  "finished_at": "2026-12-23T19:13:59+00:00"
+  "split_gen": 2,
+  "run_id": "51416152407",
+  "state": "waiting_handoff"
 }
