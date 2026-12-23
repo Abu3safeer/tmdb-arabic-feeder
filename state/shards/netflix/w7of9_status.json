@@ -4,23 +4,25 @@
   "part": 0,
   "split_gen": 1,
   "run_id": "51405582307",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 44,
   "episodes_pending_at_start": 424,
-  "filled": 405,
+  "filled": 409,
   "failed": 0,
-  "remaining": 19,
+  "remaining": 15,
   "current_show": {
-    "title": "A Nation of Banchan",
-    "tmdb_tv": 233881,
-    "plan": "plans/netflix/a-nation-of-banchan-81686705.json",
+    "title": "REA(L)OVE",
+    "tmdb_tv": 79099,
+    "plan": "plans/netflix/rea-l-ove-80226927.json",
     "title_ar": ""
   },
-  "attempted": 405,
+  "attempted": 409,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "233881 S1E1",
+    "episode": "79099 S1E3",
     "result": "filled",
-    "at": "2026-12-23T19:21:52+00:00"
-  }
+    "at": "2026-12-23T19:22:30+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-23T19:22:33+00:00"
 }
