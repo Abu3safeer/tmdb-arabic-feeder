@@ -2,22 +2,24 @@
   "started_at": "2026-12-23T16:20:22+00:00",
   "shard": "6/9",
   "run_id": "51379990327",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 40,
   "episodes_pending_at_start": 466,
-  "filled": 390,
+  "filled": 396,
   "failed": 0,
-  "remaining": 76,
+  "remaining": 70,
   "current_show": {
-    "title": "The Dark History of the Reincarnated Villainess",
-    "tmdb_tv": 286404,
-    "plan": "plans/crunchyroll/the-dark-history-of-the-reincarnated-villainess.json"
+    "title": "المعركة المقدسة كيربيروس",
+    "tmdb_tv": 66102,
+    "plan": "plans/crunchyroll/cerberus.json"
   },
-  "attempted": 390,
+  "attempted": 396,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "286404 S1E8",
+    "episode": "66102 S1E2",
     "result": "filled",
-    "at": "2026-12-23T17:19:29+00:00"
-  }
+    "at": "2026-12-23T17:20:26+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-23T17:20:29+00:00"
 }
