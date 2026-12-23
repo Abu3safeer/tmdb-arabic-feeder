@@ -1,25 +1,23 @@
 {
-  "started_at": "2026-12-23T16:20:22+00:00",
+  "started_at": "2026-12-23T17:21:59+00:00",
   "shard": "6/9",
-  "run_id": "51379990327",
-  "state": "stopped_deadline",
-  "shows_pending": 40,
-  "episodes_pending_at_start": 466,
-  "filled": 396,
+  "run_id": "51392955245",
+  "state": "running",
+  "shows_pending": 7,
+  "episodes_pending_at_start": 70,
+  "filled": 15,
   "failed": 0,
-  "remaining": 70,
+  "remaining": 55,
   "current_show": {
-    "title": "المعركة المقدسة كيربيروس",
-    "tmdb_tv": 66102,
-    "plan": "plans/crunchyroll/cerberus.json"
+    "title": "MUTEKING THE Dancing HERO",
+    "tmdb_tv": 121947,
+    "plan": "plans/crunchyroll/muteking-the-dancing-hero.json"
   },
-  "attempted": 396,
+  "attempted": 15,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "66102 S1E2",
+    "episode": "121947 S1E6",
     "result": "filled",
-    "at": "2026-12-23T17:20:26+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-23T17:20:29+00:00"
+    "at": "2026-12-23T17:24:14+00:00"
+  }
 }
