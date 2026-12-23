@@ -1,26 +1,24 @@
 {
-  "started_at": "2026-12-23T16:22:08+00:00",
+  "started_at": "2026-12-23T17:23:00+00:00",
   "shard": "4/9",
-  "run_id": "51380120968",
-  "state": "stopped_deadline",
-  "shows_pending": 164,
-  "episodes_pending_at_start": 1830,
-  "filled": 408,
+  "run_id": "51393294926",
+  "state": "running",
+  "shows_pending": 139,
+  "episodes_pending_at_start": 1422,
+  "filled": 15,
   "failed": 0,
-  "remaining": 1422,
+  "remaining": 1407,
   "current_show": {
-    "title": "The Mechanism",
-    "tmdb_tv": 76954,
-    "plan": "plans/netflix/the-mechanism-80120485.json",
+    "title": "The Victims' Game",
+    "tmdb_tv": 101146,
+    "plan": "plans/netflix/the-victims-game-81227121.json",
     "title_ar": ""
   },
-  "attempted": 408,
+  "attempted": 15,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "76954 S2E1",
+    "episode": "101146 S1E8",
     "result": "filled",
-    "at": "2026-12-23T17:22:06+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-23T17:22:09+00:00"
+    "at": "2026-12-23T17:25:15+00:00"
+  }
 }
