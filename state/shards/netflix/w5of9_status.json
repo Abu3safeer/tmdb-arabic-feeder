@@ -1,26 +1,24 @@
 {
-  "started_at": "2026-12-23T16:20:48+00:00",
+  "started_at": "2026-12-23T17:21:55+00:00",
   "shard": "5/9",
-  "run_id": "51380098421",
-  "state": "stopped_deadline",
-  "shows_pending": 152,
-  "episodes_pending_at_start": 1461,
-  "filled": 396,
+  "run_id": "51393041567",
+  "state": "running",
+  "shows_pending": 126,
+  "episodes_pending_at_start": 1064,
+  "filled": 15,
   "failed": 0,
-  "remaining": 1064,
+  "remaining": 1049,
   "current_show": {
-    "title": "Cracow Monsters",
-    "tmdb_tv": 158396,
-    "plan": "plans/netflix/cracow-monsters-81068755.json",
+    "title": "Ganglands",
+    "tmdb_tv": 130523,
+    "plan": "plans/netflix/ganglands-81175433.json",
     "title_ar": ""
   },
-  "attempted": 397,
+  "attempted": 15,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "158396 S1E3",
+    "episode": "130523 S2E4",
     "result": "filled",
-    "at": "2026-12-23T17:20:49+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-23T17:20:52+00:00"
+    "at": "2026-12-23T17:24:02+00:00"
+  }
 }
