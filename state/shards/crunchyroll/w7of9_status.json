@@ -2,22 +2,24 @@
   "started_at": "2026-12-23T16:19:51+00:00",
   "shard": "7/9",
   "run_id": "51379926201",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 48,
   "episodes_pending_at_start": 593,
-  "filled": 420,
+  "filled": 421,
   "failed": 0,
-  "remaining": 173,
+  "remaining": 172,
   "current_show": {
     "title": "I'M KODAMA KAWASHIRI",
     "tmdb_tv": 133387,
     "plan": "plans/crunchyroll/im-kodama-kawashiri.json"
   },
-  "attempted": 420,
+  "attempted": 421,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "133387 S1E4",
+    "episode": "133387 S1E5",
     "result": "filled",
-    "at": "2026-12-23T17:19:32+00:00"
-  }
+    "at": "2026-12-23T17:19:54+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-23T17:19:57+00:00"
 }
