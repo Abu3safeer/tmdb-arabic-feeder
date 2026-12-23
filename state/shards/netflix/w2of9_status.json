@@ -1,19 +1,24 @@
 {
-  "started_at": "2026-12-23T17:33:22+00:00",
+  "started_at": "2026-12-23T17:41:32+00:00",
   "shard": "2/9",
-  "run_id": "51395478579",
-  "state": "stopped_rate_limited",
+  "run_id": "51397123451",
+  "state": "running",
   "shows_pending": 159,
   "episodes_pending_at_start": 1698,
-  "filled": 0,
+  "filled": 15,
   "failed": 0,
-  "remaining": 1698,
+  "remaining": 1683,
   "current_show": {
-    "title": "Terrace House: Tokyo 2019-2020",
-    "tmdb_tv": 88850,
-    "plan": "plans/netflix/terrace-house-tokyo-2019-2020-81077065.json",
+    "title": "The Light in Your Eyes",
+    "tmdb_tv": 86546,
+    "plan": "plans/netflix/the-light-in-your-eyes-81211166.json",
     "title_ar": ""
   },
-  "stop_reason": "rate_limited",
-  "finished_at": "2026-12-23T17:37:05+00:00"
+  "attempted": 15,
+  "skipped_already_on_tmdb": 0,
+  "last": {
+    "episode": "86546 S1E9",
+    "result": "filled",
+    "at": "2026-12-23T17:43:45+00:00"
+  }
 }
