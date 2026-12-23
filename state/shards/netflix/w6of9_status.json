@@ -1,19 +1,24 @@
 {
-  "started_at": "2026-12-23T17:33:30+00:00",
+  "started_at": "2026-12-23T17:41:26+00:00",
   "shard": "6/9",
-  "run_id": "51395484455",
-  "state": "stopped_rate_limited",
+  "run_id": "51397129508",
+  "state": "running",
   "shows_pending": 158,
   "episodes_pending_at_start": 1585,
-  "filled": 0,
+  "filled": 15,
   "failed": 0,
-  "remaining": 1585,
+  "remaining": 1570,
   "current_show": {
     "title": "Power Players",
     "tmdb_tv": 103659,
     "plan": "plans/netflix/power-players-81204650.json",
     "title_ar": ""
   },
-  "stop_reason": "rate_limited",
-  "finished_at": "2026-12-23T17:37:16+00:00"
+  "attempted": 15,
+  "skipped_already_on_tmdb": 0,
+  "last": {
+    "episode": "103659 S1E19",
+    "result": "filled",
+    "at": "2026-12-23T17:43:30+00:00"
+  }
 }
