@@ -2,23 +2,25 @@
   "started_at": "2026-12-23T16:20:09+00:00",
   "shard": "0/9",
   "run_id": "51379968859",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 175,
   "episodes_pending_at_start": 1773,
-  "filled": 389,
+  "filled": 400,
   "failed": 0,
-  "remaining": 1383,
+  "remaining": 1372,
   "current_show": {
-    "title": "Behind Every Star",
-    "tmdb_tv": 203697,
-    "plan": "plans/netflix/behind-every-star-81610897.json",
+    "title": "Badly in Love",
+    "tmdb_tv": 305379,
+    "plan": "plans/netflix/badly-in-love-81769466.json",
     "title_ar": ""
   },
-  "attempted": 390,
+  "attempted": 401,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "203697 S1E8",
+    "episode": "305379 S1E1",
     "result": "filled",
-    "at": "2026-12-23T17:18:32+00:00"
-  }
+    "at": "2026-12-23T17:20:09+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-23T17:20:13+00:00"
 }
