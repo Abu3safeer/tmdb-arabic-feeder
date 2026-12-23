@@ -1,25 +1,23 @@
 {
-  "started_at": "2026-12-23T15:19:02+00:00",
+  "started_at": "2026-12-23T16:19:51+00:00",
   "shard": "7/9",
-  "run_id": "51366812657",
-  "state": "stopped_deadline",
-  "shows_pending": 77,
-  "episodes_pending_at_start": 1001,
-  "filled": 403,
+  "run_id": "51379926201",
+  "state": "running",
+  "shows_pending": 48,
+  "episodes_pending_at_start": 593,
+  "filled": 15,
   "failed": 0,
-  "remaining": 593,
+  "remaining": 578,
   "current_show": {
-    "title": "Berserk: The Golden Age Arc - Memorial Edition",
-    "tmdb_tv": 211057,
-    "plan": "plans/crunchyroll/berserk-the-golden-age-arc---memorial-edition.json"
+    "title": "Hokkaido Gals Are Super Adorable!",
+    "tmdb_tv": 213181,
+    "plan": "plans/crunchyroll/hokkaido-gals-are-super-adorable.json"
   },
-  "attempted": 408,
+  "attempted": 15,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "211057 S1E1",
+    "episode": "213181 S1E3",
     "result": "filled",
-    "at": "2026-12-23T16:18:59+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-23T16:19:02+00:00"
+    "at": "2026-12-23T16:22:00+00:00"
+  }
 }
