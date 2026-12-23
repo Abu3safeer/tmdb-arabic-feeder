@@ -2,23 +2,25 @@
   "started_at": "2026-12-23T16:20:48+00:00",
   "shard": "5/9",
   "run_id": "51380098421",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 152,
   "episodes_pending_at_start": 1461,
-  "filled": 389,
+  "filled": 396,
   "failed": 0,
-  "remaining": 1071,
+  "remaining": 1064,
   "current_show": {
-    "title": "The Believers",
-    "tmdb_tv": 244571,
-    "plan": "plans/netflix/the-believers-81517165.json",
+    "title": "Cracow Monsters",
+    "tmdb_tv": 158396,
+    "plan": "plans/netflix/cracow-monsters-81068755.json",
     "title_ar": ""
   },
-  "attempted": 390,
+  "attempted": 397,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "244571 S2E4",
+    "episode": "158396 S1E3",
     "result": "filled",
-    "at": "2026-12-23T17:19:44+00:00"
-  }
+    "at": "2026-12-23T17:20:49+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-23T17:20:52+00:00"
 }
