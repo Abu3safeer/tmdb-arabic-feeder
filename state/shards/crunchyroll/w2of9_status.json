@@ -2,22 +2,24 @@
   "started_at": "2026-12-23T17:20:50+00:00",
   "shard": "2/9",
   "run_id": "51392855925",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 47,
   "episodes_pending_at_start": 533,
-  "filled": 390,
+  "filled": 401,
   "failed": 0,
-  "remaining": 143,
+  "remaining": 132,
   "current_show": {
-    "title": "ARP Backstage Pass",
-    "tmdb_tv": 97112,
-    "plan": "plans/crunchyroll/arp-backstage-pass.json"
+    "title": "Killed again, Mr. Detective.",
+    "tmdb_tv": 312293,
+    "plan": "plans/crunchyroll/killed-again-mr-detective.json"
   },
-  "attempted": 390,
+  "attempted": 401,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "97112 S1E6",
+    "episode": "312293 S1E7",
     "result": "filled",
-    "at": "2026-12-23T18:19:08+00:00"
-  }
+    "at": "2026-12-23T18:20:52+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-23T18:20:55+00:00"
 }
