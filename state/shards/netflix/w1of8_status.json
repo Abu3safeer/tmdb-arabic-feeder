@@ -1,0 +1,24 @@
+{
+  "started_at": "2026-12-23T15:07:56+00:00",
+  "shard": "1/8",
+  "run_id": "51364291176",
+  "state": "running",
+  "shows_pending": 207,
+  "episodes_pending_at_start": 2320,
+  "filled": 15,
+  "failed": 0,
+  "remaining": 2305,
+  "current_show": {
+    "title": "Den-noh Coil",
+    "tmdb_tv": 13265,
+    "plan": "plans/netflix/den-noh-coil-81299264.json",
+    "title_ar": ""
+  },
+  "attempted": 15,
+  "skipped_already_on_tmdb": 0,
+  "last": {
+    "episode": "13265 S1E15",
+    "result": "filled",
+    "at": "2026-12-23T15:10:18+00:00"
+  }
+}
