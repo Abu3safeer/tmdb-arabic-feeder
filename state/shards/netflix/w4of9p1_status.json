@@ -4,23 +4,25 @@
   "part": 1,
   "split_gen": 1,
   "run_id": "51413794815",
-  "state": "running",
+  "state": "finished",
   "shows_pending": 24,
   "episodes_pending_at_start": 168,
-  "filled": 165,
+  "filled": 168,
   "failed": 0,
-  "remaining": 3,
+  "remaining": 0,
   "current_show": {
-    "title": "Senzo: Murder of a Soccer Star",
-    "tmdb_tv": 195925,
-    "plan": "plans/netflix/senzo-murder-of-a-soccer-star-81343263.json",
+    "title": "Six Kings Slam",
+    "tmdb_tv": 303214,
+    "plan": "plans/netflix/six-kings-slam-82146358.json",
     "title_ar": ""
   },
-  "attempted": 165,
+  "attempted": 168,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "195925 S1E5",
+    "episode": "303214 S1E3",
     "result": "filled",
-    "at": "2026-12-23T19:28:15+00:00"
-  }
+    "at": "2026-12-23T19:28:53+00:00"
+  },
+  "stop_reason": "",
+  "finished_at": "2026-12-23T19:28:57+00:00"
 }
