@@ -5,19 +5,19 @@
   "state": "running",
   "shows_pending": 127,
   "episodes_pending_at_start": 1775,
-  "filled": 14,
+  "filled": 29,
   "failed": 0,
-  "remaining": 1760,
+  "remaining": 1745,
   "current_show": {
-    "title": "The Faraway Paladin",
-    "tmdb_tv": 123525,
-    "plan": "plans/crunchyroll/the-faraway-paladin.json"
+    "title": "FLCL",
+    "tmdb_tv": 5895,
+    "plan": "plans/crunchyroll/flcl.json"
   },
-  "attempted": 15,
+  "attempted": 30,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "123525 S1E12",
+    "episode": "5895 S2E3",
     "result": "filled",
-    "at": "2026-12-23T14:49:02+00:00"
+    "at": "2026-12-23T14:51:12+00:00"
   }
 }
