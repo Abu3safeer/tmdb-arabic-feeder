@@ -1,0 +1,24 @@
+{
+  "started_at": "2026-12-23T15:19:19+00:00",
+  "shard": "6/9",
+  "run_id": "51366892354",
+  "state": "running",
+  "shows_pending": 178,
+  "episodes_pending_at_start": 1921,
+  "filled": 14,
+  "failed": 0,
+  "remaining": 1906,
+  "current_show": {
+    "title": "The Order",
+    "tmdb_tv": 82104,
+    "plan": "plans/netflix/the-order-80238357.json",
+    "title_ar": ""
+  },
+  "attempted": 15,
+  "skipped_already_on_tmdb": 0,
+  "last": {
+    "episode": "82104 S2E2",
+    "result": "filled",
+    "at": "2026-12-23T15:21:22+00:00"
+  }
+}
