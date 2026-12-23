@@ -1,26 +1,24 @@
 {
-  "started_at": "2026-12-23T16:20:17+00:00",
+  "started_at": "2026-12-23T17:21:21+00:00",
   "shard": "3/9",
-  "run_id": "51379996395",
-  "state": "stopped_deadline",
-  "shows_pending": 161,
-  "episodes_pending_at_start": 1711,
-  "filled": 412,
+  "run_id": "51392925406",
+  "state": "running",
+  "shows_pending": 133,
+  "episodes_pending_at_start": 1299,
+  "filled": 15,
   "failed": 0,
-  "remaining": 1299,
+  "remaining": 1284,
   "current_show": {
-    "title": "Anaesthesia",
-    "tmdb_tv": 312006,
-    "plan": "plans/netflix/anaesthesia-81707669.json",
+    "title": "Love Is Blind: Brazil",
+    "tmdb_tv": 133356,
+    "plan": "plans/netflix/love-is-blind-brazil-81284981.json",
     "title_ar": ""
   },
-  "attempted": 412,
+  "attempted": 15,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "312006 S1E1",
+    "episode": "133356 S1E8",
     "result": "filled",
-    "at": "2026-12-23T17:20:19+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-23T17:20:22+00:00"
+    "at": "2026-12-23T17:23:34+00:00"
+  }
 }
