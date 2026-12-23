@@ -1,0 +1,23 @@
+{
+  "started_at": "2026-12-23T15:07:41+00:00",
+  "shard": "5/8",
+  "run_id": "51364244226",
+  "state": "running",
+  "shows_pending": 84,
+  "episodes_pending_at_start": 1113,
+  "filled": 15,
+  "failed": 0,
+  "remaining": 1098,
+  "current_show": {
+    "title": "RE-MAIN",
+    "tmdb_tv": 120013,
+    "plan": "plans/crunchyroll/re-main.json"
+  },
+  "attempted": 15,
+  "skipped_already_on_tmdb": 0,
+  "last": {
+    "episode": "120013 S1E3",
+    "result": "filled",
+    "at": "2026-12-23T15:10:00+00:00"
+  }
+}
