@@ -1,0 +1,23 @@
+{
+  "started_at": "2026-12-23T15:18:59+00:00",
+  "shard": "6/9",
+  "run_id": "51366803973",
+  "state": "running",
+  "shows_pending": 64,
+  "episodes_pending_at_start": 871,
+  "filled": 4,
+  "failed": 0,
+  "remaining": 856,
+  "current_show": {
+    "title": "Gundam Build Divers",
+    "tmdb_tv": 76821,
+    "plan": "plans/crunchyroll/gundam-build-divers.json"
+  },
+  "attempted": 15,
+  "skipped_already_on_tmdb": 0,
+  "last": {
+    "episode": "76821 S1E5",
+    "result": "filled",
+    "at": "2026-12-23T15:20:23+00:00"
+  }
+}
