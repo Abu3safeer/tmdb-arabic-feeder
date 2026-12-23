@@ -1,25 +1,23 @@
 {
-  "started_at": "2026-12-23T16:20:05+00:00",
+  "started_at": "2026-12-23T17:21:17+00:00",
   "shard": "4/9",
-  "run_id": "51379942613",
-  "state": "stopped_deadline",
-  "shows_pending": 59,
-  "episodes_pending_at_start": 664,
-  "filled": 408,
+  "run_id": "51392888993",
+  "state": "running",
+  "shows_pending": 24,
+  "episodes_pending_at_start": 256,
+  "filled": 15,
   "failed": 0,
-  "remaining": 256,
+  "remaining": 241,
   "current_show": {
-    "title": "Lapis Re:LiGHTs",
-    "tmdb_tv": 96556,
-    "plan": "plans/crunchyroll/lapis-relights.json"
+    "title": "I'm a Noble on the Brink of Ruin, So I Might as Well Try Mastering Magic",
+    "tmdb_tv": 261301,
+    "plan": "plans/crunchyroll/im-a-noble-on-the-brink-of-ruin-so-i-might-as-well-try-mastering-magic.json"
   },
-  "attempted": 408,
+  "attempted": 15,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "96556 S1E8",
+    "episode": "261301 S1E11",
     "result": "filled",
-    "at": "2026-12-23T17:20:06+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-23T17:20:09+00:00"
+    "at": "2026-12-23T17:23:35+00:00"
+  }
 }
