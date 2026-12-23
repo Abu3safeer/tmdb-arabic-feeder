@@ -1,0 +1,23 @@
+{
+  "started_at": "2026-12-23T15:07:24+00:00",
+  "shard": "6/8",
+  "run_id": "51364251174",
+  "state": "running",
+  "shows_pending": 93,
+  "episodes_pending_at_start": 1233,
+  "filled": 15,
+  "failed": 0,
+  "remaining": 1218,
+  "current_show": {
+    "title": "Twin Star Exorcists",
+    "tmdb_tv": 66078,
+    "plan": "plans/crunchyroll/twin-star-exorcists.json"
+  },
+  "attempted": 15,
+  "skipped_already_on_tmdb": 0,
+  "last": {
+    "episode": "66078 S1E34",
+    "result": "filled",
+    "at": "2026-12-23T15:09:36+00:00"
+  }
+}
