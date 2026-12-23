@@ -4,23 +4,25 @@
   "part": 0,
   "split_gen": 1,
   "run_id": "51413404503",
-  "state": "running",
+  "state": "finished",
   "shows_pending": 16,
   "episodes_pending_at_start": 91,
-  "filled": 90,
+  "filled": 91,
   "failed": 0,
-  "remaining": 1,
+  "remaining": 0,
   "current_show": {
     "title": "The Last Hours of Mario Biondo",
     "tmdb_tv": 231015,
     "plan": "plans/netflix/the-last-hours-of-mario-biondo-81648987.json",
     "title_ar": ""
   },
-  "attempted": 90,
+  "attempted": 91,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "231015 S1E2",
+    "episode": "231015 S1E3",
     "result": "filled",
-    "at": "2026-12-23T19:14:59+00:00"
-  }
+    "at": "2026-12-23T19:15:21+00:00"
+  },
+  "stop_reason": "",
+  "finished_at": "2026-12-23T19:15:24+00:00"
 }
