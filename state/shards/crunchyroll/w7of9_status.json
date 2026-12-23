@@ -2,22 +2,24 @@
   "started_at": "2026-12-23T17:20:50+00:00",
   "shard": "7/9",
   "run_id": "51392843424",
-  "state": "running",
+  "state": "finished",
   "shows_pending": 15,
   "episodes_pending_at_start": 172,
-  "filled": 165,
+  "filled": 172,
   "failed": 0,
-  "remaining": 7,
+  "remaining": 0,
   "current_show": {
     "title": "Working Buddies!",
     "tmdb_tv": 76174,
     "plan": "plans/crunchyroll/working-buddies.json"
   },
-  "attempted": 165,
+  "attempted": 172,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "76174 S2E5",
+    "episode": "76174 S2E12",
     "result": "filled",
-    "at": "2026-12-23T17:44:40+00:00"
-  }
+    "at": "2026-12-23T17:45:43+00:00"
+  },
+  "stop_reason": "",
+  "finished_at": "2026-12-23T17:45:46+00:00"
 }
