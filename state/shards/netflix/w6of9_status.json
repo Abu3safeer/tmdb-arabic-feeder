@@ -4,23 +4,25 @@
   "part": 0,
   "split_gen": 2,
   "run_id": "51416968573",
-  "state": "running",
+  "state": "finished",
   "shows_pending": 20,
   "episodes_pending_at_start": 136,
-  "filled": 135,
+  "filled": 136,
   "failed": 0,
-  "remaining": 1,
+  "remaining": 0,
   "current_show": {
     "title": "Drive Hard: The Maloof Way",
     "tmdb_tv": 207258,
     "plan": "plans/netflix/drive-hard-the-maloof-way-81195982.json",
     "title_ar": ""
   },
-  "attempted": 135,
+  "attempted": 136,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "207258 S1E7",
+    "episode": "207258 S1E8",
     "result": "filled",
-    "at": "2026-12-23T19:38:34+00:00"
-  }
+    "at": "2026-12-23T19:38:45+00:00"
+  },
+  "stop_reason": "",
+  "finished_at": "2026-12-23T19:38:49+00:00"
 }
