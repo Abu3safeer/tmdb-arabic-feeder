@@ -2,22 +2,24 @@
   "started_at": "2026-12-23T18:21:51+00:00",
   "shard": "2/9",
   "run_id": "51405422786",
-  "state": "running",
+  "state": "finished",
   "shows_pending": 13,
   "episodes_pending_at_start": 132,
-  "filled": 120,
+  "filled": 132,
   "failed": 0,
-  "remaining": 12,
+  "remaining": 0,
   "current_show": {
-    "title": "EAGLE TALON ~Golden Spell~",
-    "tmdb_tv": 114590,
-    "plan": "plans/crunchyroll/eagle-talon-golden-spell.json"
+    "title": "Tantei Team KZ Jiken Note",
+    "tmdb_tv": 77123,
+    "plan": "plans/crunchyroll/tantei-team-kz-jiken-note.json"
   },
-  "attempted": 120,
+  "attempted": 132,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "114590 S1E12",
+    "episode": "77123 S1E12",
     "result": "filled",
-    "at": "2026-12-23T18:40:33+00:00"
-  }
+    "at": "2026-12-23T18:42:31+00:00"
+  },
+  "stop_reason": "",
+  "finished_at": "2026-12-23T18:42:35+00:00"
 }
