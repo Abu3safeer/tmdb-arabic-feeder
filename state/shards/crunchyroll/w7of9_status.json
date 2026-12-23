@@ -5,19 +5,19 @@
   "state": "running",
   "shows_pending": 77,
   "episodes_pending_at_start": 1001,
-  "filled": 355,
+  "filled": 370,
   "failed": 0,
-  "remaining": 641,
+  "remaining": 626,
   "current_show": {
-    "title": "AHO-GIRL",
-    "tmdb_tv": 72502,
-    "plan": "plans/crunchyroll/aho-girl.json"
+    "title": "WorldEnd: What are you doing at the end of the world? Are you busy? Will you save us?",
+    "tmdb_tv": 70639,
+    "plan": "plans/crunchyroll/worldend-what-are-you-doing-at-the-end-of-the-world-are-you-busy-will-you-save-us.json"
   },
-  "attempted": 360,
+  "attempted": 375,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "72502 S1E11",
+    "episode": "70639 S1E2",
     "result": "filled",
-    "at": "2026-12-23T16:11:32+00:00"
+    "at": "2026-12-23T16:13:59+00:00"
   }
 }
