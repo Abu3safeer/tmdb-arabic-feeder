@@ -2,7 +2,7 @@
   "started_at": "2026-12-23T15:18:59+00:00",
   "shard": "6/9",
   "run_id": "51366803973",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 64,
   "episodes_pending_at_start": 871,
   "filled": 394,
@@ -19,5 +19,7 @@
     "episode": "91455 S1E2",
     "result": "filled",
     "at": "2026-12-23T16:18:52+00:00"
-  }
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-23T16:19:16+00:00"
 }
