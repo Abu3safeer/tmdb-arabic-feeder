@@ -5,19 +5,19 @@
   "state": "running",
   "shows_pending": 119,
   "episodes_pending_at_start": 1601,
-  "filled": 28,
+  "filled": 42,
   "failed": 0,
-  "remaining": 1571,
+  "remaining": 1556,
   "current_show": {
     "title": "Unnamed Memory",
     "tmdb_tv": 216272,
     "plan": "plans/crunchyroll/unnamed-memory.json"
   },
-  "attempted": 30,
+  "attempted": 45,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "216272 S1E7",
-    "result": "complete",
-    "at": "2026-12-23T14:50:36+00:00"
+    "episode": "216272 S1E22",
+    "result": "filled",
+    "at": "2026-12-23T14:52:40+00:00"
   }
 }
