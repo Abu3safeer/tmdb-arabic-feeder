@@ -2,7 +2,7 @@
   "started_at": "2026-12-23T16:20:33+00:00",
   "shard": "8/9",
   "run_id": "51379982112",
-  "state": "running",
+  "state": "finished",
   "shows_pending": 32,
   "episodes_pending_at_start": 345,
   "filled": 345,
@@ -19,5 +19,7 @@
     "episode": "90215 S1E12",
     "result": "filled",
     "at": "2026-12-23T17:11:50+00:00"
-  }
+  },
+  "stop_reason": "",
+  "finished_at": "2026-12-23T17:11:57+00:00"
 }
