@@ -2,22 +2,24 @@
   "started_at": "2026-12-23T17:21:17+00:00",
   "shard": "4/9",
   "run_id": "51392888993",
-  "state": "running",
+  "state": "finished",
   "shows_pending": 24,
   "episodes_pending_at_start": 256,
-  "filled": 255,
+  "filled": 256,
   "failed": 0,
-  "remaining": 1,
+  "remaining": 0,
   "current_show": {
     "title": "That is the Bottleneck",
     "tmdb_tv": 109786,
     "plan": "plans/crunchyroll/that-is-the-bottleneck.json"
   },
-  "attempted": 255,
+  "attempted": 256,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "109786 S1E8",
+    "episode": "109786 S1E9",
     "result": "filled",
-    "at": "2026-12-23T18:00:43+00:00"
-  }
+    "at": "2026-12-23T18:00:57+00:00"
+  },
+  "stop_reason": "",
+  "finished_at": "2026-12-23T18:01:00+00:00"
 }
