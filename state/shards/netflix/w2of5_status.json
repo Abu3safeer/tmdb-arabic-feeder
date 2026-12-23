@@ -1,0 +1,24 @@
+{
+  "started_at": "2026-12-23T14:35:22+00:00",
+  "shard": "2/5",
+  "run_id": "51357387071",
+  "state": "running",
+  "shows_pending": 310,
+  "episodes_pending_at_start": 4040,
+  "filled": 13,
+  "failed": 0,
+  "remaining": 4025,
+  "current_show": {
+    "title": "Parenthood",
+    "tmdb_tv": 21762,
+    "plan": "plans/netflix/parenthood-70157304.json",
+    "title_ar": ""
+  },
+  "attempted": 15,
+  "skipped_already_on_tmdb": 0,
+  "last": {
+    "episode": "21762 S3E7",
+    "result": "filled",
+    "at": "2026-12-23T14:37:25+00:00"
+  }
+}
