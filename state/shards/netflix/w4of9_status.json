@@ -1,26 +1,24 @@
 {
-  "started_at": "2026-12-23T15:19:53+00:00",
+  "started_at": "2026-12-23T16:22:08+00:00",
   "shard": "4/9",
-  "run_id": "51366870645",
-  "state": "stopped_deadline",
-  "shows_pending": 183,
-  "episodes_pending_at_start": 2248,
-  "filled": 418,
+  "run_id": "51380120968",
+  "state": "running",
+  "shows_pending": 164,
+  "episodes_pending_at_start": 1830,
+  "filled": 15,
   "failed": 0,
-  "remaining": 1830,
+  "remaining": 1815,
   "current_show": {
-    "title": "White Lines",
-    "tmdb_tv": 90265,
-    "plan": "plans/netflix/white-lines-80993591.json",
+    "title": "Doctor John",
+    "tmdb_tv": 90706,
+    "plan": "plans/netflix/doctor-john-81343862.json",
     "title_ar": ""
   },
-  "attempted": 418,
+  "attempted": 15,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "90265 S1E5",
+    "episode": "90706 S1E10",
     "result": "filled",
-    "at": "2026-12-23T16:19:51+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-23T16:19:54+00:00"
+    "at": "2026-12-23T16:24:13+00:00"
+  }
 }
