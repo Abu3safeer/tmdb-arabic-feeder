@@ -1,0 +1,24 @@
+{
+  "started_at": "2026-12-23T14:46:33+00:00",
+  "shard": "3/6",
+  "run_id": "51359863030",
+  "state": "running",
+  "shows_pending": 281,
+  "episodes_pending_at_start": 3139,
+  "filled": 15,
+  "failed": 0,
+  "remaining": 3124,
+  "current_show": {
+    "title": "Travelers",
+    "tmdb_tv": 67683,
+    "plan": "plans/netflix/travelers-80105699.json",
+    "title_ar": ""
+  },
+  "attempted": 15,
+  "skipped_already_on_tmdb": 0,
+  "last": {
+    "episode": "67683 S1E7",
+    "result": "filled",
+    "at": "2026-12-23T14:48:52+00:00"
+  }
+}
