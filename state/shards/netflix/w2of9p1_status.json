@@ -4,7 +4,7 @@
   "part": 1,
   "split_gen": 1,
   "run_id": "51412439957",
-  "state": "running",
+  "state": "stopped_split_changed",
   "shows_pending": 47,
   "episodes_pending_at_start": 396,
   "filled": 120,
@@ -22,5 +22,7 @@
     "episode": "129674 S1E6",
     "result": "filled",
     "at": "2026-12-23T19:13:54+00:00"
-  }
+  },
+  "stop_reason": "split_changed",
+  "finished_at": "2026-12-23T19:13:59+00:00"
 }
