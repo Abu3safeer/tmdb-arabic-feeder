@@ -2,23 +2,25 @@
   "started_at": "2026-12-23T15:19:17+00:00",
   "shard": "3/9",
   "run_id": "51366861176",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 174,
   "episodes_pending_at_start": 2126,
-  "filled": 403,
+  "filled": 413,
   "failed": 0,
-  "remaining": 1721,
+  "remaining": 1711,
   "current_show": {
     "title": "Somebody Feed Phil",
     "tmdb_tv": 76305,
     "plan": "plans/netflix/somebody-feed-phil-80146601.json",
     "title_ar": ""
   },
-  "attempted": 405,
+  "attempted": 415,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "76305 S4E4",
+    "episode": "76305 S6E4",
     "result": "filled",
-    "at": "2026-12-23T16:17:56+00:00"
-  }
+    "at": "2026-12-23T16:19:22+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-23T16:19:25+00:00"
 }
