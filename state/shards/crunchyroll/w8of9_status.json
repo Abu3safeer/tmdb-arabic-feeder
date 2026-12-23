@@ -1,25 +1,23 @@
 {
-  "started_at": "2026-12-23T15:19:11+00:00",
+  "started_at": "2026-12-23T16:20:33+00:00",
   "shard": "8/9",
-  "run_id": "51366824222",
-  "state": "stopped_deadline",
-  "shows_pending": 60,
-  "episodes_pending_at_start": 758,
-  "filled": 409,
+  "run_id": "51379982112",
+  "state": "running",
+  "shows_pending": 32,
+  "episodes_pending_at_start": 345,
+  "filled": 15,
   "failed": 0,
-  "remaining": 345,
+  "remaining": 330,
   "current_show": {
-    "title": "Always a Catch!",
-    "tmdb_tv": 304820,
-    "plan": "plans/crunchyroll/always-a-catch.json"
+    "title": "Anne-Happy",
+    "tmdb_tv": 66113,
+    "plan": "plans/crunchyroll/anne-happy.json"
   },
-  "attempted": 413,
+  "attempted": 15,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "304820 S1E5",
+    "episode": "66113 S1E8",
     "result": "filled",
-    "at": "2026-12-23T16:19:15+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-23T16:19:18+00:00"
+    "at": "2026-12-23T16:22:46+00:00"
+  }
 }
