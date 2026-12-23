@@ -2,22 +2,24 @@
   "started_at": "2026-12-23T18:21:41+00:00",
   "shard": "3/9",
   "run_id": "51405395415",
-  "state": "running",
+  "state": "finished",
   "shows_pending": 8,
   "episodes_pending_at_start": 167,
-  "filled": 165,
+  "filled": 167,
   "failed": 0,
-  "remaining": 2,
+  "remaining": 0,
   "current_show": {
     "title": "Magical Somera-chan",
     "tmdb_tv": 90327,
     "plan": "plans/crunchyroll/magical-somera-chan.json"
   },
-  "attempted": 165,
+  "attempted": 167,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "90327 S1E10",
+    "episode": "90327 S1E12",
     "result": "filled",
-    "at": "2026-12-23T18:46:29+00:00"
-  }
+    "at": "2026-12-23T18:46:49+00:00"
+  },
+  "stop_reason": "",
+  "finished_at": "2026-12-23T18:46:52+00:00"
 }
