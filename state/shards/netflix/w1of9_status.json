@@ -1,8 +1,26 @@
 {
-  "started_at": "2026-12-23T19:04:04+00:00",
+  "started_at": "2026-12-23T19:04:08+00:00",
   "shard": "1/9",
   "part": 0,
   "split_gen": 1,
   "run_id": "51413899698",
-  "state": "waiting_handoff"
+  "state": "running",
+  "shows_pending": 21,
+  "episodes_pending_at_start": 111,
+  "filled": 15,
+  "failed": 0,
+  "remaining": 96,
+  "current_show": {
+    "title": "Dogs",
+    "tmdb_tv": 83602,
+    "plan": "plans/netflix/dogs-80191036.json",
+    "title_ar": ""
+  },
+  "attempted": 15,
+  "skipped_already_on_tmdb": 0,
+  "last": {
+    "episode": "83602 S1E4",
+    "result": "filled",
+    "at": "2026-12-23T19:06:30+00:00"
+  }
 }
