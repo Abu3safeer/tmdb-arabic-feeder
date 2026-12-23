@@ -4,23 +4,25 @@
   "part": 1,
   "split_gen": 1,
   "run_id": "51413617855",
-  "state": "running",
+  "state": "finished",
   "shows_pending": 36,
   "episodes_pending_at_start": 274,
-  "filled": 270,
+  "filled": 274,
   "failed": 0,
-  "remaining": 4,
+  "remaining": 0,
   "current_show": {
-    "title": "Twentysomethings: Austin",
-    "tmdb_tv": 134369,
-    "plan": "plans/netflix/twentysomethings-austin-81441828.json",
+    "title": "Baby Animal Cam",
+    "tmdb_tv": 236447,
+    "plan": "plans/netflix/baby-animal-cam-81730862.json",
     "title_ar": ""
   },
-  "attempted": 270,
+  "attempted": 274,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "134369 S1E12",
+    "episode": "236447 S1E4",
     "result": "filled",
-    "at": "2026-12-23T19:42:34+00:00"
-  }
+    "at": "2026-12-23T19:43:13+00:00"
+  },
+  "stop_reason": "",
+  "finished_at": "2026-12-23T19:43:16+00:00"
 }
