@@ -2,23 +2,25 @@
   "started_at": "2026-12-23T16:20:58+00:00",
   "shard": "8/9",
   "run_id": "51380149308",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 181,
   "episodes_pending_at_start": 2023,
-  "filled": 405,
+  "filled": 415,
   "failed": 0,
-  "remaining": 1618,
+  "remaining": 1608,
   "current_show": {
-    "title": "Rugal",
-    "tmdb_tv": 97766,
-    "plan": "plans/netflix/rugal-81243994.json",
+    "title": "Gordon",
+    "tmdb_tv": 340280,
+    "plan": "plans/netflix/gordon-81657614.json",
     "title_ar": ""
   },
-  "attempted": 405,
+  "attempted": 415,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "97766 S1E7",
+    "episode": "340280 S1E1",
     "result": "filled",
-    "at": "2026-12-23T17:19:32+00:00"
-  }
+    "at": "2026-12-23T17:20:57+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-23T17:21:01+00:00"
 }
