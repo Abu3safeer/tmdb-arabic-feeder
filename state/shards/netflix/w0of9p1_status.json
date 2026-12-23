@@ -1,8 +1,26 @@
 {
-  "started_at": "2026-12-23T18:01:54+00:00",
+  "started_at": "2026-12-23T18:02:04+00:00",
   "shard": "0/9",
   "part": 1,
   "split_gen": 1,
   "run_id": "51401158944",
-  "state": "waiting_handoff"
+  "state": "running",
+  "shows_pending": 69,
+  "episodes_pending_at_start": 589,
+  "filled": 15,
+  "failed": 0,
+  "remaining": 574,
+  "current_show": {
+    "title": "Owning Manhattan",
+    "tmdb_tv": 255690,
+    "plan": "plans/netflix/owning-manhattan-81591298.json",
+    "title_ar": ""
+  },
+  "attempted": 15,
+  "skipped_already_on_tmdb": 0,
+  "last": {
+    "episode": "255690 S2E5",
+    "result": "filled",
+    "at": "2026-12-23T18:04:16+00:00"
+  }
 }
