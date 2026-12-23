@@ -1,0 +1,24 @@
+{
+  "started_at": "2026-12-23T14:46:44+00:00",
+  "shard": "5/6",
+  "run_id": "51359880624",
+  "state": "running",
+  "shows_pending": 284,
+  "episodes_pending_at_start": 3448,
+  "filled": 15,
+  "failed": 0,
+  "remaining": 3433,
+  "current_show": {
+    "title": "TIGER & BUNNY",
+    "tmdb_tv": 39659,
+    "plan": "plans/netflix/tiger-and-bunny-80039972.json",
+    "title_ar": ""
+  },
+  "attempted": 15,
+  "skipped_already_on_tmdb": 0,
+  "last": {
+    "episode": "39659 S1E18",
+    "result": "filled",
+    "at": "2026-12-23T14:49:00+00:00"
+  }
+}
