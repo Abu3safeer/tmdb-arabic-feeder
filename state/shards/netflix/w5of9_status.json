@@ -1,26 +1,8 @@
 {
-  "started_at": "2026-12-23T17:21:55+00:00",
+  "started_at": "2026-12-23T18:22:45+00:00",
   "shard": "5/9",
-  "run_id": "51393041567",
-  "state": "stopped_deadline",
-  "shows_pending": 126,
-  "episodes_pending_at_start": 1064,
-  "filled": 413,
-  "failed": 0,
-  "remaining": 651,
-  "current_show": {
-    "title": "With Love, Meghan",
-    "tmdb_tv": 280976,
-    "plan": "plans/netflix/with-love-meghan-81770808.json",
-    "title_ar": ""
-  },
-  "attempted": 413,
-  "skipped_already_on_tmdb": 0,
-  "last": {
-    "episode": "280976 S2E4",
-    "result": "filled",
-    "at": "2026-12-23T18:21:53+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-23T18:21:57+00:00"
+  "part": 0,
+  "split_gen": 1,
+  "run_id": "51405620952",
+  "state": "waiting_handoff"
 }
