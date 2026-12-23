@@ -7,20 +7,20 @@
   "state": "running",
   "shows_pending": 21,
   "episodes_pending_at_start": 111,
-  "filled": 90,
+  "filled": 105,
   "failed": 0,
-  "remaining": 21,
+  "remaining": 6,
   "current_show": {
-    "title": "Summer Job",
-    "tmdb_tv": 214669,
-    "plan": "plans/netflix/summer-job-81417726.json",
+    "title": "Home Game",
+    "tmdb_tv": 105274,
+    "plan": "plans/netflix/home-game-80227160.json",
     "title_ar": ""
   },
-  "attempted": 90,
+  "attempted": 105,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "214669 S1E2",
+    "episode": "105274 S1E4",
     "result": "filled",
-    "at": "2026-12-23T19:17:52+00:00"
+    "at": "2026-12-23T19:20:06+00:00"
   }
 }
