@@ -1,28 +1,8 @@
 {
-  "started_at": "2026-12-23T18:00:24+00:00",
+  "started_at": "2026-12-23T19:01:36+00:00",
   "shard": "3/9",
   "part": 0,
   "split_gen": 1,
-  "run_id": "51400795404",
-  "state": "stopped_deadline",
-  "shows_pending": 58,
-  "episodes_pending_at_start": 504,
-  "filled": 412,
-  "failed": 0,
-  "remaining": 91,
-  "current_show": {
-    "title": "WWII in Color: Road to Victory",
-    "tmdb_tv": 153966,
-    "plan": "plans/netflix/wwii-in-color-road-to-victory-81488464.json",
-    "title_ar": ""
-  },
-  "attempted": 413,
-  "skipped_already_on_tmdb": 0,
-  "last": {
-    "episode": "153966 S1E3",
-    "result": "filled",
-    "at": "2026-12-23T19:00:27+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-23T19:00:30+00:00"
+  "run_id": "51413404503",
+  "state": "waiting_handoff"
 }
