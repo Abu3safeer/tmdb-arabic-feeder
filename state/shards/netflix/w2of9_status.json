@@ -4,23 +4,25 @@
   "part": 0,
   "split_gen": 1,
   "run_id": "51399339277",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 77,
   "episodes_pending_at_start": 819,
-  "filled": 390,
+  "filled": 403,
   "failed": 0,
-  "remaining": 429,
+  "remaining": 416,
   "current_show": {
-    "title": "Glamorous",
-    "tmdb_tv": 205166,
-    "plan": "plans/netflix/glamorous-81076871.json",
+    "title": "Why didn’t I tell you a million times?",
+    "tmdb_tv": 216227,
+    "plan": "plans/netflix/why-didn-t-i-tell-you-a-million-times-81665637.json",
     "title_ar": ""
   },
-  "attempted": 390,
+  "attempted": 403,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "205166 S1E3",
+    "episode": "81902 S1E6",
     "result": "filled",
-    "at": "2026-12-23T18:50:57+00:00"
-  }
+    "at": "2026-12-23T18:52:51+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-23T18:52:54+00:00"
 }
