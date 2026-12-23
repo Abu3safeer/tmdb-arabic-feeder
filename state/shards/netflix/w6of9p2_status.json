@@ -1,8 +1,26 @@
 {
-  "started_at": "2026-12-23T19:17:25+00:00",
+  "started_at": "2026-12-23T19:18:13+00:00",
   "shard": "6/9",
   "part": 2,
   "split_gen": 2,
   "run_id": "51416619039",
-  "state": "waiting_handoff"
+  "state": "running",
+  "shows_pending": 23,
+  "episodes_pending_at_start": 160,
+  "filled": 15,
+  "failed": 0,
+  "remaining": 145,
+  "current_show": {
+    "title": "Prank Encounters",
+    "tmdb_tv": 94515,
+    "plan": "plans/netflix/prank-encounters-81017316.json",
+    "title_ar": ""
+  },
+  "attempted": 15,
+  "skipped_already_on_tmdb": 0,
+  "last": {
+    "episode": "94515 S2E7",
+    "result": "filled",
+    "at": "2026-12-23T19:20:28+00:00"
+  }
 }
