@@ -4,23 +4,25 @@
   "part": 0,
   "split_gen": 1,
   "run_id": "51413899698",
-  "state": "running",
+  "state": "finished",
   "shows_pending": 21,
   "episodes_pending_at_start": 111,
-  "filled": 105,
+  "filled": 111,
   "failed": 0,
-  "remaining": 6,
+  "remaining": 0,
   "current_show": {
-    "title": "Home Game",
-    "tmdb_tv": 105274,
-    "plan": "plans/netflix/home-game-80227160.json",
+    "title": "7 Days Out",
+    "tmdb_tv": 85159,
+    "plan": "plans/netflix/7-days-out-80207124.json",
     "title_ar": ""
   },
-  "attempted": 105,
+  "attempted": 111,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "105274 S1E4",
+    "episode": "85159 S1E6",
     "result": "filled",
-    "at": "2026-12-23T19:20:06+00:00"
-  }
+    "at": "2026-12-23T19:21:03+00:00"
+  },
+  "stop_reason": "",
+  "finished_at": "2026-12-23T19:21:06+00:00"
 }
