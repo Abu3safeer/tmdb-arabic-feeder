@@ -4,23 +4,25 @@
   "part": 1,
   "split_gen": 1,
   "run_id": "51401162892",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 60,
   "episodes_pending_at_start": 544,
-  "filled": 390,
+  "filled": 402,
   "failed": 0,
-  "remaining": 154,
+  "remaining": 142,
   "current_show": {
-    "title": "Reporting for Duty",
-    "tmdb_tv": 232644,
-    "plan": "plans/netflix/reporting-for-duty-81457722.json",
+    "title": "Justice Served",
+    "tmdb_tv": 205788,
+    "plan": "plans/netflix/justice-served-81287440.json",
     "title_ar": ""
   },
-  "attempted": 390,
+  "attempted": 402,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "232644 S1E2",
+    "episode": "205788 S1E1",
     "result": "filled",
-    "at": "2026-12-23T18:59:33+00:00"
-  }
+    "at": "2026-12-23T19:01:21+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-23T19:01:25+00:00"
 }
