@@ -1,8 +1,26 @@
 {
-  "started_at": "2026-12-23T18:01:15+00:00",
+  "started_at": "2026-12-23T18:01:22+00:00",
   "shard": "6/9",
   "part": 1,
   "split_gen": 1,
   "run_id": "51401143483",
-  "state": "waiting_handoff"
+  "state": "running",
+  "shows_pending": 76,
+  "episodes_pending_at_start": 705,
+  "filled": 14,
+  "failed": 0,
+  "remaining": 690,
+  "current_show": {
+    "title": "Oh My Venus",
+    "tmdb_tv": 64320,
+    "plan": "plans/netflix/oh-my-venus-80188354.json",
+    "title_ar": ""
+  },
+  "attempted": 15,
+  "skipped_already_on_tmdb": 0,
+  "last": {
+    "episode": "64320 S1E15",
+    "result": "filled",
+    "at": "2026-12-23T18:03:25+00:00"
+  }
 }
