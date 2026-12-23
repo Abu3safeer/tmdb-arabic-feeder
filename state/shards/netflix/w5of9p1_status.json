@@ -1,8 +1,26 @@
 {
-  "started_at": "2026-12-23T18:48:31+00:00",
+  "started_at": "2026-12-23T18:48:43+00:00",
   "shard": "5/9",
   "part": 1,
   "split_gen": 1,
   "run_id": "51410843408",
-  "state": "waiting_handoff"
+  "state": "running",
+  "shows_pending": 43,
+  "episodes_pending_at_start": 325,
+  "filled": 15,
+  "failed": 0,
+  "remaining": 310,
+  "current_show": {
+    "title": "Turn to me Mukai-kun",
+    "tmdb_tv": 228920,
+    "plan": "plans/netflix/turn-to-me-mukai-kun-81709819.json",
+    "title_ar": ""
+  },
+  "attempted": 15,
+  "skipped_already_on_tmdb": 0,
+  "last": {
+    "episode": "228920 S1E1",
+    "result": "filled",
+    "at": "2026-12-23T18:51:03+00:00"
+  }
 }
