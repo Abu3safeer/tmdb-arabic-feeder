@@ -1,8 +1,26 @@
 {
-  "started_at": "2026-12-23T19:00:35+00:00",
+  "started_at": "2026-12-23T19:00:40+00:00",
   "shard": "4/9",
   "part": 0,
   "split_gen": 1,
   "run_id": "51413217301",
-  "state": "waiting_handoff"
+  "state": "running",
+  "shows_pending": 26,
+  "episodes_pending_at_start": 206,
+  "filled": 15,
+  "failed": 0,
+  "remaining": 191,
+  "current_show": {
+    "title": "Ariyoshi Assists",
+    "tmdb_tv": 220783,
+    "plan": "plans/netflix/ariyoshi-assists-81607095.json",
+    "title_ar": ""
+  },
+  "attempted": 15,
+  "skipped_already_on_tmdb": 0,
+  "last": {
+    "episode": "220783 S1E9",
+    "result": "filled",
+    "at": "2026-12-23T19:02:50+00:00"
+  }
 }
