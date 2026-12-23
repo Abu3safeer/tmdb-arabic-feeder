@@ -1,0 +1,24 @@
+{
+  "started_at": "2026-12-23T14:59:14+00:00",
+  "shard": "1/7",
+  "run_id": "51362034954",
+  "state": "running",
+  "shows_pending": 214,
+  "episodes_pending_at_start": 2408,
+  "filled": 15,
+  "failed": 0,
+  "remaining": 2393,
+  "current_show": {
+    "title": "Master of None",
+    "tmdb_tv": 64254,
+    "plan": "plans/netflix/master-of-none-80049714.json",
+    "title_ar": ""
+  },
+  "attempted": 15,
+  "skipped_already_on_tmdb": 0,
+  "last": {
+    "episode": "64254 S2E5",
+    "result": "filled",
+    "at": "2026-12-23T15:01:34+00:00"
+  }
+}
