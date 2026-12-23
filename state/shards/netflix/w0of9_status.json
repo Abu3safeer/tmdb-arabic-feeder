@@ -2,23 +2,25 @@
   "started_at": "2026-12-23T15:19:14+00:00",
   "shard": "0/9",
   "run_id": "51366833026",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 189,
   "episodes_pending_at_start": 2184,
-  "filled": 404,
+  "filled": 410,
   "failed": 0,
-  "remaining": 1779,
+  "remaining": 1773,
   "current_show": {
     "title": "Daughter From Another Mother",
     "tmdb_tv": 115857,
     "plan": "plans/netflix/daughter-from-another-mother-81002483.json",
     "title_ar": ""
   },
-  "attempted": 405,
+  "attempted": 411,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "115857 S1E4",
+    "episode": "115857 S2E1",
     "result": "filled",
-    "at": "2026-12-23T16:18:20+00:00"
-  }
+    "at": "2026-12-23T16:19:14+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-23T16:19:17+00:00"
 }
