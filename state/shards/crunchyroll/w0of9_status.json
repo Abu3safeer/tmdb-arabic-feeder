@@ -1,25 +1,23 @@
 {
-  "started_at": "2026-12-23T16:19:36+00:00",
+  "started_at": "2026-12-23T17:20:47+00:00",
   "shard": "0/9",
-  "run_id": "51379837768",
-  "state": "stopped_deadline",
-  "shows_pending": 49,
-  "episodes_pending_at_start": 549,
-  "filled": 408,
+  "run_id": "51392797158",
+  "state": "running",
+  "shows_pending": 13,
+  "episodes_pending_at_start": 141,
+  "filled": 15,
   "failed": 0,
-  "remaining": 141,
+  "remaining": 126,
   "current_show": {
-    "title": "Mr Love: Queen's Choice",
-    "tmdb_tv": 102285,
-    "plan": "plans/crunchyroll/mr-love-queens-choice.json"
+    "title": "Stardust Telepath",
+    "tmdb_tv": 217404,
+    "plan": "plans/crunchyroll/stardust-telepath.json"
   },
-  "attempted": 408,
+  "attempted": 15,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "102285 S1E9",
+    "episode": "217404 S1E2",
     "result": "filled",
-    "at": "2026-12-23T17:19:37+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-23T17:19:40+00:00"
+    "at": "2026-12-23T17:23:07+00:00"
+  }
 }
