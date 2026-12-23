@@ -2,22 +2,24 @@
   "started_at": "2026-12-23T15:19:02+00:00",
   "shard": "7/9",
   "run_id": "51366812657",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 77,
   "episodes_pending_at_start": 1001,
-  "filled": 400,
+  "filled": 403,
   "failed": 0,
-  "remaining": 596,
+  "remaining": 593,
   "current_show": {
-    "title": "Kaina of the Great Snow Sea",
-    "tmdb_tv": 156013,
-    "plan": "plans/crunchyroll/kaina-of-the-great-snow-sea.json"
+    "title": "Berserk: The Golden Age Arc - Memorial Edition",
+    "tmdb_tv": 211057,
+    "plan": "plans/crunchyroll/berserk-the-golden-age-arc---memorial-edition.json"
   },
-  "attempted": 405,
+  "attempted": 408,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "156013 S1E9",
+    "episode": "211057 S1E1",
     "result": "filled",
-    "at": "2026-12-23T16:18:20+00:00"
-  }
+    "at": "2026-12-23T16:18:59+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-23T16:19:02+00:00"
 }
