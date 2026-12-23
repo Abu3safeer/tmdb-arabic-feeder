@@ -4,23 +4,25 @@
   "part": 0,
   "split_gen": 1,
   "run_id": "51400718434",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 61,
   "episodes_pending_at_start": 593,
-  "filled": 375,
+  "filled": 387,
   "failed": 0,
-  "remaining": 218,
+  "remaining": 206,
   "current_show": {
-    "title": "Off the Hook",
-    "tmdb_tv": 30964,
-    "plan": "plans/netflix/off-the-hook-81423343.json",
+    "title": "Huge in France",
+    "tmdb_tv": 87799,
+    "plan": "plans/netflix/huge-in-france-80211621.json",
     "title_ar": ""
   },
-  "attempted": 375,
+  "attempted": 387,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "30964 S1E4",
+    "episode": "87799 S1E2",
     "result": "filled",
-    "at": "2026-12-23T18:57:35+00:00"
-  }
+    "at": "2026-12-23T18:59:28+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-23T18:59:31+00:00"
 }
