@@ -2,23 +2,25 @@
   "started_at": "2026-12-23T16:20:08+00:00",
   "shard": "2/9",
   "run_id": "51379958949",
-  "state": "running",
+  "state": "stopped_rate_limited",
   "shows_pending": 161,
   "episodes_pending_at_start": 1751,
-  "filled": 45,
+  "filled": 53,
   "failed": 0,
-  "remaining": 1706,
+  "remaining": 1698,
   "current_show": {
     "title": "Terrace House: Tokyo 2019-2020",
     "tmdb_tv": 88850,
     "plan": "plans/netflix/terrace-house-tokyo-2019-2020-81077065.json",
     "title_ar": ""
   },
-  "attempted": 45,
+  "attempted": 53,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "88850 S1E5",
+    "episode": "88850 S2E1",
     "result": "filled",
-    "at": "2026-12-23T16:26:37+00:00"
-  }
+    "at": "2026-12-23T16:27:46+00:00"
+  },
+  "stop_reason": "rate_limited",
+  "finished_at": "2026-12-23T16:31:21+00:00"
 }
