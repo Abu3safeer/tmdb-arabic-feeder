@@ -1,0 +1,24 @@
+{
+  "started_at": "2026-12-23T14:24:37+00:00",
+  "shard": "2/4",
+  "run_id": "51355211761",
+  "state": "running",
+  "shows_pending": 403,
+  "episodes_pending_at_start": 5531,
+  "filled": 14,
+  "failed": 0,
+  "remaining": 5516,
+  "current_show": {
+    "title": "Power",
+    "tmdb_tv": 54650,
+    "plan": "plans/netflix/power-70298433.json",
+    "title_ar": ""
+  },
+  "attempted": 15,
+  "skipped_already_on_tmdb": 0,
+  "last": {
+    "episode": "54650 S6E2",
+    "result": "filled",
+    "at": "2026-12-23T14:26:49+00:00"
+  }
+}
