@@ -4,23 +4,25 @@
   "part": 1,
   "split_gen": 1,
   "run_id": "51401149126",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 68,
   "episodes_pending_at_start": 680,
-  "filled": 404,
+  "filled": 405,
   "failed": 0,
-  "remaining": 275,
+  "remaining": 274,
   "current_show": {
     "title": "Spirit Riding Free: Pony Tales",
     "tmdb_tv": 92204,
     "plan": "plans/netflix/spirit-riding-free-pony-tales-81094271.json",
     "title_ar": ""
   },
-  "attempted": 405,
+  "attempted": 406,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "92204 S1E4",
+    "episode": "92204 S1E5",
     "result": "filled",
-    "at": "2026-12-23T19:01:13+00:00"
-  }
+    "at": "2026-12-23T19:01:27+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-23T19:01:31+00:00"
 }
