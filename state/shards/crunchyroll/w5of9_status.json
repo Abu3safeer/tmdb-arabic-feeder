@@ -2,22 +2,24 @@
   "started_at": "2026-12-23T15:18:51+00:00",
   "shard": "5/9",
   "run_id": "51366789628",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 69,
   "episodes_pending_at_start": 864,
-  "filled": 386,
+  "filled": 396,
   "failed": 0,
-  "remaining": 474,
+  "remaining": 464,
   "current_show": {
-    "title": "365 Days To The Wedding",
-    "tmdb_tv": 230189,
-    "plan": "plans/crunchyroll/365-days-to-the-wedding.json"
+    "title": "The Legendary Hero Is Dead!",
+    "tmdb_tv": 200750,
+    "plan": "plans/crunchyroll/the-legendary-hero-is-dead.json"
   },
-  "attempted": 390,
+  "attempted": 400,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "230189 S1E4",
+    "episode": "200750 S1E2",
     "result": "filled",
-    "at": "2026-12-23T16:17:22+00:00"
-  }
+    "at": "2026-12-23T16:18:52+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-23T16:18:55+00:00"
 }
