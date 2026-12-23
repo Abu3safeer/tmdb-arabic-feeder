@@ -2,23 +2,25 @@
   "started_at": "2026-12-23T16:22:08+00:00",
   "shard": "4/9",
   "run_id": "51380120968",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 164,
   "episodes_pending_at_start": 1830,
-  "filled": 405,
+  "filled": 408,
   "failed": 0,
-  "remaining": 1425,
+  "remaining": 1422,
   "current_show": {
     "title": "The Mechanism",
     "tmdb_tv": 76954,
     "plan": "plans/netflix/the-mechanism-80120485.json",
     "title_ar": ""
   },
-  "attempted": 405,
+  "attempted": 408,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "76954 S1E6",
+    "episode": "76954 S2E1",
     "result": "filled",
-    "at": "2026-12-23T17:21:36+00:00"
-  }
+    "at": "2026-12-23T17:22:06+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-23T17:22:09+00:00"
 }
