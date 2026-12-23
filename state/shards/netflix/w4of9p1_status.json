@@ -1,8 +1,26 @@
 {
-  "started_at": "2026-12-23T19:03:21+00:00",
+  "started_at": "2026-12-23T19:03:28+00:00",
   "shard": "4/9",
   "part": 1,
   "split_gen": 1,
   "run_id": "51413794815",
-  "state": "waiting_handoff"
+  "state": "running",
+  "shows_pending": 24,
+  "episodes_pending_at_start": 168,
+  "filled": 15,
+  "failed": 0,
+  "remaining": 153,
+  "current_show": {
+    "title": "Mighty Express",
+    "tmdb_tv": 110317,
+    "plan": "plans/netflix/mighty-express-81033141.json",
+    "title_ar": ""
+  },
+  "attempted": 15,
+  "skipped_already_on_tmdb": 0,
+  "last": {
+    "episode": "110317 S3E4",
+    "result": "filled",
+    "at": "2026-12-23T19:05:41+00:00"
+  }
 }
