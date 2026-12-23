@@ -1,8 +1,26 @@
 {
-  "started_at": "2026-12-23T17:52:41+00:00",
+  "started_at": "2026-12-23T17:52:45+00:00",
   "shard": "2/9",
   "part": 0,
   "split_gen": 1,
   "run_id": "51399339277",
-  "state": "waiting_handoff"
+  "state": "running",
+  "shows_pending": 77,
+  "episodes_pending_at_start": 819,
+  "filled": 15,
+  "failed": 0,
+  "remaining": 804,
+  "current_show": {
+    "title": "The Rest is Football",
+    "tmdb_tv": 323660,
+    "plan": "plans/netflix/the-rest-is-football-82659168.json",
+    "title_ar": ""
+  },
+  "attempted": 15,
+  "skipped_already_on_tmdb": 0,
+  "last": {
+    "episode": "323660 S1E1",
+    "result": "filled",
+    "at": "2026-12-23T17:55:00+00:00"
+  }
 }
