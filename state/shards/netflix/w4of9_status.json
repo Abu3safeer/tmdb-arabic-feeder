@@ -1,8 +1,26 @@
 {
-  "started_at": "2026-12-23T17:59:25+00:00",
+  "started_at": "2026-12-23T17:59:31+00:00",
   "shard": "4/9",
   "part": 0,
   "split_gen": 1,
   "run_id": "51400718434",
-  "state": "waiting_handoff"
+  "state": "running",
+  "shows_pending": 61,
+  "episodes_pending_at_start": 593,
+  "filled": 15,
+  "failed": 0,
+  "remaining": 578,
+  "current_show": {
+    "title": "Toy Boy",
+    "tmdb_tv": 87763,
+    "plan": "plans/netflix/toy-boy-81036622.json",
+    "title_ar": ""
+  },
+  "attempted": 15,
+  "skipped_already_on_tmdb": 0,
+  "last": {
+    "episode": "87763 S2E2",
+    "result": "filled",
+    "at": "2026-12-23T18:01:50+00:00"
+  }
 }
