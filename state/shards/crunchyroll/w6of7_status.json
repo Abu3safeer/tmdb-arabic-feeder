@@ -1,0 +1,23 @@
+{
+  "started_at": "2026-12-23T14:57:00+00:00",
+  "shard": "6/7",
+  "run_id": "51362014663",
+  "state": "running",
+  "shows_pending": 122,
+  "episodes_pending_at_start": 1573,
+  "filled": 11,
+  "failed": 0,
+  "remaining": 1558,
+  "current_show": {
+    "title": "Journal with Witch",
+    "tmdb_tv": 253476,
+    "plan": "plans/crunchyroll/journal-with-witch.json"
+  },
+  "attempted": 15,
+  "skipped_already_on_tmdb": 0,
+  "last": {
+    "episode": "253476 S1E11",
+    "result": "filled",
+    "at": "2026-12-23T14:58:59+00:00"
+  }
+}
