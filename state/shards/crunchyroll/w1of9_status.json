@@ -1,0 +1,23 @@
+{
+  "started_at": "2026-12-23T15:18:40+00:00",
+  "shard": "1/9",
+  "run_id": "51366752954",
+  "state": "running",
+  "shows_pending": 81,
+  "episodes_pending_at_start": 1023,
+  "filled": 15,
+  "failed": 0,
+  "remaining": 1008,
+  "current_show": {
+    "title": "I've Been Killing Slimes For 300 Years And Maxed Out My Level",
+    "tmdb_tv": 99073,
+    "plan": "plans/crunchyroll/ive-been-killing-slimes-for-300-years-and-maxed-out-my-level.json"
+  },
+  "attempted": 15,
+  "skipped_already_on_tmdb": 0,
+  "last": {
+    "episode": "99073 S2E3",
+    "result": "filled",
+    "at": "2026-12-23T15:20:51+00:00"
+  }
+}
