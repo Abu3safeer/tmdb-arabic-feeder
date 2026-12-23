@@ -2,22 +2,24 @@
   "started_at": "2026-12-23T15:18:54+00:00",
   "shard": "4/9",
   "run_id": "51366782528",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 85,
   "episodes_pending_at_start": 1071,
-  "filled": 405,
+  "filled": 407,
   "failed": 0,
-  "remaining": 666,
+  "remaining": 664,
   "current_show": {
     "title": "The Drops of God",
     "tmdb_tv": 306121,
     "plan": "plans/crunchyroll/the-drops-of-god.json"
   },
-  "attempted": 405,
+  "attempted": 407,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "306121 S1E17",
+    "episode": "306121 S1E19",
     "result": "filled",
-    "at": "2026-12-23T16:18:36+00:00"
-  }
+    "at": "2026-12-23T16:18:56+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-23T16:19:00+00:00"
 }
