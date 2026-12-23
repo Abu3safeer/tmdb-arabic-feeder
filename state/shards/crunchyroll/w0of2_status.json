@@ -1,0 +1,23 @@
+{
+  "started_at": "2026-12-23T14:07:08+00:00",
+  "shard": "0/2",
+  "run_id": "51351473063",
+  "state": "running",
+  "shows_pending": 395,
+  "episodes_pending_at_start": 5593,
+  "filled": 13,
+  "failed": 0,
+  "remaining": 5578,
+  "current_show": {
+    "title": "World Trigger",
+    "tmdb_tv": 61628,
+    "plan": "plans/crunchyroll/world-trigger.json"
+  },
+  "attempted": 15,
+  "skipped_already_on_tmdb": 0,
+  "last": {
+    "episode": "61628 S1E11",
+    "result": "filled",
+    "at": "2026-12-23T14:09:09+00:00"
+  }
+}
