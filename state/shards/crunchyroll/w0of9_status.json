@@ -1,0 +1,23 @@
+{
+  "started_at": "2026-12-23T15:18:33+00:00",
+  "shard": "0/9",
+  "run_id": "51366742892",
+  "state": "running",
+  "shows_pending": 76,
+  "episodes_pending_at_start": 960,
+  "filled": 15,
+  "failed": 0,
+  "remaining": 945,
+  "current_show": {
+    "title": "Saving 80,000 Gold in Another World for My Retirement",
+    "tmdb_tv": 206748,
+    "plan": "plans/crunchyroll/saving-80000-gold-in-another-world-for-my-retirement.json"
+  },
+  "attempted": 15,
+  "skipped_already_on_tmdb": 0,
+  "last": {
+    "episode": "206748 S1E3",
+    "result": "filled",
+    "at": "2026-12-23T15:20:45+00:00"
+  }
+}
