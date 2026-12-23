@@ -2,22 +2,24 @@
   "started_at": "2026-12-23T15:18:50+00:00",
   "shard": "2/9",
   "run_id": "51366763627",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 98,
   "episodes_pending_at_start": 1353,
-  "filled": 405,
+  "filled": 410,
   "failed": 0,
-  "remaining": 948,
+  "remaining": 943,
   "current_show": {
     "title": "Tojima Wants to Be a Kamen Rider",
     "tmdb_tv": 285788,
     "plan": "plans/crunchyroll/tojima-wants-to-be-a-kamen-rider.json"
   },
-  "attempted": 405,
+  "attempted": 410,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "285788 S1E17",
+    "episode": "285788 S1E22",
     "result": "filled",
-    "at": "2026-12-23T16:18:05+00:00"
-  }
+    "at": "2026-12-23T16:18:52+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-23T16:18:55+00:00"
 }
