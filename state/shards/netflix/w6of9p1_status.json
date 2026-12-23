@@ -7,20 +7,20 @@
   "state": "running",
   "shows_pending": 76,
   "episodes_pending_at_start": 705,
-  "filled": 194,
+  "filled": 209,
   "failed": 0,
-  "remaining": 510,
+  "remaining": 495,
   "current_show": {
-    "title": "ID-0",
-    "tmdb_tv": 71007,
-    "plan": "plans/netflix/id-0-80174918.json",
+    "title": "Pending Train",
+    "tmdb_tv": 222972,
+    "plan": "plans/netflix/pending-train-81680399.json",
     "title_ar": ""
   },
-  "attempted": 195,
+  "attempted": 210,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "71007 S1E5",
+    "episode": "222972 S1E8",
     "result": "filled",
-    "at": "2026-12-23T18:30:24+00:00"
+    "at": "2026-12-23T18:32:33+00:00"
   }
 }
