@@ -5,20 +5,20 @@
   "state": "running",
   "shows_pending": 201,
   "episodes_pending_at_start": 2261,
-  "filled": 30,
+  "filled": 44,
   "failed": 0,
-  "remaining": 2231,
+  "remaining": 2216,
   "current_show": {
-    "title": "Absentia",
-    "tmdb_tv": 72755,
-    "plan": "plans/netflix/absentia-80192909.json",
+    "title": "Workin' Moms",
+    "tmdb_tv": 69555,
+    "plan": "plans/netflix/workin-moms-80198991.json",
     "title_ar": ""
   },
-  "attempted": 30,
+  "attempted": 45,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "72755 S3E10",
+    "episode": "69555 S3E7",
     "result": "filled",
-    "at": "2026-12-23T15:11:39+00:00"
+    "at": "2026-12-23T15:13:42+00:00"
   }
 }
