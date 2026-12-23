@@ -1,0 +1,38 @@
+name: Fix partial Arabic episode titles (English text in Arabic title field)
+permissions:
+  contents: write
+concurrency:
+  group: tmdb-writer
+  cancel-in-progress: false
+on:
+  workflow_dispatch:
+    inputs:
+      dry_run: { description: "true = only read and report", default: "false" }
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      TMDB_USERNAME: ${{ secrets.TMDB_USERNAME }}
+      TMDB_PASSWORD: ${{ secrets.TMDB_PASSWORD }}
+      PYTHONUNBUFFERED: "1"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: |
+          pip install -r requirements.txt
+          python -m playwright install --with-deps chromium
+      - run: python fix_partial_titles.py $([ "${{ inputs.dry_run }}" = "true" ] && echo --dry-run)
+      - if: always()
+        run: |
+          git config user.name "tmdb-arabic-feeder[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add state/cr_partial_titles_fix.json 2>/dev/null || true
+          if git diff --cached --quiet; then echo "no changes"; exit 0; fi
+          git commit -q -m "state: partial titles fix result [skip ci]"
+          for i in 1 2 3; do git push -q origin HEAD:main && exit 0; git pull -q --rebase -X theirs origin main; done
+          exit 1
