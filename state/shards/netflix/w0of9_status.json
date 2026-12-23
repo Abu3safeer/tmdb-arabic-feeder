@@ -1,8 +1,26 @@
 {
-  "started_at": "2026-12-23T19:02:17+00:00",
+  "started_at": "2026-12-23T19:02:23+00:00",
   "shard": "0/9",
   "part": 0,
   "split_gen": 1,
   "run_id": "51413264883",
-  "state": "waiting_handoff"
+  "state": "running",
+  "shows_pending": 14,
+  "episodes_pending_at_start": 128,
+  "filled": 15,
+  "failed": 0,
+  "remaining": 113,
+  "current_show": {
+    "title": "Wassup Man GO!",
+    "tmdb_tv": 101223,
+    "plan": "plans/netflix/wassup-man-go-81176026.json",
+    "title_ar": ""
+  },
+  "attempted": 15,
+  "skipped_already_on_tmdb": 0,
+  "last": {
+    "episode": "101223 S1E9",
+    "result": "filled",
+    "at": "2026-12-23T19:04:27+00:00"
+  }
 }
