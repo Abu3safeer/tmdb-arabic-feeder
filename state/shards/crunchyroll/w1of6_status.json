@@ -1,0 +1,23 @@
+{
+  "started_at": "2026-12-23T14:46:36+00:00",
+  "shard": "1/6",
+  "run_id": "51359790141",
+  "state": "running",
+  "shows_pending": 141,
+  "episodes_pending_at_start": 1931,
+  "filled": 15,
+  "failed": 0,
+  "remaining": 1916,
+  "current_show": {
+    "title": "Arknights",
+    "tmdb_tv": 137065,
+    "plan": "plans/crunchyroll/arknights.json"
+  },
+  "attempted": 15,
+  "skipped_already_on_tmdb": 0,
+  "last": {
+    "episode": "137065 S2E8",
+    "result": "filled",
+    "at": "2026-12-23T14:48:50+00:00"
+  }
+}
