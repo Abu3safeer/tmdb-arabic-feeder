@@ -1,26 +1,24 @@
 {
-  "started_at": "2026-12-23T16:20:18+00:00",
+  "started_at": "2026-12-23T17:21:36+00:00",
   "shard": "7/9",
-  "run_id": "51380026689",
-  "state": "stopped_deadline",
-  "shows_pending": 138,
-  "episodes_pending_at_start": 1584,
-  "filled": 406,
+  "run_id": "51392943181",
+  "state": "running",
+  "shows_pending": 111,
+  "episodes_pending_at_start": 1178,
+  "filled": 15,
   "failed": 0,
-  "remaining": 1178,
+  "remaining": 1163,
   "current_show": {
-    "title": "Mad for Each Other",
-    "tmdb_tv": 125350,
-    "plan": "plans/netflix/mad-for-each-other-81430301.json",
+    "title": "Glitch",
+    "tmdb_tv": 136699,
+    "plan": "plans/netflix/glitch-81340251.json",
     "title_ar": ""
   },
-  "attempted": 406,
+  "attempted": 15,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "125350 S1E1",
+    "episode": "136699 S1E3",
     "result": "filled",
-    "at": "2026-12-23T17:20:20+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-23T17:20:24+00:00"
+    "at": "2026-12-23T17:23:48+00:00"
+  }
 }
