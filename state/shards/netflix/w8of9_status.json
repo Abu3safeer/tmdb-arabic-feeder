@@ -1,8 +1,26 @@
 {
-  "started_at": "2026-12-23T19:00:31+00:00",
+  "started_at": "2026-12-23T19:00:48+00:00",
   "shard": "8/9",
   "part": 0,
   "split_gen": 1,
   "run_id": "51413201062",
-  "state": "waiting_handoff"
+  "state": "running",
+  "shows_pending": 32,
+  "episodes_pending_at_start": 268,
+  "filled": 15,
+  "failed": 0,
+  "remaining": 253,
+  "current_show": {
+    "title": "Nailed It! Holiday!",
+    "tmdb_tv": 84761,
+    "plan": "plans/netflix/nailed-it-holiday-81019894.json",
+    "title_ar": ""
+  },
+  "attempted": 15,
+  "skipped_already_on_tmdb": 0,
+  "last": {
+    "episode": "84761 S2E1",
+    "result": "filled",
+    "at": "2026-12-23T19:03:05+00:00"
+  }
 }
