@@ -1,8 +1,26 @@
 {
-  "started_at": "2026-12-23T19:02:21+00:00",
+  "started_at": "2026-12-23T19:02:27+00:00",
   "shard": "6/9",
   "part": 1,
   "split_gen": 1,
   "run_id": "51413597396",
-  "state": "waiting_handoff"
+  "state": "running",
+  "shows_pending": 44,
+  "episodes_pending_at_start": 306,
+  "filled": 15,
+  "failed": 0,
+  "remaining": 291,
+  "current_show": {
+    "title": "The Lying Life of Adults",
+    "tmdb_tv": 103416,
+    "plan": "plans/netflix/the-lying-life-of-adults-81252203.json",
+    "title_ar": ""
+  },
+  "attempted": 15,
+  "skipped_already_on_tmdb": 0,
+  "last": {
+    "episode": "103416 S1E2",
+    "result": "filled",
+    "at": "2026-12-23T19:04:44+00:00"
+  }
 }
