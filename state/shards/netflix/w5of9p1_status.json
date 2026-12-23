@@ -7,20 +7,20 @@
   "state": "running",
   "shows_pending": 43,
   "episodes_pending_at_start": 325,
-  "filled": 285,
+  "filled": 300,
   "failed": 0,
-  "remaining": 40,
+  "remaining": 25,
   "current_show": {
-    "title": "Exhibit A",
-    "tmdb_tv": 90725,
-    "plan": "plans/netflix/exhibit-a-80245117.json",
+    "title": "First and Last",
+    "tmdb_tv": 82157,
+    "plan": "plans/netflix/first-and-last-80190843.json",
     "title_ar": ""
   },
-  "attempted": 285,
+  "attempted": 300,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "90725 S1E4",
+    "episode": "82157 S1E3",
     "result": "filled",
-    "at": "2026-12-23T19:32:56+00:00"
+    "at": "2026-12-23T19:35:13+00:00"
   }
 }
