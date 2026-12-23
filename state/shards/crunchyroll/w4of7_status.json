@@ -1,0 +1,23 @@
+{
+  "started_at": "2026-12-23T14:56:57+00:00",
+  "shard": "4/7",
+  "run_id": "51361998076",
+  "state": "running",
+  "shows_pending": 100,
+  "episodes_pending_at_start": 1268,
+  "filled": 1,
+  "failed": 0,
+  "remaining": 1253,
+  "current_show": {
+    "title": "Summer Pockets",
+    "tmdb_tv": 271576,
+    "plan": "plans/crunchyroll/summer-pockets.json"
+  },
+  "attempted": 15,
+  "skipped_already_on_tmdb": 0,
+  "last": {
+    "episode": "271576 S1E25",
+    "result": "filled",
+    "at": "2026-12-23T14:58:02+00:00"
+  }
+}
