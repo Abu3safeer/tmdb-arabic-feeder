@@ -2,23 +2,25 @@
   "started_at": "2026-12-23T16:25:24+00:00",
   "shard": "1/9",
   "run_id": "51380069962",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 153,
   "episodes_pending_at_start": 1640,
-  "filled": 390,
+  "filled": 398,
   "failed": 0,
-  "remaining": 1250,
+  "remaining": 1242,
   "current_show": {
     "title": "Irreplaceable",
     "tmdb_tv": 297982,
     "plan": "plans/netflix/irreplaceable-83150252.json",
     "title_ar": ""
   },
-  "attempted": 390,
+  "attempted": 398,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "297982 S1E5",
+    "episode": "297982 S1E13",
     "result": "filled",
-    "at": "2026-12-23T17:24:20+00:00"
-  }
+    "at": "2026-12-23T17:25:28+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-23T17:25:31+00:00"
 }
