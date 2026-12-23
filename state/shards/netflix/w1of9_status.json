@@ -1,8 +1,26 @@
 {
-  "started_at": "2026-12-23T18:02:38+00:00",
+  "started_at": "2026-12-23T18:02:43+00:00",
   "shard": "1/9",
   "part": 0,
   "split_gen": 1,
   "run_id": "51401388197",
-  "state": "waiting_handoff"
+  "state": "running",
+  "shows_pending": 55,
+  "episodes_pending_at_start": 505,
+  "filled": 15,
+  "failed": 0,
+  "remaining": 490,
+  "current_show": {
+    "title": "Extremely Inappropriate!",
+    "tmdb_tv": 241795,
+    "plan": "plans/netflix/extremely-inappropriate-81747060.json",
+    "title_ar": ""
+  },
+  "attempted": 15,
+  "skipped_already_on_tmdb": 0,
+  "last": {
+    "episode": "241795 S1E6",
+    "result": "filled",
+    "at": "2026-12-23T18:04:54+00:00"
+  }
 }
