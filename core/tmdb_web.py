@@ -42,6 +42,13 @@ class FieldsNotFound(Exception):
     pass
 
 
+class ShowTranslationMissing(Exception):
+    """TMDB redirected the episode edit page to /translate/tv/<show> because the SHOW has no
+    translation record in the requested language yet (e.g. no ar-SA at all, or only ar-AE).
+    Not a problem of the episode itself."""
+    pass
+
+
 class RateLimited(Exception):
     """TMDB answered 429 or showed a Cloudflare / bot challenge page."""
     pass
@@ -86,6 +93,50 @@ def _check_response(page, resp):
 
 def edit_url(tv, s, e, lang="ar-SA"):
     return EDIT_URL.format(tv=tv, s=s, e=e, lang=lang)
+
+
+_TRANSLATE_RE = re.compile(r"/translate/tv/(\d+)")
+
+
+def translate_redirect_show(url):
+    """Show id if url is TMDB's 'create the show translation' page (/translate/tv/<id>-<slug>), else None."""
+    m = _TRANSLATE_RE.search(url or "")
+    return m.group(1) if m else None
+
+
+# Shows for which the missing <lang> show translation was created during this process.
+_created_show_translations = set()
+
+_CREATE_JS = """async ([lang]) => {
+  const btn = document.querySelector('button.translate[data-url]');
+  if (!btn) return {ok: false, reason: 'create-translation button not found'};
+  const r = await fetch(btn.getAttribute('data-url'), {
+    method: 'POST', credentials: 'same-origin',
+    headers: {'Content-Type': 'application/x-www-form-urlencoded; charset=UTF-8',
+              'X-Requested-With': 'XMLHttpRequest', 'Accept': 'application/json'},
+    body: new URLSearchParams({language: lang}).toString()});
+  const text = await r.text();
+  let data = null;
+  try { data = JSON.parse(text); } catch (e) {}
+  return {ok: r.ok && !!data && data.success !== false, status: r.status,
+          redirect: data && data.redirect ? String(data.redirect) : null, body: text.slice(0, 200)};
+}"""
+
+
+def create_show_translation(page, tv, lang="ar-SA"):
+    """On TMDB's /translate/tv/<show> page, press the site's own 'Create translation' action
+    (POST <data-url> with language=<lang>). Creates an EMPTY show-level translation record for
+    <lang>; no title or overview is written. Returns the result dict; raises ShowTranslationMissing
+    when it did not succeed."""
+    if str(tv) in _created_show_translations:
+        raise ShowTranslationMissing("tv %s: show translation %s was already created but the episode edit page still redirects" % (tv, lang))
+    res = page.evaluate(_CREATE_JS, [lang])
+    if not res or not res.get("ok"):
+        raise ShowTranslationMissing("tv %s: could not create show translation %s: %s" % (tv, lang, res))
+    _created_show_translations.add(str(tv))
+    log.info("   tv %s had no %s show translation -> created an empty one (no title/overview written)", tv, lang)
+    page.wait_for_timeout(1500)
+    return res
 
 
 def field_selectors(lang="ar-SA"):
@@ -169,13 +220,31 @@ def apply_edit(context, tv, s, e, fields, lang="ar-SA", force=False, canon=None)
             raise NotLoggedIn()
         _check_response(page, resp)
         dismiss_cookies(page)
-        try:
-            page.wait_for_selector(sels["name"], state="attached", timeout=25000)
-        except Exception:  # noqa: BLE001
-            if _on_login_page(page):
-                raise NotLoggedIn()
-            _check_response(page, None)
-            raise FieldsNotFound("%s :: %s" % (url, page_diag(page)))
+        created = False
+        for _round in range(2):
+            try:
+                if translate_redirect_show(page.url):
+                    raise ShowTranslationMissing("redirected to " + page.url)  # no need to wait for the field
+                page.wait_for_selector(sels["name"], state="attached", timeout=25000)
+                break
+            except Exception:  # noqa: BLE001
+                if _on_login_page(page):
+                    raise NotLoggedIn()
+                _check_response(page, None)
+                if translate_redirect_show(page.url) and not created:
+                    # The show has no <lang> translation yet: TMDB sends the episode edit page to
+                    # /translate/tv/<show>. Create the empty show translation, then open the edit page again.
+                    create_show_translation(page, tv, lang)
+                    created = True
+                    resp = page.goto(url, wait_until="domcontentloaded", timeout=60000)
+                    if _on_login_page(page):
+                        raise NotLoggedIn()
+                    _check_response(page, resp)
+                    dismiss_cookies(page)
+                    continue
+                if translate_redirect_show(page.url):
+                    raise ShowTranslationMissing("%s :: %s" % (url, page_diag(page)))
+                raise FieldsNotFound("%s :: %s" % (url, page_diag(page)))
 
         to_fill, locked = {}, []
         for k, value in fields.items():
