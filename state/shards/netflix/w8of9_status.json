@@ -1,0 +1,24 @@
+{
+  "started_at": "2026-12-23T15:20:07+00:00",
+  "shard": "8/9",
+  "run_id": "51366906462",
+  "state": "running",
+  "shows_pending": 192,
+  "episodes_pending_at_start": 2438,
+  "filled": 15,
+  "failed": 0,
+  "remaining": 2423,
+  "current_show": {
+    "title": "Sunshine Through the Rain",
+    "tmdb_tv": 307853,
+    "plan": "plans/netflix/sunshine-through-the-rain-83112494.json",
+    "title_ar": ""
+  },
+  "attempted": 15,
+  "skipped_already_on_tmdb": 0,
+  "last": {
+    "episode": "307853 S1E15",
+    "result": "filled",
+    "at": "2026-12-23T15:22:21+00:00"
+  }
+}
