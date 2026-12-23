@@ -4,23 +4,25 @@
   "part": 0,
   "split_gen": 1,
   "run_id": "51401388197",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 55,
   "episodes_pending_at_start": 505,
-  "filled": 390,
+  "filled": 394,
   "failed": 0,
-  "remaining": 115,
+  "remaining": 111,
   "current_show": {
-    "title": "Vortex",
-    "tmdb_tv": 206344,
-    "plan": "plans/netflix/vortex-81612863.json",
+    "title": "Predators",
+    "tmdb_tv": 215344,
+    "plan": "plans/netflix/predators-81319177.json",
     "title_ar": ""
   },
-  "attempted": 390,
+  "attempted": 394,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "206344 S1E6",
+    "episode": "215344 S1E1",
     "result": "filled",
-    "at": "2026-12-23T19:02:04+00:00"
-  }
+    "at": "2026-12-23T19:02:50+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-23T19:02:53+00:00"
 }
