@@ -1,26 +1,8 @@
 {
-  "started_at": "2026-12-23T17:21:36+00:00",
+  "started_at": "2026-12-23T18:22:27+00:00",
   "shard": "7/9",
-  "run_id": "51392943181",
-  "state": "stopped_deadline",
-  "shows_pending": 111,
-  "episodes_pending_at_start": 1178,
-  "filled": 409,
-  "failed": 0,
-  "remaining": 769,
-  "current_show": {
-    "title": "ARASHI's Diary -Voyage-",
-    "tmdb_tv": 102355,
-    "plan": "plans/netflix/arashi-s-diary-voyage-81219073.json",
-    "title_ar": ""
-  },
-  "attempted": 409,
-  "skipped_already_on_tmdb": 0,
-  "last": {
-    "episode": "102355 S1E3",
-    "result": "filled",
-    "at": "2026-12-23T18:21:38+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-23T18:21:42+00:00"
+  "part": 0,
+  "split_gen": 1,
+  "run_id": "51405582307",
+  "state": "waiting_handoff"
 }
