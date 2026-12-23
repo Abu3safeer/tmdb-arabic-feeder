@@ -2,22 +2,24 @@
   "started_at": "2026-12-23T16:20:05+00:00",
   "shard": "4/9",
   "run_id": "51379942613",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 59,
   "episodes_pending_at_start": 664,
-  "filled": 405,
+  "filled": 408,
   "failed": 0,
-  "remaining": 259,
+  "remaining": 256,
   "current_show": {
     "title": "Lapis Re:LiGHTs",
     "tmdb_tv": 96556,
     "plan": "plans/crunchyroll/lapis-relights.json"
   },
-  "attempted": 405,
+  "attempted": 408,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "96556 S1E5",
+    "episode": "96556 S1E8",
     "result": "filled",
-    "at": "2026-12-23T17:19:27+00:00"
-  }
+    "at": "2026-12-23T17:20:06+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-23T17:20:09+00:00"
 }
