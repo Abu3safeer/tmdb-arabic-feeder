@@ -1,8 +1,26 @@
 {
-  "started_at": "2026-12-23T19:18:52+00:00",
+  "started_at": "2026-12-23T19:18:58+00:00",
   "shard": "6/9",
   "part": 1,
   "split_gen": 2,
   "run_id": "51416927301",
-  "state": "waiting_handoff"
+  "state": "running",
+  "shows_pending": 22,
+  "episodes_pending_at_start": 155,
+  "filled": 15,
+  "failed": 0,
+  "remaining": 140,
+  "current_show": {
+    "title": "Sex, Love & goop",
+    "tmdb_tv": 134367,
+    "plan": "plans/netflix/sex-love-and-goop-81459349.json",
+    "title_ar": ""
+  },
+  "attempted": 15,
+  "skipped_already_on_tmdb": 0,
+  "last": {
+    "episode": "134367 S1E4",
+    "result": "filled",
+    "at": "2026-12-23T19:21:13+00:00"
+  }
 }
