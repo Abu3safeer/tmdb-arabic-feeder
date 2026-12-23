@@ -2,7 +2,7 @@
   "started_at": "2026-12-23T17:20:50+00:00",
   "shard": "1/9",
   "run_id": "51392776928",
-  "state": "running",
+  "state": "finished",
   "shows_pending": 18,
   "episodes_pending_at_start": 195,
   "filled": 195,
@@ -19,5 +19,7 @@
     "episode": "77239 S1E12",
     "result": "filled",
     "at": "2026-12-23T17:49:57+00:00"
-  }
+  },
+  "stop_reason": "",
+  "finished_at": "2026-12-23T17:50:06+00:00"
 }
