@@ -2,23 +2,25 @@
   "started_at": "2026-12-23T15:19:53+00:00",
   "shard": "4/9",
   "run_id": "51366870645",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 183,
   "episodes_pending_at_start": 2248,
-  "filled": 405,
+  "filled": 418,
   "failed": 0,
-  "remaining": 1843,
+  "remaining": 1830,
   "current_show": {
-    "title": "Castaway Diva",
-    "tmdb_tv": 216310,
-    "plan": "plans/netflix/castaway-diva-81701128.json",
+    "title": "White Lines",
+    "tmdb_tv": 90265,
+    "plan": "plans/netflix/white-lines-80993591.json",
     "title_ar": ""
   },
-  "attempted": 405,
+  "attempted": 418,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "216310 S1E4",
+    "episode": "90265 S1E5",
     "result": "filled",
-    "at": "2026-12-23T16:17:59+00:00"
-  }
+    "at": "2026-12-23T16:19:51+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-23T16:19:54+00:00"
 }
