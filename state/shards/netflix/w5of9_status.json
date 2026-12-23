@@ -2,23 +2,25 @@
   "started_at": "2026-12-23T15:19:49+00:00",
   "shard": "5/9",
   "run_id": "51366879341",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 176,
   "episodes_pending_at_start": 1872,
-  "filled": 404,
+  "filled": 410,
   "failed": 0,
-  "remaining": 1467,
+  "remaining": 1461,
   "current_show": {
-    "title": "Medusa",
-    "tmdb_tv": 284792,
-    "plan": "plans/netflix/medusa-81683616.json",
+    "title": "A Different World",
+    "tmdb_tv": 305357,
+    "plan": "plans/netflix/a-different-world-81747525.json",
     "title_ar": ""
   },
-  "attempted": 405,
+  "attempted": 411,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "284792 S2E8",
+    "episode": "305357 S1E2",
     "result": "filled",
-    "at": "2026-12-23T16:18:54+00:00"
-  }
+    "at": "2026-12-23T16:19:50+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-23T16:19:53+00:00"
 }
