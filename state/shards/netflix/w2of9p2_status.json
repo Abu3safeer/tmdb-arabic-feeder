@@ -4,23 +4,25 @@
   "part": 2,
   "split_gen": 2,
   "run_id": "51415952761",
-  "state": "running",
+  "state": "finished",
   "shows_pending": 24,
   "episodes_pending_at_start": 188,
-  "filled": 180,
+  "filled": 188,
   "failed": 0,
-  "remaining": 8,
+  "remaining": 0,
   "current_show": {
     "title": "Five Came Back: The Reference Films",
     "tmdb_tv": 326441,
     "plan": "plans/netflix/five-came-back-the-reference-films-81405851.json",
     "title_ar": ""
   },
-  "attempted": 180,
+  "attempted": 188,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "326441 S1E3",
+    "episode": "326441 S1E12",
     "result": "filled",
-    "at": "2026-12-23T19:41:36+00:00"
-  }
+    "at": "2026-12-23T19:43:02+00:00"
+  },
+  "stop_reason": "",
+  "finished_at": "2026-12-23T19:43:05+00:00"
 }
