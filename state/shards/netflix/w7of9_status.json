@@ -2,23 +2,25 @@
   "started_at": "2026-12-23T16:20:18+00:00",
   "shard": "7/9",
   "run_id": "51380026689",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 138,
   "episodes_pending_at_start": 1584,
-  "filled": 405,
+  "filled": 406,
   "failed": 0,
-  "remaining": 1179,
+  "remaining": 1178,
   "current_show": {
-    "title": "Brand New Cherry Flavor",
-    "tmdb_tv": 129418,
-    "plan": "plans/netflix/brand-new-cherry-flavor-80233374.json",
+    "title": "Mad for Each Other",
+    "tmdb_tv": 125350,
+    "plan": "plans/netflix/mad-for-each-other-81430301.json",
     "title_ar": ""
   },
-  "attempted": 405,
+  "attempted": 406,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "129418 S1E8",
+    "episode": "125350 S1E1",
     "result": "filled",
-    "at": "2026-12-23T17:20:05+00:00"
-  }
+    "at": "2026-12-23T17:20:20+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-23T17:20:24+00:00"
 }
