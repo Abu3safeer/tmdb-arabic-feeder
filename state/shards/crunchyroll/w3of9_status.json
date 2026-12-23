@@ -2,22 +2,24 @@
   "started_at": "2026-12-23T15:18:47+00:00",
   "shard": "3/9",
   "run_id": "51366772903",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 103,
   "episodes_pending_at_start": 1387,
-  "filled": 403,
+  "filled": 415,
   "failed": 0,
-  "remaining": 982,
+  "remaining": 970,
   "current_show": {
-    "title": "Touring After the Apocalypse",
-    "tmdb_tv": 283935,
-    "plan": "plans/crunchyroll/touring-after-the-apocalypse.json"
+    "title": "I Made Friends with the Second Prettiest Girl in My Class",
+    "tmdb_tv": 290019,
+    "plan": "plans/crunchyroll/i-made-friends-with-the-second-prettiest-girl-in-my-class.json"
   },
-  "attempted": 405,
+  "attempted": 417,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "283935 S1E12",
+    "episode": "290019 S1E4",
     "result": "filled",
-    "at": "2026-12-23T16:17:06+00:00"
-  }
+    "at": "2026-12-23T16:18:51+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-23T16:18:54+00:00"
 }
