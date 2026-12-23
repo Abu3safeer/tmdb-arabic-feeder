@@ -2,23 +2,25 @@
   "started_at": "2026-12-23T15:19:43+00:00",
   "shard": "1/9",
   "run_id": "51366842500",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 167,
   "episodes_pending_at_start": 2050,
-  "filled": 404,
+  "filled": 409,
   "failed": 0,
-  "remaining": 1645,
+  "remaining": 1640,
   "current_show": {
-    "title": "Light the Night",
-    "tmdb_tv": 130330,
-    "plan": "plans/netflix/light-the-night-81477952.json",
+    "title": "Designated Survivor: 60 Days",
+    "tmdb_tv": 86824,
+    "plan": "plans/netflix/designated-survivor-60-days-81072109.json",
     "title_ar": ""
   },
-  "attempted": 405,
+  "attempted": 410,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "130330 S1E21",
+    "episode": "86824 S1E2",
     "result": "filled",
-    "at": "2026-12-23T16:18:54+00:00"
-  }
+    "at": "2026-12-23T16:19:42+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-23T16:19:45+00:00"
 }
