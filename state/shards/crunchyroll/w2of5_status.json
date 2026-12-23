@@ -1,0 +1,23 @@
+{
+  "started_at": "2026-12-23T14:34:31+00:00",
+  "shard": "2/5",
+  "run_id": "51357331690",
+  "state": "running",
+  "shows_pending": 160,
+  "episodes_pending_at_start": 2119,
+  "filled": 15,
+  "failed": 0,
+  "remaining": 2104,
+  "current_show": {
+    "title": "The Devil is a Part-Timer!",
+    "tmdb_tv": 45997,
+    "plan": "plans/crunchyroll/the-devil-is-a-part-timer.json"
+  },
+  "attempted": 15,
+  "skipped_already_on_tmdb": 0,
+  "last": {
+    "episode": "45997 S2E15",
+    "result": "filled",
+    "at": "2026-12-23T14:36:46+00:00"
+  }
+}
