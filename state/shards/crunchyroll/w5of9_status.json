@@ -2,22 +2,24 @@
   "started_at": "2026-12-23T17:20:35+00:00",
   "shard": "5/9",
   "run_id": "51392826459",
-  "state": "running",
+  "state": "finished",
   "shows_pending": 6,
   "episodes_pending_at_start": 52,
-  "filled": 45,
+  "filled": 52,
   "failed": 0,
-  "remaining": 7,
+  "remaining": 0,
   "current_show": {
-    "title": "THE iDOLM@STER SideM Wakeatte Mini!",
-    "tmdb_tv": 82985,
-    "plan": "plans/crunchyroll/the-idolmster-sidem-wakeatte-mini.json"
+    "title": "Tabimachi Lateshow",
+    "tmdb_tv": 90401,
+    "plan": "plans/crunchyroll/tabimachi-lateshow.json"
   },
-  "attempted": 45,
+  "attempted": 52,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "82985 S1E9",
+    "episode": "90401 S1E4",
     "result": "filled",
-    "at": "2026-12-23T17:27:07+00:00"
-  }
+    "at": "2026-12-23T17:28:12+00:00"
+  },
+  "stop_reason": "",
+  "finished_at": "2026-12-23T17:28:15+00:00"
 }
