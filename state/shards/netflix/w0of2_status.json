@@ -1,0 +1,24 @@
+{
+  "started_at": "2026-12-23T14:06:52+00:00",
+  "shard": "0/2",
+  "run_id": "51351493066",
+  "state": "running",
+  "shows_pending": 828,
+  "episodes_pending_at_start": 11205,
+  "filled": 13,
+  "failed": 0,
+  "remaining": 11190,
+  "current_show": {
+    "title": "The King of Queens",
+    "tmdb_tv": 4238,
+    "plan": "plans/netflix/the-king-of-queens-70155573.json",
+    "title_ar": ""
+  },
+  "attempted": 15,
+  "skipped_already_on_tmdb": 0,
+  "last": {
+    "episode": "4238 S7E11",
+    "result": "filled",
+    "at": "2026-12-23T14:09:02+00:00"
+  }
+}
