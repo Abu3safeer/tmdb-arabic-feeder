@@ -1,8 +1,26 @@
 {
-  "started_at": "2026-12-23T18:01:15+00:00",
+  "started_at": "2026-12-23T18:01:20+00:00",
   "shard": "3/9",
   "part": 1,
   "split_gen": 1,
   "run_id": "51401162892",
-  "state": "waiting_handoff"
+  "state": "running",
+  "shows_pending": 60,
+  "episodes_pending_at_start": 544,
+  "filled": 15,
+  "failed": 0,
+  "remaining": 529,
+  "current_show": {
+    "title": "BoBoiBoy",
+    "tmdb_tv": 154695,
+    "plan": "plans/netflix/boboiboy-81478211.json",
+    "title_ar": ""
+  },
+  "attempted": 15,
+  "skipped_already_on_tmdb": 0,
+  "last": {
+    "episode": "154695 S3E9",
+    "result": "filled",
+    "at": "2026-12-23T18:03:31+00:00"
+  }
 }
