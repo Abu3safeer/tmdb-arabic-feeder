@@ -2,22 +2,24 @@
   "started_at": "2026-12-23T16:19:36+00:00",
   "shard": "0/9",
   "run_id": "51379837768",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 49,
   "episodes_pending_at_start": 549,
-  "filled": 405,
+  "filled": 408,
   "failed": 0,
-  "remaining": 144,
+  "remaining": 141,
   "current_show": {
     "title": "Mr Love: Queen's Choice",
     "tmdb_tv": 102285,
     "plan": "plans/crunchyroll/mr-love-queens-choice.json"
   },
-  "attempted": 405,
+  "attempted": 408,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "102285 S1E6",
+    "episode": "102285 S1E9",
     "result": "filled",
-    "at": "2026-12-23T17:19:10+00:00"
-  }
+    "at": "2026-12-23T17:19:37+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-23T17:19:40+00:00"
 }
