@@ -2,22 +2,24 @@
   "started_at": "2026-12-23T15:19:11+00:00",
   "shard": "8/9",
   "run_id": "51366824222",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 60,
   "episodes_pending_at_start": 758,
-  "filled": 401,
+  "filled": 409,
   "failed": 0,
-  "remaining": 353,
+  "remaining": 345,
   "current_show": {
-    "title": "I Can't Understand What My Husband Is Saying",
-    "tmdb_tv": 61433,
-    "plan": "plans/crunchyroll/i-cant-understand-what-my-husband-is-saying.json"
+    "title": "Always a Catch!",
+    "tmdb_tv": 304820,
+    "plan": "plans/crunchyroll/always-a-catch.json"
   },
-  "attempted": 405,
+  "attempted": 413,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "61433 S1E10",
+    "episode": "304820 S1E5",
     "result": "filled",
-    "at": "2026-12-23T16:18:03+00:00"
-  }
+    "at": "2026-12-23T16:19:15+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-23T16:19:18+00:00"
 }
