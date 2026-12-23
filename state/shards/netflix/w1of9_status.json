@@ -1,26 +1,24 @@
 {
-  "started_at": "2026-12-23T16:25:24+00:00",
+  "started_at": "2026-12-23T17:26:36+00:00",
   "shard": "1/9",
-  "run_id": "51380069962",
-  "state": "stopped_deadline",
-  "shows_pending": 153,
-  "episodes_pending_at_start": 1640,
-  "filled": 398,
+  "run_id": "51394017602",
+  "state": "running",
+  "shows_pending": 124,
+  "episodes_pending_at_start": 1242,
+  "filled": 15,
   "failed": 0,
-  "remaining": 1242,
+  "remaining": 1227,
   "current_show": {
-    "title": "Irreplaceable",
-    "tmdb_tv": 297982,
-    "plan": "plans/netflix/irreplaceable-83150252.json",
+    "title": "RIDE ON TIME",
+    "tmdb_tv": 112933,
+    "plan": "plans/netflix/ride-on-time-81259572.json",
     "title_ar": ""
   },
-  "attempted": 398,
+  "attempted": 15,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "297982 S1E13",
+    "episode": "112933 S1E8",
     "result": "filled",
-    "at": "2026-12-23T17:25:28+00:00"
-  },
-  "stop_reason": "deadline",
-  "finished_at": "2026-12-23T17:25:31+00:00"
+    "at": "2026-12-23T17:28:49+00:00"
+  }
 }
