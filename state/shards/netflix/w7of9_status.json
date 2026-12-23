@@ -2,23 +2,25 @@
   "started_at": "2026-12-23T17:21:36+00:00",
   "shard": "7/9",
   "run_id": "51392943181",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 111,
   "episodes_pending_at_start": 1178,
-  "filled": 405,
+  "filled": 409,
   "failed": 0,
-  "remaining": 773,
+  "remaining": 769,
   "current_show": {
-    "title": "World of Winx",
-    "tmdb_tv": 69919,
-    "plan": "plans/netflix/world-of-winx-80007778.json",
+    "title": "ARASHI's Diary -Voyage-",
+    "tmdb_tv": 102355,
+    "plan": "plans/netflix/arashi-s-diary-voyage-81219073.json",
     "title_ar": ""
   },
-  "attempted": 405,
+  "attempted": 409,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "69919 S2E12",
+    "episode": "102355 S1E3",
     "result": "filled",
-    "at": "2026-12-23T18:20:58+00:00"
-  }
+    "at": "2026-12-23T18:21:38+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-23T18:21:42+00:00"
 }
