@@ -2,22 +2,24 @@
   "started_at": "2026-12-23T15:18:33+00:00",
   "shard": "0/9",
   "run_id": "51366742892",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 76,
   "episodes_pending_at_start": 960,
-  "filled": 405,
+  "filled": 411,
   "failed": 0,
-  "remaining": 555,
+  "remaining": 549,
   "current_show": {
     "title": "Magic Maker: How to Make Magic in Another World",
     "tmdb_tv": 258912,
     "plan": "plans/crunchyroll/magic-maker-how-to-make-magic-in-another-world.json"
   },
-  "attempted": 405,
+  "attempted": 411,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "258912 S1E3",
+    "episode": "258912 S1E9",
     "result": "filled",
-    "at": "2026-12-23T16:17:43+00:00"
-  }
+    "at": "2026-12-23T16:18:36+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-23T16:18:39+00:00"
 }
