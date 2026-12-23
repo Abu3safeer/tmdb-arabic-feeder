@@ -1,8 +1,26 @@
 {
-  "started_at": "2026-12-23T17:55:24+00:00",
+  "started_at": "2026-12-23T17:55:31+00:00",
   "shard": "2/9",
   "part": 1,
   "split_gen": 1,
   "run_id": "51400016298",
-  "state": "waiting_handoff"
+  "state": "running",
+  "shows_pending": 77,
+  "episodes_pending_at_start": 810,
+  "filled": 14,
+  "failed": 0,
+  "remaining": 795,
+  "current_show": {
+    "title": "When the Weather Is Fine",
+    "tmdb_tv": 96977,
+    "plan": "plans/netflix/when-the-weather-is-fine-81296714.json",
+    "title_ar": ""
+  },
+  "attempted": 15,
+  "skipped_already_on_tmdb": 0,
+  "last": {
+    "episode": "96977 S1E9",
+    "result": "filled",
+    "at": "2026-12-23T17:57:35+00:00"
+  }
 }
