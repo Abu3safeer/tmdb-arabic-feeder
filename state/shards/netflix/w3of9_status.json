@@ -1,0 +1,24 @@
+{
+  "started_at": "2026-12-23T15:19:17+00:00",
+  "shard": "3/9",
+  "run_id": "51366861176",
+  "state": "running",
+  "shows_pending": 174,
+  "episodes_pending_at_start": 2126,
+  "filled": 14,
+  "failed": 0,
+  "remaining": 2111,
+  "current_show": {
+    "title": "Workin' Moms",
+    "tmdb_tv": 69555,
+    "plan": "plans/netflix/workin-moms-80198991.json",
+    "title_ar": ""
+  },
+  "attempted": 15,
+  "skipped_already_on_tmdb": 0,
+  "last": {
+    "episode": "69555 S7E5",
+    "result": "filled",
+    "at": "2026-12-23T15:21:24+00:00"
+  }
+}
