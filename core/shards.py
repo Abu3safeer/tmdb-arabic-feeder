@@ -26,12 +26,16 @@ def shard_dir(platform):
     return os.path.join(ROOT, "state", "shards", platform)
 
 
-def shard_synced_rel(platform, k, n):
-    return "state/shards/%s/w%dof%d_synced.json" % (platform, k, n)
+def part_suffix(part):
+    return "p%d" % part if part else ""  # part 0 keeps the original file names
 
 
-def shard_status_rel(platform, k, n):
-    return "state/shards/%s/w%dof%d_status.json" % (platform, k, n)
+def shard_synced_rel(platform, k, n, part=0):
+    return "state/shards/%s/w%dof%d%s_synced.json" % (platform, k, n, part_suffix(part))
+
+
+def shard_status_rel(platform, k, n, part=0):
+    return "state/shards/%s/w%dof%d%s_status.json" % (platform, k, n, part_suffix(part))
 
 
 def owns(tv, k, n):
@@ -91,10 +95,10 @@ def load_merged(platform):
 class ShardWriter:
     """Persists only the records this worker changed, into this worker's own shard file."""
 
-    def __init__(self, platform, k, n):
-        self.path = os.path.join(ROOT, shard_synced_rel(platform, k, n))
+    def __init__(self, platform, k, n, part=0):
+        self.path = os.path.join(ROOT, shard_synced_rel(platform, k, n, part))
         own = load_json(self.path, {"episodes": {}}) or {"episodes": {}}
-        self.data = {"worker": "%d/%d" % (k, n), "platform": platform, "episodes": dict(own.get("episodes", {}))}
+        self.data = {"worker": "%d/%d%s" % (k, n, part_suffix(part)), "platform": platform, "episodes": dict(own.get("episodes", {}))}
         self.seen = {}  # key -> record object at load time (detect changes by identity/content)
 
     def snapshot(self, merged):
