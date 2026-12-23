@@ -2,22 +2,24 @@
   "started_at": "2026-12-23T16:19:38+00:00",
   "shard": "1/9",
   "run_id": "51379873562",
-  "state": "running",
+  "state": "stopped_deadline",
   "shows_pending": 53,
   "episodes_pending_at_start": 602,
-  "filled": 405,
+  "filled": 407,
   "failed": 0,
-  "remaining": 197,
+  "remaining": 195,
   "current_show": {
     "title": "The Insipid Prince's Furtive Grab for the Throne",
     "tmdb_tv": 284581,
     "plan": "plans/crunchyroll/the-insipid-princes-furtive-grab-for-the-throne.json"
   },
-  "attempted": 405,
+  "attempted": 407,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "284581 S1E7",
+    "episode": "284581 S1E9",
     "result": "filled",
-    "at": "2026-12-23T17:19:17+00:00"
-  }
+    "at": "2026-12-23T17:19:37+00:00"
+  },
+  "stop_reason": "deadline",
+  "finished_at": "2026-12-23T17:19:40+00:00"
 }
