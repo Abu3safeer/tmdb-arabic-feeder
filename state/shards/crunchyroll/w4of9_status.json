@@ -5,19 +5,19 @@
   "state": "running",
   "shows_pending": 24,
   "episodes_pending_at_start": 256,
-  "filled": 150,
+  "filled": 165,
   "failed": 0,
-  "remaining": 106,
+  "remaining": 91,
   "current_show": {
-    "title": "UMAYON",
-    "tmdb_tv": 101668,
-    "plan": "plans/crunchyroll/umayon.json"
+    "title": "Classic★Stars",
+    "tmdb_tv": 283360,
+    "plan": "plans/crunchyroll/classicstars.json"
   },
-  "attempted": 150,
+  "attempted": 165,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "101668 S1E7",
+    "episode": "283360 S1E10",
     "result": "filled",
-    "at": "2026-12-23T17:44:03+00:00"
+    "at": "2026-12-23T17:46:44+00:00"
   }
 }
