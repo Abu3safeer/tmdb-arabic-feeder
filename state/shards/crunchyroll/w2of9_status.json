@@ -1,0 +1,23 @@
+{
+  "started_at": "2026-12-23T15:18:50+00:00",
+  "shard": "2/9",
+  "run_id": "51366763627",
+  "state": "running",
+  "shows_pending": 98,
+  "episodes_pending_at_start": 1353,
+  "filled": 15,
+  "failed": 0,
+  "remaining": 1338,
+  "current_show": {
+    "title": "Digimon Data Squad",
+    "tmdb_tv": 39980,
+    "plan": "plans/crunchyroll/digimon-data-squad.json"
+  },
+  "attempted": 15,
+  "skipped_already_on_tmdb": 0,
+  "last": {
+    "episode": "39980 S1E28",
+    "result": "filled",
+    "at": "2026-12-23T15:21:05+00:00"
+  }
+}
