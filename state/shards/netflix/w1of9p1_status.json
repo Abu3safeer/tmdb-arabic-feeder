@@ -1,8 +1,26 @@
 {
-  "started_at": "2026-12-23T19:10:03+00:00",
+  "started_at": "2026-12-23T19:10:07+00:00",
   "shard": "1/9",
   "part": 1,
   "split_gen": 1,
   "run_id": "51414198577",
-  "state": "waiting_handoff"
+  "state": "running",
+  "shows_pending": 9,
+  "episodes_pending_at_start": 78,
+  "filled": 15,
+  "failed": 0,
+  "remaining": 63,
+  "current_show": {
+    "title": "Amazing Interiors",
+    "tmdb_tv": 81001,
+    "plan": "plans/netflix/amazing-interiors-80184067.json",
+    "title_ar": ""
+  },
+  "attempted": 15,
+  "skipped_already_on_tmdb": 0,
+  "last": {
+    "episode": "81001 S1E1",
+    "result": "filled",
+    "at": "2026-12-23T19:12:25+00:00"
+  }
 }
