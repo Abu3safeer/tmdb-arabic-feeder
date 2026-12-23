@@ -4,23 +4,25 @@
   "part": 1,
   "split_gen": 1,
   "run_id": "51410843408",
-  "state": "running",
+  "state": "finished",
   "shows_pending": 43,
   "episodes_pending_at_start": 325,
-  "filled": 315,
+  "filled": 325,
   "failed": 0,
-  "remaining": 10,
+  "remaining": 0,
   "current_show": {
-    "title": "Iron Chef: Mexico",
-    "tmdb_tv": 207941,
-    "plan": "plans/netflix/iron-chef-mexico-81443237.json",
+    "title": "Ellen DeGeneres: Relatable",
+    "tmdb_tv": 121973,
+    "plan": "plans/netflix/ellen-degeneres-relatable-80166467.json",
     "title_ar": ""
   },
-  "attempted": 315,
+  "attempted": 325,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "207941 S1E6",
+    "episode": "121973 S1E2",
     "result": "filled",
-    "at": "2026-12-23T19:37:39+00:00"
-  }
+    "at": "2026-12-23T19:39:13+00:00"
+  },
+  "stop_reason": "",
+  "finished_at": "2026-12-23T19:39:17+00:00"
 }
