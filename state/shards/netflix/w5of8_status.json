@@ -1,0 +1,24 @@
+{
+  "started_at": "2026-12-23T15:07:26+00:00",
+  "shard": "5/8",
+  "run_id": "51364324992",
+  "state": "running",
+  "shows_pending": 194,
+  "episodes_pending_at_start": 2366,
+  "filled": 15,
+  "failed": 0,
+  "remaining": 2351,
+  "current_show": {
+    "title": "Younger",
+    "tmdb_tv": 62117,
+    "plan": "plans/netflix/younger-80031533.json",
+    "title_ar": ""
+  },
+  "attempted": 15,
+  "skipped_already_on_tmdb": 0,
+  "last": {
+    "episode": "62117 S6E7",
+    "result": "filled",
+    "at": "2026-12-23T15:09:39+00:00"
+  }
+}
