@@ -2,22 +2,24 @@
   "started_at": "2026-12-23T17:21:59+00:00",
   "shard": "6/9",
   "run_id": "51392955245",
-  "state": "running",
+  "state": "finished",
   "shows_pending": 7,
   "episodes_pending_at_start": 70,
-  "filled": 60,
+  "filled": 70,
   "failed": 0,
-  "remaining": 10,
+  "remaining": 0,
   "current_show": {
-    "title": "X&Y",
-    "tmdb_tv": 139182,
-    "plan": "plans/crunchyroll/xy.json"
+    "title": "استيقظت قوى كارنا؟! الخطوة الأولى لتصبح بطلاً",
+    "tmdb_tv": 217167,
+    "plan": "plans/crunchyroll/karna-the-guardian.json"
   },
-  "attempted": 60,
+  "attempted": 70,
   "skipped_already_on_tmdb": 0,
   "last": {
-    "episode": "139182 S1E16",
+    "episode": "217167 S1E11",
     "result": "filled",
-    "at": "2026-12-23T17:30:50+00:00"
-  }
+    "at": "2026-12-23T17:32:32+00:00"
+  },
+  "stop_reason": "",
+  "finished_at": "2026-12-23T17:32:35+00:00"
 }
