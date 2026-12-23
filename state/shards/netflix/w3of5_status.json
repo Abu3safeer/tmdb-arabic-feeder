@@ -1,0 +1,24 @@
+{
+  "started_at": "2026-12-23T14:35:17+00:00",
+  "shard": "3/5",
+  "run_id": "51357399542",
+  "state": "running",
+  "shows_pending": 300,
+  "episodes_pending_at_start": 3693,
+  "filled": 15,
+  "failed": 0,
+  "remaining": 3678,
+  "current_show": {
+    "title": "Single’s Inferno",
+    "tmdb_tv": 139798,
+    "plan": "plans/netflix/single-s-inferno-81436209.json",
+    "title_ar": ""
+  },
+  "attempted": 15,
+  "skipped_already_on_tmdb": 0,
+  "last": {
+    "episode": "139798 S1E7",
+    "result": "filled",
+    "at": "2026-12-23T14:37:31+00:00"
+  }
+}
