@@ -1,28 +1,8 @@
 {
-  "started_at": "2026-12-23T18:53:52+00:00",
+  "started_at": "2026-12-23T19:15:10+00:00",
   "shard": "2/9",
   "part": 0,
-  "split_gen": 1,
-  "run_id": "51411905191",
-  "state": "stopped_split_changed",
-  "shows_pending": 46,
-  "episodes_pending_at_start": 416,
-  "filled": 135,
-  "failed": 0,
-  "remaining": 281,
-  "current_show": {
-    "title": "Mark Rober's CrunchLabs",
-    "tmdb_tv": 306074,
-    "plan": "plans/netflix/mark-rober-s-crunchlabs-82191481.json",
-    "title_ar": ""
-  },
-  "attempted": 135,
-  "skipped_already_on_tmdb": 0,
-  "last": {
-    "episode": "306074 S4E3",
-    "result": "filled",
-    "at": "2026-12-23T19:14:11+00:00"
-  },
-  "stop_reason": "split_changed",
-  "finished_at": "2026-12-23T19:14:21+00:00"
+  "split_gen": 2,
+  "run_id": "51416225972",
+  "state": "waiting_handoff"
 }
