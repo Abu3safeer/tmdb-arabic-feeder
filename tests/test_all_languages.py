@@ -11,6 +11,39 @@ from core.engine import BrowserSession, Editor, Stop
 yes = lambda loc, text: True  # noqa: E731
 
 
+class NothingLeftOut(unittest.TestCase):
+    EN = {"a": ("Adrift?", "Seven children are taken to another world and meet monsters."), "b": ("The Dark Tower", "They climb it."),
+          "c": ("Farewell, my friend", "A sad day for all.")}
+    IT = {"a": ("Alla deriva? L'isola dell'avventura!", ""), "b": ("La torre oscura della citt\u00e0", ""), "c": ("Addio, amico mio carissimo", "")}
+
+    def kept(self, **raw):
+        raw = {k.replace("_", "-"): v for k, v in raw.items()}
+        return langs.genuine_texts(dict({"en-US": self.EN, "xx-XX": self.EN}, **raw))[0]
+
+    def test_language_with_titles_only(self):
+        self.assertEqual(self.kept(it_IT=self.IT)["it-IT"]["b"], ("La torre oscura della citt\u00e0", ""))
+
+    def test_titles_answered_in_another_language_are_not_used(self):
+        self.assertNotIn("ca-ES", self.kept(it_IT=self.IT, ca_ES=self.IT))
+        self.assertNotIn("pl-PL", self.kept(pl_PL=self.IT))
+        self.assertNotIn("tr-TR", self.kept(tr_TR=self.EN))
+
+    def test_untitled_is_not_a_title(self):
+        self.assertEqual(langs.usable_title("Senza titolo"), "")
+        self.assertEqual(langs.usable_title("Il titolo perduto"), "Il titolo perduto")
+
+    def test_chinese_the_detector_calls_wu(self):
+        t = "\u8ddf\u8457\u4e3b\u6301\u7fa4\u99ac\u53ef\u4ed5\u5e15\u514b\u65af\u4e00\u982d\u683d\u9032\u6050\u6016\u4e16\u754c\u3002"
+        self.assertTrue(langs.looks_like("zh-TW", t))
+        self.assertFalse(langs.looks_like("ja-JP", t))
+        self.assertFalse(langs.looks_like("zh-CN", "\u305d\u308c\u306f\u6050\u6016\u306e\u4e16\u754c\u3067\u3059\u3002"))
+
+    def test_title_that_lost_its_outer_quotes(self):
+        self.assertEqual(langs.usable_title('El Santa negro" / "Coqueteo inverso" / "Intercambio'), '"El Santa negro" / "Coqueteo inverso" / "Intercambio"')
+        for t in ('"A" / "B"', 'The "Big" One', '"Uno" y "Dos"', 'Say "yes" / "no" now'):
+            self.assertEqual(langs.usable_title(t), t)
+
+
 class ShortNetworkFailures(unittest.TestCase):
     def test_timeouts_are_tried_again(self):
         import requests
@@ -146,11 +179,11 @@ class Mapping(unittest.TestCase):
 class Unattended(unittest.TestCase):
     def test_queue_order_and_due(self):
         now = "2026-01-10T00:00:00+00:00"
-        shows = {"crunchyroll:done": {"status": "done", "next_check": "2026-02-01", "checked_at": "2026-01-01"},
-                 "crunchyroll:newep": {"status": "done", "next_check": "2026-02-01", "checked_at": "2026-01-01"},
+        shows = {"crunchyroll:done": {"status": "done", "next_check": "2026-02-01", "checked_at": "2026-01-01", "rules": ral.RULES},
+                 "crunchyroll:newep": {"status": "done", "next_check": "2026-02-01", "checked_at": "2026-01-01", "rules": ral.RULES},
                  "netflix:part": {"status": "partial", "next_check": "2026-01-01", "checked_at": "2026-01-01"}}
         q = ral.build_queue({"done": {}, "newep": {}, "fresh": {}}, {"part": {}, "x": {}}, shows, {"newep": "2026-01-09"}, {}, now)
-        self.assertEqual([x["id"] for x in q], ["crunchyroll:newep", "netflix:part", "crunchyroll:fresh", "netflix:x"])
+        self.assertEqual([x["id"] for x in q], ["crunchyroll:newep", "crunchyroll:fresh", "netflix:part", "netflix:x"])
         lots = ral.split(q, 3, 60)
         self.assertEqual(sorted(x["id"] for lot in lots for x in lot), sorted(x["id"] for x in q))
 
@@ -163,6 +196,19 @@ class Unattended(unittest.TestCase):
         self.assertEqual([x["id"] for x in q], ["crunchyroll:half", "crunchyroll:e", "crunchyroll:new"])
         self.assertLess(ral.next_check({"status": "error", "errors": 1}), st.after(hours=2))
         self.assertGreater(ral.next_check({"status": "error", "errors": 2}), st.after(hours=11))
+
+    def test_netflix_advances_beside_crunchyroll_and_new_rules_reopen_done_shows(self):
+        shows = {"crunchyroll:a": {"status": "done", "next_check": "2026-02-01", "checked_at": "2026-01-01"},
+                 "crunchyroll:b": {"status": "done", "next_check": "2026-02-01", "checked_at": "2026-01-01", "rules": ral.RULES}}
+        q = ral.build_queue({k: {} for k in "abcd"}, {"n": {}, "m": {}}, shows, {}, {}, "2026-01-10")
+        self.assertEqual([x["id"] for x in q], ["crunchyroll:a", "crunchyroll:c", "netflix:m", "crunchyroll:d", "netflix:n"])
+
+    def test_one_unreachable_source_does_not_stop_the_other(self):
+        w = self.worker()
+        w.data = {"shows": [{"id": "n%d" % i, "source": "netflix"} for i in range(5)] + [{"id": "c", "source": "crunchyroll"}]}
+        w.show = mock.Mock(side_effect=lambda it: {"id": it["id"], "status": "error" if it["source"] == "netflix" else "done"})
+        self.assertEqual(w.run(), "source_unavailable")
+        self.assertEqual([c.args[0]["id"] for c in w.show.call_args_list], ["n0", "n1", "n2", "c"])
 
     def test_long_retry_after_stops_at_once(self):
         ed = Editor(None, {"episodes": {}}, state_writer=lambda s: None)

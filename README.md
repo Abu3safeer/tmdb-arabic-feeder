@@ -11,13 +11,15 @@ language they provide**. It started with Arabic; the sections after the next one
    Both sources silently answer in another language when they have no text, so a language only counts when
    its overviews differ from English, from the source's default answer and from every other language, and a
    local language detector agrees. Text equal to the English title, "Episode 5"-style titles and cut-off text
-   are left out. **Nothing is ever translated**; a language without source text stays empty.
+   are left out. A language with translated titles but no overviews counts too, when most of its titles are no
+   other language's and they read as that language. **Nothing is ever translated**; a language without source text stays empty.
 2. **Match** episodes to TMDB with the same verified rules as below (air date, number, English title).
 3. **Compare** with TMDB's live translations and keep only fields that are completely empty.
 4. **Save** through the edit form. The live form is read right before each save, so text that someone added
    meanwhile is never overwritten (the API alone is not enough: it can be ~8 hours behind). Each save is read back. Locked fields are skipped.
 
-Crunchyroll goes first; Netflix then fills what is still empty on the same show. Arabic show-level text is
+Every third show of a run is a Netflix one, because most languages exist only there. When both sources have the
+same show, Crunchyroll goes first and Netflix then fills what is still empty. Arabic show-level text is
 excluded in `config/all_languages.json` because it is written separately.
 
 **Unattended operation**

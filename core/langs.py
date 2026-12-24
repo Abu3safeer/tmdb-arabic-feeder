@@ -66,8 +66,15 @@ def episode_word(text):
     return rest if rest in EPISODE_WORDS else ""
 
 
+# "No title" typed by the source where the title should be
+UNTITLED = {"untitled", "no title", "senza titolo", "ohne titel", "sin título", "sem título", "sans titre", "bez tytułu",
+            "без названия", "без назви", "بدون عنوان", "無題", "无题"}
+
+
 def is_generic(text):
-    """True for an episode number or bare punctuation instead of a title, in any language."""
+    """True for an episode number, "Untitled" or bare punctuation instead of a title, in any language."""
+    if (text or "").strip(" .()[]").lower() in UNTITLED:
+        return True
     if not re.search(r"\w", text or ""):
         return True
     return bool(re.search(r"\d", text)) and (not _without_number(text) or bool(episode_word(text)))
@@ -84,8 +91,14 @@ def clean(text, overview=False):
     return "" if URL.search(t) else t
 
 
+# El Santa negro" / "Coqueteo inverso" / "Intercambio de regalos: the source lost the outer quotes
+CUT_QUOTES = re.compile(r'^[^"\s][^"]*"\s*[/|,&]\s*"(?:[^"]+"\s*[/|,&]\s*")*[^"]*[^"\s]$')
+
+
 def usable_title(text):
     t = clean(text).replace("\n", " ")
+    if CUT_QUOTES.match(t):
+        t = '"%s"' % t
     return "" if is_generic(t) or len(t) > 250 else t
 
 
@@ -106,16 +119,55 @@ def detect(text):
     return py3langid.classify(text)[0]
 
 
+# Languages with a script of their own: counting letters is surer than a statistical guess, which
+# calls some Chinese "wuu" and gets very short texts wrong.
+SCRIPTS = {"th": "\u0e00-\u0e7f", "ko": "\uac00-\ud7af\u1100-\u11ff", "he": "\u0590-\u05ff", "el": "\u0370-\u03ff",
+           "ta": "\u0b80-\u0bff", "te": "\u0c00-\u0c7f", "zh": "\u3400-\u9fff", "ja": "\u3040-\u30ff\u3400-\u9fff"}
+SHARED_SCRIPTS = {"ru": "\u0400-\u04ff", "uk": "\u0400-\u04ff", "bg": "\u0400-\u04ff", "ar": "\u0600-\u06ff", "hi": "\u0900-\u097f"}
+KANA = re.compile("[\u3040-\u30fa\u30fd-\u30ff]")
+
+
+def _script_share(chars, text):
+    """Share of the letters (and vowel signs) of a text that belong to a script."""
+    letters = [c for c in text if unicodedata.category(c)[0] in "LM"]
+    return len(re.findall("[%s]" % chars, "".join(letters))) / len(letters) if letters else 0.0
+
+
 def looks_like(locale, text):
     b = base(locale)
+    if b in SCRIPTS and _script_share(SCRIPTS[b], text) >= 0.5 and (b not in ("zh", "ja") or bool(KANA.search(text)) == (b == "ja")):
+        return True
     return detect(text) in ACCEPT.get(b, {b})
+
+
+def _titles_only(loc, texts, raw, detector):
+    """Titles of a language that has translated titles but no overview of its own ({} when not sure).
+
+    The source answers with another language when it has nothing, so the titles must not be another
+    language's answer and must read as this language."""
+    b = base(loc)
+    titles = {i: t for i, (t, _) in texts.items() if t}
+    others = {}
+    for m, items in raw.items():
+        if m != DEFAULT and base(m) != b and loc != EN:  # every language may answer with the English title
+            for i, v in items.items():
+                others.setdefault(i, set()).add(clean(v[0]).casefold())
+    own = {i: t for i, t in titles.items() if t.casefold() not in others.get(i, ())}
+    if len(own) * 2 < len(titles):
+        return {}
+    chars = SCRIPTS.get(b) or SHARED_SCRIPTS.get(b)
+    if chars:
+        own = {i: t for i, t in own.items() if _script_share(chars, t) >= 0.5}
+    sample = "\n".join(list(own.values())[:40])
+    enough = len(own) >= 1 if b in SCRIPTS else len(own) >= 3 and len(sample) >= 40
+    return own if enough and detector(loc, sample) else {}
 
 
 def genuine_texts(raw, detector=looks_like):
     """raw = {locale: {item_id: (title, overview)}}; must contain EN and DEFAULT when available.
 
     Returns ({locale: {item_id: (title, overview)}}, {locale: reason it was dropped}).
-    A language counts as provided only when at least one overview is really its own."""
+    A language counts as provided when at least one overview is really its own, or when its titles are."""
     en, default = raw.get(EN) or {}, raw.get(DEFAULT) or {}
     out, dropped, owner = {}, {}, {}
     for loc, items in raw.items():
@@ -137,7 +189,13 @@ def genuine_texts(raw, detector=looks_like):
             texts[i] = (t, o)
         own = {i: o for i, (_, o) in texts.items() if o}
         if not own:
-            dropped[loc] = "no text of its own"
+            titles = _titles_only(loc, texts, raw, detector)
+            if not titles:
+                dropped[loc] = "no text of its own"
+            elif any(all(out[m].get(i, ("", ""))[0] == t for i, t in titles.items()) for m in out if base(m) == b):
+                dropped[loc] = "copy of the sibling language"
+            else:
+                out[loc] = {i: (t, "") for i, t in titles.items()}
             continue
         sample = "\n".join(list(own.values())[:12])[:4000]
         if not detector(loc, sample):

@@ -29,6 +29,8 @@ log = logging.getLogger("sync")
 CONFIG = os.path.join(ROOT, "config", "all_languages.json")
 GIVE_UP = 3            # failures of one field set before it is left for the long recheck
 SAVE_EVERY = 300       # seconds between state saves
+RULES = 2              # raise it when more text is accepted than before: finished shows are then looked at once more
+NETFLIX_SHARE = 3      # every third show of a run is a Netflix one: most languages exist only there
 API_LAG = 10 * 3600    # TMDB's API keeps showing the old translations of an episode for up to ~8 hours
 _tl = threading.local()
 
@@ -93,27 +95,34 @@ def popularity():
 
 
 def build_queue(cr_series, nf_shows, shows, fresh, pop, now):
-    """Due shows in order: new episodes, started shows, then Crunchyroll before Netflix, popular first."""
+    """Due shows in order: new episodes, started shows, new shows, popular first. Both sources advance side by
+    side; a Netflix show that Crunchyroll also has still waits for Crunchyroll (see Worker.read)."""
     queue = []
     for src, items in (("crunchyroll", cr_series), ("netflix", nf_shows)):
         for sid, info in items.items():
             key = "%s:%s" % (src, sid)
             rec = shows.get(key) or {}
             newer = src == "crunchyroll" and rec and fresh.get(sid, "") > (rec.get("checked_at") or "")
-            if rec and not newer and (rec.get("next_check") or "") > now:
+            old_rules = rec.get("status") == "done" and rec.get("rules", 1) < RULES
+            if rec and not newer and not old_rules and (rec.get("next_check") or "") > now:
                 continue
             if newer or (rec.get("status") == "done" and rec.get("airing")):
                 rank = 0
             elif rec.get("status") == "partial" or (rec.get("status") == "error" and rec.get("filled")):
                 rank = 1
-            elif not rec or rec.get("status") == "error":  # never read so far: its turn is with the new shows
+            elif not rec or old_rules or rec.get("status") == "error":  # never read so far: its turn is with the new shows
                 rank = 2
             else:
                 rank = 3
             queue.append(((rank, src != "crunchyroll", -(pop.get(key) or rec.get("popularity") or 0), key),
                           {"id": key, "source": src, "sid": sid, "info": info, "rec": rec}))
     queue.sort(key=lambda q: q[0])
-    return [q[1] for q in queue]
+    cr, nf = ([q[1] for q in queue if (q[1]["source"] == "netflix") == x] for x in (False, True))
+    out = []
+    while cr and nf:
+        out += cr[:NETFLIX_SHARE - 1] + nf[:1]
+        cr, nf = cr[NETFLIX_SHARE - 1:], nf[1:]
+    return out + cr + nf
 
 
 def split(queue, workers, per_worker):
@@ -268,7 +277,7 @@ class Worker:
 
     def show(self, item):
         old = item.get("rec") or {}
-        rec = {"id": item["id"], "source": item["source"], "status": "error", "checked_at": st.iso(st.utcnow()),
+        rec = {"id": item["id"], "source": item["source"], "status": "error", "checked_at": st.iso(st.utcnow()), "rules": RULES,
                "filled": old.get("filled", 0), "failed": dict(old.get("failed") or {}), "recent": recent_only(old.get("recent"))}
         for k in ("tv", "name", "languages", "popularity"):
             if old.get(k):
@@ -357,14 +366,14 @@ class Worker:
                 return "deadline"
             if self.editor:
                 self.editor.last_progress = time.time()  # reading a long show is not a hang
+            src = item["source"]
+            if self.unread[src] >= 3:  # the source does not answer here: its other shows wait for the next run
+                continue
             rec = self.show(item)
             self.finish_record(rec)
             self.save()
-            src = item["source"]
             self.unread[src] = self.unread[src] + 1 if rec["status"] == "error" else 0
-            if self.unread[src] >= 3:  # the source does not answer here: leave the other shows for the next run
-                return "source_unavailable"
-        return "finished"
+        return "source_unavailable" if max(self.unread.values(), default=0) >= 3 else "finished"
 
 
 def cmd_work(a):
