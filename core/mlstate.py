@@ -4,6 +4,7 @@
   control.json    TMDB cooldown, catalog refresh times, totals of recent runs
   w/<k>.jsonl     what worker k finished during the current run (merged into shows.jsonl at its end)
   cool/<k>.json   "TMDB asked us to wait until ..." reported by worker k
+  (branch netflix-text) nf/<id>.json.gz: see TEXT_BRANCH
   login/<k>.json  worker k could not log in; pauses the feeder only when no worker got anything done
 
 TMDB itself is the record of what is filled: every visit compares the source with TMDB again, so losing
@@ -11,9 +12,11 @@ or deleting this state costs time, never correctness.
 """
 import base64
 import glob
+import gzip
 import json
 import logging
 import os
+import subprocess
 import time
 from datetime import datetime, timedelta, timezone
 
@@ -21,6 +24,7 @@ import requests
 
 log = logging.getLogger("sync")
 BRANCH = "multilang-state"
+TEXT_BRANCH = "netflix-text"  # text of Netflix shows the runners cannot read, put there by read_netflix_text.py
 
 
 def utcnow():
@@ -87,6 +91,26 @@ def save_merged(state_dir, shows, control):
         os.remove(f)
 
 
+def pack_text(nf, raw):
+    return gzip.compress(json.dumps({"nf": nf, "raw": raw}, ensure_ascii=False).encode(), mtime=0)
+
+
+def unpack_text(data):
+    d = json.loads(gzip.decompress(data))
+    return d["nf"], {loc: {int(i) if i.isdigit() else i: tuple(v) for i, v in items.items()} for loc, items in d["raw"].items()}
+
+
+def text_ready():
+    """Netflix ids whose text was read ahead (empty when the branch does not exist)."""
+    try:
+        if subprocess.run(["git", "fetch", "-q", "--depth", "1", "origin", TEXT_BRANCH], capture_output=True, timeout=120).returncode:
+            return set()
+        out = subprocess.run(["git", "ls-tree", "-r", "--name-only", "FETCH_HEAD", "nf/"], capture_output=True, text=True, timeout=60).stdout
+        return {os.path.basename(f).split(".")[0] for f in out.split()}
+    except (OSError, subprocess.SubprocessError):
+        return set()
+
+
 class Remote:
     """Lets a running worker save its own small file on the state branch (GitHub contents API).
 
@@ -126,6 +150,21 @@ class Remote:
             time.sleep(1.5 * (attempt + 1))
         log.warning("state was not saved this time; the next save retries it")
         return False
+
+    def netflix_text(self, sid):
+        """(show, {locale: {id: (title, overview)}}) read ahead for the runners, or None."""
+        if not (self.repo and self.token):
+            return None
+        try:
+            r = requests.get("https://api.github.com/repos/%s/contents/nf/%s.json.gz" % (self.repo, sid), timeout=60,
+                             params={"ref": TEXT_BRANCH},
+                             headers={"Authorization": "Bearer " + self.token, "Accept": "application/vnd.github.raw+json"})
+            if r.status_code != 200:
+                return None
+            return unpack_text(r.content)
+        except (requests.RequestException, OSError, ValueError, KeyError) as e:
+            log.info("text read ahead for %s not usable: %s", sid, repr(e)[:120])
+            return None
 
     def cooldown_reported(self):
         """True when any worker of this run reported that TMDB asked us to wait."""

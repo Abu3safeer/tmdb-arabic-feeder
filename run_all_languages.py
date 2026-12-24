@@ -29,7 +29,8 @@ log = logging.getLogger("sync")
 CONFIG = os.path.join(ROOT, "config", "all_languages.json")
 GIVE_UP = 3            # failures of one field set before it is left for the long recheck
 SAVE_EVERY = 300       # seconds between state saves
-RULES = 2              # raise it when more text is accepted than before: finished shows are then looked at once more
+PARTIAL_OK = 6         # visits before a Netflix show is accepted without the seasons a runner never sees
+RULES = 3              # version of the reading rules a record was made with
 NETFLIX_SHARE = 3      # every third show of a run is a Netflix one: most languages exist only there
 API_LAG = 10 * 3600    # TMDB's API keeps showing the old translations of an episode for up to ~8 hours
 _tl = threading.local()
@@ -94,7 +95,7 @@ def popularity():
     return pop
 
 
-def build_queue(cr_series, nf_shows, shows, fresh, pop, now):
+def build_queue(cr_series, nf_shows, shows, fresh, pop, now, text=()):
     """Due shows in order: new episodes, started shows, new shows, popular first. Both sources advance side by
     side; a Netflix show that Crunchyroll also has still waits for Crunchyroll (see Worker.read)."""
     queue = []
@@ -103,14 +104,18 @@ def build_queue(cr_series, nf_shows, shows, fresh, pop, now):
             key = "%s:%s" % (src, sid)
             rec = shows.get(key) or {}
             newer = src == "crunchyroll" and rec and fresh.get(sid, "") > (rec.get("checked_at") or "")
-            old_rules = rec.get("status") == "done" and rec.get("rules", 1) < RULES
-            if rec and not newer and not old_rules and (rec.get("next_check") or "") > now:
+            old_rules = rec.get("status") == "done" and rec.get("rules", 1) < 2  # titles without overviews were left out
+            # "no_episodes" used to include shows Netflix only hides from some runners
+            reopen = src == "netflix" and (rec.get("status") == "not_here" and sid in text or
+                                           rec.get("status") == "no_episodes" and rec.get("rules", 1) < 3)
+            if rec and not newer and not old_rules and not reopen and (rec.get("next_check") or "") > now:
                 continue
             if newer or (rec.get("status") == "done" and rec.get("airing")):
                 rank = 0
-            elif rec.get("status") == "partial" or (rec.get("status") == "error" and rec.get("filled")):
+            elif rec.get("status") == "partial" or (rec.get("status") in ("error", "not_here") and rec.get("filled")) \
+                    or (rec.get("status") == "not_here" and sid in text):
                 rank = 1
-            elif not rec or old_rules or rec.get("status") == "error":  # never read so far: its turn is with the new shows
+            elif not rec or old_rules or reopen or rec.get("status") == "error":  # never read so far: its turn is with the new shows
                 rank = 2
             else:
                 rank = 3
@@ -143,9 +148,10 @@ def cmd_plan(a):
     cfg = load_json(CONFIG, {})
     cr_series = crunchyroll_series(a.state, control)
     nf_shows = load_json(os.path.join(ROOT, "state", "netflix_catalog.json"), {}).get("shows") or {}
-    nf_small = {k: {x: v.get(x) for x in ("show_id", "name_en", "wikidata_tmdb_tv")} for k, v in nf_shows.items()}
+    nf_small = {k: dict({x: v.get(x) for x in ("show_id", "name_en", "wikidata_tmdb_tv")},
+                        season_ids=[s["video_id"] for s in v.get("seasons") or []]) for k, v in nf_shows.items()}
     cr_small = {k: {x: v.get(x) for x in ("id", "title", "slug", "series_launch_year")} for k, v in cr_series.items()}
-    queue = build_queue(cr_small, nf_small, shows, fresh_series(), popularity(), now)
+    queue = build_queue(cr_small, nf_small, shows, fresh_series(), popularity(), now, st.text_ready())
     if a.only:
         only = a.only.split(",")
         queue = [q for q in queue if q["id"] in only]
@@ -192,6 +198,8 @@ def recent_only(saved):
 def next_check(rec):
     if rec["status"] == "partial":
         return st.after(hours=12) if rec.get("stuck") else st.iso(st.utcnow())
+    if rec["status"] == "not_here":  # another run may get a runner that sees it; read_netflix_text.py makes it due at once
+        return st.after(hours=min(3 * rec.get("tries", 1), 24))
     if rec["status"] == "waiting":
         return st.after(hours=12)
     if rec["status"] == "error":
@@ -258,15 +266,26 @@ class Worker:
         from sources.netflix import NetflixClient, NetflixSource
         if self._nf is None:
             self._nf = NetflixSource(locale=langs.EN, client=NetflixClient())
-        nf = self._nf.show(item["sid"])
-        if not nf or not nf.get("seasons"):
-            return None, "no_episodes", None
+        nf, raw = self._nf.show(item["sid"]), None
+        seen_ids = {str(s["video_id"]) for s in (nf or {}).get("seasons") or [] if s.get("episodes")}
+        known_ids = {str(x) for x in item["info"].get("season_ids") or []}
+        if not seen_ids or known_ids - seen_ids:
+            # Netflix does not show everything everywhere. A part of a show is not the show: its season
+            # numbers would shift. Use the text read ahead, or leave it for another runner.
+            ahead = self.remote.netflix_text(item["sid"])
+            if ahead:
+                nf, raw = ahead
+            elif not known_ids and not seen_ids:
+                return None, "no_episodes", None
+            elif not seen_ids or item["rec"].get("tries", 0) + 1 < PARTIAL_OK:
+                return None, "not_here", "%d of %d seasons visible from this runner" % (len(known_ids & seen_ids), len(known_ids))
         found, tried = nfp.resolve_show(item["info"], nf, nfp.flatten(nf))
         if not found:
             return None, "unmatched", "; ".join("%s: %s" % (t["tmdb_tv"], t["why"]) for t in tried)[:300]
         if self.data.get("crunchyroll_tv", {}).get(str(found["tv_id"]), "done") != "done":
             return None, "waiting", "Crunchyroll goes first for this show"
-        _, raw = ml.read_netflix(self.pool, self._nf, item["sid"], extra, nf)
+        if raw is None:
+            _, raw = ml.read_netflix(self.pool, self._nf, item["sid"], extra, nf)
         pairs = [(x["netflix_id"], y["s"], y["n"]) for x, y in found["pairs"]]
         seen, unique = set(), []
         for p in pairs:
@@ -286,6 +305,8 @@ class Worker:
             tv, pairs, raw, stats = (self.read(item) + (None,))[:4]
             if tv is None:
                 rec.update(status=pairs, why=raw)
+                if pairs == "not_here":
+                    rec["tries"] = old.get("tries", 0) + 1
                 log.info("%s: %s (%s)", item["id"], pairs, raw)
                 return rec
             texts, dropped = langs.genuine_texts(raw)

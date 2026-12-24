@@ -44,7 +44,7 @@ async function load() {
   $("pct").textContent = p.toFixed(1) + "%"; $("pbar").style.width = p + "%";
   for (const id of ["kpis", "langs", "recent"]) $(id).replaceChildren();
   kpi($("kpis"), d.saves, "عملية حفظ", "ok"); kpi($("kpis"), s.done, "أعمال مكتملة", "ok"); kpi($("kpis"), s.partial, "قيد التعبئة", "ac");
-  kpi($("kpis"), s.unmatched, "بدون مطابقة مؤكدة", "warn"); kpi($("kpis"), s.waiting, "تنتظر كرانشي رول"); kpi($("kpis"), d.failed, "تعذّر حفظها", "bad");
+  kpi($("kpis"), s.unmatched, "بدون مطابقة مؤكدة", "warn"); kpi($("kpis"), s.waiting, "تنتظر كرانشي رول"); kpi($("kpis"), s.not_here, "تنتظر قراءة نتفليكس"); kpi($("kpis"), d.failed, "تعذّر حفظها", "bad");
   for (const [code, count] of Object.entries(d.languages || {})) { let t = code; try { t = names.of(code); } catch (e) {} kpi($("langs"), count, t + " · " + code); }
   for (const r of d.recent || []) {
     const row = el("div", "row"), name = el("div", "name"), a = el("a", "", r.name);

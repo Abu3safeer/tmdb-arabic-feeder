@@ -220,6 +220,40 @@ class Unattended(unittest.TestCase):
         q = ral.build_queue({k: {} for k in "abcd"}, {"n": {}, "m": {}}, shows, {}, {}, "2026-01-10")
         self.assertEqual([x["id"] for x in q], ["crunchyroll:a", "crunchyroll:c", "netflix:m", "crunchyroll:d", "netflix:n"])
 
+    def netflix_worker(self, visible, ahead=None):
+        w = self.worker()
+        w._nf = mock.Mock()
+        w._nf.show.return_value = {"seasons": [{"video_id": i, "season_number": i, "episodes": [{"x": 1}]} for i in visible]} if visible else None
+        w.remote = mock.Mock()
+        w.remote.netflix_text.return_value = ahead
+        return w
+
+    def test_part_of_a_netflix_show_is_not_the_show(self):
+        item = {"id": "netflix:5", "sid": "5", "source": "netflix", "info": {"season_ids": [1, 2]}, "rec": {}}
+        for visible in ([], [2]):
+            rec = self.netflix_worker(visible).show(item)
+            self.assertEqual((rec["status"], rec["tries"]), ("not_here", 1))
+        self.assertEqual(self.netflix_worker([]).show(dict(item, info={"season_ids": []}))["status"], "no_episodes")
+
+    def test_text_read_ahead_is_used(self):
+        nf = {"seasons": [{"video_id": 1, "episodes": [{"netflix_id": 7}]}]}
+        raw = {"en-US": {7: ("A", "b"), "show": ("S", "")}}
+        ahead = st.unpack_text(st.pack_text(nf, raw))
+        self.assertEqual(ahead, (nf, raw))
+        w = self.netflix_worker([], ahead)
+        item = {"id": "netflix:5", "sid": "5", "source": "netflix", "info": {"season_ids": [1]}, "rec": {}}
+        import build_netflix_plans as nfp
+        found = {"tv_id": 3, "tv": {"id": 3}, "pairs": [({"netflix_id": 7}, {"s": 1, "n": 1})]}
+        with mock.patch.object(nfp, "resolve_show", return_value=(found, [])), mock.patch.object(nfp, "flatten"):
+            self.assertEqual(w.read(item), ({"id": 3}, [(7, 1, 1)], raw, {"pairs": 1}))
+
+    def test_hidden_shows_are_due_when_their_text_arrives(self):
+        r = {"next_check": "2027-01-01", "checked_at": "2026-01-01", "rules": 3}
+        shows = {"netflix:a": dict(r, status="not_here"), "netflix:b": dict(r, status="not_here"),
+                 "netflix:c": dict(r, status="no_episodes", rules=2), "netflix:d": dict(r, status="no_episodes")}
+        q = ral.build_queue({}, {k: {} for k in "abcd"}, shows, {}, {}, "2026-01-10", {"a"})
+        self.assertEqual([x["sid"] for x in q], ["a", "c"])
+
     def test_one_unreachable_source_does_not_stop_the_other(self):
         w = self.worker()
         w.data = {"shows": [{"id": "n%d" % i, "source": "netflix"} for i in range(5)] + [{"id": "c", "source": "crunchyroll"}]}

@@ -22,6 +22,11 @@ Every third show of a run is a Netflix one, because most languages exist only th
 same show, Crunchyroll goes first and Netflix then fills what is still empty. Arabic show-level text is
 excluded in `config/all_languages.json` because it is written separately.
 
+Netflix does not show every title and season to every GitHub runner. Such a show gets the status `not_here` and is
+never filled from a part of its seasons. `python read_netflix_text.py --loop`, run on a computer where Netflix answers
+completely, reads those shows ahead (a small window at a time) into the branch `netflix-text`, and removes them when
+they are finished. Without it the feeder still works: other runners try these shows again later.
+
 **Unattended operation**
 - Up to 16 workers for 55 minutes, then the run merges the results and starts the next one.
 - The half-hourly schedule restarts it after a failure or a run without progress.
