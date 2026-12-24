@@ -120,6 +120,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--workers", type=int, default=10)
     ap.add_argument("--max-genre-pages", type=int, default=300)
+    ap.add_argument("--keep-known", action="store_true", help="never drop a show that an earlier refresh found")
     a = ap.parse_args()
     setup_logging()
     c = NetflixClient()
@@ -162,6 +163,11 @@ def main():
     sm_set = set(sm)
     for s in shows.values():
         s["episodes_total"] = sum(x["episodes"] for x in s["seasons"])
+    if a.keep_known:
+        for tid, s in (load_json(CATALOG, {}).get("shows") or {}).items():
+            new = shows.setdefault(tid, s)
+            new["name_en"] = new.get("name_en") or s.get("name_en") or ""
+            new["wikidata_tmdb_tv"] = new.get("wikidata_tmdb_tv") or s.get("wikidata_tmdb_tv") or []
     data = {"generated_at": now(), "method": "netflix sitemap + genre pages + wikidata, verified with no-login GraphQL",
             "ids_probed": len(ids), "probe_kinds": dict(kinds), "sitemap_ids": len(sm_set),
             "genre_pages_crawled": len(genre_pages), "genre_tv_ids": len(genre_found),

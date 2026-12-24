@@ -27,6 +27,7 @@ UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like
       "Chrome/131.0.0.0 Safari/537.36")
 SEASONS_QID = "b1213a1e-19d0-42e6-aeed-7a29d855346c"
 EPISODES_QID = "314df063-5a11-4b60-87d5-765ea6e3fc91"
+TITLE_QID = "eb2fd9da-b94d-40d2-b470-a04c7b93fca7"  # the query of the public title page
 
 
 class NetflixError(Exception):
@@ -103,6 +104,24 @@ class NetflixClient:
         vids = (data.get("data") or {}).get("videos") or []
         edges = ((vids[0] or {}).get("episodes") or {}).get("edges") if vids else None
         return [e["node"] for e in (edges or []) if e and e.get("node")]
+
+    def show_text(self, show_id, locale):
+        """(title, synopsis) of the show itself in one locale; ("", "") when Netflix has none."""
+        i = int(show_id)
+        payload = {"operationName": "LodpTitleAndPlansPageQuery",
+                   "variables": {"videoId": i, "titleId": "Video:%d" % i, "opaqueImageFormat": "JPG",
+                                 "transparentImageFormat": "PNG", "thumbnailVideoId": i,
+                                 "hasValidThumbnailVideoId": False, "useBakedInPlayThumbnail": False,
+                                 "useFromWatchSupplements": False, "isModernizedSignup": False},
+                   "extensions": {"persistedQuery": {"id": TITLE_QID, "version": 102}}}
+        for v in (self.graphql(payload, locale).get("data") or {}).get("videos") or []:
+            if v and str(v.get("videoId")) == str(i):
+                return (v.get("title") or "").strip(), (v.get("shortSynopsis") or "").strip()
+        return "", ""
+
+    @staticmethod
+    def episode_text(node):
+        return (node.get("title") or "").strip(), _synopsis(node).strip()
 
 
 def season_list(video):
