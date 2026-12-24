@@ -28,6 +28,10 @@ for i, (src, sid, tv, code, n, eps) in enumerate(CASES):
     subprocess.run([sys.executable, "run_all_languages.py", "work", "--queue", "q.json", "--worker", "s%d" % i, "--languages", code, "--max-saves", str(n)])
     time.sleep(20)
     after = snap(tv, eps)
+    for path in ["/tv/%s" % tv] + ["/tv/%s/season/1/episode/%s" % (tv, e) for e in list(eps)[:4]]:
+        cid = "/tv/episode/%s" % g(path)["id"] if "/season" in path else path
+        for x in g(cid + "/changes", start_date="2026-12-24", end_date="2026-12-25").get("changes", []):
+            for it in x["items"]: print("  LOG", path, x["key"], it.get("time"), it.get("iso_639_1"), it.get("iso_3166_1"), "NEW=", str(it.get("value"))[:120], "OLD=", str(it.get("original_value"))[:120])
     lost = {k: (v, after.get(k)) for k, v in before.items() if after.get(k) != v}
     new = {k: v for k, v in after.items() if k not in before}
     print("RESULT", src, tv, code, "existing values:", len(before), "changed or lost:", len(lost), "new:", len(new))
