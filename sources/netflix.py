@@ -18,8 +18,9 @@ import logging
 import re
 import threading
 import time
-import urllib.error
 import urllib.request
+
+import requests
 
 log = logging.getLogger("sync")
 
@@ -43,6 +44,10 @@ class NetflixClient:
         self.timeout = timeout
         self.jar = http.cookiejar.CookieJar()
         self.opener = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(self.jar))
+        # Kept-alive connections: hundreds of new TLS connections in a minute make Netflix drop them all.
+        self.session = requests.Session()
+        self.session.mount("https://", requests.adapters.HTTPAdapter(pool_connections=4, pool_maxsize=6))
+        self._pace_lock, self._next_call = threading.Lock(), 0.0
         self._warm_lock = threading.Lock()
         self._warmed = False
         self.warm_id = warm_id
@@ -58,16 +63,32 @@ class NetflixClient:
             except http.client.IncompleteRead as e:
                 body = max(body, e.partial, key=len)
                 time.sleep(attempt + 1)
+            except (OSError, http.client.HTTPException):  # timeout, reset, HTTP 5xx
+                if attempt == 2:
+                    raise
+                time.sleep(5 * (attempt + 1))
         return body.decode("utf-8", "replace")  # cookies and nearly the whole page are there
+
+    def _pace(self, gap=0.12):
+        with self._pace_lock:
+            at = max(time.time(), self._next_call)
+            self._next_call = at + gap
+        time.sleep(max(0, at - time.time()))
 
     def warm(self, title_id=None):
         with self._warm_lock:
             if self._warmed and not title_id:
                 return
-            if title_id:
-                self._get("https://www.netflix.com/%s/title/%s" % (self.country, title_id))
-            else:
-                self._get("https://www.netflix.com/robots.txt")  # sets the same visitor cookies as a 1 MB title page
+            # robots.txt sets the same visitor cookies as a 1 MB title page
+            url = "https://www.netflix.com/" + ("%s/title/%s" % (self.country, title_id) if title_id else "robots.txt")
+            for attempt in range(4):
+                try:
+                    self.session.get(url, headers={"User-Agent": UA, "Accept-Language": "ar-SA,ar;q=0.9"}, timeout=self.timeout)
+                    break
+                except requests.RequestException as e:
+                    if attempt == 3:
+                        raise NetflixError("not reachable: %r" % e)
+                    time.sleep((5, 30, 90)[attempt])
             self._warmed = True
 
     def page(self, path, lang="ar-SA,ar;q=0.9"):
@@ -80,20 +101,22 @@ class NetflixClient:
                    "Origin": "https://www.netflix.com", "Referer": "https://www.netflix.com/",
                    "Accept-Language": locale, "x-netflix-user-locale": locale}
         last = None
-        for attempt in range(4):
+        for attempt in range(5):
+            self._pace()
             try:
-                req = urllib.request.Request(GRAPHQL, data=body, headers=headers, method="POST")
-                with self.opener.open(req, timeout=self.timeout) as r:
-                    return json.loads(r.read().decode("utf-8"))
-            except urllib.error.HTTPError as e:
+                r = self.session.post(GRAPHQL, data=body, headers=headers, timeout=self.timeout)
+                if r.status_code == 200:
+                    return r.json()
+                last = "HTTP %s" % r.status_code
+                if r.status_code not in (429, 500, 502, 503, 504):
+                    raise NetflixError(last)
+                ra = str(r.headers.get("Retry-After") or "")
+                if ra.isdigit() and int(ra) > 120:
+                    break  # the show is tried again hours later
+                time.sleep(max(int(ra) if ra.isdigit() else 0, 3 * (attempt + 1) ** 2))
+            except (requests.RequestException, ValueError) as e:
                 last = e
-                if e.code in (429, 500, 502, 503, 504):
-                    time.sleep(3 * (attempt + 1) ** 2)
-                    continue
-                raise NetflixError("HTTP %s" % e.code)
-            except Exception as e:  # noqa: BLE001
-                last = e
-                time.sleep(2 * (attempt + 1))
+                time.sleep((2, 15, 45, 90, 0)[attempt])  # refused connections need a real pause
         raise NetflixError("graphql kept failing: %r" % last)
 
     # ------------------------------------------------------------------ queries

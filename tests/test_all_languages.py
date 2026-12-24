@@ -195,6 +195,14 @@ class Unattended(unittest.TestCase):
                 self.assertEqual("cooldown_until" in st.read_json(d + "/s/control.json", {}), not touched)
                 self.assertIn("again=" + ("true" if touched else "false"), open(d + "/out").read())
 
+    def test_unreachable_source_leaves_the_other_shows(self):
+        w = self.worker()
+        w.editor = None
+        w.data = {"shows": [{"id": "netflix:%d" % n, "source": "netflix"} for n in range(9)]}
+        w.show = lambda item: {"id": item["id"], "source": "netflix", "status": "error", "errors": 1}
+        self.assertEqual(w.run(), "source_unavailable")
+        self.assertEqual(len(w.records), 3)
+
     def test_failures_are_counted_then_left(self):
         w = self.worker()
         w.editor._sleep = w.editor._recycle = lambda *a: None
