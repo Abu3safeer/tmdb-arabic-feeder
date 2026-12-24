@@ -182,7 +182,7 @@ def recent_only(saved):
 
 def next_check(rec):
     if rec["status"] == "partial":
-        return st.iso(st.utcnow())
+        return st.after(hours=12) if rec.get("stuck") else st.iso(st.utcnow())
     if rec["status"] == "waiting":
         return st.after(hours=12)
     if rec["status"] == "error":
@@ -334,16 +334,18 @@ class Worker:
             rec["filled"] = self.current_filled + ed.filled - self.editor_start
             rec["checked_at"] = st.iso(st.utcnow())
             self.current = None
-        if not rec["left"] or not attempted:
+            # Only failures in this visit: do not come back at once, or one broken show eats every run.
+            rec["stuck"] = bool(attempted) and ed.filled == self.editor_start and bool(again or rec["left"])
+        if not rec["left"]:
             rec["status"] = "done"
 
     current = None
 
     def finish_record(self, rec):
-        for k in ("failed", "recent"):
-            if not rec[k]:
-                rec.pop(k)
         rec["next_check"] = next_check(rec)
+        for k in ("failed", "recent", "stuck"):
+            if not rec.get(k):
+                rec.pop(k, None)
         self.records[rec["id"]] = rec
 
     def run(self):
@@ -374,10 +376,10 @@ def cmd_work(a):
         sess = BrowserSession(pw)
         try:
             try:
-                sess.start()
-            except Exception as e:  # noqa: BLE001
-                log.error("TMDB login failed: %s", repr(e)[:300])
-                stop = "login_failed"
+                sess.recycle("first login")  # three tries
+            except Stop as e:
+                stop = e.reason
+                log.error("TMDB login failed: %s %s", stop, repr(e.__cause__)[:300])
             if not stop:
                 w.editor = LanguageEditor(None, {"episodes": {}}, min_delay=a.min_delay, max_delay=a.min_delay, deadline=w.deadline,
                                           on_save=w.on_save, max_episodes=a.max_saves, session=sess, api=None,
@@ -388,6 +390,7 @@ def cmd_work(a):
                 except Stop as e:
                     stop = e.reason
                     retry_after = w.editor.retry_after
+            retry_after = max(retry_after, sess.retry_after)
         finally:
             for r in w.records.values():
                 r.setdefault("next_check", st.iso(st.utcnow()))
@@ -397,8 +400,8 @@ def cmd_work(a):
         until = st.after(seconds=max(retry_after, 1800) + 60)
         log.warning("TMDB asked us to slow down -> the whole feeder waits until %s", until)
         w.remote.put("cool/%s.json" % a.worker, json.dumps({"until": until, "reason": "TMDB rate limit"}), "pause")
-    elif stop in ("login_failed", "login_lost"):
-        w.remote.put("cool/%s.json" % a.worker, json.dumps({"until": st.after(hours=1), "reason": "TMDB login did not work"}), "pause")
+    elif stop == "login_lost":
+        w.remote.put("login/%s.json" % a.worker, json.dumps({"at": st.iso(st.utcnow())}), "login failed")
     log.info("END %s: %s", stop, dict(w.saves))
     for s in w.samples[:15]:
         log.info("SAMPLE %s", json.dumps(s, ensure_ascii=False)[:400])
@@ -421,6 +424,9 @@ def cmd_finish(a):
     before = {r["id"]: r.get("filled", 0) for r in st.read_lines(os.path.join(a.state, "shows.jsonl"))}
     touched = sum(len(st.read_lines(f)) for f in glob.glob(os.path.join(a.state, "w", "*.jsonl")))
     shows, control = st.merge(a.state)
+    if not touched and glob.glob(os.path.join(a.state, "login", "*.json")):
+        control.update(cooldown_until=max(control.get("cooldown_until") or "", st.after(hours=2)),
+                       cooldown_reason="TMDB login did not work")
     saved = sum(r.get("filled", 0) - before.get(k, 0) for k, r in shows.items())
     now = st.iso(st.utcnow())
     good = [r for r in shows.values() if r["checked_at"] and r["status"] != "error"]
