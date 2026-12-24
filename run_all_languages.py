@@ -1,0 +1,474 @@
+#!/usr/bin/env python3
+"""Fill TMDB show and episode titles/overviews in every language Crunchyroll and Netflix provide.
+
+  python run_all_languages.py plan   --state DIR --workers 16 --out queue   choose shows for this run
+  python run_all_languages.py work   --queue queue/3.json --worker 3        one worker (browser)
+  python run_all_languages.py finish --state DIR                            merge, decide what is next
+  python run_all_languages.py look   --only crunchyroll:GEXH3W29Z           read-only report
+
+See README ("All languages") for the rules and the unattended operation.
+"""
+import argparse
+import glob
+import json
+import logging
+import os
+import threading
+import time
+from collections import Counter
+from concurrent.futures import ThreadPoolExecutor
+
+from _common import ROOT, setup_logging
+from core import langs, mlstate as st, multilang as ml, tmdb_web
+from core.engine import BrowserSession, Editor, Stop, start_watchdog, tmdb_regular_episodes
+from core.queue_runner import write_outputs
+from core.state import load_json
+from core.tmdb_api import TMDB
+
+log = logging.getLogger("sync")
+CONFIG = os.path.join(ROOT, "config", "all_languages.json")
+GIVE_UP = 3            # failures of one field set before it is left for the long recheck
+SAVE_EVERY = 300       # seconds between state saves
+_tl = threading.local()
+
+
+def tmdb():
+    if not hasattr(_tl, "t"):
+        _tl.t = TMDB(os.environ.get("TMDB_API_KEY", ""), pause=0.05)
+    return _tl.t
+
+
+# ------------------------------------------------------------------ plan
+def crunchyroll_series(state_dir, control):
+    """Known series + new ones from Crunchyroll's own catalog (refreshed daily)."""
+    path = os.path.join(state_dir, "crunchyroll_new.json")
+    base = {s["id"]: s for s in load_json(os.path.join(ROOT, "data", "cr_series_catalog.json"), {}).get("series") or []}
+    new = st.read_json(path, {})
+    if (control.get("crunchyroll_catalog_at") or "") < st.after(hours=-24):
+        try:
+            import build_all_crunchyroll_plans as cr
+            start = 0
+            while True:
+                d = cr.cr().get("/content/v2/discover/browse", type="series", sort_by="newly_added", n=100, start=start, locale=langs.EN)
+                rows = d.get("data") or []
+                for s in rows:
+                    if s["id"] not in base:
+                        new[s["id"]] = {"id": s["id"], "title": s.get("title") or "", "slug": s.get("slug_title") or "",
+                                        "series_launch_year": (s.get("series_metadata") or {}).get("series_launch_year")}
+                start += 100
+                if len(rows) < 100:
+                    break
+            st.write_json(path, new)
+            control["crunchyroll_catalog_at"] = st.iso(st.utcnow())
+            log.info("Crunchyroll catalog: %d known + %d newer series", len(base), len(new))
+        except Exception as e:  # noqa: BLE001  (the known catalog still works)
+            log.warning("Crunchyroll catalog refresh failed: %s", repr(e)[:200])
+    return dict(new, **base)
+
+
+def fresh_series():
+    """{series id: newest release time} of the latest episodes on Crunchyroll."""
+    out = {}
+    try:
+        import build_all_crunchyroll_plans as cr
+        from sources.crunchyroll import extract_items
+        for page in range(4):
+            d = cr.cr().get("/content/v2/discover/browse", type="episode", sort_by="newly_added", n=100, start=page * 100, locale=langs.EN)
+            for e in extract_items(d):
+                if e["series_id"] and e["release"] and e["release"] <= st.iso(st.utcnow()):
+                    out[e["series_id"]] = max(out.get(e["series_id"], ""), e["release"])
+    except Exception as e:  # noqa: BLE001
+        log.warning("newest Crunchyroll episodes not available: %s", repr(e)[:200])
+    return out
+
+
+def popularity():
+    pop = {}
+    for src, name, key in (("crunchyroll", "crunchyroll_index.json", "cr_series_id"), ("netflix", "netflix_index.json", "netflix_id")):
+        for row in load_json(os.path.join(ROOT, "plans", name), {}).get("shows") or []:
+            if row.get(key):
+                pop["%s:%s" % (src, row[key])] = row.get("tmdb_popularity") or 0
+    return pop
+
+
+def build_queue(cr_series, nf_shows, shows, fresh, pop, now):
+    """Due shows in order: new episodes, started shows, then Crunchyroll before Netflix, popular first."""
+    queue = []
+    for src, items in (("crunchyroll", cr_series), ("netflix", nf_shows)):
+        for sid, info in items.items():
+            key = "%s:%s" % (src, sid)
+            rec = shows.get(key) or {}
+            newer = src == "crunchyroll" and rec and fresh.get(sid, "") > (rec.get("checked_at") or "")
+            if rec and not newer and (rec.get("next_check") or "") > now:
+                continue
+            if newer or (rec.get("status") == "done" and rec.get("airing")):
+                rank = 0
+            elif rec.get("status") == "partial":
+                rank = 1
+            elif not rec:
+                rank = 2
+            else:
+                rank = 3
+            queue.append(((rank, src != "crunchyroll", -(pop.get(key) or rec.get("popularity") or 0), key),
+                          {"id": key, "source": src, "sid": sid, "info": info, "rec": rec}))
+    queue.sort(key=lambda q: q[0])
+    return [q[1] for q in queue]
+
+
+def split(queue, workers, per_worker):
+    """Deal the shows out like cards. Shows of one source id are never given to two workers."""
+    lots = [[] for _ in range(max(1, min(workers, len(queue))))]
+    for i, item in enumerate(queue[:workers * per_worker]):
+        lots[i % len(lots)].append(item)
+    return [x for x in lots if x]
+
+
+def cmd_plan(a):
+    shows, control = st.merge(a.state)
+    now = st.iso(st.utcnow())
+    if (control.get("cooldown_until") or "") > now:
+        log.info("waiting until %s (%s): nothing is started before that", control["cooldown_until"], control.get("cooldown_reason"))
+        st.save_merged(a.state, shows, control)
+        return write_outputs(workers="[]", count=0)
+    cfg = load_json(CONFIG, {})
+    cr_series = crunchyroll_series(a.state, control)
+    nf_shows = load_json(os.path.join(ROOT, "state", "netflix_catalog.json"), {}).get("shows") or {}
+    nf_small = {k: {x: v.get(x) for x in ("show_id", "name_en", "wikidata_tmdb_tv")} for k, v in nf_shows.items()}
+    cr_small = {k: {x: v.get(x) for x in ("id", "title", "slug", "series_launch_year")} for k, v in cr_series.items()}
+    queue = build_queue(cr_small, nf_small, shows, fresh_series(), popularity(), now)
+    if a.only:
+        only = a.only.split(",")
+        queue = [q for q in queue if q["id"] in only]
+    control["totals"] = {"shows": len(cr_series) + len(nf_shows)}
+    st.save_merged(a.state, shows, control)
+    # TMDB shows that belong to Crunchyroll first: Netflix waits until Crunchyroll's text is in.
+    cr_tv = {}
+    for r in shows.values():
+        if r.get("source") == "crunchyroll" and r.get("tv"):
+            ready = r.get("status") == "done" or r.get("errors", 0) >= 3
+            cr_tv[str(r["tv"])] = "done" if ready and cr_tv.get(str(r["tv"]), "done") == "done" else "waiting"
+    known = {}
+    for sid, r in (load_json(os.path.join(ROOT, "state", "plan_build_progress.json"), {}).get("series") or {}).items():
+        if r.get("tmdb_tv"):
+            known[sid] = r["tmdb_tv"]
+            cr_tv.setdefault(str(r["tmdb_tv"]), "waiting")
+    for q in queue:
+        if q["source"] == "crunchyroll" and q["sid"] in known:
+            q["info"]["tv"] = known[q["sid"]]
+    lots = split(queue, a.workers, 60)
+    os.makedirs(a.out, exist_ok=True)
+    for k, lot in enumerate(lots):
+        st.write_json(os.path.join(a.out, "%d.json" % k), {"shows": lot, "crunchyroll_tv": cr_tv, "config": cfg})
+    log.info("due shows: %d, given out now: %d, workers: %d", len(queue), sum(map(len, lots)), len(lots))
+    write_outputs(workers=json.dumps(list(range(len(lots)))), count=len(queue))
+
+
+# ------------------------------------------------------------------ work
+class LanguageEditor(Editor):
+    """Editor for any language. Looks at TMDB again right before each save and drops filled fields."""
+
+    def _apply(self, tv_id, p):
+        if p.get("show"):
+            return tmdb_web.apply_show_edit(self.ctx, tv_id, p["fields"], self.lang)
+        return super()._apply(tv_id, p)
+
+    def _already_on_tmdb(self, tv_id, p):
+        try:
+            payload = tmdb().tv_translations(tv_id) if p.get("show") else tmdb().episode_translations(tv_id, p["s"], p["n"])
+        except Exception as e:  # noqa: BLE001  (the edit page is checked again anyway)
+            log.debug("API check failed: %s", e)
+            return False
+        f = ml.empty_fields(ml.translations_index(payload), self.lang, p["fields"].get("name", ""), p["fields"].get("overview", ""))
+        p["fields"] = f
+        return not f
+
+
+def next_check(rec):
+    if rec["status"] == "partial":
+        return st.iso(st.utcnow())
+    if rec["status"] == "waiting":
+        return st.after(hours=12)
+    if rec["status"] == "error":
+        return st.after(hours=min(6 * rec.get("errors", 1), 168))
+    if rec["status"] in ("unmatched", "no_episodes"):
+        return st.after(days=21)
+    if rec.get("failed"):
+        return st.after(days=5)
+    return st.after(days=3 if rec.get("airing") else 45)
+
+
+class Worker:
+    def __init__(self, k, data, minutes, dry=False, max_saves=0, languages=()):
+        self.k, self.data, self.dry, self.max_saves, self.languages = k, data, dry, max_saves, set(languages)
+        self.deadline = time.time() + minutes * 60
+        self.pool = ThreadPoolExecutor(6)
+        self.records, self.remote, self.saved_at = {}, st.Remote(), time.time()
+        self.editor, self.samples, self.saves = None, [], Counter()
+        self.cfg = data.get("config") or {}
+        self._nf = None
+
+    # -- state
+    def save(self, force=False):
+        if not force and time.time() - self.saved_at < SAVE_EVERY:
+            return
+        self.saved_at = time.time()
+        if self.records:
+            self.remote.put("w/%s.jsonl" % self.k, st.dump_lines(self.records.values()), "worker %s progress" % self.k)
+        if not force and self.remote.cooldown_reported():
+            raise Stop("cooldown")
+
+    def on_save(self, p, rec):
+        if rec.get("status") == "filled":
+            self.saves[self.editor.lang] += 1
+            if len(self.samples) < 40:
+                self.samples.append({"key": p["key"], "fields": p["fields"]})
+        if self.current is not None:
+            self.current["filled"] = self.current_filled + self.editor.filled - self.editor_start
+        self.save()
+
+    # -- one show
+    def read(self, item):
+        """Returns (tv, pairs, raw texts, stats) or (None, status, details)."""
+        extra = self.cfg.get("extra_locales") or []
+        if item["source"] == "crunchyroll":
+            import build_all_crunchyroll_plans as cr
+            tv_id = item["rec"].get("tv") or item["info"].get("tv")
+            if not tv_id:
+                tv_id, info = cr.match_show(item["info"], load_json(cr.OVERRIDES, {}))
+                if not tv_id:
+                    return None, "unmatched", info.get("reason")
+            eps, raw = ml.read_crunchyroll(self.pool, item["sid"], extra)
+            tv, tm_eps = tmdb_regular_episodes(tmdb(), tv_id)
+            if not tv:
+                return None, "unmatched", "TMDB show %s does not exist any more" % tv_id
+            pairs, stats = ml.map_crunchyroll(eps, tm_eps)
+            return tv, pairs, raw, stats
+        import build_netflix_plans as nfp
+        from sources.netflix import NetflixClient, NetflixSource
+        if self._nf is None:
+            self._nf = NetflixSource(locale=langs.EN, client=NetflixClient())
+        nf = self._nf.show(item["sid"])
+        if not nf or not nf.get("seasons"):
+            return None, "no_episodes", None
+        found, tried = nfp.resolve_show(item["info"], nf, nfp.flatten(nf))
+        if not found:
+            return None, "unmatched", "; ".join("%s: %s" % (t["tmdb_tv"], t["why"]) for t in tried)[:300]
+        if self.data.get("crunchyroll_tv", {}).get(str(found["tv_id"]), "done") != "done":
+            return None, "waiting", "Crunchyroll goes first for this show"
+        _, raw = ml.read_netflix(self.pool, self._nf, item["sid"], extra, nf)
+        pairs = [(x["netflix_id"], y["s"], y["n"]) for x, y in found["pairs"]]
+        seen, unique = set(), []
+        for p in pairs:
+            if p[1:] not in seen:
+                seen.add(p[1:])
+                unique.append(p)
+        return found["tv"], unique, raw, {"pairs": len(pairs)}
+
+    def show(self, item):
+        old = item.get("rec") or {}
+        rec = {"id": item["id"], "source": item["source"], "status": "error", "checked_at": st.iso(st.utcnow()),
+               "filled": old.get("filled", 0), "failed": dict(old.get("failed") or {})}
+        for k in ("tv", "name", "languages", "popularity"):
+            if old.get(k):
+                rec[k] = old[k]
+        try:
+            tv, pairs, raw, stats = (self.read(item) + (None,))[:4]
+            if tv is None:
+                rec.update(status=pairs, why=raw)
+                return rec
+            texts, dropped = langs.genuine_texts(raw)
+            missing, checked = ml.missing_items(tmdb, tv, pairs, texts, set(self.cfg.get("skip_show_level") or ()))
+        except Stop:
+            raise
+        except Exception as e:  # noqa: BLE001
+            log.exception("%s could not be read", item["id"])
+            rec.update(errors=old.get("errors", 0) + 1, why=repr(e)[:300])
+            return rec
+        last = max([e for e in (tv.get("last_air_date"), (tv.get("next_episode_to_air") or {}).get("air_date")) if e] or [""])
+        rec.update(tv=tv["id"], name=tv.get("name"), popularity=round(tv.get("popularity") or 0, 1), episodes=checked, match=stats,
+                   airing=last >= st.after(days=-45)[:10], languages=sorted(langs.tmdb_code(x) for x in texts))
+        if self.languages:
+            missing = {k: v for k, v in missing.items() if k in self.languages}
+        todo = {}
+        for code, plans in missing.items():
+            keep = [p for p in plans if rec["failed"].get(p["key"], 0) < GIVE_UP or old.get("status") == "done"]
+            if keep:
+                todo[code] = keep
+        left = sum(map(len, todo.values()))
+        log.info("%s %s: %d episodes matched, %d languages with own text, %d saves needed", item["id"], tv.get("name"),
+                 checked, len(texts), left)
+        rec["left"] = left
+        if self.dry:
+            for code, plans in todo.items():
+                log.info("  %s: %d  e.g. %s", code, len(plans), json.dumps(plans[-1]["fields"], ensure_ascii=False)[:220])
+            log.info("  not provided: %s", json.dumps(dropped))
+            rec["status"] = "partial" if left else "done"
+            return rec
+        self.write(tv["id"], todo, rec)
+        return rec
+
+    def write(self, tv_id, todo, rec):
+        ed = self.editor
+        self.current, self.current_filled, self.editor_start = rec, rec["filled"], ed.filled
+        rec.update(status="partial", next_check=st.iso(st.utcnow()))
+        self.records[rec["id"]] = rec
+        try:
+            for code, plans in todo.items():
+                ed.lang = code
+                ed.run(tv_id, plans)
+        finally:
+            attempted = 0
+            for p in (p for plans in todo.values() for p in plans):
+                r = ed.synced["episodes"].pop(p["key"], None)
+                if r is None:
+                    continue  # not reached: stopped, or this language was skipped after three failures in a row
+                attempted += 1
+                if r.get("status") == "failed":
+                    rec["failed"][p["key"]] = GIVE_UP if r.get("permanent") else rec["failed"].get(p["key"], 0) + 1
+                else:
+                    rec["failed"].pop(p["key"], None)
+            again = sum(1 for plans in todo.values() for p in plans if 0 < rec["failed"].get(p["key"], 0) < GIVE_UP)
+            rec["left"] = sum(map(len, todo.values())) - attempted + again
+            rec["filled"] = self.current_filled + ed.filled - self.editor_start
+            rec["checked_at"] = st.iso(st.utcnow())
+            self.current = None
+        if not rec["left"] or not attempted:
+            rec["status"] = "done"
+
+    current = None
+
+    def finish_record(self, rec):
+        if not rec["failed"]:
+            rec.pop("failed")
+        rec["next_check"] = next_check(rec)
+        self.records[rec["id"]] = rec
+
+    def run(self):
+        """Works through the list. Returns the reason it stopped."""
+        for item in self.data["shows"]:
+            if time.time() > self.deadline:
+                return "deadline"
+            if self.editor:
+                self.editor.last_progress = time.time()  # reading a long show is not a hang
+            self.finish_record(self.show(item))
+            self.save()
+        return "finished"
+
+
+def cmd_work(a):
+    with open(a.queue, encoding="utf-8") as f:
+        data = json.load(f)
+    w = Worker(a.worker, data, a.minutes, dry=a.dry_run, max_saves=a.max_saves, languages=[x for x in a.languages.split(",") if x])
+    if a.dry_run:
+        return log.info("END %s", w.run())
+    from playwright.sync_api import sync_playwright
+    stop, retry_after = None, 0
+
+    def hung():
+        w.save(force=True)
+
+    with sync_playwright() as pw:
+        sess = BrowserSession(pw)
+        try:
+            try:
+                sess.start()
+            except Exception as e:  # noqa: BLE001
+                log.error("TMDB login failed: %s", repr(e)[:300])
+                stop = "login_failed"
+            if not stop:
+                w.editor = LanguageEditor(None, {"episodes": {}}, min_delay=a.min_delay, max_delay=a.min_delay, deadline=w.deadline,
+                                          on_save=w.on_save, max_episodes=a.max_saves, session=sess, api=None,
+                                          state_writer=lambda s: None)
+                start_watchdog(lambda: w.editor, hung, limit_s=1500)
+                try:
+                    stop = w.run()
+                except Stop as e:
+                    stop = e.reason
+                    retry_after = w.editor.retry_after
+        finally:
+            for r in w.records.values():
+                r.setdefault("next_check", st.iso(st.utcnow()))
+            w.save(force=True)
+            sess.close()
+    if stop == "rate_limited":
+        until = st.after(seconds=max(retry_after, 1800) + 60)
+        log.warning("TMDB asked us to slow down -> the whole feeder waits until %s", until)
+        w.remote.put("cool/%s.json" % a.worker, json.dumps({"until": until, "reason": "TMDB rate limit"}), "pause")
+    elif stop in ("login_failed", "login_lost"):
+        w.remote.put("cool/%s.json" % a.worker, json.dumps({"until": st.after(hours=1), "reason": "TMDB login did not work"}), "pause")
+    log.info("END %s: %s", stop, dict(w.saves))
+    for s in w.samples[:15]:
+        log.info("SAMPLE %s", json.dumps(s, ensure_ascii=False)[:400])
+
+
+# ------------------------------------------------------------------ finish
+def summary(shows, control):
+    states = Counter(r["status"] for r in shows.values())
+    by_lang = Counter(x for r in shows.values() for x in r.get("languages") or [])
+    recent = sorted((r for r in shows.values() if r.get("filled")), key=lambda r: r["checked_at"], reverse=True)[:60]
+    return {"updated_at": st.iso(st.utcnow()), "shows_total": (control.get("totals") or {}).get("shows", len(shows)),
+            "shows_checked": len(shows), "states": dict(states), "saves": sum(r.get("filled", 0) for r in shows.values()),
+            "failed": sum(len(r.get("failed") or {}) for r in shows.values()),
+            "waiting_until": control.get("cooldown_until") if (control.get("cooldown_until") or "") > st.iso(st.utcnow()) else None,
+            "languages": dict(by_lang.most_common()),
+            "recent": [{k: r.get(k) for k in ("name", "tv", "source", "filled", "left", "status", "checked_at")} for r in recent]}
+
+
+def cmd_finish(a):
+    before = {r["id"]: r.get("filled", 0) for r in st.read_lines(os.path.join(a.state, "shows.jsonl"))}
+    touched = sum(len(st.read_lines(f)) for f in glob.glob(os.path.join(a.state, "w", "*.jsonl")))
+    shows, control = st.merge(a.state)
+    saved = sum(r.get("filled", 0) - before.get(k, 0) for k, r in shows.items())
+    now = st.iso(st.utcnow())
+    good = [r for r in shows.values() if r["checked_at"] and r["status"] != "error"]
+    progress = touched > 0 and (saved > 0 or any(r["checked_at"] > (control.get("last_finish") or "") for r in good))
+    control["last_finish"] = now
+    control["runs"] = ((control.get("runs") or []) + [{"at": now, "saved": saved, "shows": touched}])[-48:]
+    st.save_merged(a.state, shows, control)
+    out = summary(shows, control)
+    st.write_json(os.path.join(ROOT, "docs", "languages.json"), out)
+    waiting = bool(out["waiting_until"])
+    log.info("run saved %d, touched %d shows; state: %s", saved, touched, out["states"])
+    # Continue at once only after real progress; otherwise the schedule tries again later.
+    write_outputs(again="true" if progress and not waiting else "false", saved=saved)
+
+
+def cmd_look(a):
+    src, sid = a.only.split(":")
+    info = {"show_id": sid, "id": sid}
+    if src == "netflix":
+        info = load_json(os.path.join(ROOT, "state", "netflix_catalog.json"), {})["shows"][sid]
+    else:
+        info = next((s for s in load_json(os.path.join(ROOT, "data", "cr_series_catalog.json"), {})["series"] if s["id"] == sid), info)
+    w = Worker(0, {"shows": [{"id": a.only, "source": src, "sid": sid, "info": info, "rec": {}}], "config": load_json(CONFIG, {})}, 60, dry=True)
+    w.run()
+    log.info(json.dumps(w.records, ensure_ascii=False))
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    sub = ap.add_subparsers(dest="cmd", required=True)
+    p = sub.add_parser("plan")
+    p.add_argument("--state", required=True)
+    p.add_argument("--workers", type=int, default=16)
+    p.add_argument("--out", default="queue")
+    p.add_argument("--only", default="", help="source:id,... (sample runs)")
+    p = sub.add_parser("work")
+    p.add_argument("--queue", required=True)
+    p.add_argument("--worker", default="0")
+    p.add_argument("--minutes", type=float, default=55)
+    p.add_argument("--min-delay", type=float, default=3)
+    p.add_argument("--max-saves", type=int, default=0)
+    p.add_argument("--languages", default="", help="TMDB codes, empty = all")
+    p.add_argument("--dry-run", action="store_true")
+    p = sub.add_parser("finish")
+    p.add_argument("--state", required=True)
+    p = sub.add_parser("look")
+    p.add_argument("--only", required=True)
+    a = ap.parse_args()
+    setup_logging()
+    {"plan": cmd_plan, "work": cmd_work, "finish": cmd_finish, "look": cmd_look}[a.cmd](a)
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,177 @@
+import json
+import os
+import tempfile
+import unittest
+from unittest import mock
+
+import run_all_languages as ral
+from core import langs, mlstate as st, multilang as ml, tmdb_web
+from core.engine import Editor, Stop
+
+yes = lambda loc, text: True  # noqa: E731
+
+
+class Genuine(unittest.TestCase):
+    def run_it(self, raw, detector=yes):
+        return langs.genuine_texts(raw, detector)
+
+    def test_fallbacks_are_never_kept(self):
+        en = {"1": ("The Battle Begins", "Asta trains with Nacht and the Magic Knights.")}
+        ar = {"1": ("بداية المعركة", "يتدرب أستا مع ناخت وفرسان السحر في القاعة.")}
+        es = {"1": ("Comienza la guerra", "Ha llegado el momento del asalto final contra el enemigo.")}
+        texts, dropped = self.run_it({"xx-XX": ar, "en-US": en, "ar-SA": ar, "es-ES": es, "hi-IN": en, "sk-SK": ar, "ca-ES": es})
+        self.assertEqual(set(texts), {"en-US", "ar-SA", "es-ES"})
+        self.assertEqual(set(dropped), {"hi-IN", "sk-SK", "ca-ES"})
+
+    def test_english_title_inside_translated_show(self):
+        en = {"1": ("Pilot", "A long English overview of the first one."), "2": ("Home", "A long English overview of the second.")}
+        de = {"1": ("Pilot", "Eine lange deutsche Beschreibung der Folge."), "2": ("Zuhause", en["2"][1])}
+        texts, _ = self.run_it({"xx-XX": en, "en-US": en, "de-DE": de})
+        self.assertEqual(texts["de-DE"], {"1": ("", de["1"][1]), "2": ("Zuhause", "")})
+
+    def test_sibling_copy(self):
+        en = {"1": ("A", "English overview text of this episode.")}
+        tw = {"1": ("開戰", "為了救回被帶走的團長，兵分多路展開反擊。")}
+        texts, dropped = self.run_it({"en-US": en, "zh-TW": tw, "zh-HK": tw})
+        self.assertIn("zh-TW", texts)
+        self.assertEqual(dropped["zh-HK"], "copy of the sibling language")
+
+    def test_wrong_language_rejected(self):
+        en = {"1": ("A", "English overview text of this episode.")}
+        texts, dropped = self.run_it({"en-US": en, "ca-ES": {"1": ("Comienza", "Ha llegado el momento del asalto final.")}},
+                                     lambda loc, text: loc == "en-US")
+        self.assertEqual(dropped, {"ca-ES": "text is in another language"})
+
+    def test_generic_titles(self):
+        for t in ("Episode 1", "1. díl", "Folge 12", "Επεισόδιο 3", "פרק 1", "एपिसोड 1", "エピソード1", "第1話", "1화", "第 1 集", "ตอน 1",
+                  "1. Bölüm", "Tập 1", "1 эпизод", "الحلقة 5", "12", "...", "1. epizóda"):
+            self.assertTrue(langs.is_generic(t), t)
+        for t in ("Episode of Bardock", "Chapter 1: Home", "86 días", "개전", "第1話 旅立ち", "Part of Me"):
+            self.assertFalse(langs.is_generic(t), t)
+
+    def test_cut_text_and_dub_notice(self):
+        self.assertEqual(langs.usable_overview("a" * 392 + "..."), "")
+        self.assertEqual(langs.usable_overview("[Polski lektor dostępny] Po pokonaniu Króla Demonów wracają."), "Po pokonaniu Króla Demonów wracają.")
+
+
+class NeverOverwrite(unittest.TestCase):
+    def test_empty_fields(self):
+        idx = ml.translations_index({"translations": [
+            {"iso_639_1": "de", "iso_3166_1": "DE", "data": {"name": "Folge 1", "overview": ""}},
+            {"iso_639_1": "nb", "iso_3166_1": "NO", "data": {"name": "Tittel", "overview": "Tekst"}}]})
+        self.assertEqual(ml.empty_fields(idx, "de-DE", "Neu", "Text"), {"overview": "Text"})  # any stored title stays
+        self.assertEqual(ml.empty_fields(idx, "no-NO", "Ny", "Ny tekst"), {})
+        self.assertEqual(ml.empty_fields(idx, "fr-FR", "Titre", ""), {"name": "Titre"})
+
+    def test_recheck_right_before_the_save(self):
+        ed = ral.LanguageEditor(None, {"episodes": {}}, lang="de-DE", state_writer=lambda s: None, min_delay=0, max_delay=0)
+        api = mock.Mock()
+        api.episode_translations.return_value = {"translations": [
+            {"iso_639_1": "de", "iso_3166_1": "DE", "data": {"name": "Von jemand anderem", "overview": ""}}]}
+        p = {"key": "1:1:1:de-DE", "s": 1, "n": 1, "fields": {"name": "Neu", "overview": "Text"}}
+        with mock.patch.object(ral, "tmdb", return_value=api), \
+                mock.patch.object(tmdb_web, "apply_edit", return_value={"status": "filled", "filled": ["overview"]}) as save:
+            ed.run(1, [p])
+        self.assertEqual(save.call_args.args[4], {"overview": "Text"})
+
+    def test_show_title_is_not_a_placeholder(self):
+        with mock.patch.object(tmdb_web, "_apply_at") as f:
+            tmdb_web.apply_show_edit(None, 5, {"name": "x"}, "de-DE")
+        self.assertFalse(f.call_args.kwargs["placeholders"])
+        self.assertIn("language=de-DE", f.call_args.args[2])
+
+    def test_missing_items(self):
+        api = mock.Mock()
+        api.episode_translations.return_value = {"translations": []}
+        api.tv_translations.return_value = {"translations": []}
+        texts = {"es-419": {ml.SHOW: ("Título", "Resumen"), "a": ("Uno", "Texto uno")}, "ar-SA": {ml.SHOW: ("عنوان", "وصف"), "a": ("", "وصف حلقة")},
+                 "ja-JP": {ml.SHOW: ("題", "説明")}}
+        out, n = ml.missing_items(lambda: api, {"id": 9, "original_language": "ja"}, [("a", 1, 1)], texts)
+        self.assertEqual(n, 1)
+        self.assertEqual([p["key"] for p in out["es-MX"]], ["9:show:es-MX", "9:1:1:es-MX"])
+        self.assertEqual([p["key"] for p in out["ar-SA"]], ["9:1:1:ar-SA"])  # Arabic show text is written elsewhere
+        self.assertEqual(out["ja-JP"][0]["fields"], {"overview": "説明"})
+
+
+class Mapping(unittest.TestCase):
+    def test_only_sure_pairs(self):
+        def e(i, n, title, air):
+            return {"cr_id": i, "season_number": 1, "episode_number": n, "episode_label": str(n), "title": title, "air_date": air, "season_title": "S"}
+        tm = [{"season_number": 1, "episode_number": 1, "name": "Alpha", "air_date": "2020-01-01"},
+              {"season_number": 1, "episode_number": 2, "name": "Beta road", "air_date": "2020-01-08"}]
+        pairs, stats = ml.map_crunchyroll([e("a", 1, "Alpha", "2020-01-01"), e("b", 2, "Something else entirely", "2020-01-08"),
+                                           e("c", 9, "Nowhere", "2021-01-01")], tm)
+        self.assertEqual(pairs, [("a", 1, 1)])
+        self.assertEqual((stats["unsure"], stats["unmatched"]), (1, 1))
+
+
+class Unattended(unittest.TestCase):
+    def test_queue_order_and_due(self):
+        now = "2026-01-10T00:00:00+00:00"
+        shows = {"crunchyroll:done": {"status": "done", "next_check": "2026-02-01", "checked_at": "2026-01-01"},
+                 "crunchyroll:newep": {"status": "done", "next_check": "2026-02-01", "checked_at": "2026-01-01"},
+                 "netflix:part": {"status": "partial", "next_check": "2026-01-01", "checked_at": "2026-01-01"}}
+        q = ral.build_queue({"done": {}, "newep": {}, "fresh": {}}, {"part": {}, "x": {}}, shows, {"newep": "2026-01-09"}, {}, now)
+        self.assertEqual([x["id"] for x in q], ["crunchyroll:newep", "netflix:part", "crunchyroll:fresh", "netflix:x"])
+        lots = ral.split(q, 3, 60)
+        self.assertEqual(sorted(x["id"] for lot in lots for x in lot), sorted(x["id"] for x in q))
+
+    def test_long_retry_after_stops_at_once(self):
+        ed = Editor(None, {"episodes": {}}, state_writer=lambda s: None)
+        ed._sleep = mock.Mock()
+        ed._on_resp(mock.Mock(status=429, url="https://www.themoviedb.org/x", headers={"retry-after": "27000"}))
+        with self.assertRaises(Stop):
+            ed._rate_backoff()
+        ed._sleep.assert_not_called()
+        self.assertEqual(ed.retry_after, 27000)
+
+    def worker(self):
+        w = ral.Worker("0", {"shows": []}, 10)
+        w.editor = ral.LanguageEditor(None, {"episodes": {}}, state_writer=lambda s: None, on_save=w.on_save, min_delay=0, max_delay=0)
+        w.editor._already_on_tmdb = lambda *a: False
+        return w
+
+    def test_stop_in_the_middle_keeps_the_rest(self):
+        w = self.worker()
+        plans = [{"key": "1:1:%d:de-DE" % n, "s": 1, "n": n, "fields": {"overview": "t"}} for n in (1, 2, 3)]
+        w.editor.max_episodes = 2
+        rec = {"id": "netflix:1", "filled": 0, "failed": {}}
+        with mock.patch.object(tmdb_web, "apply_edit", return_value={"status": "filled", "filled": ["overview"]}):
+            with self.assertRaises(Stop):
+                w.write(1, {"de-DE": plans}, rec)
+        self.assertEqual((rec["status"], rec["left"], rec["filled"]), ("partial", 1, 2))
+        self.assertIn("next_check", rec)
+
+    def test_failures_are_counted_then_left(self):
+        w = self.worker()
+        w.editor._sleep = w.editor._recycle = lambda *a: None
+        rec = {"id": "netflix:1", "filled": 0, "failed": {}}
+        plan = {"key": "1:1:1:de-DE", "s": 1, "n": 1, "fields": {"overview": "t"}}
+        for expected in ("partial", "partial", "done"):
+            with mock.patch.object(tmdb_web, "apply_edit", side_effect=RuntimeError("save not confirmed")):
+                w.write(1, {"de-DE": [plan]}, rec)
+            self.assertEqual(rec["status"], expected)
+        self.assertEqual(rec["failed"], {"1:1:1:de-DE": 3})
+
+    def test_state_merge_and_cooldown(self):
+        with tempfile.TemporaryDirectory() as d:
+            st.save_merged(d, {"a": {"id": "a", "status": "partial", "checked_at": "1", "filled": 1}}, {})
+            os.makedirs(d + "/w"), os.makedirs(d + "/cool")
+            with open(d + "/w/0.jsonl", "w") as f:
+                f.write(st.dump_lines([{"id": "a", "status": "done", "checked_at": "2", "filled": 5}, {"id": "b", "status": "done", "checked_at": "2"}]))
+            st.write_json(d + "/cool/0.json", {"until": st.after(hours=2), "reason": "x"})
+            shows, control = st.merge(d)
+            self.assertEqual((shows["a"]["filled"], len(shows)), (5, 2))
+            st.save_merged(d, shows, control)
+            self.assertEqual(os.listdir(d + "/w") + os.listdir(d + "/cool"), [])
+            with mock.patch.dict(os.environ, {"GITHUB_OUTPUT": d + "/out"}):
+                ral.cmd_plan(mock.Mock(state=d, workers=2, only="", out=d + "/q"))
+            self.assertIn("count=0", open(d + "/out").read())
+            self.assertFalse(os.path.exists(d + "/q"))
+
+    def test_config_keeps_arabic_show_text_out(self):
+        self.assertEqual(json.load(open(ral.CONFIG))["skip_show_level"], ["ar-SA"])
+
+
+if __name__ == "__main__":
+    unittest.main()
