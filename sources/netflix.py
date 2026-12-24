@@ -11,6 +11,7 @@ Normalized episode shape (same as sources/crunchyroll.py):
   {"season_number", "episode_number", "episode_label", "season_title",
    "title", "description", "air_date", "is_special", "title_en", "netflix_id"}
 """
+import http.client
 import http.cookiejar
 import json
 import logging
@@ -49,8 +50,15 @@ class NetflixClient:
     def _get(self, url, lang="ar-SA,ar;q=0.9"):
         req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Language": lang,
                                                    "Accept": "text/html,application/xhtml+xml"})
-        with self.opener.open(req, timeout=self.timeout) as r:
-            return r.read().decode("utf-8", "replace")
+        body = b""
+        for attempt in range(3):  # Netflix sometimes closes the connection before the end of the page
+            try:
+                with self.opener.open(req, timeout=self.timeout) as r:
+                    return r.read().decode("utf-8", "replace")
+            except http.client.IncompleteRead as e:
+                body = max(body, e.partial, key=len)
+                time.sleep(attempt + 1)
+        return body.decode("utf-8", "replace")  # cookies and nearly the whole page are there
 
     def warm(self, title_id=None):
         with self._warm_lock:

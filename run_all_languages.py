@@ -29,6 +29,7 @@ log = logging.getLogger("sync")
 CONFIG = os.path.join(ROOT, "config", "all_languages.json")
 GIVE_UP = 3            # failures of one field set before it is left for the long recheck
 SAVE_EVERY = 300       # seconds between state saves
+API_LAG = 10 * 3600    # TMDB's API keeps showing the old translations of an episode for up to ~8 hours
 _tl = threading.local()
 
 
@@ -165,22 +166,18 @@ def cmd_plan(a):
 
 # ------------------------------------------------------------------ work
 class LanguageEditor(Editor):
-    """Editor for any language. Looks at TMDB again right before each save and drops filled fields."""
+    """Editor for any language. The live edit form is read right before each save (tmdb_web._apply_at):
+    a field that has text by then is left alone. TMDB's API is not asked again, its answers may be hours old."""
 
     def _apply(self, tv_id, p):
         if p.get("show"):
             return tmdb_web.apply_show_edit(self.ctx, tv_id, p["fields"], self.lang)
         return super()._apply(tv_id, p)
 
-    def _already_on_tmdb(self, tv_id, p):
-        try:
-            payload = tmdb().tv_translations(tv_id) if p.get("show") else tmdb().episode_translations(tv_id, p["s"], p["n"])
-        except Exception as e:  # noqa: BLE001  (the edit page is checked again anyway)
-            log.debug("API check failed: %s", e)
-            return False
-        f = ml.empty_fields(ml.translations_index(payload), self.lang, p["fields"].get("name", ""), p["fields"].get("overview", ""))
-        p["fields"] = f
-        return not f
+
+def recent_only(saved):
+    """Saves so new that TMDB's API may not show them yet: {key: unix time}."""
+    return {k: t for k, t in (saved or {}).items() if time.time() - t < API_LAG}
 
 
 def next_check(rec):
@@ -220,6 +217,9 @@ class Worker:
     def on_save(self, p, rec):
         if rec.get("status") == "filled":
             self.saves[self.editor.lang] += 1
+        if rec.get("status") != "failed" and self.current is not None:
+            self.current.setdefault("recent", {})[p["key"]] = int(time.time())
+        if rec.get("status") == "filled":
             if len(self.samples) < 40:
                 self.samples.append({"key": p["key"], "fields": p["fields"]})
         if self.current is not None:
@@ -267,7 +267,7 @@ class Worker:
     def show(self, item):
         old = item.get("rec") or {}
         rec = {"id": item["id"], "source": item["source"], "status": "error", "checked_at": st.iso(st.utcnow()),
-               "filled": old.get("filled", 0), "failed": dict(old.get("failed") or {})}
+               "filled": old.get("filled", 0), "failed": dict(old.get("failed") or {}), "recent": recent_only(old.get("recent"))}
         for k in ("tv", "name", "languages", "popularity"):
             if old.get(k):
                 rec[k] = old[k]
@@ -292,7 +292,8 @@ class Worker:
             missing = {k: v for k, v in missing.items() if k in self.languages}
         todo = {}
         for code, plans in missing.items():
-            keep = [p for p in plans if rec["failed"].get(p["key"], 0) < GIVE_UP or old.get("status") == "done"]
+            keep = [p for p in plans if p["key"] not in rec["recent"]
+                    and (rec["failed"].get(p["key"], 0) < GIVE_UP or old.get("status") == "done")]
             if keep:
                 todo[code] = keep
         left = sum(map(len, todo.values()))
@@ -339,8 +340,9 @@ class Worker:
     current = None
 
     def finish_record(self, rec):
-        if not rec["failed"]:
-            rec.pop("failed")
+        for k in ("failed", "recent"):
+            if not rec[k]:
+                rec.pop(k)
         rec["next_check"] = next_check(rec)
         self.records[rec["id"]] = rec
 
@@ -424,6 +426,11 @@ def cmd_finish(a):
     good = [r for r in shows.values() if r["checked_at"] and r["status"] != "error"]
     progress = touched > 0 and (saved > 0 or any(r["checked_at"] > (control.get("last_finish") or "") for r in good))
     control["last_finish"] = now
+    for r in shows.values():
+        if "recent" in r:
+            r["recent"] = recent_only(r["recent"])
+            if not r["recent"]:
+                r.pop("recent")
     control["runs"] = ((control.get("runs") or []) + [{"at": now, "saved": saved, "shows": touched}])[-48:]
     st.save_merged(a.state, shows, control)
     out = summary(shows, control)
