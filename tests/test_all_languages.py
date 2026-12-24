@@ -63,16 +63,25 @@ class NeverOverwrite(unittest.TestCase):
         self.assertEqual(ml.empty_fields(idx, "no-NO", "Ny", "Ny tekst"), {})
         self.assertEqual(ml.empty_fields(idx, "fr-FR", "Titre", ""), {"name": "Titre"})
 
-    def test_recheck_right_before_the_save(self):
-        ed = ral.LanguageEditor(None, {"episodes": {}}, lang="de-DE", state_writer=lambda s: None, min_delay=0, max_delay=0)
-        api = mock.Mock()
-        api.episode_translations.return_value = {"translations": [
-            {"iso_639_1": "de", "iso_3166_1": "DE", "data": {"name": "Von jemand anderem", "overview": ""}}]}
-        p = {"key": "1:1:1:de-DE", "s": 1, "n": 1, "fields": {"name": "Neu", "overview": "Text"}}
-        with mock.patch.object(ral, "tmdb", return_value=api), \
-                mock.patch.object(tmdb_web, "apply_edit", return_value={"status": "filled", "filled": ["overview"]}) as save:
-            ed.run(1, [p])
-        self.assertEqual(save.call_args.args[4], {"overview": "Text"})
+    def test_live_form_is_read_right_before_the_save(self):
+        loc = mock.MagicMock()
+        loc.count.return_value = 0
+        loc.first.is_disabled.return_value = False
+        loc.first.get_attribute.return_value = None
+        loc.first.input_value.return_value = "Von jemand anderem"
+        page = mock.MagicMock(url="https://www.themoviedb.org/tv/1/season/1/episode/1/edit")
+        page.title.return_value = "x"
+        page.locator.return_value = loc
+        page.goto.return_value.status = 200
+        ctx = mock.MagicMock()
+        ctx.new_page.return_value = page
+        res = tmdb_web.apply_edit(ctx, 1, 1, 1, {"name": "Neu", "overview": "Text"}, "de-DE")
+        self.assertEqual(res["status"], "complete")
+        loc.first.fill.assert_not_called()
+
+    def test_saved_items_are_remembered_while_the_api_lags(self):
+        import time
+        self.assertEqual(ral.recent_only({"a": time.time() - 60, "b": time.time() - 20 * 3600}).keys(), {"a"})
 
     def test_show_title_is_not_a_placeholder(self):
         with mock.patch.object(tmdb_web, "_apply_at") as f:
@@ -128,24 +137,24 @@ class Unattended(unittest.TestCase):
     def worker(self):
         w = ral.Worker("0", {"shows": []}, 10)
         w.editor = ral.LanguageEditor(None, {"episodes": {}}, state_writer=lambda s: None, on_save=w.on_save, min_delay=0, max_delay=0)
-        w.editor._already_on_tmdb = lambda *a: False
         return w
 
     def test_stop_in_the_middle_keeps_the_rest(self):
         w = self.worker()
         plans = [{"key": "1:1:%d:de-DE" % n, "s": 1, "n": n, "fields": {"overview": "t"}} for n in (1, 2, 3)]
         w.editor.max_episodes = 2
-        rec = {"id": "netflix:1", "filled": 0, "failed": {}}
+        rec = {"id": "netflix:1", "filled": 0, "failed": {}, "recent": {}}
         with mock.patch.object(tmdb_web, "apply_edit", return_value={"status": "filled", "filled": ["overview"]}):
             with self.assertRaises(Stop):
                 w.write(1, {"de-DE": plans}, rec)
         self.assertEqual((rec["status"], rec["left"], rec["filled"]), ("partial", 1, 2))
         self.assertIn("next_check", rec)
+        self.assertEqual(set(rec["recent"]), {"1:1:1:de-DE", "1:1:2:de-DE"})
 
     def test_failures_are_counted_then_left(self):
         w = self.worker()
         w.editor._sleep = w.editor._recycle = lambda *a: None
-        rec = {"id": "netflix:1", "filled": 0, "failed": {}}
+        rec = {"id": "netflix:1", "filled": 0, "failed": {}, "recent": {}}
         plan = {"key": "1:1:1:de-DE", "s": 1, "n": 1, "fields": {"overview": "t"}}
         for expected in ("partial", "partial", "done"):
             with mock.patch.object(tmdb_web, "apply_edit", side_effect=RuntimeError("save not confirmed")):

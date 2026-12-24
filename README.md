@@ -14,8 +14,8 @@ language they provide**. It started with Arabic; the sections after the next one
    are left out. **Nothing is ever translated**; a language without source text stays empty.
 2. **Match** episodes to TMDB with the same verified rules as below (air date, number, English title).
 3. **Compare** with TMDB's live translations and keep only fields that are completely empty.
-4. **Save** through the edit form. The API and the form are both read again right before each save, so text
-   that someone added meanwhile is never overwritten. Each save is read back. Locked fields are skipped.
+4. **Save** through the edit form. The live form is read right before each save, so text that someone added
+   meanwhile is never overwritten (the API alone is not enough: it can be ~8 hours behind). Each save is read back. Locked fields are skipped.
 
 Crunchyroll goes first; Netflix then fills what is still empty on the same show. Arabic show-level text is
 excluded in `config/all_languages.json` because it is written separately.
