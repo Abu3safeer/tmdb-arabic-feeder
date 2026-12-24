@@ -275,6 +275,7 @@ class Worker:
             tv, pairs, raw, stats = (self.read(item) + (None,))[:4]
             if tv is None:
                 rec.update(status=pairs, why=raw)
+                log.info("%s: %s (%s)", item["id"], pairs, raw)
                 return rec
             texts, dropped = langs.genuine_texts(raw)
             missing, checked = ml.missing_items(tmdb, tv, pairs, texts, set(self.cfg.get("skip_show_level") or ()))
