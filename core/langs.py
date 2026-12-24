@@ -276,8 +276,18 @@ def genuine_texts(raw, detector=looks_like):
             dropped[loc] = "same as the default answer" if same_as_default else "text is in another language"
             continue
         twins = [m for m in out if base(m) == b]
-        if any(all(out[m].get(i, ("", ""))[1] == o for i, o in own.items()) for m in twins):
-            dropped[loc] = "copy of the sibling language"
+        copied = [m for m in twins if all(out[m].get(i, ("", ""))[1] == o for i, o in own.items())]
+        if copied:
+            # The overviews are the sibling's, but the titles can be this language's own
+            # (pt-PT titles translated where pt-BR kept the English ones, zh-HK titles unlike zh-TW).
+            chars = SCRIPTS.get(b) or SHARED_SCRIPTS.get(b)
+            titles = {i: t for i, (t, _) in texts.items()
+                      if t and (not chars or re.search("[%s]" % chars, t)) and all(clean(t).replace("\u00a0", " ") != clean(out[m].get(i, ("", ""))[0]).replace("\u00a0", " ")
+                                   for m in copied)}
+            if titles:
+                out[loc] = {i: (t, "") for i, t in titles.items()}
+            else:
+                dropped[loc] = "copy of the sibling language"
             continue
         for i, o in own.items():
             if wrong_language(loc, o):

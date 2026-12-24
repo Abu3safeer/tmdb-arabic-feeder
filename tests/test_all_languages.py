@@ -115,6 +115,18 @@ class Genuine(unittest.TestCase):
         self.assertIn("zh-TW", texts)
         self.assertEqual(dropped["zh-HK"], "copy of the sibling language")
 
+    def test_sibling_overviews_but_own_titles(self):
+        en = {"1": ("Guts", "English overview text of the first one."), "2": ("Orphans", "English overview text of the second.")}
+        br = {"1": ("Guts", "O bombeiro enfrenta os seus demonios pessoais e a memoria de um primo."),
+              "2": ("Orphans", "Um bombeiro aposentado revela ser gay e agita o departamento.")}
+        pt = {"1": ("Coragem", br["1"][1]), "2": ("Orfaos", br["2"][1])}
+        texts, dropped = self.run_it({"en-US": en, "pt-BR": br, "pt-PT": pt})
+        self.assertEqual(texts["pt-PT"], {"1": ("Coragem", ""), "2": ("Orfaos", "")})
+        self.assertNotIn("pt-PT", dropped)
+        texts, dropped = self.run_it({"en-US": en, "zh-TW": {"1": ("勇氣", "為了救回被帶走的團長，兵分多路展開反擊。")},
+                                     "zh-HK": {"1": ("Guts", "為了救回被帶走的團長，兵分多路展開反擊。")}})
+        self.assertEqual(dropped.get("zh-HK"), "copy of the sibling language")  # an English title is not its own
+
     def test_wrong_language_rejected(self):
         en = {"1": ("A", "English overview text of this episode.")}
         texts, dropped = self.run_it({"en-US": en, "ca-ES": {"1": ("Comienza", "Ha llegado el momento del asalto final.")}},
