@@ -64,7 +64,10 @@ class NetflixClient:
         with self._warm_lock:
             if self._warmed and not title_id:
                 return
-            self._get("https://www.netflix.com/%s/title/%s" % (self.country, title_id or self.warm_id))
+            if title_id:
+                self._get("https://www.netflix.com/%s/title/%s" % (self.country, title_id))
+            else:
+                self._get("https://www.netflix.com/robots.txt")  # sets the same visitor cookies as a 1 MB title page
             self._warmed = True
 
     def page(self, path, lang="ar-SA,ar;q=0.9"):
