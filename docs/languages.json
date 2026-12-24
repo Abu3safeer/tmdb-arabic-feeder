@@ -1,59 +1,592 @@
 {
  "failed": 0,
  "languages": {
-  "ar-SA": 2,
+  "ar-SA": 77,
   "cs-CZ": 1,
   "da-DK": 1,
-  "de-DE": 2,
+  "de-DE": 76,
   "el-GR": 1,
-  "en-US": 2,
-  "es-ES": 2,
-  "es-MX": 2,
+  "en-US": 78,
+  "es-ES": 55,
+  "es-MX": 77,
   "fi-FI": 1,
   "fr-CA": 1,
-  "fr-FR": 2,
+  "fr-FR": 77,
   "he-IL": 1,
-  "hi-IN": 1,
+  "hi-IN": 5,
   "hr-HR": 1,
   "hu-HU": 1,
   "id-ID": 1,
-  "it-IT": 2,
+  "it-IT": 55,
   "ja-JP": 1,
-  "ko-KR": 1,
+  "ko-KR": 13,
   "ms-MY": 1,
   "nl-NL": 1,
   "no-NO": 1,
-  "pl-PL": 1,
-  "pt-BR": 2,
-  "pt-PT": 1,
+  "pl-PL": 24,
+  "pt-BR": 77,
+  "pt-PT": 14,
   "ro-RO": 1,
-  "ru-RU": 2,
+  "ru-RU": 73,
   "sv-SE": 1,
-  "th-TH": 1,
+  "th-TH": 41,
   "tl-PH": 1,
   "tr-TR": 1,
   "uk-UA": 1,
   "vi-VN": 1,
   "zh-CN": 1,
-  "zh-TW": 1
+  "zh-TW": 34
  },
  "recent": [
   {
-   "checked_at": "2026-12-24T07:37:48+00:00",
-   "filled": 1,
-   "left": 39,
-   "name": "#COMPASS2.0 ANIMATION PROJECT",
+   "checked_at": "2026-12-24T08:35:28+00:00",
+   "filled": 55,
+   "left": 35,
+   "name": "Solo Camping for Two",
    "source": "crunchyroll",
    "status": "partial",
-   "tv": 215615
+   "tv": 281044
+  },
+  {
+   "checked_at": "2026-12-24T08:35:10+00:00",
+   "filled": 44,
+   "left": 31,
+   "name": "Firefly Wedding",
+   "source": "crunchyroll",
+   "status": "partial",
+   "tv": 320909
+  },
+  {
+   "checked_at": "2026-12-24T08:35:09+00:00",
+   "filled": 27,
+   "left": 49,
+   "name": "Tis Time for \"Torture,\" Princess",
+   "source": "crunchyroll",
+   "status": "partial",
+   "tv": 229443
+  },
+  {
+   "checked_at": "2026-12-24T08:35:07+00:00",
+   "filled": 273,
+   "left": 369,
+   "name": "Theatre of Darkness: Yamishibai",
+   "source": "crunchyroll",
+   "status": "partial",
+   "tv": 56559
+  },
+  {
+   "checked_at": "2026-12-24T08:35:07+00:00",
+   "filled": 80,
+   "left": 437,
+   "name": "Fist of the North Star",
+   "source": "crunchyroll",
+   "status": "partial",
+   "tv": 56387
+  },
+  {
+   "checked_at": "2026-12-24T08:35:05+00:00",
+   "filled": 15,
+   "left": 410,
+   "name": "CARDFIGHT!! VANGUARD",
+   "source": "crunchyroll",
+   "status": "partial",
+   "tv": 106301
+  },
+  {
+   "checked_at": "2026-12-24T08:35:04+00:00",
+   "filled": 380,
+   "left": 2382,
+   "name": "One Piece",
+   "source": "crunchyroll",
+   "status": "partial",
+   "tv": 37854
+  },
+  {
+   "checked_at": "2026-12-24T08:35:04+00:00",
+   "filled": 4,
+   "left": 64,
+   "name": "Sengoku Youko",
+   "source": "crunchyroll",
+   "status": "partial",
+   "tv": 234995
+  },
+  {
+   "checked_at": "2026-12-24T08:35:03+00:00",
+   "filled": 386,
+   "left": 39,
+   "name": "Mr. Osomatsu",
+   "source": "crunchyroll",
+   "status": "partial",
+   "tv": 71785
+  },
+  {
+   "checked_at": "2026-12-24T08:35:01+00:00",
+   "filled": 430,
+   "left": 178,
+   "name": "The Cuphead Show!",
+   "source": "netflix",
+   "status": "partial",
+   "tv": 103786
+  },
+  {
+   "checked_at": "2026-12-24T08:35:01+00:00",
+   "filled": 9,
+   "left": 26,
+   "name": "Narenare -Cheer for You!-",
+   "source": "crunchyroll",
+   "status": "partial",
+   "tv": 239158
+  },
+  {
+   "checked_at": "2026-12-24T08:35:01+00:00",
+   "filled": 220,
+   "left": 33,
+   "name": "My Hero Academia",
+   "source": "crunchyroll",
+   "status": "partial",
+   "tv": 65930
+  },
+  {
+   "checked_at": "2026-12-24T08:34:59+00:00",
+   "filled": 403,
+   "left": 157,
+   "name": "Naruto Shippūden",
+   "source": "crunchyroll",
+   "status": "partial",
+   "tv": 31910
+  },
+  {
+   "checked_at": "2026-12-24T08:34:58+00:00",
+   "filled": 62,
+   "left": 224,
+   "name": "World Trigger",
+   "source": "crunchyroll",
+   "status": "partial",
+   "tv": 61628
+  },
+  {
+   "checked_at": "2026-12-24T08:34:58+00:00",
+   "filled": 199,
+   "left": 274,
+   "name": "GeGeGe no Kitaro",
+   "source": "crunchyroll",
+   "status": "partial",
+   "tv": 76759
+  },
+  {
+   "checked_at": "2026-12-24T08:34:55+00:00",
+   "filled": 424,
+   "left": 363,
+   "name": "Ace of the Diamond",
+   "source": "crunchyroll",
+   "status": "partial",
+   "tv": 60761
+  },
+  {
+   "checked_at": "2026-12-24T08:34:28+00:00",
+   "filled": 37,
+   "left": 0,
+   "name": "Honey Lemon Soda",
+   "source": "crunchyroll",
+   "status": "done",
+   "tv": 247859
+  },
+  {
+   "checked_at": "2026-12-24T08:33:43+00:00",
+   "filled": 65,
+   "left": 0,
+   "name": "Puniru Is a Kawaii Slime",
+   "source": "crunchyroll",
+   "status": "done",
+   "tv": 241811
+  },
+  {
+   "checked_at": "2026-12-24T08:32:59+00:00",
+   "filled": 6,
+   "left": 0,
+   "name": "Gachiakuta",
+   "source": "crunchyroll",
+   "status": "done",
+   "tv": 256721
+  },
+  {
+   "checked_at": "2026-12-24T08:32:05+00:00",
+   "filled": 36,
+   "left": 0,
+   "name": "The Duke of Death and His Maid",
+   "source": "crunchyroll",
+   "status": "done",
+   "tv": 117992
+  },
+  {
+   "checked_at": "2026-12-24T08:31:40+00:00",
+   "filled": 24,
+   "left": 0,
+   "name": "Teasing Master Takagi-san",
+   "source": "crunchyroll",
+   "status": "done",
+   "tv": 75865
+  },
+  {
+   "checked_at": "2026-12-24T08:29:32+00:00",
+   "filled": 24,
+   "left": 0,
+   "name": "My Dress-Up Darling",
+   "source": "crunchyroll",
+   "status": "done",
+   "tv": 123249
+  },
+  {
+   "checked_at": "2026-12-24T08:29:10+00:00",
+   "filled": 44,
+   "left": 0,
+   "name": "Higurashi: When They Cry - NEW",
+   "source": "crunchyroll",
+   "status": "done",
+   "tv": 100988
+  },
+  {
+   "checked_at": "2026-12-24T08:28:13+00:00",
+   "filled": 68,
+   "left": 0,
+   "name": "Blue Exorcist",
+   "source": "crunchyroll",
+   "status": "done",
+   "tv": 38464
+  },
+  {
+   "checked_at": "2026-12-24T08:27:44+00:00",
+   "filled": 36,
+   "left": 0,
+   "name": "Dead Mount Death Play",
+   "source": "crunchyroll",
+   "status": "done",
+   "tv": 214540
+  },
+  {
+   "checked_at": "2026-12-24T08:27:13+00:00",
+   "filled": 35,
+   "left": 0,
+   "name": "Magia Record: Puella Magi Madoka Magica Side Story",
+   "source": "crunchyroll",
+   "status": "done",
+   "tv": 94523
+  },
+  {
+   "checked_at": "2026-12-24T08:27:02+00:00",
+   "filled": 169,
+   "left": 0,
+   "name": "Superb Song of the Valkyries: Symphogear",
+   "source": "crunchyroll",
+   "status": "done",
+   "tv": 63322
+  },
+  {
+   "checked_at": "2026-12-24T08:26:00+00:00",
+   "filled": 12,
+   "left": 0,
+   "name": "Kaguya-sama: Love Is War",
+   "source": "crunchyroll",
+   "status": "done",
+   "tv": 83121
+  },
+  {
+   "checked_at": "2026-12-24T08:24:25+00:00",
+   "filled": 14,
+   "left": 0,
+   "name": "Horimiya",
+   "source": "crunchyroll",
+   "status": "done",
+   "tv": 110070
+  },
+  {
+   "checked_at": "2026-12-24T08:24:12+00:00",
+   "filled": 67,
+   "left": 0,
+   "name": "Rurouni Kenshin",
+   "source": "crunchyroll",
+   "status": "done",
+   "tv": 210879
+  },
+  {
+   "checked_at": "2026-12-24T08:23:48+00:00",
+   "filled": 302,
+   "left": 0,
+   "name": "Natsume's Book of Friends",
+   "source": "crunchyroll",
+   "status": "done",
+   "tv": 69500
+  },
+  {
+   "checked_at": "2026-12-24T08:23:23+00:00",
+   "filled": 48,
+   "left": 0,
+   "name": "Seirei Gensouki: Spirit Chronicles",
+   "source": "crunchyroll",
+   "status": "done",
+   "tv": 113808
+  },
+  {
+   "checked_at": "2026-12-24T08:22:41+00:00",
+   "filled": 33,
+   "left": 0,
+   "name": "Dance Dance Danseur",
+   "source": "crunchyroll",
+   "status": "done",
+   "tv": 122826
+  },
+  {
+   "checked_at": "2026-12-24T08:22:33+00:00",
+   "filled": 14,
+   "left": 0,
+   "name": "My Hero Academia: Vigilantes",
+   "source": "crunchyroll",
+   "status": "done",
+   "tv": 280110
+  },
+  {
+   "checked_at": "2026-12-24T08:22:11+00:00",
+   "filled": 19,
+   "left": 0,
+   "name": "Spice and Wolf: MERCHANT MEETS THE WISE WOLF",
+   "source": "crunchyroll",
+   "status": "done",
+   "tv": 229676
+  },
+  {
+   "checked_at": "2026-12-24T08:20:25+00:00",
+   "filled": 20,
+   "left": 0,
+   "name": "KONOSUBA - God's blessing on this wonderful world!",
+   "source": "crunchyroll",
+   "status": "done",
+   "tv": 65844
+  },
+  {
+   "checked_at": "2026-12-24T08:19:27+00:00",
+   "filled": 18,
+   "left": 0,
+   "name": "Last Exile",
+   "source": "crunchyroll",
+   "status": "done",
+   "tv": 31679
+  },
+  {
+   "checked_at": "2026-12-24T08:18:41+00:00",
+   "filled": 235,
+   "left": 0,
+   "name": "Black Butler",
+   "source": "crunchyroll",
+   "status": "done",
+   "tv": 50712
+  },
+  {
+   "checked_at": "2026-12-24T08:18:10+00:00",
+   "filled": 9,
+   "left": 0,
+   "name": "Zom 100: Bucket List of the Dead",
+   "source": "crunchyroll",
+   "status": "done",
+   "tv": 217766
+  },
+  {
+   "checked_at": "2026-12-24T08:17:33+00:00",
+   "filled": 64,
+   "left": 0,
+   "name": "Classroom of the Elite",
+   "source": "crunchyroll",
+   "status": "done",
+   "tv": 72517
+  },
+  {
+   "checked_at": "2026-12-24T08:16:58+00:00",
+   "filled": 60,
+   "left": 0,
+   "name": "The Case Study of Vanitas",
+   "source": "crunchyroll",
+   "status": "done",
+   "tv": 121964
+  },
+  {
+   "checked_at": "2026-12-24T08:16:47+00:00",
+   "filled": 60,
+   "left": 0,
+   "name": "Campfire Cooking in Another World with My Absurd Skill",
+   "source": "crunchyroll",
+   "status": "done",
+   "tv": 213402
+  },
+  {
+   "checked_at": "2026-12-24T08:15:51+00:00",
+   "filled": 64,
+   "left": 0,
+   "name": "Dorohedoro",
+   "source": "crunchyroll",
+   "status": "done",
+   "tv": 94404
+  },
+  {
+   "checked_at": "2026-12-24T08:15:17+00:00",
+   "filled": 267,
+   "left": 0,
+   "name": "Hunter x Hunter",
+   "source": "crunchyroll",
+   "status": "done",
+   "tv": 46298
+  },
+  {
+   "checked_at": "2026-12-24T08:08:44+00:00",
+   "filled": 215,
+   "left": 0,
+   "name": "Naruto",
+   "source": "crunchyroll",
+   "status": "done",
+   "tv": 46260
+  },
+  {
+   "checked_at": "2026-12-24T08:08:32+00:00",
+   "filled": 25,
+   "left": 0,
+   "name": "Miss Kobayashi's Dragon Maid",
+   "source": "crunchyroll",
+   "status": "done",
+   "tv": 69291
+  },
+  {
+   "checked_at": "2026-12-24T08:08:28+00:00",
+   "filled": 24,
+   "left": 0,
+   "name": "Moriarty the Patriot",
+   "source": "crunchyroll",
+   "status": "done",
+   "tv": 100281
+  },
+  {
+   "checked_at": "2026-12-24T08:08:26+00:00",
+   "filled": 47,
+   "left": 0,
+   "name": "Date A Live",
+   "source": "crunchyroll",
+   "status": "done",
+   "tv": 46004
+  },
+  {
+   "checked_at": "2026-12-24T08:06:25+00:00",
+   "filled": 15,
+   "left": 0,
+   "name": "Aharen-san wa Hakarenai",
+   "source": "crunchyroll",
+   "status": "done",
+   "tv": 130237
+  },
+  {
+   "checked_at": "2026-12-24T08:05:51+00:00",
+   "filled": 20,
+   "left": 0,
+   "name": "Dragon Ball DAIMA",
+   "source": "crunchyroll",
+   "status": "done",
+   "tv": 236994
+  },
+  {
+   "checked_at": "2026-12-24T08:04:57+00:00",
+   "filled": 4,
+   "left": 0,
+   "name": "Dragon Quest: The Adventure of Dai",
+   "source": "crunchyroll",
+   "status": "done",
+   "tv": 96884
+  },
+  {
+   "checked_at": "2026-12-24T08:04:56+00:00",
+   "filled": 7,
+   "left": 0,
+   "name": "NieR:Automata Ver1.1a",
+   "source": "crunchyroll",
+   "status": "done",
+   "tv": 158373
+  },
+  {
+   "checked_at": "2026-12-24T08:04:39+00:00",
+   "filled": 79,
+   "left": 0,
+   "name": "Utawarerumono",
+   "source": "crunchyroll",
+   "status": "done",
+   "tv": 46412
+  },
+  {
+   "checked_at": "2026-12-24T08:04:20+00:00",
+   "filled": 128,
+   "left": 0,
+   "name": "Ascendance of a Bookworm",
+   "source": "crunchyroll",
+   "status": "done",
+   "tv": 91768
+  },
+  {
+   "checked_at": "2026-12-24T08:03:49+00:00",
+   "filled": 30,
+   "left": 0,
+   "name": "My Next Life as a Villainess: All Routes Lead to Doom!",
+   "source": "crunchyroll",
+   "status": "done",
+   "tv": 94904
+  },
+  {
+   "checked_at": "2026-12-24T08:03:21+00:00",
+   "filled": 78,
+   "left": 0,
+   "name": "The Irregular at Magic High School",
+   "source": "crunchyroll",
+   "status": "done",
+   "tv": 60833
+  },
+  {
+   "checked_at": "2026-12-24T08:03:00+00:00",
+   "filled": 9,
+   "left": 0,
+   "name": "Dan Da Dan",
+   "source": "crunchyroll",
+   "status": "done",
+   "tv": 240411
+  },
+  {
+   "checked_at": "2026-12-24T08:01:56+00:00",
+   "filled": 72,
+   "left": 0,
+   "name": "Laid-Back Camp",
+   "source": "crunchyroll",
+   "status": "done",
+   "tv": 76075
+  },
+  {
+   "checked_at": "2026-12-24T08:01:48+00:00",
+   "filled": 134,
+   "left": 0,
+   "name": "Bungo Stray Dogs",
+   "source": "crunchyroll",
+   "status": "done",
+   "tv": 65931
+  },
+  {
+   "checked_at": "2026-12-24T07:59:33+00:00",
+   "filled": 134,
+   "left": 0,
+   "name": "Aoashi",
+   "source": "crunchyroll",
+   "status": "done",
+   "tv": 126437
   }
  ],
- "saves": 1,
- "shows_checked": 2,
+ "saves": 6382,
+ "shows_checked": 84,
  "shows_total": 5127,
  "states": {
-  "partial": 2
+  "done": 62,
+  "error": 6,
+  "partial": 16
  },
- "updated_at": "2026-12-24T07:38:17+00:00",
+ "updated_at": "2026-12-24T08:35:52+00:00",
  "waiting_until": null
 }
