@@ -18,10 +18,10 @@ for tv, code, eps in ((73223, "it-IT", (1, 3)), (215615, "es-MX", (1, 2))):
 nf = json.load(open("state/netflix_catalog.json"))["shows"]
 cfg = json.load(open("config/all_languages.json"))
 print("== read only")
-for sid in ("80057281", "70155618", "80097594", "81406669", "80242531"):
+for sid in ("80057281", "80097594", "81406669", "80242531", "70143836", "80025678", "80002479", "81040344", "70264888", "80192098", "80117540", "81231974", "80100172"):
     subprocess.run([sys.executable, "run_all_languages.py", "look", "--only", "netflix:" + sid])
 print("== write")
-for i, sid in enumerate(("70155618", "81406669", "80242531")):
+for i, sid in enumerate(("80242531", "81406669", "80097594")):
     json.dump({"shows": [{"id": "netflix:" + sid, "source": "netflix", "sid": sid, "info": nf[sid], "rec": {}}], "config": cfg}, open("q.json", "w"))
     r = subprocess.run([sys.executable, "run_all_languages.py", "work", "--queue", "q.json", "--worker", "s%d" % i, "--max-saves", "3"], stderr=subprocess.STDOUT, stdout=subprocess.PIPE, text=True)
     print(r.stdout)
