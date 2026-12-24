@@ -1,0 +1,18 @@
+name: All languages sample
+on: { push: { branches: ["sample/all-languages"] } }
+jobs:
+  sample:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      TMDB_USERNAME: "${{ secrets.TMDB_USERNAME }}"
+      TMDB_PASSWORD: "${{ secrets.TMDB_PASSWORD }}"
+      TMDB_API_KEY: "${{ secrets.TMDB_API_KEY }}"
+      PYTHONUNBUFFERED: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - run: pip install -q -r requirements.txt && python -m playwright install --with-deps chromium
+      - run: python -m unittest discover -s tests
+      - run: python tools/sample.py
