@@ -141,6 +141,7 @@ class BrowserSession:
         self.pw, self.headless = pw, headless
         self.browser = self.ctx = None
         self.generation = 0
+        self.retry_after = 0  # seconds TMDB asked for when it answered 429 on the login page
 
     def start(self):
         self.browser, self.ctx = open_browser(self.pw, self.headless)
@@ -164,6 +165,9 @@ class BrowserSession:
         try:
             login_from_env(self.ctx)
             return
+        except tmdb_web.RateLimited as e:
+            self.retry_after = max(self.retry_after, e.retry_after)
+            raise Stop("rate_limited") from e
         except Exception as e:  # noqa: BLE001
             log.warning("re-login in the same context failed (%s) -> new browser", repr(e)[:150])
         self.recycle("re-login")
@@ -180,6 +184,9 @@ class BrowserSession:
                 last = e
                 log.warning("browser restart / login failed: %s", repr(e)[:200])
                 self.close()
+                if isinstance(e, tmdb_web.RateLimited):  # wait as asked instead of trying again
+                    self.retry_after = max(self.retry_after, e.retry_after)
+                    raise Stop("rate_limited") from e
         raise Stop("login_lost") from last
 
 

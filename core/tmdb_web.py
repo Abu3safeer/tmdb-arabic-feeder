@@ -52,7 +52,7 @@ class ShowTranslationMissing(Exception):
 
 class RateLimited(Exception):
     """TMDB answered 429 or showed a Cloudflare / bot challenge page."""
-    pass
+    retry_after = 0  # seconds TMDB asked us to wait, when known
 
 
 CHALLENGE_TITLES = ("just a moment", "attention required", "too many requests", "access denied")
@@ -421,7 +421,12 @@ def login(context, username, password, timeout_ms=60000):
         raise LoginFailed("TMDB_USERNAME / TMDB_PASSWORD not set")
     page = context.new_page()
     try:
-        page.goto(LOGIN_URL, wait_until="domcontentloaded", timeout=timeout_ms)
+        resp = page.goto(LOGIN_URL, wait_until="domcontentloaded", timeout=timeout_ms)
+        if resp is not None and resp.status == 429:
+            err = RateLimited("HTTP 429 on the login page")
+            ra = str(resp.headers.get("retry-after") or "")
+            err.retry_after = int(ra) if ra.isdigit() else 0
+            raise err
         page.wait_for_timeout(2500)
         dismiss_cookies(page)
         if not _on_login_page(page):

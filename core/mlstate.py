@@ -4,6 +4,7 @@
   control.json    TMDB cooldown, catalog refresh times, totals of recent runs
   w/<k>.jsonl     what worker k finished during the current run (merged into shows.jsonl at its end)
   cool/<k>.json   "TMDB asked us to wait until ..." reported by worker k
+  login/<k>.json  worker k could not log in; pauses the feeder only when no worker got anything done
 
 TMDB itself is the record of what is filled: every visit compares the source with TMDB again, so losing
 or deleting this state costs time, never correctness.
@@ -81,7 +82,8 @@ def save_merged(state_dir, shows, control):
     with open(os.path.join(state_dir, "shows.jsonl"), "w", encoding="utf-8") as f:
         f.write(dump_lines(shows[k] for k in sorted(shows)))
     write_json(os.path.join(state_dir, "control.json"), control)
-    for f in glob.glob(os.path.join(state_dir, "w", "*")) + glob.glob(os.path.join(state_dir, "cool", "*")):
+    for f in glob.glob(os.path.join(state_dir, "w", "*")) + glob.glob(os.path.join(state_dir, "cool", "*")) \
+            + glob.glob(os.path.join(state_dir, "login", "*")):
         os.remove(f)
 
 

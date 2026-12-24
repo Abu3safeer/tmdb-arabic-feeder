@@ -6,7 +6,7 @@ from unittest import mock
 
 import run_all_languages as ral
 from core import langs, mlstate as st, multilang as ml, tmdb_web
-from core.engine import Editor, Stop
+from core.engine import BrowserSession, Editor, Stop
 
 yes = lambda loc, text: True  # noqa: E731
 
@@ -150,6 +150,50 @@ class Unattended(unittest.TestCase):
         self.assertEqual((rec["status"], rec["left"], rec["filled"]), ("partial", 1, 2))
         self.assertIn("next_check", rec)
         self.assertEqual(set(rec["recent"]), {"1:1:1:de-DE", "1:1:2:de-DE"})
+
+    def test_stop_before_the_first_save_is_not_done(self):
+        w = self.worker()
+        w.editor.deadline = 1
+        rec = {"id": "netflix:1", "filled": 0, "failed": {}, "recent": {}}
+        with self.assertRaises(Stop):
+            w.write(1, {"de-DE": [{"key": "1:1:1:de-DE", "s": 1, "n": 1, "fields": {"overview": "t"}}]}, rec)
+        self.assertEqual((rec["status"], rec["left"]), ("partial", 1))
+
+    def test_show_with_only_failures_waits(self):
+        now = st.iso(st.utcnow())
+        self.assertGreater(ral.next_check({"status": "partial", "stuck": True}), st.after(hours=11))
+        self.assertLessEqual(ral.next_check({"status": "partial"})[:16], st.after(minutes=1)[:16])
+        w = self.worker()
+        w.editor._sleep = w.editor._recycle = lambda *a: None
+        rec = {"id": "netflix:1", "filled": 0, "failed": {}, "recent": {}, "checked_at": now}
+        with mock.patch.object(tmdb_web, "apply_edit", side_effect=tmdb_web.FieldsNotFound("no form")):
+            w.write(1, {"de-DE": [{"key": "1:1:%d:de-DE" % n, "s": 1, "n": n, "fields": {"overview": "t"}} for n in range(9)]}, rec)
+        self.assertEqual((rec["status"], rec["stuck"], rec["left"]), ("partial", True, 6))
+
+    def test_rate_limit_on_the_login_page_is_respected(self):
+        page = mock.MagicMock(url="https://www.themoviedb.org/login")
+        page.goto.return_value = mock.Mock(status=429, headers={"retry-after": "27000"})
+        ctx = mock.MagicMock()
+        ctx.new_page.return_value = page
+        s = BrowserSession(None)
+        with mock.patch("core.engine.open_browser", return_value=(mock.MagicMock(), ctx)), \
+                mock.patch.dict(os.environ, {"TMDB_USERNAME": "u", "TMDB_PASSWORD": "p"}), mock.patch("core.engine.time.sleep"):
+            with self.assertRaises(Stop) as c:
+                s.recycle("first login")
+        self.assertEqual((c.exception.reason, s.retry_after, page.goto.call_count), ("rate_limited", 27000, 1))
+
+    def test_one_failed_login_does_not_pause_the_others(self):
+        for touched in (True, False):
+            with tempfile.TemporaryDirectory() as d, mock.patch.object(ral, "ROOT", d), \
+                    mock.patch.dict(os.environ, {"GITHUB_OUTPUT": d + "/out"}):
+                st.write_json(d + "/s/login/1.json", {"at": "x"})
+                if touched:
+                    os.makedirs(d + "/s/w")
+                    with open(d + "/s/w/0.jsonl", "w") as f:
+                        f.write(st.dump_lines([{"id": "a", "status": "done", "checked_at": st.iso(st.utcnow()), "filled": 2}]))
+                ral.cmd_finish(mock.Mock(state=d + "/s"))
+                self.assertEqual("cooldown_until" in st.read_json(d + "/s/control.json", {}), not touched)
+                self.assertIn("again=" + ("true" if touched else "false"), open(d + "/out").read())
 
     def test_failures_are_counted_then_left(self):
         w = self.worker()
