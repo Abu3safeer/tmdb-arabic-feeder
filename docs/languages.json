@@ -1,105 +1,430 @@
 {
- "failed": 11,
+ "failed": 26,
  "languages": {
-  "ar-SA": 233,
-  "cs-CZ": 27,
-  "da-DK": 27,
-  "de-DE": 226,
-  "el-GR": 27,
-  "en-US": 235,
-  "es-ES": 143,
-  "es-MX": 234,
-  "fi-FI": 27,
-  "fr-CA": 27,
-  "fr-FR": 230,
-  "he-IL": 27,
-  "hi-IN": 36,
-  "hr-HR": 26,
-  "hu-HU": 27,
-  "id-ID": 28,
-  "it-IT": 198,
-  "ja-JP": 27,
-  "ko-KR": 56,
-  "ms-MY": 25,
-  "nl-NL": 27,
-  "no-NO": 27,
-  "pl-PL": 71,
-  "pt-BR": 230,
-  "pt-PT": 48,
-  "ro-RO": 27,
-  "ru-RU": 208,
-  "sv-SE": 27,
-  "th-TH": 122,
+  "ar-SA": 255,
+  "cs-CZ": 31,
+  "da-DK": 31,
+  "de-DE": 248,
+  "el-GR": 30,
+  "en-US": 257,
+  "es-ES": 156,
+  "es-MX": 255,
+  "fi-FI": 31,
+  "fr-CA": 31,
+  "fr-FR": 252,
+  "he-IL": 31,
+  "hi-IN": 40,
+  "hr-HR": 29,
+  "hu-HU": 31,
+  "id-ID": 32,
+  "it-IT": 220,
+  "ja-JP": 31,
+  "ko-KR": 64,
+  "ms-MY": 29,
+  "nl-NL": 31,
+  "no-NO": 31,
+  "pl-PL": 76,
+  "pt-BR": 251,
+  "pt-PT": 53,
+  "ro-RO": 31,
+  "ru-RU": 226,
+  "sv-SE": 31,
+  "th-TH": 134,
   "tl-PH": 15,
-  "tr-TR": 27,
-  "uk-UA": 26,
-  "vi-VN": 26,
-  "zh-CN": 27,
-  "zh-TW": 110
+  "tr-TR": 31,
+  "uk-UA": 30,
+  "vi-VN": 30,
+  "zh-CN": 31,
+  "zh-HK": 8,
+  "zh-TW": 119
  },
  "recent": [
   {
-   "checked_at": "2026-12-24T12:24:39+00:00",
-   "filled": 7,
-   "left": 1775,
-   "name": "Law & Order: Special Victims Unit",
-   "source": "netflix",
+   "checked_at": "2026-12-24T13:30:31+00:00",
+   "filled": 2372,
+   "left": 389,
+   "name": "One Piece",
+   "source": "crunchyroll",
    "status": "partial",
-   "tv": 2734
+   "tv": 37854
   },
   {
-   "checked_at": "2026-12-24T12:24:33+00:00",
-   "filled": 687,
-   "left": 153,
-   "name": "Friends",
+   "checked_at": "2026-12-24T13:24:32+00:00",
+   "filled": 604,
+   "left": 2240,
+   "name": "S.W.A.T.",
    "source": "netflix",
    "status": "partial",
-   "tv": 1668
+   "tv": 71790
   },
   {
-   "checked_at": "2026-12-24T12:24:31+00:00",
-   "filled": 657,
-   "left": 856,
-   "name": "LEGO Ninjago: Dragons Rising",
+   "checked_at": "2026-12-24T13:21:48+00:00",
+   "filled": 802,
+   "left": 262,
+   "name": "Suits",
    "source": "netflix",
    "status": "partial",
-   "tv": 212989
+   "tv": 37680
   },
   {
-   "checked_at": "2026-12-24T12:24:26+00:00",
-   "filled": 780,
-   "left": 405,
-   "name": "The Walking Dead",
+   "checked_at": "2026-12-24T13:21:48+00:00",
+   "filled": 882,
+   "left": 2377,
+   "name": "WWE NXT",
    "source": "netflix",
    "status": "partial",
-   "tv": 1402
+   "tv": 31991
   },
   {
-   "checked_at": "2026-12-24T12:24:23+00:00",
-   "filled": 773,
-   "left": 22,
-   "name": "The Rookie",
+   "checked_at": "2026-12-24T13:21:22+00:00",
+   "filled": 246,
+   "left": 1017,
+   "name": "Person of Interest",
    "source": "netflix",
    "status": "partial",
-   "tv": 79744
+   "tv": 1411
   },
   {
-   "checked_at": "2026-12-24T12:24:10+00:00",
-   "filled": 793,
-   "left": 544,
+   "checked_at": "2026-12-24T13:21:15+00:00",
+   "filled": 1166,
+   "left": 171,
    "name": "Shameless",
    "source": "netflix",
    "status": "partial",
    "tv": 34307
   },
   {
-   "checked_at": "2026-12-24T12:24:08+00:00",
-   "filled": 698,
-   "left": 672,
+   "checked_at": "2026-12-24T13:21:13+00:00",
+   "filled": 1012,
+   "left": 163,
+   "name": "Outlander",
+   "source": "netflix",
+   "status": "partial",
+   "tv": 56570
+  },
+  {
+   "checked_at": "2026-12-24T13:21:11+00:00",
+   "filled": 56,
+   "left": 315,
+   "name": "Will Trent",
+   "source": "netflix",
+   "status": "partial",
+   "tv": 208569
+  },
+  {
+   "checked_at": "2026-12-24T13:21:11+00:00",
+   "filled": 11,
+   "left": 20,
+   "name": "Engage Kiss",
+   "source": "crunchyroll",
+   "status": "partial",
+   "tv": 196040
+  },
+  {
+   "checked_at": "2026-12-24T13:21:09+00:00",
+   "filled": 881,
+   "left": 1616,
+   "name": "Smallville",
+   "source": "netflix",
+   "status": "partial",
+   "tv": 4604
+  },
+  {
+   "checked_at": "2026-12-24T13:21:09+00:00",
+   "filled": 241,
+   "left": 1809,
+   "name": "Gilmore Girls",
+   "source": "netflix",
+   "status": "partial",
+   "tv": 4586
+  },
+  {
+   "checked_at": "2026-12-24T13:21:07+00:00",
+   "filled": 1112,
+   "left": 2412,
+   "name": "Raw",
+   "source": "netflix",
+   "status": "partial",
+   "tv": 4656
+  },
+  {
+   "checked_at": "2026-12-24T13:21:06+00:00",
+   "filled": 519,
+   "left": 1025,
+   "name": "Brooklyn Nine-Nine",
+   "source": "netflix",
+   "status": "partial",
+   "tv": 48891
+  },
+  {
+   "checked_at": "2026-12-24T13:21:04+00:00",
+   "filled": 1132,
+   "left": 238,
    "name": "The Office",
    "source": "netflix",
    "status": "partial",
    "tv": 2316
+  },
+  {
+   "checked_at": "2026-12-24T13:21:04+00:00",
+   "filled": 410,
+   "left": 1372,
+   "name": "Law & Order: Special Victims Unit",
+   "source": "netflix",
+   "status": "partial",
+   "tv": 2734
+  },
+  {
+   "checked_at": "2026-12-24T13:20:59+00:00",
+   "filled": 1007,
+   "left": 506,
+   "name": "LEGO Ninjago: Dragons Rising",
+   "source": "netflix",
+   "status": "partial",
+   "tv": 212989
+  },
+  {
+   "checked_at": "2026-12-24T13:19:37+00:00",
+   "filled": 1185,
+   "left": 0,
+   "name": "The Walking Dead",
+   "source": "netflix",
+   "status": "done",
+   "tv": 1402
+  },
+  {
+   "checked_at": "2026-12-24T13:13:14+00:00",
+   "filled": 32,
+   "left": 0,
+   "name": "Witch Watch",
+   "source": "crunchyroll",
+   "status": "done",
+   "tv": 261868
+  },
+  {
+   "checked_at": "2026-12-24T13:08:48+00:00",
+   "filled": 39,
+   "left": 0,
+   "name": "Victoria of Many Faces",
+   "source": "crunchyroll",
+   "status": "done",
+   "tv": 302519
+  },
+  {
+   "checked_at": "2026-12-24T13:03:09+00:00",
+   "filled": 185,
+   "left": 0,
+   "name": "PAW Patrol",
+   "source": "netflix",
+   "status": "done",
+   "tv": 57532
+  },
+  {
+   "checked_at": "2026-12-24T12:59:29+00:00",
+   "filled": 240,
+   "left": 0,
+   "name": "KIRA KIRA☆PRETTY CURE A LA MODE",
+   "source": "crunchyroll",
+   "status": "done",
+   "tv": 69289
+  },
+  {
+   "checked_at": "2026-12-24T12:50:13+00:00",
+   "filled": 24,
+   "left": 0,
+   "name": "My Senpai Is Annoying",
+   "source": "crunchyroll",
+   "status": "done",
+   "tv": 105511
+  },
+  {
+   "checked_at": "2026-12-24T12:47:11+00:00",
+   "filled": 90,
+   "left": 0,
+   "name": "Solo Camping for Two",
+   "source": "crunchyroll",
+   "status": "done",
+   "tv": 281044
+  },
+  {
+   "checked_at": "2026-12-24T12:47:07+00:00",
+   "filled": 840,
+   "left": 0,
+   "name": "Friends",
+   "source": "netflix",
+   "status": "done",
+   "tv": 1668
+  },
+  {
+   "checked_at": "2026-12-24T12:45:23+00:00",
+   "filled": 53,
+   "left": 0,
+   "name": "The Vampire Dies in No Time",
+   "source": "crunchyroll",
+   "status": "done",
+   "tv": 112624
+  },
+  {
+   "checked_at": "2026-12-24T12:39:52+00:00",
+   "filled": 18,
+   "left": 0,
+   "name": "The Foolish Angel Dances with the Devil",
+   "source": "crunchyroll",
+   "status": "done",
+   "tv": 231357
+  },
+  {
+   "checked_at": "2026-12-24T12:37:53+00:00",
+   "filled": 70,
+   "left": 0,
+   "name": "My Love Story!!",
+   "source": "crunchyroll",
+   "status": "done",
+   "tv": 62565
+  },
+  {
+   "checked_at": "2026-12-24T12:37:20+00:00",
+   "filled": 81,
+   "left": 0,
+   "name": "Dragon Raja",
+   "source": "crunchyroll",
+   "status": "done",
+   "tv": 107255
+  },
+  {
+   "checked_at": "2026-12-24T12:37:15+00:00",
+   "filled": 28,
+   "left": 0,
+   "name": "Gravion",
+   "source": "crunchyroll",
+   "status": "done",
+   "tv": 12333
+  },
+  {
+   "checked_at": "2026-12-24T12:37:10+00:00",
+   "filled": 51,
+   "left": 0,
+   "name": "Bottom-Tier Character Tomozaki",
+   "source": "crunchyroll",
+   "status": "done",
+   "tv": 99083
+  },
+  {
+   "checked_at": "2026-12-24T12:34:48+00:00",
+   "filled": 38,
+   "left": 0,
+   "name": "I Was Reincarnated as the 7th Prince so I Can Take My Time Perfecting My Magical Ability",
+   "source": "crunchyroll",
+   "status": "done",
+   "tv": 213830
+  },
+  {
+   "checked_at": "2026-12-24T12:33:32+00:00",
+   "filled": 60,
+   "left": 0,
+   "name": "Drop Kick on My Devil!!",
+   "source": "crunchyroll",
+   "status": "done",
+   "tv": 80713
+  },
+  {
+   "checked_at": "2026-12-24T12:33:23+00:00",
+   "filled": 49,
+   "left": 0,
+   "name": "By the Grace of the Gods",
+   "source": "crunchyroll",
+   "status": "done",
+   "tv": 102086
+  },
+  {
+   "checked_at": "2026-12-24T12:32:33+00:00",
+   "filled": 49,
+   "left": 0,
+   "name": "Unnamed Memory",
+   "source": "crunchyroll",
+   "status": "done",
+   "tv": 216272
+  },
+  {
+   "checked_at": "2026-12-24T12:30:05+00:00",
+   "filled": 5,
+   "left": 0,
+   "name": "takt op.Destiny",
+   "source": "crunchyroll",
+   "status": "done",
+   "tv": 121787
+  },
+  {
+   "checked_at": "2026-12-24T12:29:42+00:00",
+   "filled": 22,
+   "left": 0,
+   "name": "FLCL",
+   "source": "crunchyroll",
+   "status": "done",
+   "tv": 5895
+  },
+  {
+   "checked_at": "2026-12-24T12:29:19+00:00",
+   "filled": 795,
+   "left": 0,
+   "name": "The Rookie",
+   "source": "netflix",
+   "status": "done",
+   "tv": 79744
+  },
+  {
+   "checked_at": "2026-12-24T12:29:14+00:00",
+   "filled": 177,
+   "left": 0,
+   "name": "Sorcerous Stabber Orphen",
+   "source": "crunchyroll",
+   "status": "done",
+   "tv": 91764
+  },
+  {
+   "checked_at": "2026-12-24T12:27:53+00:00",
+   "filled": 12,
+   "left": 0,
+   "name": "Skip and Loafer",
+   "source": "crunchyroll",
+   "status": "done",
+   "tv": 139130
+  },
+  {
+   "checked_at": "2026-12-24T12:27:52+00:00",
+   "filled": 34,
+   "left": 0,
+   "name": "Those Snow White Notes",
+   "source": "crunchyroll",
+   "status": "done",
+   "tv": 106782
+  },
+  {
+   "checked_at": "2026-12-24T12:27:47+00:00",
+   "filled": 12,
+   "left": 0,
+   "name": "A Place Further than the Universe",
+   "source": "crunchyroll",
+   "status": "done",
+   "tv": 76059
+  },
+  {
+   "checked_at": "2026-12-24T12:27:40+00:00",
+   "filled": 44,
+   "left": 0,
+   "name": "Dance Dance Danseur",
+   "source": "crunchyroll",
+   "status": "done",
+   "tv": 122826
+  },
+  {
+   "checked_at": "2026-12-24T12:26:55+00:00",
+   "filled": 9,
+   "left": 0,
+   "name": "Zom 100: Bucket List of the Dead",
+   "source": "crunchyroll",
+   "status": "done",
+   "tv": 217766
   },
   {
    "checked_at": "2026-12-24T12:24:06+00:00",
@@ -111,24 +436,6 @@
    "tv": 79696
   },
   {
-   "checked_at": "2026-12-24T12:24:05+00:00",
-   "filled": 516,
-   "left": 2747,
-   "name": "WWE NXT",
-   "source": "netflix",
-   "status": "partial",
-   "tv": 31991
-  },
-  {
-   "checked_at": "2026-12-24T12:24:04+00:00",
-   "filled": 449,
-   "left": 615,
-   "name": "Suits",
-   "source": "netflix",
-   "status": "partial",
-   "tv": 37680
-  },
-  {
    "checked_at": "2026-12-24T12:24:03+00:00",
    "filled": 205,
    "left": 170,
@@ -136,51 +443,6 @@
    "source": "netflix",
    "status": "partial",
    "tv": 65334
-  },
-  {
-   "checked_at": "2026-12-24T12:24:01+00:00",
-   "filled": 712,
-   "left": 463,
-   "name": "Outlander",
-   "source": "netflix",
-   "status": "partial",
-   "tv": 56570
-  },
-  {
-   "checked_at": "2026-12-24T12:24:00+00:00",
-   "filled": 361,
-   "left": 1183,
-   "name": "Brooklyn Nine-Nine",
-   "source": "netflix",
-   "status": "partial",
-   "tv": 48891
-  },
-  {
-   "checked_at": "2026-12-24T12:23:59+00:00",
-   "filled": 773,
-   "left": 2754,
-   "name": "Raw",
-   "source": "netflix",
-   "status": "partial",
-   "tv": 4656
-  },
-  {
-   "checked_at": "2026-12-24T12:23:58+00:00",
-   "filled": 488,
-   "left": 2009,
-   "name": "Smallville",
-   "source": "netflix",
-   "status": "partial",
-   "tv": 4604
-  },
-  {
-   "checked_at": "2026-12-24T12:23:56+00:00",
-   "filled": 1997,
-   "left": 764,
-   "name": "One Piece",
-   "source": "crunchyroll",
-   "status": "partial",
-   "tv": 37854
   },
   {
    "checked_at": "2026-12-24T12:23:26+00:00",
@@ -316,279 +578,18 @@
    "source": "crunchyroll",
    "status": "done",
    "tv": 82822
-  },
-  {
-   "checked_at": "2026-12-24T11:30:34+00:00",
-   "filled": 29,
-   "left": 0,
-   "name": "The Greatest Demon Lord Is Reborn as a Typical Nobody",
-   "source": "crunchyroll",
-   "status": "done",
-   "tv": 120155
-  },
-  {
-   "checked_at": "2026-12-24T11:29:22+00:00",
-   "filled": 71,
-   "left": 0,
-   "name": "Mobile Suit Gundam 00",
-   "source": "crunchyroll",
-   "status": "done",
-   "tv": 21732
-  },
-  {
-   "checked_at": "2026-12-24T11:29:15+00:00",
-   "filled": 102,
-   "left": 0,
-   "name": "Shadowverse",
-   "source": "crunchyroll",
-   "status": "done",
-   "tv": 98823
-  },
-  {
-   "checked_at": "2026-12-24T11:29:13+00:00",
-   "filled": 28,
-   "left": 0,
-   "name": "Wonder Egg Priority",
-   "source": "crunchyroll",
-   "status": "done",
-   "tv": 111255
-  },
-  {
-   "checked_at": "2026-12-24T11:29:11+00:00",
-   "filled": 37,
-   "left": 0,
-   "name": "Honey Lemon Soda",
-   "source": "crunchyroll",
-   "status": "done",
-   "tv": 247859
-  },
-  {
-   "checked_at": "2026-12-24T11:27:23+00:00",
-   "filled": 25,
-   "left": 0,
-   "name": "TSUKIMICHI -Moonlit Fantasy-",
-   "source": "crunchyroll",
-   "status": "done",
-   "tv": 111819
-  },
-  {
-   "checked_at": "2026-12-24T11:27:14+00:00",
-   "filled": 536,
-   "left": 33,
-   "name": "Designated Survivor",
-   "source": "netflix",
-   "status": "partial",
-   "tv": 67026
-  },
-  {
-   "checked_at": "2026-12-24T11:27:06+00:00",
-   "filled": 249,
-   "left": 2596,
-   "name": "S.W.A.T.",
-   "source": "netflix",
-   "status": "partial",
-   "tv": 71790
-  },
-  {
-   "checked_at": "2026-12-24T11:27:01+00:00",
-   "filled": 416,
-   "left": 234,
-   "name": "Disenchantment",
-   "source": "netflix",
-   "status": "partial",
-   "tv": 73021
-  },
-  {
-   "checked_at": "2026-12-24T11:23:50+00:00",
-   "filled": 356,
-   "left": 0,
-   "name": "Pokémon",
-   "source": "netflix",
-   "status": "done",
-   "tv": 60572
-  },
-  {
-   "checked_at": "2026-12-24T11:22:53+00:00",
-   "filled": 35,
-   "left": 0,
-   "name": "Buddy Daddies",
-   "source": "crunchyroll",
-   "status": "done",
-   "tv": 212963
-  },
-  {
-   "checked_at": "2026-12-24T11:18:35+00:00",
-   "filled": 76,
-   "left": 0,
-   "name": "Tis Time for \"Torture,\" Princess",
-   "source": "crunchyroll",
-   "status": "done",
-   "tv": 229443
-  },
-  {
-   "checked_at": "2026-12-24T11:18:32+00:00",
-   "filled": 690,
-   "left": 0,
-   "name": "Tantara",
-   "source": "netflix",
-   "status": "done",
-   "tv": 256726
-  },
-  {
-   "checked_at": "2026-12-24T11:15:12+00:00",
-   "filled": 65,
-   "left": 0,
-   "name": "Puniru Is a Kawaii Slime",
-   "source": "crunchyroll",
-   "status": "done",
-   "tv": 241811
-  },
-  {
-   "checked_at": "2026-12-24T11:15:09+00:00",
-   "filled": 122,
-   "left": 0,
-   "name": "Digimon Adventure:",
-   "source": "crunchyroll",
-   "status": "done",
-   "tv": 98034
-  },
-  {
-   "checked_at": "2026-12-24T11:15:05+00:00",
-   "filled": 224,
-   "left": 0,
-   "name": "Grifters",
-   "source": "netflix",
-   "status": "done",
-   "tv": 336108
-  },
-  {
-   "checked_at": "2026-12-24T11:12:08+00:00",
-   "filled": 62,
-   "left": 0,
-   "name": "Kono Oto Tomare!: Sounds of Life",
-   "source": "crunchyroll",
-   "status": "done",
-   "tv": 85843
-  },
-  {
-   "checked_at": "2026-12-24T11:09:32+00:00",
-   "filled": 65,
-   "left": 0,
-   "name": "Arknights",
-   "source": "crunchyroll",
-   "status": "done",
-   "tv": 137065
-  },
-  {
-   "checked_at": "2026-12-24T11:03:45+00:00",
-   "filled": 407,
-   "left": 0,
-   "name": "Magical Princess Minky Momo",
-   "source": "crunchyroll",
-   "status": "done",
-   "tv": 35871
-  },
-  {
-   "checked_at": "2026-12-24T11:00:41+00:00",
-   "filled": 261,
-   "left": 0,
-   "name": "Anne with an E",
-   "source": "netflix",
-   "status": "done",
-   "tv": 70785
-  },
-  {
-   "checked_at": "2026-12-24T10:55:08+00:00",
-   "filled": 248,
-   "left": 0,
-   "name": "Fairy Tail",
-   "source": "crunchyroll",
-   "status": "done",
-   "tv": 46261
-  },
-  {
-   "checked_at": "2026-12-24T10:53:35+00:00",
-   "filled": 35,
-   "left": 0,
-   "name": "Narenare -Cheer for You!-",
-   "source": "crunchyroll",
-   "status": "done",
-   "tv": 239158
-  },
-  {
-   "checked_at": "2026-12-24T10:53:33+00:00",
-   "filled": 1,
-   "left": 0,
-   "name": "Blassreiter",
-   "source": "crunchyroll",
-   "status": "done",
-   "tv": 34216
-  },
-  {
-   "checked_at": "2026-12-24T10:53:30+00:00",
-   "filled": 140,
-   "left": 0,
-   "name": "Teach You a Lesson",
-   "source": "netflix",
-   "status": "done",
-   "tv": 276161
-  },
-  {
-   "checked_at": "2026-12-24T10:49:09+00:00",
-   "filled": 63,
-   "left": 0,
-   "name": "MEGALOBOX",
-   "source": "crunchyroll",
-   "status": "done",
-   "tv": 77939
-  },
-  {
-   "checked_at": "2026-12-24T10:45:19+00:00",
-   "filled": 168,
-   "left": 0,
-   "name": "Watari-kun's ****** Is About to Collapse",
-   "source": "crunchyroll",
-   "status": "done",
-   "tv": 285356
-  },
-  {
-   "checked_at": "2026-12-24T10:41:34+00:00",
-   "filled": 26,
-   "left": 0,
-   "name": "Shangri-La Frontier",
-   "source": "crunchyroll",
-   "status": "done",
-   "tv": 205050
-  },
-  {
-   "checked_at": "2026-12-24T10:40:55+00:00",
-   "filled": 69,
-   "left": 0,
-   "name": "The aquatope on white sand",
-   "source": "crunchyroll",
-   "status": "done",
-   "tv": 116724
-  },
-  {
-   "checked_at": "2026-12-24T10:37:42+00:00",
-   "filled": 39,
-   "left": 0,
-   "name": "Apocalypse Hotel",
-   "source": "crunchyroll",
-   "status": "done",
-   "tv": 262929
   }
  ],
- "saves": 32157,
- "shows_checked": 298,
+ "saves": 38581,
+ "shows_checked": 316,
  "shows_total": 5127,
  "states": {
-  "done": 217,
+  "done": 238,
   "error": 6,
-  "no_episodes": 54,
-  "not_here": 1,
-  "partial": 20
+  "no_episodes": 50,
+  "partial": 21,
+  "unmatched": 1
  },
- "updated_at": "2026-12-24T12:24:59+00:00",
+ "updated_at": "2026-12-24T13:31:10+00:00",
  "waiting_until": null
 }
