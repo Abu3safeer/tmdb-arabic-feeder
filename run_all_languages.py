@@ -390,11 +390,36 @@ class Worker:
             src = item["source"]
             if self.unread[src] >= 3:  # the source does not answer here: its other shows wait for the next run
                 continue
-            rec = self.show(item)
+            self.filled_before = self.editor.filled if self.editor else 0
+            rec = self.show_or_skip(item)
             self.finish_record(rec)
             self.save()
             self.unread[src] = self.unread[src] + 1 if rec["status"] == "error" else 0
         return "source_unavailable" if max(self.unread.values(), default=0) >= 3 else "finished"
+
+    error_shows = 0  # shows in a row whose saves kept failing
+
+    def show_or_skip(self, item):
+        """Like show(), but a show whose saves keep failing (too_many_errors) is left for later instead of
+        ending this worker while its other shows wait. Two such shows in a row still stop the worker."""
+        try:
+            rec = self.show(item)
+        except Stop as e:
+            rec = self.records.get(item["id"])
+            if e.reason != "too_many_errors" or rec is None or self.editor is None:
+                raise
+            self.error_shows += 1
+            rec["stuck"] = True
+            self.editor.consecutive = 0
+            log.error("%s: saves kept failing -> this show waits, the worker goes on to its next show", item["id"])
+            if self.error_shows >= 2:
+                self.finish_record(rec)
+                self.save(force=True)
+                raise
+            return rec
+        if self.editor is not None and self.editor.filled > self.filled_before:
+            self.error_shows = 0
+        return rec
 
 
 def cmd_work(a):

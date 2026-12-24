@@ -318,6 +318,51 @@ class Unattended(unittest.TestCase):
             w.write(1, {"de-DE": [{"key": "1:1:%d:de-DE" % n, "s": 1, "n": n, "fields": {"overview": "t"}} for n in range(9)]}, rec)
         self.assertEqual((rec["status"], rec["stuck"], rec["left"]), ("partial", True, 6))
 
+    def test_show_whose_saves_keep_failing_does_not_end_the_worker(self):
+        w = self.worker()
+        w.remote.put = lambda *a, **k: None
+        w.remote.cooldown_reported = lambda: False
+        w.data = {"shows": [{"id": "netflix:%d" % n, "source": "netflix"} for n in (1, 2, 3, 4)]}
+        seen = []
+
+        def fake_show(item):
+            seen.append(item["id"])
+            rec = {"id": item["id"], "source": "netflix", "status": "partial", "filled": 0, "left": 5}
+            w.records[item["id"]] = rec
+            if item["id"] == "netflix:1":
+                w.editor.consecutive = 6
+                raise Stop("too_many_errors")
+            if item["id"] == "netflix:3":
+                w.editor.filled += 4
+                rec.update(status="done", filled=4, left=0)
+            return rec
+
+        w.show = fake_show
+        self.assertEqual(w.run(), "finished")
+        self.assertEqual(seen, ["netflix:1", "netflix:2", "netflix:3", "netflix:4"])
+        self.assertTrue(w.records["netflix:1"]["stuck"])
+        self.assertGreater(w.records["netflix:1"]["next_check"], st.after(hours=11))
+        self.assertEqual(w.editor.consecutive, 0)
+
+    def test_two_shows_whose_saves_keep_failing_in_a_row_stop_the_worker(self):
+        w = self.worker()
+        w.remote.put = lambda *a, **k: None
+        w.remote.cooldown_reported = lambda: False
+        w.data = {"shows": [{"id": "netflix:%d" % n, "source": "netflix"} for n in (1, 2, 3)]}
+        seen = []
+
+        def fake_show(item):
+            seen.append(item["id"])
+            rec = {"id": item["id"], "source": "netflix", "status": "partial", "filled": 0, "left": 5}
+            w.records[item["id"]] = rec
+            raise Stop("too_many_errors")
+
+        w.show = fake_show
+        with self.assertRaises(Stop) as cm:
+            w.run()
+        self.assertEqual(cm.exception.reason, "too_many_errors")
+        self.assertEqual(seen, ["netflix:1", "netflix:2"])
+
     def test_rate_limit_on_the_login_page_is_respected(self):
         page = mock.MagicMock(url="https://www.themoviedb.org/login")
         page.goto.return_value = mock.Mock(status=429, headers={"retry-after": "27000"})
