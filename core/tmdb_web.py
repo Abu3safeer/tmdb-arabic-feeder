@@ -30,6 +30,7 @@ log = logging.getLogger("sync")
 
 SITE = "https://www.themoviedb.org"
 EDIT_URL = SITE + "/tv/{tv}/season/{s}/episode/{e}/edit?active_nav_item=primary_facts&language={lang}"
+SHOW_EDIT_URL = SITE + "/tv/{tv}/edit?active_nav_item=translations&language={lang}"
 LOGIN_URL = SITE + "/login"
 
 
@@ -123,7 +124,7 @@ def translate_redirect_show(url):
     return m.group(1) if m else None
 
 
-# Shows for which the missing <lang> show translation was created during this process.
+# (show, language) pairs whose missing show translation was created during this process.
 _created_show_translations = set()
 
 _CREATE_JS = """async ([lang]) => {
@@ -147,12 +148,12 @@ def create_show_translation(page, tv, lang="ar-SA"):
     (POST <data-url> with language=<lang>). Creates an EMPTY show-level translation record for
     <lang>; no title or overview is written. Returns the result dict; raises ShowTranslationMissing
     when it did not succeed."""
-    if str(tv) in _created_show_translations:
+    if (str(tv), lang) in _created_show_translations:
         raise ShowTranslationMissing("tv %s: show translation %s was already created but the episode edit page still redirects" % (tv, lang))
     res = page.evaluate(_CREATE_JS, [lang])
     if not res or not res.get("ok"):
         raise ShowTranslationMissing("tv %s: could not create show translation %s: %s" % (tv, lang, res))
-    _created_show_translations.add(str(tv))
+    _created_show_translations.add((str(tv), lang))
     log.info("   tv %s had no %s show translation -> created an empty one (no title/overview written)", tv, lang)
     page.wait_for_timeout(1500)
     return res
@@ -169,7 +170,8 @@ PLACEHOLDER_RE = re.compile(r"^\s*(?:الحلقة|حلقة|episode|ep\.?)\s*[0-9
 
 
 def is_placeholder(text):
-    return bool(PLACEHOLDER_RE.match(text or ""))
+    from .langs import episode_word
+    return bool(PLACEHOLDER_RE.match(text or "")) or bool(episode_word(text))
 
 
 def _field_locked(page, sel):
@@ -230,7 +232,15 @@ def _read_fields(page, sels):
 def apply_edit(context, tv, s, e, fields, lang="ar-SA", force=False, canon=None):
     """Fill only the requested empty fields. Returns dict(status=filled|complete|locked, filled=[...]).
     canon: optional canon_status to store when TMDB has none (see module doc)."""
-    url = edit_url(tv, s, e, lang)
+    return _apply_at(context, tv, edit_url(tv, s, e, lang), fields, lang, force, canon)
+
+
+def apply_show_edit(context, tv, fields, lang):
+    """Same rules for the show's own title / overview in one language."""
+    return _apply_at(context, tv, SHOW_EDIT_URL.format(tv=tv, lang=lang), fields, lang, placeholders=False)
+
+
+def _apply_at(context, tv, url, fields, lang, force=False, canon=None, placeholders=True):
     sels = field_selectors(lang)
     page = context.new_page()
     try:
@@ -272,10 +282,10 @@ def apply_edit(context, tv, s, e, fields, lang="ar-SA", force=False, canon=None)
                 locked.append(k)
                 continue
             current = (loc.input_value() or "").strip()
-            if is_placeholder(current):
+            if placeholders and is_placeholder(current):
                 current = ""  # generic "الحلقة N" filler, not a real translation
             if current and not force:
-                log.info("   TMDB page already has Arabic %s -> not touched", k)
+                log.info("   TMDB page already has %s %s -> not touched", lang, k)
                 continue
             to_fill[k] = value
         if not to_fill:

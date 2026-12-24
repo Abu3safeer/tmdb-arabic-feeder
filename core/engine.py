@@ -131,6 +131,7 @@ class Stop(Exception):
 BROWSER_DEAD = ("target closed", "has been closed", "browser closed", "connection closed", "crashed",
                 "target page, context or browser")
 RATE_BACKOFF = (30, 60, 120)
+MAX_INLINE_WAIT = 300
 
 
 class BrowserSession:
@@ -207,6 +208,7 @@ class Editor:
         self.deadline, self.on_save, self.max_episodes = deadline, on_save, max_episodes
         self.recycle_every, self.max_consecutive = recycle_every, max_consecutive
         self.rate_limited = False
+        self.retry_after = 0  # seconds TMDB asked us to wait (Retry-After of the last 429)
         self.rate_strikes = 0
         self.filled = self.failed = self.consecutive = self.attempted = self.skipped_api = 0
         self.since_recycle = 0
@@ -227,6 +229,8 @@ class Editor:
     def _on_resp(self, r):
         if r.status == 429 and "themoviedb.org" in r.url:
             self.rate_limited = True
+            ra = str(r.headers.get("retry-after") or "")
+            self.retry_after = max(self.retry_after, int(ra) if ra.isdigit() else 0)
 
     def _sleep(self, secs):
         time.sleep(secs)
@@ -245,9 +249,10 @@ class Editor:
 
     def _rate_backoff(self):
         self.rate_limited = False
-        if self.rate_strikes >= len(RATE_BACKOFF):
-            raise Stop("rate_limited")
-        wait = RATE_BACKOFF[self.rate_strikes]
+        if self.rate_strikes >= len(RATE_BACKOFF) or self.retry_after > MAX_INLINE_WAIT:
+            raise Stop("rate_limited")  # a long Retry-After is respected by the caller, not retried here
+        wait = max(RATE_BACKOFF[self.rate_strikes], self.retry_after)
+        self.retry_after = 0
         self.rate_strikes += 1
         log.warning("TMDB rate limit / challenge -> pausing %ds (strike %d/%d)", wait, self.rate_strikes, len(RATE_BACKOFF))
         self._sleep(wait)
@@ -262,6 +267,9 @@ class Editor:
             return False
         return not fields_to_fill(existing, p["fields"].get("name", ""), p["fields"].get("overview", ""))
 
+    def _apply(self, tv_id, p):
+        return tmdb_web.apply_edit(self.ctx, tv_id, p["s"], p["n"], p["fields"], self.lang, canon=p.get("canon"))
+
     def _edit(self, tv_id, p):
         """Returns (result_dict | None, error, permanent)."""
         err, relogins, attempt = None, 0, 0
@@ -269,7 +277,7 @@ class Editor:
             if self.rate_limited:
                 self._rate_backoff()
             try:
-                res = tmdb_web.apply_edit(self.ctx, tv_id, p["s"], p["n"], p["fields"], self.lang, canon=p.get("canon"))
+                res = self._apply(tv_id, p)
                 if self.rate_limited:  # saved, but TMDB started answering 429 -> slow down before the next one
                     self._rate_backoff()
                 else:
