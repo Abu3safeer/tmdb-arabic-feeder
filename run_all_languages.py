@@ -201,6 +201,7 @@ class Worker:
         self.pool = ThreadPoolExecutor(6)
         self.records, self.remote, self.saved_at = {}, st.Remote(), time.time()
         self.editor, self.samples, self.saves = None, [], Counter()
+        self.unread = Counter()  # source -> shows in a row that could not be read
         self.cfg = data.get("config") or {}
         self._nf = None
 
@@ -355,8 +356,13 @@ class Worker:
                 return "deadline"
             if self.editor:
                 self.editor.last_progress = time.time()  # reading a long show is not a hang
-            self.finish_record(self.show(item))
+            rec = self.show(item)
+            self.finish_record(rec)
             self.save()
+            src = item["source"]
+            self.unread[src] = self.unread[src] + 1 if rec["status"] == "error" else 0
+            if self.unread[src] >= 3:  # the source does not answer here: leave the other shows for the next run
+                return "source_unavailable"
         return "finished"
 
 
