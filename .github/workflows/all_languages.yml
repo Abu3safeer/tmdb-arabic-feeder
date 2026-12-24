@@ -1,0 +1,106 @@
+name: All languages (continuous)
+run-name: "All languages ${{ inputs.only && '(sample)' || '' }}"
+# Runs by itself: each run starts the next one while there is work and progress, and the schedule
+# starts it again after a failure, a pause requested by TMDB, or when new episodes/languages appear.
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: all-languages   # one run at a time; a second start waits
+  cancel-in-progress: false
+on:
+  schedule:
+    - cron: "17,47 * * * *"
+  workflow_dispatch:
+    inputs:
+      workers: { description: "Parallel workers (at most 17; the free plan allows 20 jobs)", default: "16" }
+      minutes: { description: "Minutes of work per run", default: "55" }
+      only: { description: "Sample: source:id,source:id (empty = everything)", default: "" }
+      languages: { description: "Sample: TMDB language codes (empty = all)", default: "" }
+      max_saves: { description: "Sample: stop each worker after this many saves (0 = no limit)", default: "0" }
+      dry_run: { description: "Read and compare only, write nothing", type: boolean, default: false }
+env:
+  PYTHONUNBUFFERED: "1"
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    outputs:
+      workers: ${{ steps.plan.outputs.workers }}
+      count: ${{ steps.plan.outputs.count }}
+    env:
+      TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - run: pip install -q -r requirements.txt
+      - name: Get the feeder state
+        run: bash scripts/state_branch.sh pull state-ml
+      - name: Choose the shows for this run
+        id: plan
+        run: python run_all_languages.py plan --state state-ml --workers "${{ inputs.workers || '16' }}" --only "${{ inputs.only }}" --out queue
+      - name: Save the feeder state
+        run: bash scripts/state_branch.sh push state-ml
+      - uses: actions/upload-artifact@v4
+        if: steps.plan.outputs.count != '0'
+        with: { name: queue, path: queue, retention-days: 1 }
+  work:
+    needs: plan
+    if: needs.plan.outputs.count != '0'
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      max-parallel: 17
+      matrix:
+        worker: ${{ fromJSON(needs.plan.outputs.workers) }}
+    env:
+      TMDB_USERNAME: ${{ secrets.TMDB_USERNAME }}
+      TMDB_PASSWORD: ${{ secrets.TMDB_PASSWORD }}
+      TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
+      GH_TOKEN: ${{ github.token }}
+      COMMIT_STATE: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - name: Install Python deps + Playwright Chromium
+        run: |
+          pip install -q -r requirements.txt
+          python -m playwright install --with-deps chromium
+      - uses: actions/download-artifact@v4
+        with: { name: queue, path: queue }
+      - name: Fill missing languages
+        run: |
+          python run_all_languages.py work --queue "queue/${{ matrix.worker }}.json" --worker "${{ matrix.worker }}" \
+            --minutes "${{ inputs.minutes || '55' }}" --languages "${{ inputs.languages }}" \
+            --max-saves "${{ inputs.max_saves || '0' }}" ${{ inputs.dry_run && '--dry-run' || '' }}
+  finish:
+    needs: [plan, work]
+    if: always() && needs.plan.outputs.count != '' && needs.plan.outputs.count != '0'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      GH_TOKEN: ${{ github.token }}
+      COMMIT_STATE: "1"
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - run: pip install -q -r requirements.txt
+      - run: bash scripts/state_branch.sh pull state-ml
+      - name: Merge what the workers did
+        id: finish
+        run: python run_all_languages.py finish --state state-ml
+      - run: bash scripts/state_branch.sh push state-ml
+      - name: Update the statistics page
+        run: |
+          python - <<'PY'
+          from core.gitsync import commit_state
+          commit_state("stats: all languages", ["docs/languages.json"])
+          PY
+      - name: Start the next run
+        if: steps.finish.outputs.again == 'true' && inputs.only == '' && !inputs.dry_run
+        run: gh workflow run all_languages.yml --repo "${{ github.repository }}" --ref main -f workers="${{ inputs.workers || '16' }}" -f minutes="${{ inputs.minutes || '55' }}"
