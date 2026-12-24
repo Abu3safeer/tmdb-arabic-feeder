@@ -13,7 +13,7 @@ on:
     - cron: "17,47 * * * *"
   workflow_dispatch:
     inputs:
-      workers: { description: "Parallel workers (at most 17; the free plan allows 20 jobs)", default: "16" }
+      workers: { description: "Parallel workers (at most 19; the free plan allows 20 jobs)", default: "19" }
       minutes: { description: "Minutes of work per run", default: "55" }
       only: { description: "Sample: source:id,source:id (empty = everything)", default: "" }
       languages: { description: "Sample: TMDB language codes (empty = all)", default: "" }
@@ -39,7 +39,7 @@ jobs:
         run: bash scripts/state_branch.sh pull state-ml
       - name: Choose the shows for this run
         id: plan
-        run: python run_all_languages.py plan --state state-ml --workers "${{ inputs.workers || '16' }}" --only "${{ inputs.only }}" --out queue
+        run: python run_all_languages.py plan --state state-ml --workers "${{ inputs.workers || '19' }}" --only "${{ inputs.only }}" --out queue
       - name: Save the feeder state
         run: bash scripts/state_branch.sh push state-ml
       - uses: actions/upload-artifact@v4
@@ -103,4 +103,4 @@ jobs:
           PY
       - name: Start the next run
         if: steps.finish.outputs.again == 'true' && inputs.only == '' && !inputs.dry_run
-        run: gh workflow run all_languages.yml --repo "${{ github.repository }}" --ref main -f workers="${{ inputs.workers || '16' }}" -f minutes="${{ inputs.minutes || '55' }}"
+        run: gh workflow run all_languages.yml --repo "${{ github.repository }}" --ref main -f workers="19" -f minutes="${{ inputs.minutes || '55' }}"
