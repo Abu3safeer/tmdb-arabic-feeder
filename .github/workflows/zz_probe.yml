@@ -5,7 +5,7 @@ jobs:
   p:
     runs-on: ubuntu-latest
     timeout-minutes: 25
-    strategy: { fail-fast: false, matrix: { k: [0, 1, 2, 3] } }
+    strategy: { fail-fast: false, matrix: { k: [0, 1, 2, 3, 4, 5, 6, 7] } }
     env: { K: "${{ matrix.k }}", PYTHONUNBUFFERED: "1" }
     steps:
       - uses: actions/checkout@v4
@@ -14,5 +14,5 @@ jobs:
       - run: pip install -q -r requirements.txt
       - run: python rp.py
       - uses: actions/upload-artifact@v4
-        if: matrix.k == 0
-        with: { name: avail, path: avail.json }
+        if: hashFiles('avail.json') != ''
+        with: { name: "avail-${{ matrix.k }}", path: avail.json }
