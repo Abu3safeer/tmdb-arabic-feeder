@@ -4,9 +4,7 @@ sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 import requests
 K = os.environ["TMDB_API_KEY"]
 g = lambda p, **q: requests.get("https://api.themoviedb.org/3" + p, params=dict(q, api_key=K, cb=time.time()), timeout=30).json()
-CASES = [("crunchyroll", "GRE50KV36", 73223, "it-IT", 2, range(1, 40)), ("crunchyroll", "GEXH3W29Z", None, "es-MX", 2, range(1, 13)),
-         ("netflix", "81087762", 88328, "nl-NL", 3, range(1, 17)), ("netflix", "81087762", 88328, "no-NO", 2, range(1, 17)),
-         ("netflix", "81087762", 88328, "he-IL", 2, range(1, 17)), ("netflix", "81087762", 88328, "tl-PH", 2, range(1, 17))]
+CASES = [("netflix", "81087762", 88328, c, n, range(1, 17)) for c, n in (("nl-NL", 3), ("no-NO", 2), ("he-IL", 2), ("tl-PH", 2))]
 FACTS = ["name", "original_name", "first_air_date", "last_air_date", "status", "type", "languages", "origin_country", "homepage", "number_of_episodes", "networks", "genres", "overview", "created_by"]
 def snap(tv, eps):
     out = {}
