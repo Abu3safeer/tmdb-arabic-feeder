@@ -38,6 +38,23 @@ class NothingLeftOut(unittest.TestCase):
         self.assertFalse(langs.looks_like("ja-JP", t))
         self.assertFalse(langs.looks_like("zh-CN", "\u305d\u308c\u306f\u6050\u6016\u306e\u4e16\u754c\u3067\u3059\u3002"))
 
+    def test_portuguese_summary_in_the_spanish_list(self):
+        pt = ("Setsuna e Towa contratam Moroha para ajudar a matar Zero. O trio rastreia Zero com sucesso, "
+              "mas Riku tente impedi-las.")
+        self.assertTrue(langs.wrong_language("es-MX", pt))
+        self.assertFalse(langs.wrong_language("pt-BR", pt))
+        self.assertFalse(langs.wrong_language("es-MX", "Shion y Ranga se enfrentan a Razul mientras Rimuru idea una forma de salvar a Chloe y Hinata."))
+
+    def test_sibling_answers_are_left_out_item_by_item(self):
+        br = {i: ("Titulo %d" % i, "resumo %d" % i) for i in range(12)}
+        pt = dict(br)
+        pt[3] = ("Titulo novo", "resumo de Portugal")
+        kept = langs._drop_sibling_answers(pt, br)
+        self.assertEqual({i: v for i, v in kept.items() if v[0] or v[1]}, {3: pt[3]})
+        for i in (4, 5, 6):  # adapted throughout: what is equal is right in both
+            pt[i] = ("Titulo %d" % i, "adaptado %d" % i)
+        self.assertEqual(langs._drop_sibling_answers(pt, br), pt)
+
     def test_title_that_lost_its_outer_quotes(self):
         self.assertEqual(langs.usable_title('El Santa negro" / "Coqueteo inverso" / "Intercambio'), '"El Santa negro" / "Coqueteo inverso" / "Intercambio"')
         for t in ('"A" / "B"', 'The "Big" One', '"Uno" y "Dos"', 'Say "yes" / "no" now'):

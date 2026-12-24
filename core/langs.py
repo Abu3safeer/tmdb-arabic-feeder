@@ -140,6 +140,35 @@ def looks_like(locale, text):
     return detect(text) in ACCEPT.get(b, {b})
 
 
+# Languages the detector tells apart surely enough to call a whole paragraph "in another language".
+# Close relatives (Galician, Aragonese, Extremaduran ...) are left out: it mistakes good Spanish for them.
+SURE = {"en", "es", "pt", "fr", "de", "it", "pl", "tr", "nl", "sv", "fi", "hu", "ro", "ru", "vi", "ar"}
+
+
+def wrong_language(locale, text):
+    """A single text the source stored under the wrong language (a Portuguese summary in the Spanish list).
+
+    Only when the whole text and both of its halves read as one and the same other language."""
+    if len(text) < 80 or looks_like(locale, text):
+        return False
+    words = text.split()
+    half = len(words) // 2
+    found = {detect(x) for x in (text, " ".join(words[:half]), " ".join(words[half:]))}
+    return len(found) == 1 and found <= SURE - ACCEPT.get(base(locale), {base(locale)})
+
+
+def _drop_sibling_answers(texts, twin):
+    """The source answers with the sibling language (pt-BR for pt-PT) for each item it does not have.
+
+    When nine of ten overviews are the sibling's, those items are such answers and not this language's text.
+    With fewer, equal texts are simply the same in both (an editor adapted only what differs)."""
+    have = [i for i, v in texts.items() if v[1]]
+    same = {i for i in have if twin.get(i, ("", ""))[1] == texts[i][1]}
+    if len(same) < 0.9 * len(have):
+        return texts
+    return {i: v if i not in same else ("" if v[0] == twin[i][0] else v[0], "") for i, v in texts.items()}
+
+
 def _titles_only(loc, texts, raw, detector):
     """Titles of a language that has translated titles but no overview of its own ({} when not sure).
 
@@ -205,6 +234,9 @@ def genuine_texts(raw, detector=looks_like):
         if any(all(out[m].get(i, ("", ""))[1] == o for i, o in own.items()) for m in twins):
             dropped[loc] = "copy of the sibling language"
             continue
+        for i, o in own.items():
+            if wrong_language(loc, o):
+                texts[i] = (texts[i][0], "")
         if loc != EN:  # single untranslated items inside a translated show
             for i, o in own.items():
                 if len(o) >= 80 and not detector(loc, o) and detector(EN, o):
@@ -212,6 +244,7 @@ def genuine_texts(raw, detector=looks_like):
         for i, (_, o) in texts.items():
             if o:
                 owner.setdefault((i, o), b)
-        keep = {i: v for i, v in texts.items() if v[0] or v[1]}
-        out[loc] = keep
+        for m in twins:
+            texts = _drop_sibling_answers(texts, out[m])
+        out[loc] = {i: v for i, v in texts.items() if v[0] or v[1]}
     return out, dropped

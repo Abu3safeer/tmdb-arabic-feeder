@@ -240,7 +240,12 @@ def apply_show_edit(context, tv, fields, lang):
     return _apply_at(context, tv, SHOW_EDIT_URL.format(tv=tv, lang=lang), fields, lang, placeholders=False)
 
 
-def _apply_at(context, tv, url, fields, lang, force=False, canon=None, placeholders=True):
+def replace_own_text(context, tv, s, e, field, written, correct, lang):
+    """Repair one field this feeder wrote. Only when the live text is still exactly what it wrote."""
+    return _apply_at(context, tv, edit_url(tv, s, e, lang), {field: correct}, lang, replace={field: written})
+
+
+def _apply_at(context, tv, url, fields, lang, force=False, canon=None, placeholders=True, replace=None):
     sels = field_selectors(lang)
     page = context.new_page()
     try:
@@ -282,6 +287,12 @@ def _apply_at(context, tv, url, fields, lang, force=False, canon=None, placehold
                 locked.append(k)
                 continue
             current = (loc.input_value() or "").strip()
+            if replace is not None:
+                if current != replace[k]:
+                    log.info("   TMDB %s %s is no longer the text we wrote -> not touched", lang, k)
+                    continue
+                to_fill[k] = value
+                continue
             if placeholders and is_placeholder(current):
                 current = ""  # generic "الحلقة N" filler, not a real translation
             if current and not force:
