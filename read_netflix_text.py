@@ -25,9 +25,13 @@ from run_all_languages import popularity
 from sources.netflix import NetflixClient, NetflixSource
 
 log = logging.getLogger("sync")
-WANTED = ("not_here",)
-KEEP = ("not_here", "partial", "error", "waiting")  # still needs its text
+KEEP = ("partial", "error", "waiting")  # still needs its text
 AUTH = ["-c", "credential.helper=", "-c", "credential.helper=!f() { echo username=x-access-token; echo password=$GITHUB_TOKEN; }; f"]
+
+
+def hidden(r):
+    """The runners cannot see this show (older records call that no_episodes)."""
+    return r["status"] == "not_here" or (r["status"] == "no_episodes" and r.get("rules", 1) < 3)
 
 
 def git(*a, **kw):
@@ -76,13 +80,12 @@ def round_(folder, window, batch):
     changed = 0
     for sid in sorted(have):
         r = recs.get("netflix:" + sid)
-        if r and r["status"] not in KEEP:
+        if r and r["status"] not in KEEP and not hidden(r):
             os.remove(os.path.join(nfdir, sid + ".json.gz"))
             have.discard(sid)
             changed += 1
     pop = popularity()
-    want = [k.split(":")[1] for k, r in recs.items() if k.startswith("netflix:") and k.split(":")[1] not in have
-            and (r["status"] in WANTED or r["status"] == "no_episodes" and r.get("rules", 1) < 3)]
+    want = [k.split(":")[1] for k, r in recs.items() if k.startswith("netflix:") and k.split(":")[1] not in have and hidden(r)]
     want.sort(key=lambda s: -pop.get("netflix:" + s, 0))
     log.info("read ahead: %d shows ready, %d more wanted", len(have), len(want))
     catalog = load_json(os.path.join(ROOT, "state", "netflix_catalog.json"), {}).get("shows") or {}
