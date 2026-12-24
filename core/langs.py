@@ -137,6 +137,9 @@ def looks_like(locale, text):
     b = base(locale)
     if b in SCRIPTS and _script_share(SCRIPTS[b], text) >= 0.5 and (b not in ("zh", "ja") or bool(KANA.search(text)) == (b == "ja")):
         return True
+    # Chinese with many Latin names (WWE, for one) is below that share, and the detector calls it "yue".
+    if b == "zh" and not KANA.search(text) and len(re.findall("[%s]" % SCRIPTS["zh"], text)) >= 4:
+        return True
     return detect(text) in ACCEPT.get(b, {b})
 
 
@@ -169,11 +172,35 @@ def _drop_sibling_answers(texts, twin):
     return {i: v if i not in same else ("" if v[0] == twin[i][0] else v[0], "") for i, v in texts.items()}
 
 
+def _changed_words(english, title):
+    """The words of a title that are not in the English title (a translated "Part 1" -> "1 часть")."""
+    import difflib
+    ew, tw = clean(english).split(), title.split()
+    out = []
+    for op, _, _, j1, j2 in difflib.SequenceMatcher(None, [w.casefold() for w in ew], [w.casefold() for w in tw]).get_opcodes():
+        if op != "equal":
+            out += tw[j1:j2]
+    return " ".join(out)
+
+
+# Words a source puts in titles of a language that has no overviews: "Part 1" -> "1. dio", "Pilot" -> "Rintis".
+# Short, so the detector does not recognise them; only words that are not English.
+TITLE_WORDS = {
+    "hr": {"dio", "epizoda", "epizode"}, "sr": {"deo", "epizoda"}, "bs": {"dio", "epizoda"},
+    "ms": {"bahagian", "rintis", "episod"}, "id": {"bagian"}, "tl": {"bahagi"}, "fil": {"bahagi"},
+    "sl": {"del"}, "cs": {"část"}, "sk": {"časť"}, "pl": {"część"}, "nl": {"deel"}, "de": {"teil"},
+    "da": {"del"}, "nb": {"del"}, "no": {"del"}, "sv": {"del"}, "fi": {"osa"}, "hu": {"rész"},
+    "ro": {"partea"}, "tr": {"kısım", "bölüm"}, "vi": {"phần"}, "it": {"parte"}, "es": {"parte"},
+    "pt": {"parte"}, "fr": {"partie"}, "ca": {"part"}, "et": {"osa"}, "lt": {"dalis"}, "lv": {"daļa"},
+}
+
+
 def _titles_only(loc, texts, raw, detector):
     """Titles of a language that has translated titles but no overview of its own ({} when not sure).
 
     The source answers with another language when it has nothing, so the titles must not be another
-    language's answer and must read as this language."""
+    language's answer and must read as this language. Often only a part of the title is translated
+    ("Style Queen: ...: Part 1" -> "...: 1 часть"), so what decides is the part that differs from English."""
     b = base(loc)
     titles = {i: t for i, (t, _) in texts.items() if t}
     others = {}
@@ -186,10 +213,28 @@ def _titles_only(loc, texts, raw, detector):
         return {}
     chars = SCRIPTS.get(b) or SHARED_SCRIPTS.get(b)
     if chars:
-        own = {i: t for i, t in own.items() if _script_share(chars, t) >= 0.5}
-    sample = "\n".join(list(own.values())[:40])
-    enough = len(own) >= 1 if b in SCRIPTS else len(own) >= 3 and len(sample) >= 40
-    return own if enough and detector(loc, sample) else {}
+        own = {i: t for i, t in own.items() if re.search("[%s]" % chars, t)}
+    if not own:
+        return {}
+    en = raw.get(EN) or {}
+    changed = {i: _changed_words((en.get(i) or ("", ""))[0], t) or t for i, t in own.items()}
+    if chars:  # the translated part itself must be in this script, not only a name elsewhere in the title
+        own = {i: t for i, t in own.items() if re.search("[%s]" % chars, changed[i])}
+        if not own:
+            return {}
+    sample = "\n".join(changed[i] for i in list(own)[:40])
+    letters = sum(1 for c in sample if unicodedata.category(c)[0] in "LM")
+    if chars:
+        return own if letters >= 3 else {}
+    whole = "\n".join(list(own.values())[:40])
+    if len(own) >= 3 and len(whole) >= 40 and detector(loc, whole):
+        return own
+    if letters >= 6 and detector(loc, sample):
+        return own
+    words = [w.strip("()[]{}.,:;!?\"'").casefold() for w in sample.split()]
+    words = [w for w in words if w and not w.isdigit()]
+    known = TITLE_WORDS.get(b, set())
+    return own if words and known and sum(w in known for w in words) * 2 >= len(words) else {}
 
 
 def genuine_texts(raw, detector=looks_like):

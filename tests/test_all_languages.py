@@ -372,3 +372,27 @@ class Unattended(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class PartlyTranslatedTitles(unittest.TestCase):
+    def test_chinese_with_many_latin_names(self):
+        t = "Becky Lynch tries \u8a66\u5716\u6311\u64a5 The Judgment Day \u6210\u54e1\uff0c\u6700\u5f8c\u5728\u83ef\u76db\u9813\u7279\u5340\u8207 Roxanne Perez \u5c0d\u6c7a\u3002"
+        self.assertTrue(langs.looks_like("zh-TW", t))
+        self.assertFalse(langs.looks_like("zh-CN", "\u305d\u308c\u306f\u6050\u6016\u306e\u4e16\u754c\u3067\u3059\u3002"))
+
+    def test_titles_only_partly_translated(self):
+        en = {"a": ("Pilot", "English overview of the pilot episode here."),
+              "b": ("The Queen's Battle: Part 1", "English overview of the second one here."),
+              "c": ("The Queen's Battle: Part 2", "English overview of the third one here."),
+              "d": ("Home", "English overview of the fourth one here.")}
+        ru = {"a": ("Пилотный эпизод", en["a"][1]), "b": ("The Queen's Battle: 1 часть", en["b"][1]),
+              "c": ("The Queen's Battle: 2 часть", en["c"][1]), "d": ("Home", en["d"][1])}
+        hr = {"a": ("Pilot epizoda", en["a"][1]), "b": ("The Queen's Battle: 1. dio", en["b"][1]),
+              "c": ("The Queen's Battle: 2. dio", en["c"][1]), "d": ("Home", en["d"][1])}
+        ar = {"a": ("الحلقة التجريبية", "وصف عربي للحلقة الأولى هنا مكتوب بالعربية."), "b": en["b"], "c": en["c"], "d": en["d"]}
+        texts, dropped = langs.genuine_texts({"xx-XX": ar, "en-US": en, "ar-SA": ar, "ru-RU": ru, "hr-HR": hr,
+                                              "sk-SK": ar, "bg-BG": ar})
+        self.assertEqual(texts["ru-RU"]["b"], ("The Queen's Battle: 1 часть", ""))
+        self.assertIn("hr-HR", texts)
+        self.assertNotIn("sk-SK", texts)
+        self.assertNotIn("bg-BG", texts)
