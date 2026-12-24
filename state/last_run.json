@@ -1,17 +1,11 @@
 {
-  "started_at": "2026-12-23T20:23:11+00:00",
+  "started_at": "2026-12-24T03:42:56+00:00",
   "plans": [
     "plans/cr_missed/part1.json",
     "plans/cr_missed/part2.json"
   ],
-  "state": "stopped_rate_limited",
-  "filled": 1392,
+  "state": "logged_in",
+  "filled": 0,
   "failed": 0,
-  "total": 1649,
-  "last": {
-    "episode": "S1E210",
-    "result": "filled",
-    "at": "2026-12-23T23:40:58+00:00"
-  },
-  "finished_at": "2026-12-23T23:44:38+00:00"
+  "total": 164
 }
