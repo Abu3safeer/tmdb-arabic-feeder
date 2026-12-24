@@ -154,6 +154,16 @@ class Unattended(unittest.TestCase):
         lots = ral.split(q, 3, 60)
         self.assertEqual(sorted(x["id"] for lot in lots for x in lot), sorted(x["id"] for x in q))
 
+    def test_unread_shows_do_not_wait_behind_the_whole_catalog(self):
+        err = {"status": "error", "next_check": "2026-01-01", "checked_at": "2026-01-01"}
+        shows = {"crunchyroll:e": dict(err, filled=0), "crunchyroll:half": dict(err, filled=5),
+                 "crunchyroll:later": dict(err, next_check="2026-02-01")}
+        pop = {"crunchyroll:e": 9, "crunchyroll:new": 5}
+        q = ral.build_queue({"new": {}, "e": {}, "half": {}, "later": {}}, {}, shows, {}, pop, "2026-01-10")
+        self.assertEqual([x["id"] for x in q], ["crunchyroll:half", "crunchyroll:e", "crunchyroll:new"])
+        self.assertLess(ral.next_check({"status": "error", "errors": 1}), st.after(hours=2))
+        self.assertGreater(ral.next_check({"status": "error", "errors": 2}), st.after(hours=11))
+
     def test_long_retry_after_stops_at_once(self):
         ed = Editor(None, {"episodes": {}}, state_writer=lambda s: None)
         ed._sleep = mock.Mock()

@@ -104,9 +104,9 @@ def build_queue(cr_series, nf_shows, shows, fresh, pop, now):
                 continue
             if newer or (rec.get("status") == "done" and rec.get("airing")):
                 rank = 0
-            elif rec.get("status") == "partial":
+            elif rec.get("status") == "partial" or (rec.get("status") == "error" and rec.get("filled")):
                 rank = 1
-            elif not rec:
+            elif not rec or rec.get("status") == "error":  # never read so far: its turn is with the new shows
                 rank = 2
             else:
                 rank = 3
@@ -186,7 +186,8 @@ def next_check(rec):
     if rec["status"] == "waiting":
         return st.after(hours=12)
     if rec["status"] == "error":
-        return st.after(hours=min(6 * rec.get("errors", 1), 168))
+        errors = rec.get("errors", 1)  # the first time it is usually a short network failure
+        return st.after(hours=1 if errors < 2 else min(6 * errors, 168))
     if rec["status"] in ("unmatched", "no_episodes"):
         return st.after(days=21)
     if rec.get("failed"):
