@@ -11,6 +11,29 @@ from core.engine import BrowserSession, Editor, Stop
 yes = lambda loc, text: True  # noqa: E731
 
 
+class ShortNetworkFailures(unittest.TestCase):
+    def test_timeouts_are_tried_again(self):
+        import requests
+        from unittest import mock
+        import build_all_crunchyroll_plans as cr
+        from core import tmdb_api
+        ok = mock.Mock(status_code=200, headers={})
+        ok.json.return_value = {"data": [1]}
+        for mod, call in ((cr, lambda: self._cr(cr).get("/x")), (tmdb_api, lambda: tmdb_api.TMDB("k", pause=0).get("/x"))):
+            with mock.patch.object(mod.time, "sleep"), \
+                    mock.patch.object(requests.Session, "request", side_effect=[requests.ReadTimeout("t"), requests.ConnectionError("c"), ok]):
+                self.assertEqual(call(), {"data": [1]})
+            with mock.patch.object(mod.time, "sleep"), \
+                    mock.patch.object(requests.Session, "request", side_effect=requests.ReadTimeout("t")):
+                self.assertRaises(requests.ReadTimeout, call)
+
+    @staticmethod
+    def _cr(cr):
+        c = cr.CR()
+        c.tok, c.t = "token", cr.time.time()
+        return c
+
+
 class Genuine(unittest.TestCase):
     def run_it(self, raw, detector=yes):
         return langs.genuine_texts(raw, detector)

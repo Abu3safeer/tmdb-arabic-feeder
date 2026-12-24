@@ -93,12 +93,23 @@ class CR:
         self.s.headers["User-Agent"] = UA
         self.tok, self.t = None, 0
 
+    def _send(self, method, url, **kw):
+        """One request. A dropped connection or a timeout is tried again on a new connection."""
+        for wait in (3, 10, 30, None):
+            try:
+                return self.s.request(method, url, timeout=30, **kw)
+            except (requests.ConnectionError, requests.Timeout):
+                if wait is None:
+                    raise
+                self.s.close()  # drops the pooled connections; the session stays usable
+                time.sleep(wait)
+
     def login(self):
         import base64
         import uuid
         basic = base64.b64encode(b"cr_web:").decode()
         for i in range(6):
-            r = self.s.post(BASE + "/auth/v1/token", timeout=30, headers={"Authorization": "Basic " + basic},
+            r = self._send("POST", BASE + "/auth/v1/token", headers={"Authorization": "Basic " + basic},
                             data={"grant_type": "client_id", "device_id": str(uuid.uuid4()), "device_type": "Chrome on Windows"})
             if r.status_code == 200:
                 self.tok, self.t = r.json()["access_token"], time.time()
@@ -110,7 +121,7 @@ class CR:
         for i in range(7):
             if not self.tok or time.time() - self.t > 240:
                 self.login()
-            r = self.s.get(BASE + path, params=params, timeout=30, headers={"Authorization": "Bearer " + self.tok})
+            r = self._send("GET", BASE + path, params=params, headers={"Authorization": "Bearer " + self.tok})
             if r.status_code == 401:
                 self.tok = None
                 continue

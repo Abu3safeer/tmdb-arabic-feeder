@@ -35,7 +35,14 @@ class TMDB:
             return self._cache[ck]
         p, h = self._auth(params)
         for attempt in range(4):
-            r = self.s.get(API + path, params=p, headers=h, timeout=30)
+            try:
+                r = self.s.get(API + path, params=p, headers=h, timeout=30)
+            except (requests.ConnectionError, requests.Timeout):
+                if attempt == 3:
+                    raise
+                self.s.close()  # new connection for the next try
+                time.sleep(3 * (attempt + 1))
+                continue
             if r.status_code == 429:
                 time.sleep(int(r.headers.get("Retry-After", "3")) + 1)
                 continue
