@@ -15,6 +15,12 @@ class Genuine(unittest.TestCase):
     def run_it(self, raw, detector=yes):
         return langs.genuine_texts(raw, detector)
 
+    def test_mark_typed_at_the_wrong_end_of_right_to_left_text(self):
+        self.assertEqual(langs.clean("!هجوم مضاد! معركة جديدة"), "هجوم مضاد! معركة جديدة!")
+        self.assertEqual(langs.clean(".נער יוצא לדרך"), "נער יוצא לדרך.")
+        for same in ("هجوم مضاد!", "...ثم عاد", "!هجوم!", "¡Hola!", ".hack"):
+            self.assertEqual(langs.clean(same), same)
+
     def test_fallbacks_are_never_kept(self):
         en = {"1": ("The Battle Begins", "Asta trains with Nacht and the Magic Knights.")}
         ar = {"1": ("بداية المعركة", "يتدرب أستا مع ناخت وفرسان السحر في القاعة.")}

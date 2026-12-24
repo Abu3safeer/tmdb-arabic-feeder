@@ -34,6 +34,8 @@ ACCEPT = {
 INVISIBLE = re.compile("[\u200b\u200e\u200f\u202a-\u202e\u2060\u2066-\u2069\ufeff]")
 URL = re.compile(r"https?://|www\.\S", re.I)
 LEAD_TAG = re.compile(r"^\s*\[[^\]\n]{2,60}\]\s*")  # "[Polski lektor dostepny] ..." (dub notice)
+# "!نص" typed for a player that draws right-to-left text left-to-right: the mark belongs at the end.
+MOVED_MARK = re.compile(r"^([!?\u061f.])(?=[\u0590-\u06ff])([^\n]*[\w\u0590-\u05c7\u064b-\u0652\"'\u00bb)])$")
 EPISODE_WORDS = {
     "episode", "episodes", "ep", "e", "chapter", "part", "folge", "teil", "kapitel", "episodio", "capitulo",
     "capítulo", "episódio", "épisode", "chapitre", "partie", "odcinek", "część", "aflevering", "afsnit", "avsnitt",
@@ -77,6 +79,7 @@ def clean(text, overview=False):
     if overview:
         t = LEAD_TAG.sub("", t)
     t = "\n".join(re.sub(r"[ \t]+", " ", ln).strip() for ln in t.split("\n"))
+    t = "\n".join(MOVED_MARK.sub(r"\2\1", ln) for ln in t.split("\n"))
     t = re.sub(r"\n{3,}", "\n\n", t).strip()
     return "" if URL.search(t) else t
 
