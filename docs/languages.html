@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>كل اللغات — متابعة تغذية TMDB</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav class="srcnav" aria-label="المصدر">
+  <a href="index.html">كرانشي رول</a>
+  <a href="netflix.html">نتفلكس</a>
+  <a href="languages.html" class="on" aria-current="page">كل اللغات</a>
+</nav>
+<header class="top">
+  <div>
+    <h1>تغذية TMDB بكل اللغات</h1>
+    <div class="sub">آخر تحديث: <b id="updated">…</b> <span class="muted">(توقيت الرياض)</span> <span id="qstate" class="pill"></span></div>
+  </div>
+  <nav class="links"><a href="https://github.com/Abu3safeer/tmdb-arabic-feeder/actions/workflows/all_languages.yml" target="_blank" rel="noopener">التشغيلات</a></nav>
+</header>
+<main>
+  <section class="progress card">
+    <div class="ptitle"><span>الأعمال التي فُحصت</span><b id="pct">0%</b></div>
+    <div class="bar big"><i id="pbar" style="width:0%"></i></div>
+  </section>
+  <section class="kpis" id="kpis"></section>
+  <h2>عدد الأعمال التي وُجد لها نص بكل لغة</h2>
+  <section class="kpis" id="langs"></section>
+  <h2>آخر الأعمال</h2>
+  <section class="rows" id="recent"></section>
+</main>
+<script>
+const $ = id => document.getElementById(id), n = x => Number(x || 0).toLocaleString("en");
+const names = new Intl.DisplayNames("ar", {type: "language"});
+const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text !== undefined) e.textContent = text; return e; };
+const kpi = (box, value, label, cls) => { const d = el("div", "kpi " + (cls || "")); d.append(el("b", "", n(value)), el("span", "", label)); box.append(d); };
+async function load() {
+  const d = await (await fetch("languages.json?t=" + Date.now())).json(), s = d.states || {};
+  const date = x => new Date(x).toLocaleString("ar-u-nu-latn", {timeZone: "Asia/Riyadh", dateStyle: "medium", timeStyle: "short"});
+  $("updated").textContent = date(d.updated_at);
+  $("qstate").textContent = d.waiting_until ? "متوقف مؤقتاً بطلب من TMDB حتى " + date(d.waiting_until) : "يعمل تلقائياً";
+  const p = d.shows_total ? Math.min(100, 100 * d.shows_checked / d.shows_total) : 0;
+  $("pct").textContent = p.toFixed(1) + "%"; $("pbar").style.width = p + "%";
+  for (const id of ["kpis", "langs", "recent"]) $(id).replaceChildren();
+  kpi($("kpis"), d.saves, "عملية حفظ", "ok"); kpi($("kpis"), s.done, "أعمال مكتملة", "ok"); kpi($("kpis"), s.partial, "قيد التعبئة", "ac");
+  kpi($("kpis"), s.unmatched, "بدون مطابقة مؤكدة", "warn"); kpi($("kpis"), s.waiting, "تنتظر كرانشي رول"); kpi($("kpis"), d.failed, "تعذّر حفظها", "bad");
+  for (const [code, count] of Object.entries(d.languages || {})) { let t = code; try { t = names.of(code); } catch (e) {} kpi($("langs"), count, t + " · " + code); }
+  for (const r of d.recent || []) {
+    const row = el("div", "row"), name = el("div", "name"), a = el("a", "", r.name);
+    a.href = "https://www.themoviedb.org/tv/" + r.tv; a.target = "_blank"; a.rel = "noopener";
+    name.append(a, el("small", "", r.source === "netflix" ? "نتفلكس" : "كرانشي رول"));
+    row.append(name, el("div", "muted", "حُفظ " + n(r.filled) + (r.left ? " · بقي " + n(r.left) : "")), el("div", "muted", date(r.checked_at)));
+    $("recent").append(row);
+  }
+}
+load().catch(() => { $("updated").textContent = "لا توجد بيانات بعد"; });
+setInterval(() => load().catch(() => {}), 300000);
+</script>
+</body>
+</html>

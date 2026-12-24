@@ -11,14 +11,16 @@ Normalized episode shape (same as sources/crunchyroll.py):
   {"season_number", "episode_number", "episode_label", "season_title",
    "title", "description", "air_date", "is_special", "title_en", "netflix_id"}
 """
+import http.client
 import http.cookiejar
 import json
 import logging
 import re
 import threading
 import time
-import urllib.error
 import urllib.request
+
+import requests
 
 log = logging.getLogger("sync")
 
@@ -27,6 +29,7 @@ UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like
       "Chrome/131.0.0.0 Safari/537.36")
 SEASONS_QID = "b1213a1e-19d0-42e6-aeed-7a29d855346c"
 EPISODES_QID = "314df063-5a11-4b60-87d5-765ea6e3fc91"
+TITLE_QID = "eb2fd9da-b94d-40d2-b470-a04c7b93fca7"  # the query of the public title page
 
 
 class NetflixError(Exception):
@@ -41,6 +44,10 @@ class NetflixClient:
         self.timeout = timeout
         self.jar = http.cookiejar.CookieJar()
         self.opener = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(self.jar))
+        # Kept-alive connections: hundreds of new TLS connections in a minute make Netflix drop them all.
+        self.session = requests.Session()
+        self.session.mount("https://", requests.adapters.HTTPAdapter(pool_connections=4, pool_maxsize=6))
+        self._pace_lock, self._next_call = threading.Lock(), 0.0
         self._warm_lock = threading.Lock()
         self._warmed = False
         self.warm_id = warm_id
@@ -48,14 +55,40 @@ class NetflixClient:
     def _get(self, url, lang="ar-SA,ar;q=0.9"):
         req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Language": lang,
                                                    "Accept": "text/html,application/xhtml+xml"})
-        with self.opener.open(req, timeout=self.timeout) as r:
-            return r.read().decode("utf-8", "replace")
+        body = b""
+        for attempt in range(3):  # Netflix sometimes closes the connection before the end of the page
+            try:
+                with self.opener.open(req, timeout=self.timeout) as r:
+                    return r.read().decode("utf-8", "replace")
+            except http.client.IncompleteRead as e:
+                body = max(body, e.partial, key=len)
+                time.sleep(attempt + 1)
+            except (OSError, http.client.HTTPException):  # timeout, reset, HTTP 5xx
+                if attempt == 2:
+                    raise
+                time.sleep(5 * (attempt + 1))
+        return body.decode("utf-8", "replace")  # cookies and nearly the whole page are there
+
+    def _pace(self, gap=0.12):
+        with self._pace_lock:
+            at = max(time.time(), self._next_call)
+            self._next_call = at + gap
+        time.sleep(max(0, at - time.time()))
 
     def warm(self, title_id=None):
         with self._warm_lock:
             if self._warmed and not title_id:
                 return
-            self._get("https://www.netflix.com/%s/title/%s" % (self.country, title_id or self.warm_id))
+            # robots.txt sets the same visitor cookies as a 1 MB title page
+            url = "https://www.netflix.com/" + ("%s/title/%s" % (self.country, title_id) if title_id else "robots.txt")
+            for attempt in range(4):
+                try:
+                    self.session.get(url, headers={"User-Agent": UA, "Accept-Language": "ar-SA,ar;q=0.9"}, timeout=self.timeout)
+                    break
+                except requests.RequestException as e:
+                    if attempt == 3:
+                        raise NetflixError("not reachable: %r" % e)
+                    time.sleep((5, 30, 90)[attempt])
             self._warmed = True
 
     def page(self, path, lang="ar-SA,ar;q=0.9"):
@@ -68,20 +101,22 @@ class NetflixClient:
                    "Origin": "https://www.netflix.com", "Referer": "https://www.netflix.com/",
                    "Accept-Language": locale, "x-netflix-user-locale": locale}
         last = None
-        for attempt in range(4):
+        for attempt in range(5):
+            self._pace()
             try:
-                req = urllib.request.Request(GRAPHQL, data=body, headers=headers, method="POST")
-                with self.opener.open(req, timeout=self.timeout) as r:
-                    return json.loads(r.read().decode("utf-8"))
-            except urllib.error.HTTPError as e:
+                r = self.session.post(GRAPHQL, data=body, headers=headers, timeout=self.timeout)
+                if r.status_code == 200:
+                    return r.json()
+                last = "HTTP %s" % r.status_code
+                if r.status_code not in (429, 500, 502, 503, 504):
+                    raise NetflixError(last)
+                ra = str(r.headers.get("Retry-After") or "")
+                if ra.isdigit() and int(ra) > 120:
+                    break  # the show is tried again hours later
+                time.sleep(max(int(ra) if ra.isdigit() else 0, 3 * (attempt + 1) ** 2))
+            except (requests.RequestException, ValueError) as e:
                 last = e
-                if e.code in (429, 500, 502, 503, 504):
-                    time.sleep(3 * (attempt + 1) ** 2)
-                    continue
-                raise NetflixError("HTTP %s" % e.code)
-            except Exception as e:  # noqa: BLE001
-                last = e
-                time.sleep(2 * (attempt + 1))
+                time.sleep((2, 15, 45, 90, 0)[attempt])  # refused connections need a real pause
         raise NetflixError("graphql kept failing: %r" % last)
 
     # ------------------------------------------------------------------ queries
@@ -103,6 +138,24 @@ class NetflixClient:
         vids = (data.get("data") or {}).get("videos") or []
         edges = ((vids[0] or {}).get("episodes") or {}).get("edges") if vids else None
         return [e["node"] for e in (edges or []) if e and e.get("node")]
+
+    def show_text(self, show_id, locale):
+        """(title, synopsis) of the show itself in one locale; ("", "") when Netflix has none."""
+        i = int(show_id)
+        payload = {"operationName": "LodpTitleAndPlansPageQuery",
+                   "variables": {"videoId": i, "titleId": "Video:%d" % i, "opaqueImageFormat": "JPG",
+                                 "transparentImageFormat": "PNG", "thumbnailVideoId": i,
+                                 "hasValidThumbnailVideoId": False, "useBakedInPlayThumbnail": False,
+                                 "useFromWatchSupplements": False, "isModernizedSignup": False},
+                   "extensions": {"persistedQuery": {"id": TITLE_QID, "version": 102}}}
+        for v in (self.graphql(payload, locale).get("data") or {}).get("videos") or []:
+            if v and str(v.get("videoId")) == str(i):
+                return (v.get("title") or "").strip(), (v.get("shortSynopsis") or "").strip()
+        return "", ""
+
+    @staticmethod
+    def episode_text(node):
+        return (node.get("title") or "").strip(), _synopsis(node).strip()
 
 
 def season_list(video):

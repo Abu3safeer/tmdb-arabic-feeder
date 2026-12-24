@@ -1,7 +1,38 @@
 # tmdb-arabic-feeder
 
-Feeds **Arabic (ar-SA) episode titles and overviews** into TMDB from official sources
-(Crunchyroll now, Netflix next). Separate from the rusumi site.
+Feeds TMDB with the titles and overviews that Crunchyroll and Netflix themselves publish, in **every
+language they provide**. It started with Arabic; the sections after the next one describe those tools.
+
+## All languages (runs by itself)
+
+`all_languages.yml` → `run_all_languages.py`. For every show of both catalogs:
+
+1. **Read** the show and its episodes in every candidate locale (`core/langs.py`), straight from the source.
+   Both sources silently answer in another language when they have no text, so a language only counts when
+   its overviews differ from English, from the source's default answer and from every other language, and a
+   local language detector agrees. Text equal to the English title, "Episode 5"-style titles and cut-off text
+   are left out. **Nothing is ever translated**; a language without source text stays empty.
+2. **Match** episodes to TMDB with the same verified rules as below (air date, number, English title).
+3. **Compare** with TMDB's live translations and keep only fields that are completely empty.
+4. **Save** through the edit form. The live form is read right before each save, so text that someone added
+   meanwhile is never overwritten (the API alone is not enough: it can be ~8 hours behind). Each save is read back. Locked fields are skipped.
+
+Crunchyroll goes first; Netflix then fills what is still empty on the same show. Arabic show-level text is
+excluded in `config/all_languages.json` because it is written separately.
+
+**Unattended operation**
+- Up to 16 workers for 55 minutes, then the run merges the results and starts the next one.
+- The half-hourly schedule restarts it after a failure or a run without progress.
+- Every visit compares source and TMDB again, so a stopped run resumes without duplicates or losses.
+- New episodes on Crunchyroll are picked up at the next run; airing shows are rechecked every 3 days, others every
+  45 (this also finds newly added languages); failures after 5 days, unmatched shows after 21.
+  New Crunchyroll series are added daily, new Netflix series weekly (`netflix_catalog.yml`).
+- When TMDB answers 429 with a waiting time, **all** workers stop and nothing starts before that time is over.
+- State is on the branch `multilang-state` (one commit, replaced each run). Statistics: `docs/languages.html`.
+
+To stop it: disable the workflow in the Actions tab. To look at one show without writing:
+`python run_all_languages.py look --only netflix:81087762`.
+A show without a confirmed match can be mapped by hand in `data/show_overrides.json` (Crunchyroll).
 
 ## How it works: map first, then fill
 1. `build_plan.py` compares the Crunchyroll episode list with TMDB (air date ±2 days + English title

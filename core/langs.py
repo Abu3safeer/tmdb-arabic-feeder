@@ -1,0 +1,156 @@
+"""Languages: source locale -> TMDB language, and "is this really text in that language?".
+
+Neither Crunchyroll nor Netflix says "not translated". They silently answer with another language
+(English, the visitor's country default, or a sibling language). genuine_texts() keeps only text the
+source really has in the requested language; everything else is left alone. Nothing is ever translated.
+"""
+import re
+import unicodedata
+
+DEFAULT = "xx-XX"  # not a real locale: shows what the source answers when it has nothing
+EN = "en-US"
+
+# Candidate locales. They are only candidates: what a show really has is decided per show, from its text.
+# Order matters for text returned under two locales: the first one owns it.
+CRUNCHYROLL_LOCALES = [
+    "en-US", "ar-SA", "de-DE", "es-419", "es-ES", "fr-FR", "it-IT", "pt-BR", "pt-PT", "ru-RU", "pl-PL",
+    "ja-JP", "ko-KR", "zh-TW", "zh-CN", "zh-HK", "th-TH", "vi-VN", "id-ID", "ms-MY", "hi-IN", "ta-IN",
+    "te-IN", "tr-TR", "ca-ES"]
+NETFLIX_LOCALES = [
+    "en-US", "ar-SA", "de-DE", "es-ES", "es-MX", "fr-FR", "fr-CA", "it-IT", "pt-BR", "pt-PT", "ja-JP",
+    "ko-KR", "zh-TW", "zh-CN", "zh-HK", "ru-RU", "uk-UA", "pl-PL", "tr-TR", "nl-NL", "sv-SE", "da-DK",
+    "nb-NO", "fi-FI", "cs-CZ", "hu-HU", "ro-RO", "hr-HR", "el-GR", "he-IL", "th-TH", "vi-VN", "id-ID",
+    "ms-MY", "fil-PH", "hi-IN", "ta-IN", "te-IN", "bg-BG", "sk-SK", "ca-ES", "eu-ES", "gl-ES", "sr-RS"]
+TMDB_CODE = {"es-419": "es-MX", "fil-PH": "tl-PH", "nb-NO": "no-NO"}  # all other codes are the same
+# TMDB knows two codes for Norwegian: text under either one counts as already present.
+ALIASES = {"no-NO": ("nb-NO",), "nb-NO": ("no-NO",)}
+
+# What the language detector may answer for a base language (close relatives are not told apart reliably).
+ACCEPT = {
+    "id": {"id", "ms", "jv"}, "ms": {"ms", "id"}, "nb": {"no", "nb", "nn", "da"}, "no": {"no", "nb", "nn", "da"},
+    "da": {"da", "no", "nb", "nn"}, "hr": {"hr", "bs", "sr", "sl"}, "sr": {"sr", "hr", "bs", "mk"},
+    "fil": {"tl"}, "tl": {"tl"}, "gl": {"gl", "pt"}, "hi": {"hi", "mr", "ne"}, "sk": {"sk", "cs"}, "cs": {"cs", "sk"}}
+
+INVISIBLE = re.compile("[\u200b\u200e\u200f\u202a-\u202e\u2060\u2066-\u2069\ufeff]")
+URL = re.compile(r"https?://|www\.\S", re.I)
+LEAD_TAG = re.compile(r"^\s*\[[^\]\n]{2,60}\]\s*")  # "[Polski lektor dostepny] ..." (dub notice)
+EPISODE_WORDS = {
+    "episode", "episodes", "ep", "e", "chapter", "part", "folge", "teil", "kapitel", "episodio", "capitulo",
+    "capítulo", "episódio", "épisode", "chapitre", "partie", "odcinek", "część", "aflevering", "afsnit", "avsnitt",
+    "del", "jakso", "osa", "díl", "epizoda", "epizód", "rész", "episodul", "επεισόδιο", "פרק", "эпизод", "серия",
+    "епізод", "серія", "эпизоды", "bölüm", "tập", "ตอน", "ตอนที่", "episod", "एपिसोड", "भाग", "அத்தியாயம்", "எபிசோட்",
+    "ఎపిసోడ్", "エピソード", "第話", "話", "第回", "第集", "第话", "集", "第", "화", "제화", "회", "에피소드", "الحلقة", "حلقة",
+    "الحلقةرقم", "episodi", "epizoda", "епизод", "епизода", "epizóda", "capítol", "kapitulua", "atala"}
+
+
+def tmdb_code(locale):
+    return TMDB_CODE.get(locale, locale)
+
+
+def base(locale):
+    return locale.split("-")[0]
+
+
+def _without_number(text):
+    t = unicodedata.normalize("NFC", text or "").lower()
+    return "".join(c for c in t if not c.isdigit() and not c.isspace() and unicodedata.category(c)[0] not in "PSC")
+
+
+def episode_word(text):
+    """'episode' for 'Episode 3', '集' for '第 1 集' ...; '' when the text is anything else."""
+    if not re.search(r"\d", text or ""):
+        return ""
+    rest = _without_number(text)
+    return rest if rest in EPISODE_WORDS else ""
+
+
+def is_generic(text):
+    """True for an episode number or bare punctuation instead of a title, in any language."""
+    if not re.search(r"\w", text or ""):
+        return True
+    return bool(re.search(r"\d", text)) and (not _without_number(text) or bool(episode_word(text)))
+
+
+def clean(text, overview=False):
+    t = unicodedata.normalize("NFC", str(text or ""))
+    t = INVISIBLE.sub("", t).replace("\r\n", "\n").replace("\r", "\n")
+    if overview:
+        t = LEAD_TAG.sub("", t)
+    t = "\n".join(re.sub(r"[ \t]+", " ", ln).strip() for ln in t.split("\n"))
+    t = re.sub(r"\n{3,}", "\n\n", t).strip()
+    return "" if URL.search(t) else t
+
+
+def usable_title(text):
+    t = clean(text).replace("\n", " ")
+    return "" if is_generic(t) or len(t) > 250 else t
+
+
+CJK = re.compile(r"[\u3040-\u30ff\u3400-\u9fff\uac00-\ud7af]")
+
+
+def usable_overview(text, title=""):
+    t = clean(text, overview=True)
+    if len(t) < (8 if CJK.search(t) else 20) or t == clean(title):
+        return ""
+    if 380 <= len(t) <= 402 and t.endswith(("...", "…")):
+        return ""  # Crunchyroll cuts its search-engine text at ~395 characters
+    return t
+
+
+def detect(text):
+    import py3langid
+    return py3langid.classify(text)[0]
+
+
+def looks_like(locale, text):
+    b = base(locale)
+    return detect(text) in ACCEPT.get(b, {b})
+
+
+def genuine_texts(raw, detector=looks_like):
+    """raw = {locale: {item_id: (title, overview)}}; must contain EN and DEFAULT when available.
+
+    Returns ({locale: {item_id: (title, overview)}}, {locale: reason it was dropped}).
+    A language counts as provided only when at least one overview is really its own."""
+    en, default = raw.get(EN) or {}, raw.get(DEFAULT) or {}
+    out, dropped, owner = {}, {}, {}
+    for loc, items in raw.items():
+        if loc == DEFAULT:
+            continue
+        b, texts = base(loc), {}
+        same_as_default = bool(default) and all(items.get(i) == v for i, v in default.items())
+        for i, (title, ov) in items.items():
+            t, o = usable_title(title), usable_overview(ov, title)
+            en_t, en_o = en.get(i) or ("", "")
+            de_t, de_o = default.get(i) or ("", "")
+            if loc != EN:
+                if o and (o == usable_overview(en_o, en_t)):
+                    o = ""
+                if t and t.casefold() == clean(en_t).casefold():
+                    t = ""  # the source answers the English title when it has none
+            if o and owner.get((i, o), b) != b:
+                o = ""  # same text already belongs to another language
+            texts[i] = (t, o)
+        own = {i: o for i, (_, o) in texts.items() if o}
+        if not own:
+            dropped[loc] = "no text of its own"
+            continue
+        sample = "\n".join(list(own.values())[:12])[:4000]
+        if not detector(loc, sample):
+            dropped[loc] = "same as the default answer" if same_as_default else "text is in another language"
+            continue
+        twins = [m for m in out if base(m) == b]
+        if any(all(out[m].get(i, ("", ""))[1] == o for i, o in own.items()) for m in twins):
+            dropped[loc] = "copy of the sibling language"
+            continue
+        if loc != EN:  # single untranslated items inside a translated show
+            for i, o in own.items():
+                if len(o) >= 80 and not detector(loc, o) and detector(EN, o):
+                    texts[i] = (texts[i][0], "")
+        for i, (_, o) in texts.items():
+            if o:
+                owner.setdefault((i, o), b)
+        keep = {i: v for i, v in texts.items() if v[0] or v[1]}
+        out[loc] = keep
+    return out, dropped

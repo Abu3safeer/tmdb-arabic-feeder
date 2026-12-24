@@ -262,16 +262,9 @@ def candidates(rec, nf):
     return out[:4]
 
 
-def plan_one(src, rec, cr_tvs, cr_keys):
-    sid = rec["show_id"]
+def resolve_show(rec, nf, nf_eps):
+    """Find the TMDB show and the episode mapping we are sure about. Returns (result | None, tried)."""
     name = rec.get("name_en") or ""
-    nf = netflix_show(src, sid)
-    if not nf or not nf.get("seasons"):
-        return {"status": "no_episodes", "show_id": sid, "name_en": name}
-    nf_eps = flatten(nf)
-    ar_ok = sum(1 for e in nf_eps if usable_title(e["title"]) or usable_overview(e["description"]))
-    if not ar_ok:
-        return {"status": "no_arabic", "show_id": sid, "name_en": name, "episodes": len(nf_eps)}
     tried = []
     for tv_id, how in candidates(rec, nf):
         tv, tm_eps = tmdb_structure(tv_id)
@@ -297,10 +290,28 @@ def plan_one(src, rec, cr_tvs, cr_keys):
                 tried.append({"tmdb_tv": tv_id, "how": how, "name": tv.get("name"), "name_sim": round(sim, 2),
                               "why": "ambiguous name (%d TMDB shows) and generic episode titles" % len(same)})
                 continue
-        if tv_id in cr_tvs:
-            return {"status": "crunchyroll_priority", "show_id": sid, "name_en": name, "tmdb_tv": tv_id,
-                    "tmdb_name": tv.get("name")}
-        return build_plan(sid, name, nf, tv, method, pairs, verification, how, sim, cr_keys)
+        return {"tv": tv, "tv_id": tv_id, "method": method, "pairs": pairs, "verification": verification,
+                "how": how, "sim": sim}, tried
+    return None, tried
+
+
+def plan_one(src, rec, cr_tvs, cr_keys):
+    sid = rec["show_id"]
+    name = rec.get("name_en") or ""
+    nf = netflix_show(src, sid)
+    if not nf or not nf.get("seasons"):
+        return {"status": "no_episodes", "show_id": sid, "name_en": name}
+    nf_eps = flatten(nf)
+    ar_ok = sum(1 for e in nf_eps if usable_title(e["title"]) or usable_overview(e["description"]))
+    if not ar_ok:
+        return {"status": "no_arabic", "show_id": sid, "name_en": name, "episodes": len(nf_eps)}
+    found, tried = resolve_show(rec, nf, nf_eps)
+    if found:
+        if found["tv_id"] in cr_tvs:
+            return {"status": "crunchyroll_priority", "show_id": sid, "name_en": name, "tmdb_tv": found["tv_id"],
+                    "tmdb_name": found["tv"].get("name")}
+        return build_plan(sid, name, nf, found["tv"], found["method"], found["pairs"], found["verification"],
+                          found["how"], found["sim"], cr_keys)
     return {"status": "unmatched", "show_id": sid, "name_en": name, "episodes": len(nf_eps), "tried": tried,
             "netflix_url": "https://www.netflix.com/sa/title/%s" % sid}
 
