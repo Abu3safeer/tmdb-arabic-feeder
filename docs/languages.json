@@ -1,78 +1,474 @@
 {
  "failed": 83,
  "languages": {
-  "ar-SA": 960,
-  "cs-CZ": 122,
-  "da-DK": 125,
-  "de-DE": 931,
-  "el-GR": 126,
-  "en-US": 965,
-  "es-ES": 522,
-  "es-MX": 948,
-  "fi-FI": 125,
-  "fr-CA": 125,
-  "fr-FR": 946,
-  "he-IL": 128,
-  "hi-IN": 133,
-  "hr-HR": 113,
-  "hu-HU": 121,
-  "id-ID": 136,
-  "it-IT": 822,
-  "ja-JP": 132,
-  "ko-KR": 251,
-  "ms-MY": 117,
-  "nl-NL": 128,
-  "no-NO": 125,
-  "pl-PL": 207,
-  "pt-BR": 934,
-  "pt-PT": 178,
-  "ro-RO": 125,
-  "ru-RU": 806,
-  "sv-SE": 125,
-  "th-TH": 455,
-  "tl-PH": 54,
-  "tr-TR": 132,
-  "uk-UA": 115,
-  "vi-VN": 132,
-  "zh-CN": 130,
-  "zh-HK": 39,
-  "zh-TW": 390
+  "ar-SA": 992,
+  "cs-CZ": 129,
+  "da-DK": 132,
+  "de-DE": 961,
+  "el-GR": 134,
+  "en-US": 996,
+  "es-ES": 540,
+  "es-MX": 978,
+  "fi-FI": 132,
+  "fr-CA": 132,
+  "fr-FR": 976,
+  "he-IL": 135,
+  "hi-IN": 139,
+  "hr-HR": 120,
+  "hu-HU": 128,
+  "id-ID": 143,
+  "it-IT": 850,
+  "ja-JP": 140,
+  "ko-KR": 265,
+  "ms-MY": 124,
+  "nl-NL": 136,
+  "no-NO": 132,
+  "pl-PL": 216,
+  "pt-BR": 965,
+  "pt-PT": 186,
+  "ro-RO": 132,
+  "ru-RU": 832,
+  "sv-SE": 132,
+  "th-TH": 471,
+  "tl-PH": 58,
+  "tr-TR": 140,
+  "uk-UA": 121,
+  "vi-VN": 139,
+  "zh-CN": 137,
+  "zh-HK": 41,
+  "zh-TW": 404
  },
  "recent": [
   {
-   "checked_at": "2026-12-25T07:30:02+00:00",
-   "filled": 1931,
-   "left": 246,
+   "checked_at": "2026-12-25T08:02:46+00:00",
+   "filled": 1015,
+   "left": 877,
+   "name": "Trailer Park Boys",
+   "source": "netflix",
+   "status": "partial",
+   "tv": 3796
+  },
+  {
+   "checked_at": "2026-12-25T08:02:43+00:00",
+   "filled": 1280,
+   "left": 258,
+   "name": "The Thundermans",
+   "source": "netflix",
+   "status": "partial",
+   "tv": 58981
+  },
+  {
+   "checked_at": "2026-12-25T08:02:37+00:00",
+   "filled": 125,
+   "left": 986,
+   "name": "Pursuit of Jade",
+   "source": "netflix",
+   "status": "partial",
+   "tv": 279388
+  },
+  {
+   "checked_at": "2026-12-25T08:02:34+00:00",
+   "filled": 2156,
+   "left": 21,
    "name": "Everwood",
    "source": "netflix",
    "status": "partial",
    "tv": 1950
   },
   {
-   "checked_at": "2026-12-25T07:29:36+00:00",
-   "filled": 808,
-   "left": 112,
-   "name": "Fast & Furious Spy Racers",
+   "checked_at": "2026-12-25T08:02:31+00:00",
+   "filled": 1509,
+   "left": 537,
+   "name": "Comedians in Cars Getting Coffee",
    "source": "netflix",
    "status": "partial",
+   "tv": 59717
+  },
+  {
+   "checked_at": "2026-12-25T08:02:30+00:00",
+   "filled": 8,
+   "left": 6,
+   "name": "Leviathan: The Last Defense",
+   "source": "crunchyroll",
+   "status": "partial",
+   "tv": 51476
+  },
+  {
+   "checked_at": "2026-12-25T08:02:27+00:00",
+   "filled": 200,
+   "left": 763,
+   "name": "Southland",
+   "source": "netflix",
+   "status": "partial",
+   "tv": 17611
+  },
+  {
+   "checked_at": "2026-12-25T08:02:26+00:00",
+   "filled": 345,
+   "left": 1603,
+   "name": "The Smurfs",
+   "source": "netflix",
+   "status": "partial",
+   "tv": 123591
+  },
+  {
+   "checked_at": "2026-12-25T08:02:24+00:00",
+   "filled": 7,
+   "left": 52,
+   "name": "Last Period: the journey to the end of the despair",
+   "source": "crunchyroll",
+   "status": "partial",
+   "tv": 78481
+  },
+  {
+   "checked_at": "2026-12-25T08:02:23+00:00",
+   "filled": 15,
+   "left": 34,
+   "name": "How to Keep a Mummy",
+   "source": "crunchyroll",
+   "status": "partial",
+   "tv": 76132
+  },
+  {
+   "checked_at": "2026-12-25T08:02:21+00:00",
+   "filled": 172,
+   "left": 57,
+   "name": "The Piano Forest",
+   "source": "netflix",
+   "status": "partial",
+   "tv": 78471
+  },
+  {
+   "checked_at": "2026-12-25T08:02:19+00:00",
+   "filled": 191,
+   "left": 322,
+   "name": "The Sinner",
+   "source": "netflix",
+   "status": "partial",
+   "tv": 39852
+  },
+  {
+   "checked_at": "2026-12-25T08:02:19+00:00",
+   "filled": 171,
+   "left": 499,
+   "name": "Jurassic World Camp Cretaceous",
+   "source": "netflix",
+   "status": "partial",
+   "tv": 93741
+  },
+  {
+   "checked_at": "2026-12-25T08:02:16+00:00",
+   "filled": 610,
+   "left": 494,
+   "name": "Fauda",
+   "source": "netflix",
+   "status": "partial",
+   "tv": 69557
+  },
+  {
+   "checked_at": "2026-12-25T08:02:12+00:00",
+   "filled": 3,
+   "left": 22,
+   "name": "KERORO☆",
+   "source": "crunchyroll",
+   "status": "partial",
+   "tv": 308977
+  },
+  {
+   "checked_at": "2026-12-25T08:02:05+00:00",
+   "filled": 188,
+   "left": 527,
+   "name": "BAKI",
+   "source": "netflix",
+   "status": "partial",
+   "tv": 80623
+  },
+  {
+   "checked_at": "2026-12-25T08:02:04+00:00",
+   "filled": 994,
+   "left": 289,
+   "name": "Virgin River",
+   "source": "netflix",
+   "status": "partial",
+   "tv": 88324
+  },
+  {
+   "checked_at": "2026-12-25T08:02:02+00:00",
+   "filled": 241,
+   "left": 88,
+   "name": "Weak Hero",
+   "source": "netflix",
+   "status": "partial",
+   "tv": 200709
+  },
+  {
+   "checked_at": "2026-12-25T08:01:48+00:00",
+   "filled": 92,
+   "left": 0,
+   "name": "Uncle's Obsession with Cute Things",
+   "source": "crunchyroll",
+   "status": "done",
+   "tv": 330505
+  },
+  {
+   "checked_at": "2026-12-25T08:01:30+00:00",
+   "filled": 920,
+   "left": 0,
+   "name": "Fast & Furious Spy Racers",
+   "source": "netflix",
+   "status": "done",
    "tv": 95594
   },
   {
-   "checked_at": "2026-12-25T07:29:17+00:00",
-   "filled": 502,
-   "left": 77,
-   "name": "Atypical",
+   "checked_at": "2026-12-25T08:01:24+00:00",
+   "filled": 82,
+   "left": 0,
+   "name": "Comical Psychosomatic Medicine",
+   "source": "crunchyroll",
+   "status": "done",
+   "tv": 74251
+  },
+  {
+   "checked_at": "2026-12-25T08:00:17+00:00",
+   "filled": 64,
+   "left": 0,
+   "name": "Samurai Warriors",
+   "source": "crunchyroll",
+   "status": "done",
+   "tv": 80474
+  },
+  {
+   "checked_at": "2026-12-25T07:58:12+00:00",
+   "filled": 128,
+   "left": 803,
+   "name": "Power Book II: Ghost",
    "source": "netflix",
    "status": "partial",
+   "tv": 97890
+  },
+  {
+   "checked_at": "2026-12-25T07:51:25+00:00",
+   "filled": 638,
+   "left": 0,
+   "name": "Never Have I Ever",
+   "source": "netflix",
+   "status": "done",
+   "tv": 100883
+  },
+  {
+   "checked_at": "2026-12-25T07:49:57+00:00",
+   "filled": 62,
+   "left": 0,
+   "name": "Atlanta",
+   "source": "netflix",
+   "status": "done",
+   "tv": 65495
+  },
+  {
+   "checked_at": "2026-12-25T07:49:52+00:00",
+   "filled": 579,
+   "left": 0,
+   "name": "Atypical",
+   "source": "netflix",
+   "status": "done",
    "tv": 71578
   },
   {
-   "checked_at": "2026-12-25T07:29:11+00:00",
+   "checked_at": "2026-12-25T07:47:16+00:00",
    "filled": 48,
-   "left": 1,
+   "left": 0,
+   "name": "I Want to Escape from Princess Lessons",
+   "source": "crunchyroll",
+   "status": "done",
+   "tv": 261311
+  },
+  {
+   "checked_at": "2026-12-25T07:45:40+00:00",
+   "filled": 73,
+   "left": 0,
+   "name": "Sekko Boys",
+   "source": "crunchyroll",
+   "status": "done",
+   "tv": 65774
+  },
+  {
+   "checked_at": "2026-12-25T07:41:17+00:00",
+   "filled": 55,
+   "left": 0,
+   "name": "The World's Strongest Rearguard",
+   "source": "crunchyroll",
+   "status": "done",
+   "tv": 300267
+  },
+  {
+   "checked_at": "2026-12-25T07:41:01+00:00",
+   "filled": 73,
+   "left": 0,
+   "name": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!",
+   "source": "crunchyroll",
+   "status": "done",
+   "tv": 283692
+  },
+  {
+   "checked_at": "2026-12-25T07:40:16+00:00",
+   "filled": 61,
+   "left": 0,
+   "name": "The Oblivious Saint Can't Contain Her Power",
+   "source": "crunchyroll",
+   "status": "done",
+   "tv": 296436
+  },
+  {
+   "checked_at": "2026-12-25T07:40:05+00:00",
+   "filled": 76,
+   "left": 0,
+   "name": "MEBIUS DUST",
+   "source": "crunchyroll",
+   "status": "done",
+   "tv": 98865
+  },
+  {
+   "checked_at": "2026-12-25T07:39:14+00:00",
+   "filled": 29,
+   "left": 0,
+   "name": "BARTENDER Glass of God",
+   "source": "crunchyroll",
+   "status": "done",
+   "tv": 225168
+  },
+  {
+   "checked_at": "2026-12-25T07:38:34+00:00",
+   "filled": 48,
+   "left": 0,
+   "name": "Ulysses: Jeanne d'Arc and the Alchemist Knight",
+   "source": "crunchyroll",
+   "status": "done",
+   "tv": 82737
+  },
+  {
+   "checked_at": "2026-12-25T07:38:19+00:00",
+   "filled": 47,
+   "left": 0,
+   "name": "Cinderella Nine",
+   "source": "crunchyroll",
+   "status": "done",
+   "tv": 87465
+  },
+  {
+   "checked_at": "2026-12-25T07:38:15+00:00",
+   "filled": 35,
+   "left": 0,
+   "name": "Legend of Mana -The Teardrop Crystal-",
+   "source": "crunchyroll",
+   "status": "done",
+   "tv": 128237
+  },
+  {
+   "checked_at": "2026-12-25T07:37:37+00:00",
+   "filled": 38,
+   "left": 0,
+   "name": "I'm a Noble on the Brink of Ruin, So I Might as Well Try Mastering Magic",
+   "source": "crunchyroll",
+   "status": "done",
+   "tv": 261301
+  },
+  {
+   "checked_at": "2026-12-25T07:36:22+00:00",
+   "filled": 33,
+   "left": 0,
+   "name": "Double Decker! Doug & Kirill",
+   "source": "crunchyroll",
+   "status": "done",
+   "tv": 82046
+  },
+  {
+   "checked_at": "2026-12-25T07:35:52+00:00",
+   "filled": 28,
+   "left": 0,
+   "name": "My Friend's Little Sister Has It In for Me!",
+   "source": "crunchyroll",
+   "status": "done",
+   "tv": 117879
+  },
+  {
+   "checked_at": "2026-12-25T07:35:33+00:00",
+   "filled": 26,
+   "left": 0,
+   "name": "Snack Basue",
+   "source": "crunchyroll",
+   "status": "done",
+   "tv": 236930
+  },
+  {
+   "checked_at": "2026-12-25T07:35:27+00:00",
+   "filled": 26,
+   "left": 0,
+   "name": "My Status as an Assassin Obviously Exceeds the Hero's",
+   "source": "crunchyroll",
+   "status": "done",
+   "tv": 284644
+  },
+  {
+   "checked_at": "2026-12-25T07:35:10+00:00",
+   "filled": 22,
+   "left": 0,
+   "name": "Girly Air Force",
+   "source": "crunchyroll",
+   "status": "done",
+   "tv": 83102
+  },
+  {
+   "checked_at": "2026-12-25T07:34:21+00:00",
+   "filled": 36,
+   "left": 0,
+   "name": "The Great Cleric",
+   "source": "crunchyroll",
+   "status": "done",
+   "tv": 220779
+  },
+  {
+   "checked_at": "2026-12-25T07:33:39+00:00",
+   "filled": 2,
+   "left": 0,
+   "name": "Survival Game Club",
+   "source": "crunchyroll",
+   "status": "done",
+   "tv": 61424
+  },
+  {
+   "checked_at": "2026-12-25T07:33:36+00:00",
+   "filled": 12,
+   "left": 0,
+   "name": "Ningen Fushin: Adventurers Who Don't Believe in Humanity Will Save the World",
+   "source": "crunchyroll",
+   "status": "done",
+   "tv": 131366
+  },
+  {
+   "checked_at": "2026-12-25T07:33:17+00:00",
+   "filled": 1948,
+   "left": 0,
+   "name": "Dynasty",
+   "source": "netflix",
+   "status": "done",
+   "tv": 72002
+  },
+  {
+   "checked_at": "2026-12-25T07:32:55+00:00",
+   "filled": 194,
+   "left": 0,
+   "name": "PreCure Splash Star",
+   "source": "crunchyroll",
+   "status": "done",
+   "tv": 36324
+  },
+  {
+   "checked_at": "2026-12-25T07:32:12+00:00",
+   "filled": 49,
+   "left": 0,
    "name": "Komori-san Can't Decline!",
    "source": "crunchyroll",
-   "status": "partial",
+   "status": "done",
    "tv": 75431
   },
   {
@@ -103,33 +499,6 @@
    "tv": 64092
   },
   {
-   "checked_at": "2026-12-25T07:28:52+00:00",
-   "filled": 16,
-   "left": 313,
-   "name": "Weak Hero",
-   "source": "netflix",
-   "status": "partial",
-   "tv": 200709
-  },
-  {
-   "checked_at": "2026-12-25T07:28:50+00:00",
-   "filled": 17,
-   "left": 59,
-   "name": "MEBIUS DUST",
-   "source": "crunchyroll",
-   "status": "partial",
-   "tv": 98865
-  },
-  {
-   "checked_at": "2026-12-25T07:28:42+00:00",
-   "filled": 781,
-   "left": 502,
-   "name": "Virgin River",
-   "source": "netflix",
-   "status": "partial",
-   "tv": 88324
-  },
-  {
    "checked_at": "2026-12-25T07:28:41+00:00",
    "filled": 75,
    "left": 365,
@@ -137,69 +506,6 @@
    "source": "netflix",
    "status": "partial",
    "tv": 86957
-  },
-  {
-   "checked_at": "2026-12-25T07:28:40+00:00",
-   "filled": 1338,
-   "left": 708,
-   "name": "Comedians in Cars Getting Coffee",
-   "source": "netflix",
-   "status": "partial",
-   "tv": 59717
-  },
-  {
-   "checked_at": "2026-12-25T07:28:40+00:00",
-   "filled": 366,
-   "left": 738,
-   "name": "Fauda",
-   "source": "netflix",
-   "status": "partial",
-   "tv": 69557
-  },
-  {
-   "checked_at": "2026-12-25T07:28:39+00:00",
-   "filled": 1940,
-   "left": 8,
-   "name": "Dynasty",
-   "source": "netflix",
-   "status": "partial",
-   "tv": 72002
-  },
-  {
-   "checked_at": "2026-12-25T07:28:39+00:00",
-   "filled": 1062,
-   "left": 476,
-   "name": "The Thundermans",
-   "source": "netflix",
-   "status": "partial",
-   "tv": 58981
-  },
-  {
-   "checked_at": "2026-12-25T07:28:38+00:00",
-   "filled": 832,
-   "left": 1060,
-   "name": "Trailer Park Boys",
-   "source": "netflix",
-   "status": "partial",
-   "tv": 3796
-  },
-  {
-   "checked_at": "2026-12-25T07:28:38+00:00",
-   "filled": 18,
-   "left": 18,
-   "name": "The Great Cleric",
-   "source": "crunchyroll",
-   "status": "partial",
-   "tv": 220779
-  },
-  {
-   "checked_at": "2026-12-25T07:28:35+00:00",
-   "filled": 531,
-   "left": 107,
-   "name": "Never Have I Ever",
-   "source": "netflix",
-   "status": "partial",
-   "tv": 100883
   },
   {
    "checked_at": "2026-12-25T07:28:35+00:00",
@@ -272,326 +578,20 @@
    "source": "crunchyroll",
    "status": "done",
    "tv": 286404
-  },
-  {
-   "checked_at": "2026-12-25T07:18:55+00:00",
-   "filled": 6421,
-   "left": 0,
-   "name": "ER",
-   "source": "netflix",
-   "status": "done",
-   "tv": 4588
-  },
-  {
-   "checked_at": "2026-12-25T07:18:19+00:00",
-   "filled": 162,
-   "left": 0,
-   "name": "Nyanbo!",
-   "source": "crunchyroll",
-   "status": "done",
-   "tv": 68061
-  },
-  {
-   "checked_at": "2026-12-25T07:16:11+00:00",
-   "filled": 30,
-   "left": 0,
-   "name": "Gekidol",
-   "source": "crunchyroll",
-   "status": "done",
-   "tv": 110207
-  },
-  {
-   "checked_at": "2026-12-25T07:15:06+00:00",
-   "filled": 13,
-   "left": 0,
-   "name": "My Unique Skill Makes Me OP Even at Level 1",
-   "source": "crunchyroll",
-   "status": "done",
-   "tv": 201363
-  },
-  {
-   "checked_at": "2026-12-25T07:13:31+00:00",
-   "filled": 75,
-   "left": 0,
-   "name": "The Daily Life of a Part-time Torturer",
-   "source": "crunchyroll",
-   "status": "done",
-   "tv": 305163
-  },
-  {
-   "checked_at": "2026-12-25T07:13:16+00:00",
-   "filled": 36,
-   "left": 0,
-   "name": "Miss Kuroitsu From the Monster Development Department",
-   "source": "crunchyroll",
-   "status": "done",
-   "tv": 128826
-  },
-  {
-   "checked_at": "2026-12-25T07:11:56+00:00",
-   "filled": 44,
-   "left": 0,
-   "name": "Magical Girl Spec-Ops Asuka",
-   "source": "crunchyroll",
-   "status": "done",
-   "tv": 83104
-  },
-  {
-   "checked_at": "2026-12-25T07:10:23+00:00",
-   "filled": 40,
-   "left": 0,
-   "name": "LBX Girls",
-   "source": "crunchyroll",
-   "status": "done",
-   "tv": 104155
-  },
-  {
-   "checked_at": "2026-12-25T07:08:16+00:00",
-   "filled": 33,
-   "left": 0,
-   "name": "The Case Book of Arne",
-   "source": "crunchyroll",
-   "status": "done",
-   "tv": 276110
-  },
-  {
-   "checked_at": "2026-12-25T07:05:37+00:00",
-   "filled": 41,
-   "left": 0,
-   "name": "The Warrior Princess and the Barbaric King",
-   "source": "crunchyroll",
-   "status": "done",
-   "tv": 273467
-  },
-  {
-   "checked_at": "2026-12-25T07:04:03+00:00",
-   "filled": 523,
-   "left": 0,
-   "name": "Alchemy of Souls",
-   "source": "netflix",
-   "status": "done",
-   "tv": 135157
-  },
-  {
-   "checked_at": "2026-12-25T07:03:46+00:00",
-   "filled": 65,
-   "left": 0,
-   "name": "Li'l Miss Vampire Can't Suck Right",
-   "source": "crunchyroll",
-   "status": "done",
-   "tv": 283689
-  },
-  {
-   "checked_at": "2026-12-25T07:02:40+00:00",
-   "filled": 230,
-   "left": 0,
-   "name": "Sweet Magnolias",
-   "source": "netflix",
-   "status": "done",
-   "tv": 102904
-  },
-  {
-   "checked_at": "2026-12-25T06:59:56+00:00",
-   "filled": 443,
-   "left": 0,
-   "name": "Borgen",
-   "source": "netflix",
-   "status": "done",
-   "tv": 42445
-  },
-  {
-   "checked_at": "2026-12-25T06:56:18+00:00",
-   "filled": 39,
-   "left": 0,
-   "name": "Xuan Yuan Sword Luminary",
-   "source": "crunchyroll",
-   "status": "done",
-   "tv": 82692
-  },
-  {
-   "checked_at": "2026-12-25T06:54:47+00:00",
-   "filled": 36,
-   "left": 0,
-   "name": "The Stories of Girls Who Couldn't Be Magicians",
-   "source": "crunchyroll",
-   "status": "done",
-   "tv": 99088
-  },
-  {
-   "checked_at": "2026-12-25T06:51:13+00:00",
-   "filled": 33,
-   "left": 0,
-   "name": "A Girl & Her Guard Dog",
-   "source": "crunchyroll",
-   "status": "done",
-   "tv": 212053
-  },
-  {
-   "checked_at": "2026-12-25T06:49:47+00:00",
-   "filled": 24,
-   "left": 0,
-   "name": "Island",
-   "source": "crunchyroll",
-   "status": "done",
-   "tv": 80535
-  },
-  {
-   "checked_at": "2026-12-25T06:48:17+00:00",
-   "filled": 65,
-   "left": 0,
-   "name": "Even a Replica Can Fall in Love",
-   "source": "crunchyroll",
-   "status": "done",
-   "tv": 284568
-  },
-  {
-   "checked_at": "2026-12-25T06:46:46+00:00",
-   "filled": 127,
-   "left": null,
-   "name": "Sunshine through the Rain",
-   "source": "netflix",
-   "status": "not_here",
-   "tv": 307853
-  },
-  {
-   "checked_at": "2026-12-25T06:46:46+00:00",
-   "filled": 36,
-   "left": 0,
-   "name": "Fairy Ranmaru",
-   "source": "crunchyroll",
-   "status": "done",
-   "tv": 116224
-  },
-  {
-   "checked_at": "2026-12-25T06:46:12+00:00",
-   "filled": 68,
-   "left": 0,
-   "name": "Oedo Fire Slayer -The Legend of Phoenix-",
-   "source": "crunchyroll",
-   "status": "done",
-   "tv": 284969
-  },
-  {
-   "checked_at": "2026-12-25T06:45:27+00:00",
-   "filled": 185,
-   "left": null,
-   "name": "The Smurfs",
-   "source": "netflix",
-   "status": "not_here",
-   "tv": 123591
-  },
-  {
-   "checked_at": "2026-12-25T06:45:27+00:00",
-   "filled": 80,
-   "left": 0,
-   "name": "DARK MOON: THE BLOOD ALTAR",
-   "source": "crunchyroll",
-   "status": "done",
-   "tv": 271609
-  },
-  {
-   "checked_at": "2026-12-25T06:45:20+00:00",
-   "filled": 54,
-   "left": 0,
-   "name": "Pardon the Intrusion, I'm Home!",
-   "source": "crunchyroll",
-   "status": "done",
-   "tv": 306790
-  },
-  {
-   "checked_at": "2026-12-25T06:43:15+00:00",
-   "filled": 50,
-   "left": 0,
-   "name": "Tesla Note",
-   "source": "crunchyroll",
-   "status": "done",
-   "tv": 122626
-  },
-  {
-   "checked_at": "2026-12-25T06:42:55+00:00",
-   "filled": 29,
-   "left": 0,
-   "name": "Ganbare Doukichan",
-   "source": "crunchyroll",
-   "status": "done",
-   "tv": 131168
-  },
-  {
-   "checked_at": "2026-12-25T06:42:03+00:00",
-   "filled": 68,
-   "left": 0,
-   "name": "The Insipid Prince's Furtive Grab for the Throne",
-   "source": "crunchyroll",
-   "status": "done",
-   "tv": 284581
-  },
-  {
-   "checked_at": "2026-12-25T06:41:58+00:00",
-   "filled": 61,
-   "left": 0,
-   "name": "The Invisible Man and His Soon-to-Be Wife",
-   "source": "crunchyroll",
-   "status": "done",
-   "tv": 278271
-  },
-  {
-   "checked_at": "2026-12-25T06:40:30+00:00",
-   "filled": 26,
-   "left": 0,
-   "name": "YOHANE THE PARHELION -SUNSHINE in the MIRROR",
-   "source": "crunchyroll",
-   "status": "done",
-   "tv": 204849
-  },
-  {
-   "checked_at": "2026-12-25T06:39:36+00:00",
-   "filled": 39,
-   "left": 0,
-   "name": "Yotsuiro Biyori",
-   "source": "crunchyroll",
-   "status": "done",
-   "tv": 77415
-  },
-  {
-   "checked_at": "2026-12-25T06:39:10+00:00",
-   "filled": 37,
-   "left": 0,
-   "name": "Dahlia in Bloom: Crafting a Fresh Start with Magical Tools",
-   "source": "crunchyroll",
-   "status": "done",
-   "tv": 233523
-  },
-  {
-   "checked_at": "2026-12-25T06:38:57+00:00",
-   "filled": 35,
-   "left": 0,
-   "name": "Dramatical Murder",
-   "source": "crunchyroll",
-   "status": "done",
-   "tv": 61438
-  },
-  {
-   "checked_at": "2026-12-25T06:37:58+00:00",
-   "filled": 32,
-   "left": 0,
-   "name": "The Legend of Heroes: Trails of Cold Steel - Northern War",
-   "source": "crunchyroll",
-   "status": "done",
-   "tv": 120470
   }
  ],
- "saves": 171276,
- "shows_checked": 993,
+ "saves": 175461,
+ "shows_checked": 1017,
  "shows_total": 5127,
  "states": {
-  "done": 942,
+  "done": 972,
   "error": 1,
   "no_episodes": 2,
-  "not_here": 21,
-  "partial": 23,
+  "not_here": 12,
+  "partial": 26,
   "unmatched": 3,
   "waiting": 1
  },
- "updated_at": "2026-12-25T07:30:29+00:00",
- "waiting_until": null
+ "updated_at": "2026-12-25T08:03:13+00:00",
+ "waiting_until": "2026-12-25T08:38:36+00:00"
 }
