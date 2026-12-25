@@ -1,88 +1,484 @@
 {
  "failed": 94,
  "languages": {
-  "ar-SA": 1244,
-  "cs-CZ": 207,
-  "da-DK": 211,
-  "de-DE": 1275,
-  "el-GR": 213,
-  "en-US": 1422,
-  "es-ES": 697,
-  "es-MX": 1333,
-  "fi-FI": 212,
-  "fr-CA": 214,
-  "fr-FR": 1312,
-  "he-IL": 214,
-  "hi-IN": 206,
-  "hr-HR": 188,
-  "hu-HU": 207,
-  "id-ID": 226,
-  "it-IT": 1101,
-  "ja-JP": 222,
-  "ko-KR": 368,
-  "ms-MY": 197,
-  "nl-NL": 217,
-  "no-NO": 211,
-  "pl-PL": 306,
-  "pt-BR": 1301,
-  "pt-PT": 297,
-  "ro-RO": 211,
-  "ru-RU": 1059,
-  "sv-SE": 211,
-  "th-TH": 601,
-  "tl-PH": 112,
-  "tr-TR": 223,
-  "uk-UA": 187,
-  "vi-VN": 222,
-  "zh-CN": 220,
-  "zh-HK": 69,
-  "zh-TW": 519
+  "ar-SA": 1260,
+  "cs-CZ": 217,
+  "da-DK": 220,
+  "de-DE": 1302,
+  "el-GR": 223,
+  "en-US": 1464,
+  "es-ES": 713,
+  "es-MX": 1365,
+  "fi-FI": 221,
+  "fr-CA": 223,
+  "fr-FR": 1337,
+  "he-IL": 224,
+  "hi-IN": 214,
+  "hr-HR": 196,
+  "hu-HU": 217,
+  "id-ID": 236,
+  "it-IT": 1118,
+  "ja-JP": 232,
+  "ko-KR": 379,
+  "ms-MY": 206,
+  "nl-NL": 226,
+  "no-NO": 220,
+  "pl-PL": 318,
+  "pt-BR": 1332,
+  "pt-PT": 308,
+  "ro-RO": 221,
+  "ru-RU": 1077,
+  "sv-SE": 220,
+  "th-TH": 617,
+  "tl-PH": 120,
+  "tr-TR": 234,
+  "uk-UA": 195,
+  "vi-VN": 232,
+  "zh-CN": 230,
+  "zh-HK": 71,
+  "zh-TW": 534
  },
  "recent": [
   {
-   "checked_at": "2026-12-25T17:48:08+00:00",
-   "filled": 341,
-   "left": 1447,
-   "name": "Workin' Moms",
+   "checked_at": "2026-12-25T18:45:07+00:00",
+   "filled": 144,
+   "left": 217,
+   "name": "Tires",
    "source": "netflix",
    "status": "partial",
-   "tv": 69555
+   "tv": 247522
   },
   {
-   "checked_at": "2026-12-25T17:47:40+00:00",
-   "filled": 710,
-   "left": 564,
+   "checked_at": "2026-12-25T18:45:03+00:00",
+   "filled": 628,
+   "left": 885,
+   "name": "Danger Mouse",
+   "source": "netflix",
+   "status": "partial",
+   "tv": 3474
+  },
+  {
+   "checked_at": "2026-12-25T18:44:55+00:00",
+   "filled": 20,
+   "left": 146,
+   "name": "The WONDERfools",
+   "source": "netflix",
+   "status": "partial",
+   "tv": 259837
+  },
+  {
+   "checked_at": "2026-12-25T18:44:48+00:00",
+   "filled": 2271,
+   "left": 2120,
+   "name": "Grizzy & the Lemmings",
+   "source": "netflix",
+   "status": "partial",
+   "tv": 74415
+  },
+  {
+   "checked_at": "2026-12-25T18:44:43+00:00",
+   "filled": 354,
+   "left": 161,
+   "name": "Dogs in Space",
+   "source": "netflix",
+   "status": "partial",
+   "tv": 136752
+  },
+  {
+   "checked_at": "2026-12-25T18:44:42+00:00",
+   "filled": 737,
+   "left": 42,
+   "name": "Rita",
+   "source": "netflix",
+   "status": "partial",
+   "tv": 51078
+  },
+  {
+   "checked_at": "2026-12-25T18:44:42+00:00",
+   "filled": 1134,
+   "left": 140,
    "name": "The Creature Cases",
    "source": "netflix",
    "status": "partial",
    "tv": 195407
   },
   {
-   "checked_at": "2026-12-25T17:47:38+00:00",
-   "filled": 220,
-   "left": 284,
-   "name": "Centaurworld",
+   "checked_at": "2026-12-25T18:44:40+00:00",
+   "filled": 1573,
+   "left": 925,
+   "name": "The Circle",
    "source": "netflix",
    "status": "partial",
+   "tv": 97083
+  },
+  {
+   "checked_at": "2026-12-25T18:44:40+00:00",
+   "filled": 235,
+   "left": 128,
+   "name": "Twenty Five Twenty One",
+   "source": "netflix",
+   "status": "partial",
+   "tv": 129888
+  },
+  {
+   "checked_at": "2026-12-25T18:44:39+00:00",
+   "filled": 759,
+   "left": 44,
+   "name": "Busted!",
+   "source": "netflix",
+   "status": "partial",
+   "tv": 78798
+  },
+  {
+   "checked_at": "2026-12-25T18:44:38+00:00",
+   "filled": 320,
+   "left": 174,
+   "name": "Dinner Time Live with David Chang",
+   "source": "netflix",
+   "status": "partial",
+   "tv": 244587
+  },
+  {
+   "checked_at": "2026-12-25T18:44:37+00:00",
+   "filled": 462,
+   "left": 281,
+   "name": "Cable Girls",
+   "source": "netflix",
+   "status": "partial",
+   "tv": 71225
+  },
+  {
+   "checked_at": "2026-12-25T18:44:36+00:00",
+   "filled": 63,
+   "left": 20,
+   "name": "What's Wrong with Secretary Kim",
+   "source": "netflix",
+   "status": "partial",
+   "tv": 79434
+  },
+  {
+   "checked_at": "2026-12-25T18:44:35+00:00",
+   "filled": 739,
+   "left": 1049,
+   "name": "Workin' Moms",
+   "source": "netflix",
+   "status": "partial",
+   "tv": 69555
+  },
+  {
+   "checked_at": "2026-12-25T18:44:35+00:00",
+   "filled": 265,
+   "left": 183,
+   "name": "My Dad the Bounty Hunter",
+   "source": "netflix",
+   "status": "partial",
+   "tv": 157221
+  },
+  {
+   "checked_at": "2026-12-25T18:44:30+00:00",
+   "filled": 1071,
+   "left": 1114,
+   "name": "Queer Eye",
+   "source": "netflix",
+   "status": "partial",
+   "tv": 76922
+  },
+  {
+   "checked_at": "2026-12-25T18:44:30+00:00",
+   "filled": 72,
+   "left": 939,
+   "name": "The Worst Witch",
+   "source": "netflix",
+   "status": "partial",
+   "tv": 69581
+  },
+  {
+   "checked_at": "2026-12-25T18:44:28+00:00",
+   "filled": 155,
+   "left": 920,
+   "name": "Family Reunion",
+   "source": "netflix",
+   "status": "partial",
+   "tv": 87093
+  },
+  {
+   "checked_at": "2026-12-25T18:44:03+00:00",
+   "filled": 42,
+   "left": 0,
+   "name": "The Shiunji Family Children",
+   "source": "crunchyroll",
+   "status": "done",
+   "tv": 261091
+  },
+  {
+   "checked_at": "2026-12-25T18:41:59+00:00",
+   "filled": 3,
+   "left": 0,
+   "name": "FAIRY TAIL 100 YEARS QUEST",
+   "source": "crunchyroll",
+   "status": "done",
+   "tv": 248947
+  },
+  {
+   "checked_at": "2026-12-25T18:41:32+00:00",
+   "filled": 12,
+   "left": 0,
+   "name": "Mieruko-chan",
+   "source": "crunchyroll",
+   "status": "done",
+   "tv": 121078
+  },
+  {
+   "checked_at": "2026-12-25T18:39:41+00:00",
+   "filled": 324,
+   "left": 0,
+   "name": "The Order",
+   "source": "netflix",
+   "status": "done",
+   "tv": 82104
+  },
+  {
+   "checked_at": "2026-12-25T18:37:16+00:00",
+   "filled": 350,
+   "left": 0,
+   "name": "The Heirs",
+   "source": "netflix",
+   "status": "done",
+   "tv": 48462
+  },
+  {
+   "checked_at": "2026-12-25T18:36:32+00:00",
+   "filled": 19,
+   "left": 0,
+   "name": "Revenger",
+   "source": "crunchyroll",
+   "status": "done",
+   "tv": 211297
+  },
+  {
+   "checked_at": "2026-12-25T18:34:06+00:00",
+   "filled": 13,
+   "left": 0,
+   "name": "Gleipnir",
+   "source": "crunchyroll",
+   "status": "done",
+   "tv": 96203
+  },
+  {
+   "checked_at": "2026-12-25T18:33:57+00:00",
+   "filled": 1659,
+   "left": 0,
+   "name": "The Upshaws",
+   "source": "netflix",
+   "status": "done",
+   "tv": 121509
+  },
+  {
+   "checked_at": "2026-12-25T18:32:19+00:00",
+   "filled": 504,
+   "left": 0,
+   "name": "Centaurworld",
+   "source": "netflix",
+   "status": "done",
    "tv": 93233
   },
   {
-   "checked_at": "2026-12-25T17:47:37+00:00",
+   "checked_at": "2026-12-25T18:24:43+00:00",
+   "filled": 63,
+   "left": 0,
+   "name": "Gate Keepers",
+   "source": "crunchyroll",
+   "status": "done",
+   "tv": 22401
+  },
+  {
+   "checked_at": "2026-12-25T18:24:15+00:00",
+   "filled": 249,
+   "left": 0,
+   "name": "D.P.",
+   "source": "netflix",
+   "status": "done",
+   "tv": 110534
+  },
+  {
+   "checked_at": "2026-12-25T18:14:59+00:00",
+   "filled": 22,
+   "left": 0,
+   "name": "The Gymnastics Samurai",
+   "source": "crunchyroll",
+   "status": "done",
+   "tv": 107408
+  },
+  {
+   "checked_at": "2026-12-25T18:14:44+00:00",
+   "filled": 466,
+   "left": 0,
+   "name": "Love Life",
+   "source": "netflix",
+   "status": "done",
+   "tv": 102316
+  },
+  {
+   "checked_at": "2026-12-25T18:12:53+00:00",
    "filled": 9,
-   "left": 11,
+   "left": 0,
+   "name": "Copihan",
+   "source": "crunchyroll",
+   "status": "done",
+   "tv": 95660
+  },
+  {
+   "checked_at": "2026-12-25T18:11:45+00:00",
+   "filled": 1006,
+   "left": 0,
+   "name": "Perfect Match",
+   "source": "netflix",
+   "status": "done",
+   "tv": 254821
+  },
+  {
+   "checked_at": "2026-12-25T18:11:39+00:00",
+   "filled": 11,
+   "left": 0,
+   "name": "Adachi and Shimamura",
+   "source": "crunchyroll",
+   "status": "done",
+   "tv": 94359
+  },
+  {
+   "checked_at": "2026-12-25T18:10:11+00:00",
+   "filled": 917,
+   "left": 0,
+   "name": "Empress Ki",
+   "source": "netflix",
+   "status": "done",
+   "tv": 61148
+  },
+  {
+   "checked_at": "2026-12-25T18:06:09+00:00",
+   "filled": 119,
+   "left": 0,
+   "name": "Shugo Chara!",
+   "source": "crunchyroll",
+   "status": "done",
+   "tv": 14451
+  },
+  {
+   "checked_at": "2026-12-25T18:00:11+00:00",
+   "filled": 75,
+   "left": 0,
+   "name": "PERSONA5 the Animation",
+   "source": "crunchyroll",
+   "status": "done",
+   "tv": 77701
+  },
+  {
+   "checked_at": "2026-12-25T17:58:22+00:00",
+   "filled": 61,
+   "left": 0,
+   "name": "My Little Monster",
+   "source": "crunchyroll",
+   "status": "done",
+   "tv": 46041
+  },
+  {
+   "checked_at": "2026-12-25T17:54:15+00:00",
+   "filled": 33,
+   "left": 0,
+   "name": "Twinkling Watermelon",
+   "source": "netflix",
+   "status": "done",
+   "tv": 212204
+  },
+  {
+   "checked_at": "2026-12-25T17:54:09+00:00",
+   "filled": 24,
+   "left": 0,
+   "name": "Makai Ouji: Devils and Realist",
+   "source": "crunchyroll",
+   "status": "done",
+   "tv": 77260
+  },
+  {
+   "checked_at": "2026-12-25T17:54:04+00:00",
+   "filled": 30,
+   "left": 0,
+   "name": "Girls Bravo",
+   "source": "crunchyroll",
+   "status": "done",
+   "tv": 34793
+  },
+  {
+   "checked_at": "2026-12-25T17:53:53+00:00",
+   "filled": 27,
+   "left": 0,
+   "name": "Muromi-san",
+   "source": "crunchyroll",
+   "status": "done",
+   "tv": 53808
+  },
+  {
+   "checked_at": "2026-12-25T17:52:52+00:00",
+   "filled": 22,
+   "left": 0,
+   "name": "Michiko & Hatchin",
+   "source": "crunchyroll",
+   "status": "done",
+   "tv": 21311
+  },
+  {
+   "checked_at": "2026-12-25T17:52:43+00:00",
+   "filled": 22,
+   "left": 0,
+   "name": "School Babysitters",
+   "source": "crunchyroll",
+   "status": "done",
+   "tv": 76124
+  },
+  {
+   "checked_at": "2026-12-25T17:52:27+00:00",
+   "filled": 22,
+   "left": 0,
+   "name": "Robotics;Notes",
+   "source": "crunchyroll",
+   "status": "done",
+   "tv": 46435
+  },
+  {
+   "checked_at": "2026-12-25T17:51:52+00:00",
+   "filled": 12,
+   "left": 0,
+   "name": "Dance in the Vampire Bund",
+   "source": "crunchyroll",
+   "status": "done",
+   "tv": 37183
+  },
+  {
+   "checked_at": "2026-12-25T17:51:18+00:00",
+   "filled": 8,
+   "left": 0,
+   "name": "Terminator Zero",
+   "source": "netflix",
+   "status": "done",
+   "tv": 239287
+  },
+  {
+   "checked_at": "2026-12-25T17:51:01+00:00",
+   "filled": 20,
+   "left": 0,
    "name": "Problem Children Are Coming from Another World, Aren't They?",
    "source": "crunchyroll",
-   "status": "partial",
+   "status": "done",
    "tv": 56090
   },
   {
-   "checked_at": "2026-12-25T17:47:32+00:00",
-   "filled": 6,
-   "left": 243,
-   "name": "D.P.",
-   "source": "netflix",
-   "status": "partial",
-   "tv": 110534
+   "checked_at": "2026-12-25T17:50:04+00:00",
+   "filled": 1,
+   "left": 0,
+   "name": "HEROMAN",
+   "source": "crunchyroll",
+   "status": "done",
+   "tv": 42412
   },
   {
    "checked_at": "2026-12-25T17:47:25+00:00",
@@ -94,78 +490,6 @@
    "tv": 218577
   },
   {
-   "checked_at": "2026-12-25T17:47:21+00:00",
-   "filled": 193,
-   "left": 550,
-   "name": "Cable Girls",
-   "source": "netflix",
-   "status": "partial",
-   "tv": 71225
-  },
-  {
-   "checked_at": "2026-12-25T17:47:18+00:00",
-   "filled": 198,
-   "left": 1315,
-   "name": "Danger Mouse",
-   "source": "netflix",
-   "status": "partial",
-   "tv": 3474
-  },
-  {
-   "checked_at": "2026-12-25T17:47:18+00:00",
-   "filled": 1136,
-   "left": 1362,
-   "name": "The Circle",
-   "source": "netflix",
-   "status": "partial",
-   "tv": 97083
-  },
-  {
-   "checked_at": "2026-12-25T17:47:16+00:00",
-   "filled": 380,
-   "left": 399,
-   "name": "Rita",
-   "source": "netflix",
-   "status": "partial",
-   "tv": 51078
-  },
-  {
-   "checked_at": "2026-12-25T17:47:15+00:00",
-   "filled": 828,
-   "left": 89,
-   "name": "Empress Ki",
-   "source": "netflix",
-   "status": "partial",
-   "tv": 61148
-  },
-  {
-   "checked_at": "2026-12-25T17:47:15+00:00",
-   "filled": 1318,
-   "left": 341,
-   "name": "The Upshaws",
-   "source": "netflix",
-   "status": "partial",
-   "tv": 121509
-  },
-  {
-   "checked_at": "2026-12-25T17:47:11+00:00",
-   "filled": 673,
-   "left": 1512,
-   "name": "Queer Eye",
-   "source": "netflix",
-   "status": "partial",
-   "tv": 76922
-  },
-  {
-   "checked_at": "2026-12-25T17:47:07+00:00",
-   "filled": 565,
-   "left": 17,
-   "name": "The Polygamist",
-   "source": "netflix",
-   "status": "partial",
-   "tv": 322430
-  },
-  {
    "checked_at": "2026-12-25T17:47:07+00:00",
    "filled": 119,
    "left": 275,
@@ -175,40 +499,13 @@
    "tv": 249023
   },
   {
-   "checked_at": "2026-12-25T17:47:06+00:00",
-   "filled": 298,
-   "left": 168,
-   "name": "Love Life",
+   "checked_at": "2026-12-25T17:47:07+00:00",
+   "filled": 565,
+   "left": 17,
+   "name": "The Polygamist",
    "source": "netflix",
    "status": "partial",
-   "tv": 102316
-  },
-  {
-   "checked_at": "2026-12-25T17:47:06+00:00",
-   "filled": 842,
-   "left": 164,
-   "name": "Perfect Match",
-   "source": "netflix",
-   "status": "partial",
-   "tv": 254821
-  },
-  {
-   "checked_at": "2026-12-25T17:47:01+00:00",
-   "filled": 392,
-   "left": 411,
-   "name": "Busted!",
-   "source": "netflix",
-   "status": "partial",
-   "tv": 78798
-  },
-  {
-   "checked_at": "2026-12-25T17:47:01+00:00",
-   "filled": 1873,
-   "left": 2518,
-   "name": "Grizzy & the Lemmings",
-   "source": "netflix",
-   "status": "partial",
-   "tv": 74415
+   "tv": 322430
   },
   {
    "checked_at": "2026-12-25T17:46:22+00:00",
@@ -281,316 +578,19 @@
    "source": "crunchyroll",
    "status": "done",
    "tv": 46669
-  },
-  {
-   "checked_at": "2026-12-25T17:23:56+00:00",
-   "filled": 424,
-   "left": 0,
-   "name": "The Good Detective",
-   "source": "netflix",
-   "status": "done",
-   "tv": 99480
-  },
-  {
-   "checked_at": "2026-12-25T17:19:08+00:00",
-   "filled": 72,
-   "left": 0,
-   "name": "Yona of the Dawn",
-   "source": "crunchyroll",
-   "status": "done",
-   "tv": 61461
-  },
-  {
-   "checked_at": "2026-12-25T17:18:50+00:00",
-   "filled": 32,
-   "left": 0,
-   "name": "Love Tyrant",
-   "source": "crunchyroll",
-   "status": "done",
-   "tv": 70883
-  },
-  {
-   "checked_at": "2026-12-25T17:18:36+00:00",
-   "filled": 119,
-   "left": 0,
-   "name": "Fruits Basket",
-   "source": "crunchyroll",
-   "status": "done",
-   "tv": 85991
-  },
-  {
-   "checked_at": "2026-12-25T17:17:05+00:00",
-   "filled": 1377,
-   "left": 0,
-   "name": "Too Hot to Handle",
-   "source": "netflix",
-   "status": "done",
-   "tv": 102085
-  },
-  {
-   "checked_at": "2026-12-25T17:14:04+00:00",
-   "filled": 150,
-   "left": 0,
-   "name": "Marmalade Boy",
-   "source": "crunchyroll",
-   "status": "done",
-   "tv": 35507
-  },
-  {
-   "checked_at": "2026-12-25T17:09:40+00:00",
-   "filled": 593,
-   "left": 0,
-   "name": "Carmen Sandiego",
-   "source": "netflix",
-   "status": "done",
-   "tv": 74728
-  },
-  {
-   "checked_at": "2026-12-25T17:07:14+00:00",
-   "filled": 885,
-   "left": 0,
-   "name": "The Devil's Plan",
-   "source": "netflix",
-   "status": "done",
-   "tv": 214582
-  },
-  {
-   "checked_at": "2026-12-25T17:02:02+00:00",
-   "filled": 491,
-   "left": 0,
-   "name": "Insatiable",
-   "source": "netflix",
-   "status": "done",
-   "tv": 80743
-  },
-  {
-   "checked_at": "2026-12-25T17:01:10+00:00",
-   "filled": 1074,
-   "left": 0,
-   "name": "LEGO DREAMZzz",
-   "source": "netflix",
-   "status": "done",
-   "tv": 225320
-  },
-  {
-   "checked_at": "2026-12-25T16:59:49+00:00",
-   "filled": 41,
-   "left": 0,
-   "name": "Do You Love Your Mom and Her Two-Hit Multi-Target Attacks?",
-   "source": "crunchyroll",
-   "status": "done",
-   "tv": 88808
-  },
-  {
-   "checked_at": "2026-12-25T16:58:49+00:00",
-   "filled": 472,
-   "left": 0,
-   "name": "Mr. Sunshine",
-   "source": "netflix",
-   "status": "done",
-   "tv": 75820
-  },
-  {
-   "checked_at": "2026-12-25T16:57:54+00:00",
-   "filled": 1331,
-   "left": 2208,
-   "name": "Raw",
-   "source": "netflix",
-   "status": "partial",
-   "tv": 4656
-  },
-  {
-   "checked_at": "2026-12-25T16:55:55+00:00",
-   "filled": 26,
-   "left": 0,
-   "name": "This Art Club Has a Problem!",
-   "source": "crunchyroll",
-   "status": "done",
-   "tv": 65955
-  },
-  {
-   "checked_at": "2026-12-25T16:54:25+00:00",
-   "filled": 26,
-   "left": 0,
-   "name": "Infinite Dendrogram",
-   "source": "crunchyroll",
-   "status": "done",
-   "tv": 94649
-  },
-  {
-   "checked_at": "2026-12-25T16:54:21+00:00",
-   "filled": 86,
-   "left": 0,
-   "name": "Firefly Wedding",
-   "source": "crunchyroll",
-   "status": "done",
-   "tv": 320909
-  },
-  {
-   "checked_at": "2026-12-25T16:53:21+00:00",
-   "filled": 250,
-   "left": 0,
-   "name": "Rilakkuma",
-   "source": "crunchyroll",
-   "status": "done",
-   "tv": 299144
-  },
-  {
-   "checked_at": "2026-12-25T16:53:03+00:00",
-   "filled": 4,
-   "left": 0,
-   "name": "Polar Bear Cafe",
-   "source": "crunchyroll",
-   "status": "done",
-   "tv": 45856
-  },
-  {
-   "checked_at": "2026-12-25T16:52:31+00:00",
-   "filled": 111,
-   "left": 0,
-   "name": "Tougen Anki",
-   "source": "crunchyroll",
-   "status": "done",
-   "tv": 253811
-  },
-  {
-   "checked_at": "2026-12-25T16:50:34+00:00",
-   "filled": 55,
-   "left": 393,
-   "name": "My Dad the Bounty Hunter",
-   "source": "netflix",
-   "status": "partial",
-   "tv": 157221
-  },
-  {
-   "checked_at": "2026-12-25T16:50:32+00:00",
-   "filled": 9,
-   "left": 506,
-   "name": "Dogs in Space",
-   "source": "netflix",
-   "status": "partial",
-   "tv": 136752
-  },
-  {
-   "checked_at": "2026-12-25T16:49:05+00:00",
-   "filled": 12,
-   "left": 0,
-   "name": "The Mystic Archives of Dantalian",
-   "source": "crunchyroll",
-   "status": "done",
-   "tv": 42506
-  },
-  {
-   "checked_at": "2026-12-25T16:49:03+00:00",
-   "filled": 13,
-   "left": 0,
-   "name": "Goblin Slayer",
-   "source": "crunchyroll",
-   "status": "done",
-   "tv": 82591
-  },
-  {
-   "checked_at": "2026-12-25T16:48:20+00:00",
-   "filled": 85,
-   "left": 0,
-   "name": "SUPER LOVERS",
-   "source": "crunchyroll",
-   "status": "done",
-   "tv": 66104
-  },
-  {
-   "checked_at": "2026-12-25T16:47:15+00:00",
-   "filled": 1,
-   "left": 0,
-   "name": "Kaasan Mom's Life",
-   "source": "crunchyroll",
-   "status": "done",
-   "tv": 44520
-  },
-  {
-   "checked_at": "2026-12-25T16:47:15+00:00",
-   "filled": 161,
-   "left": 0,
-   "name": "The Chestnut Man",
-   "source": "netflix",
-   "status": "done",
-   "tv": 127865
-  },
-  {
-   "checked_at": "2026-12-25T16:46:53+00:00",
-   "filled": 309,
-   "left": 0,
-   "name": "Reply 1988",
-   "source": "netflix",
-   "status": "done",
-   "tv": 64010
-  },
-  {
-   "checked_at": "2026-12-25T16:42:39+00:00",
-   "filled": 30,
-   "left": 0,
-   "name": "Nyarko-san: Another Crawling Chaos",
-   "source": "crunchyroll",
-   "status": "done",
-   "tv": 45254
-  },
-  {
-   "checked_at": "2026-12-25T16:40:08+00:00",
-   "filled": 1007,
-   "left": 0,
-   "name": "F is for Family",
-   "source": "netflix",
-   "status": "done",
-   "tv": 63522
-  },
-  {
-   "checked_at": "2026-12-25T16:38:46+00:00",
-   "filled": 37,
-   "left": 0,
-   "name": "Oreca Battle",
-   "source": "crunchyroll",
-   "status": "done",
-   "tv": 201197
-  },
-  {
-   "checked_at": "2026-12-25T16:36:16+00:00",
-   "filled": 453,
-   "left": 0,
-   "name": "Monster Strike",
-   "source": "crunchyroll",
-   "status": "done",
-   "tv": 69084
-  },
-  {
-   "checked_at": "2026-12-25T16:33:44+00:00",
-   "filled": 411,
-   "left": 0,
-   "name": "Kakegurui",
-   "source": "netflix",
-   "status": "done",
-   "tv": 72305
-  },
-  {
-   "checked_at": "2026-12-25T16:30:41+00:00",
-   "filled": 254,
-   "left": 0,
-   "name": "Uncle from Another World",
-   "source": "netflix",
-   "status": "done",
-   "tv": 127714
   }
  ],
- "saves": 239514,
- "shows_checked": 1507,
+ "saves": 247180,
+ "shows_checked": 1553,
  "shows_total": 5127,
  "states": {
-  "done": 1400,
+  "done": 1442,
   "error": 2,
-  "not_here": 14,
+  "not_here": 9,
   "partial": 26,
-  "unmatched": 64,
+  "unmatched": 73,
   "waiting": 1
  },
- "updated_at": "2026-12-25T17:48:29+00:00",
+ "updated_at": "2026-12-25T18:45:33+00:00",
  "waiting_until": null
 }
