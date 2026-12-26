@@ -1,61 +1,435 @@
 {
+ "daily": {
+  "2026-12-24": 90797,
+  "2026-12-25": 171806,
+  "2026-12-26": 94091
+ },
  "failed": 112,
  "languages": {
-  "ar-SA": 1541,
-  "cs-CZ": 410,
-  "da-DK": 414,
-  "de-DE": 1731,
-  "el-GR": 418,
-  "en-US": 2137,
-  "es-ES": 1042,
-  "es-MX": 1923,
-  "fi-FI": 415,
-  "fr-CA": 425,
-  "fr-FR": 1790,
-  "he-IL": 420,
-  "hi-IN": 364,
-  "hr-HR": 353,
-  "hu-HU": 409,
-  "id-ID": 446,
-  "it-IT": 1446,
-  "ja-JP": 436,
-  "ko-KR": 619,
-  "ms-MY": 386,
-  "nl-NL": 424,
-  "no-NO": 414,
-  "pl-PL": 541,
-  "pt-BR": 1851,
-  "pt-PT": 522,
-  "ro-RO": 418,
-  "ru-RU": 1376,
-  "sv-SE": 414,
-  "th-TH": 889,
-  "tl-PH": 250,
-  "tr-TR": 444,
-  "uk-UA": 346,
-  "vi-VN": 441,
-  "zh-CN": 440,
-  "zh-HK": 124,
-  "zh-TW": 793
+  "ar-SA": 1556,
+  "cs-CZ": 420,
+  "da-DK": 424,
+  "de-DE": 1746,
+  "el-GR": 428,
+  "en-US": 2152,
+  "es-ES": 1056,
+  "es-MX": 1933,
+  "fi-FI": 425,
+  "fr-CA": 437,
+  "fr-FR": 1805,
+  "he-IL": 430,
+  "hi-IN": 372,
+  "hr-HR": 360,
+  "hu-HU": 419,
+  "id-ID": 458,
+  "it-IT": 1456,
+  "ja-JP": 448,
+  "ko-KR": 633,
+  "ms-MY": 396,
+  "nl-NL": 434,
+  "no-NO": 424,
+  "pl-PL": 551,
+  "pt-BR": 1865,
+  "pt-PT": 532,
+  "ro-RO": 428,
+  "ru-RU": 1385,
+  "sv-SE": 424,
+  "th-TH": 903,
+  "tl-PH": 258,
+  "tr-TR": 459,
+  "uk-UA": 355,
+  "vi-VN": 454,
+  "zh-CN": 455,
+  "zh-HK": 128,
+  "zh-TW": 806
  },
  "recent": [
   {
-   "checked_at": "2026-12-26T08:38:10+00:00",
-   "filled": 251,
-   "left": 118,
-   "name": "When the Stars Gossip",
+   "checked_at": "2026-12-26T14:00:27+00:00",
+   "filled": 40,
+   "left": 45,
+   "name": "Super Monsters",
    "source": "netflix",
    "status": "partial",
+   "tv": 74495
+  },
+  {
+   "checked_at": "2026-12-26T14:00:26+00:00",
+   "filled": 87,
+   "left": 173,
+   "name": "Iron Family",
+   "source": "netflix",
+   "status": "partial",
+   "tv": 250385
+  },
+  {
+   "checked_at": "2026-12-26T13:59:57+00:00",
+   "filled": 20,
+   "left": 78,
+   "name": "Friendly Rivalry",
+   "source": "netflix",
+   "status": "partial",
+   "tv": 259288
+  },
+  {
+   "checked_at": "2026-12-26T13:59:55+00:00",
+   "filled": 194,
+   "left": 192,
+   "name": "Secret Garden",
+   "source": "netflix",
+   "status": "partial",
+   "tv": 37636
+  },
+  {
+   "checked_at": "2026-12-26T13:59:55+00:00",
+   "filled": 1760,
+   "left": 463,
+   "name": "Robocar Poli",
+   "source": "netflix",
+   "status": "partial",
+   "tv": 61194
+  },
+  {
+   "checked_at": "2026-12-26T13:59:55+00:00",
+   "filled": 477,
+   "left": 24,
+   "name": "The Tailor",
+   "source": "netflix",
+   "status": "partial",
+   "tv": 214079
+  },
+  {
+   "checked_at": "2026-12-26T13:59:54+00:00",
+   "filled": 529,
+   "left": 123,
+   "name": "Daughter from Another Mother",
+   "source": "netflix",
+   "status": "partial",
+   "tv": 115857
+  },
+  {
+   "checked_at": "2026-12-26T13:59:54+00:00",
+   "filled": 71,
+   "left": 217,
+   "name": "Mystic Pop-up Bar",
+   "source": "netflix",
+   "status": "partial",
+   "tv": 99491
+  },
+  {
+   "checked_at": "2026-12-26T13:59:53+00:00",
+   "filled": 392,
+   "left": 712,
+   "name": "Word Party",
+   "source": "netflix",
+   "status": "partial",
+   "tv": 67059
+  },
+  {
+   "checked_at": "2026-12-26T13:59:51+00:00",
+   "filled": 417,
+   "left": 826,
+   "name": "Somebody Feed Phil",
+   "source": "netflix",
+   "status": "partial",
+   "tv": 76305
+  },
+  {
+   "checked_at": "2026-12-26T13:59:51+00:00",
+   "filled": 110,
+   "left": 826,
+   "name": "Angry Birds: Summer Madness",
+   "source": "netflix",
+   "status": "partial",
+   "tv": 154647
+  },
+  {
+   "checked_at": "2026-12-26T13:59:51+00:00",
+   "filled": 143,
+   "left": 233,
+   "name": "Kübra",
+   "source": "netflix",
+   "status": "partial",
+   "tv": 242073
+  },
+  {
+   "checked_at": "2026-12-26T13:59:50+00:00",
+   "filled": 214,
+   "left": 265,
+   "name": "Samurai Rabbit: The Usagi Chronicles",
+   "source": "netflix",
+   "status": "partial",
+   "tv": 195926
+  },
+  {
+   "checked_at": "2026-12-26T13:59:50+00:00",
+   "filled": 163,
+   "left": 200,
+   "name": "Romance Is a Bonus Book",
+   "source": "netflix",
+   "status": "partial",
+   "tv": 85220
+  },
+  {
+   "checked_at": "2026-12-26T13:59:49+00:00",
+   "filled": 423,
+   "left": 513,
+   "name": "Last One Standing",
+   "source": "netflix",
+   "status": "partial",
+   "tv": 157926
+  },
+  {
+   "checked_at": "2026-12-26T13:59:48+00:00",
+   "filled": 256,
+   "left": 191,
+   "name": "Racket Boys",
+   "source": "netflix",
+   "status": "partial",
+   "tv": 125437
+  },
+  {
+   "checked_at": "2026-12-26T13:59:48+00:00",
+   "filled": 247,
+   "left": 65,
+   "name": "Sold Out on You",
+   "source": "netflix",
+   "status": "partial",
+   "tv": 287011
+  },
+  {
+   "checked_at": "2026-12-26T13:59:47+00:00",
+   "filled": 654,
+   "left": 20,
+   "name": "Beat Bugs",
+   "source": "netflix",
+   "status": "partial",
+   "tv": 67264
+  },
+  {
+   "checked_at": "2026-12-26T13:59:46+00:00",
+   "filled": 182,
+   "left": 23,
+   "name": "Fishbowl Wives",
+   "source": "netflix",
+   "status": "partial",
+   "tv": 154861
+  },
+  {
+   "checked_at": "2026-12-26T13:57:07+00:00",
+   "filled": 496,
+   "left": 0,
+   "name": "Bee and PuppyCat",
+   "source": "netflix",
+   "status": "done",
+   "tv": 205783
+  },
+  {
+   "checked_at": "2026-12-26T13:54:54+00:00",
+   "filled": 440,
+   "left": 0,
+   "name": "The Joel McHale Show with Joel McHale",
+   "source": "netflix",
+   "status": "done",
+   "tv": 77076
+  },
+  {
+   "checked_at": "2026-12-26T13:50:41+00:00",
+   "filled": 349,
+   "left": 0,
+   "name": "Destined with You",
+   "source": "netflix",
+   "status": "done",
+   "tv": 215001
+  },
+  {
+   "checked_at": "2026-12-26T13:48:51+00:00",
+   "filled": 334,
+   "left": 0,
+   "name": "Beauty and Mr. Romantic",
+   "source": "netflix",
+   "status": "done",
+   "tv": 242503
+  },
+  {
+   "checked_at": "2026-12-26T13:48:27+00:00",
+   "filled": 132,
+   "left": 0,
+   "name": "Agency",
+   "source": "netflix",
+   "status": "done",
+   "tv": 203698
+  },
+  {
+   "checked_at": "2026-12-26T13:45:46+00:00",
+   "filled": 371,
+   "left": 0,
+   "name": "Marseille",
+   "source": "netflix",
+   "status": "done",
+   "tv": 65466
+  },
+  {
+   "checked_at": "2026-12-26T13:41:46+00:00",
+   "filled": 367,
+   "left": 0,
+   "name": "Under the Queen's Umbrella",
+   "source": "netflix",
+   "status": "done",
+   "tv": 156406
+  },
+  {
+   "checked_at": "2026-12-26T13:39:46+00:00",
+   "filled": 311,
+   "left": 0,
+   "name": "Tales of the Teenage Mutant Ninja Turtles",
+   "source": "netflix",
+   "status": "done",
+   "tv": 231394
+  },
+  {
+   "checked_at": "2026-12-26T13:38:08+00:00",
+   "filled": 131,
+   "left": 0,
+   "name": "Military Prosecutor Doberman",
+   "source": "netflix",
+   "status": "done",
+   "tv": 135652
+  },
+  {
+   "checked_at": "2026-12-26T13:33:54+00:00",
+   "filled": 369,
+   "left": 0,
+   "name": "When the Stars Gossip",
+   "source": "netflix",
+   "status": "done",
    "tv": 154822
   },
   {
-   "checked_at": "2026-12-26T08:37:56+00:00",
-   "filled": 49,
-   "left": 123,
+   "checked_at": "2026-12-26T13:33:43+00:00",
+   "filled": 623,
+   "left": 0,
+   "name": "Light the Night",
+   "source": "netflix",
+   "status": "done",
+   "tv": 130330
+  },
+  {
+   "checked_at": "2026-12-26T13:33:10+00:00",
+   "filled": 367,
+   "left": 0,
+   "name": "Dynamite Kiss",
+   "source": "netflix",
+   "status": "done",
+   "tv": 281013
+  },
+  {
+   "checked_at": "2026-12-26T13:32:14+00:00",
+   "filled": 546,
+   "left": 0,
+   "name": "Ingobernable",
+   "source": "netflix",
+   "status": "done",
+   "tv": 70897
+  },
+  {
+   "checked_at": "2026-12-26T13:30:43+00:00",
+   "filled": 258,
+   "left": 0,
+   "name": "See You in My 19th Life",
+   "source": "netflix",
+   "status": "done",
+   "tv": 154824
+  },
+  {
+   "checked_at": "2026-12-26T13:27:27+00:00",
+   "filled": 301,
+   "left": 0,
+   "name": "Spooky in Love",
+   "source": "netflix",
+   "status": "done",
+   "tv": 298610
+  },
+  {
+   "checked_at": "2026-12-26T13:27:19+00:00",
+   "filled": 246,
+   "left": 0,
+   "name": "High-Rise Invasion",
+   "source": "netflix",
+   "status": "done",
+   "tv": 112163
+  },
+  {
+   "checked_at": "2026-12-26T13:27:14+00:00",
+   "filled": 424,
+   "left": 0,
+   "name": "Hi Bye, Mama!",
+   "source": "netflix",
+   "status": "done",
+   "tv": 97219
+  },
+  {
+   "checked_at": "2026-12-26T13:25:25+00:00",
+   "filled": 159,
+   "left": 0,
+   "name": "Lawmen: Bass Reeves",
+   "source": "netflix",
+   "status": "done",
+   "tv": 157732
+  },
+  {
+   "checked_at": "2026-12-26T13:21:41+00:00",
+   "filled": 172,
+   "left": 0,
    "name": "Troy: Fall of a City",
    "source": "netflix",
-   "status": "partial",
+   "status": "done",
    "tv": 71181
+  },
+  {
+   "checked_at": "2026-12-26T13:17:53+00:00",
+   "filled": 225,
+   "left": 0,
+   "name": "Barbie Mysteries",
+   "source": "netflix",
+   "status": "done",
+   "tv": 234586
+  },
+  {
+   "checked_at": "2026-12-26T13:15:40+00:00",
+   "filled": 86,
+   "left": 0,
+   "name": "One the Woman",
+   "source": "netflix",
+   "status": "done",
+   "tv": 129479
+  },
+  {
+   "checked_at": "2026-12-26T13:13:19+00:00",
+   "filled": 280,
+   "left": 0,
+   "name": "Fight for My Way",
+   "source": "netflix",
+   "status": "done",
+   "tv": 70813
+  },
+  {
+   "checked_at": "2026-12-26T13:06:39+00:00",
+   "filled": 87,
+   "left": 0,
+   "name": "The Vermilion Mask",
+   "source": "crunchyroll",
+   "status": "done",
+   "tv": 295420
+  },
+  {
+   "checked_at": "2026-12-26T13:05:54+00:00",
+   "filled": 143,
+   "left": 0,
+   "name": "Detective Conan",
+   "source": "crunchyroll",
+   "status": "done",
+   "tv": 30983
   },
   {
    "checked_at": "2026-12-26T08:37:49+00:00",
@@ -67,87 +441,6 @@
    "tv": 63767
   },
   {
-   "checked_at": "2026-12-26T08:37:47+00:00",
-   "filled": 137,
-   "left": 88,
-   "name": "Barbie Mysteries",
-   "source": "netflix",
-   "status": "partial",
-   "tv": 234586
-  },
-  {
-   "checked_at": "2026-12-26T08:37:44+00:00",
-   "filled": 135,
-   "left": 361,
-   "name": "Bee and PuppyCat",
-   "source": "netflix",
-   "status": "partial",
-   "tv": 205783
-  },
-  {
-   "checked_at": "2026-12-26T08:37:36+00:00",
-   "filled": 220,
-   "left": 220,
-   "name": "The Joel McHale Show with Joel McHale",
-   "source": "netflix",
-   "status": "partial",
-   "tv": 77076
-  },
-  {
-   "checked_at": "2026-12-26T08:37:36+00:00",
-   "filled": 6,
-   "left": 125,
-   "name": "Military Prosecutor Doberman",
-   "source": "netflix",
-   "status": "partial",
-   "tv": 135652
-  },
-  {
-   "checked_at": "2026-12-26T08:37:35+00:00",
-   "filled": 218,
-   "left": 62,
-   "name": "Fight for My Way",
-   "source": "netflix",
-   "status": "partial",
-   "tv": 70813
-  },
-  {
-   "checked_at": "2026-12-26T08:37:35+00:00",
-   "filled": 68,
-   "left": 191,
-   "name": "See You in My 19th Life",
-   "source": "netflix",
-   "status": "partial",
-   "tv": 154824
-  },
-  {
-   "checked_at": "2026-12-26T08:37:34+00:00",
-   "filled": 52,
-   "left": 395,
-   "name": "Racket Boys",
-   "source": "netflix",
-   "status": "partial",
-   "tv": 125437
-  },
-  {
-   "checked_at": "2026-12-26T08:37:34+00:00",
-   "filled": 93,
-   "left": 274,
-   "name": "Under the Queen's Umbrella",
-   "source": "netflix",
-   "status": "partial",
-   "tv": 156406
-  },
-  {
-   "checked_at": "2026-12-26T08:37:34+00:00",
-   "filled": 47,
-   "left": 265,
-   "name": "Tales of the Teenage Mutant Ninja Turtles",
-   "source": "netflix",
-   "status": "partial",
-   "tv": 231394
-  },
-  {
    "checked_at": "2026-12-26T08:37:34+00:00",
    "filled": 91,
    "left": 79,
@@ -155,60 +448,6 @@
    "source": "netflix",
    "status": "partial",
    "tv": 302837
-  },
-  {
-   "checked_at": "2026-12-26T08:37:31+00:00",
-   "filled": 1346,
-   "left": 877,
-   "name": "Robocar Poli",
-   "source": "netflix",
-   "status": "partial",
-   "tv": 61194
-  },
-  {
-   "checked_at": "2026-12-26T08:37:30+00:00",
-   "filled": 411,
-   "left": 212,
-   "name": "Light the Night",
-   "source": "netflix",
-   "status": "partial",
-   "tv": 130330
-  },
-  {
-   "checked_at": "2026-12-26T08:37:29+00:00",
-   "filled": 128,
-   "left": 173,
-   "name": "Spooky in Love",
-   "source": "netflix",
-   "status": "partial",
-   "tv": 298610
-  },
-  {
-   "checked_at": "2026-12-26T08:37:27+00:00",
-   "filled": 51,
-   "left": 1053,
-   "name": "Word Party",
-   "source": "netflix",
-   "status": "partial",
-   "tv": 67059
-  },
-  {
-   "checked_at": "2026-12-26T08:37:26+00:00",
-   "filled": 340,
-   "left": 206,
-   "name": "Ingobernable",
-   "source": "netflix",
-   "status": "partial",
-   "tv": 70897
-  },
-  {
-   "checked_at": "2026-12-26T08:37:26+00:00",
-   "filled": 162,
-   "left": 205,
-   "name": "Dynamite Kiss",
-   "source": "netflix",
-   "status": "partial",
-   "tv": 281013
   },
   {
    "checked_at": "2026-12-26T08:36:47+00:00",
@@ -344,253 +583,19 @@
    "source": "netflix",
    "status": "done",
    "tv": 68349
-  },
-  {
-   "checked_at": "2026-12-26T08:10:18+00:00",
-   "filled": 56,
-   "left": 0,
-   "name": "Dracula",
-   "source": "netflix",
-   "status": "done",
-   "tv": 86850
-  },
-  {
-   "checked_at": "2026-12-26T08:08:58+00:00",
-   "filled": 230,
-   "left": 0,
-   "name": "Agent Elvis",
-   "source": "netflix",
-   "status": "done",
-   "tv": 110126
-  },
-  {
-   "checked_at": "2026-12-26T08:08:53+00:00",
-   "filled": 194,
-   "left": 0,
-   "name": "My ID is Gangnam Beauty",
-   "source": "netflix",
-   "status": "done",
-   "tv": 80737
-  },
-  {
-   "checked_at": "2026-12-26T08:05:19+00:00",
-   "filled": 163,
-   "left": 0,
-   "name": "Phantom Lawyer",
-   "source": "netflix",
-   "status": "done",
-   "tv": 281010
-  },
-  {
-   "checked_at": "2026-12-26T08:04:47+00:00",
-   "filled": 629,
-   "left": 0,
-   "name": "3%",
-   "source": "netflix",
-   "status": "done",
-   "tv": 68467
-  },
-  {
-   "checked_at": "2026-12-26T08:02:58+00:00",
-   "filled": 165,
-   "left": 0,
-   "name": "Flower of Evil",
-   "source": "netflix",
-   "status": "done",
-   "tv": 99494
-  },
-  {
-   "checked_at": "2026-12-26T08:02:04+00:00",
-   "filled": 240,
-   "left": 0,
-   "name": "Captain Fall",
-   "source": "netflix",
-   "status": "done",
-   "tv": 229153
-  },
-  {
-   "checked_at": "2026-12-26T07:52:37+00:00",
-   "filled": 72,
-   "left": 0,
-   "name": "Octonauts: Above & Beyond",
-   "source": "netflix",
-   "status": "done",
-   "tv": 132983
-  },
-  {
-   "checked_at": "2026-12-26T07:44:03+00:00",
-   "filled": 317,
-   "left": 1,
-   "name": "The Good Bad Mother",
-   "source": "netflix",
-   "status": "partial",
-   "tv": 214999
-  },
-  {
-   "checked_at": "2026-12-26T07:43:18+00:00",
-   "filled": 1178,
-   "left": 0,
-   "name": "Perfect Match",
-   "source": "netflix",
-   "status": "done",
-   "tv": 218521
-  },
-  {
-   "checked_at": "2026-12-26T07:42:36+00:00",
-   "filled": 271,
-   "left": null,
-   "name": "Hi Bye, Mama!",
-   "source": "netflix",
-   "status": "not_here",
-   "tv": 97219
-  },
-  {
-   "checked_at": "2026-12-26T07:40:55+00:00",
-   "filled": 114,
-   "left": 134,
-   "name": "The Imperfects",
-   "source": "netflix",
-   "status": "partial",
-   "tv": 203555
-  },
-  {
-   "checked_at": "2026-12-26T07:40:52+00:00",
-   "filled": 85,
-   "left": 128,
-   "name": "Teenage Bounty Hunters",
-   "source": "netflix",
-   "status": "partial",
-   "tv": 90766
-  },
-  {
-   "checked_at": "2026-12-26T07:40:39+00:00",
-   "filled": 88,
-   "left": 160,
-   "name": "High-Rise Invasion",
-   "source": "netflix",
-   "status": "partial",
-   "tv": 112163
-  },
-  {
-   "checked_at": "2026-12-26T07:40:34+00:00",
-   "filled": 197,
-   "left": 1046,
-   "name": "Somebody Feed Phil",
-   "source": "netflix",
-   "status": "partial",
-   "tv": 76305
-  },
-  {
-   "checked_at": "2026-12-26T07:40:32+00:00",
-   "filled": 328,
-   "left": 43,
-   "name": "Marseille",
-   "source": "netflix",
-   "status": "partial",
-   "tv": 65466
-  },
-  {
-   "checked_at": "2026-12-26T07:40:29+00:00",
-   "filled": 303,
-   "left": 349,
-   "name": "Daughter from Another Mother",
-   "source": "netflix",
-   "status": "partial",
-   "tv": 115857
-  },
-  {
-   "checked_at": "2026-12-26T07:40:27+00:00",
-   "filled": 384,
-   "left": 290,
-   "name": "Beat Bugs",
-   "source": "netflix",
-   "status": "partial",
-   "tv": 67264
-  },
-  {
-   "checked_at": "2026-12-26T07:40:26+00:00",
-   "filled": 88,
-   "left": 391,
-   "name": "Samurai Rabbit: The Usagi Chronicles",
-   "source": "netflix",
-   "status": "partial",
-   "tv": 195926
-  },
-  {
-   "checked_at": "2026-12-26T07:40:25+00:00",
-   "filled": 136,
-   "left": 365,
-   "name": "The Tailor",
-   "source": "netflix",
-   "status": "partial",
-   "tv": 214079
-  },
-  {
-   "checked_at": "2026-12-26T07:40:11+00:00",
-   "filled": 623,
-   "left": 0,
-   "name": "The Protector",
-   "source": "netflix",
-   "status": "done",
-   "tv": 79026
-  },
-  {
-   "checked_at": "2026-12-26T07:33:24+00:00",
-   "filled": 349,
-   "left": 0,
-   "name": "Aquarius",
-   "source": "netflix",
-   "status": "done",
-   "tv": 61239
-  },
-  {
-   "checked_at": "2026-12-26T07:28:57+00:00",
-   "filled": 142,
-   "left": 0,
-   "name": "A.I.C.O. -Incarnation-",
-   "source": "netflix",
-   "status": "done",
-   "tv": 77778
-  },
-  {
-   "checked_at": "2026-12-26T07:28:43+00:00",
-   "filled": 215,
-   "left": 0,
-   "name": "Cagaster of an Insect Cage",
-   "source": "netflix",
-   "status": "done",
-   "tv": 94795
-  },
-  {
-   "checked_at": "2026-12-26T07:27:59+00:00",
-   "filled": 117,
-   "left": 0,
-   "name": "Narco-Saints",
-   "source": "netflix",
-   "status": "done",
-   "tv": 97970
-  },
-  {
-   "checked_at": "2026-12-26T07:27:00+00:00",
-   "filled": 338,
-   "left": 0,
-   "name": "Forecasting Love and Weather",
-   "source": "netflix",
-   "status": "done",
-   "tv": 152511
   }
  ],
- "saves": 348879,
- "shows_checked": 2391,
+ "saves": 356694,
+ "shows_checked": 2392,
  "shows_total": 5127,
  "states": {
-  "done": 2108,
+  "done": 2130,
   "error": 3,
-  "not_here": 28,
-  "partial": 35,
+  "not_here": 13,
+  "partial": 29,
   "unmatched": 216,
   "waiting": 1
  },
- "updated_at": "2026-12-26T08:38:36+00:00",
- "waiting_until": "2026-12-26T13:03:08+00:00"
+ "updated_at": "2026-12-26T14:00:54+00:00",
+ "waiting_until": null
 }
