@@ -14,7 +14,7 @@ on:
   workflow_dispatch:
     inputs:
       workers: { description: "Parallel workers (at most 19; the free plan allows 20 jobs)", default: "19" }
-      minutes: { description: "Minutes of work per run", default: "55" }
+      minutes: { description: "Minutes of work per run", default: "165" }
       only: { description: "Sample: source:id,source:id (empty = everything)", default: "" }
       languages: { description: "Sample: TMDB language codes (empty = all)", default: "" }
       max_saves: { description: "Sample: stop each worker after this many saves (0 = no limit)", default: "0" }
@@ -47,7 +47,10 @@ jobs:
         if: steps.plan.outputs.again == 'true' && inputs.only == '' && !inputs.dry_run
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh workflow run all_languages.yml --repo "${{ github.repository }}" --ref main -f workers="19" -f minutes="${{ inputs.minutes || '55' }}"
+          MINUTES: ${{ inputs.minutes || '165' }}
+        run: |
+          if [ "$MINUTES" = "55" ]; then MINUTES=165; fi
+          gh workflow run all_languages.yml --repo "${{ github.repository }}" --ref main -f workers="19" -f minutes="$MINUTES"
       - uses: actions/upload-artifact@v4
         if: steps.plan.outputs.count != '0'
         with: { name: queue, path: queue, retention-days: 1 }
@@ -55,7 +58,7 @@ jobs:
     needs: plan
     if: needs.plan.outputs.count != '0'
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 200   # work window (165) + setup, including a slow dependency install
     strategy:
       fail-fast: false
       max-parallel: 19
@@ -74,13 +77,24 @@ jobs:
       - name: Install Python deps + Playwright Chromium
         run: |
           pip install -q -r requirements.txt
-          python -m playwright install --with-deps chromium
+          # The runner image already has Chromium's libraries. Installing the system dependencies
+          # (--with-deps) downloads fonts from the Ubuntu mirror, which sometimes took 2-13 minutes and
+          # held the whole run. Install only the browser, and fall back to --with-deps if it cannot start.
+          python -m playwright install chromium
+          python -c "from playwright.sync_api import sync_playwright
+          with sync_playwright() as p: p.chromium.launch().close()" \
+            || python -m playwright install --with-deps chromium
       - uses: actions/download-artifact@v4
         with: { name: queue, path: queue }
       - name: Fill missing languages
+        env:
+          # The run chain passes on the minutes it was started with, so runs started before the
+          # longer window keep asking for the old 55. Use the longer window unless a sample asks otherwise.
+          MINUTES: ${{ inputs.minutes || '165' }}
         run: |
+          if [ -z "${{ inputs.only }}" ] && [ "$MINUTES" = "55" ]; then MINUTES=165; fi
           python run_all_languages.py work --queue "queue/${{ matrix.worker }}.json" --worker "${{ matrix.worker }}" \
-            --minutes "${{ inputs.minutes || '55' }}" --languages "${{ inputs.languages }}" \
+            --minutes "$MINUTES" --languages "${{ inputs.languages }}" \
             --max-saves "${{ inputs.max_saves || '0' }}" ${{ inputs.dry_run && '--dry-run' || '' }}
   finish:
     needs: [plan, work]
@@ -109,4 +123,9 @@ jobs:
           PY
       - name: Start the next run
         if: steps.finish.outputs.again == 'true' && inputs.only == '' && !inputs.dry_run
-        run: gh workflow run all_languages.yml --repo "${{ github.repository }}" --ref main -f workers="19" -f minutes="${{ inputs.minutes || '55' }}"
+        env:
+          GH_TOKEN: ${{ github.token }}
+          MINUTES: ${{ inputs.minutes || '165' }}
+        run: |
+          if [ "$MINUTES" = "55" ]; then MINUTES=165; fi
+          gh workflow run all_languages.yml --repo "${{ github.repository }}" --ref main -f workers="19" -f minutes="$MINUTES"
