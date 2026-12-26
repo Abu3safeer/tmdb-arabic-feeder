@@ -501,3 +501,30 @@ class PartlyTranslatedTitles(unittest.TestCase):
         self.assertIn("hr-HR", texts)
         self.assertNotIn("sk-SK", texts)
         self.assertNotIn("bg-BG", texts)
+
+
+class VerifiedCrunchyrollOverrides(unittest.TestCase):
+    APPROVED = {
+        "G24H1NM7D": 44887, "G3KHEVDV7": 103159, "G5PHNM4WD": 66991, "G63K4W296": 60874,
+        "G649MZM8Y": 35440, "G64PE3D0R": 23674, "G6GG38246": 26707, "G6KE59GE6": 42713,
+        "G6VNQKMDR": 34149, "G79H23WQ7": 194625, "G79H23ZD5": 67111, "G8DHV78P3": 34113,
+        "G8DHV7W21": 12609, "G9VHN9K0K": 43778, "GG5H5XQK4": 57775, "GMEHMENP7": 27117,
+        "GQWH0GDKJ": 36157, "GQWH0M4NN": 259101, "GR19V7816": 62715, "GR759KK5Y": 34802,
+        "GRDQE71GY": 38441, "GRGG7701R": 42511, "GRZJEQ3V6": 43167, "GRZXQ1Z4Y": 19752,
+        "GT00194374": 45782, "GW4HM7NM3": 206047, "GY75KQN36": 44455, "GY8VX351Y": 37867,
+        "GYGG2ZDEY": 306490, "GYKEHE5M1": 21210, "GYQ4M8016": 31709, "GYVNE7QD6": 46350,
+        "GYWEQ4Q3Y": 61752, "GYWEQQD2Y": 20111, "GYX0JWZMR": 36287, "GZJH3D0K2": 44281,
+    }
+    NOT_APPROVED = ("G3KHEEE52", "G6X034P0Y", "GRJQVJNXY", "GRX031256", "GY7527GM6")
+
+    def test_approved_shows_resolve_to_their_verified_tmdb_id(self):
+        import build_all_crunchyroll_plans as cr
+        overrides = json.load(open(cr.OVERRIDES))
+        self.assertEqual(len(self.APPROVED), 36)
+        for sid, tv in self.APPROVED.items():
+            self.assertEqual(overrides.get(sid), tv, sid)
+            with mock.patch.object(cr, "tm", side_effect=AssertionError("override must not search TMDB")):
+                got, info = cr.match_show({"id": sid, "title": "x"}, overrides)
+            self.assertEqual((got, info.get("method")), (tv, "override"), sid)
+        for sid in self.NOT_APPROVED:
+            self.assertNotIn(sid, overrides)
