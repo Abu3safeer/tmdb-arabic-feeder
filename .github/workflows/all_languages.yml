@@ -24,10 +24,11 @@ env:
 jobs:
   plan:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 330   # may wait up to 5 hours for a TMDB cooldown to end
     outputs:
       workers: ${{ steps.plan.outputs.workers }}
       count: ${{ steps.plan.outputs.count }}
+      again: ${{ steps.plan.outputs.again }}
     env:
       TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
     steps:
@@ -42,6 +43,11 @@ jobs:
         run: python run_all_languages.py plan --state state-ml --workers "${{ inputs.workers || '19' }}" --only "${{ inputs.only }}" --out queue
       - name: Save the feeder state
         run: bash scripts/state_branch.sh push state-ml
+      - name: Keep waiting for the end of the cooldown
+        if: steps.plan.outputs.again == 'true' && inputs.only == '' && !inputs.dry_run
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run all_languages.yml --repo "${{ github.repository }}" --ref main -f workers="19" -f minutes="${{ inputs.minutes || '55' }}"
       - uses: actions/upload-artifact@v4
         if: steps.plan.outputs.count != '0'
         with: { name: queue, path: queue, retention-days: 1 }

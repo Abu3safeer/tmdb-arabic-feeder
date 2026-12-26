@@ -1,3 +1,4 @@
+from datetime import timedelta
 import json
 import os
 import tempfile
@@ -386,7 +387,8 @@ class Unattended(unittest.TestCase):
                         f.write(st.dump_lines([{"id": "a", "status": "done", "checked_at": st.iso(st.utcnow()), "filled": 2}]))
                 ral.cmd_finish(mock.Mock(state=d + "/s"))
                 self.assertEqual("cooldown_until" in st.read_json(d + "/s/control.json", {}), not touched)
-                self.assertIn("again=" + ("true" if touched else "false"), open(d + "/out").read())
+                # a login pause is a cooldown too: the next run is started and waits for it to end
+                self.assertIn("again=true", open(d + "/out").read())
 
     def test_unreachable_source_leaves_the_other_shows(self):
         w = self.worker()
@@ -418,9 +420,11 @@ class Unattended(unittest.TestCase):
             self.assertEqual((shows["a"]["filled"], len(shows)), (5, 2))
             st.save_merged(d, shows, control)
             self.assertEqual(os.listdir(d + "/w") + os.listdir(d + "/cool"), [])
-            with mock.patch.dict(os.environ, {"GITHUB_OUTPUT": d + "/out"}):
+            with mock.patch.dict(os.environ, {"GITHUB_OUTPUT": d + "/out"}), mock.patch.object(ral.time, "sleep") as slept:
                 ral.cmd_plan(mock.Mock(state=d, workers=2, only="", out=d + "/q"))
             self.assertIn("count=0", open(d + "/out").read())
+            self.assertIn("again=true", open(d + "/out").read())   # cooldown longer than one wait: next run keeps waiting
+            self.assertAlmostEqual(slept.call_args[0][0], 2 * 3600 + 5, delta=10)
             self.assertFalse(os.path.exists(d + "/q"))
 
     def test_config_keeps_arabic_show_text_out(self):
@@ -429,6 +433,50 @@ class Unattended(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class CooldownRestartAndDaily(unittest.TestCase):
+    def test_plan_waits_for_a_cooldown_that_ends_soon(self):
+        with tempfile.TemporaryDirectory() as d:
+            st.write_json(d + "/control.json", {"cooldown_until": st.after(minutes=10), "cooldown_reason": "x"})
+            clock = {"shift": 0}
+            real = st.utcnow
+
+            def sleep(sec):
+                clock["shift"] = sec + 1
+
+            with mock.patch.dict(os.environ, {"GITHUB_OUTPUT": d + "/out"}), \
+                    mock.patch.object(ral.time, "sleep", side_effect=sleep), \
+                    mock.patch.object(st, "utcnow", side_effect=lambda: real() + timedelta(seconds=clock["shift"])), \
+                    mock.patch.object(ral, "build_queue", return_value=[]), \
+                    mock.patch.object(ral, "crunchyroll_series", return_value={}), \
+                    mock.patch.object(ral, "fresh_series", return_value=set()), \
+                    mock.patch.object(ral, "popularity", return_value={}):
+                ral.cmd_plan(mock.Mock(state=d, workers=2, only="", out=d + "/q"))
+            out = open(d + "/out").read()
+            self.assertNotIn("again=true", out)
+            self.assertGreater(clock["shift"], 600)
+
+    def test_finish_starts_the_next_run_during_a_cooldown(self):
+        with tempfile.TemporaryDirectory() as d, mock.patch.object(ral, "ROOT", d), \
+                mock.patch.dict(os.environ, {"GITHUB_OUTPUT": d + "/out"}):
+            st.write_json(d + "/s/control.json", {"cooldown_until": st.after(hours=1)})
+            ral.cmd_finish(mock.Mock(state=d + "/s"))
+            self.assertIn("again=true", open(d + "/out").read())
+
+    def test_daily_totals_are_kept_and_counted_once(self):
+        runs = [{"at": "2026-12-24T09:33:08+00:00", "saved": 6465},
+                {"at": "2026-12-24T21:30:00+00:00", "saved": 10},      # 00:30 Riyadh on Dec 25
+                {"at": "2026-12-25T10:00:00+00:00", "saved": 5}]
+        c = {"runs": list(runs)}
+        ral.update_daily(c)
+        self.assertEqual(c["daily"], {"2026-12-24": 90797, "2026-12-25": 15})
+        ral.update_daily(c)
+        self.assertEqual(c["daily"], {"2026-12-24": 90797, "2026-12-25": 15})
+        c["runs"] = runs[1:] + [{"at": "2026-12-26T05:00:00+00:00", "saved": 7}]
+        ral.update_daily(c)
+        self.assertEqual(c["daily"], {"2026-12-24": 90797, "2026-12-25": 15, "2026-12-26": 7})
+        self.assertEqual(c["daily_counted"], sorted(r["at"] for r in c["runs"]))
 
 
 class PartlyTranslatedTitles(unittest.TestCase):

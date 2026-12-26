@@ -13,9 +13,11 @@ import glob
 import json
 import logging
 import os
+import subprocess
 import threading
 import time
 from collections import Counter
+from datetime import datetime, timedelta, timezone
 from concurrent.futures import ThreadPoolExecutor
 
 from _common import ROOT, setup_logging
@@ -138,13 +140,45 @@ def split(queue, workers, per_worker):
     return [x for x in lots if x]
 
 
+COOLDOWN_WAIT_MAX = 5 * 3600   # seconds one plan job may sleep for a TMDB cooldown (the job may run 6 hours)
+
+
+def cooldown_left(control):
+    """Seconds until the TMDB cooldown ends (0 when there is none)."""
+    until = control.get("cooldown_until") or ""
+    try:
+        end = datetime.fromisoformat(until)
+    except ValueError:
+        return 0
+    if end.tzinfo is None:
+        end = end.replace(tzinfo=timezone.utc)
+    return max(0.0, (end - st.utcnow()).total_seconds())
+
+
+def reload_state(state_dir):
+    """Read the state branch again (it may have changed while this job waited)."""
+    if os.environ.get("GITHUB_ACTIONS") == "true":
+        subprocess.run(["bash", os.path.join(ROOT, "scripts", "state_branch.sh"), "pull", state_dir], check=False)
+
+
 def cmd_plan(a):
     shows, control = st.merge(a.state)
-    now = st.iso(st.utcnow())
-    if (control.get("cooldown_until") or "") > now:
-        log.info("waiting until %s (%s): nothing is started before that", control["cooldown_until"], control.get("cooldown_reason"))
+    left = cooldown_left(control)
+    if left > 0:
+        # GitHub's schedule is often late or skipped, so do not leave the restart to it:
+        # the run that finish starts right after a cooldown waits here until TMDB allows work again.
+        chunk = min(left, COOLDOWN_WAIT_MAX)
+        log.info("cooldown until %s (%s): waiting %.0f s for it to end", control["cooldown_until"],
+                 control.get("cooldown_reason"), chunk)
+        time.sleep(chunk + 5)
+        reload_state(a.state)
+        shows, control = st.merge(a.state)
+        left = cooldown_left(control)
+    if left > 0:
+        log.info("cooldown still until %s: this run stops and the next one keeps waiting", control["cooldown_until"])
         st.save_merged(a.state, shows, control)
-        return write_outputs(workers="[]", count=0)
+        return write_outputs(workers="[]", count=0, again="true")
+    now = st.iso(st.utcnow())
     cfg = load_json(CONFIG, {})
     cr_series = crunchyroll_series(a.state, control)
     nf_shows = load_json(os.path.join(ROOT, "state", "netflix_catalog.json"), {}).get("shows") or {}
@@ -470,6 +504,36 @@ def cmd_work(a):
 
 
 # ------------------------------------------------------------------ finish
+RIYADH = timezone(timedelta(hours=3))
+KNOWN_DAILY = {"2026-12-24": 90797}   # earlier runs of that day already dropped out of the last-48 list
+
+
+def riyadh_day(at):
+    t = datetime.fromisoformat(at)
+    if t.tzinfo is None:
+        t = t.replace(tzinfo=timezone.utc)
+    return t.astimezone(RIYADH).date().isoformat()
+
+
+def update_daily(control):
+    """Add every finished run to control["daily"] (saved fields per Riyadh day). Safe to run twice."""
+    daily = dict(control.get("daily") or {})
+    counted = set(control.get("daily_counted") or [])
+    runs = control.get("runs") or []
+    fresh = not control.get("daily_counted") and not control.get("daily")
+    for run in runs:
+        at = run.get("at")
+        if not at or at in counted:
+            continue
+        day = riyadh_day(at)
+        daily[day] = daily.get(day, 0) + int(run.get("saved") or 0)
+        counted.add(at)
+    if fresh:
+        for day, total in KNOWN_DAILY.items():
+            daily[day] = max(daily.get(day, 0), total)
+    keep = {r.get("at") for r in runs}
+    control["daily"] = dict(sorted(daily.items()))
+    control["daily_counted"] = sorted(a for a in counted if a in keep)
 def summary(shows, control):
     states = Counter(r["status"] for r in shows.values())
     by_lang = Counter(x for r in shows.values() for x in r.get("languages") or [])
@@ -478,6 +542,7 @@ def summary(shows, control):
             "shows_checked": len(shows), "states": dict(states), "saves": sum(r.get("filled", 0) for r in shows.values()),
             "failed": sum(len(r.get("failed") or {}) for r in shows.values()),
             "waiting_until": control.get("cooldown_until") if (control.get("cooldown_until") or "") > st.iso(st.utcnow()) else None,
+            "daily": dict(sorted((control.get("daily") or {}).items())),
             "languages": dict(by_lang.most_common()),
             "recent": [{k: r.get(k) for k in ("name", "tv", "source", "filled", "left", "status", "checked_at")} for r in recent]}
 
@@ -500,13 +565,15 @@ def cmd_finish(a):
             if not r["recent"]:
                 r.pop("recent")
     control["runs"] = ((control.get("runs") or []) + [{"at": now, "saved": saved, "shows": touched}])[-48:]
+    update_daily(control)
     st.save_merged(a.state, shows, control)
     out = summary(shows, control)
     st.write_json(os.path.join(ROOT, "docs", "languages.json"), out)
     waiting = bool(out["waiting_until"])
     log.info("run saved %d, touched %d shows; state: %s", saved, touched, out["states"])
-    # Continue at once only after real progress; otherwise the schedule tries again later.
-    write_outputs(again="true" if progress and not waiting else "false", saved=saved)
+    # Continue at once after real progress; otherwise the schedule tries again later.
+    # After a TMDB cooldown the next run is started now too: its plan waits until the cooldown ends.
+    write_outputs(again="true" if (progress and not waiting) or waiting else "false", saved=saved)
 
 
 def cmd_look(a):
