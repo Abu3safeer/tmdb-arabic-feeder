@@ -38,6 +38,15 @@ jobs:
       - run: pip install -q -r requirements.txt
       - name: Get the feeder state
         run: bash scripts/state_branch.sh pull state-ml
+      # Only does something when Watcher-Data published a new version. It runs here, before any worker starts,
+      # so it needs no job of its own; if it fails, the text prepared last time is used.
+      - name: Prepare new Watcher-Data text
+        if: inputs.only == '' && !inputs.dry_run
+        continue-on-error: true
+        timeout-minutes: 25
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python build_watcher_text.py --pull --if-changed --publish --state state-ml --minutes 15
       - name: Choose the shows for this run
         id: plan
         run: python run_all_languages.py plan --state state-ml --workers "${{ inputs.workers || '19' }}" --only "${{ inputs.only }}" --out queue

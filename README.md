@@ -27,6 +27,18 @@ never filled from a part of its seasons. `python read_netflix_text.py --loop`, r
 completely, reads those shows ahead (a small window at a time) into the branch `netflix-text`, and removes them when
 they are finished. Without it the feeder still works: other runners try these shows again later.
 
+**Watcher-Data** (branch `watcher-text`). `redwolf966/Watcher-Data` publishes the raw titles and descriptions of Shahid,
+StarzPlay, TOD, Prime Video and Netflix. `build_watcher_text.py` prepares them, so a worker only downloads one small file
+per show; it runs at the start of a run when a new version was published (rules: `core/watcher.py`).
+- *Cleaned*: "Episode 3", "الحلقة 3", "Show S1 | E1", dates and numbers are not titles; "watch ..." lines, a description equal to
+  the title or to the show's, and one synopsis used for several episodes are not descriptions; text in another script is not a translation.
+- *Same show*: the title must fit and the year, cast, director, episode titles, dates or description must confirm it. Two equal candidates: neither.
+- *Same numbering*: a season is used only when its episode numbers are exactly TMDB's 1..N. Arabic platforms often cut one long episode
+  into several; such seasons are kept in `pending_mismatches.json` with both counts and are **never written**. The worker checks the count again before it writes.
+- Several platforms with the same show become one entry; each field comes from the first that has it. Crunchyroll still goes first.
+- Netflix series the feeder already reads itself stay with that reader (more languages). Verified ones it did not know are added (`new_netflix.json`).
+- Only series: the feeder writes shows and episodes, not films.
+
 **Unattended operation**
 - Up to 16 workers for 55 minutes, then the run merges the results and starts the next one.
 - The half-hourly schedule restarts it after a failure or a run without progress.

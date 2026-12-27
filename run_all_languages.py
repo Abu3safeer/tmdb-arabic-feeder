@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Fill TMDB show and episode titles/overviews in every language Crunchyroll and Netflix provide.
+"""Fill TMDB show and episode titles/overviews in every language Crunchyroll, Netflix and Watcher-Data provide.
 
   python run_all_languages.py plan   --state DIR --workers 16 --out queue   choose shows for this run
   python run_all_languages.py work   --queue queue/3.json --worker 3        one worker (browser)
@@ -21,7 +21,7 @@ from datetime import datetime, timedelta, timezone
 from concurrent.futures import ThreadPoolExecutor
 
 from _common import ROOT, setup_logging
-from core import langs, mlstate as st, multilang as ml, tmdb_web
+from core import langs, mlstate as st, multilang as ml, tmdb_web, watcher
 from core.engine import BrowserSession, Editor, Stop, start_watchdog, tmdb_regular_episodes
 from core.queue_runner import write_outputs
 from core.state import load_json
@@ -34,6 +34,7 @@ SAVE_EVERY = 300       # seconds between state saves
 PARTIAL_OK = 6         # visits before a Netflix show is accepted without the seasons a runner never sees
 RULES = 3              # version of the reading rules a record was made with
 NETFLIX_SHARE = 3      # every third show of a run is a Netflix one: most languages exist only there
+WATCHER_SHARE = 3      # two of three shows of a run come from Watcher-Data while it has any left
 API_LAG = 10 * 3600    # TMDB's API keeps showing the old translations of an episode for up to ~8 hours
 _tl = threading.local()
 
@@ -95,6 +96,33 @@ def popularity():
             if row.get(key):
                 pop["%s:%s" % (src, row[key])] = row.get("tmdb_popularity") or 0
     return pop
+
+
+def watcher_queue(index, shows, now, busy=()):
+    """Shows with verified Watcher-Data text: new ones, changed text, and those whose next visit is due.
+    A TMDB show another source works on in this run (busy) waits, so two workers never edit the same show."""
+    out = []
+    for tv, info in index.items():
+        key = "watcher:%s" % tv
+        rec = shows.get(key) or {}
+        if info.get("missing") == {} or int(tv) in busy:
+            continue
+        changed = bool(rec) and rec.get("digest") != info["digest"]
+        if rec and not changed and (rec.get("next_check") or "") > now:
+            continue
+        rank = 1 if rec.get("status") == "partial" else 2 if not rec or changed or rec.get("status") == "error" else 3
+        out.append(((rank, -(info.get("popularity") or 0), key),
+                    {"id": key, "source": "watcher", "sid": str(tv), "info": {"tv": int(tv), "digest": info["digest"]}, "rec": rec}))
+    return [x[1] for x in sorted(out, key=lambda x: x[0])]
+
+
+def mix(queue, extra, share=WATCHER_SHARE):
+    """Both lists keep their order; every group of `share` shows has one from the older sources."""
+    out, queue, extra = [], list(queue), list(extra)
+    while queue and extra:
+        out += queue[:1] + extra[:share - 1]
+        queue, extra = queue[1:], extra[share - 1:]
+    return out + queue + extra
 
 
 def build_queue(cr_series, nf_shows, shows, fresh, pop, now, text=()):
@@ -185,18 +213,24 @@ def cmd_plan(a):
     nf_small = {k: dict({x: v.get(x) for x in ("show_id", "name_en", "wikidata_tmdb_tv")},
                         season_ids=[s["video_id"] for s in v.get("seasons") or []]) for k, v in nf_shows.items()}
     cr_small = {k: {x: v.get(x) for x in ("id", "title", "slug", "series_launch_year")} for k, v in cr_series.items()}
+    ready, new_netflix = st.watcher_ready()
+    for sid, v in new_netflix.items():  # verified season by season; read from Netflix itself, in all its languages
+        nf_small.setdefault(sid, {"show_id": sid, "name_en": v["name_en"], "wikidata_tmdb_tv": [v["tv"]],
+                                  "season_ids": v["season_ids"], "only_seasons": v["seasons"]})
     queue = build_queue(cr_small, nf_small, shows, fresh_series(), popularity(), now, st.text_ready())
+    busy = {q["rec"].get("tv") for q in queue}
+    queue = mix(queue, watcher_queue(ready, shows, now, busy))
     if a.only:
         only = a.only.split(",")
         queue = [q for q in queue if q["id"] in only]
-    control["totals"] = {"shows": len(cr_series) + len(nf_shows)}
+    control["totals"] = {"shows": len(cr_series) + len(nf_small) + sum(v.get("missing") != {} for v in ready.values())}
     st.save_merged(a.state, shows, control)
     # TMDB shows that belong to Crunchyroll first: Netflix waits until Crunchyroll's text is in.
     cr_tv = {}
     for r in shows.values():
         if r.get("source") == "crunchyroll" and r.get("tv"):
-            ready = r.get("status") == "done" or r.get("errors", 0) >= 3
-            cr_tv[str(r["tv"])] = "done" if ready and cr_tv.get(str(r["tv"]), "done") == "done" else "waiting"
+            read = r.get("status") == "done" or r.get("errors", 0) >= 3
+            cr_tv[str(r["tv"])] = "done" if read and cr_tv.get(str(r["tv"]), "done") == "done" else "waiting"
     known = {}
     for sid, r in (load_json(os.path.join(ROOT, "state", "plan_build_progress.json"), {}).get("series") or {}).items():
         if r.get("tmdb_tv"):
@@ -243,7 +277,7 @@ def next_check(rec):
         return st.after(days=21)
     if rec.get("failed"):
         return st.after(days=5)
-    return st.after(days=3 if rec.get("airing") else 45)
+    return st.after(days=3 if rec.get("airing") and rec.get("source") != "watcher" else 45)
 
 
 class Worker:
@@ -296,6 +330,21 @@ class Worker:
                 return None, "unmatched", "TMDB show %s does not exist any more" % tv_id
             pairs, stats = ml.map_crunchyroll(eps, tm_eps)
             return tv, pairs, raw, stats
+        if item["source"] == "watcher":
+            tv_id = item["info"]["tv"]
+            if self.data.get("crunchyroll_tv", {}).get(str(tv_id), "done") != "done":
+                return None, "waiting", "Crunchyroll goes first for this show"
+            payload = self.remote.watcher_text(tv_id)
+            if not payload or payload["tv"] != tv_id:
+                raise RuntimeError("the prepared text could not be read")
+            tv, tm_eps = tmdb_regular_episodes(tmdb(), tv_id)
+            if not tv:
+                return None, "unmatched", "TMDB show %s does not exist any more" % tv_id
+            seasons = {}
+            for e in tm_eps:
+                seasons.setdefault(e["season_number"], []).append(e["episode_number"])
+            pairs, moved = watcher.still_same(payload, seasons)
+            return tv, pairs, payload["texts"], {"pairs": len(pairs), "renumbered_since": moved}
         import build_netflix_plans as nfp
         from sources.netflix import NetflixClient, NetflixSource
         if self._nf is None:
@@ -320,7 +369,11 @@ class Worker:
             return None, "waiting", "Crunchyroll goes first for this show"
         if raw is None:
             _, raw = ml.read_netflix(self.pool, self._nf, item["sid"], extra, nf)
-        pairs = [(x["netflix_id"], y["s"], y["n"]) for x, y in found["pairs"]]
+        only = item["info"].get("only_seasons")
+        if only and found["tv_id"] not in item["info"]["wikidata_tmdb_tv"]:
+            return None, "unmatched", "not the TMDB show that was verified"
+        pairs = [(x["netflix_id"], y["s"], y["n"]) for x, y in found["pairs"]
+                 if not only or (y["s"] in only and (x["nf_season"], x["nf_episode"]) == (y["s"], y["n"]))]
         seen, unique = set(), []
         for p in pairs:
             if p[1:] not in seen:
@@ -335,6 +388,8 @@ class Worker:
         for k in ("tv", "name", "languages", "popularity"):
             if old.get(k):
                 rec[k] = old[k]
+        if item["info"].get("digest"):
+            rec["digest"] = item["info"]["digest"]  # another digest = there is new text
         try:
             tv, pairs, raw, stats = (self.read(item) + (None,))[:4]
             if tv is None:
@@ -343,8 +398,11 @@ class Worker:
                     rec["tries"] = old.get("tries", 0) + 1
                 log.info("%s: %s (%s)", item["id"], pairs, raw)
                 return rec
-            texts, dropped = langs.genuine_texts(raw)
-            missing, checked = ml.missing_items(tmdb, tv, pairs, texts, set(self.cfg.get("skip_show_level") or ()))
+            if item["source"] == "watcher":  # cleaned and checked when it was prepared
+                texts, dropped, skip = raw, {}, set()
+            else:
+                (texts, dropped), skip = langs.genuine_texts(raw), set(self.cfg.get("skip_show_level") or ())
+            missing, checked = ml.missing_items(tmdb, tv, pairs, texts, skip)
         except Stop:
             raise
         except Exception as e:  # noqa: BLE001
@@ -579,7 +637,9 @@ def cmd_finish(a):
 def cmd_look(a):
     src, sid = a.only.split(":")
     info = {"show_id": sid, "id": sid}
-    if src == "netflix":
+    if src == "watcher":
+        info = {"tv": int(sid)}
+    elif src == "netflix":
         info = load_json(os.path.join(ROOT, "state", "netflix_catalog.json"), {})["shows"][sid]
     else:
         info = next((s for s in load_json(os.path.join(ROOT, "data", "cr_series_catalog.json"), {})["series"] if s["id"] == sid), info)

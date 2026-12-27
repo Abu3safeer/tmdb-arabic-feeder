@@ -5,6 +5,7 @@
   w/<k>.jsonl     what worker k finished during the current run (merged into shows.jsonl at its end)
   cool/<k>.json   "TMDB asked us to wait until ..." reported by worker k
   (branch netflix-text) nf/<id>.json.gz: see TEXT_BRANCH
+  (branch watcher-text) wt/<tmdb id>.json.gz: see WATCHER_BRANCH
   login/<k>.json  worker k could not log in; pauses the feeder only when no worker got anything done
 
 TMDB itself is the record of what is filled: every visit compares the source with TMDB again, so losing
@@ -25,6 +26,7 @@ import requests
 log = logging.getLogger("sync")
 BRANCH = "multilang-state"
 TEXT_BRANCH = "netflix-text"  # text of Netflix shows the runners cannot read, put there by read_netflix_text.py
+WATCHER_BRANCH = "watcher-text"  # verified text of Watcher-Data, put there by build_watcher_text.py
 
 
 def utcnow():
@@ -111,6 +113,18 @@ def text_ready():
         return set()
 
 
+def watcher_ready():
+    """(shows with verified Watcher-Data text, verified Netflix shows the catalog does not have); empty without the branch."""
+    try:
+        if subprocess.run(["git", "fetch", "-q", "--depth", "1", "origin", WATCHER_BRANCH], capture_output=True, timeout=300).returncode:
+            return {}, {}
+        got = [subprocess.run(["git", "show", "FETCH_HEAD:" + f], capture_output=True, timeout=60) for f in ("index.json", "new_netflix.json")]
+        return json.loads(got[0].stdout)["shows"], json.loads(got[1].stdout or b"{}")
+    except (OSError, ValueError, KeyError, subprocess.SubprocessError) as e:
+        log.warning("Watcher-Data index not usable, the other sources go on: %s", repr(e)[:200])
+        return {}, {}
+
+
 class Remote:
     """Lets a running worker save its own small file on the state branch (GitHub contents API).
 
@@ -153,17 +167,21 @@ class Remote:
 
     def netflix_text(self, sid):
         """(show, {locale: {id: (title, overview)}}) read ahead for the runners, or None."""
+        return self._prepared(TEXT_BRANCH, "nf/%s.json.gz" % sid, unpack_text)
+
+    def watcher_text(self, tv):
+        """The verified payload of one TMDB show (see core/watcher.py merge_shows), or None."""
+        return self._prepared(WATCHER_BRANCH, "wt/%s.json.gz" % tv, lambda data: json.loads(gzip.decompress(data)))
+
+    def _prepared(self, branch, path, unpack):
         if not (self.repo and self.token):
             return None
         try:
-            r = requests.get("https://api.github.com/repos/%s/contents/nf/%s.json.gz" % (self.repo, sid), timeout=60,
-                             params={"ref": TEXT_BRANCH},
+            r = requests.get("https://api.github.com/repos/%s/contents/%s" % (self.repo, path), timeout=60, params={"ref": branch},
                              headers={"Authorization": "Bearer " + self.token, "Accept": "application/vnd.github.raw+json"})
-            if r.status_code != 200:
-                return None
-            return unpack_text(r.content)
-        except (requests.RequestException, OSError, ValueError, KeyError) as e:
-            log.info("text read ahead for %s not usable: %s", sid, repr(e)[:120])
+            return unpack(r.content) if r.status_code == 200 else None
+        except (requests.RequestException, OSError, EOFError, ValueError, KeyError) as e:
+            log.info("%s of %s not usable: %s", path, branch, repr(e)[:120])
             return None
 
     def cooldown_reported(self):
