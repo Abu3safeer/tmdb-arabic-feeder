@@ -5,12 +5,13 @@
 
   1. download the feeds named in feeds.json and check both SHA-256 digests;
   2. clean the text and find each series on TMDB (core/watcher.py has the rules);
-  3. keep only seasons numbered exactly like TMDB; the others go to pending_mismatches.json, never to TMDB;
+  3. keep seasons numbered exactly like TMDB, and from the others the episodes that are proven to be one TMDB episode
+     (Episode Groups, titles, synopses, dates, lengths); the rest goes to pending_mismatches.json, never to TMDB;
   4. write the branch watcher-text:
        index.json                what the plan needs: TMDB show -> name, fields missing, digest
        wt/<tmdb id>.json.gz      verified episodes and their text for one worker visit
        matches.json.gz           decisions, so only new or changed series are looked up next time
-       pending_mismatches.json   seasons with another numbering, for later
+       pending_mismatches.json   seasons (and parts of seasons) with another numbering, for later
        new_netflix.json          verified Netflix series the feeder's own Netflix reader did not know
 Only series are used: the feeder writes TV shows and episodes. TMDB is only read here, slowly.
 """
@@ -39,7 +40,7 @@ from core.state import load_json
 log = logging.getLogger("sync")
 SOURCE = "https://raw.githubusercontent.com/redwolf966/Watcher-Data/HEAD/"
 RELEASE = "https://github.com/redwolf966/Watcher-Data/releases/download/%s/%s"
-RULES = 1             # raise it when the matching rules change: every series is then checked again
+RULES = 2             # raise it when the matching rules change: every series is then checked again
 AGAIN_DAYS = {"matched": 30, "unmatched": 21}
 RATE = 12.0           # TMDB API reads per second, all threads together
 READER_HAS = ("done", "partial", "waiting")  # the feeder's own Netflix reader takes care of these
@@ -121,7 +122,8 @@ def load_works(platform, texts_path, full_path):
                     day = iso_day(e.get("releaseDateISO") or e.get("releaseDate"))
                     made = number(str(e.get("productionYear") or iso_day(e.get("productionDate"))[:4] or day[:4]))
                     sy.add(made)
-                    eps.append({"id": str(e["id"]), "n": number(e.get("n")), "titles": et, "descriptions": ed, "date": day})
+                    eps.append({"id": str(e["id"]), "n": number(e.get("n")), "titles": et, "descriptions": ed, "date": day,
+                                "secs": e["duration"] if isinstance(e.get("duration"), (int, float)) else 0})
                 if not n or not eps:
                     continue
                 sy.discard(None)
@@ -166,8 +168,8 @@ class Reader:
         if self.db:
             self.db.execute("create table if not exists c (k text primary key, v text)")
 
-    def get(self, path, trim, **params):
-        key = path + json.dumps(params, sort_keys=True, ensure_ascii=False)
+    def get(self, path, trim, tag="", **params):
+        key = tag + path + json.dumps(params, sort_keys=True, ensure_ascii=False)
         if self.db:
             with self.lock:
                 row = self.db.execute("select v from c where k=?", (key,)).fetchone()
@@ -204,6 +206,22 @@ class Reader:
             d["seasons"] = {int(k): v for k, v in d["seasons"].items()}
         return d
 
+    def details(self, tv, seasons):
+        """{season: episodes with name, date, runtime and synopsis in English and Arabic}: what other numbering is checked with."""
+        out, seasons = {}, sorted(s for s in seasons if s > 0)
+        for lang, end in (("en-US", ""), ("ar-SA", "_ar")):
+            for a in range(0, len(seasons), 20):
+                got = self.get("/tv/%s" % tv, trim_details, tag="details:", language=lang, append_to_response=",".join("season/%d" % s for s in seasons[a:a + 20]))
+                for s, eps in got.items():
+                    here = out.setdefault(int(s), {})
+                    for n, name, date, runtime, text in eps:
+                        e = here.setdefault(n, {"n": n, "name": "", "date": date, "runtime": runtime, "overview": ""})
+                        e.update({"name" + end: name, "overview" + end: text})
+        return {s: list(eps.values()) for s, eps in out.items()}
+
+    def group(self, gid):
+        return self.get("/tv/episode_group/%s" % gid, trim_group, tag="group:")
+
     def filled(self, tv, lang, seasons):
         """{(season, episode): (has title, has overview)} in one language. A show without any reads as empty."""
         out = {}
@@ -220,6 +238,20 @@ def trim_seasons(d):
         if k.startswith("season/") and v:
             out[k[7:]] = [{"n": e["episode_number"], "name": e.get("name") or "", "date": e.get("air_date") or ""} for e in v.get("episodes") or []]
     return out
+
+
+def trim_details(d):
+    return {k[7:]: [[e["episode_number"], e.get("name") or "", e.get("air_date") or "", e.get("runtime") or 0, e.get("overview") or ""] for e in v.get("episodes") or []]
+            for k, v in (d or {}).items() if k.startswith("season/") and v}
+
+
+def trim_group(d):
+    """An Episode Group; its episodes keep TMDB's own season and episode number."""
+    def order(rows):
+        return sorted(rows or [], key=lambda x: x.get("order") or 0)
+
+    return d and {"id": d["id"], "name": d.get("name") or "", "type": d.get("type"), "groups": [
+        {"name": g.get("name") or "", "episodes": [[e.get("season_number") or 0, e.get("episode_number")] for e in order(g.get("episodes"))]} for g in order(d.get("groups"))]}
 
 
 def trim_filled(d):
@@ -304,6 +336,17 @@ def decide(tm, work, hints=()):
     if held:
         rec["groups"] = [g for g in show["groups"] if g["groups"] and g["episodes"]][:12]
         rec["tmdb_seasons"] = {str(s): len(v) for s, v in show["seasons"].items()}
+        details = tm.details(show["id"], show["seasons"])
+        mapped = wr.map_other_numbering(work, details, [g for g in (tm.group(x["id"]) for x in rec["groups"]) if g], held)
+        # a season with TMDB's numbering keeps its episodes
+        own = {(int(s), n) for s, rows in rec["ids"].items() for _, n in rows}
+        for m in mapped.values():
+            m["rows"] = [list(r) for r in m["rows"] if tuple(r[1:]) not in own]
+        rec["mapped"] = {str(s): m for s, m in mapped.items() if m["rows"]}
+        there = {"%s:%s" % (s, e["n"]): [e["date"], e["name"]] for s, eps in details.items() for e in eps}
+        used = {"%s:%s" % tuple(r[1:]) for m in rec["mapped"].values() for r in m["rows"]}
+        rec["targets"] = {k: there[k] for k in sorted(used)}
+        rec["sizes"] = {str(s): len(details[s]) for s in {int(k.split(":")[0]) for k in used}}
     return rec
 
 
@@ -397,13 +440,12 @@ def build(a):
                 log.info("%d of %d series checked, %d TMDB reads", i, len(works), tm.calls)
 
     # ---- group by TMDB show
-    parts, pending, new_netflix = [], [], {}
+    parts, pending, new_netflix, recovered, reasons = [], [], {}, defaultdict(Counter), Counter()
     for w in works:
         p, key = w["platform"], "%s:%s" % (w["platform"], w["id"])
         rec, c = known.get(key), stats[w["platform"]]
         if not rec or rec["fp"] != fingerprint(w):
             continue
-        w_eps = {s["number"]: s for s in w["seasons"]}
         if not rec.get("tv"):
             c["ambiguous" if rec["why"].startswith("ambiguous") else "unmatched"] += bool(w["texts"])
             continue
@@ -416,13 +458,23 @@ def build(a):
             c["mismatch_seasons"] += len(rec["held"])
             c["mismatch_episodes"] += sum(h["platform_episodes"] for h in rec["held"])
         for h in rec["held"]:
-            ids = [e["id"] for e in w_eps[h["season"]]["episodes"]] if h["season"] in w_eps else []
+            m = (rec.get("mapped") or {}).get(str(h["season"])) or {"rows": []}
+            done = {r[0] for r in m["rows"]}
+            if done:
+                how = "group" if m.get("group") else m["by"]
+                got = [sum(bool(x) for i in done for x in items.get(i, ())) for items in w["texts"].values()]
+                if any(got):
+                    recovered[how].update(seasons=1, episodes=len(done), fields=sum(got), arabic=sum(bool(x) for i in done for x in (w["texts"].get("ar-SA") or {}).get(i, ())))
+                    reasons[h["reason"]] += 1
+                    c["mapped_seasons"] += 1
+                    c["mapped_episodes"] += len(done)
+            ids = [e["id"] for s in w["seasons"] if s["number"] == h["season"] for e in s["episodes"] if e["id"] not in done]
             fields = {loc: sum(bool(x) for i in ids for x in items.get(i, ())) for loc, items in w["texts"].items()}
             fields = {k: v for k, v in fields.items() if v}
             if not fields:
                 continue
             same = [g for g in rec.get("groups") or [] if g["episodes"] == sum(len(s["episodes"]) for s in w["seasons"])]
-            pending.append(dict(h, status="episode_mismatch", platform=p, work=w["id"], title=w["titles"].get("en") or w["titles"].get("ar"),
+            pending.append(dict(h, status="partly_mapped" if done else "episode_mismatch", episodes_mapped=len(done), platform=p, work=w["id"], title=w["titles"].get("en") or w["titles"].get("ar"),
                                 title_ar=w["titles"].get("ar"), tmdb_tv=rec["tv"], tmdb_name=rec["name"], tmdb_seasons=rec.get("tmdb_seasons"),
                                 platform_seasons={str(s["number"]): len(s["episodes"]) for s in w["seasons"]},
                                 fields_held=fields, episode_groups_with_same_count=same, popularity=rec["popularity"]))
@@ -434,10 +486,15 @@ def build(a):
                                             "season_ids": [s["id"] for s in w["seasons"]]}
             elif (records.get("netflix:" + w["id"]) or {}).get("status") in READER_HAS:
                 c["already_with_netflix_reader"] += 1
+                if rec.get("mapped"):  # the reader leaves seasons with another numbering out
+                    texts = {loc: {i: x for i, x in items.items() if i != wr.SHOW} for loc, items in w["texts"].items()}
+                    parts.append({"platform": p, "work": w["id"], "tv": rec["tv"], "name": rec["name"], "ready": {}, "counts": {},
+                                  "mapped": rec["mapped"], "targets": rec["targets"], "sizes": rec["sizes"], "texts": texts, "rec": rec})
                 continue
         if w["texts"]:
             parts.append({"platform": p, "work": w["id"], "tv": rec["tv"], "name": rec["name"], "ready": rec["ids"],
-                          "counts": rec["ready"], "texts": w["texts"], "rec": rec})
+                          "counts": rec["ready"], "texts": w["texts"], "rec": rec, "mapped": rec.get("mapped"),
+                          "targets": rec.get("targets"), "sizes": rec.get("sizes")})
     payloads = wr.merge_shows(parts)
     recs = {x["tv"]: x["rec"] for x in parts}
     in_feeder = {r["tv"] for r in records.values() if r.get("tv") and r.get("source") != "watcher"}
@@ -476,8 +533,11 @@ def build(a):
     pending.sort(key=lambda x: (-x["popularity"], x["title"] or "", x["season"]))
     totals = {"tmdb_shows": len(shows), "to_feed": len(keep), "to_feed_enriching": sum(shows[k]["enriches"] for k in keep),
               "to_feed_new": sum(not shows[k]["enriches"] for k in keep), "missing_fields": fields,
-              "missing_total": sum(map(sum, fields.values())), "pending_seasons": len(pending),
-              "pending_reasons": dict(Counter(x["reason"] for x in pending).most_common()), "new_netflix": len(new_netflix)}
+              "missing_total": sum(map(sum, fields.values())), "pending_seasons": sum(x["status"] == "episode_mismatch" for x in pending),
+              "pending_reasons": dict(Counter(x["reason"] for x in pending if x["status"] == "episode_mismatch").most_common()),
+              "partly_mapped_seasons": sum(x["status"] == "partly_mapped" for x in pending),
+              "recovered": {k: dict(v) for k, v in sorted(recovered.items())}, "recovered_reasons": dict(reasons.most_common()),
+              "mapped_episodes": sum(s["episodes"] for s in shows.values()), "new_netflix": len(new_netflix)}
     st.write_json(os.path.join(a.folder, "index.json"), {"version": version, "rules": RULES, "unfinished": len(late) + len(slow), "updated_at": st.iso(st.utcnow()),
                                                          "platforms": {p: dict(c) for p, c in stats.items()}, "totals": totals, "shows": shows})
     st.write_json(os.path.join(a.folder, "pending_mismatches.json"), pending)

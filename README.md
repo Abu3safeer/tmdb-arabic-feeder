@@ -33,8 +33,13 @@ per show; it runs at the start of a run when a new version was published (rules:
 - *Cleaned*: "Episode 3", "الحلقة 3", "Show S1 | E1", dates and numbers are not titles; "watch ..." lines, a description equal to
   the title or to the show's, and one synopsis used for several episodes are not descriptions; text in another script is not a translation.
 - *Same show*: the title must fit and the year, cast, director, episode titles, dates or description must confirm it. Two equal candidates: neither.
-- *Same numbering*: a season is used only when its episode numbers are exactly TMDB's 1..N. Arabic platforms often cut one long episode
-  into several; such seasons are kept in `pending_mismatches.json` with both counts and are **never written**. The worker checks the count again before it writes.
+- *Same numbering*: a season is used as it is only when its episode numbers are exactly TMDB's 1..N. The worker checks the count again before it writes.
+- *Other numbering*: text always goes to TMDB's own season and episode number. From a season numbered differently an episode is used only when it is
+  proven to be one TMDB episode: by its title or synopsis, by an Episode Group on TMDB cut exactly like the platform, by number and air date, by the same
+  total with other season borders, by nearly all other seasons being equal, or by lengths that fit in one place only. Titles that disagree or lengths that
+  do not fit reject it. The worker checks that each of these episodes still has the date and name it was matched with; the season may have grown.
+- *On hold*: everything else stays in `pending_mismatches.json` and is **never written**. Arabic platforms often cut one long episode into two or three;
+  those parts have no episode on TMDB. `partly_mapped` seasons list only what is left of them.
 - Several platforms with the same show become one entry; each field comes from the first that has it. Crunchyroll still goes first.
 - Netflix series the feeder already reads itself stay with that reader (more languages). Verified ones it did not know are added (`new_netflix.json`).
 - Only series: the feeder writes shows and episodes, not films.

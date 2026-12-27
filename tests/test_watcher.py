@@ -30,6 +30,210 @@ def tmdb_show(seasons, **kw):
     return s
 
 
+def live(*names, dates=()):
+    """What a worker reads of one season: a number of episodes, or their names (and dates)."""
+    names = ["Episode %d" % n for n in range(1, names[0] + 1)] if names and isinstance(names[0], int) else names
+    return [{"n": n, "name": x, "date": dates[n - 1] if dates else ""} for n, x in enumerate(names, 1)]
+
+
+WORDS = ("Storm Harbor Winter Traitor Homecoming Lantern Orchard Silence Reckoning Compass Threshold Garden Verdict Eclipse Ransom Monsoon "
+         "Lullaby Fortress Mirage Whisper Avalanche Sparrow Inheritance Crossroads Ember Tribunal Voyage Labyrinth Harvest Masquerade").split()
+
+
+def names_from(first, count):
+    return {n: WORDS[first - 1 + n - 1] for n in range(1, count + 1)}
+
+
+def details(*seasons):
+    """TMDB seasons as Reader.details gives them: (number, count, {n: name}, {n: runtime}, {n: date})."""
+    out = {}
+    for row in seasons:
+        s, count, names, runtime, dates = (list(row) + [None] * 3)[:5]
+        out[s] = [{"n": n, "name": (names or {}).get(n, "Episode %d" % n), "date": (dates or {}).get(n, ""), "runtime": (runtime or {}).get(n, 0),
+                   "overview": "", "name_ar": "", "overview_ar": ""} for n in range(1, count + 1)]
+    return out
+
+
+def titled(count, first=1, minutes=None):
+    """Platform episodes 1..count that are called like TMDB's from `first` on."""
+    eps = episodes(count, titles={n: {"en": WORDS[first + n - 2]} for n in range(1, count + 1)}, prefix="t%d-" % first)
+    for e in eps:
+        e["secs"] = (minutes or {}).get(e["n"], 0) * 60
+    return eps
+
+
+def lengths(eps, minutes):
+    return [dict(e, secs=m * 60) for e, m in zip(eps, minutes)]
+
+
+def group(*parts, name="Netflix", names=None):
+    return {"id": "g1", "name": name, "type": 4, "groups": [{"name": (names or {}).get(i, "Part %d" % i), "episodes": [list(x) for x in p]} for i, p in enumerate(parts, 1)]}
+
+
+VARIED = [44, 51, 47, 39, 58, 42, 49, 61, 40, 53, 45, 57]
+
+
+class OtherNumbering(unittest.TestCase):
+    def mapped(self, w, tmdb, groups=()):
+        tm = tmdb_show([])
+        tm["seasons"] = tmdb
+        held = wr.check_seasons(w, tm)[1]
+        return {s: (m["by"], [r[1:] for r in m["rows"]]) for s, m in wr.map_other_numbering(w, tmdb, groups, held).items()}
+
+    # -- Episode Groups
+    def test_two_parts_of_one_tmdb_season(self):
+        w = work([(1, lengths(episodes(6), [24] * 6)), (2, lengths(episodes(5, prefix="f"), [24] * 5))])
+        tmdb = details((1, 11, names_from(1, 11), dict.fromkeys(range(1, 12), 24)))
+        g = group([(1, n) for n in range(1, 7)], [(1, n) for n in range(7, 12)])
+        self.assertEqual(self.mapped(w, tmdb, [g]), {1: ("group", [(1, n) for n in range(1, 7)]), 2: ("group", [(1, n) for n in range(7, 12)])})
+        self.assertEqual(self.mapped(w, tmdb), {})  # eleven episodes and no group: nothing proves the order
+
+    def test_group_that_crosses_tmdb_seasons_skips_specials(self):
+        tmdb = details((1, 5, None, dict.fromkeys(range(1, 6), 24)), (2, 4, None, dict.fromkeys(range(1, 5), 24)))
+        g = group([(1, 1), (1, 2), (0, 1), (1, 3)], [(1, 4), (1, 5), (2, 1)], [(2, 2), (2, 3), (2, 4)])
+        w = work([(1, lengths(episodes(4), [24] * 4)), (2, lengths(episodes(3, prefix="f"), [24] * 3)), (3, lengths(episodes(3, prefix="g"), [24] * 3))])
+        self.assertEqual(self.mapped(w, tmdb, [g]), {1: ("group", [(1, 1), (1, 2), (1, 3)]), 2: ("group", [(1, 4), (1, 5), (2, 1)]), 3: ("group", [(2, 2), (2, 3), (2, 4)])})
+
+    def test_group_needs_the_same_cut_and_lengths(self):
+        tmdb = details((1, 11, None, dict.fromkeys(range(1, 12), 60)))
+        g = group([(1, n) for n in range(1, 7)], [(1, n) for n in range(7, 12)])
+        other = work([(1, lengths(episodes(5), [60] * 5)), (2, lengths(episodes(6, prefix="f"), [60] * 6))])
+        self.assertEqual(self.mapped(other, tmdb, [g]), {})
+        short = work([(1, lengths(episodes(6), [30] * 6)), (2, lengths(episodes(5, prefix="f"), [30] * 5))])
+        self.assertEqual(self.mapped(short, tmdb, [g]), {})
+        unknown = work([(1, episodes(6)), (2, episodes(5, prefix="f"))])
+        self.assertEqual(self.mapped(unknown, tmdb, [g]), {})
+
+    def test_groups_that_disagree_or_repeat_are_not_used(self):
+        tmdb = details((1, 11, None, dict.fromkeys(range(1, 12), 24)))
+        w = work([(1, lengths(episodes(6), [24] * 6)), (2, lengths(episodes(5, prefix="f"), [24] * 5))])
+        a = group([(1, n) for n in range(1, 7)], [(1, n) for n in range(7, 12)])
+        turned = group([(1, n) for n in range(6, 0, -1)], [(1, n) for n in range(11, 6, -1)])
+        self.assertEqual(self.mapped(w, tmdb, [a, turned]), {})
+        self.assertEqual(self.mapped(w, tmdb, [group([(1, n) for n in range(1, 7)], [(1, 7)] * 5)]), {})
+
+    def test_titles_against_the_group_win(self):
+        tmdb = details((1, 11, names_from(1, 11), dict.fromkeys(range(1, 12), 24)))
+        g = group([(1, n) for n in range(1, 7)], [(1, n) for n in range(7, 12)])
+        w = work([(1, lengths(titled(6, first=15), [24] * 6)), (2, lengths(episodes(5, prefix="f"), [24] * 5))])
+        self.assertNotIn(1, self.mapped(w, tmdb, [g]))
+
+    # -- titles and synopses
+    def test_incomplete_season_with_titles(self):
+        self.assertEqual(self.mapped(work([(1, titled(6))]), details((1, 10, names_from(1, 10)))), {1: ("content", [(1, n) for n in range(1, 7)])})
+
+    def test_incomplete_season_without_or_with_other_titles(self):
+        self.assertEqual(self.mapped(work([(1, episodes(6))]), details((1, 10, names_from(1, 10)))), {})
+        self.assertEqual(self.mapped(work([(1, titled(6, first=15))]), details((1, 10, names_from(1, 10)))), {})
+
+    def test_left_out_episode_shifts_the_numbers(self):
+        eps = [dict(e, n=i) for i, e in enumerate((e for e in titled(8) if e["n"] != 4), 1)]
+        self.assertEqual(self.mapped(work([(1, eps)]), details((1, 8, names_from(1, 8)))), {1: ("content", [(1, n) for n in (1, 2, 3, 5, 6, 7, 8)])})
+
+    def test_season_of_another_number(self):
+        self.assertEqual(self.mapped(work([(1, titled(10)), (2, titled(5, first=11))]), details((1, 20, names_from(1, 20))))[2], ("content", [(1, n) for n in range(11, 16)]))
+
+    def test_episode_without_title_only_between_sure_ones(self):
+        eps = titled(8)
+        eps[3]["titles"] = eps[7]["titles"] = {}
+        got = self.mapped(work([(1, eps)]), details((1, 12, names_from(1, 12))))
+        self.assertEqual(got, {1: ("content", [(1, n) for n in range(1, 8)])})  # 4 lies between 3 and 5; nothing follows 8
+
+    def test_two_parts_and_doubles_are_left_out(self):
+        cut = lengths(titled(8), [45] * 8)
+        cut[1]["titles"] = cut[2]["titles"] = {"en": WORDS[1]}  # one episode in two videos
+        cut[5]["secs"] = 90 * 60  # two episodes in one video
+        got = self.mapped(work([(1, cut)]), details((1, 10, names_from(1, 10), dict.fromkeys(range(1, 11), 45))))
+        self.assertEqual(got[1][1], [(1, n) for n in (1, 4, 5, 7, 8)])
+
+    def test_synopsis_proves_an_episode(self):
+        def story(n):
+            return " ".join("%s%s" % (w.lower(), "abcdefghijkl"[n]) for w in WORDS[n:n + 8])
+        eps = episodes(6, descriptions={n: {"en": story(n + 2)} for n in range(1, 7)})
+        tmdb = details((1, 10))
+        for e in tmdb[1]:
+            e["overview"] = story(e["n"])
+        self.assertEqual(self.mapped(work([(1, eps)]), tmdb), {1: ("content", [(1, n) for n in range(3, 9)])})
+
+    # -- dates and lengths
+    def test_dates(self):
+        dates = {n: "2021-%02d-%02d" % (1 + (n - 1) // 4, 1 + 7 * ((n - 1) % 4)) for n in range(1, 11)}
+        eps = [dict(e, date=dates.get(e["n"], "2022-01-01")) for e in episodes(11)]  # and one special at the end
+        self.assertEqual(self.mapped(work([(1, eps)]), details((1, 10, None, None, dates))), {1: ("dates", [(1, n) for n in range(1, 11)])})
+        eps = [dict(e, date=dates.get(e["n"] + 1, "2022-01-01")) for e in episodes(6)]
+        self.assertEqual(self.mapped(work([(1, eps)]), details((1, 10, None, None, dates))), {})
+
+    def test_lengths_place_a_season(self):
+        runtime = dict(enumerate(VARIED, 1))
+        self.assertEqual(self.mapped(work([(1, lengths(episodes(8), VARIED))]), details((1, 12, None, runtime))), {1: ("runtime", [(1, n) for n in range(1, 9)])})
+        self.assertEqual(self.mapped(work([(1, lengths(episodes(8), [45] * 8))]), details((1, 12, None, dict.fromkeys(range(1, 13), 45)))), {})
+        self.assertEqual(self.mapped(work([(1, lengths(episodes(8), VARIED[::-1]))]), details((1, 12, None, runtime))), {})
+
+    def test_whole_show_with_other_borders(self):
+        minutes = dict.fromkeys(range(1, 13), 24)
+        w = work([(1, lengths(episodes(24), [24] * 24))])
+        self.assertEqual(self.mapped(w, details((1, 12, None, minutes), (2, 12, None, minutes))), {1: ("whole_show", [(s, n) for s in (1, 2) for n in range(1, 13)])})
+        # the same total by chance: the platform's own names show that number 6 is missing
+        eps = lengths(episodes(24, titles={n: {"en": "Episode %d" % (n + (n > 5))} for n in range(1, 25)}), [24] * 24)
+        self.assertEqual(self.mapped(work([(1, eps)]), details((1, 12, None, minutes), (2, 12, None, minutes))), {})
+
+    def test_season_next_to_an_incomplete_one(self):
+        minutes = dict.fromkeys(range(1, 11), 24)
+        tmdb = details(*[(s, 10, None, minutes) for s in range(1, 6)])
+        w = work([(s, lengths(episodes(9 if s == 4 else 10, prefix="s%d-" % s), [24] * 10)) for s in range(1, 6)])
+        self.assertEqual({s: x[0] for s, x in self.mapped(w, tmdb).items()}, {5: "same_seasons"})
+
+    # -- what stays on hold
+    def test_ertugrul_stays_on_hold(self):
+        counts, here = (26, 35, 30, 30, 29), (76, 103, 91, 90, 88)
+        tmdb = details(*[(s, c, None, dict.fromkeys(range(1, c + 1), 120)) for s, c in enumerate(counts, 1)])
+        w = work([(s, lengths(episodes(c, prefix="s%d-" % s), [44] * c)) for s, c in enumerate(here, 1)])
+        g = group(*[[(s, n) for n in range(1, c + 1)] for s, c in enumerate(counts, 1)])
+        self.assertEqual(self.mapped(w, tmdb, [g]), {})
+
+    def test_parts_never_fit_even_when_the_count_does(self):
+        tmdb = details((1, 26, None, dict.fromkeys(range(1, 27), 120)), (2, 26, None, dict.fromkeys(range(1, 27), 120)))
+        w = work([(1, lengths(episodes(52), [44] * 52))])  # half of what a cut show would have
+        self.assertEqual(self.mapped(w, tmdb, [group([(s, n) for s in (1, 2) for n in range(1, 27)])]), {})
+
+
+class StillTheSame(unittest.TestCase):
+    def payload(self, *targets, size=8, **kw):
+        keys = ["1:%d" % (i + 6) for i in range(1, len(targets) + 1)]
+        return dict({"counts": {}, "pairs": [[k, 1, int(k[2:])] for k in keys], "mapped": dict(zip(keys, targets)), "strict": [], "sizes": {"1": size}}, **kw)
+
+    def pairs(self, p, eps):
+        got, moved = wr.still_same(p, {1: eps})
+        return [x[0] for x in got], moved
+
+    def test_season_length_of_the_platform_does_not_matter(self):
+        p = self.payload(["", WORDS[6]], ["", WORDS[7]])
+        self.assertEqual(self.pairs(p, live(*WORDS[:8])), (["1:7", "1:8"], []))
+        self.assertEqual(self.pairs(p, live(*WORDS[:12])), (["1:7", "1:8"], []))  # TMDB added episodes
+
+    def test_moved_or_gone_episodes_are_left_out(self):
+        p = self.payload(["", WORDS[6]], ["", WORDS[7]])
+        self.assertEqual(self.pairs(p, live("New", *WORDS[:8])), ([], [1]))
+        self.assertEqual(self.pairs(p, live(*WORDS[:7])), (["1:7"], [1]))
+        self.assertEqual(wr.still_same(p, {}), ([], [1]))
+
+    def test_episode_without_a_name(self):
+        weekly = ["2024-01-%02d" % (3 * n) for n in range(1, 10)]
+        p = self.payload([weekly[6], "Episode 7"], [weekly[7], "Episode 8"])
+        self.assertEqual(self.pairs(p, live(8, dates=weekly))[0], ["1:7", "1:8"])
+        self.assertEqual(self.pairs(p, live(9, dates=weekly))[0], ["1:7", "1:8"])
+        self.assertEqual(self.pairs(p, live(9, dates=["2023-12-01"] + weekly))[0], [])
+        same_day = ["2024-01-01"] * 9
+        p = self.payload(["2024-01-01", "Episode 7"], ["2024-01-01", "Episode 8"])
+        self.assertEqual(self.pairs(p, live(8, dates=same_day))[0], ["1:7", "1:8"])
+        self.assertEqual(self.pairs(p, live(9, dates=same_day))[0], [])  # the date does not tell which one is new
+
+    def test_both_kinds_in_one_season(self):
+        p = self.payload(["", WORDS[6]], counts={"1": 8}, strict=["1:7"])
+        self.assertEqual(self.pairs(p, live(*WORDS[:8]))[0], ["1:7"])
+        self.assertEqual(self.pairs(p, live(*WORDS[:9])), ([], [1]))
+
+
 class Numbering(unittest.TestCase):
     def test_split_episodes_are_held(self):
         ready, held = wr.check_seasons(work([(1, episodes(76))]), tmdb_show([(1, 26, None), (2, 35, None)]))
@@ -74,7 +278,7 @@ class Numbering(unittest.TestCase):
 
     def test_renumbered_on_tmdb_after_the_check(self):
         payload = {"counts": {"1": 2, "2": 2}, "pairs": [["1:1", 1, 1], ["2:1", 2, 1]]}
-        self.assertEqual(wr.still_same(payload, {1: [1, 2], 2: [1, 2, 3]}), ([("1:1", 1, 1)], [2]))
+        self.assertEqual(wr.still_same(payload, {1: live(2), 2: live(3)}), ([("1:1", 1, 1)], [2]))
 
 
 class SameShow(unittest.TestCase):
@@ -153,6 +357,18 @@ class Merge(unittest.TestCase):
         self.assertEqual((wr.merge_shows([p])[5]["pairs"], wr.merge_shows([p])[5]["texts"]), ([], {"ar-SA": {"show": ("اسم", "")}}))
 
 
+class MergeMapped(unittest.TestCase):
+    def test_mapped_text_lands_on_tmdbs_numbers(self):
+        part = {"platform": "netflix", "work": "1", "tv": 5, "name": "X", "ready": {}, "counts": {}, "texts": {"ar-SA": {"a": ("الأول", ""), "b": ("الثاني", ""), "c": ("معلّق", "")}},
+                "mapped": {"2": {"by": "group", "rows": [["a", 1, 7], ["b", 1, 8]]}}, "targets": {"1:7": ["2024-01-01", "Seven"], "1:8": ["", "Eight"]}, "sizes": {"1": 8}}
+        other = {"platform": "shahid", "work": "2", "tv": 5, "name": "X", "ready": {"1": [["s8", 8]]}, "counts": {"1": 8}, "texts": {"ar-SA": {"s8": ("", "وصف")}}}
+        p = wr.merge_shows([part])[5]
+        self.assertEqual(p["texts"], {"ar-SA": {"1:7": ("الأول", ""), "1:8": ("الثاني", "")}})
+        self.assertEqual((p["counts"], p["strict"], p["sizes"], p["mapped"]["1:8"]), ({}, [], {"1": 8}, ["", "Eight"]))
+        p = wr.merge_shows([part, other])[5]
+        self.assertEqual((p["texts"]["ar-SA"]["1:8"], p["counts"], p["strict"]), (("الثاني", "وصف"), {"1": 8}, ["1:8"]))
+
+
 class Queue(unittest.TestCase):
     INDEX = {"5": {"digest": "a", "popularity": 3, "missing": {"ar-SA": [1, 0]}}, "6": {"digest": "b", "popularity": 9, "missing": None},
              "7": {"digest": "c", "popularity": 99, "missing": {}}}
@@ -180,8 +396,8 @@ class Queue(unittest.TestCase):
         w.write = lambda tv, todo, rec: written.update(todo)
         return w, written
 
-    def visit(self, w):
-        eps = [{"season_number": s, "episode_number": n} for s, n in ((1, 1), (1, 2), (2, 1), (2, 2))]  # TMDB added an episode to season 2
+    def visit(self, w, eps=None):
+        eps = eps or [{"season_number": s, "episode_number": n} for s, n in ((1, 1), (1, 2), (2, 1), (2, 2))]  # TMDB added an episode to season 2
         api = mock.Mock()
         api.episode_translations.return_value = {"translations": [{"iso_639_1": "ar", "iso_3166_1": "SA", "data": {"name": "موجود", "overview": ""}}]}
         api.tv_translations.return_value = {}
@@ -195,6 +411,18 @@ class Queue(unittest.TestCase):
         self.assertEqual({p["key"]: p["fields"] for p in written["ar-SA"]},
                          {"5:show:ar-SA": {"overview": "وصف المسلسل"}, "5:1:1:ar-SA": {"overview": "وصف الحلقة الأولى"}})
         self.assertEqual((rec["digest"], rec["match"]["renumbered_since"]), ("a", [2]))
+
+    def test_worker_writes_mapped_episodes_to_tmdbs_numbers(self):
+        w, written = self.worker()
+        w.remote.watcher_text.return_value = {
+            "tv": 5, "counts": {}, "pairs": [["1:3", 1, 3], ["1:4", 1, 4], ["1:5", 1, 5]], "strict": [], "sizes": {"1": 5},
+            "mapped": {"1:3": ["", "Winter"], "1:4": ["", "Traitor"], "1:5": ["", "Homecoming"]},
+            "texts": {"ar-SA": {"1:3": ["عنوان", "وصف ثالث"], "1:4": ["", "وصف رابع"], "1:5": ["", "وصف خامس"]}}}
+        # the platform has three episodes, TMDB six by now, and number 5 is another episode than before
+        eps = [{"season_number": 1, "episode_number": n, "name": x} for n, x in enumerate(("Storm", "Harbor", "Winter", "Traitor", "Lantern", "Homecoming"), 1)]
+        rec = self.visit(w, eps)
+        self.assertEqual({p["key"]: p["fields"] for p in written["ar-SA"]}, {"5:1:3:ar-SA": {"overview": "وصف ثالث"}, "5:1:4:ar-SA": {"overview": "وصف رابع"}})
+        self.assertEqual(rec["match"], {"pairs": 2, "renumbered_since": [1]})
 
     def test_new_netflix_show_uses_only_verified_seasons(self):
         import build_netflix_plans as nfp
@@ -232,6 +460,7 @@ class Build(unittest.TestCase):
             tm = {"ok": tmdb_show([(1, 2, None)], id=1), "split": tmdb_show([(1, 2, None)], id=2)}
             reader = mock.Mock(calls=0)
             reader.filled.return_value = {(1, 1): [False, True]}
+            reader.details.return_value = details((1, 2, None, {1: 120, 2: 120}))
             args = mock.Mock(folder=d, work=d, state="", cache="", minutes=5, threads=2, limit=0, platforms=["tod"], if_changed=False)
             with mock.patch.object(bw, "download", lambda w: ("v1", {p: paths for p in wr.PLATFORMS})), mock.patch.object(bw, "Reader", lambda c: reader), \
                     mock.patch.object(bw, "find", lambda t, w, h=(): (tm[w["id"]], "test")):

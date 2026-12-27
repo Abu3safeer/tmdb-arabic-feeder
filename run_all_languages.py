@@ -215,6 +215,8 @@ def cmd_plan(a):
     cr_small = {k: {x: v.get(x) for x in ("id", "title", "slug", "series_launch_year")} for k, v in cr_series.items()}
     ready, new_netflix = st.watcher_ready()
     for sid, v in new_netflix.items():  # verified season by season; read from Netflix itself, in all its languages
+        if not v.get("season_ids"):
+            continue  # without them a runner cannot tell whether it sees the whole show
         nf_small.setdefault(sid, {"show_id": sid, "name_en": v["name_en"], "wikidata_tmdb_tv": [v["tv"]],
                                   "season_ids": v["season_ids"], "only_seasons": v["seasons"]})
     queue = build_queue(cr_small, nf_small, shows, fresh_series(), popularity(), now, st.text_ready())
@@ -342,7 +344,7 @@ class Worker:
                 return None, "unmatched", "TMDB show %s does not exist any more" % tv_id
             seasons = {}
             for e in tm_eps:
-                seasons.setdefault(e["season_number"], []).append(e["episode_number"])
+                seasons.setdefault(e["season_number"], []).append({"n": e["episode_number"], "name": e.get("name") or "", "date": e.get("air_date") or ""})
             pairs, moved = watcher.still_same(payload, seasons)
             return tv, pairs, payload["texts"], {"pairs": len(pairs), "renumbered_since": moved}
         import build_netflix_plans as nfp
