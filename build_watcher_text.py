@@ -34,13 +34,14 @@ from datetime import datetime, timedelta
 import requests
 
 from _common import ROOT, setup_logging, tmdb_client
-from core import langs, mlstate as st, watcher as wr
+from core import langs, mlstate as st, shahid_index as si, watcher as wr
 from core.state import load_json
 
 log = logging.getLogger("sync")
 SOURCE = "https://raw.githubusercontent.com/redwolf966/Watcher-Data/HEAD/"
 RELEASE = "https://github.com/redwolf966/Watcher-Data/releases/download/%s/%s"
-RULES = 2             # raise it when the matching rules change: every series is then checked again
+RULES = 3             # raise it when the matching rules change: every series is then checked again
+OVERRIDES = os.path.join(ROOT, "data", "watcher_overrides.json")  # verified platform work -> TMDB show
 AGAIN_DAYS = {"matched": 30, "unmatched": 21}
 RATE = 12.0           # TMDB API reads per second, all threads together
 READER_HAS = ("done", "partial", "waiting")  # the feeder's own Netflix reader takes care of these
@@ -152,9 +153,11 @@ def load_works(platform, texts_path, full_path):
                    "directors": people(r.get("directors")) + people(r.get("creators"))}
 
 
-def fingerprint(work):
+def fingerprint(work, override=None):
     """Changes when something changes that matching depends on (not when only new text arrives)."""
     basis = [RULES, work["titles"], sorted(work["years"]), [(s["number"], [(e["id"], e["n"], e["titles"].get("en")) for e in s["episodes"]]) for s in work["seasons"]]]
+    if override:
+        basis.append(["override", override])
     return hashlib.sha256(json.dumps(basis, sort_keys=True, ensure_ascii=False).encode()).hexdigest()[:16]
 
 
@@ -324,9 +327,17 @@ def find(tm, work, hints=()):
     return good[0][1], tried[good[0][1]["id"]][2]
 
 
-def decide(tm, work, hints=()):
-    show, why = find(tm, work, hints)
-    rec = {"fp": fingerprint(work), "at": st.iso(st.utcnow()), "status": "matched" if show else "unmatched", "why": why[:300]}
+def decide(tm, work, hints=(), override=None):
+    if override:
+        # a verified link (data/watcher_overrides.json): the show is known, only its episodes are checked
+        show, why = tm.structure(override), "verified override"
+        if not show:
+            return {"fp": fingerprint(work, override), "at": st.iso(st.utcnow()), "status": "unmatched", "why": "override: TMDB %s not found" % override}
+    else:
+        show, why = find(tm, work, hints)
+    rec = {"fp": fingerprint(work, override), "at": st.iso(st.utcnow()), "status": "matched" if show else "unmatched", "why": why[:300]}
+    if override and show:
+        rec["override"] = True
     if not show:
         return rec
     ready, held = wr.check_seasons(work, show)
@@ -372,6 +383,17 @@ def missing_count(tm, payload, rec):
     return out
 
 
+def keep_texts(before, after):
+    """after, with every text of before kept: a second source may only add text, never remove it."""
+    out = {loc: dict(items) for loc, items in after.items()}
+    for loc, items in before.items():
+        mine = out.setdefault(loc, {})
+        for k, (t, o) in items.items():
+            a, b = mine.get(k, ("", ""))
+            mine[k] = (a or t, b or o)
+    return out
+
+
 # ------------------------------------------------------------------ all together
 def read_gz(path, default):
     try:
@@ -388,16 +410,25 @@ def write_gz(path, data):
 
 
 def build(a):
-    version, files = download(a.work)
+    if isinstance(getattr(a, "local", ""), str) and a.local:
+        version = requests.get(SOURCE + "feeds.json", timeout=60).json()["version"]
+        files = {p: (os.path.join(getattr(a, "local", ""), p + "-texts.jsonl"), os.path.join(getattr(a, "local", ""), p + "-full.jsonl")) for p in wr.PLATFORMS}
+    else:
+        version, files = download(a.work)
+    index_path = "" if getattr(a, "no_shahid_index", False) is True else ((a.shahid_index if isinstance(getattr(a, "shahid_index", ""), str) else "") or si.download(a.work))
+    index = si.read(index_path) if index_path else None
+    overrides = {k: v["tv"] for k, v in (load_json(OVERRIDES, {}).get("shows") or {}).items()}
+    stamp = "%s+%s" % (si.digest(index_path), hashlib.sha256(json.dumps(overrides, sort_keys=True).encode()).hexdigest()[:8])
     old = st.read_json(os.path.join(a.folder, "index.json"), {})
     known = read_gz(os.path.join(a.folder, "matches.json.gz"), {})
-    if a.if_changed and old.get("version") == version and old.get("rules") == RULES and not old.get("unfinished"):
+    if a.if_changed and old.get("version") == version and old.get("rules") == RULES and old.get("sources", stamp) == stamp and not old.get("unfinished"):
         log.info("Watcher-Data %s is already prepared", version)
         return None
     end, tm = time.time() + a.minutes * 60, Reader(a.cache)
     catalog = load_json(os.path.join(ROOT, "state", "netflix_catalog.json"), {}).get("shows") or {}
     records, _ = st.merge(a.state) if a.state else ({}, {})
     works, stats = [], {p: Counter() for p in wr.PLATFORMS}
+    index_stats, shahid_untexted = Counter(), []
     for p in wr.PLATFORMS:
         if a.platforms and p not in a.platforms:
             continue
@@ -407,6 +438,8 @@ def build(a):
             if p == "netflix" and w["id"] not in catalog and w["seasons"]:
                 stats[p]["not_in_netflix_catalog"] += 1
             elif not w["texts"]:
+                if p == "shahid":
+                    shahid_untexted.append(w)  # the Shahid artwork index may have text for it
                 continue
             if w["texts"]:
                 stats[p]["with_text"] += 1
@@ -418,18 +451,24 @@ def build(a):
     works.sort(key=lambda w: -len(w["texts"].get("ar-SA") or {}))
     works = works[:a.limit] if a.limit else works
     late = []
+    # The Shahid artwork index fills text only. Shows are matched on Watcher-Data alone, so a match never changes
+    # because of the index; its text is added after the decisions (below).
+    shahid_works = [w for w in works if w["platform"] == "shahid"] + shahid_untexted
+    for w in works:
+        w["fp"] = fingerprint(w, overrides.get("%s:%s" % (w["platform"], w["id"])))
 
     def one(w):
         key = "%s:%s" % (w["platform"], w["id"])
         rec = known.get(key)
-        if rec and rec["fp"] == fingerprint(w) and rec["at"] > st.after(days=-AGAIN_DAYS[rec["status"]]):
+        override = overrides.get(key)
+        if rec and rec["fp"] == w["fp"] and rec["at"] > st.after(days=-AGAIN_DAYS[rec["status"]]):
             return
         if time.time() > end:
             late.append(key)
             return
         hints = (catalog.get(w["id"]) or {}).get("wikidata_tmdb_tv") or [] if w["platform"] == "netflix" else []
         try:
-            known[key] = decide(tm, w, hints)
+            known[key] = decide(tm, w, hints, override)
         except Exception as e:  # noqa: BLE001
             log.warning("%s could not be checked: %s", key, repr(e)[:200])
             late.append(key)
@@ -439,13 +478,43 @@ def build(a):
             if i % 250 == 0:
                 log.info("%d of %d series checked, %d TMDB reads", i, len(works), tm.calls)
 
+    if index and (not a.platforms or "shahid" in a.platforms):
+        before = {w["id"]: w["texts"] for w in shahid_works}
+        index_stats.update(si.enrich(shahid_works, index))
+        known_ids = {str(json.loads(ln)["id"]) for ln in open(files["shahid"][1], encoding="utf-8")}
+        extra = si.new_works(index, known_ids)
+        index_stats["new_shows_in_index"] = len(extra)
+        fresh = []
+        for w in shahid_works:
+            w["texts"] = keep_texts(before[w["id"]], wr.clean_work(w))  # Watcher-Data text is never lost
+        for w in shahid_untexted:
+            # these were left out above (no text of their own), so they have no fingerprint yet
+            w["fp"] = fingerprint(w, overrides.get("shahid:" + w["id"]))
+        for w in extra:
+            stats["shahid"]["series"] += 1
+            w["texts"] = wr.clean_work(w)
+            w["fp"] = fingerprint(w, overrides.get("shahid:" + w["id"]))
+            if w["texts"]:
+                fresh.append(w)
+        # Watcher-Data shows without text of their own that now have text from the index are looked up too
+        fresh += [w for w in shahid_works if w["texts"] and not before[w["id"]]]
+        with ThreadPoolExecutor(a.threads) as ex:
+            list(ex.map(one, fresh))
+        works += [w for w in extra if w["texts"]]
+        works += [w for w in fresh if any(w is x for x in shahid_works)]
+
     # ---- group by TMDB show
     parts, pending, new_netflix, recovered, reasons = [], [], {}, defaultdict(Counter), Counter()
     for w in works:
         p, key = w["platform"], "%s:%s" % (w["platform"], w["id"])
         rec, c = known.get(key), stats[w["platform"]]
-        if not rec or rec["fp"] != fingerprint(w):
+        if not rec or rec["fp"] != w["fp"]:
             continue
+        if w.get("from_index"):
+            index_stats["new_shows_matched"] += bool(rec.get("tv"))
+        if rec.get("override"):
+            index_stats["override_shows"] += 1
+            index_stats["override_with_ready_or_mapped"] += bool(rec.get("ready") or rec.get("mapped"))
         if not rec.get("tv"):
             c["ambiguous" if rec["why"].startswith("ambiguous") else "unmatched"] += bool(w["texts"])
             continue
@@ -539,7 +608,8 @@ def build(a):
               "recovered": {k: dict(v) for k, v in sorted(recovered.items())}, "recovered_reasons": dict(reasons.most_common()),
               "mapped_episodes": sum(s["episodes"] for s in shows.values()), "new_netflix": len(new_netflix)}
     st.write_json(os.path.join(a.folder, "index.json"), {"version": version, "rules": RULES, "unfinished": len(late) + len(slow), "updated_at": st.iso(st.utcnow()),
-                                                         "platforms": {p: dict(c) for p, c in stats.items()}, "totals": totals, "shows": shows})
+                                                         "platforms": {p: dict(c) for p, c in stats.items()}, "totals": totals, "shows": shows,
+                                                         "sources": stamp, "shahid_index": dict(index_stats)})
     st.write_json(os.path.join(a.folder, "pending_mismatches.json"), pending)
     st.write_json(os.path.join(a.folder, "new_netflix.json"), new_netflix)
     write_gz(os.path.join(a.folder, "matches.json.gz"), known)
@@ -588,6 +658,9 @@ def main():
     ap.add_argument("--if-changed", action="store_true")
     ap.add_argument("--pull", action="store_true", help="get the branch first")
     ap.add_argument("--publish", action="store_true")
+    ap.add_argument("--local", default="", help="folder with the Watcher-Data files already downloaded (<platform>-texts.jsonl, <platform>-full.jsonl)")
+    ap.add_argument("--shahid-index", default="", help="Shahid artwork index database (default: download it)")
+    ap.add_argument("--no-shahid-index", action="store_true")
     a = ap.parse_args()
     a.platforms = [x for x in a.platforms.split(",") if x]
     setup_logging()

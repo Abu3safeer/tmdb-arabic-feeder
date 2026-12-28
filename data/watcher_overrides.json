@@ -1,0 +1,465 @@
+{
+ "about": "Verified links from a platform work (platform:work id) to its TMDB TV show, for series that the automatic matcher could not confirm. Each link was checked against the elCinema page of the work (synopsis and cast) and the TMDB page (synopsis, cast, external ids, year). The episode checks (season numbering, Episode Groups, titles, dates, lengths) still decide which episodes are used.",
+ "shows": {
+  "shahid:100472": {
+   "tv": 74775,
+   "evidence": "imdb_or_tvdb_id"
+  },
+  "shahid:1008620": {
+   "tv": 243122,
+   "evidence": "name_and_cast"
+  },
+  "shahid:1014544": {
+   "tv": 246761,
+   "evidence": "imdb_or_tvdb_id"
+  },
+  "shahid:1014646": {
+   "tv": 122543,
+   "evidence": "season_of_existing_show"
+  },
+  "shahid:1022043": {
+   "tv": 251880,
+   "evidence": "exact_name_and_year"
+  },
+  "shahid:1028910": {
+   "tv": 276289,
+   "evidence": "exact_name_and_year"
+  },
+  "shahid:1032527": {
+   "tv": 221261,
+   "evidence": "imdb_or_tvdb_id"
+  },
+  "shahid:1036251": {
+   "tv": 282568,
+   "evidence": "exact_name_and_year"
+  },
+  "shahid:1036931": {
+   "tv": 245881,
+   "evidence": "imdb_or_tvdb_id"
+  },
+  "shahid:108041": {
+   "tv": 313537,
+   "evidence": "exact_name_and_year"
+  },
+  "shahid:127062": {
+   "tv": 247636,
+   "evidence": "exact_name_and_year"
+  },
+  "shahid:135444": {
+   "tv": 84333,
+   "evidence": "imdb_or_tvdb_id"
+  },
+  "shahid:146945": {
+   "tv": 84334,
+   "evidence": "imdb_or_tvdb_id"
+  },
+  "shahid:153574": {
+   "tv": 313850,
+   "evidence": "exact_name_and_year"
+  },
+  "shahid:2138393527": {
+   "tv": 275470,
+   "evidence": "name_and_cast"
+  },
+  "shahid:2138518527": {
+   "tv": 261746,
+   "evidence": "exact_name_and_year"
+  },
+  "shahid:2138673527": {
+   "tv": 93584,
+   "evidence": "name_and_cast"
+  },
+  "shahid:2138689527": {
+   "tv": 115057,
+   "evidence": "name_and_cast"
+  },
+  "shahid:236306": {
+   "tv": 298053,
+   "evidence": "name_and_cast"
+  },
+  "shahid:236513": {
+   "tv": 72367,
+   "evidence": "name_and_cast"
+  },
+  "shahid:293918": {
+   "tv": 84171,
+   "evidence": "exact_name_and_year"
+  },
+  "shahid:308933": {
+   "tv": 84938,
+   "evidence": "name_and_cast"
+  },
+  "shahid:407769": {
+   "tv": 197323,
+   "evidence": "name_and_cast"
+  },
+  "shahid:407950": {
+   "tv": 102364,
+   "evidence": "name_and_cast"
+  },
+  "shahid:409487": {
+   "tv": 123323,
+   "evidence": "exact_name_and_year"
+  },
+  "shahid:416324": {
+   "tv": 102649,
+   "evidence": "manual_name_and_synopsis_or_date"
+  },
+  "shahid:416325": {
+   "tv": 105651,
+   "evidence": "name_and_cast"
+  },
+  "shahid:416332": {
+   "tv": 102475,
+   "evidence": "exact_name_and_year"
+  },
+  "shahid:423546": {
+   "tv": 274758,
+   "evidence": "imdb_or_tvdb_id"
+  },
+  "shahid:4246631591527": {
+   "tv": 290358,
+   "evidence": "name_and_cast"
+  },
+  "shahid:4414399358527": {
+   "tv": 122543,
+   "evidence": "season_of_existing_show"
+  },
+  "shahid:4823046790527": {
+   "tv": 285484,
+   "evidence": "exact_name_and_year"
+  },
+  "shahid:49922553010801": {
+   "tv": 318130,
+   "evidence": "name_and_cast"
+  },
+  "shahid:49922553012417": {
+   "tv": 289490,
+   "evidence": "imdb_or_tvdb_id"
+  },
+  "shahid:49922553014235": {
+   "tv": 284483,
+   "evidence": "imdb_or_tvdb_id"
+  },
+  "shahid:49922764894215": {
+   "tv": 299404,
+   "evidence": "imdb_or_tvdb_id"
+  },
+  "shahid:49922932959256": {
+   "tv": 314162,
+   "evidence": "imdb_or_tvdb_id"
+  },
+  "shahid:49922992380815": {
+   "tv": 119879,
+   "evidence": "exact_name_and_year"
+  },
+  "shahid:49922992455284": {
+   "tv": 223219,
+   "evidence": "name_and_cast"
+  },
+  "shahid:49922999305268": {
+   "tv": 285490,
+   "evidence": "name_and_cast"
+  },
+  "shahid:49923122958955": {
+   "tv": 286134,
+   "evidence": "manual_name_and_synopsis_or_date"
+  },
+  "shahid:49923265297973": {
+   "tv": 295774,
+   "evidence": "imdb_or_tvdb_id"
+  },
+  "shahid:49923320222509": {
+   "tv": 296306,
+   "evidence": "manual_name_and_synopsis_or_date"
+  },
+  "shahid:49923519925171": {
+   "tv": 310012,
+   "evidence": "imdb_or_tvdb_id"
+  },
+  "shahid:49923669863492": {
+   "tv": 122543,
+   "evidence": "season_of_existing_show"
+  },
+  "shahid:49923675442440": {
+   "tv": 314301,
+   "evidence": "imdb_or_tvdb_id"
+  },
+  "shahid:49923888472605": {
+   "tv": 93665,
+   "evidence": "exact_name_and_year"
+  },
+  "shahid:49923902822132": {
+   "tv": 333187,
+   "evidence": "name_and_cast"
+  },
+  "shahid:49923908822320": {
+   "tv": 285632,
+   "evidence": "name_and_cast"
+  },
+  "shahid:49924333819549": {
+   "tv": 333867,
+   "evidence": "name_and_cast"
+  },
+  "shahid:69118": {
+   "tv": 253549,
+   "evidence": "exact_name_and_year"
+  },
+  "shahid:69153": {
+   "tv": 328322,
+   "evidence": "name_and_cast"
+  },
+  "shahid:69163": {
+   "tv": 273525,
+   "evidence": "exact_name_and_year"
+  },
+  "shahid:69228": {
+   "tv": 273524,
+   "evidence": "exact_name_and_year"
+  },
+  "shahid:69393": {
+   "tv": 273523,
+   "evidence": "exact_name_and_year"
+  },
+  "shahid:69422": {
+   "tv": 105806,
+   "evidence": "imdb_or_tvdb_id"
+  },
+  "shahid:69464": {
+   "tv": 224571,
+   "evidence": "name_and_cast"
+  },
+  "shahid:69506": {
+   "tv": 202466,
+   "evidence": "imdb_or_tvdb_id"
+  },
+  "shahid:812871": {
+   "tv": 110647,
+   "evidence": "exact_name_and_year"
+  },
+  "shahid:815010": {
+   "tv": 111069,
+   "evidence": "exact_name_and_year"
+  },
+  "shahid:829894": {
+   "tv": 118735,
+   "evidence": "imdb_or_tvdb_id"
+  },
+  "shahid:864874": {
+   "tv": 121908,
+   "evidence": "name_and_cast"
+  },
+  "shahid:890967": {
+   "tv": 21174,
+   "evidence": "imdb_or_tvdb_id"
+  },
+  "shahid:893517": {
+   "tv": 91223,
+   "evidence": "name_and_cast"
+  },
+  "shahid:922277": {
+   "tv": 152393,
+   "evidence": "imdb_or_tvdb_id"
+  },
+  "shahid:932334": {
+   "tv": 121293,
+   "evidence": "imdb_or_tvdb_id"
+  },
+  "shahid:933725": {
+   "tv": 309296,
+   "evidence": "exact_name_and_year"
+  },
+  "shahid:935543": {
+   "tv": 122543,
+   "evidence": "season_of_existing_show"
+  },
+  "shahid:935555": {
+   "tv": 195574,
+   "evidence": "name_and_cast"
+  },
+  "shahid:935664": {
+   "tv": 206151,
+   "evidence": "name_and_cast"
+  },
+  "shahid:936231": {
+   "tv": 195599,
+   "evidence": "name_and_cast"
+  },
+  "shahid:942020": {
+   "tv": 207431,
+   "evidence": "name_and_cast"
+  },
+  "shahid:944324": {
+   "tv": 196870,
+   "evidence": "manual_name_and_synopsis_or_date"
+  },
+  "shahid:945624": {
+   "tv": 210779,
+   "evidence": "imdb_or_tvdb_id"
+  },
+  "shahid:951624": {
+   "tv": 312800,
+   "evidence": "exact_name_and_year"
+  },
+  "shahid:951658": {
+   "tv": 209383,
+   "evidence": "exact_name_and_year"
+  },
+  "shahid:951882": {
+   "tv": 211681,
+   "evidence": "manual_name_and_synopsis_or_date"
+  },
+  "shahid:958802": {
+   "tv": 313848,
+   "evidence": "exact_name_and_year"
+  },
+  "shahid:959001": {
+   "tv": 227509,
+   "evidence": "name_and_cast"
+  },
+  "shahid:961942": {
+   "tv": 297298,
+   "evidence": "imdb_or_tvdb_id"
+  },
+  "shahid:962351": {
+   "tv": 218992,
+   "evidence": "exact_name_and_year"
+  },
+  "shahid:976027": {
+   "tv": 122543,
+   "evidence": "season_of_existing_show"
+  },
+  "shahid:998157": {
+   "tv": 329181,
+   "evidence": "exact_name_and_year"
+  },
+  "starzplay:383311912141": {
+   "tv": 218313,
+   "evidence": "imdb_or_tvdb_id"
+  },
+  "starzplay:460848680041": {
+   "tv": 103577,
+   "evidence": "name_and_cast"
+  },
+  "starzplay:587740712015": {
+   "tv": 98059,
+   "evidence": "name_and_cast"
+  },
+  "starzplay:619862056415": {
+   "tv": 113496,
+   "evidence": "exact_name_and_year"
+  },
+  "starzplay:622699048212": {
+   "tv": 54782,
+   "evidence": "manual_name_and_synopsis_or_date"
+  },
+  "starzplay:659130408147": {
+   "tv": 287292,
+   "evidence": "exact_name_and_year"
+  },
+  "starzplay:704927272440": {
+   "tv": 299756,
+   "evidence": "exact_name_and_year"
+  },
+  "starzplay:705288232397": {
+   "tv": 286670,
+   "evidence": "exact_name_and_year"
+  },
+  "starzplay:705291816347": {
+   "tv": 102556,
+   "evidence": "exact_name_and_year"
+  },
+  "starzplay:705294888233": {
+   "tv": 248686,
+   "evidence": "exact_name_and_year"
+  },
+  "starzplay:705294888243": {
+   "tv": 66480,
+   "evidence": "exact_name_and_year"
+  },
+  "starzplay:705294888266": {
+   "tv": 102465,
+   "evidence": "exact_name_and_year"
+  },
+  "starzplay:705294888281": {
+   "tv": 227465,
+   "evidence": "imdb_or_tvdb_id"
+  },
+  "starzplay:705295400213": {
+   "tv": 285204,
+   "evidence": "exact_name_and_year"
+  },
+  "starzplay:705295400264": {
+   "tv": 89160,
+   "evidence": "exact_name_and_year"
+  },
+  "starzplay:707296808130": {
+   "tv": 300970,
+   "evidence": "manual_name_and_synopsis_or_date"
+  },
+  "starzplay:714741288015": {
+   "tv": 158109,
+   "evidence": "exact_name_and_year"
+  },
+  "starzplay:715043880412": {
+   "tv": 228425,
+   "evidence": "manual_name_and_synopsis_or_date"
+  },
+  "starzplay:715933736076": {
+   "tv": 308511,
+   "evidence": "manual_name_and_synopsis_or_date"
+  },
+  "starzplay:715933736079": {
+   "tv": 246765,
+   "evidence": "manual_name_and_synopsis_or_date"
+  },
+  "starzplay:720070184043": {
+   "tv": 138598,
+   "evidence": "name_and_cast"
+  },
+  "starzplay:721645096152": {
+   "tv": 135524,
+   "evidence": "manual_name_and_synopsis_or_date"
+  },
+  "starzplay:724572712098": {
+   "tv": 247736,
+   "evidence": "imdb_or_tvdb_id"
+  },
+  "starzplay:724582951979": {
+   "tv": 196033,
+   "evidence": "season_of_existing_show"
+  },
+  "starzplay:779982376152": {
+   "tv": 223100,
+   "evidence": "name_and_cast"
+  },
+  "tod:178782": {
+   "tv": 216969,
+   "evidence": "imdb_or_tvdb_id"
+  },
+  "tod:194860": {
+   "tv": 223796,
+   "evidence": "manual_name_and_synopsis_or_date"
+  },
+  "tod:5005799": {
+   "tv": 195706,
+   "evidence": "imdb_or_tvdb_id"
+  },
+  "tod:5036597": {
+   "tv": 196260,
+   "evidence": "name_and_cast"
+  },
+  "tod:5036657": {
+   "tv": 273059,
+   "evidence": "imdb_or_tvdb_id"
+  },
+  "tod:5036659": {
+   "tv": 285561,
+   "evidence": "exact_name_and_year"
+  },
+  "tod:5040202": {
+   "tv": 309840,
+   "evidence": "imdb_or_tvdb_id"
+  }
+ }
+}
