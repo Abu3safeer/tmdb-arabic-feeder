@@ -125,6 +125,20 @@ def watcher_ready():
         return {}, {}
 
 
+def watcher_movies_ready():
+    """Movies with verified Watcher-Data / Shahid-index text from movies_index.json; empty if not present."""
+    try:
+        if subprocess.run(["git", "fetch", "-q", "--depth", "1", "origin", WATCHER_BRANCH], capture_output=True, timeout=300).returncode:
+            return {}
+        got = subprocess.run(["git", "show", "FETCH_HEAD:movies_index.json"], capture_output=True, timeout=60)
+        if got.returncode != 0 or not got.stdout:
+            return {}
+        return json.loads(got.stdout).get("movies") or {}
+    except (OSError, ValueError, KeyError, subprocess.SubprocessError) as e:
+        log.warning("Watcher-Data movies index not usable: %s", repr(e)[:200])
+        return {}
+
+
 class Remote:
     """Lets a running worker save its own small file on the state branch (GitHub contents API).
 
@@ -172,6 +186,10 @@ class Remote:
     def watcher_text(self, tv):
         """The verified payload of one TMDB show (see core/watcher.py merge_shows), or None."""
         return self._prepared(WATCHER_BRANCH, "wt/%s.json.gz" % tv, lambda data: json.loads(gzip.decompress(data)))
+
+    def watcher_movie_text(self, movie_id):
+        """The verified payload of one TMDB movie (see core/movies.py merge_movies), or None."""
+        return self._prepared(WATCHER_BRANCH, "wm/%s.json.gz" % movie_id, lambda data: json.loads(gzip.decompress(data)))
 
     def _prepared(self, branch, path, unpack):
         if not (self.repo and self.token):

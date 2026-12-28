@@ -31,6 +31,7 @@ log = logging.getLogger("sync")
 SITE = "https://www.themoviedb.org"
 EDIT_URL = SITE + "/tv/{tv}/season/{s}/episode/{e}/edit?active_nav_item=primary_facts&language={lang}"
 SHOW_EDIT_URL = SITE + "/tv/{tv}/edit?active_nav_item=translations&language={lang}"
+MOVIE_EDIT_URL = SITE + "/movie/{movie}/edit?active_nav_item=translations&language={lang}"
 LOGIN_URL = SITE + "/login"
 
 
@@ -116,6 +117,7 @@ def edit_url(tv, s, e, lang="ar-SA"):
 
 
 _TRANSLATE_RE = re.compile(r"/translate/tv/(\d+)")
+_TRANSLATE_ANY_RE = re.compile(r"/translate/(tv|movie)/(\d+)")
 
 
 def translate_redirect_show(url):
@@ -124,7 +126,13 @@ def translate_redirect_show(url):
     return m.group(1) if m else None
 
 
-# (show, language) pairs whose missing show translation was created during this process.
+def translate_redirect(url):
+    """(media_type, id) if url is TMDB's 'create translation' page (/translate/tv/<id> or /translate/movie/<id>), else None."""
+    m = _TRANSLATE_ANY_RE.search(url or "")
+    return (m.group(1), m.group(2)) if m else None
+
+
+# (media_type, id, language) tuples whose missing translation was created during this process.
 _created_show_translations = set()
 
 _CREATE_JS = """async ([lang]) => {
@@ -143,24 +151,32 @@ _CREATE_JS = """async ([lang]) => {
 }"""
 
 
-def create_show_translation(page, tv, lang="ar-SA"):
-    """On TMDB's /translate/tv/<show> page, press the site's own 'Create translation' action
-    (POST <data-url> with language=<lang>). Creates an EMPTY show-level translation record for
-    <lang>; no title or overview is written. Returns the result dict; raises ShowTranslationMissing
+def create_translation(page, media, item_id, lang="ar-SA"):
+    """On TMDB's /translate/<tv|movie>/<id> page, press the site's own 'Create translation' action
+    (POST <data-url> with language=<lang>). Creates an EMPTY translation record for <lang>;
+    no title or overview is written. Returns the result dict; raises ShowTranslationMissing
     when it did not succeed."""
-    if (str(tv), lang) in _created_show_translations:
-        raise ShowTranslationMissing("tv %s: show translation %s was already created but the episode edit page still redirects" % (tv, lang))
+    key = (media, str(item_id), lang)
+    if key in _created_show_translations:
+        raise ShowTranslationMissing("%s %s: translation %s was already created but the edit page still redirects" % (media, item_id, lang))
     res = page.evaluate(_CREATE_JS, [lang])
     if not res or not res.get("ok"):
-        raise ShowTranslationMissing("tv %s: could not create show translation %s: %s" % (tv, lang, res))
-    _created_show_translations.add((str(tv), lang))
-    log.info("   tv %s had no %s show translation -> created an empty one (no title/overview written)", tv, lang)
+        raise ShowTranslationMissing("%s %s: could not create translation %s: %s" % (media, item_id, lang, res))
+    _created_show_translations.add(key)
+    log.info("   %s %s had no %s translation -> created an empty one (no title/overview written)", media, item_id, lang)
     page.wait_for_timeout(1500)
     return res
 
 
-def field_selectors(lang="ar-SA"):
+def create_show_translation(page, tv, lang="ar-SA"):
+    """Backward-compatible wrapper for creating an empty TV show translation."""
+    return create_translation(page, "tv", tv, lang)
+
+
+def field_selectors(lang="ar-SA", media="tv"):
     base = lang.replace("-", "_")
+    if media == "movie":
+        return {"title": "#%s_title" % base, "overview": "#%s_overview" % base}
     return {"name": "#%s_name" % base, "overview": "#%s_overview" % base}
 
 
@@ -240,13 +256,28 @@ def apply_show_edit(context, tv, fields, lang):
     return _apply_at(context, tv, SHOW_EDIT_URL.format(tv=tv, lang=lang), fields, lang, placeholders=False)
 
 
+def apply_movie_edit(context, movie, fields, lang):
+    """Same no-overwrite rules for a movie's title / overview in one language."""
+    return _apply_at(context, movie, MOVIE_EDIT_URL.format(movie=movie, lang=lang), fields, lang, placeholders=False, media="movie")
+
+
 def replace_own_text(context, tv, s, e, field, written, correct, lang):
     """Repair one field this feeder wrote. Only when the live text is still exactly what it wrote."""
     return _apply_at(context, tv, edit_url(tv, s, e, lang), {field: correct}, lang, replace={field: written})
 
 
-def _apply_at(context, tv, url, fields, lang, force=False, canon=None, placeholders=True, replace=None):
-    sels = field_selectors(lang)
+def _resolve_movie_selectors(page, lang):
+    """TMDB movie translation pages use #<base>_title and #<base>_overview (fall back to _name if needed)."""
+    base = lang.replace("-", "_")
+    title_sel = "#%s_title" % base
+    if not page.locator(title_sel).count() and page.locator("#%s_name" % base).count():
+        title_sel = "#%s_name" % base
+    return {"title": title_sel, "overview": "#%s_overview" % base}
+
+
+def _apply_at(context, tv, url, fields, lang, force=False, canon=None, placeholders=True, replace=None, media="tv"):
+    sels = field_selectors(lang, media=media)
+    wait_sel = sels["name"] if media != "movie" else "%s, #%s_name, %s" % (sels["title"], lang.replace("-", "_"), sels["overview"])
     page = context.new_page()
     try:
         resp = page.goto(url, wait_until="domcontentloaded", timeout=60000)
@@ -257,18 +288,21 @@ def _apply_at(context, tv, url, fields, lang, force=False, canon=None, placehold
         created = False
         for _round in range(2):
             try:
-                if translate_redirect_show(page.url):
+                if translate_redirect(page.url):
                     raise ShowTranslationMissing("redirected to " + page.url)  # no need to wait for the field
-                page.wait_for_selector(sels["name"], state="attached", timeout=25000)
+                page.wait_for_selector(wait_sel, state="attached", timeout=25000)
+                if media == "movie":
+                    sels = _resolve_movie_selectors(page, lang)
                 break
             except Exception:  # noqa: BLE001
                 if _on_login_page(page):
                     raise NotLoggedIn()
                 _check_response(page, None)
-                if translate_redirect_show(page.url) and not created:
-                    # The show has no <lang> translation yet: TMDB sends the episode edit page to
-                    # /translate/tv/<show>. Create the empty show translation, then open the edit page again.
-                    create_show_translation(page, tv, lang)
+                redir = translate_redirect(page.url)
+                if redir and not created:
+                    # No <lang> translation yet: TMDB redirects to /translate/<tv|movie>/<id>.
+                    # Create the empty translation record, then open the edit page again.
+                    create_translation(page, redir[0], tv, lang)
                     created = True
                     resp = page.goto(url, wait_until="domcontentloaded", timeout=60000)
                     if _on_login_page(page):
@@ -276,7 +310,7 @@ def _apply_at(context, tv, url, fields, lang, force=False, canon=None, placehold
                     _check_response(page, resp)
                     dismiss_cookies(page)
                     continue
-                if translate_redirect_show(page.url):
+                if redir:
                     raise ShowTranslationMissing("%s :: %s" % (url, page_diag(page)))
                 raise FieldsNotFound("%s :: %s" % (url, page_diag(page)))
 
@@ -328,7 +362,9 @@ def _apply_at(context, tv, url, fields, lang, force=False, canon=None, placehold
         if _on_login_page(page):
             raise NotLoggedIn()
         _check_response(page, resp)
-        page.wait_for_selector(sels["name"], state="attached", timeout=25000)
+        page.wait_for_selector(wait_sel, state="attached", timeout=25000)
+        if media == "movie":
+            sels = _resolve_movie_selectors(page, lang)
         after = _read_fields(page, sels)
         bad = [k for k, v in to_fill.items() if _norm(after.get(k)) != _norm(v)]
         if bad:
@@ -349,7 +385,13 @@ def _safe_close(page):
 
 
 _OMIT_JS = """(keep) => {
-  const f = document.querySelector('#primary_facts_form');
+  let f = document.querySelector('#primary_facts_form');
+  if (!f) {
+    for (const k of keep) {
+      const inp = document.getElementById(k);
+      if (inp && inp.form) { f = inp.form; break; }
+    }
+  }
   if (!f) return null;
   const omitted = [];
   for (const el of f.elements) {
@@ -364,7 +406,7 @@ _OMIT_JS = """(keep) => {
 def _omit_empty_fields(page, lang="ar-SA"):
     """Do not POST empty non-translation inputs (posting "" would replace NULL with "")."""
     base = lang.replace("-", "_")
-    keep = ["authenticity_token", "utf8", "_method", base + "_name", base + "_overview"]
+    keep = ["authenticity_token", "utf8", "_method", base + "_name", base + "_title", base + "_overview"]
     omitted = page.evaluate(_OMIT_JS, keep)
     if omitted is None:
         raise FieldsNotFound("primary_facts_form")

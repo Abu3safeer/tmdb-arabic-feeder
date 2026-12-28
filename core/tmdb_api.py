@@ -83,6 +83,22 @@ class TMDB:
     def episode_translations(self, tv_id, season, episode):
         return self.get("/tv/%s/season/%s/episode/%s/translations" % (tv_id, season, episode), use_cache=False)
 
+    def search_movie(self, query, year=None):
+        params = {"query": query, "include_adult": "false", "language": "en-US", "page": 1}
+        if year:
+            params["year"] = year
+        data = self.get("/search/movie", **params) or {}
+        return data.get("results") or []
+
+    def movie(self, movie_id):
+        return self.get("/movie/%s" % movie_id, language="en-US")
+
+    def movie_translations(self, movie_id):
+        return self.get("/movie/%s/translations" % movie_id, use_cache=False)
+
+    def find_imdb(self, imdb_id):
+        return self.get("/find/%s" % imdb_id, external_source="imdb_id") or {}
+
 
 def existing_translation(payload, lang="ar-SA"):
     """Return (name, overview) already on TMDB for exactly this language-country."""

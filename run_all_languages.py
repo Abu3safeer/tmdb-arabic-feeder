@@ -21,7 +21,7 @@ from datetime import datetime, timedelta, timezone
 from concurrent.futures import ThreadPoolExecutor
 
 from _common import ROOT, setup_logging
-from core import langs, mlstate as st, multilang as ml, tmdb_web, watcher
+from core import langs, mlstate as st, movies, multilang as ml, tmdb_web, watcher
 from core.engine import BrowserSession, Editor, Stop, start_watchdog, tmdb_regular_episodes
 from core.queue_runner import write_outputs
 from core.state import load_json
@@ -35,6 +35,7 @@ PARTIAL_OK = 6         # visits before a Netflix show is accepted without the se
 RULES = 3              # version of the reading rules a record was made with
 NETFLIX_SHARE = 3      # every third show of a run is a Netflix one: most languages exist only there
 WATCHER_SHARE = 3      # two of three shows of a run come from Watcher-Data while it has any left
+MOVIE_SHARE = 2        # interleave due movies alongside TV shows so Arabic movie gaps get fed quickly
 API_LAG = 10 * 3600    # TMDB's API keeps showing the old translations of an episode for up to ~8 hours
 _tl = threading.local()
 
@@ -113,6 +114,25 @@ def watcher_queue(index, shows, now, busy=()):
         rank = 1 if rec.get("status") == "partial" else 2 if not rec or changed or rec.get("status") == "error" else 3
         out.append(((rank, -(info.get("popularity") or 0), key),
                     {"id": key, "source": "watcher", "sid": str(tv), "info": {"tv": int(tv), "digest": info["digest"]}, "rec": rec}))
+    return [x[1] for x in sorted(out, key=lambda x: x[0])]
+
+
+def watcher_movie_queue(index, shows, now):
+    """Movies with verified Watcher-Data / Shahid-index text, prioritizing Arabic missing fields first."""
+    out = []
+    for mid, info in (index or {}).items():
+        key = "movie:%s" % mid
+        rec = shows.get(key) or {}
+        missing = info.get("missing") or {}
+        if not missing:
+            continue
+        changed = bool(rec) and rec.get("digest") != info.get("digest")
+        if rec and not changed and (rec.get("next_check") or "") > now:
+            continue
+        rank = 1 if rec.get("status") == "partial" else 2 if not rec or changed or rec.get("status") == "error" else 3
+        no_ar = 0 if "ar-SA" in missing else 1
+        out.append(((rank, no_ar, -(info.get("popularity") or 0), key),
+                    {"id": key, "source": "movie", "sid": str(mid), "info": {"movie": int(mid), "digest": info.get("digest")}, "rec": rec}))
     return [x[1] for x in sorted(out, key=lambda x: x[0])]
 
 
@@ -219,13 +239,18 @@ def cmd_plan(a):
             continue  # without them a runner cannot tell whether it sees the whole show
         nf_small.setdefault(sid, {"show_id": sid, "name_en": v["name_en"], "wikidata_tmdb_tv": [v["tv"]],
                                   "season_ids": v["season_ids"], "only_seasons": v["seasons"]})
+    movie_ready = st.watcher_movies_ready()
     queue = build_queue(cr_small, nf_small, shows, fresh_series(), popularity(), now, st.text_ready())
     busy = {q["rec"].get("tv") for q in queue}
     queue = mix(queue, watcher_queue(ready, shows, now, busy))
+    queue = mix(queue, watcher_movie_queue(movie_ready, shows, now), share=MOVIE_SHARE)
     if a.only:
         only = a.only.split(",")
         queue = [q for q in queue if q["id"] in only]
-    control["totals"] = {"shows": len(cr_series) + len(nf_small) + sum(v.get("missing") != {} for v in ready.values())}
+    control["totals"] = {
+        "shows": len(cr_series) + len(nf_small) + sum(v.get("missing") != {} for v in ready.values()),
+        "movies": sum(bool(v.get("missing")) for v in movie_ready.values()),
+    }
     st.save_merged(a.state, shows, control)
     # TMDB shows that belong to Crunchyroll first: Netflix waits until Crunchyroll's text is in.
     cr_tv = {}
@@ -255,6 +280,8 @@ class LanguageEditor(Editor):
     a field that has text by then is left alone. TMDB's API is not asked again, its answers may be hours old."""
 
     def _apply(self, tv_id, p):
+        if p.get("movie"):
+            return tmdb_web.apply_movie_edit(self.ctx, tv_id, p["fields"], self.lang)
         if p.get("show"):
             return tmdb_web.apply_show_edit(self.ctx, tv_id, p["fields"], self.lang)
         return super()._apply(tv_id, p)
@@ -392,6 +419,8 @@ class Worker:
                 rec[k] = old[k]
         if item["info"].get("digest"):
             rec["digest"] = item["info"]["digest"]  # another digest = there is new text
+        if item["source"] == "movie":
+            return self._show_movie(item, old, rec)
         try:
             tv, pairs, raw, stats = (self.read(item) + (None,))[:4]
             if tv is None:
@@ -433,6 +462,51 @@ class Worker:
             rec["status"] = "partial" if left else "done"
             return rec
         self.write(tv["id"], todo, rec)
+        return rec
+
+    def _show_movie(self, item, old, rec):
+        movie_id = item["info"]["movie"]
+        try:
+            payload = self.remote.watcher_movie_text(movie_id)
+            if not payload or payload.get("movie") != movie_id:
+                raise RuntimeError("the prepared movie text could not be read")
+            mv_obj = tmdb().movie(movie_id)
+            if not mv_obj:
+                rec.update(status="unmatched", why="TMDB movie %s does not exist any more" % movie_id)
+                return rec
+            live_tr = tmdb().movie_translations(movie_id)
+            texts = payload.get("texts") or {}
+            missing = movies.movie_missing_items(mv_obj, live_tr, texts)
+        except Stop:
+            raise
+        except Exception as e:  # noqa: BLE001
+            log.exception("%s could not be read", item["id"])
+            rec.update(errors=old.get("errors", 0) + 1, why=repr(e)[:300])
+            return rec
+        rec.update(
+            movie=mv_obj["id"],
+            name=mv_obj.get("title") or mv_obj.get("original_title"),
+            popularity=round(mv_obj.get("popularity") or 0, 1),
+            airing=False,
+            languages=sorted(texts.keys()),
+        )
+        if self.languages:
+            missing = {k: v for k, v in missing.items() if k in self.languages}
+        todo = {}
+        for code, plans in missing.items():
+            keep = [p for p in plans if p["key"] not in rec["recent"]
+                    and (rec["failed"].get(p["key"], 0) < GIVE_UP or old.get("status") == "done")]
+            if keep:
+                todo[code] = keep
+        left = sum(map(len, todo.values()))
+        log.info("%s %s: %d languages with own text, %d movie saves needed", item["id"], rec["name"], len(texts), left)
+        rec["left"] = left
+        if self.dry:
+            for code, plans in todo.items():
+                log.info("  %s: %s", code, json.dumps(plans[0]["fields"], ensure_ascii=False)[:220])
+            rec["status"] = "partial" if left else "done"
+            return rec
+        self.write(mv_obj["id"], todo, rec)
         return rec
 
     def write(self, tv_id, todo, rec):
@@ -641,6 +715,8 @@ def cmd_look(a):
     info = {"show_id": sid, "id": sid}
     if src == "watcher":
         info = {"tv": int(sid)}
+    elif src == "movie":
+        info = {"movie": int(sid)}
     elif src == "netflix":
         info = load_json(os.path.join(ROOT, "state", "netflix_catalog.json"), {})["shows"][sid]
     else:
