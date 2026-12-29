@@ -38,6 +38,7 @@ WATCHER_SHARE = 3      # two of three shows of a run come from Watcher-Data whil
 MOVIE_SHARE = 2        # interleave due movies alongside TV shows so Arabic movie gaps get fed quickly
 API_LAG = 10 * 3600    # TMDB's API keeps showing the old translations of an episode for up to ~8 hours
 _tl = threading.local()
+POST_SUBMIT_WAIT = 5.0
 
 
 def tmdb():
@@ -266,7 +267,7 @@ def cmd_plan(a):
     for q in queue:
         if q["source"] == "crunchyroll" and q["sid"] in known:
             q["info"]["tv"] = known[q["sid"]]
-    lots = split(queue, a.workers, 60)
+    lots = split(queue, a.workers, 120)  # enough work for the longer worker window
     os.makedirs(a.out, exist_ok=True)
     for k, lot in enumerate(lots):
         st.write_json(os.path.join(a.out, "%d.json" % k), {"shows": lot, "crunchyroll_tv": cr_tv, "config": cfg})
@@ -319,6 +320,16 @@ class Worker:
         self.unread = Counter()  # source -> shows in a row that could not be read
         self.cfg = data.get("config") or {}
         self._nf = None
+        self.started = time.time()
+        self.first_429 = None
+
+    def observe_rate_limit(self, retry_after):
+        if self.first_429 is None:
+            self.first_429 = {"at": st.iso(st.utcnow()), "saves_before": sum(self.saves.values()),
+                              "retry_after_seconds": retry_after}
+            log.warning("FIRST HTTP 429 worker %s: %s", self.k, json.dumps(self.first_429))
+        elif self.first_429.get("retry_after_seconds") is None and retry_after is not None:
+            self.first_429["retry_after_seconds"] = retry_after
 
     # -- state
     def save(self, force=False):
@@ -592,18 +603,70 @@ class Worker:
         return rec
 
 
+def safe_work_minutes(minutes, started=None, now=None):
+    # Keep the worker inside GitHub's six-hour job limit, leaving time to save its state.
+    now = time.time() if now is None else now
+    started = os.environ.get("WORKER_JOB_STARTED") if started is None else started
+    if not started:
+        return minutes  # local runs and tests
+    elapsed = max(0, now - float(started)) / 60
+    return max(0, min(minutes, 325, 335 - elapsed))
+
+
 def cmd_work(a):
     with open(a.queue, encoding="utf-8") as f:
         data = json.load(f)
+    a.minutes = safe_work_minutes(a.minutes)
     w = Worker(a.worker, data, a.minutes, dry=a.dry_run, max_saves=a.max_saves, languages=[x for x in a.languages.split(",") if x])
     if a.dry_run:
         return log.info("END %s", w.run())
     from playwright.sync_api import sync_playwright
     stop, retry_after = None, 0
 
+    tmdb_web.POST_SUBMIT_WAIT = getattr(a, "post_submit_wait", POST_SUBMIT_WAIT)
+    ended = None
+
+    def metrics():
+        end = ended or time.time()
+        duration = max(0.001, end - w.started)
+        saved = sum(w.saves.values())
+        first = w.first_429
+        # A stop requested by a challenge page is also a pause, even without an HTTP 429 response.
+        limited = stop == "rate_limited"
+        before = first["saves_before"] if first else (saved if limited else None)
+        ra = first.get("retry_after_seconds") if first else None
+        if ra is None and limited:
+            value = max(w.editor.retry_after if w.editor else 0, sess.retry_after if "sess" in locals() else 0)
+            ra = value or None
+        return {
+            "run_id": os.environ.get("GITHUB_RUN_ID", ""),
+            "worker": str(a.worker),
+            "started_at": st.iso(datetime.fromtimestamp(w.started, timezone.utc)),
+            "ended_at": st.iso(datetime.fromtimestamp(end, timezone.utc)),
+            "duration_minutes": round(duration / 60, 1),
+            "saved": saved,
+            "saves_per_hour": round(saved * 3600 / duration, 1),
+            "saves_before_first_429": before,
+            "first_429_at": first["at"] if first else (st.iso(datetime.fromtimestamp(end, timezone.utc)) if limited else None),
+            "retry_after_seconds": ra,
+            "stop": stop or "interrupted",
+            "min_delay": a.min_delay,
+            "post_submit_wait": tmdb_web.POST_SUBMIT_WAIT,
+        }
+
+    def write_metrics():
+        try:
+            m = metrics()
+            log.info("WORKER STRETCH %s", json.dumps(m, sort_keys=True))
+            w.remote.put("metrics/%s.json" % a.worker, json.dumps(m), "worker %s statistics [skip ci]" % a.worker)
+        except Exception as e:  # statistics must not prevent saving the cooldown or finishing
+            log.warning("worker statistics were not saved: %s", repr(e)[:200])
+
     def hung():
         w.save(force=True)
+        write_metrics()
 
+    tmdb_web.rate_limit_observer = w.observe_rate_limit
     with sync_playwright() as pw:
         sess = BrowserSession(pw)
         try:
@@ -624,6 +687,8 @@ def cmd_work(a):
                     retry_after = w.editor.retry_after
             retry_after = max(retry_after, sess.retry_after)
         finally:
+            ended = time.time()
+            tmdb_web.rate_limit_observer = None
             for r in w.records.values():
                 r.setdefault("next_check", st.iso(st.utcnow()))
             w.save(force=True)
@@ -634,6 +699,7 @@ def cmd_work(a):
         w.remote.put("cool/%s.json" % a.worker, json.dumps({"until": until, "reason": "TMDB rate limit"}), "pause")
     elif stop == "login_lost":
         w.remote.put("login/%s.json" % a.worker, json.dumps({"at": st.iso(st.utcnow())}), "login failed")
+    write_metrics()
     log.info("END %s: %s", stop, dict(w.saves))
     for s in w.samples[:15]:
         log.info("SAMPLE %s", json.dumps(s, ensure_ascii=False)[:400])
@@ -670,6 +736,57 @@ def update_daily(control):
     keep = {r.get("at") for r in runs}
     control["daily"] = dict(sorted(daily.items()))
     control["daily_counted"] = sorted(a for a in counted if a in keep)
+def seconds_between(start, end):
+    return max(0.0, (datetime.fromisoformat(end) - datetime.fromisoformat(start)).total_seconds())
+
+
+def record_stretch(control, metrics, waiting):
+    """Combine consecutive runs between TMDB cooldowns. Separate from the daily totals."""
+    metrics = [m for m in metrics if isinstance(m, dict) and m.get("started_at") and m.get("ended_at")]
+    if not metrics:
+        return None
+    history = list(control.get("stretches") or [])
+    pacing = {"min_delay": metrics[0].get("min_delay"), "post_submit_wait": metrics[0].get("post_submit_wait")}
+    if history and not history[-1].get("closed") and history[-1].get("pacing") == pacing:
+        stretch = history[-1]
+    else:
+        if history and not history[-1].get("closed"):
+            history[-1]["closed"] = True
+        stretch = {"started_at": min(m["started_at"] for m in metrics), "runs": [], "saved": 0,
+                   "active_minutes": 0, "pacing": pacing, "workers": {}, "closed": False,
+                   "retry_after_seconds": None, "first_429_at": None}
+        history.append(stretch)
+
+    start = min(m["started_at"] for m in metrics)
+    end = max(m["ended_at"] for m in metrics)
+    stretch["ended_at"] = max(stretch.get("ended_at") or end, end)
+    stretch["runs"] = (stretch["runs"] + [metrics[0].get("run_id") or end])[-24:]
+    stretch["active_minutes"] = round(stretch["active_minutes"] + seconds_between(start, end) / 60, 1)
+    for m in metrics:
+        k = str(m["worker"])
+        v = stretch["workers"].setdefault(k, {"saved": 0, "saves_before_first_429": None,
+                                              "retry_after_seconds": None, "stop": None})
+        before = m.get("saves_before_first_429")
+        if v["saves_before_first_429"] is None and before is not None:
+            v["saves_before_first_429"] = v["saved"] + before
+            v["retry_after_seconds"] = m.get("retry_after_seconds")
+        v["saved"] += int(m.get("saved") or 0)
+        v["stop"] = m.get("stop")
+        stretch["saved"] += int(m.get("saved") or 0)
+        at = m.get("first_429_at")
+        if at and (stretch["first_429_at"] is None or at < stretch["first_429_at"]):
+            stretch["first_429_at"] = at
+            stretch["retry_after_seconds"] = m.get("retry_after_seconds")
+    duration = seconds_between(stretch["started_at"], stretch["ended_at"])
+    stretch["duration_minutes"] = round(duration / 60, 1)
+    stretch["saves_per_hour"] = round(stretch["saved"] * 3600 / duration, 1) if duration else 0
+    stretch["retry_after_seconds_all"] = sorted({v["retry_after_seconds"] for v in stretch["workers"].values()
+                                                  if v.get("retry_after_seconds") is not None})
+    stretch["closed"] = bool(waiting or any(m.get("first_429_at") for m in metrics))
+    control["stretches"] = history[-12:]
+    return stretch
+
+
 def summary(shows, control):
     states = Counter(r["status"] for r in shows.values())
     by_lang = Counter(x for r in shows.values() for x in r.get("languages") or [])
@@ -702,7 +819,21 @@ def cmd_finish(a):
                 r.pop("recent")
     control["runs"] = ((control.get("runs") or []) + [{"at": now, "saved": saved, "shows": touched}])[-48:]
     update_daily(control)
+    metric_files = sorted(glob.glob(os.path.join(a.state, "metrics", "*.json")))
+    stretch = None
+    try:
+        waiting_now = (control.get("cooldown_until") or "") > now
+        stats = {"stretches": json.loads(json.dumps(control.get("stretches") or []))}
+        stretch = record_stretch(stats, [st.read_json(f, {}) for f in metric_files], waiting_now)
+        if stretch is not None:
+            control["stretches"] = stats["stretches"]
+    except Exception as e:  # keep the normal state and daily totals even if statistics fail
+        log.warning("stretch statistics were not recorded: %s", repr(e)[:200])
     st.save_merged(a.state, shows, control)
+    for f in metric_files:
+        os.remove(f)
+    if stretch is not None:
+        log.info("STRETCH %s", json.dumps(stretch, ensure_ascii=False, sort_keys=True))
     out = summary(shows, control)
     st.write_json(os.path.join(ROOT, "docs", "languages.json"), out)
     waiting = bool(out["waiting_until"])
@@ -740,7 +871,8 @@ def main():
     p.add_argument("--queue", required=True)
     p.add_argument("--worker", default="0")
     p.add_argument("--minutes", type=float, default=55)
-    p.add_argument("--min-delay", type=float, default=3)
+    p.add_argument("--min-delay", type=float, default=8)
+    p.add_argument("--post-submit-wait", type=float, default=POST_SUBMIT_WAIT)
     p.add_argument("--max-saves", type=int, default=0)
     p.add_argument("--languages", default="", help="TMDB codes, empty = all")
     p.add_argument("--dry-run", action="store_true")

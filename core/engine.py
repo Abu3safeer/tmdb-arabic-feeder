@@ -235,6 +235,7 @@ class Editor:
 
     def _on_resp(self, r):
         if r.status == 429 and "themoviedb.org" in r.url:
+            tmdb_web.observe_rate_limit(r)
             self.rate_limited = True
             ra = str(r.headers.get("retry-after") or "")
             self.retry_after = max(self.retry_after, int(ra) if ra.isdigit() else 0)

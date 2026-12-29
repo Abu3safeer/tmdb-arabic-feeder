@@ -27,6 +27,19 @@ import re
 import unicodedata
 
 log = logging.getLogger("sync")
+POST_SUBMIT_WAIT = 2.5       # seconds; the all-language worker sets its own value
+rate_limit_observer = None   # optional observer for the all-language worker's statistics
+
+
+def observe_rate_limit(resp, status=None):
+    if rate_limit_observer is None or resp is None:
+        return
+    try:
+        if (resp.status if status is None else status) == 429:
+            ra = resp.headers.get("retry-after")
+            rate_limit_observer(int(ra) if isinstance(ra, str) and ra.isdigit() else None)
+    except Exception:  # statistics must never interrupt editing
+        log.debug("could not record rate-limit statistics", exc_info=True)
 
 SITE = "https://www.themoviedb.org"
 EDIT_URL = SITE + "/tv/{tv}/season/{s}/episode/{e}/edit?active_nav_item=primary_facts&language={lang}"
@@ -105,6 +118,7 @@ def _check_response(page, resp):
     except Exception:  # noqa: BLE001
         pass
     if status == 429 or _challenge_title(title):
+        observe_rate_limit(resp, status)
         raise RateLimited("HTTP %s %r" % (status, title[:60]))
     if status == 404:
         raise FieldsNotFound("HTTP 404 (episode edit page does not exist) %s" % page.url)
@@ -355,7 +369,7 @@ def _apply_at(context, tv, url, fields, lang, force=False, canon=None, placehold
             page.wait_for_load_state("networkidle", timeout=30000)
         except Exception:  # noqa: BLE001
             pass
-        page.wait_for_timeout(2500)
+        page.wait_for_timeout(POST_SUBMIT_WAIT * 1000)
 
         # verify: reload the edit page and read the fields back
         resp = page.goto(url, wait_until="domcontentloaded", timeout=60000)
@@ -476,6 +490,7 @@ def login(context, username, password, timeout_ms=60000):
     try:
         resp = page.goto(LOGIN_URL, wait_until="domcontentloaded", timeout=timeout_ms)
         if resp is not None and resp.status == 429:
+            observe_rate_limit(resp)
             err = RateLimited("HTTP 429 on the login page")
             ra = str(resp.headers.get("retry-after") or "")
             err.retry_after = int(ra) if ra.isdigit() else 0

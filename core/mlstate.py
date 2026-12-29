@@ -3,6 +3,7 @@
   shows.jsonl     one line per source show: match, languages found, what is left, when to look again
   control.json    TMDB cooldown, catalog refresh times, totals of recent runs
   w/<k>.jsonl     what worker k finished during the current run (merged into shows.jsonl at its end)
+  metrics/<k>.json worker statistics, combined into control.json "stretches" by finish
   cool/<k>.json   "TMDB asked us to wait until ..." reported by worker k
   (branch netflix-text) nf/<id>.json.gz: see TEXT_BRANCH
   (branch watcher-text) wt/<tmdb id>.json.gz: see WATCHER_BRANCH
