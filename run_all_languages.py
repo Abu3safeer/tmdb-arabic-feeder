@@ -327,8 +327,10 @@ class Worker:
         self.saved_at = time.time()
         if self.records:
             self.remote.put("w/%s.jsonl" % self.k, st.dump_lines(self.records.values()), "worker %s progress" % self.k)
-        if not force and self.remote.cooldown_reported():
-            raise Stop("cooldown")
+        # A rate limit reported by another worker does not stop this one. The run logs (Dec 24-29) show that
+        # when one worker got HTTP 429, the other workers, each on its own runner, kept saving for minutes
+        # until they saw that report. Each worker stops only on its own 429 (Stop "rate_limited"), and the
+        # report still makes the next run wait until TMDB's cooldown ends.
 
     def on_save(self, p, rec):
         if rec.get("status") == "filled":

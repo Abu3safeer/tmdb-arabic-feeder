@@ -528,3 +528,23 @@ class VerifiedCrunchyrollOverrides(unittest.TestCase):
             self.assertEqual((got, info.get("method")), (tv, "override"), sid)
         for sid in self.NOT_APPROVED:
             self.assertNotIn(sid, overrides)
+
+
+class OtherWorkersRateLimit(unittest.TestCase):
+    def test_a_rate_limit_reported_by_another_worker_does_not_stop_this_worker(self):
+        w = ral.Worker("3", {"shows": []}, 10)
+        puts = []
+        w.remote.put = lambda *a, **k: puts.append(a[0])
+        w.remote.cooldown_reported = lambda: True   # another worker wrote cool/<k>.json
+        w.records["netflix:1"] = {"id": "netflix:1", "status": "done"}
+        w.saved_at = 0
+        w.save()   # used to raise Stop("cooldown")
+        self.assertEqual(puts, ["w/3.jsonl"])
+
+    def test_the_report_of_one_worker_still_pauses_the_next_run(self):
+        with tempfile.TemporaryDirectory() as d:
+            st.write_json(d + "/control.json", {})
+            os.makedirs(d + "/cool")
+            st.write_json(d + "/cool/3.json", {"until": "2026-12-30T21:16:00+00:00", "reason": "TMDB rate limit"})
+            shows, control = st.merge(d)
+            self.assertEqual(control["cooldown_until"], "2026-12-30T21:16:00+00:00")
