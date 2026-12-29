@@ -25,10 +25,12 @@ from concurrent.futures import ThreadPoolExecutor
 import requests
 
 from _common import ROOT, setup_logging
+from core.state import load_json
 from core import langs, mlstate as st, movies as mv, watcher as wr
 
 log = logging.getLogger("sync")
 RULES = 1
+OVERRIDES = os.path.join(ROOT, "data", "watcher_overrides.json")  # verified platform movie -> TMDB movie ("movies")
 API = "https://api.themoviedb.org/3"
 
 
@@ -466,6 +468,16 @@ def write_gz(path, data):
         f.write(gzip.compress(raw, mtime=0))
 
 
+def load_movie_overrides(path=OVERRIDES):
+    """Verified links platform:work -> TMDB movie id, for movies the automatic matcher left unmatched or ambiguous."""
+    out = {}
+    for k, v in (load_json(path, {}).get("movies") or {}).items():
+        mid = number(v.get("movie") if isinstance(v, dict) else v)
+        if mid:
+            out[k] = mid
+    return out
+
+
 def build(a):
     key = os.environ.get("TMDB_API_KEY", "")
     if not key:
@@ -503,12 +515,22 @@ def build(a):
     by_tmdb = defaultdict(list)
     tmdb_meta = {}
     via_elcinema_count = 0
+    override_count = 0
+    overrides = load_movie_overrides()
 
     def process(w):
-        nonlocal done, via_elcinema_count
+        nonlocal done, via_elcinema_count, override_count
         if not w["cleaned"]:
             return w, None, "no_text", "no usable text", False
         tm, status, note, via_el = match_one_movie(reader, w)
+        link = overrides.get("%s:%s" % (w["platform"], w["id"]))
+        if link and tm is None:
+            # a verified link is used only where the matcher itself found nothing certain
+            got = trim_movie(reader.movie_full(link))
+            if got:
+                tm, status, note, via_el = got, "matched", "verified override: TMDB %d" % link, False
+                with done_lock:
+                    override_count += 1
         with done_lock:
             done += 1
             if via_el:
@@ -529,6 +551,9 @@ def build(a):
                 rec["tmdb"] = tm["id"]
                 if via_el:
                     rec["via_elcinema"] = True
+                if note.startswith("verified override"):
+                    rec["override"] = True
+                    plat_stats[p]["override"] += 1
                 by_tmdb[tm["id"]].append({"platform": p, "id": w["id"], "texts": w["cleaned"]})
                 tmdb_meta[tm["id"]] = tm
             matches_out[key_id] = rec
@@ -595,6 +620,7 @@ def build(a):
         "unique_tmdb_matched": len(by_tmdb),
         "platform_matched": sum(s["matched"] for s in plat_stats.values()),
         "via_elcinema": via_elcinema_count,
+        "override": override_count,
         "ready_movies": ready_movies,
         "ar_titles": ar_titles,
         "ar_overviews": ar_overviews,

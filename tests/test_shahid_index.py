@@ -6,7 +6,7 @@ import tempfile
 import unittest
 
 import build_watcher_text as bw
-from core import shahid_index as si, watcher as wr
+from core import movies as mv, shahid_index as si, watcher as wr
 
 
 def make_db(path):
@@ -103,13 +103,20 @@ class Overrides(unittest.TestCase):
     def test_file_is_clean_and_consistent(self):
         data = json.load(open(bw.OVERRIDES, encoding="utf-8"))
         shows = data["shows"]
-        self.assertEqual(len(shows), 115)
+        self.assertEqual(len(shows), 223)  # 115 earlier links + 108 found through the public FileBot alias lists
         for key, v in shows.items():
             platform, wid = key.split(":")
             self.assertIn(platform, wr.PLATFORMS)
-            self.assertTrue(wid.isdigit())
+            self.assertTrue(wid.isalnum())  # Prime Video ids are letters and digits
             self.assertIsInstance(v["tv"], int)
         self.assertNotIn("shahid:1032314", shows)  # TMDB page describes another story
+        movies = data["movies"]
+        self.assertEqual(len(movies), 103)
+        for key, v in movies.items():
+            platform, wid = key.split(":")
+            self.assertIn(platform, mv.PLATFORMS)
+            self.assertTrue(wid.isalnum())
+            self.assertIsInstance(v["movie"], int)
 
     def test_override_changes_the_fingerprint(self):
         w = {"titles": {}, "years": set(), "seasons": []}

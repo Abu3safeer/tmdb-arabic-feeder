@@ -264,3 +264,16 @@ class MovieQueueAndWebEditTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class MovieOverrideTest(unittest.TestCase):
+    def test_loads_verified_movie_links(self):
+        import build_watcher_movies as bm
+        links = bm.load_movie_overrides()
+        self.assertEqual(len(links), 103)
+        self.assertEqual(links["netflix:950149"], 807)
+        self.assertTrue(all(isinstance(v, int) and v > 0 for v in links.values()))
+
+    def test_missing_file_means_no_links(self):
+        import build_watcher_movies as bm
+        self.assertEqual(bm.load_movie_overrides("/nonexistent/overrides.json"), {})
