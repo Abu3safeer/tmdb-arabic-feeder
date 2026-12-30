@@ -44,7 +44,7 @@ def observe_rate_limit(resp, status=None):
 SITE = "https://www.themoviedb.org"
 EDIT_URL = SITE + "/tv/{tv}/season/{s}/episode/{e}/edit?active_nav_item=primary_facts&language={lang}"
 SHOW_EDIT_URL = SITE + "/tv/{tv}/edit?active_nav_item=translations&language={lang}"
-MOVIE_EDIT_URL = SITE + "/movie/{movie}/edit?active_nav_item=translations&language={lang}"
+MOVIE_EDIT_URL = SITE + "/movie/{movie}/edit?active_nav_item=primary_facts&language={lang}"  # movies have no "translations" tab (HTTP 404)
 LOGIN_URL = SITE + "/login"
 
 
@@ -190,7 +190,8 @@ def create_show_translation(page, tv, lang="ar-SA"):
 def field_selectors(lang="ar-SA", media="tv"):
     base = lang.replace("-", "_")
     if media == "movie":
-        return {"title": "#%s_title" % base, "overview": "#%s_overview" % base}
+        # The movie edit form names the translated title <lang>_translated_title.
+        return {"title": "#%s_translated_title" % base, "overview": "#%s_overview" % base}
     return {"name": "#%s_name" % base, "overview": "#%s_overview" % base}
 
 
@@ -283,9 +284,12 @@ def replace_own_text(context, tv, s, e, field, written, correct, lang):
 def _resolve_movie_selectors(page, lang):
     """TMDB movie translation pages use #<base>_title and #<base>_overview (fall back to _name if needed)."""
     base = lang.replace("-", "_")
-    title_sel = "#%s_title" % base
-    if not page.locator(title_sel).count() and page.locator("#%s_name" % base).count():
-        title_sel = "#%s_name" % base
+    title_sel = "#%s_translated_title" % base
+    if not page.locator(title_sel).count():
+        for alt in ("#%s_title" % base, "#%s_name" % base):
+            if page.locator(alt).count():
+                title_sel = alt
+                break
     return {"title": title_sel, "overview": "#%s_overview" % base}
 
 
@@ -420,7 +424,7 @@ _OMIT_JS = """(keep) => {
 def _omit_empty_fields(page, lang="ar-SA"):
     """Do not POST empty non-translation inputs (posting "" would replace NULL with "")."""
     base = lang.replace("-", "_")
-    keep = ["authenticity_token", "utf8", "_method", base + "_name", base + "_title", base + "_overview"]
+    keep = ["authenticity_token", "utf8", "_method", base + "_name", base + "_title", base + "_translated_title", base + "_overview"]
     omitted = page.evaluate(_OMIT_JS, keep)
     if omitted is None:
         raise FieldsNotFound("primary_facts_form")

@@ -189,7 +189,7 @@ class MovieQueueAndWebEditTest(unittest.TestCase):
         self.assertIsNone(tmdb_web.translate_redirect("https://www.themoviedb.org/movie/550/edit?active_nav_item=translations"))
 
     def test_movie_field_selectors(self):
-        self.assertEqual(tmdb_web.field_selectors("ar-SA", media="movie"), {"title": "#ar_SA_title", "overview": "#ar_SA_overview"})
+        self.assertEqual(tmdb_web.field_selectors("ar-SA", media="movie"), {"title": "#ar_SA_translated_title", "overview": "#ar_SA_overview"})
         self.assertEqual(tmdb_web.field_selectors("ar-SA", media="tv"), {"name": "#ar_SA_name", "overview": "#ar_SA_overview"})
 
     def test_language_editor_routes_movie_to_apply_movie_edit(self):
@@ -277,3 +277,22 @@ class MovieOverrideTest(unittest.TestCase):
     def test_missing_file_means_no_links(self):
         import build_watcher_movies as bm
         self.assertEqual(bm.load_movie_overrides("/nonexistent/overrides.json"), {})
+
+
+class MovieEditPageFix(unittest.TestCase):
+    def test_movie_edit_url_uses_primary_facts(self):
+        # /movie/<id>/edit?active_nav_item=translations answers HTTP 404: movies have no translations tab.
+        url = tmdb_web.MOVIE_EDIT_URL.format(movie=654028, lang="ar-SA")
+        self.assertIn("active_nav_item=primary_facts", url)
+        self.assertNotIn("active_nav_item=translations", url)
+
+    def test_movies_failed_before_the_fix_are_due_again_once(self):
+        idx = {"10": {"popularity": 5.0, "missing": {"ar-SA": 1}, "digest": "a"}}
+        old = {"movie:10": {"status": "done", "rules": 3, "digest": "a", "filled": 0,
+                            "failed": {"movie:10:ar-SA": 3}, "next_check": "2099-01-01T00:00:00+00:00"}}
+        q = ral.watcher_movie_queue(idx, old, "2026-12-30T07:00:00+00:00")
+        self.assertEqual([x["id"] for x in q], ["movie:10"])
+        fixed = {"movie:10": dict(old["movie:10"], rules=ral.MOVIE_EDIT_FIX)}
+        self.assertEqual(ral.watcher_movie_queue(idx, fixed, "2026-12-30T07:00:00+00:00"), [])
+        clean = {"movie:10": dict(old["movie:10"], failed={})}
+        self.assertEqual(ral.watcher_movie_queue(idx, clean, "2026-12-30T07:00:00+00:00"), [])

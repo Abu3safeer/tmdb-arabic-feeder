@@ -32,6 +32,7 @@ CONFIG = os.path.join(ROOT, "config", "all_languages.json")
 GIVE_UP = 3            # failures of one field set before it is left for the long recheck
 SAVE_EVERY = 300       # seconds between state saves
 PARTIAL_OK = 6         # visits before a Netflix show is accepted without the seasons a runner never sees
+MOVIE_EDIT_FIX = 4     # records written from this version on were saved through the fixed movie edit page
 RULES = 3              # version of the reading rules a record was made with
 NETFLIX_SHARE = 3      # every third show of a run is a Netflix one: most languages exist only there
 WATCHER_SHARE = 3      # two of three shows of a run come from Watcher-Data while it has any left
@@ -128,7 +129,10 @@ def watcher_movie_queue(index, shows, now):
         if not missing:
             continue
         changed = bool(rec) and rec.get("digest") != info.get("digest")
-        if rec and not changed and (rec.get("next_check") or "") > now:
+        # Until Dec 30 the movie edit URL pointed at a tab movies do not have (HTTP 404), so every movie
+        # save failed. Movies checked before that fix get one more turn now instead of waiting days.
+        retry_404 = bool(rec) and rec.get("rules", 1) < MOVIE_EDIT_FIX and bool(rec.get("failed"))
+        if rec and not changed and not retry_404 and (rec.get("next_check") or "") > now:
             continue
         rank = 1 if rec.get("status") == "partial" else 2 if not rec or changed or rec.get("status") == "error" else 3
         no_ar = 0 if "ar-SA" in missing else 1
@@ -433,6 +437,7 @@ class Worker:
         if item["info"].get("digest"):
             rec["digest"] = item["info"]["digest"]  # another digest = there is new text
         if item["source"] == "movie":
+            rec["rules"] = max(RULES, MOVIE_EDIT_FIX)
             return self._show_movie(item, old, rec)
         try:
             tv, pairs, raw, stats = (self.read(item) + (None,))[:4]
