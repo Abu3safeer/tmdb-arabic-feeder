@@ -107,7 +107,7 @@ jobs:
             case "$MINUTES" in 55|165) MINUTES=325 ;; esac
           fi
           python run_all_languages.py work --queue "queue/${{ matrix.worker }}.json" --worker "${{ matrix.worker }}" \
-            --minutes "$MINUTES" --min-delay 8 --post-submit-wait 5 --languages "${{ inputs.languages }}" \
+            --minutes "$MINUTES" --min-delay 3 --post-submit-wait 2.5 --languages "${{ inputs.languages }}" \
             --max-saves "${{ inputs.max_saves || '0' }}" ${{ inputs.dry_run && '--dry-run' || '' }}
   finish:
     needs: [plan, work]

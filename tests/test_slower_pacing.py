@@ -43,11 +43,11 @@ class SlowerPacing(unittest.TestCase):
         self.assertIn("max-parallel: 19", text)
         self.assertIn("cancel-in-progress: false", text)
         self.assertIn("timeout-minutes: 355", text)
-        self.assertIn("--min-delay 8 --post-submit-wait 5", text)
+        self.assertIn("--min-delay 3 --post-submit-wait 2.5", text)
         captured = []
         with mock.patch.object(sys, "argv", ["run_all_languages.py", "work", "--queue", "q"]),              mock.patch.object(ral, "cmd_work", side_effect=captured.append),              mock.patch.object(ral, "setup_logging"):
             ral.main()
-        self.assertEqual((captured[0].min_delay, captured[0].post_submit_wait), (8, 5))
+        self.assertEqual((captured[0].min_delay, captured[0].post_submit_wait), (3, 2.5))
 
     def test_window_upgrades_old_runs_and_leaves_time_to_save(self):
         text = self.text()

@@ -38,7 +38,7 @@ WATCHER_SHARE = 3      # two of three shows of a run come from Watcher-Data whil
 MOVIE_SHARE = 2        # interleave due movies alongside TV shows so Arabic movie gaps get fed quickly
 API_LAG = 10 * 3600    # TMDB's API keeps showing the old translations of an episode for up to ~8 hours
 _tl = threading.local()
-POST_SUBMIT_WAIT = 5.0
+POST_SUBMIT_WAIT = 2.5
 
 
 def tmdb():
@@ -871,7 +871,7 @@ def main():
     p.add_argument("--queue", required=True)
     p.add_argument("--worker", default="0")
     p.add_argument("--minutes", type=float, default=55)
-    p.add_argument("--min-delay", type=float, default=8)
+    p.add_argument("--min-delay", type=float, default=3)
     p.add_argument("--post-submit-wait", type=float, default=POST_SUBMIT_WAIT)
     p.add_argument("--max-saves", type=int, default=0)
     p.add_argument("--languages", default="", help="TMDB codes, empty = all")
