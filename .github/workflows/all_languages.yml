@@ -29,6 +29,10 @@ jobs:
       workers: ${{ steps.plan.outputs.workers }}
       count: ${{ steps.plan.outputs.count }}
       again: ${{ steps.plan.outputs.again }}
+      min_delay: ${{ steps.plan.outputs.min_delay }}
+      max_delay: ${{ steps.plan.outputs.max_delay }}
+      post_submit_wait: ${{ steps.plan.outputs.post_submit_wait }}
+      profile: ${{ steps.plan.outputs.profile }}
     env:
       TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
     steps:
@@ -107,7 +111,9 @@ jobs:
             case "$MINUTES" in 55|165) MINUTES=325 ;; esac
           fi
           python run_all_languages.py work --queue "queue/${{ matrix.worker }}.json" --worker "${{ matrix.worker }}" \
-            --minutes "$MINUTES" --min-delay 3 --post-submit-wait 2.5 --languages "${{ inputs.languages }}" \
+            --minutes "$MINUTES" --min-delay "${{ needs.plan.outputs.min_delay || '3' }}" \
+            --max-delay "${{ needs.plan.outputs.max_delay || needs.plan.outputs.min_delay || '3' }}" \
+            --post-submit-wait "${{ needs.plan.outputs.post_submit_wait || '2.5' }}" --languages "${{ inputs.languages }}" \
             --max-saves "${{ inputs.max_saves || '0' }}" ${{ inputs.dry_run && '--dry-run' || '' }}
   finish:
     needs: [plan, work]

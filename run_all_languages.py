@@ -21,7 +21,7 @@ from datetime import datetime, timedelta, timezone
 from concurrent.futures import ThreadPoolExecutor
 
 from _common import ROOT, setup_logging
-from core import langs, mlstate as st, movies, multilang as ml, tmdb_web, watcher
+from core import langs, mlstate as st, movies, multilang as ml, pacing, tmdb_web, watcher
 from core.engine import BrowserSession, Editor, Stop, start_watchdog, tmdb_regular_episodes
 from core.queue_runner import write_outputs
 from core.state import load_json
@@ -271,12 +271,30 @@ def cmd_plan(a):
     for q in queue:
         if q["source"] == "crunchyroll" and q["sid"] in known:
             q["info"]["tv"] = known[q["sid"]]
-    lots = split(queue, a.workers, 120)  # enough work for the longer worker window
+    chosen = None
+    if not a.only:
+        try:
+            chosen = pacing.choose(control)
+            st.save_merged(a.state, shows, control)
+        except Exception as e:  # noqa: BLE001  (a broken rotation must not stop the feeder)
+            log.warning("pacing rotation failed, using the current setting: %s", repr(e)[:200])
+            chosen = pacing.profile("A")
+    workers = chosen["workers"] if chosen else a.workers
+    lots = split(queue, workers, 120)  # enough work for the longer worker window
     os.makedirs(a.out, exist_ok=True)
     for k, lot in enumerate(lots):
-        st.write_json(os.path.join(a.out, "%d.json" % k), {"shows": lot, "crunchyroll_tv": cr_tv, "config": cfg})
+        item = {"shows": lot, "crunchyroll_tv": cr_tv, "config": cfg}
+        if chosen:
+            item["pacing"] = chosen
+        st.write_json(os.path.join(a.out, "%d.json" % k), item)
     log.info("due shows: %d, given out now: %d, workers: %d", len(queue), sum(map(len, lots)), len(lots))
-    write_outputs(workers=json.dumps(list(range(len(lots)))), count=len(queue))
+    if chosen:
+        log.info("PACING %s", json.dumps(dict(chosen, rotation=control.get("pacing_rotation")), ensure_ascii=False, sort_keys=True))
+    extra = {}
+    if chosen:
+        extra = {"min_delay": chosen["min_delay"], "max_delay": chosen["max_delay"],
+                 "post_submit_wait": chosen["post_submit_wait"], "profile": chosen["name"]}
+    write_outputs(workers=json.dumps(list(range(len(lots)))), count=len(queue), **extra)
 
 
 # ------------------------------------------------------------------ work
@@ -321,6 +339,7 @@ class Worker:
         self.pool = ThreadPoolExecutor(6)
         self.records, self.remote, self.saved_at = {}, st.Remote(), time.time()
         self.editor, self.samples, self.saves = None, [], Counter()
+        self.fields = 0
         self.unread = Counter()  # source -> shows in a row that could not be read
         self.cfg = data.get("config") or {}
         self._nf = None
@@ -350,6 +369,8 @@ class Worker:
     def on_save(self, p, rec):
         if rec.get("status") == "filled":
             self.saves[self.editor.lang] += 1
+            if isinstance(rec.get("filled"), list):
+                self.fields += len(rec["filled"])
         if rec.get("status") != "failed" and self.current is not None:
             self.current.setdefault("recent", {})[p["key"]] = int(time.time())
         if rec.get("status") == "filled":
@@ -628,6 +649,14 @@ def cmd_work(a):
     from playwright.sync_api import sync_playwright
     stop, retry_after = None, 0
 
+    pace = data.get("pacing") if isinstance(data.get("pacing"), dict) else None
+    if pace:  # the plan job chose the profile for this run
+        a.min_delay = float(pace.get("min_delay", a.min_delay))
+        a.max_delay = float(pace.get("max_delay", a.min_delay))
+        a.post_submit_wait = float(pace.get("post_submit_wait", POST_SUBMIT_WAIT))
+    else:
+        a.max_delay = float(getattr(a, "max_delay", None) or a.min_delay)
+    a.profile = (pace or {}).get("name")
     tmdb_web.POST_SUBMIT_WAIT = getattr(a, "post_submit_wait", POST_SUBMIT_WAIT)
     ended = None
 
@@ -656,7 +685,10 @@ def cmd_work(a):
             "retry_after_seconds": ra,
             "stop": stop or "interrupted",
             "min_delay": a.min_delay,
+            "max_delay": getattr(a, "max_delay", a.min_delay),
             "post_submit_wait": tmdb_web.POST_SUBMIT_WAIT,
+            "profile": getattr(a, "profile", None),
+            "fields": getattr(w, "fields", 0),
         }
 
     def write_metrics():
@@ -681,7 +713,7 @@ def cmd_work(a):
                 stop = e.reason
                 log.error("TMDB login failed: %s %s", stop, repr(e.__cause__)[:300])
             if not stop:
-                w.editor = LanguageEditor(None, {"episodes": {}}, min_delay=a.min_delay, max_delay=a.min_delay, deadline=w.deadline,
+                w.editor = LanguageEditor(None, {"episodes": {}}, min_delay=a.min_delay, max_delay=getattr(a, "max_delay", a.min_delay), deadline=w.deadline,
                                           on_save=w.on_save, max_episodes=a.max_saves, session=sess, api=None,
                                           state_writer=lambda s: None)
                 start_watchdog(lambda: w.editor, hung, limit_s=1500)
@@ -752,7 +784,17 @@ def record_stretch(control, metrics, waiting):
         return None
     history = list(control.get("stretches") or [])
     pacing = {"min_delay": metrics[0].get("min_delay"), "post_submit_wait": metrics[0].get("post_submit_wait")}
-    if history and not history[-1].get("closed") and history[-1].get("pacing") == pacing:
+    if metrics[0].get("max_delay") is not None:
+        pacing["max_delay"] = metrics[0].get("max_delay")
+    profile_name = metrics[0].get("profile")
+    def same_pacing(old):
+        old = old or {}
+        # stretches recorded before max_delay existed have no max_delay: then it equals min_delay
+        norm = lambda x: (x.get("min_delay"), x.get("post_submit_wait"),
+                          x.get("max_delay") if x.get("max_delay") is not None else x.get("min_delay"))
+        return norm(old) == norm(pacing)
+    if history and not history[-1].get("closed") and same_pacing(history[-1].get("pacing")) \
+            and (not profile_name or history[-1].get("profile") in (None, profile_name)):
         stretch = history[-1]
     else:
         if history and not history[-1].get("closed"):
@@ -760,6 +802,8 @@ def record_stretch(control, metrics, waiting):
         stretch = {"started_at": min(m["started_at"] for m in metrics), "runs": [], "saved": 0,
                    "active_minutes": 0, "pacing": pacing, "workers": {}, "closed": False,
                    "retry_after_seconds": None, "first_429_at": None}
+        if profile_name:
+            stretch["profile"] = profile_name
         history.append(stretch)
 
     start = min(m["started_at"] for m in metrics)
@@ -778,6 +822,8 @@ def record_stretch(control, metrics, waiting):
         v["saved"] += int(m.get("saved") or 0)
         v["stop"] = m.get("stop")
         stretch["saved"] += int(m.get("saved") or 0)
+        if isinstance(m.get("fields"), (int, float)):
+            stretch["fields"] = int(stretch.get("fields") or 0) + int(m["fields"])
         at = m.get("first_429_at")
         if at and (stretch["first_429_at"] is None or at < stretch["first_429_at"]):
             stretch["first_429_at"] = at
@@ -788,6 +834,9 @@ def record_stretch(control, metrics, waiting):
     stretch["retry_after_seconds_all"] = sorted({v["retry_after_seconds"] for v in stretch["workers"].values()
                                                   if v.get("retry_after_seconds") is not None})
     stretch["closed"] = bool(waiting or any(m.get("first_429_at") for m in metrics))
+    if profile_name and not stretch.get("profile"):
+        stretch["profile"] = profile_name
+    stretch["worker_count"] = len(stretch["workers"])
     control["stretches"] = history[-12:]
     return stretch
 
@@ -877,6 +926,7 @@ def main():
     p.add_argument("--worker", default="0")
     p.add_argument("--minutes", type=float, default=55)
     p.add_argument("--min-delay", type=float, default=3)
+    p.add_argument("--max-delay", type=float, default=None, help="upper end of a random delay (default: min-delay)")
     p.add_argument("--post-submit-wait", type=float, default=POST_SUBMIT_WAIT)
     p.add_argument("--max-saves", type=int, default=0)
     p.add_argument("--languages", default="", help="TMDB codes, empty = all")

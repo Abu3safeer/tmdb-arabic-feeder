@@ -43,7 +43,9 @@ class SlowerPacing(unittest.TestCase):
         self.assertIn("max-parallel: 19", text)
         self.assertIn("cancel-in-progress: false", text)
         self.assertIn("timeout-minutes: 355", text)
-        self.assertIn("--min-delay 3 --post-submit-wait 2.5", text)
+        # the delays now come from the pacing profile chosen by the plan job; without one they stay 3 / 2.5
+        self.assertIn("needs.plan.outputs.min_delay || '3'", text)
+        self.assertIn("needs.plan.outputs.post_submit_wait || '2.5'", text)
         captured = []
         with mock.patch.object(sys, "argv", ["run_all_languages.py", "work", "--queue", "q"]),              mock.patch.object(ral, "cmd_work", side_effect=captured.append),              mock.patch.object(ral, "setup_logging"):
             ral.main()
