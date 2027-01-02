@@ -1,0 +1,307 @@
+{
+ "about": "Platform works linked through FileBot's public ID/alias lists. Borderline candidates were not accepted and are not fed. Conflicts are existing matches where the FileBot crosswalk lists a different IMDb/TVDB id; they were checked and left unchanged.",
+ "borderline_movies": {
+  "amazon:0NDMSNFV3RQSJN8FUP39RSCPL2": "Drushyam 2: the FileBot candidates are the Malayalam and Hindi remakes; the Telugu original is not in the list",
+  "netflix:70227939": "The First Time (2012): title and year agree with TMDB 84199 but the synopsis names other characters",
+  "shahid:49922821412200": "Oppenheimer: synopsis agrees with TMDB 872585 but runtime 43 vs 181 (maybe a cut/extra)",
+  "starzplay:440532008259": "Dashcam: synopsis fits TMDB 858015 but runtime 65 vs 80 and no cast",
+  "starzplay:819539496006": "The Lion King: synopsis fits both the 1994 and the 2019 film; no year/cast/runtime on the platform"
+ },
+ "borderline_series": {
+  "amazon:0JHTF707DDFTXCBV15EJNDNRJU": "Tale Of The Nine Tailed season 2: TMDB 108284 lists only season 1; season 2 may be a separate show",
+  "netflix:80035689": "El Cartel 2: TMDB 7458 The Cartel season 2 has 50 episodes and 3 cast in common, but the synopsis names differ",
+  "netflix:80155910": "Ultimate Beastmaster Japan: may be a regional version of TMDB 69886 rather than the same show",
+  "shahid:49923247487669": "Challenges At Midlife: exact title and year with TMDB 158168, but no episodes or synopsis on the platform",
+  "starzplay:777685544418": "BABY RIKI: title and years close to TMDB 78579 BabyRiki, synopsis too short to confirm"
+ },
+ "existing_movie_conflicts": [
+  {
+   "filebot_imdb_for_tmdb": 9315418,
+   "filebot_tmdb_for_tmdb_imdb": [],
+   "key": "netflix:81001412",
+   "title": "Free Rein: The Twelve Neighs of Christmas",
+   "tmdb": 567145,
+   "tmdb_imdb": "tt8381988"
+  },
+  {
+   "filebot_imdb_for_tmdb": 21811526,
+   "filebot_tmdb_for_tmdb_imdb": [],
+   "key": "netflix:81026435",
+   "title": "Untold: The Race of the Century",
+   "tmdb": 1002310,
+   "tmdb_imdb": "tt21805942"
+  },
+  {
+   "filebot_imdb_for_tmdb": 13814704,
+   "filebot_tmdb_for_tmdb_imdb": [],
+   "key": "netflix:81306293",
+   "title": "Dream",
+   "tmdb": 636173,
+   "tmdb_imdb": "tt11122698"
+  },
+  {
+   "filebot_imdb_for_tmdb": 14307890,
+   "filebot_tmdb_for_tmdb_imdb": [],
+   "key": "netflix:81387787",
+   "title": "Happiness Ever After",
+   "tmdb": 892342,
+   "tmdb_imdb": "tt14307694"
+  },
+  {
+   "filebot_imdb_for_tmdb": 11169050,
+   "filebot_tmdb_for_tmdb_imdb": [],
+   "key": "netflix:81406681",
+   "title": "Supernova",
+   "tmdb": 642208,
+   "tmdb_imdb": "tt10375470"
+  },
+  {
+   "filebot_imdb_for_tmdb": 28089650,
+   "filebot_tmdb_for_tmdb_imdb": [],
+   "key": "netflix:81582384",
+   "title": "Untold: Jake Paul the Problem Child",
+   "tmdb": 1141228,
+   "tmdb_imdb": "tt21805952"
+  },
+  {
+   "filebot_imdb_for_tmdb": 28089652,
+   "filebot_tmdb_for_tmdb_imdb": [],
+   "key": "netflix:81582386",
+   "title": "Untold: Hall of Shame",
+   "tmdb": 1152617,
+   "tmdb_imdb": "tt21805968"
+  },
+  {
+   "filebot_imdb_for_tmdb": 15679400,
+   "filebot_tmdb_for_tmdb_imdb": [],
+   "key": "netflix:81624341",
+   "title": "Knock at the Cabin",
+   "tmdb": 631842,
+   "tmdb_imdb": "tt8272064"
+  },
+  {
+   "filebot_imdb_for_tmdb": 34990654,
+   "filebot_tmdb_for_tmdb_imdb": [],
+   "key": "netflix:81697662",
+   "title": "Gabriel Iglesias: Legend of Fluffy",
+   "tmdb": 1404382,
+   "tmdb_imdb": "tt34981200"
+  },
+  {
+   "filebot_imdb_for_tmdb": 32643879,
+   "filebot_tmdb_for_tmdb_imdb": [],
+   "key": "netflix:81739319",
+   "title": "Outside",
+   "tmdb": 1306764,
+   "tmdb_imdb": "tt32389619"
+  },
+  {
+   "filebot_imdb_for_tmdb": 36617085,
+   "filebot_tmdb_for_tmdb_imdb": [],
+   "key": "netflix:81909018",
+   "title": "Karol G: Tomorrow was Beautiful",
+   "tmdb": 1469239,
+   "tmdb_imdb": "tt33034822"
+  },
+  {
+   "filebot_imdb_for_tmdb": 37937880,
+   "filebot_tmdb_for_tmdb_imdb": [],
+   "key": "netflix:82014056",
+   "title": "Kill Tony: Mayhem at Madison Square Garden",
+   "tmdb": 1532795,
+   "tmdb_imdb": "tt36109347"
+  },
+  {
+   "filebot_imdb_for_tmdb": 27599817,
+   "filebot_tmdb_for_tmdb_imdb": [],
+   "key": "amazon:0N89ZBWI1VXYHFP9HLMYCSIJF5",
+   "title": "A Hipster in Rural Spain",
+   "tmdb": 1118035,
+   "tmdb_imdb": "tt26932104"
+  }
+ ],
+ "existing_series_conflicts": [
+  {
+   "diff": [
+    "tvdb"
+   ],
+   "filebot_imdb": 30873755,
+   "filebot_tvdb": 444823,
+   "key": "shahid:1010988",
+   "override": null,
+   "title": "Shaman King: Flowers",
+   "tmdb_imdb": "tt30873755",
+   "tmdb_tvdb": 458472,
+   "tv": 232865
+  },
+  {
+   "diff": [
+    "tvdb"
+   ],
+   "filebot_imdb": 1882928,
+   "filebot_tvdb": 229011,
+   "key": "netflix:80113541",
+   "override": null,
+   "title": "Midnight Diner",
+   "tmdb_imdb": "tt1882928",
+   "tmdb_tvdb": 475214,
+   "tv": 47008
+  },
+  {
+   "diff": [
+    "tvdb"
+   ],
+   "filebot_imdb": 7768848,
+   "filebot_tvdb": 342040,
+   "key": "netflix:80145240",
+   "override": null,
+   "title": "Wild Wild Country",
+   "tmdb_imdb": "tt7768848",
+   "tmdb_tvdb": 473667,
+   "tv": 77601
+  },
+  {
+   "diff": [
+    "imdb"
+   ],
+   "filebot_imdb": 8686106,
+   "filebot_tvdb": 358977,
+   "key": "netflix:80211703",
+   "override": null,
+   "title": "Quicksand",
+   "tmdb_imdb": "tt7340738",
+   "tmdb_tvdb": 358977,
+   "tv": 86621
+  },
+  {
+   "diff": [
+    "tvdb"
+   ],
+   "filebot_imdb": 1910645,
+   "filebot_tvdb": 380612,
+   "key": "netflix:81108061",
+   "override": null,
+   "title": "The Woods: Blood Cries Out",
+   "tmdb_imdb": "tt1910645",
+   "tmdb_tvdb": 474617,
+   "tv": 103425
+  },
+  {
+   "diff": [
+    "imdb"
+   ],
+   "filebot_imdb": 21867762,
+   "filebot_tvdb": 423782,
+   "key": "netflix:81300060",
+   "override": null,
+   "title": "Sins of Our Mother",
+   "tmdb_imdb": "tt21867596",
+   "tmdb_tvdb": 423782,
+   "tv": 208720
+  },
+  {
+   "diff": [
+    "imdb"
+   ],
+   "filebot_imdb": 29306091,
+   "filebot_tvdb": 433259,
+   "key": "netflix:81615974",
+   "override": null,
+   "title": "Billionaire Island",
+   "tmdb_imdb": "tt27416748",
+   "tmdb_tvdb": 433259,
+   "tv": 223785
+  },
+  {
+   "diff": [
+    "imdb"
+   ],
+   "filebot_imdb": 30407364,
+   "filebot_tvdb": 447569,
+   "key": "netflix:81616012",
+   "override": null,
+   "title": "North of North",
+   "tmdb_imdb": "tt27370649",
+   "tmdb_tvdb": 447569,
+   "tv": 249023
+  },
+  {
+   "diff": [
+    "tvdb"
+   ],
+   "filebot_imdb": 30873755,
+   "filebot_tvdb": 444823,
+   "key": "netflix:81749969",
+   "override": null,
+   "title": "Shaman King Flowers",
+   "tmdb_imdb": "tt30873755",
+   "tmdb_tvdb": 458472,
+   "tv": 232865
+  },
+  {
+   "diff": [
+    "imdb"
+   ],
+   "filebot_imdb": 36600592,
+   "filebot_tvdb": 459666,
+   "key": "netflix:81784283",
+   "override": null,
+   "title": "Miss Governor",
+   "tmdb_imdb": "tt35630224",
+   "tmdb_tvdb": 459666,
+   "tv": 283368
+  },
+  {
+   "diff": [
+    "tvdb"
+   ],
+   "filebot_imdb": 35064818,
+   "filebot_tvdb": 457992,
+   "key": "netflix:81971071",
+   "override": null,
+   "title": "Black Warrant",
+   "tmdb_imdb": "tt35064818",
+   "tmdb_tvdb": 458803,
+   "tv": 279339
+  },
+  {
+   "diff": [
+    "imdb"
+   ],
+   "filebot_imdb": 6446792,
+   "filebot_tvdb": 351566,
+   "key": "starzplay:89168935951",
+   "override": null,
+   "title": "Miniforce",
+   "tmdb_imdb": "tt9198020",
+   "tmdb_tvdb": 351566,
+   "tv": 72237
+  },
+  {
+   "diff": [
+    "imdb"
+   ],
+   "filebot_imdb": 15261060,
+   "filebot_tvdb": 423046,
+   "key": "amazon:0S5VBZDQXZDKC9QV295D6LP2VR",
+   "override": null,
+   "title": "News Of A Kidnapping",
+   "tmdb_imdb": "tt10345942",
+   "tmdb_tvdb": 423046,
+   "tv": 206637
+  },
+  {
+   "diff": [
+    "imdb"
+   ],
+   "filebot_imdb": 15977292,
+   "filebot_tvdb": 414552,
+   "key": "tod:5007560",
+   "override": null,
+   "title": "Happy Face",
+   "tmdb_imdb": "tt13172612",
+   "tmdb_tvdb": 414552,
+   "tv": 243217
+  }
+ ]
+}
